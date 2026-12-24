@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -70,6 +70,25 @@ jobs:
         with:
           name: bang-xanh-android
           path: app/ra/*
+      - name: Bat ao hoa cho may ao Android
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Mo thu ung dung tren may ao Android va chup man hinh
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          script: bash app/thu-android.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anh-man-hinh-android
+          path: app/anh/*
       - name: Dang len trang phat hanh
         env:
           GH_TOKEN: ${{ github.token }}
@@ -87,7 +106,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - name: Dung trang va bai hoc
         run: |
           node scripts/build-lessons.js noi-dung/bai site
@@ -108,6 +127,22 @@ jobs:
           if [ -d App.xcworkspace ]; then T="-workspace App.xcworkspace"; else T="-project App.xcodeproj"; fi
           xcodebuild $T -scheme App -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO -quiet build
           ls build/Build/Products/Release-iphonesimulator
+      - name: Mo thu tren may ao iPhone va chup man hinh
+        continue-on-error: true
+        working-directory: app
+        run: |
+          mkdir -p anh
+          M=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if 'iPhone' in x['name']][-1])")
+          xcrun simctl boot "$M" && xcrun simctl bootstatus "$M" -b
+          xcrun simctl install "$M" ios/App/build/Build/Products/Release-iphonesimulator/App.app
+          xcrun simctl launch "$M" net.bangxanh.app
+          sleep 20
+          xcrun simctl io "$M" screenshot anh/iphone.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anh-man-hinh-iphone
+          path: app/anh/*
       - name: Goi du an Xcode de dang len App Store
         run: cd app && zip -qry ../bang-xanh-ios-xcode.zip ios www capacitor.config.json package.json node_modules/@capacitor -x "ios/App/build/*"
       - uses: actions/upload-artifact@v4

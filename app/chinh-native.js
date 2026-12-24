@@ -2,7 +2,7 @@
 'use strict';
 const fs = require('fs'), path = require('path');
 const V = require('./package.json').version, SO = Number(process.env.SO_BAN || 0) || Math.floor(Date.now() / 3600000) - 495000;
-const sua = (f, ds) => { if (!fs.existsSync(f)) return false; let s = fs.readFileSync(f, 'utf8'); for (const [a, b, bat] of ds) { const t = s.replace(a, b); if (t === s && bat) throw new Error('Không sửa được ' + f + ': ' + a); s = t; } fs.writeFileSync(f, s); console.log('Đã chỉnh ' + f); return true; };
+const sua = (f, ds) => { /* chạy lại nhiều lần không hỏng */ if (fs.existsSync(f) && /Bang Xanh da chinh/.test(fs.readFileSync(f, 'utf8'))) return true; if (!fs.existsSync(f)) return false; let s = fs.readFileSync(f, 'utf8'); for (const [a, b, bat] of ds) { const t = s.replace(a, b); if (t === s && bat) throw new Error('Không sửa được ' + f + ': ' + a); s = t; } fs.writeFileSync(f, s); console.log('Đã chỉnh ' + f); return true; };
 const g = path.join(__dirname, 'android', 'app', 'build.gradle');
 sua(g, [
   [/versionCode\s*=?\s*\d+/, 'versionCode ' + SO, true], [/versionName\s*=?\s*"[^"]*"/, 'versionName "' + V + '"', true],
@@ -18,7 +18,8 @@ sua(g, [
         }
     }
     buildTypes {`, true],
-  [/release\s*\{/, 'release {\n            signingConfig System.getenv("KHOA_TEP") ? signingConfigs.phathanh : signingConfigs.debug', true]
+  [/release\s*\{/, 'release {\n            signingConfig System.getenv("KHOA_TEP") ? signingConfigs.phathanh : signingConfigs.debug', true],
+  [/$/, '\n// Bang Xanh da chinh\n']
 ]);
 /* Không sao lưu dữ liệu ứng dụng lên đám mây của máy (có mã phiên đăng nhập) */
 sua(path.join(__dirname, 'android', 'app', 'src', 'main', 'AndroidManifest.xml'), [[/android:allowBackup="true"/, 'android:allowBackup="false"']]);
