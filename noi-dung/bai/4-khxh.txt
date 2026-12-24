@@ -3,52 +3,2169 @@
 # 4 | khxh | Lịch sử và Địa lí 4
 ## Mở đầu
 ### Bài 1. Làm quen với phương tiện học tập môn Lịch sử và Địa lí
+// @soan
+> Bản đồ, tranh ảnh, hiện vật: “chìa khóa” mở cánh cửa Lịch sử và Địa lí.
+MT: Nắm được: một số phương tiện học tập.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Một số phương tiện học tập
+- Đọc bản đồ: xem **tên, chú giải (kí hiệu), tỉ lệ, phương hướng** (phía trên thường là hướng bắc).
+HINH: 4-khxh/b1-1.svg | Phương hướng trên bản đồ
+HINH: 4-khxh/b1-2.svg | Sắp xếp các bước đọc bản đồ.
+LT: 2. Ghi nhớ nhanh
+- **Bản đồ, lược đồ**: hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực.
+- **Bảng số liệu**: trình bày số liệu theo hàng, cột.
+- **Biểu đồ**: thể hiện trực quan số liệu.
+- **Trục thời gian**: sắp xếp sự kiện theo thời gian.
+- **Hiện vật, tranh ảnh**: giúp hình dung sự kiện.
+HINH: 4-khxh/b1-3.svg | Tóm tắt bằng hình: Bản đồ, lược đồ, Bảng số liệu, Biểu đồ, Trục thời gian, Hiện vật, tranh ảnh.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Bản đồ, lược đồ”? Nêu một ví dụ.
+B: Nhớ lại: Bản đồ, lược đồ – hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực.
+KQ: Bản đồ, lược đồ: hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực.
+GN: Bản đồ, lược đồ: hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực.
+GN: Bảng số liệu: trình bày số liệu theo hàng, cột.
+GN: Biểu đồ: thể hiện trực quan số liệu.
+Q: mc | Trên bản đồ, phía trên thường là hướng
+A) Bắc *
+B) Nam
+C) Đông
+D) Tây
+E: Quy ước chung.
+Q: mc | Để biết các sự kiện diễn ra trước, sau ta dùng
+A) bản đồ
+B) trục thời gian *
+C) biểu đồ quạt
+D) quả địa cầu
+E: Sắp theo thời gian.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trục thời gian | sắp xếp sự kiện theo thời gian
+2) Biểu đồ | thể hiện trực quan số liệu
+3) Hiện vật, tranh ảnh | giúp hình dung sự kiện
+4) Bản đồ, lược đồ | hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực
+5) Bảng số liệu | trình bày số liệu theo hàng, cột
+E: Trục thời gian – sắp xếp sự kiện theo thời gian; Biểu đồ – thể hiện trực quan số liệu; Hiện vật, tranh ảnh – giúp hình dung sự kiện; Bản đồ, lược đồ – hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực; Bảng số liệu – trình bày số liệu theo hàng, cột.
+Q: tf | Đúng hay sai?
+a) Bảng số liệu: hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực. | S
+b) Biểu đồ: thể hiện trực quan số liệu. | Đ
+c) Hiện vật, tranh ảnh: giúp hình dung sự kiện. | Đ
+d) Bản đồ, lược đồ: sắp xếp sự kiện theo thời gian. | S
+E: Sửa lại – Bảng số liệu: trình bày số liệu theo hàng, cột; Bản đồ, lược đồ: hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực.
+Q: sa | Phần giải thích các kí hiệu trên bản đồ gọi là gì?
+ANS: chú giải || bảng chú giải
+E: Giúp đọc bản đồ.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước đọc bản đồ:
+1) Đọc tên bản đồ
+2) Đọc phần chú giải
+3) Tìm đối tượng dựa vào kí hiệu
+4) Xác định vị trí, phương hướng
+E: Bắt đầu từ tên bản đồ.
+
 ## Chủ đề 1. Địa phương em (tỉnh, thành phố)
 ### Bài 2. Thiên nhiên và con người địa phương em
+// @soan
+> Địa phương em nằm ở đâu trên bản đồ Việt Nam? Có núi, sông, biển nào?
+MT: Nắm được: vị trí, thiên nhiên; kinh tế và môi trường.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vị trí, thiên nhiên
+- Dựa vào **bản đồ hành chính Việt Nam mới** (34 đơn vị cấp tỉnh) để xác định vị trí địa phương em.
+HINH: 4-khxh/b2-1.svg | Sắp xếp các bước tìm hiểu về địa phương em.
+LT: 2. Kinh tế và môi trường
+- Kể **hoạt động kinh tế** chính, nêu việc làm bảo vệ môi trường.
+LT: 3. Ghi nhớ nhanh
+- **Vị trí địa lí**: tiếp giáp những tỉnh, thành phố nào.
+- **Tự nhiên**: địa hình, khí hậu, sông hồ.
+- **Hoạt động kinh tế**: nông nghiệp, công nghiệp, dịch vụ, du lịch.
+- **Bảo vệ môi trường**: trồng cây, phân loại rác, tiết kiệm nước.
+HINH: 4-khxh/b2-2.svg | Tóm tắt bằng hình: Vị trí địa lí, Tự nhiên, Hoạt động kinh tế, Bảo vệ môi trường.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vị trí địa lí”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí địa lí – tiếp giáp những tỉnh, thành phố nào.
+KQ: Vị trí địa lí: tiếp giáp những tỉnh, thành phố nào.
+GN: Vị trí địa lí: tiếp giáp những tỉnh, thành phố nào.
+GN: Tự nhiên: địa hình, khí hậu, sông hồ.
+GN: Hoạt động kinh tế: nông nghiệp, công nghiệp, dịch vụ, du lịch.
+Q: mc | Nguồn đáng tin cậy để tìm hiểu về tỉnh em là
+A) tin đồn
+B) bình luận trên mạng
+C) quảng cáo
+D) cổng thông tin điện tử của tỉnh *
+E: Thông tin chính thức.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vị trí địa lí | tiếp giáp những tỉnh, thành phố nào
+2) Bảo vệ môi trường | trồng cây, phân loại rác, tiết kiệm nước
+3) Hoạt động kinh tế | nông nghiệp, công nghiệp, dịch vụ, du lịch
+4) Tự nhiên | địa hình, khí hậu, sông hồ
+E: Vị trí địa lí – tiếp giáp những tỉnh, thành phố nào; Bảo vệ môi trường – trồng cây, phân loại rác, tiết kiệm nước; Hoạt động kinh tế – nông nghiệp, công nghiệp, dịch vụ, du lịch; Tự nhiên – địa hình, khí hậu, sông hồ.
+Q: tf | Đúng hay sai?
+a) Bảo vệ môi trường: địa hình, khí hậu, sông hồ. | S
+b) Hoạt động kinh tế: nông nghiệp, công nghiệp, dịch vụ, du lịch. | Đ
+c) Vị trí địa lí: tiếp giáp những tỉnh, thành phố nào. | Đ
+d) Tự nhiên: tiếp giáp những tỉnh, thành phố nào. | S
+E: Sửa lại – Bảo vệ môi trường: trồng cây, phân loại rác, tiết kiệm nước; Tự nhiên: địa hình, khí hậu, sông hồ.
+Q: sa | Từ ngày 1/7/2025, chính quyền địa phương nước ta tổ chức theo mấy cấp?
+ANS: 2
+E: Cấp tỉnh và cấp xã.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước tìm hiểu về địa phương em:
+1) Xác định vị trí trên bản đồ
+2) Tìm hiểu địa hình, khí hậu, sông ngòi
+3) Kể các hoạt động kinh tế
+4) Viết bài giới thiệu
+E: Có thể hỏi thầy cô, người thân.
+TL: Viết 4 – 5 câu giới thiệu thiên nhiên hoặc hoạt động kinh tế nổi bật ở địa phương em.
+MAU: Nêu tên địa phương, vị trí trên bản đồ.
+MAU: Kể 1 – 2 nét nổi bật về thiên nhiên.
+MAU: Kể hoạt động kinh tế chính.
+MAU: Nêu cảm nghĩ và việc em làm để bảo vệ môi trường.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 3. Lịch sử và văn hóa truyền thống địa phương em
+// @soan
+> Món ăn, lễ hội, bài hát dân gian: hồn quê nằm trong những điều bình dị.
+MT: Nắm được: văn hóa truyền thống; danh nhân địa phương.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Văn hóa truyền thống
+- Nhà ở, trang phục, **ẩm thực, lễ hội, nghề truyền thống**.
+LT: 2. Danh nhân địa phương
+- Sưu tầm chuyện kể, **tên đường, tên trường** mang tên danh nhân.
+LT: 3. Ghi nhớ nhanh
+- **Món ăn**: đặc sản gắn với địa phương.
+- **Lễ hội**: tưởng nhớ người có công, cầu mùa.
+- **Phong tục**: nếp sống lâu đời.
+- **Danh nhân**: người có công với đất nước, địa phương.
+- **Phát huy**: tìm hiểu, giới thiệu, tham gia lễ hội.
+HINH: 4-khxh/b3-1.svg | Tóm tắt bằng hình: Món ăn, Lễ hội, Phong tục, Danh nhân, Phát huy.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em sẽ giới thiệu một lễ hội quê em như thế nào?
+B: Tên lễ hội, thời gian, địa điểm.
+B: Hoạt động chính: phần lễ và phần hội.
+B: Ý nghĩa của lễ hội.
+KQ: Trình bày theo ba ý.
+GN: Món ăn: đặc sản gắn với địa phương.
+GN: Lễ hội: tưởng nhớ người có công, cầu mùa.
+GN: Phong tục: nếp sống lâu đời.
+Q: mc | Việc giữ gìn văn hóa truyền thống là
+A) chê trang phục truyền thống
+B) phá di tích
+C) bỏ lễ hội
+D) học hát dân ca của quê hương *
+E: Phát huy bản sắc.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phong tục | nếp sống lâu đời
+2) Món ăn | đặc sản gắn với địa phương
+3) Danh nhân | người có công với đất nước, địa phương
+4) Phát huy | tìm hiểu, giới thiệu, tham gia lễ hội
+5) Lễ hội | tưởng nhớ người có công, cầu mùa
+E: Phong tục – nếp sống lâu đời; Món ăn – đặc sản gắn với địa phương; Danh nhân – người có công với đất nước, địa phương; Phát huy – tìm hiểu, giới thiệu, tham gia lễ hội; Lễ hội – tưởng nhớ người có công, cầu mùa.
+Q: tf | Đúng hay sai?
+a) Danh nhân: đặc sản gắn với địa phương. | S
+b) Phát huy: tìm hiểu, giới thiệu, tham gia lễ hội. | Đ
+c) Phong tục: đặc sản gắn với địa phương. | S
+d) Món ăn: đặc sản gắn với địa phương. | Đ
+E: Sửa lại – Danh nhân: người có công với đất nước, địa phương; Phong tục: nếp sống lâu đời.
+Q: sa | Người có tài đức, đóng góp lớn được lưu danh gọi là gì?
+ANS: danh nhân
+E: Ví dụ: Chu Văn An.
+
 ## Chủ đề 2. Trung du và miền núi phía Bắc
 ### Bài 4. Thiên nhiên vùng Trung du và miền núi phía Bắc
+// @soan
+> Đỉnh Phan-xi-păng cao nhất Đông Dương nằm ở vùng núi phía Bắc.
+MT: Nắm được: vị trí, địa hình; khí hậu, sông ngòi, ảnh hưởng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vị trí, địa hình
+- Giáp **Trung Quốc, Lào** và vùng Đồng bằng Bắc Bộ. Trung du có đồi dạng **bát úp**.
+HINH: 4-khxh/b4-1.svg | Phan-xi-păng cao nhất nước ta
+LT: 2. Khí hậu, sông ngòi, ảnh hưởng
+- Thuận lợi trồng **chè, cây ăn quả**, làm thủy điện, khai khoáng.
+LT: 3. Ghi nhớ nhanh
+- **Địa hình**: đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ.
+- **Phan-xi-păng**: cao 3 143 m, “nóc nhà Đông Dương”.
+- **Khí hậu**: có mùa đông lạnh nhất cả nước.
+- **Sông ngòi**: nhiều thác ghềnh, tiềm năng thủy điện: sông Hồng, sông Đà.
+- **Khó khăn**: lũ quét, sạt lở, rét đậm.
+HINH: 4-khxh/b4-2.svg | Tóm tắt bằng hình: Địa hình, Phan-xi-păng, Khí hậu, Sông ngòi, Khó khăn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Địa hình”? Nêu một ví dụ.
+B: Nhớ lại: Địa hình – đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ.
+KQ: Địa hình: đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ.
+GN: Địa hình: đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ.
+GN: Phan-xi-păng: cao 3 143 m, “nóc nhà Đông Dương”.
+GN: Khí hậu: có mùa đông lạnh nhất cả nước.
+Q: mc | Đỉnh núi cao nhất nước ta là
+A) Ba Vì
+B) Bà Đen
+C) Phan-xi-păng *
+D) Yên Tử
+E: Cao 3 143 m.
+Q: mc | Mùa đông ở vùng này
+A) lạnh nhất cả nước *
+B) nóng quanh năm
+C) không có mùa đông
+D) mưa bão nhiều nhất
+E: Ảnh hưởng gió mùa Đông Bắc.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Địa hình | đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ
+2) Khó khăn | lũ quét, sạt lở, rét đậm
+3) Sông ngòi | nhiều thác ghềnh, tiềm năng thủy điện: sông Hồng, sông Đà
+4) Phan-xi-păng | cao 3 143 m, “nóc nhà Đông Dương”
+5) Khí hậu | có mùa đông lạnh nhất cả nước
+E: Địa hình – đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ; Khó khăn – lũ quét, sạt lở, rét đậm; Sông ngòi – nhiều thác ghềnh, tiềm năng thủy điện: sông Hồng, sông Đà; Phan-xi-păng – cao 3 143 m, “nóc nhà Đông Dương”; Khí hậu – có mùa đông lạnh nhất cả nước.
+Q: tf | Đúng hay sai?
+a) Khó khăn: lũ quét, sạt lở, rét đậm. | Đ
+b) Phan-xi-păng: lũ quét, sạt lở, rét đậm. | S
+c) Địa hình: đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ. | Đ
+d) Khí hậu: lũ quét, sạt lở, rét đậm. | S
+E: Sửa lại – Phan-xi-păng: cao 3 143 m, “nóc nhà Đông Dương”; Khí hậu: có mùa đông lạnh nhất cả nước.
+Q: sa | Dãy núi cao và đồ sộ nhất nước ta tên là gì?
+ANS: Hoàng Liên Sơn
+E: Ở vùng Trung du và miền núi phía Bắc.
+
 ### Bài 5. Dân cư và hoạt động sản xuất ở vùng Trung du và miền núi phía Bắc
+// @soan
+> Ruộng bậc thang như những nấc thang lên trời.
+MT: Nắm được: dân cư; hoạt động sản xuất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dân cư
+- Phân bố **không đều**.
+LT: 2. Hoạt động sản xuất
+- Khai thác tự nhiên hợp lí, trồng **chè, hồi, quế**.
+LT: 3. Ghi nhớ nhanh
+- **Dân tộc**: Mường, Thái, Dao, Mông, Tày, Nùng, Kinh….
+- **Dân cư**: thưa thớt, vùng thấp đông hơn vùng cao.
+- **Ruộng bậc thang**: trồng lúa nước trên sườn núi.
+- **Thủy điện**: Hòa Bình, Sơn La, Lai Châu.
+- **Khoáng sản**: a-pa-tít, than, sắt, đồng.
+HINH: 4-khxh/b5-1.svg | Tóm tắt bằng hình: Dân tộc, Dân cư, Ruộng bậc thang, Thủy điện, Khoáng sản.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Dân tộc”? Nêu một ví dụ.
+B: Nhớ lại: Dân tộc – Mường, Thái, Dao, Mông, Tày, Nùng, Kinh….
+KQ: Dân tộc: Mường, Thái, Dao, Mông, Tày, Nùng, Kinh….
+GN: Dân tộc: Mường, Thái, Dao, Mông, Tày, Nùng, Kinh….
+GN: Dân cư: thưa thớt, vùng thấp đông hơn vùng cao.
+GN: Ruộng bậc thang: trồng lúa nước trên sườn núi.
+Q: mc | Nhà máy thủy điện Hòa Bình và Sơn La xây trên sông
+A) Đà *
+B) Hồng
+C) Lô
+D) Cầu
+E: Hai nhà máy thủy điện lớn của nước ta.
+Q: mc | Làm ruộng bậc thang nhằm
+A) nuôi cá biển
+B) giữ nước, chống xói mòn để trồng lúa trên núi *
+C) tạo chỗ trượt cỏ
+D) làm đường cho ô tô
+E: Kinh nghiệm quý của đồng bào.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Dân cư | thưa thớt, vùng thấp đông hơn vùng cao
+2) Khoáng sản | a-pa-tít, than, sắt, đồng
+3) Dân tộc | Mường, Thái, Dao, Mông, Tày, Nùng, Kinh…
+4) Ruộng bậc thang | trồng lúa nước trên sườn núi
+5) Thủy điện | Hòa Bình, Sơn La, Lai Châu
+E: Dân cư – thưa thớt, vùng thấp đông hơn vùng cao; Khoáng sản – a-pa-tít, than, sắt, đồng; Dân tộc – Mường, Thái, Dao, Mông, Tày, Nùng, Kinh…; Ruộng bậc thang – trồng lúa nước trên sườn núi; Thủy điện – Hòa Bình, Sơn La, Lai Châu.
+Q: tf | Đúng hay sai?
+a) Dân cư: thưa thớt, vùng thấp đông hơn vùng cao. | Đ
+b) Ruộng bậc thang: trồng lúa nước trên sườn núi. | Đ
+c) Khoáng sản: thưa thớt, vùng thấp đông hơn vùng cao. | S
+d) Dân tộc: Hòa Bình, Sơn La, Lai Châu. | S
+E: Sửa lại – Khoáng sản: a-pa-tít, than, sắt, đồng; Dân tộc: Mường, Thái, Dao, Mông, Tày, Nùng, Kinh….
+Q: sa | Người dân vùng cao xẻ sườn núi thành từng bậc để trồng lúa, gọi là ruộng gì?
+ANS: ruộng bậc thang || bậc thang
+E: Nổi tiếng ở Mù Cang Chải, Sa Pa.
+
 ### Bài 6. Một số nét văn hóa ở vùng Trung du và miền núi phía Bắc
+// @soan
+> Điệu xòe, hát Then, chợ phiên vùng cao rực rỡ sắc màu.
+MT: Nắm được: lễ hội, hát, múa; chợ phiên.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Lễ hội, hát, múa
+- Nhiều lễ hội tổ chức vào **mùa xuân**.
+LT: 2. Chợ phiên
+- Họp vào **những ngày nhất định**, bán hàng thổ cẩm, nông sản.
+LT: 3. Ghi nhớ nhanh
+- **Hát Then**: của người Tày, Nùng, Thái, UNESCO ghi danh năm 2019.
+- **Múa xòe Thái**: UNESCO ghi danh năm 2021.
+- **Chợ phiên**: nơi mua bán, gặp gỡ, giao lưu.
+- **Lễ hội Lồng Tồng**: xuống đồng, cầu mùa của người Tày, Nùng.
+- **Lễ hội Gầu Tào**: cầu phúc của người Mông.
+HINH: 4-khxh/b6-1.svg | Tóm tắt bằng hình: Hát Then, Múa xòe Thái, Chợ phiên, Lễ hội Lồng Tồng, Lễ hội Gầu Tào.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Hát Then”? Nêu một ví dụ.
+B: Nhớ lại: Hát Then – của người Tày, Nùng, Thái, UNESCO ghi danh năm 2019.
+KQ: Hát Then: của người Tày, Nùng, Thái, UNESCO ghi danh năm 2019.
+GN: Hát Then: của người Tày, Nùng, Thái, UNESCO ghi danh năm 2019.
+GN: Múa xòe Thái: UNESCO ghi danh năm 2021.
+GN: Chợ phiên: nơi mua bán, gặp gỡ, giao lưu.
+Q: mc | Hát Then thường đệm bằng nhạc cụ
+A) đàn bầu
+B) trống cơm
+C) đàn tính *
+D) đàn tranh
+E: Đàn tính của người Tày.
+Q: mc | Lễ hội “xuống đồng” của người Tày, Nùng là
+A) Gầu Tào
+B) Lồng Tồng *
+C) Cồng chiêng
+D) Chol Chnam Thmay
+E: Cầu mùa màng tốt tươi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Múa xòe Thái | UNESCO ghi danh năm 2021
+2) Hát Then | của người Tày, Nùng, Thái, UNESCO ghi danh năm 2019
+3) Lễ hội Lồng Tồng | xuống đồng, cầu mùa của người Tày, Nùng
+4) Chợ phiên | nơi mua bán, gặp gỡ, giao lưu
+5) Lễ hội Gầu Tào | cầu phúc của người Mông
+E: Múa xòe Thái – UNESCO ghi danh năm 2021; Hát Then – của người Tày, Nùng, Thái, UNESCO ghi danh năm 2019; Lễ hội Lồng Tồng – xuống đồng, cầu mùa của người Tày, Nùng; Chợ phiên – nơi mua bán, gặp gỡ, giao lưu; Lễ hội Gầu Tào – cầu phúc của người Mông.
+Q: tf | Đúng hay sai?
+a) Hát Then: nơi mua bán, gặp gỡ, giao lưu. | S
+b) Lễ hội Gầu Tào: UNESCO ghi danh năm 2021. | S
+c) Lễ hội Lồng Tồng: xuống đồng, cầu mùa của người Tày, Nùng. | Đ
+d) Múa xòe Thái: UNESCO ghi danh năm 2021. | Đ
+E: Sửa lại – Hát Then: của người Tày, Nùng, Thái, UNESCO ghi danh năm 2019; Lễ hội Gầu Tào: cầu phúc của người Mông.
+Q: sa | Múa xòe là nét văn hóa đặc sắc của dân tộc nào?
+ANS: Thái
+E: UNESCO ghi danh năm 2021.
+
 ### Bài 7. Đền Hùng và lễ giỗ Tổ Hùng Vương
+// @soan
+> Dù ai đi ngược về xuôi, nhớ ngày giỗ Tổ mồng mười tháng ba.
+MT: Nắm được: khu di tích Đền Hùng; lễ giỗ Tổ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khu di tích Đền Hùng
+- Gồm đền **Hạ, Trung, Thượng, Giếng**, lăng Hùng Vương.
+LT: 2. Lễ giỗ Tổ
+- Thể hiện truyền thống **uống nước nhớ nguồn**, đoàn kết dân tộc.
+LT: 3. Ghi nhớ nhanh
+- **Đền Hùng**: trên núi Nghĩa Lĩnh, tỉnh Phú Thọ.
+- **Giỗ Tổ**: mùng 10 tháng 3 âm lịch.
+- **Phần lễ**: dâng hương, rước kiệu, tế lễ.
+- **Phần hội**: hát Xoan, đánh trống đồng, gói bánh chưng.
+- **Tín ngưỡng thờ cúng Hùng Vương**: UNESCO ghi danh năm 2012.
+HINH: 4-khxh/b7-1.svg | Tóm tắt bằng hình: Đền Hùng, Giỗ Tổ, Phần lễ, Phần hội, Tín ngưỡng thờ cúng Hùng Vương.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Đền Hùng”? Nêu một ví dụ.
+B: Nhớ lại: Đền Hùng – trên núi Nghĩa Lĩnh, tỉnh Phú Thọ.
+KQ: Đền Hùng: trên núi Nghĩa Lĩnh, tỉnh Phú Thọ.
+GN: Đền Hùng: trên núi Nghĩa Lĩnh, tỉnh Phú Thọ.
+GN: Giỗ Tổ: mùng 10 tháng 3 âm lịch.
+GN: Phần lễ: dâng hương, rước kiệu, tế lễ.
+Q: mc | Giỗ Tổ Hùng Vương vào ngày
+A) 10 tháng 3 âm lịch *
+B) 2 tháng 9
+C) 15 tháng 8 âm lịch
+D) 30 tháng 4
+E: Người lao động cả nước được nghỉ lễ.
+Q: mc | Lễ giỗ Tổ nhắc nhở chúng ta
+A) nhớ ơn các vua Hùng dựng nước *
+B) vui chơi
+C) mua sắm
+D) nghỉ ngơi
+E: Lòng biết ơn tổ tiên.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tín ngưỡng thờ cúng Hùng Vương | UNESCO ghi danh năm 2012
+2) Đền Hùng | trên núi Nghĩa Lĩnh, tỉnh Phú Thọ
+3) Phần lễ | dâng hương, rước kiệu, tế lễ
+4) Phần hội | hát Xoan, đánh trống đồng, gói bánh chưng
+5) Giỗ Tổ | mùng 10 tháng 3 âm lịch
+E: Tín ngưỡng thờ cúng Hùng Vương – UNESCO ghi danh năm 2012; Đền Hùng – trên núi Nghĩa Lĩnh, tỉnh Phú Thọ; Phần lễ – dâng hương, rước kiệu, tế lễ; Phần hội – hát Xoan, đánh trống đồng, gói bánh chưng; Giỗ Tổ – mùng 10 tháng 3 âm lịch.
+Q: tf | Đúng hay sai?
+a) Tín ngưỡng thờ cúng Hùng Vương: trên núi Nghĩa Lĩnh, tỉnh Phú Thọ. | S
+b) Phần lễ: dâng hương, rước kiệu, tế lễ. | Đ
+c) Giỗ Tổ: mùng 10 tháng 3 âm lịch. | Đ
+d) Đền Hùng: UNESCO ghi danh năm 2012. | S
+E: Sửa lại – Tín ngưỡng thờ cúng Hùng Vương: UNESCO ghi danh năm 2012; Đền Hùng: trên núi Nghĩa Lĩnh, tỉnh Phú Thọ.
+Q: sa | Đền Hùng ở tỉnh nào?
+ANS: Phú Thọ
+E: Đất Tổ Hùng Vương.
+
 ## Chủ đề 3. Đồng bằng Bắc Bộ
 ### Bài 8. Thiên nhiên vùng Đồng bằng Bắc Bộ
+// @soan
+> Vựa lúa phía Bắc được phù sa sông Hồng bồi đắp hàng nghìn năm.
+MT: Nắm được: vị trí, địa hình; khí hậu, sông ngòi, đất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vị trí, địa hình
+- Đồng bằng lớn thứ **hai** cả nước, dạng hình **tam giác**, đỉnh ở Việt Trì.
+HINH: 4-khxh/b8-1.svg | Đồng bằng Bắc Bộ có dạng hình tam giác (sơ đồ đơn giản)
+LT: 2. Khí hậu, sông ngòi, đất
+- Sông nhiều nước vào **mùa hạ**.
+LT: 3. Ghi nhớ nhanh
+- **Vị trí**: phía bắc nước ta, giáp vịnh Bắc Bộ.
+- **Địa hình**: khá bằng phẳng, do phù sa sông Hồng, sông Thái Bình bồi đắp.
+- **Đê sông**: ngăn lũ, chia đồng bằng thành nhiều ô.
+- **Khí hậu**: nhiệt đới gió mùa, mùa đông lạnh.
+- **Đất phù sa**: màu mỡ, thuận lợi trồng lúa.
+HINH: 4-khxh/b8-2.svg | Tóm tắt bằng hình: Vị trí, Địa hình, Đê sông, Khí hậu, Đất phù sa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vị trí”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí – phía bắc nước ta, giáp vịnh Bắc Bộ.
+KQ: Vị trí: phía bắc nước ta, giáp vịnh Bắc Bộ.
+GN: Vị trí: phía bắc nước ta, giáp vịnh Bắc Bộ.
+GN: Địa hình: khá bằng phẳng, do phù sa sông Hồng, sông Thái Bình bồi đắp.
+GN: Đê sông: ngăn lũ, chia đồng bằng thành nhiều ô.
+Q: mc | Đồng bằng Bắc Bộ do phù sa sông nào bồi đắp?
+A) Sông Tiền và sông Hậu
+B) Sông Mã và sông Chu
+C) Sông Hồng và sông Thái Bình *
+D) Sông Đồng Nai và sông Bé
+E: Hai hệ thống sông lớn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Địa hình | khá bằng phẳng, do phù sa sông Hồng, sông Thái Bình bồi đắp
+2) Khí hậu | nhiệt đới gió mùa, mùa đông lạnh
+3) Vị trí | phía bắc nước ta, giáp vịnh Bắc Bộ
+4) Đất phù sa | màu mỡ, thuận lợi trồng lúa
+5) Đê sông | ngăn lũ, chia đồng bằng thành nhiều ô
+E: Địa hình – khá bằng phẳng, do phù sa sông Hồng, sông Thái Bình bồi đắp; Khí hậu – nhiệt đới gió mùa, mùa đông lạnh; Vị trí – phía bắc nước ta, giáp vịnh Bắc Bộ; Đất phù sa – màu mỡ, thuận lợi trồng lúa; Đê sông – ngăn lũ, chia đồng bằng thành nhiều ô.
+Q: tf | Đúng hay sai?
+a) Đất phù sa: màu mỡ, thuận lợi trồng lúa. | Đ
+b) Khí hậu: nhiệt đới gió mùa, mùa đông lạnh. | Đ
+c) Đê sông: phía bắc nước ta, giáp vịnh Bắc Bộ. | S
+d) Vị trí: khá bằng phẳng, do phù sa sông Hồng, sông Thái Bình bồi đắp. | S
+E: Sửa lại – Đê sông: ngăn lũ, chia đồng bằng thành nhiều ô; Vị trí: phía bắc nước ta, giáp vịnh Bắc Bộ.
+Q: sa | Người dân đắp gì dọc hai bờ sông để ngăn lũ?
+ANS: đê || đê sông
+E: Hệ thống đê có từ lâu đời.
+
 ### Bài 9. Dân cư và hoạt động sản xuất ở vùng Đồng bằng Bắc Bộ
+// @soan
+> Làng quê Bắc Bộ: lũy tre xanh, mái đình cong, nghề gốm, nghề lụa.
+MT: Nắm được: dân cư; sản xuất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dân cư
+- Thuận lợi: **nguồn lao động dồi dào**; khó khăn: thiếu nhà ở, việc làm, môi trường.
+HINH: 4-khxh/b9-1.svg | Sắp xếp các công đoạn trồng lúa nước.
+LT: 2. Sản xuất
+- Các bước trồng lúa: **làm đất → gieo mạ → cấy → chăm sóc → gặt**.
+LT: 3. Ghi nhớ nhanh
+- **Dân cư**: đông đúc bậc nhất cả nước, chủ yếu là người Kinh.
+- **Trồng lúa nước**: kinh nghiệm lâu đời, vựa lúa thứ hai.
+- **Nghề thủ công**: gốm Bát Tràng, lụa Vạn Phúc, tranh Đông Hồ.
+- **Hệ thống đê**: công trình lớn, ngăn lũ.
+HINH: 4-khxh/b9-2.svg | Tóm tắt bằng hình: Dân cư, Trồng lúa nước, Nghề thủ công, Hệ thống đê.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Dân cư”? Nêu một ví dụ.
+B: Nhớ lại: Dân cư – đông đúc bậc nhất cả nước, chủ yếu là người Kinh.
+KQ: Dân cư: đông đúc bậc nhất cả nước, chủ yếu là người Kinh.
+GN: Dân cư: đông đúc bậc nhất cả nước, chủ yếu là người Kinh.
+GN: Trồng lúa nước: kinh nghiệm lâu đời, vựa lúa thứ hai.
+GN: Nghề thủ công: gốm Bát Tràng, lụa Vạn Phúc, tranh Đông Hồ.
+Q: mc | Làng nghề nổi tiếng về lụa là
+A) Bát Tràng
+B) Vạn Phúc *
+C) Đông Hồ
+D) Chu Đậu
+E: Thuộc Hà Nội.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trồng lúa nước | kinh nghiệm lâu đời, vựa lúa thứ hai
+2) Dân cư | đông đúc bậc nhất cả nước, chủ yếu là người Kinh
+3) Hệ thống đê | công trình lớn, ngăn lũ
+4) Nghề thủ công | gốm Bát Tràng, lụa Vạn Phúc, tranh Đông Hồ
+E: Trồng lúa nước – kinh nghiệm lâu đời, vựa lúa thứ hai; Dân cư – đông đúc bậc nhất cả nước, chủ yếu là người Kinh; Hệ thống đê – công trình lớn, ngăn lũ; Nghề thủ công – gốm Bát Tràng, lụa Vạn Phúc, tranh Đông Hồ.
+Q: tf | Đúng hay sai?
+a) Nghề thủ công: công trình lớn, ngăn lũ. | S
+b) Trồng lúa nước: kinh nghiệm lâu đời, vựa lúa thứ hai. | Đ
+c) Dân cư: gốm Bát Tràng, lụa Vạn Phúc, tranh Đông Hồ. | S
+d) Hệ thống đê: công trình lớn, ngăn lũ. | Đ
+E: Sửa lại – Nghề thủ công: gốm Bát Tràng, lụa Vạn Phúc, tranh Đông Hồ; Dân cư: đông đúc bậc nhất cả nước, chủ yếu là người Kinh.
+Q: sa | Làng Đông Hồ (Bắc Ninh) nổi tiếng với nghề làm gì: tranh hay gốm?
+ANS: tranh
+E: Tranh dân gian Đông Hồ.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các công đoạn trồng lúa nước:
+1) Làm đất
+2) Gieo mạ, cấy lúa
+3) Chăm sóc
+4) Gặt, tuốt và phơi thóc
+E: Theo thứ tự.
+
 ### Bài 10. Một số nét văn hóa ở vùng Đồng bằng Bắc Bộ
+// @soan
+> Cây đa, giếng nước, sân đình và hội làng rộn ràng tiếng trống.
+MT: Nắm được: làng quê; lễ hội.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Làng quê
+- Người dân sống **quây quần**, đoàn kết. Ngày nay làng quê đổi mới nhiều.
+LT: 2. Lễ hội
+- Thường vào **mùa xuân, mùa thu**, có phần lễ và phần hội.
+LT: 3. Ghi nhớ nhanh
+- **Làng quê truyền thống**: lũy tre, cổng làng, giếng nước, cây đa.
+- **Đình làng**: thờ Thành hoàng, nơi hội họp.
+- **Hội Gióng**: đền Phù Đổng, đền Sóc (Hà Nội), UNESCO 2010.
+- **Hội Lim**: hát quan họ ở Bắc Ninh.
+- **Hội chùa Hương**: lễ hội lớn đầu xuân.
+HINH: 4-khxh/b10-1.svg | Tóm tắt bằng hình: Làng quê truyền thống, Đình làng, Hội Gióng, Hội Lim, Hội chùa Hương.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Làng quê truyền thống”? Nêu một ví dụ.
+B: Nhớ lại: Làng quê truyền thống – lũy tre, cổng làng, giếng nước, cây đa.
+KQ: Làng quê truyền thống: lũy tre, cổng làng, giếng nước, cây đa.
+GN: Làng quê truyền thống: lũy tre, cổng làng, giếng nước, cây đa.
+GN: Đình làng: thờ Thành hoàng, nơi hội họp.
+GN: Hội Gióng: đền Phù Đổng, đền Sóc (Hà Nội), UNESCO 2010.
+Q: mc | Đình làng thường là nơi thờ
+A) Phật
+B) Khổng Tử
+C) Bà Chúa Xứ
+D) Thành hoàng *
+E: Người có công lập làng, giúp dân.
+Q: mc | Dân ca quan họ là đặc sản văn hóa của vùng
+A) Huế
+B) Cần Thơ
+C) Kinh Bắc (Bắc Ninh) *
+D) Nghệ An
+E: UNESCO ghi danh năm 2009.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hội Gióng | đền Phù Đổng, đền Sóc (Hà Nội), UNESCO 2010
+2) Hội chùa Hương | lễ hội lớn đầu xuân
+3) Làng quê truyền thống | lũy tre, cổng làng, giếng nước, cây đa
+4) Đình làng | thờ Thành hoàng, nơi hội họp
+5) Hội Lim | hát quan họ ở Bắc Ninh
+E: Hội Gióng – đền Phù Đổng, đền Sóc (Hà Nội), UNESCO 2010; Hội chùa Hương – lễ hội lớn đầu xuân; Làng quê truyền thống – lũy tre, cổng làng, giếng nước, cây đa; Đình làng – thờ Thành hoàng, nơi hội họp; Hội Lim – hát quan họ ở Bắc Ninh.
+Q: tf | Đúng hay sai?
+a) Hội Gióng: đền Phù Đổng, đền Sóc (Hà Nội), UNESCO 2010. | Đ
+b) Hội chùa Hương: đền Phù Đổng, đền Sóc (Hà Nội), UNESCO 2010. | S
+c) Đình làng: thờ Thành hoàng, nơi hội họp. | Đ
+d) Hội Lim: lễ hội lớn đầu xuân. | S
+E: Sửa lại – Hội chùa Hương: lễ hội lớn đầu xuân; Hội Lim: hát quan họ ở Bắc Ninh.
+Q: sa | Hội Gióng tưởng nhớ vị thánh nào?
+ANS: Thánh Gióng || Phù Đổng Thiên Vương || Gióng
+E: Đánh giặc Ân.
+
 ### Bài 11. Sông Hồng và văn minh sông Hồng
+// @soan
+> Dòng sông đỏ nặng phù sa đã nuôi dưỡng một nền văn minh rực rỡ.
+MT: Nắm được: sông Hồng; văn minh sông Hồng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sông Hồng
+- Chảy qua nhiều tỉnh phía Bắc, bồi đắp phù sa cho Đồng bằng Bắc Bộ.
+LT: 2. Văn minh sông Hồng
+- Ra đời cách nay khoảng **2 700 năm**; thành Cổ Loa, nỏ Liên Châu.
+LT: 3. Ghi nhớ nhanh
+- **Sông Hồng**: bắt nguồn từ Trung Quốc, đổ ra vịnh Bắc Bộ.
+- **Văn minh sông Hồng**: gắn với nước Văn Lang, Âu Lạc.
+- **Trống đồng Đông Sơn**: thành tựu tiêu biểu.
+- **Đời sống**: trồng lúa nước, ở nhà sàn, ăn trầu, xăm mình.
+- **Các tên gọi**: sông Cái, Nhị Hà, Nhĩ Hà.
+HINH: 4-khxh/b11-1.svg | Tóm tắt bằng hình: Sông Hồng, Văn minh sông Hồng, Trống đồng Đông Sơn, Đời sống, Các tên gọi.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Sông Hồng”? Nêu một ví dụ.
+B: Nhớ lại: Sông Hồng – bắt nguồn từ Trung Quốc, đổ ra vịnh Bắc Bộ.
+KQ: Sông Hồng: bắt nguồn từ Trung Quốc, đổ ra vịnh Bắc Bộ.
+GN: Sông Hồng: bắt nguồn từ Trung Quốc, đổ ra vịnh Bắc Bộ.
+GN: Văn minh sông Hồng: gắn với nước Văn Lang, Âu Lạc.
+GN: Trống đồng Đông Sơn: thành tựu tiêu biểu.
+Q: mc | Thành tựu tiêu biểu của văn minh sông Hồng là
+A) kim tự tháp
+B) Vạn Lí Trường Thành
+C) tháp Chăm
+D) trống đồng Đông Sơn *
+E: Đỉnh cao đúc đồng.
+Q: mc | Lương thực chính của người Việt cổ là
+A) lúa mì
+B) lúa gạo *
+C) ngô
+D) khoai tây
+E: Gạo nếp, gạo tẻ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trống đồng Đông Sơn | thành tựu tiêu biểu
+2) Đời sống | trồng lúa nước, ở nhà sàn, ăn trầu, xăm mình
+3) Sông Hồng | bắt nguồn từ Trung Quốc, đổ ra vịnh Bắc Bộ
+4) Các tên gọi | sông Cái, Nhị Hà, Nhĩ Hà
+5) Văn minh sông Hồng | gắn với nước Văn Lang, Âu Lạc
+E: Trống đồng Đông Sơn – thành tựu tiêu biểu; Đời sống – trồng lúa nước, ở nhà sàn, ăn trầu, xăm mình; Sông Hồng – bắt nguồn từ Trung Quốc, đổ ra vịnh Bắc Bộ; Các tên gọi – sông Cái, Nhị Hà, Nhĩ Hà; Văn minh sông Hồng – gắn với nước Văn Lang, Âu Lạc.
+Q: tf | Đúng hay sai?
+a) Trống đồng Đông Sơn: sông Cái, Nhị Hà, Nhĩ Hà. | S
+b) Các tên gọi: trồng lúa nước, ở nhà sàn, ăn trầu, xăm mình. | S
+c) Văn minh sông Hồng: gắn với nước Văn Lang, Âu Lạc. | Đ
+d) Sông Hồng: bắt nguồn từ Trung Quốc, đổ ra vịnh Bắc Bộ. | Đ
+E: Sửa lại – Trống đồng Đông Sơn: thành tựu tiêu biểu; Các tên gọi: sông Cái, Nhị Hà, Nhĩ Hà.
+Q: sa | Nhà nước đầu tiên của nước ta có tên là gì?
+ANS: Văn Lang
+E: Do vua Hùng đứng đầu.
+
 ### Bài 12. Thăng Long – Hà Nội
+// @soan
+> Năm 1010, vua Lý Thái Tổ dời kinh đô về Đại La và đặt tên là Thăng Long – rồng bay lên.
+MT: Nắm được: vị trí, lịch sử; hà Nội – trung tâm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vị trí, lịch sử
+- Nằm ở trung tâm Đồng bằng Bắc Bộ, bên **sông Hồng**.
+HINH: 4-khxh/b12-1.svg | Tên gọi Thăng Long – Hà Nội qua một số thời kì
+HINH: 4-khxh/b12-2.svg | Sắp xếp các tên gọi theo thời gian xuất hiện.
+LT: 2. Hà Nội – trung tâm
+- Truyền thuyết **Hồ Gươm**; chiến thắng “Hà Nội – Điện Biên Phủ trên không” năm 1972.
+LT: 3. Ghi nhớ nhanh
+- **Năm 1010**: Lý Thái Tổ dời đô từ Hoa Lư ra Đại La, đổi tên Thăng Long.
+- **Chiếu dời đô**: văn bản nêu lí do dời đô.
+- **Các tên gọi**: Đại La, Thăng Long, Đông Đô, Đông Kinh, Hà Nội.
+- **Hoàng thành Thăng Long**: Di sản Thế giới năm 2010.
+- **Hà Nội ngày nay**: Thủ đô, trung tâm chính trị, văn hóa, kinh tế.
+HINH: 4-khxh/b12-3.svg | Tóm tắt bằng hình: Năm 1010, Chiếu dời đô, Các tên gọi, Hoàng thành Thăng Long, Hà Nội ngày nay.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Năm 1010”? Nêu một ví dụ.
+B: Nhớ lại: Năm 1010 – Lý Thái Tổ dời đô từ Hoa Lư ra Đại La, đổi tên Thăng Long.
+KQ: Năm 1010: Lý Thái Tổ dời đô từ Hoa Lư ra Đại La, đổi tên Thăng Long.
+GN: Năm 1010: Lý Thái Tổ dời đô từ Hoa Lư ra Đại La, đổi tên Thăng Long.
+GN: Chiếu dời đô: văn bản nêu lí do dời đô.
+GN: Các tên gọi: Đại La, Thăng Long, Đông Đô, Đông Kinh, Hà Nội.
+Q: mc | Vua dời đô về Thăng Long là
+A) Lê Lợi
+B) Đinh Tiên Hoàng
+C) Lý Thái Tổ *
+D) Trần Nhân Tông
+E: Năm 1010.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Năm 1010 | Lý Thái Tổ dời đô từ Hoa Lư ra Đại La, đổi tên Thăng Long
+2) Hà Nội ngày nay | Thủ đô, trung tâm chính trị, văn hóa, kinh tế
+3) Chiếu dời đô | văn bản nêu lí do dời đô
+4) Hoàng thành Thăng Long | Di sản Thế giới năm 2010
+5) Các tên gọi | Đại La, Thăng Long, Đông Đô, Đông Kinh, Hà Nội
+E: Năm 1010 – Lý Thái Tổ dời đô từ Hoa Lư ra Đại La, đổi tên Thăng Long; Hà Nội ngày nay – Thủ đô, trung tâm chính trị, văn hóa, kinh tế; Chiếu dời đô – văn bản nêu lí do dời đô; Hoàng thành Thăng Long – Di sản Thế giới năm 2010; Các tên gọi – Đại La, Thăng Long, Đông Đô, Đông Kinh, Hà Nội.
+Q: tf | Đúng hay sai?
+a) Hà Nội ngày nay: Thủ đô, trung tâm chính trị, văn hóa, kinh tế. | Đ
+b) Các tên gọi: Di sản Thế giới năm 2010. | S
+c) Chiếu dời đô: văn bản nêu lí do dời đô. | Đ
+d) Hoàng thành Thăng Long: Đại La, Thăng Long, Đông Đô, Đông Kinh, Hà Nội. | S
+E: Sửa lại – Các tên gọi: Đại La, Thăng Long, Đông Đô, Đông Kinh, Hà Nội; Hoàng thành Thăng Long: Di sản Thế giới năm 2010.
+Q: sa | Thăng Long nghĩa là con vật nào bay lên?
+ANS: rồng || con rồng
+E: Thăng: bay lên, Long: rồng.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các tên gọi theo thời gian xuất hiện:
+1) Đại La
+2) Thăng Long
+3) Đông Đô
+4) Hà Nội
+E: Từ xưa đến nay.
+
 ### Bài 13. Văn Miếu – Quốc Tử Giám
+// @soan
+> Trường đại học đầu tiên của Việt Nam, nơi rùa đá đội bia tiến sĩ.
+MT: Nắm được: kiến trúc; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Kiến trúc
+- Gồm Văn Miếu Môn, Đại Trung Môn, **Khuê Văn Các**, giếng Thiên Quang, bia tiến sĩ, khu Đại Thành.
+LT: 2. Ý nghĩa
+- Thể hiện truyền thống **hiếu học**. Cần giữ gìn: không xoa đầu rùa, viết vẽ lên bia.
+LT: 3. Ghi nhớ nhanh
+- **Văn Miếu**: xây năm 1070, thờ Khổng Tử.
+- **Quốc Tử Giám**: năm 1076, nơi đào tạo con vua, quan và người tài.
+- **Khuê Văn Các**: biểu tượng của Thủ đô Hà Nội.
+- **82 bia tiến sĩ**: Di sản tư liệu thế giới.
+- **Truyền thống**: hiếu học, tôn sư trọng đạo.
+HINH: 4-khxh/b13-1.svg | Tóm tắt bằng hình: Văn Miếu, Quốc Tử Giám, Khuê Văn Các, 82 bia tiến sĩ, Truyền thống.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Văn Miếu”? Nêu một ví dụ.
+B: Nhớ lại: Văn Miếu – xây năm 1070, thờ Khổng Tử.
+KQ: Văn Miếu: xây năm 1070, thờ Khổng Tử.
+GN: Văn Miếu: xây năm 1070, thờ Khổng Tử.
+GN: Quốc Tử Giám: năm 1076, nơi đào tạo con vua, quan và người tài.
+GN: Khuê Văn Các: biểu tượng của Thủ đô Hà Nội.
+Q: mc | Quốc Tử Giám được coi là
+A) chợ lớn nhất Thăng Long
+B) trường đại học đầu tiên của Việt Nam *
+C) cung điện của vua Lý
+D) pháo đài chống giặc
+E: Thành lập năm 1076.
+Q: mc | Khi tham quan không nên
+A) chụp ảnh lưu niệm
+B) xoa đầu rùa đá *
+C) đọc thông tin
+D) giữ trật tự
+E: Làm mòn hiện vật.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Truyền thống | hiếu học, tôn sư trọng đạo
+2) Khuê Văn Các | biểu tượng của Thủ đô Hà Nội
+3) Văn Miếu | xây năm 1070, thờ Khổng Tử
+4) Quốc Tử Giám | năm 1076, nơi đào tạo con vua, quan và người tài
+5) 82 bia tiến sĩ | Di sản tư liệu thế giới
+E: Truyền thống – hiếu học, tôn sư trọng đạo; Khuê Văn Các – biểu tượng của Thủ đô Hà Nội; Văn Miếu – xây năm 1070, thờ Khổng Tử; Quốc Tử Giám – năm 1076, nơi đào tạo con vua, quan và người tài; 82 bia tiến sĩ – Di sản tư liệu thế giới.
+Q: tf | Đúng hay sai?
+a) Truyền thống: Di sản tư liệu thế giới. | S
+b) Khuê Văn Các: biểu tượng của Thủ đô Hà Nội. | Đ
+c) Quốc Tử Giám: năm 1076, nơi đào tạo con vua, quan và người tài. | Đ
+d) Văn Miếu: Di sản tư liệu thế giới. | S
+E: Sửa lại – Truyền thống: hiếu học, tôn sư trọng đạo; Văn Miếu: xây năm 1070, thờ Khổng Tử.
+Q: sa | Có bao nhiêu tấm bia tiến sĩ được lưu giữ ở Văn Miếu – Quốc Tử Giám?
+ANS: 82
+E: UNESCO ghi danh Di sản tư liệu.
+
 ### Bài 14. Ôn tập
+// @soan
+> Ôn tập các vùng phía Bắc.
+MT: Hệ thống hóa kiến thức: làm quen với phương tiện học tập môn Lịch sử và Địa lí; thiên nhiên vùng Trung du và miền núi phía Bắc; dân cư và hoạt động sản xuất ở vùng Trung du và miền núi phía Bắc; đền Hùng và lễ giỗ Tổ Hùng Vương; thiên nhiên vùng Đồng bằng Bắc Bộ.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Làm quen với phương tiện học tập môn Lịch sử và Địa lí
+- **Bản đồ, lược đồ**: hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực.
+- **Bảng số liệu**: trình bày số liệu theo hàng, cột.
+- **Biểu đồ**: thể hiện trực quan số liệu.
+- **Trục thời gian**: sắp xếp sự kiện theo thời gian.
+- **Hiện vật, tranh ảnh**: giúp hình dung sự kiện.
+HINH: 4-khxh/b14-1.svg | Tóm tắt bằng hình: Bản đồ, lược đồ, Bảng số liệu, Biểu đồ, Trục thời gian, Hiện vật, tranh ảnh.
+LT: 2. Thiên nhiên vùng Trung du và miền núi phía Bắc
+- **Địa hình**: đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ.
+- **Phan-xi-păng**: cao 3 143 m, “nóc nhà Đông Dương”.
+- **Khí hậu**: có mùa đông lạnh nhất cả nước.
+- **Sông ngòi**: nhiều thác ghềnh, tiềm năng thủy điện: sông Hồng, sông Đà.
+- **Khó khăn**: lũ quét, sạt lở, rét đậm.
+HINH: 4-khxh/b14-2.svg | Tóm tắt bằng hình: Địa hình, Phan-xi-păng, Khí hậu, Sông ngòi, Khó khăn.
+LT: 3. Dân cư và hoạt động sản xuất ở vùng Trung du và miền núi phía Bắc
+- **Dân tộc**: Mường, Thái, Dao, Mông, Tày, Nùng, Kinh….
+- **Dân cư**: thưa thớt, vùng thấp đông hơn vùng cao.
+- **Ruộng bậc thang**: trồng lúa nước trên sườn núi.
+- **Thủy điện**: Hòa Bình, Sơn La, Lai Châu.
+- **Khoáng sản**: a-pa-tít, than, sắt, đồng.
+HINH: 4-khxh/b14-3.svg | Tóm tắt bằng hình: Dân tộc, Dân cư, Ruộng bậc thang, Thủy điện, Khoáng sản.
+LT: 4. Đền Hùng và lễ giỗ Tổ Hùng Vương
+- **Đền Hùng**: trên núi Nghĩa Lĩnh, tỉnh Phú Thọ.
+- **Giỗ Tổ**: mùng 10 tháng 3 âm lịch.
+- **Phần lễ**: dâng hương, rước kiệu, tế lễ.
+- **Phần hội**: hát Xoan, đánh trống đồng, gói bánh chưng.
+- **Tín ngưỡng thờ cúng Hùng Vương**: UNESCO ghi danh năm 2012.
+LT: 5. Thiên nhiên vùng Đồng bằng Bắc Bộ
+- **Vị trí**: phía bắc nước ta, giáp vịnh Bắc Bộ.
+- **Địa hình**: khá bằng phẳng, do phù sa sông Hồng, sông Thái Bình bồi đắp.
+- **Đê sông**: ngăn lũ, chia đồng bằng thành nhiều ô.
+- **Khí hậu**: nhiệt đới gió mùa, mùa đông lạnh.
+- **Đất phù sa**: màu mỡ, thuận lợi trồng lúa.
+LT: 6. Dân cư và hoạt động sản xuất ở vùng Đồng bằng Bắc Bộ
+- **Dân cư**: đông đúc bậc nhất cả nước, chủ yếu là người Kinh.
+- **Trồng lúa nước**: kinh nghiệm lâu đời, vựa lúa thứ hai.
+- **Nghề thủ công**: gốm Bát Tràng, lụa Vạn Phúc, tranh Đông Hồ.
+- **Hệ thống đê**: công trình lớn, ngăn lũ.
+LT: 7. Thăng Long – Hà Nội
+- **Năm 1010**: Lý Thái Tổ dời đô từ Hoa Lư ra Đại La, đổi tên Thăng Long.
+- **Chiếu dời đô**: văn bản nêu lí do dời đô.
+- **Các tên gọi**: Đại La, Thăng Long, Đông Đô, Đông Kinh, Hà Nội.
+- **Hoàng thành Thăng Long**: Di sản Thế giới năm 2010.
+- **Hà Nội ngày nay**: Thủ đô, trung tâm chính trị, văn hóa, kinh tế.
+LT: 8. Văn Miếu – Quốc Tử Giám
+- **Văn Miếu**: xây năm 1070, thờ Khổng Tử.
+- **Quốc Tử Giám**: năm 1076, nơi đào tạo con vua, quan và người tài.
+- **Khuê Văn Các**: biểu tượng của Thủ đô Hà Nội.
+- **82 bia tiến sĩ**: Di sản tư liệu thế giới.
+- **Truyền thống**: hiếu học, tôn sư trọng đạo.
+DB: Dạng 1. Làm quen với phương tiện học tập môn Lịch sử và Địa lí
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Thiên nhiên vùng Trung du và miền núi phía Bắc
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Dân cư và hoạt động sản xuất ở vùng Trung du và miền núi phía Bắc
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Đền Hùng và lễ giỗ Tổ Hùng Vương
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Bản đồ, lược đồ”? Nêu một ví dụ.
+B: Nhớ lại: Bản đồ, lược đồ – hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực.
+KQ: Bản đồ, lược đồ: hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực.
+VD: Em hiểu thế nào về “Địa hình”? Nêu một ví dụ.
+B: Nhớ lại: Địa hình – đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ.
+KQ: Địa hình: đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ.
+VD: Em hiểu thế nào về “Dân tộc”? Nêu một ví dụ.
+B: Nhớ lại: Dân tộc – Mường, Thái, Dao, Mông, Tày, Nùng, Kinh….
+KQ: Dân tộc: Mường, Thái, Dao, Mông, Tày, Nùng, Kinh….
+GN: Bản đồ, lược đồ: hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực.
+GN: Địa hình: đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ.
+GN: Dân tộc: Mường, Thái, Dao, Mông, Tày, Nùng, Kinh….
+GN: Đền Hùng: trên núi Nghĩa Lĩnh, tỉnh Phú Thọ.
+Q: mc | Trên bản đồ, phía trên thường là hướng
+A) Bắc *
+B) Nam
+C) Đông
+D) Tây
+E: Quy ước chung.
+Q: tf | Đúng hay sai?
+a) Khó khăn: lũ quét, sạt lở, rét đậm. | Đ
+b) Phan-xi-păng: lũ quét, sạt lở, rét đậm. | S
+c) Địa hình: đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ. | Đ
+d) Khí hậu: lũ quét, sạt lở, rét đậm. | S
+E: Sửa lại – Phan-xi-păng: cao 3 143 m, “nóc nhà Đông Dương”; Khí hậu: có mùa đông lạnh nhất cả nước.
+Q: sa | Người dân vùng cao xẻ sườn núi thành từng bậc để trồng lúa, gọi là ruộng gì?
+ANS: ruộng bậc thang || bậc thang
+E: Nổi tiếng ở Mù Cang Chải, Sa Pa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tín ngưỡng thờ cúng Hùng Vương | UNESCO ghi danh năm 2012
+2) Đền Hùng | trên núi Nghĩa Lĩnh, tỉnh Phú Thọ
+3) Phần lễ | dâng hương, rước kiệu, tế lễ
+4) Phần hội | hát Xoan, đánh trống đồng, gói bánh chưng
+5) Giỗ Tổ | mùng 10 tháng 3 âm lịch
+E: Tín ngưỡng thờ cúng Hùng Vương – UNESCO ghi danh năm 2012; Đền Hùng – trên núi Nghĩa Lĩnh, tỉnh Phú Thọ; Phần lễ – dâng hương, rước kiệu, tế lễ; Phần hội – hát Xoan, đánh trống đồng, gói bánh chưng; Giỗ Tổ – mùng 10 tháng 3 âm lịch.
+Q: mc | Đồng bằng Bắc Bộ do phù sa sông nào bồi đắp?
+A) Sông Tiền và sông Hậu
+B) Sông Mã và sông Chu
+C) Sông Hồng và sông Thái Bình *
+D) Sông Đồng Nai và sông Bé
+E: Hai hệ thống sông lớn.
+Q: sa | Làng Đông Hồ (Bắc Ninh) nổi tiếng với nghề làm gì: tranh hay gốm?
+ANS: tranh
+E: Tranh dân gian Đông Hồ.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các tên gọi theo thời gian xuất hiện:
+1) Đại La
+2) Thăng Long
+3) Đông Đô
+4) Hà Nội
+E: Từ xưa đến nay.
+Q: mc | Quốc Tử Giám được coi là
+A) chợ lớn nhất Thăng Long
+B) trường đại học đầu tiên của Việt Nam *
+C) cung điện của vua Lý
+D) pháo đài chống giặc
+E: Thành lập năm 1076.
+Q: tf | Đúng hay sai?
+a) Bảng số liệu: hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực. | S
+b) Biểu đồ: thể hiện trực quan số liệu. | Đ
+c) Hiện vật, tranh ảnh: giúp hình dung sự kiện. | Đ
+d) Bản đồ, lược đồ: sắp xếp sự kiện theo thời gian. | S
+E: Sửa lại – Bảng số liệu: trình bày số liệu theo hàng, cột; Bản đồ, lược đồ: hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực.
+
 ## Chủ đề 4. Bắc Trung Bộ và Nam Trung Bộ
 ### Bài 15. Thiên nhiên vùng Bắc Trung Bộ và Nam Trung Bộ
+// @soan
+> Dải đất miền Trung hẹp ngang, trước mặt là biển, sau lưng là núi; xa hơn là Tây Nguyên đất đỏ ba dan.
+MT: Nắm được: thiên nhiên ven biển; thiên nhiên Tây Nguyên.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Thiên nhiên ven biển
+- Biển nhiều **bãi tắm, đảo, quần đảo Hoàng Sa (thành phố Đà Nẵng), Trường Sa (tỉnh Khánh Hòa)**. Phong Nha – Kẻ Bàng là Di sản thiên nhiên thế giới.
+LT: 2. Thiên nhiên Tây Nguyên
+- Cao nguyên Kon Tum, Pleiku, Đắk Lắk, Lâm Viên…; **rừng** nhiều gỗ quý; mùa khô thiếu nước.
+LT: 3. Ghi nhớ nhanh
+- **Vị trí**: từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên.
+- **Dãy Trường Sơn**: ở phía tây dải đất miền Trung.
+- **Đồng bằng ven biển**: nhỏ, hẹp.
+- **Tây Nguyên**: các cao nguyên xếp tầng, đất đỏ ba dan.
+- **Khí hậu ven biển**: mưa nhiều cuối năm, gió Tây khô nóng, nhiều bão.
+- **Khí hậu Tây Nguyên**: một mùa mưa, một mùa khô.
+HINH: 4-khxh/b15-1.svg | Tóm tắt bằng hình: Vị trí, Dãy Trường Sơn, Đồng bằng ven biển, Tây Nguyên, Khí hậu ven biển, Khí hậu Tây Nguyên.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vị trí”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí – từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên.
+KQ: Vị trí: từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên.
+GN: Vị trí: từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên.
+GN: Dãy Trường Sơn: ở phía tây dải đất miền Trung.
+GN: Đồng bằng ven biển: nhỏ, hẹp.
+Q: mc | Loại đất chủ yếu ở Tây Nguyên là
+A) đất phù sa
+B) đất mặn
+C) đất phèn
+D) đất đỏ ba dan *
+E: Tơi xốp, thích hợp cây công nghiệp.
+Q: mc | Thiên tai thường gặp ở ven biển miền Trung là
+A) động đất mạnh
+B) bão, lũ *
+C) núi lửa
+D) tuyết rơi dày
+E: Mưa bão dồn vào cuối năm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đồng bằng ven biển | nhỏ, hẹp
+2) Khí hậu Tây Nguyên | một mùa mưa, một mùa khô
+3) Tây Nguyên | các cao nguyên xếp tầng, đất đỏ ba dan
+4) Vị trí | từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên
+5) Khí hậu ven biển | mưa nhiều cuối năm, gió Tây khô nóng, nhiều bão
+E: Đồng bằng ven biển – nhỏ, hẹp; Khí hậu Tây Nguyên – một mùa mưa, một mùa khô; Tây Nguyên – các cao nguyên xếp tầng, đất đỏ ba dan; Vị trí – từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên; Khí hậu ven biển – mưa nhiều cuối năm, gió Tây khô nóng, nhiều bão.
+Q: tf | Đúng hay sai?
+a) Tây Nguyên: ở phía tây dải đất miền Trung. | S
+b) Vị trí: một mùa mưa, một mùa khô. | S
+c) Khí hậu ven biển: mưa nhiều cuối năm, gió Tây khô nóng, nhiều bão. | Đ
+d) Khí hậu Tây Nguyên: một mùa mưa, một mùa khô. | Đ
+E: Sửa lại – Tây Nguyên: các cao nguyên xếp tầng, đất đỏ ba dan; Vị trí: từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên.
+Q: sa | Quần đảo Trường Sa thuộc tỉnh nào?
+ANS: Khánh Hòa
+E: Đặc khu Trường Sa, tỉnh Khánh Hòa.
+
 ### Bài 16. Dân cư và hoạt động sản xuất ở vùng Bắc Trung Bộ và Nam Trung Bộ
+// @soan
+> Làm muối, đánh cá, trồng cà phê: sức sống của miền biển và đại ngàn.
+MT: Nắm được: kinh tế biển; sản xuất ở Tây Nguyên.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Kinh tế biển
+- Làm muối nhiều do **nắng, ít mưa**: Sa Huỳnh, Cà Ná.
+LT: 2. Sản xuất ở Tây Nguyên
+- Trồng **cà phê** nhiều nhất cả nước; cần bảo vệ rừng.
+LT: 3. Ghi nhớ nhanh
+- **Dân cư ven biển**: Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+- **Dân cư Tây Nguyên**: Gia Rai, Ê Đê, Ba Na, Cơ Ho…, mật độ thấp.
+- **Kinh tế biển**: đánh bắt, nuôi thủy sản, làm muối, du lịch, cảng biển.
+- **Cây công nghiệp**: cà phê, hồ tiêu, cao su, chè.
+- **Thủy điện**: Ialy, Sê San, Buôn Kuốp.
+- **Chăn nuôi**: trâu, bò.
+HINH: 4-khxh/b16-1.svg | Tóm tắt bằng hình: Dân cư ven biển, Dân cư Tây Nguyên, Kinh tế biển, Cây công nghiệp, Thủy điện, Chăn nuôi.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Dân cư ven biển”? Nêu một ví dụ.
+B: Nhớ lại: Dân cư ven biển – Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+KQ: Dân cư ven biển: Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+GN: Dân cư ven biển: Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+GN: Dân cư Tây Nguyên: Gia Rai, Ê Đê, Ba Na, Cơ Ho…, mật độ thấp.
+GN: Kinh tế biển: đánh bắt, nuôi thủy sản, làm muối, du lịch, cảng biển.
+Q: mc | Cây công nghiệp được trồng nhiều nhất ở Tây Nguyên là
+A) lúa nước
+B) cà phê *
+C) dừa
+D) mía
+E: Hợp đất đỏ ba dan.
+Q: mc | Hoạt động kinh tế biển là
+A) trồng cà phê
+B) đánh bắt cá *
+C) nuôi voi
+D) khai thác than
+E: Lợi thế vùng ven biển.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cây công nghiệp | cà phê, hồ tiêu, cao su, chè
+2) Kinh tế biển | đánh bắt, nuôi thủy sản, làm muối, du lịch, cảng biển
+3) Dân cư Tây Nguyên | Gia Rai, Ê Đê, Ba Na, Cơ Ho…, mật độ thấp
+4) Chăn nuôi | trâu, bò
+5) Dân cư ven biển | Kinh, Chăm, Thái, Mường, Bru – Vân Kiều…
+E: Cây công nghiệp – cà phê, hồ tiêu, cao su, chè; Kinh tế biển – đánh bắt, nuôi thủy sản, làm muối, du lịch, cảng biển; Dân cư Tây Nguyên – Gia Rai, Ê Đê, Ba Na, Cơ Ho…, mật độ thấp; Chăn nuôi – trâu, bò; Dân cư ven biển – Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+Q: tf | Đúng hay sai?
+a) Dân cư Tây Nguyên: Gia Rai, Ê Đê, Ba Na, Cơ Ho…, mật độ thấp. | Đ
+b) Chăn nuôi: cà phê, hồ tiêu, cao su, chè. | S
+c) Dân cư ven biển: trâu, bò. | S
+d) Cây công nghiệp: cà phê, hồ tiêu, cao su, chè. | Đ
+E: Sửa lại – Chăn nuôi: trâu, bò; Dân cư ven biển: Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+Q: sa | Buôn Ma Thuột nổi tiếng là “thủ phủ” của loại cây nào?
+ANS: cà phê
+E: Tỉnh Đắk Lắk.
+
 ### Bài 17. Một số nét văn hóa ở vùng Bắc Trung Bộ và Nam Trung Bộ
+// @soan
+> Dân ca ví, giặm; lễ hội Ka-tê; nhà rông cao vút giữa buôn làng.
+MT: Nắm được: vùng đất của các di sản; văn hóa Tây Nguyên.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vùng đất của các di sản
+- Là nơi tập trung nhiều **di sản thế giới**.
+LT: 2. Văn hóa Tây Nguyên
+- Nhà rông là nơi **hội họp, tiếp khách, tổ chức lễ hội**.
+LT: 3. Ghi nhớ nhanh
+- **Di sản**: Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng.
+- **Dân ca ví, giặm Nghệ Tĩnh**: UNESCO ghi danh năm 2014.
+- **Lễ hội Ka-tê**: của người Chăm.
+- **Lễ hội Cầu Ngư**: của ngư dân ven biển.
+- **Nhà rông**: ngôi nhà chung của buôn làng Tây Nguyên.
+- **Thổ cẩm**: trang phục hoa văn rực rỡ.
+HINH: 4-khxh/b17-1.svg | Tóm tắt bằng hình: Di sản, Dân ca ví, giặm Nghệ Tĩnh, Lễ hội Ka-tê, Lễ hội Cầu Ngư, Nhà rông, Thổ cẩm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Di sản”? Nêu một ví dụ.
+B: Nhớ lại: Di sản – Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng.
+KQ: Di sản: Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng.
+GN: Di sản: Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng.
+GN: Dân ca ví, giặm Nghệ Tĩnh: UNESCO ghi danh năm 2014.
+GN: Lễ hội Ka-tê: của người Chăm.
+Q: mc | Lễ hội Cầu Ngư mong
+A) có tuyết rơi
+B) đánh bắt được nhiều cá, bình an *
+C) trồng được chè
+D) xây nhà mới
+E: Của ngư dân ven biển.
+Q: mc | Lễ hội Ka-tê là của người
+A) Chăm *
+B) Tày
+C) Mông
+D) Khmer
+E: Tưởng nhớ các vị thần, tổ tiên.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lễ hội Ka-tê | của người Chăm
+2) Nhà rông | ngôi nhà chung của buôn làng Tây Nguyên
+3) Di sản | Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng
+4) Thổ cẩm | trang phục hoa văn rực rỡ
+5) Dân ca ví, giặm Nghệ Tĩnh | UNESCO ghi danh năm 2014
+E: Lễ hội Ka-tê – của người Chăm; Nhà rông – ngôi nhà chung của buôn làng Tây Nguyên; Di sản – Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng; Thổ cẩm – trang phục hoa văn rực rỡ; Dân ca ví, giặm Nghệ Tĩnh – UNESCO ghi danh năm 2014.
+Q: tf | Đúng hay sai?
+a) Di sản: trang phục hoa văn rực rỡ. | S
+b) Nhà rông: ngôi nhà chung của buôn làng Tây Nguyên. | Đ
+c) Lễ hội Ka-tê: của người Chăm. | Đ
+d) Lễ hội Cầu Ngư: Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng. | S
+E: Sửa lại – Di sản: Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng; Lễ hội Cầu Ngư: của ngư dân ven biển.
+Q: sa | Ngôi nhà chung của buôn làng Tây Nguyên có mái cao vút gọi là nhà gì?
+ANS: nhà rông || rông
+E: Niềm tự hào của buôn làng.
+
 ### Bài 18. Truyền thống yêu nước, cách mạng của đồng bào Bắc Trung Bộ và Nam Trung Bộ
+// @soan
+> Từ N’Trang Lơng đến anh hùng Núp: đất và người kiên trung.
+MT: Nắm được: trong kháng chiến chống Pháp; trong kháng chiến chống Mỹ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Trong kháng chiến chống Pháp
+- Đồng bào Tây Nguyên dùng **chông, bẫy đá** đánh giặc.
+LT: 2. Trong kháng chiến chống Mỹ
+- Chiến thắng **Buôn Ma Thuột** (3/1975) mở đầu Tổng tiến công mùa xuân 1975.
+LT: 3. Ghi nhớ nhanh
+- **N’Trang Lơng**: lãnh đạo người M’nông chống Pháp đầu thế kỉ XX.
+- **Anh hùng Núp**: người Ba Na, đánh Pháp bằng bẫy chông, đá.
+- **Phan Bội Châu, Phan Châu Trinh**: nhà yêu nước quê miền Trung.
+- **Chủ tịch Hồ Chí Minh**: quê Nghệ An.
+- **Chiến thắng Buôn Ma Thuột**: tháng 3 năm 1975.
+HINH: 4-khxh/b18-1.svg | Tóm tắt bằng hình: N’Trang Lơng, Anh hùng Núp, Phan Bội Châu, Phan Châu Trinh, Chủ tịch Hồ Chí Minh, Chiến thắng Buôn Ma Thuột.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “N’Trang Lơng”? Nêu một ví dụ.
+B: Nhớ lại: N’Trang Lơng – lãnh đạo người M’nông chống Pháp đầu thế kỉ XX.
+KQ: N’Trang Lơng: lãnh đạo người M’nông chống Pháp đầu thế kỉ XX.
+GN: N’Trang Lơng: lãnh đạo người M’nông chống Pháp đầu thế kỉ XX.
+GN: Anh hùng Núp: người Ba Na, đánh Pháp bằng bẫy chông, đá.
+GN: Phan Bội Châu, Phan Châu Trinh: nhà yêu nước quê miền Trung.
+Q: mc | Anh hùng Núp là người dân tộc
+A) Ê Đê
+B) Kinh
+C) Ba Na *
+D) Chăm
+E: Nhân vật trong tác phẩm “Đất nước đứng lên”.
+Q: mc | Chiến thắng mở đầu cuộc Tổng tiến công mùa xuân 1975 là
+A) Điện Biên Phủ
+B) Buôn Ma Thuột *
+C) Chi Lăng
+D) Bạch Đằng
+E: Tháng 3 năm 1975.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phan Bội Châu, Phan Châu Trinh | nhà yêu nước quê miền Trung
+2) Chiến thắng Buôn Ma Thuột | tháng 3 năm 1975
+3) Anh hùng Núp | người Ba Na, đánh Pháp bằng bẫy chông, đá
+4) N’Trang Lơng | lãnh đạo người M’nông chống Pháp đầu thế kỉ XX
+5) Chủ tịch Hồ Chí Minh | quê Nghệ An
+E: Phan Bội Châu, Phan Châu Trinh – nhà yêu nước quê miền Trung; Chiến thắng Buôn Ma Thuột – tháng 3 năm 1975; Anh hùng Núp – người Ba Na, đánh Pháp bằng bẫy chông, đá; N’Trang Lơng – lãnh đạo người M’nông chống Pháp đầu thế kỉ XX; Chủ tịch Hồ Chí Minh – quê Nghệ An.
+Q: tf | Đúng hay sai?
+a) Phan Bội Châu, Phan Châu Trinh: quê Nghệ An. | S
+b) N’Trang Lơng: lãnh đạo người M’nông chống Pháp đầu thế kỉ XX. | Đ
+c) Anh hùng Núp: người Ba Na, đánh Pháp bằng bẫy chông, đá. | Đ
+d) Chiến thắng Buôn Ma Thuột: quê Nghệ An. | S
+E: Sửa lại – Phan Bội Châu, Phan Châu Trinh: nhà yêu nước quê miền Trung; Chiến thắng Buôn Ma Thuột: tháng 3 năm 1975.
+Q: sa | Quê hương của Chủ tịch Hồ Chí Minh ở tỉnh nào?
+ANS: Nghệ An
+E: Làng Sen, Kim Liên.
+
 ### Bài 19. Cố đô Huế
+// @soan
+> Sông Hương, núi Ngự và những cung điện trầm mặc của triều Nguyễn.
+MT: Nắm được: vẻ đẹp Cố đô; bảo tồn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vẻ đẹp Cố đô
+- Sông **Hương**, núi **Ngự Bình**, chùa Thiên Mụ.
+LT: 2. Bảo tồn
+- Trùng tu di tích, **giữ vệ sinh**, giới thiệu với du khách.
+LT: 3. Ghi nhớ nhanh
+- **Cố đô Huế**: kinh đô triều Nguyễn (1802 – 1945).
+- **Kinh thành Huế**: Ngọ Môn, điện Thái Hòa, Tử Cấm Thành.
+- **Lăng tẩm**: lăng Minh Mạng, Tự Đức, Khải Định.
+- **Di sản thế giới**: UNESCO ghi danh năm 1993.
+- **Nhã nhạc cung đình**: di sản phi vật thể, năm 2003.
+- **Thành phố Huế**: trực thuộc Trung ương từ 1/1/2025.
+HINH: 4-khxh/b19-1.svg | Tóm tắt bằng hình: Cố đô Huế, Kinh thành Huế, Lăng tẩm, Di sản thế giới, Nhã nhạc cung đình, Thành phố Huế.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Cố đô Huế”? Nêu một ví dụ.
+B: Nhớ lại: Cố đô Huế – kinh đô triều Nguyễn (1802 – 1945).
+KQ: Cố đô Huế: kinh đô triều Nguyễn (1802 – 1945).
+GN: Cố đô Huế: kinh đô triều Nguyễn (1802 – 1945).
+GN: Kinh thành Huế: Ngọ Môn, điện Thái Hòa, Tử Cấm Thành.
+GN: Lăng tẩm: lăng Minh Mạng, Tự Đức, Khải Định.
+Q: mc | Quần thể di tích Cố đô Huế được UNESCO ghi danh năm
+A) 2003
+B) 1999
+C) 2010
+D) 1993 *
+E: Di sản thế giới đầu tiên của Việt Nam.
+Q: mc | Huế là kinh đô của triều
+A) Lý
+B) Nguyễn *
+C) Trần
+D) Hậu Lê
+E: 1802 – 1945.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cố đô Huế | kinh đô triều Nguyễn (1802 – 1945)
+2) Di sản thế giới | UNESCO ghi danh năm 1993
+3) Nhã nhạc cung đình | di sản phi vật thể, năm 2003
+4) Thành phố Huế | trực thuộc Trung ương từ 1/1/2025
+5) Kinh thành Huế | Ngọ Môn, điện Thái Hòa, Tử Cấm Thành
+E: Cố đô Huế – kinh đô triều Nguyễn (1802 – 1945); Di sản thế giới – UNESCO ghi danh năm 1993; Nhã nhạc cung đình – di sản phi vật thể, năm 2003; Thành phố Huế – trực thuộc Trung ương từ 1/1/2025; Kinh thành Huế – Ngọ Môn, điện Thái Hòa, Tử Cấm Thành.
+Q: tf | Đúng hay sai?
+a) Cố đô Huế: kinh đô triều Nguyễn (1802 – 1945). | Đ
+b) Kinh thành Huế: Ngọ Môn, điện Thái Hòa, Tử Cấm Thành. | Đ
+c) Nhã nhạc cung đình: lăng Minh Mạng, Tự Đức, Khải Định. | S
+d) Lăng tẩm: kinh đô triều Nguyễn (1802 – 1945). | S
+E: Sửa lại – Nhã nhạc cung đình: di sản phi vật thể, năm 2003; Lăng tẩm: lăng Minh Mạng, Tự Đức, Khải Định.
+Q: sa | Dòng sông thơ mộng chảy qua thành phố Huế là sông gì?
+ANS: Hương || sông Hương
+E: Bên cạnh núi Ngự.
+
 ### Bài 20. Phố cổ Hội An
+// @soan
+> Đèn lồng lung linh, mái ngói rêu phong bên bờ sông Hoài.
+MT: Nắm được: kiến trúc; bảo tồn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Kiến trúc
+- Nhà cổ thường có **nhiều gian, sân trời**, bằng gỗ.
+LT: 2. Bảo tồn
+- Tu bổ, nâng cao ý thức **du khách và người dân**.
+LT: 3. Ghi nhớ nhanh
+- **Phố cổ Hội An**: thuộc thành phố Đà Nẵng (từ 1/7/2025).
+- **Thương cảng**: sầm uất ở thế kỉ XVI – XVII.
+- **Chùa Cầu**: biểu tượng của Hội An.
+- **Hội quán, nhà cổ**: hội quán Phúc Kiến, nhà cổ Phùng Hưng.
+- **Di sản văn hóa thế giới**: UNESCO ghi danh năm 1999.
+HINH: 4-khxh/b20-1.svg | Tóm tắt bằng hình: Phố cổ Hội An, Thương cảng, Chùa Cầu, Hội quán, nhà cổ, Di sản văn hóa thế giới.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Phố cổ Hội An”? Nêu một ví dụ.
+B: Nhớ lại: Phố cổ Hội An – thuộc thành phố Đà Nẵng (từ 1/7/2025).
+KQ: Phố cổ Hội An: thuộc thành phố Đà Nẵng (từ 1/7/2025).
+GN: Phố cổ Hội An: thuộc thành phố Đà Nẵng (từ 1/7/2025).
+GN: Thương cảng: sầm uất ở thế kỉ XVI – XVII.
+GN: Chùa Cầu: biểu tượng của Hội An.
+Q: mc | Biểu tượng của phố cổ Hội An là
+A) Chùa Một Cột
+B) Chùa Cầu *
+C) Tháp Rùa
+D) Ngọ Môn
+E: Tương truyền do thương nhân Nhật Bản xây.
+Q: mc | Ngày xưa Hội An là
+A) kinh đô
+B) vùng mỏ
+C) thương cảng quốc tế *
+D) căn cứ địa
+E: Tàu buôn nhiều nước đến trao đổi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chùa Cầu | biểu tượng của Hội An
+2) Phố cổ Hội An | thuộc thành phố Đà Nẵng (từ 1/7/2025)
+3) Thương cảng | sầm uất ở thế kỉ XVI – XVII
+4) Di sản văn hóa thế giới | UNESCO ghi danh năm 1999
+5) Hội quán, nhà cổ | hội quán Phúc Kiến, nhà cổ Phùng Hưng
+E: Chùa Cầu – biểu tượng của Hội An; Phố cổ Hội An – thuộc thành phố Đà Nẵng (từ 1/7/2025); Thương cảng – sầm uất ở thế kỉ XVI – XVII; Di sản văn hóa thế giới – UNESCO ghi danh năm 1999; Hội quán, nhà cổ – hội quán Phúc Kiến, nhà cổ Phùng Hưng.
+Q: tf | Đúng hay sai?
+a) Hội quán, nhà cổ: biểu tượng của Hội An. | S
+b) Thương cảng: biểu tượng của Hội An. | S
+c) Di sản văn hóa thế giới: UNESCO ghi danh năm 1999. | Đ
+d) Chùa Cầu: biểu tượng của Hội An. | Đ
+E: Sửa lại – Hội quán, nhà cổ: hội quán Phúc Kiến, nhà cổ Phùng Hưng; Thương cảng: sầm uất ở thế kỉ XVI – XVII.
+Q: sa | Hội An được UNESCO ghi danh Di sản văn hóa thế giới năm nào?
+ANS: 1999
+E: Cùng năm với Mỹ Sơn.
+
 ### Bài 21. Lễ hội Cồng chiêng Tây Nguyên
+// @soan
+> Tiếng cồng, tiếng chiêng trầm hùng vang vọng đại ngàn.
+MT: Nắm được: vai trò của cồng chiêng; lễ hội Cồng chiêng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vai trò của cồng chiêng
+- Là **tiếng nói tâm linh**, kết nối cộng đồng.
+LT: 2. Lễ hội Cồng chiêng
+- Giới thiệu, bảo tồn bản sắc văn hóa.
+LT: 3. Ghi nhớ nhanh
+- **Cồng chiêng Tây Nguyên**: UNESCO ghi danh năm 2005.
+- **Chủ nhân**: Ba Na, Gia Rai, Ê Đê, M’nông, Cơ Ho….
+- **Vai trò**: gắn với đời người, lễ hội mừng lúa mới.
+- **Lễ hội Cồng chiêng**: tổ chức luân phiên ở Tây Nguyên.
+- **Hoạt động**: diễn tấu cồng chiêng, múa xoang.
+HINH: 4-khxh/b21-1.svg | Tóm tắt bằng hình: Cồng chiêng Tây Nguyên, Chủ nhân, Vai trò, Lễ hội Cồng chiêng, Hoạt động.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Cồng chiêng Tây Nguyên”? Nêu một ví dụ.
+B: Nhớ lại: Cồng chiêng Tây Nguyên – UNESCO ghi danh năm 2005.
+KQ: Cồng chiêng Tây Nguyên: UNESCO ghi danh năm 2005.
+GN: Cồng chiêng Tây Nguyên: UNESCO ghi danh năm 2005.
+GN: Chủ nhân: Ba Na, Gia Rai, Ê Đê, M’nông, Cơ Ho….
+GN: Vai trò: gắn với đời người, lễ hội mừng lúa mới.
+Q: mc | Không gian văn hóa Cồng chiêng Tây Nguyên được UNESCO ghi danh năm
+A) 1993
+B) 2010
+C) 2021
+D) 2005 *
+E: Di sản văn hóa phi vật thể.
+Q: mc | Loại nào có núm ở giữa?
+A) Chiêng
+B) Trống
+C) Cồng *
+D) Đàn t’rưng
+E: Chiêng bằng, không có núm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hoạt động | diễn tấu cồng chiêng, múa xoang
+2) Chủ nhân | Ba Na, Gia Rai, Ê Đê, M’nông, Cơ Ho…
+3) Lễ hội Cồng chiêng | tổ chức luân phiên ở Tây Nguyên
+4) Vai trò | gắn với đời người, lễ hội mừng lúa mới
+5) Cồng chiêng Tây Nguyên | UNESCO ghi danh năm 2005
+E: Hoạt động – diễn tấu cồng chiêng, múa xoang; Chủ nhân – Ba Na, Gia Rai, Ê Đê, M’nông, Cơ Ho…; Lễ hội Cồng chiêng – tổ chức luân phiên ở Tây Nguyên; Vai trò – gắn với đời người, lễ hội mừng lúa mới; Cồng chiêng Tây Nguyên – UNESCO ghi danh năm 2005.
+Q: tf | Đúng hay sai?
+a) Lễ hội Cồng chiêng: UNESCO ghi danh năm 2005. | S
+b) Vai trò: tổ chức luân phiên ở Tây Nguyên. | S
+c) Cồng chiêng Tây Nguyên: UNESCO ghi danh năm 2005. | Đ
+d) Chủ nhân: Ba Na, Gia Rai, Ê Đê, M’nông, Cơ Ho…. | Đ
+E: Sửa lại – Lễ hội Cồng chiêng: tổ chức luân phiên ở Tây Nguyên; Vai trò: gắn với đời người, lễ hội mừng lúa mới.
+Q: sa | Cồng, chiêng được làm chủ yếu bằng kim loại gì?
+ANS: đồng || hợp kim đồng
+E: Hợp kim đồng.
+
 ## Chủ đề 5. Nam Bộ
 ### Bài 22. Thiên nhiên vùng Nam Bộ
+// @soan
+> Đồng bằng rộng lớn, kênh rạch chằng chịt như mạng nhện.
+MT: Nắm được: địa hình, đất; khí hậu, sông ngòi, ảnh hưởng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Địa hình, đất
+- Đồng bằng sông Cửu Long là đồng bằng **lớn nhất** nước ta.
+HINH: 4-khxh/b22-1.svg | Đồng bằng sông Cửu Long rộng gấp hơn 2 lần Đồng bằng Bắc Bộ (số liệu làm tròn)
+LT: 2. Khí hậu, sông ngòi, ảnh hưởng
+- Mùa khô: **xâm nhập mặn**, thiếu nước ngọt.
+LT: 3. Ghi nhớ nhanh
+- **Vị trí**: phía nam đất nước, gồm Đông Nam Bộ và Tây Nam Bộ.
+- **Địa hình Đông Nam Bộ**: đồi thấp, đất ba dan, đất xám.
+- **Địa hình Tây Nam Bộ**: đồng bằng thấp, đất phù sa, đất phèn, đất mặn.
+- **Khí hậu**: nóng quanh năm, mùa mưa và mùa khô.
+- **Sông ngòi**: sông Đồng Nai, sông Tiền, sông Hậu, kênh rạch.
+HINH: 4-khxh/b22-2.svg | Tóm tắt bằng hình: Vị trí, Địa hình Đông Nam Bộ, Địa hình Tây Nam Bộ, Khí hậu, Sông ngòi.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vị trí”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí – phía nam đất nước, gồm Đông Nam Bộ và Tây Nam Bộ.
+KQ: Vị trí: phía nam đất nước, gồm Đông Nam Bộ và Tây Nam Bộ.
+GN: Vị trí: phía nam đất nước, gồm Đông Nam Bộ và Tây Nam Bộ.
+GN: Địa hình Đông Nam Bộ: đồi thấp, đất ba dan, đất xám.
+GN: Địa hình Tây Nam Bộ: đồng bằng thấp, đất phù sa, đất phèn, đất mặn.
+Q: mc | Đồng bằng lớn nhất nước ta là
+A) Đồng bằng Bắc Bộ
+B) Đồng bằng sông Cửu Long *
+C) đồng bằng Thanh Hóa
+D) đồng bằng Tuy Hòa
+E: Khoảng 40 000 km².
+Q: mc | Khó khăn lớn vào mùa khô ở miền Tây là
+A) tuyết rơi, băng giá kéo dài
+B) bão tuyết
+C) sương muối
+D) xâm nhập mặn, thiếu nước ngọt *
+E: Ảnh hưởng trồng lúa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Sông ngòi | sông Đồng Nai, sông Tiền, sông Hậu, kênh rạch
+2) Vị trí | phía nam đất nước, gồm Đông Nam Bộ và Tây Nam Bộ
+3) Địa hình Đông Nam Bộ | đồi thấp, đất ba dan, đất xám
+4) Địa hình Tây Nam Bộ | đồng bằng thấp, đất phù sa, đất phèn, đất mặn
+5) Khí hậu | nóng quanh năm, mùa mưa và mùa khô
+E: Sông ngòi – sông Đồng Nai, sông Tiền, sông Hậu, kênh rạch; Vị trí – phía nam đất nước, gồm Đông Nam Bộ và Tây Nam Bộ; Địa hình Đông Nam Bộ – đồi thấp, đất ba dan, đất xám; Địa hình Tây Nam Bộ – đồng bằng thấp, đất phù sa, đất phèn, đất mặn; Khí hậu – nóng quanh năm, mùa mưa và mùa khô.
+Q: tf | Đúng hay sai?
+a) Khí hậu: đồng bằng thấp, đất phù sa, đất phèn, đất mặn. | S
+b) Địa hình Tây Nam Bộ: đồng bằng thấp, đất phù sa, đất phèn, đất mặn. | Đ
+c) Vị trí: phía nam đất nước, gồm Đông Nam Bộ và Tây Nam Bộ. | Đ
+d) Sông ngòi: nóng quanh năm, mùa mưa và mùa khô. | S
+E: Sửa lại – Khí hậu: nóng quanh năm, mùa mưa và mùa khô; Sông ngòi: sông Đồng Nai, sông Tiền, sông Hậu, kênh rạch.
+Q: sa | Khí hậu Nam Bộ có mấy mùa rõ rệt?
+ANS: 2
+E: Mùa mưa và mùa khô.
+
 ### Bài 23. Dân cư và hoạt động sản xuất ở vùng Nam Bộ
+// @soan
+> Vựa lúa, vựa trái cây, vựa cá tôm của cả nước.
+MT: Nắm được: dân cư; sản xuất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dân cư
+- Tập trung đông ở **Thành phố Hồ Chí Minh, Đồng Nai, Cần Thơ**.
+LT: 2. Sản xuất
+- Khai thác **dầu khí** ngoài khơi vùng biển Vũng Tàu (nay thuộc Thành phố Hồ Chí Minh).
+LT: 3. Ghi nhớ nhanh
+- **Dân cư**: đông, có người Kinh, Khmer, Hoa, Chăm….
+- **Trồng lúa**: vùng sản xuất, xuất khẩu lúa gạo lớn nhất.
+- **Cây ăn quả**: sầu riêng, xoài, chôm chôm, bưởi.
+- **Thủy sản**: nuôi cá tra, tôm nhiều nhất.
+- **Cao su**: trồng nhiều ở Đông Nam Bộ.
+- **Công nghiệp**: Đông Nam Bộ phát triển nhất cả nước.
+HINH: 4-khxh/b23-1.svg | Tóm tắt bằng hình: Dân cư, Trồng lúa, Cây ăn quả, Thủy sản, Cao su, Công nghiệp.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Dân cư”? Nêu một ví dụ.
+B: Nhớ lại: Dân cư – đông, có người Kinh, Khmer, Hoa, Chăm….
+KQ: Dân cư: đông, có người Kinh, Khmer, Hoa, Chăm….
+GN: Dân cư: đông, có người Kinh, Khmer, Hoa, Chăm….
+GN: Trồng lúa: vùng sản xuất, xuất khẩu lúa gạo lớn nhất.
+GN: Cây ăn quả: sầu riêng, xoài, chôm chôm, bưởi.
+Q: mc | Vùng xuất khẩu gạo nhiều nhất cả nước là
+A) Tây Nguyên
+B) Trung du và miền núi phía Bắc
+C) Đồng bằng Bắc Bộ
+D) Đồng bằng sông Cửu Long *
+E: Vựa lúa lớn nhất.
+Q: mc | Ngành khai thác quan trọng ngoài khơi Nam Bộ là
+A) dầu khí *
+B) than
+C) sắt
+D) a-pa-tít
+E: Mỏ Bạch Hổ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Công nghiệp | Đông Nam Bộ phát triển nhất cả nước
+2) Cây ăn quả | sầu riêng, xoài, chôm chôm, bưởi
+3) Thủy sản | nuôi cá tra, tôm nhiều nhất
+4) Trồng lúa | vùng sản xuất, xuất khẩu lúa gạo lớn nhất
+5) Dân cư | đông, có người Kinh, Khmer, Hoa, Chăm…
+E: Công nghiệp – Đông Nam Bộ phát triển nhất cả nước; Cây ăn quả – sầu riêng, xoài, chôm chôm, bưởi; Thủy sản – nuôi cá tra, tôm nhiều nhất; Trồng lúa – vùng sản xuất, xuất khẩu lúa gạo lớn nhất; Dân cư – đông, có người Kinh, Khmer, Hoa, Chăm….
+Q: tf | Đúng hay sai?
+a) Công nghiệp: nuôi cá tra, tôm nhiều nhất. | S
+b) Trồng lúa: vùng sản xuất, xuất khẩu lúa gạo lớn nhất. | Đ
+c) Thủy sản: nuôi cá tra, tôm nhiều nhất. | Đ
+d) Cao su: đông, có người Kinh, Khmer, Hoa, Chăm…. | S
+E: Sửa lại – Công nghiệp: Đông Nam Bộ phát triển nhất cả nước; Cao su: trồng nhiều ở Đông Nam Bộ.
+Q: sa | Loại cây công nghiệp lấy mủ trồng nhiều ở Đông Nam Bộ là cây gì?
+ANS: cao su
+E: Làm lốp xe, nệm.
+
 ### Bài 24. Một số nét văn hóa và truyền thống yêu nước, cách mạng của đồng bào Nam Bộ
+// @soan
+> Đi chợ bằng xuồng, nghe đờn ca tài tử trên sông nước miền Tây.
+MT: Nắm được: văn hóa sông nước; truyền thống yêu nước.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Văn hóa sông nước
+- Nhà ở, chợ, đi lại đều **thích ứng với sông nước**.
+LT: 2. Truyền thống yêu nước
+- Nguyễn Trung Trực: “Bao giờ người Tây **nhổ hết cỏ nước Nam** thì mới hết người Nam đánh Tây”.
+LT: 3. Ghi nhớ nhanh
+- **Nhà ở**: dọc kênh rạch, có nhà nổi.
+- **Chợ nổi**: Cái Răng, Ngã Năm.
+- **Phương tiện**: xuồng, ghe, vỏ lãi.
+- **Đờn ca tài tử**: UNESCO ghi danh năm 2013.
+- **Trương Định, Nguyễn Trung Trực**: thủ lĩnh chống Pháp.
+- **Nguyễn Thị Định**: nữ tướng, phong trào Đồng khởi.
+HINH: 4-khxh/b24-1.svg | Tóm tắt bằng hình: Nhà ở, Chợ nổi, Phương tiện, Đờn ca tài tử, Trương Định, Nguyễn Trung Trực, Nguyễn Thị Định.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhà ở”? Nêu một ví dụ.
+B: Nhớ lại: Nhà ở – dọc kênh rạch, có nhà nổi.
+KQ: Nhà ở: dọc kênh rạch, có nhà nổi.
+GN: Nhà ở: dọc kênh rạch, có nhà nổi.
+GN: Chợ nổi: Cái Răng, Ngã Năm.
+GN: Phương tiện: xuồng, ghe, vỏ lãi.
+Q: mc | Nữ tướng đầu tiên của Quân đội nhân dân Việt Nam là
+A) Võ Thị Sáu
+B) Nguyễn Thị Minh Khai
+C) Nguyễn Thị Định *
+D) Lê Thị Hồng Gấm
+E: Gắn với phong trào Đồng khởi Bến Tre.
+Q: mc | Chợ nổi nổi tiếng ở Cần Thơ là
+A) Cái Răng *
+B) Bến Thành
+C) Đồng Xuân
+D) Đông Ba
+E: Mua bán trên sông.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đờn ca tài tử | UNESCO ghi danh năm 2013
+2) Nguyễn Thị Định | nữ tướng, phong trào Đồng khởi
+3) Nhà ở | dọc kênh rạch, có nhà nổi
+4) Chợ nổi | Cái Răng, Ngã Năm
+5) Phương tiện | xuồng, ghe, vỏ lãi
+E: Đờn ca tài tử – UNESCO ghi danh năm 2013; Nguyễn Thị Định – nữ tướng, phong trào Đồng khởi; Nhà ở – dọc kênh rạch, có nhà nổi; Chợ nổi – Cái Răng, Ngã Năm; Phương tiện – xuồng, ghe, vỏ lãi.
+Q: tf | Đúng hay sai?
+a) Chợ nổi: Cái Răng, Ngã Năm. | Đ
+b) Trương Định, Nguyễn Trung Trực: nữ tướng, phong trào Đồng khởi. | S
+c) Phương tiện: Cái Răng, Ngã Năm. | S
+d) Nhà ở: dọc kênh rạch, có nhà nổi. | Đ
+E: Sửa lại – Trương Định, Nguyễn Trung Trực: thủ lĩnh chống Pháp; Phương tiện: xuồng, ghe, vỏ lãi.
+Q: sa | Loại hình âm nhạc đặc trưng của Nam Bộ được UNESCO ghi danh năm 2013 là gì?
+ANS: đờn ca tài tử
+E: Dòng nhạc dân tộc Nam Bộ.
+
 ### Bài 25. Thành phố Hồ Chí Minh
+// @soan
+> Từ Sài Gòn – Gia Định đến siêu đô thị năng động nhất nước.
+MT: Nắm được: vị trí, tên gọi; trung tâm kinh tế, văn hóa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vị trí, tên gọi
+- Thuộc vùng **Đông Nam Bộ**; là thành phố **đông dân nhất** nước (khoảng 14 triệu người).
+LT: 2. Trung tâm kinh tế, văn hóa
+- Cảng Cát Lái, sân bay Tân Sơn Nhất, tuyến **metro số 1**.
+LT: 3. Ghi nhớ nhanh
+- **Lịch sử**: Sài Gòn, Gia Định, đổi tên năm 1976.
+- **Bến Nhà Rồng**: nơi Nguyễn Tất Thành ra đi tìm đường cứu nước 5/6/1911.
+- **Dinh Độc Lập**: chiến thắng 30/4/1975.
+- **Trung tâm**: kinh tế, văn hóa, giáo dục, khoa học lớn.
+- **Từ 1/7/2025**: hợp nhất với Bình Dương, Bà Rịa – Vũng Tàu.
+HINH: 4-khxh/b25-1.svg | Tóm tắt bằng hình: Lịch sử, Bến Nhà Rồng, Dinh Độc Lập, Trung tâm, Từ 1/7/2025.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Lịch sử”? Nêu một ví dụ.
+B: Nhớ lại: Lịch sử – Sài Gòn, Gia Định, đổi tên năm 1976.
+KQ: Lịch sử: Sài Gòn, Gia Định, đổi tên năm 1976.
+GN: Lịch sử: Sài Gòn, Gia Định, đổi tên năm 1976.
+GN: Bến Nhà Rồng: nơi Nguyễn Tất Thành ra đi tìm đường cứu nước 5/6/1911.
+GN: Dinh Độc Lập: chiến thắng 30/4/1975.
+Q: mc | Nguyễn Tất Thành ra đi tìm đường cứu nước từ
+A) cảng Hải Phòng
+B) cảng Đà Nẵng
+C) sân bay Nội Bài
+D) bến Nhà Rồng *
+E: 5/6/1911.
+Q: mc | Ngày giải phóng miền Nam, thống nhất đất nước là
+A) 30/4/1975 *
+B) 2/9/1945
+C) 7/5/1954
+D) 19/8/1945
+E: Xe tăng tiến vào Dinh Độc Lập.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Từ 1/7/2025 | hợp nhất với Bình Dương, Bà Rịa – Vũng Tàu
+2) Lịch sử | Sài Gòn, Gia Định, đổi tên năm 1976
+3) Bến Nhà Rồng | nơi Nguyễn Tất Thành ra đi tìm đường cứu nước 5/6/1911
+4) Trung tâm | kinh tế, văn hóa, giáo dục, khoa học lớn
+5) Dinh Độc Lập | chiến thắng 30/4/1975
+E: Từ 1/7/2025 – hợp nhất với Bình Dương, Bà Rịa – Vũng Tàu; Lịch sử – Sài Gòn, Gia Định, đổi tên năm 1976; Bến Nhà Rồng – nơi Nguyễn Tất Thành ra đi tìm đường cứu nước 5/6/1911; Trung tâm – kinh tế, văn hóa, giáo dục, khoa học lớn; Dinh Độc Lập – chiến thắng 30/4/1975.
+Q: tf | Đúng hay sai?
+a) Trung tâm: chiến thắng 30/4/1975. | S
+b) Từ 1/7/2025: chiến thắng 30/4/1975. | S
+c) Bến Nhà Rồng: nơi Nguyễn Tất Thành ra đi tìm đường cứu nước 5/6/1911. | Đ
+d) Dinh Độc Lập: chiến thắng 30/4/1975. | Đ
+E: Sửa lại – Trung tâm: kinh tế, văn hóa, giáo dục, khoa học lớn; Từ 1/7/2025: hợp nhất với Bình Dương, Bà Rịa – Vũng Tàu.
+Q: sa | Thành phố Sài Gòn – Gia Định chính thức mang tên Thành phố Hồ Chí Minh năm nào?
+ANS: 1976
+E: Ngày 2/7/1976.
+
 ### Bài 26. Địa đạo Củ Chi
+// @soan
+> Hơn 200 ki-lô-mét đường hầm trong lòng “đất thép thành đồng”.
+MT: Nắm được: giới thiệu; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Giới thiệu
+- Hình thành trong **kháng chiến chống Pháp**, phát triển trong kháng chiến chống Mỹ.
+LT: 2. Ý nghĩa
+- Biểu tượng của lòng **yêu nước**; nay là điểm tham quan.
+LT: 3. Ghi nhớ nhanh
+- **Vị trí**: vùng Củ Chi, Thành phố Hồ Chí Minh.
+- **Chiều dài**: khoảng 250 km, nhiều tầng.
+- **Bên trong**: hầm họp, trạm y tế, bếp Hoàng Cầm, kho.
+- **Ý nghĩa**: ý chí kiên cường, thông minh của quân dân ta.
+HINH: 4-khxh/b26-1.svg | Tóm tắt bằng hình: Vị trí, Chiều dài, Bên trong, Ý nghĩa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vị trí”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí – vùng Củ Chi, Thành phố Hồ Chí Minh.
+KQ: Vị trí: vùng Củ Chi, Thành phố Hồ Chí Minh.
+GN: Vị trí: vùng Củ Chi, Thành phố Hồ Chí Minh.
+GN: Chiều dài: khoảng 250 km, nhiều tầng.
+GN: Bên trong: hầm họp, trạm y tế, bếp Hoàng Cầm, kho.
+Q: mc | Bếp Hoàng Cầm có ưu điểm
+A) nấu chín rất nhanh
+B) khói tản ra, địch khó phát hiện *
+C) chạy bằng điện
+D) gọn nhẹ, mang theo được
+E: Khói luồn qua nhiều rãnh.
+Q: mc | Củ Chi được mệnh danh là
+A) “Thành phố hoa”
+B) “Nóc nhà Đông Dương”
+C) “Vựa lúa”
+D) “Đất thép thành đồng” *
+E: Ghi nhận chiến công.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vị trí | vùng Củ Chi, Thành phố Hồ Chí Minh
+2) Chiều dài | khoảng 250 km, nhiều tầng
+3) Ý nghĩa | ý chí kiên cường, thông minh của quân dân ta
+4) Bên trong | hầm họp, trạm y tế, bếp Hoàng Cầm, kho
+E: Vị trí – vùng Củ Chi, Thành phố Hồ Chí Minh; Chiều dài – khoảng 250 km, nhiều tầng; Ý nghĩa – ý chí kiên cường, thông minh của quân dân ta; Bên trong – hầm họp, trạm y tế, bếp Hoàng Cầm, kho.
+Q: tf | Đúng hay sai?
+a) Ý nghĩa: khoảng 250 km, nhiều tầng. | S
+b) Bên trong: hầm họp, trạm y tế, bếp Hoàng Cầm, kho. | Đ
+c) Chiều dài: khoảng 250 km, nhiều tầng. | Đ
+d) Vị trí: ý chí kiên cường, thông minh của quân dân ta. | S
+E: Sửa lại – Ý nghĩa: ý chí kiên cường, thông minh của quân dân ta; Vị trí: vùng Củ Chi, Thành phố Hồ Chí Minh.
+Q: sa | Địa đạo Củ Chi dài khoảng bao nhiêu ki-lô-mét?
+ANS: 250
+E: Hệ thống hầm nhiều tầng.
+
 ### Bài 27. Ôn tập
+// @soan
+> Ôn tập các vùng Bắc Trung Bộ, Nam Trung Bộ và Nam Bộ.
+MT: Hệ thống hóa kiến thức: thiên nhiên vùng Bắc Trung Bộ và Nam Trung Bộ; dân cư và hoạt động sản xuất ở vùng Bắc Trung Bộ và Nam Trung Bộ; một số nét văn hóa ở vùng Bắc Trung Bộ và Nam Trung Bộ; cố đô Huế; thiên nhiên vùng Nam Bộ.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Thiên nhiên vùng Bắc Trung Bộ và Nam Trung Bộ
+- **Vị trí**: từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên.
+- **Dãy Trường Sơn**: ở phía tây dải đất miền Trung.
+- **Đồng bằng ven biển**: nhỏ, hẹp.
+- **Tây Nguyên**: các cao nguyên xếp tầng, đất đỏ ba dan.
+- **Khí hậu ven biển**: mưa nhiều cuối năm, gió Tây khô nóng, nhiều bão.
+HINH: 4-khxh/b27-1.svg | Tóm tắt bằng hình: Vị trí, Dãy Trường Sơn, Đồng bằng ven biển, Tây Nguyên, Khí hậu ven biển, Khí hậu Tây Nguyên.
+LT: 2. Dân cư và hoạt động sản xuất ở vùng Bắc Trung Bộ và Nam Trung Bộ
+- **Dân cư ven biển**: Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+- **Dân cư Tây Nguyên**: Gia Rai, Ê Đê, Ba Na, Cơ Ho…, mật độ thấp.
+- **Kinh tế biển**: đánh bắt, nuôi thủy sản, làm muối, du lịch, cảng biển.
+- **Cây công nghiệp**: cà phê, hồ tiêu, cao su, chè.
+- **Thủy điện**: Ialy, Sê San, Buôn Kuốp.
+HINH: 4-khxh/b27-2.svg | Tóm tắt bằng hình: Dân cư ven biển, Dân cư Tây Nguyên, Kinh tế biển, Cây công nghiệp, Thủy điện, Chăn nuôi.
+LT: 3. Một số nét văn hóa ở vùng Bắc Trung Bộ và Nam Trung Bộ
+- **Di sản**: Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng.
+- **Dân ca ví, giặm Nghệ Tĩnh**: UNESCO ghi danh năm 2014.
+- **Lễ hội Ka-tê**: của người Chăm.
+- **Lễ hội Cầu Ngư**: của ngư dân ven biển.
+- **Nhà rông**: ngôi nhà chung của buôn làng Tây Nguyên.
+HINH: 4-khxh/b27-3.svg | Tóm tắt bằng hình: Di sản, Dân ca ví, giặm Nghệ Tĩnh, Lễ hội Ka-tê, Lễ hội Cầu Ngư, Nhà rông, Thổ cẩm.
+LT: 4. Cố đô Huế
+- **Cố đô Huế**: kinh đô triều Nguyễn (1802 – 1945).
+- **Kinh thành Huế**: Ngọ Môn, điện Thái Hòa, Tử Cấm Thành.
+- **Lăng tẩm**: lăng Minh Mạng, Tự Đức, Khải Định.
+- **Di sản thế giới**: UNESCO ghi danh năm 1993.
+- **Nhã nhạc cung đình**: di sản phi vật thể, năm 2003.
+LT: 5. Thiên nhiên vùng Nam Bộ
+- **Vị trí**: phía nam đất nước, gồm Đông Nam Bộ và Tây Nam Bộ.
+- **Địa hình Đông Nam Bộ**: đồi thấp, đất ba dan, đất xám.
+- **Địa hình Tây Nam Bộ**: đồng bằng thấp, đất phù sa, đất phèn, đất mặn.
+- **Khí hậu**: nóng quanh năm, mùa mưa và mùa khô.
+- **Sông ngòi**: sông Đồng Nai, sông Tiền, sông Hậu, kênh rạch.
+LT: 6. Dân cư và hoạt động sản xuất ở vùng Nam Bộ
+- **Dân cư**: đông, có người Kinh, Khmer, Hoa, Chăm….
+- **Trồng lúa**: vùng sản xuất, xuất khẩu lúa gạo lớn nhất.
+- **Cây ăn quả**: sầu riêng, xoài, chôm chôm, bưởi.
+- **Thủy sản**: nuôi cá tra, tôm nhiều nhất.
+- **Cao su**: trồng nhiều ở Đông Nam Bộ.
+LT: 7. Thành phố Hồ Chí Minh
+- **Lịch sử**: Sài Gòn, Gia Định, đổi tên năm 1976.
+- **Bến Nhà Rồng**: nơi Nguyễn Tất Thành ra đi tìm đường cứu nước 5/6/1911.
+- **Dinh Độc Lập**: chiến thắng 30/4/1975.
+- **Trung tâm**: kinh tế, văn hóa, giáo dục, khoa học lớn.
+- **Từ 1/7/2025**: hợp nhất với Bình Dương, Bà Rịa – Vũng Tàu.
+LT: 8. Địa đạo Củ Chi
+- **Vị trí**: vùng Củ Chi, Thành phố Hồ Chí Minh.
+- **Chiều dài**: khoảng 250 km, nhiều tầng.
+- **Bên trong**: hầm họp, trạm y tế, bếp Hoàng Cầm, kho.
+- **Ý nghĩa**: ý chí kiên cường, thông minh của quân dân ta.
+DB: Dạng 1. Thiên nhiên vùng Bắc Trung Bộ và Nam Trung Bộ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Dân cư và hoạt động sản xuất ở vùng Bắc Trung Bộ và Nam Trung Bộ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Một số nét văn hóa ở vùng Bắc Trung Bộ và Nam Trung Bộ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Cố đô Huế
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Vị trí”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí – từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên.
+KQ: Vị trí: từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên.
+VD: Em hiểu thế nào về “Dân cư ven biển”? Nêu một ví dụ.
+B: Nhớ lại: Dân cư ven biển – Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+KQ: Dân cư ven biển: Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+VD: Em hiểu thế nào về “Di sản”? Nêu một ví dụ.
+B: Nhớ lại: Di sản – Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng.
+KQ: Di sản: Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng.
+GN: Vị trí: từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên.
+GN: Dân cư ven biển: Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+GN: Di sản: Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng.
+GN: Cố đô Huế: kinh đô triều Nguyễn (1802 – 1945).
+Q: mc | Thiên tai thường gặp ở ven biển miền Trung là
+A) động đất mạnh
+B) bão, lũ *
+C) núi lửa
+D) tuyết rơi dày
+E: Mưa bão dồn vào cuối năm.
+Q: tf | Đúng hay sai?
+a) Dân cư Tây Nguyên: Gia Rai, Ê Đê, Ba Na, Cơ Ho…, mật độ thấp. | Đ
+b) Chăn nuôi: cà phê, hồ tiêu, cao su, chè. | S
+c) Dân cư ven biển: trâu, bò. | S
+d) Cây công nghiệp: cà phê, hồ tiêu, cao su, chè. | Đ
+E: Sửa lại – Chăn nuôi: trâu, bò; Dân cư ven biển: Kinh, Chăm, Thái, Mường, Bru – Vân Kiều….
+Q: sa | Ngôi nhà chung của buôn làng Tây Nguyên có mái cao vút gọi là nhà gì?
+ANS: nhà rông || rông
+E: Niềm tự hào của buôn làng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cố đô Huế | kinh đô triều Nguyễn (1802 – 1945)
+2) Di sản thế giới | UNESCO ghi danh năm 1993
+3) Nhã nhạc cung đình | di sản phi vật thể, năm 2003
+4) Thành phố Huế | trực thuộc Trung ương từ 1/1/2025
+5) Kinh thành Huế | Ngọ Môn, điện Thái Hòa, Tử Cấm Thành
+E: Cố đô Huế – kinh đô triều Nguyễn (1802 – 1945); Di sản thế giới – UNESCO ghi danh năm 1993; Nhã nhạc cung đình – di sản phi vật thể, năm 2003; Thành phố Huế – trực thuộc Trung ương từ 1/1/2025; Kinh thành Huế – Ngọ Môn, điện Thái Hòa, Tử Cấm Thành.
+Q: mc | Đồng bằng lớn nhất nước ta là
+A) Đồng bằng Bắc Bộ
+B) Đồng bằng sông Cửu Long *
+C) đồng bằng Thanh Hóa
+D) đồng bằng Tuy Hòa
+E: Khoảng 40 000 km².
+Q: sa | Loại cây công nghiệp lấy mủ trồng nhiều ở Đông Nam Bộ là cây gì?
+ANS: cao su
+E: Làm lốp xe, nệm.
+Q: mc | Nguyễn Tất Thành ra đi tìm đường cứu nước từ
+A) cảng Hải Phòng
+B) cảng Đà Nẵng
+C) sân bay Nội Bài
+D) bến Nhà Rồng *
+E: 5/6/1911.
+Q: tf | Đúng hay sai?
+a) Ý nghĩa: khoảng 250 km, nhiều tầng. | S
+b) Bên trong: hầm họp, trạm y tế, bếp Hoàng Cầm, kho. | Đ
+c) Chiều dài: khoảng 250 km, nhiều tầng. | Đ
+d) Vị trí: ý chí kiên cường, thông minh của quân dân ta. | S
+E: Sửa lại – Ý nghĩa: ý chí kiên cường, thông minh của quân dân ta; Vị trí: vùng Củ Chi, Thành phố Hồ Chí Minh.
+Q: sa | Quần đảo Trường Sa thuộc tỉnh nào?
+ANS: Khánh Hòa
+E: Đặc khu Trường Sa, tỉnh Khánh Hòa.
+
 # 4 | khxh | Đạo đức 4
 ## Chủ đề 1. Biết ơn người lao động
 ### Bài 1. Biết ơn người lao động
+// @soan
+> Bát cơm em ăn, chiếc áo em mặc đều có mồ hôi của bao người lao động.
+MT: Nắm được: vì sao phải biết ơn?; thể hiện lòng biết ơn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao phải biết ơn?
+- Họ tạo ra **mọi sản phẩm vật chất và tinh thần**.
+LT: 2. Thể hiện lòng biết ơn
+- Trân trọng sản phẩm, **chăm học**, lễ phép.
+LT: 3. Ghi nhớ nhanh
+- **Người lao động**: nông dân, công nhân, bác sĩ, giáo viên….
+- **Đóng góp**: làm ra của cải, phục vụ cuộc sống.
+- **Lời nói**: chào hỏi, cảm ơn.
+- **Việc làm**: giữ gìn sản phẩm, giúp đỡ phù hợp.
+HINH: 4-khxh/ddb1-1.svg | Tóm tắt bằng hình: Người lao động, Đóng góp, Lời nói, Việc làm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Người lao động”? Nêu một ví dụ.
+B: Nhớ lại: Người lao động – nông dân, công nhân, bác sĩ, giáo viên….
+KQ: Người lao động: nông dân, công nhân, bác sĩ, giáo viên….
+GN: Người lao động: nông dân, công nhân, bác sĩ, giáo viên….
+GN: Đóng góp: làm ra của cải, phục vụ cuộc sống.
+GN: Lời nói: chào hỏi, cảm ơn.
+Q: mc | Việc nào thể hiện biết ơn người lao động?
+A) Ăn hết suất cơm, không lãng phí *
+B) Vứt rác bừa bãi cho cô lao công dọn
+C) Chê nghề quét rác
+D) Làm hỏng đồ dùng
+E: Quý trọng sản phẩm lao động.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đóng góp | làm ra của cải, phục vụ cuộc sống
+2) Lời nói | chào hỏi, cảm ơn
+3) Người lao động | nông dân, công nhân, bác sĩ, giáo viên…
+4) Việc làm | giữ gìn sản phẩm, giúp đỡ phù hợp
+E: Đóng góp – làm ra của cải, phục vụ cuộc sống; Lời nói – chào hỏi, cảm ơn; Người lao động – nông dân, công nhân, bác sĩ, giáo viên…; Việc làm – giữ gìn sản phẩm, giúp đỡ phù hợp.
+Q: tf | Đúng hay sai?
+a) Lời nói: chào hỏi, cảm ơn. | Đ
+b) Đóng góp: chào hỏi, cảm ơn. | S
+c) Người lao động: nông dân, công nhân, bác sĩ, giáo viên…. | Đ
+d) Việc làm: chào hỏi, cảm ơn. | S
+E: Sửa lại – Đóng góp: làm ra của cải, phục vụ cuộc sống; Việc làm: giữ gìn sản phẩm, giúp đỡ phù hợp.
+Q: sa | “Ai ơi bưng bát cơm đầy / Dẻo thơm một hạt, đắng … muôn phần”. Điền từ.
+ANS: cay
+E: Ca dao về công sức nông dân.
+
 ## Chủ đề 2. Cảm thông, giúp đỡ người gặp khó khăn
 ### Bài 2. Cảm thông, giúp đỡ người gặp khó khăn
+// @soan
+> Một miếng khi đói bằng một gói khi no.
+MT: Nắm được: biểu hiện; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Biểu hiện
+- Hỏi thăm, động viên, **quyên góp**, giúp việc.
+LT: 2. Ý nghĩa
+- Người khó khăn có thêm **niềm tin, nghị lực**.
+LT: 3. Ghi nhớ nhanh
+- **Cảm thông**: đặt mình vào hoàn cảnh người khác.
+- **Chia sẻ**: vật chất và tinh thần.
+- **Người khó khăn**: nghèo, khuyết tật, thiên tai, ốm đau.
+- **Tôn trọng**: giúp đỡ tế nhị, không ban ơn.
+HINH: 4-khxh/ddb2-1.svg | Tóm tắt bằng hình: Cảm thông, Chia sẻ, Người khó khăn, Tôn trọng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Cảm thông”? Nêu một ví dụ.
+B: Nhớ lại: Cảm thông – đặt mình vào hoàn cảnh người khác.
+KQ: Cảm thông: đặt mình vào hoàn cảnh người khác.
+GN: Cảm thông: đặt mình vào hoàn cảnh người khác.
+GN: Chia sẻ: vật chất và tinh thần.
+GN: Người khó khăn: nghèo, khuyết tật, thiên tai, ốm đau.
+Q: mc | Lớp quyên góp ủng hộ bạn vùng lũ, em
+A) góp sách vở còn tốt *
+B) góp đồ rách hỏng
+C) không quan tâm
+D) chê bạn nghèo
+E: Chân thành, tôn trọng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Người khó khăn | nghèo, khuyết tật, thiên tai, ốm đau
+2) Cảm thông | đặt mình vào hoàn cảnh người khác
+3) Chia sẻ | vật chất và tinh thần
+4) Tôn trọng | giúp đỡ tế nhị, không ban ơn
+E: Người khó khăn – nghèo, khuyết tật, thiên tai, ốm đau; Cảm thông – đặt mình vào hoàn cảnh người khác; Chia sẻ – vật chất và tinh thần; Tôn trọng – giúp đỡ tế nhị, không ban ơn.
+Q: tf | Đúng hay sai?
+a) Người khó khăn: đặt mình vào hoàn cảnh người khác. | S
+b) Tôn trọng: giúp đỡ tế nhị, không ban ơn. | Đ
+c) Chia sẻ: giúp đỡ tế nhị, không ban ơn. | S
+d) Cảm thông: đặt mình vào hoàn cảnh người khác. | Đ
+E: Sửa lại – Người khó khăn: nghèo, khuyết tật, thiên tai, ốm đau; Chia sẻ: vật chất và tinh thần.
+Q: sa | “Lá lành đùm lá …”. Điền từ.
+ANS: rách
+E: Tinh thần tương thân tương ái.
+
 ## Chủ đề 3. Yêu lao động
 ### Bài 3. Yêu lao động
+// @soan
+> Có làm thì mới có ăn, không dưng ai dễ đem phần đến cho.
+MT: Nắm được: vì sao phải yêu lao động?; cách rèn luyện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao phải yêu lao động?
+- Lao động giúp con người **phát triển**, cuộc sống ấm no.
+LT: 2. Cách rèn luyện
+- Làm việc **vừa sức**, quý trọng người yêu lao động.
+LT: 3. Ghi nhớ nhanh
+- **Yêu lao động**: tự giác, chăm chỉ làm việc.
+- **Biểu hiện**: làm việc nhà, trực nhật, chăm cây.
+- **Lười lao động**: ỷ lại, trốn việc.
+- **Giá trị**: tạo ra của cải, rèn luyện bản thân.
+HINH: 4-khxh/ddb3-1.svg | Tóm tắt bằng hình: Yêu lao động, Biểu hiện, Lười lao động, Giá trị.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Yêu lao động”? Nêu một ví dụ.
+B: Nhớ lại: Yêu lao động – tự giác, chăm chỉ làm việc.
+KQ: Yêu lao động: tự giác, chăm chỉ làm việc.
+GN: Yêu lao động: tự giác, chăm chỉ làm việc.
+GN: Biểu hiện: làm việc nhà, trực nhật, chăm cây.
+GN: Lười lao động: ỷ lại, trốn việc.
+Q: mc | Bạn nào yêu lao động?
+A) Bạn tự giác quét nhà, tưới cây *
+B) Bạn đùn việc cho em
+C) Bạn giả ốm để khỏi trực nhật
+D) Bạn để đồ bừa bãi
+E: Tự giác.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lười lao động | ỷ lại, trốn việc
+2) Biểu hiện | làm việc nhà, trực nhật, chăm cây
+3) Yêu lao động | tự giác, chăm chỉ làm việc
+4) Giá trị | tạo ra của cải, rèn luyện bản thân
+E: Lười lao động – ỷ lại, trốn việc; Biểu hiện – làm việc nhà, trực nhật, chăm cây; Yêu lao động – tự giác, chăm chỉ làm việc; Giá trị – tạo ra của cải, rèn luyện bản thân.
+Q: tf | Đúng hay sai?
+a) Giá trị: làm việc nhà, trực nhật, chăm cây. | S
+b) Lười lao động: ỷ lại, trốn việc. | Đ
+c) Yêu lao động: tạo ra của cải, rèn luyện bản thân. | S
+d) Biểu hiện: làm việc nhà, trực nhật, chăm cây. | Đ
+E: Sửa lại – Giá trị: tạo ra của cải, rèn luyện bản thân; Yêu lao động: tự giác, chăm chỉ làm việc.
+Q: sa | “Tay làm hàm …, tay quai miệng trễ”. Điền từ.
+ANS: nhai
+E: Tục ngữ.
+
 ## Chủ đề 4. Tôn trọng tài sản của người khác
 ### Bài 4. Tôn trọng tài sản của người khác
+// @soan
+> Đồ của bạn, thư của chị: không phải của mình thì không tự ý dùng.
+MT: Nắm được: vì sao cần tôn trọng?; biểu hiện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao cần tôn trọng?
+- Mọi người có **quyền sở hữu** tài sản của mình.
+LT: 2. Biểu hiện
+- Không xem trộm thư, nhật kí, **không lấy cắp**.
+LT: 3. Ghi nhớ nhanh
+- **Tài sản của người khác**: đồ dùng, tiền bạc, thư từ.
+- **Hỏi trước khi dùng**: chỉ dùng khi được đồng ý.
+- **Giữ gìn**: dùng cẩn thận, trả đúng hẹn.
+- **Làm hỏng**: xin lỗi và bồi thường.
+HINH: 4-khxh/ddb4-1.svg | Tóm tắt bằng hình: Tài sản của người khác, Hỏi trước khi dùng, Giữ gìn, Làm hỏng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tài sản của người khác”? Nêu một ví dụ.
+B: Nhớ lại: Tài sản của người khác – đồ dùng, tiền bạc, thư từ.
+KQ: Tài sản của người khác: đồ dùng, tiền bạc, thư từ.
+GN: Tài sản của người khác: đồ dùng, tiền bạc, thư từ.
+GN: Hỏi trước khi dùng: chỉ dùng khi được đồng ý.
+GN: Giữ gìn: dùng cẩn thận, trả đúng hẹn.
+Q: mc | Muốn đọc truyện của bạn, em
+A) tự lấy trong cặp bạn
+B) xé trang hay
+C) hỏi mượn và giữ cẩn thận *
+D) mang về không nói
+E: Được phép mới dùng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hỏi trước khi dùng | chỉ dùng khi được đồng ý
+2) Tài sản của người khác | đồ dùng, tiền bạc, thư từ
+3) Làm hỏng | xin lỗi và bồi thường
+4) Giữ gìn | dùng cẩn thận, trả đúng hẹn
+E: Hỏi trước khi dùng – chỉ dùng khi được đồng ý; Tài sản của người khác – đồ dùng, tiền bạc, thư từ; Làm hỏng – xin lỗi và bồi thường; Giữ gìn – dùng cẩn thận, trả đúng hẹn.
+Q: tf | Đúng hay sai?
+a) Hỏi trước khi dùng: xin lỗi và bồi thường. | S
+b) Làm hỏng: đồ dùng, tiền bạc, thư từ. | S
+c) Tài sản của người khác: đồ dùng, tiền bạc, thư từ. | Đ
+d) Giữ gìn: dùng cẩn thận, trả đúng hẹn. | Đ
+E: Sửa lại – Hỏi trước khi dùng: chỉ dùng khi được đồng ý; Làm hỏng: xin lỗi và bồi thường.
+Q: sa | Muốn dùng đồ của người khác, em cần làm gì trước?
+ANS: hỏi mượn || xin phép || hỏi
+E: Khi được đồng ý mới dùng.
+
 ## Chủ đề 5. Bảo vệ của công
 ### Bài 5. Bảo vệ của công
+// @soan
+> Ghế đá công viên, bóng đèn đường, cây xanh: của chung, ai cũng phải giữ.
+MT: Nắm được: vì sao phải bảo vệ của công?; việc làm cụ thể.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao phải bảo vệ của công?
+- Phục vụ lợi ích **mọi người**, làm ra bằng công sức, tiền của nhân dân.
+LT: 2. Việc làm cụ thể
+- Tắt điện nước, **không khắc vẽ** lên bàn ghế, di tích.
+LT: 3. Ghi nhớ nhanh
+- **Của công**: tài sản chung của tập thể, xã hội.
+- **Ví dụ**: trường học, cầu đường, công viên, cây xanh.
+- **Bảo vệ**: giữ gìn, tiết kiệm, nhắc nhở nhau.
+- **Hành vi sai**: vẽ bậy, bẻ cây, phá hoại.
+HINH: 4-khxh/ddb5-1.svg | Tóm tắt bằng hình: Của công, Ví dụ, Bảo vệ, Hành vi sai.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Của công”? Nêu một ví dụ.
+B: Nhớ lại: Của công – tài sản chung của tập thể, xã hội.
+KQ: Của công: tài sản chung của tập thể, xã hội.
+GN: Của công: tài sản chung của tập thể, xã hội.
+GN: Ví dụ: trường học, cầu đường, công viên, cây xanh.
+GN: Bảo vệ: giữ gìn, tiết kiệm, nhắc nhở nhau.
+Q: mc | Thấy vòi nước công viên bị rò, em
+A) khóa lại hoặc báo người quản lí *
+B) nghịch nước
+C) bỏ qua
+D) phá thêm
+E: Bảo vệ của công.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hành vi sai | vẽ bậy, bẻ cây, phá hoại
+2) Ví dụ | trường học, cầu đường, công viên, cây xanh
+3) Bảo vệ | giữ gìn, tiết kiệm, nhắc nhở nhau
+4) Của công | tài sản chung của tập thể, xã hội
+E: Hành vi sai – vẽ bậy, bẻ cây, phá hoại; Ví dụ – trường học, cầu đường, công viên, cây xanh; Bảo vệ – giữ gìn, tiết kiệm, nhắc nhở nhau; Của công – tài sản chung của tập thể, xã hội.
+Q: tf | Đúng hay sai?
+a) Ví dụ: trường học, cầu đường, công viên, cây xanh. | Đ
+b) Của công: trường học, cầu đường, công viên, cây xanh. | S
+c) Hành vi sai: vẽ bậy, bẻ cây, phá hoại. | Đ
+d) Bảo vệ: tài sản chung của tập thể, xã hội. | S
+E: Sửa lại – Của công: tài sản chung của tập thể, xã hội; Bảo vệ: giữ gìn, tiết kiệm, nhắc nhở nhau.
+Q: sa | Bóng đèn đường là tài sản riêng hay của công?
+ANS: của công
+E: Phục vụ mọi người.
+
 ## Chủ đề 6. Thiết lập và duy trì quan hệ bạn bè
 ### Bài 6. Thiết lập quan hệ bạn bè
+// @soan
+> Một nụ cười, một lời chào: khởi đầu của tình bạn.
+MT: Nắm được: vì sao cần thiết lập quan hệ bạn bè?.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao cần thiết lập quan hệ bạn bè?
+- Có người **chia sẻ, giúp đỡ**, cùng vui.
+HINH: 4-khxh/ddb6-1.svg | Sắp xếp các bước làm quen với bạn mới.
+LT: 2. Ghi nhớ nhanh
+- **Tự giới thiệu**: tên, sở thích, lớp.
+- **Mỉm cười**: thân thiện.
+- **Hỏi han**: quan tâm sở thích của bạn.
+- **Rủ bạn chơi**: cùng tham gia hoạt động.
+HINH: 4-khxh/ddb6-2.svg | Tóm tắt bằng hình: Tự giới thiệu, Mỉm cười, Hỏi han, Rủ bạn chơi.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tự giới thiệu”? Nêu một ví dụ.
+B: Nhớ lại: Tự giới thiệu – tên, sở thích, lớp.
+KQ: Tự giới thiệu: tên, sở thích, lớp.
+GN: Tự giới thiệu: tên, sở thích, lớp.
+GN: Mỉm cười: thân thiện.
+GN: Hỏi han: quan tâm sở thích của bạn.
+Q: mc | Muốn làm quen với bạn mới, em nên
+A) chờ bạn nói trước
+B) trêu chọc
+C) chủ động chào và giới thiệu *
+D) nhìn chằm chằm
+E: Chủ động, thân thiện.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tự giới thiệu | tên, sở thích, lớp
+2) Hỏi han | quan tâm sở thích của bạn
+3) Mỉm cười | thân thiện
+4) Rủ bạn chơi | cùng tham gia hoạt động
+E: Tự giới thiệu – tên, sở thích, lớp; Hỏi han – quan tâm sở thích của bạn; Mỉm cười – thân thiện; Rủ bạn chơi – cùng tham gia hoạt động.
+Q: tf | Đúng hay sai?
+a) Hỏi han: tên, sở thích, lớp. | S
+b) Rủ bạn chơi: cùng tham gia hoạt động. | Đ
+c) Tự giới thiệu: tên, sở thích, lớp. | Đ
+d) Mỉm cười: tên, sở thích, lớp. | S
+E: Sửa lại – Hỏi han: quan tâm sở thích của bạn; Mỉm cười: thân thiện.
+Q: sa | Làm quen với bạn mới, sau khi chào, em nên giới thiệu điều gì trước tiên?
+ANS: tên || tên mình || tên của mình
+E: Để bạn dễ gọi.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước làm quen với bạn mới:
+1) Mỉm cười, chào bạn
+2) Giới thiệu về bản thân
+3) Hỏi tên, sở thích của bạn
+4) Rủ bạn cùng học, cùng chơi
+E: Chân thành, cởi mở.
+
 ### Bài 7. Duy trì quan hệ bạn bè
+// @soan
+> Tình bạn như cái cây, cần chăm sóc mỗi ngày.
+MT: Nắm được: duy trì quan hệ bạn bè; điều nên tránh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Duy trì quan hệ bạn bè
+- **Quan tâm, chân thành**, cùng tiến bộ.
+LT: 2. Điều nên tránh
+- Ích kỉ, đố kị, **nói xấu sau lưng**.
+LT: 3. Ghi nhớ nhanh
+- **Tôn trọng**: ý kiến, sở thích riêng của bạn.
+- **Tin tưởng**: giữ lời hứa, không nói xấu.
+- **Giúp đỡ**: khi bạn gặp khó khăn.
+- **Tha thứ**: khi bạn có lỗi.
+- **Góp ý**: chân thành, nhẹ nhàng.
+HINH: 4-khxh/ddb7-1.svg | Tóm tắt bằng hình: Tôn trọng, Tin tưởng, Giúp đỡ, Tha thứ, Góp ý.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tôn trọng”? Nêu một ví dụ.
+B: Nhớ lại: Tôn trọng – ý kiến, sở thích riêng của bạn.
+KQ: Tôn trọng: ý kiến, sở thích riêng của bạn.
+GN: Tôn trọng: ý kiến, sở thích riêng của bạn.
+GN: Tin tưởng: giữ lời hứa, không nói xấu.
+GN: Giúp đỡ: khi bạn gặp khó khăn.
+Q: mc | Bạn thân đạt giải cao hơn em, em
+A) ghen tị
+B) nói xấu
+C) giận bạn
+D) chúc mừng bạn *
+E: Vui cùng niềm vui của bạn.
+Q: mc | Bạn rủ trốn học, em
+A) đi cùng
+B) từ chối và khuyên bạn *
+C) nói xấu bạn
+D) im lặng làm theo
+E: Bạn tốt biết khuyên nhau.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Giúp đỡ | khi bạn gặp khó khăn
+2) Tha thứ | khi bạn có lỗi
+3) Tin tưởng | giữ lời hứa, không nói xấu
+4) Tôn trọng | ý kiến, sở thích riêng của bạn
+5) Góp ý | chân thành, nhẹ nhàng
+E: Giúp đỡ – khi bạn gặp khó khăn; Tha thứ – khi bạn có lỗi; Tin tưởng – giữ lời hứa, không nói xấu; Tôn trọng – ý kiến, sở thích riêng của bạn; Góp ý – chân thành, nhẹ nhàng.
+Q: tf | Đúng hay sai?
+a) Giúp đỡ: khi bạn gặp khó khăn. | Đ
+b) Góp ý: khi bạn gặp khó khăn. | S
+c) Tôn trọng: chân thành, nhẹ nhàng. | S
+d) Tha thứ: khi bạn có lỗi. | Đ
+E: Sửa lại – Góp ý: chân thành, nhẹ nhàng; Tôn trọng: ý kiến, sở thích riêng của bạn.
+Q: sa | “Học thầy không tày học …”. Điền từ.
+ANS: bạn
+E: Tục ngữ khuyên học hỏi bạn bè.
+
 ## Chủ đề 7. Quý trọng đồng tiền
 ### Bài 8. Quý trọng đồng tiền
+// @soan
+> Mỗi đồng tiền là công sức lao động của bố mẹ.
+MT: Nắm được: vì sao phải quý trọng đồng tiền?; biểu hiện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao phải quý trọng đồng tiền?
+- Tiền có được nhờ **lao động** vất vả.
+LT: 2. Biểu hiện
+- Chi tiêu **hợp lí**, giữ gìn đồ dùng để dùng lâu.
+LT: 3. Ghi nhớ nhanh
+- **Vai trò của tiền**: mua sắm, chi tiêu, tiết kiệm, giúp đỡ người khác.
+- **Bảo quản**: không vẽ, xé, vò nát.
+- **Tiết kiệm**: chỉ mua thứ cần thiết.
+- **Lãng phí**: mua sắm theo ý thích, bỏ thừa.
+HINH: 4-khxh/ddb8-1.svg | Tóm tắt bằng hình: Vai trò của tiền, Bảo quản, Tiết kiệm, Lãng phí.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vai trò của tiền”? Nêu một ví dụ.
+B: Nhớ lại: Vai trò của tiền – mua sắm, chi tiêu, tiết kiệm, giúp đỡ người khác.
+KQ: Vai trò của tiền: mua sắm, chi tiêu, tiết kiệm, giúp đỡ người khác.
+GN: Vai trò của tiền: mua sắm, chi tiêu, tiết kiệm, giúp đỡ người khác.
+GN: Bảo quản: không vẽ, xé, vò nát.
+GN: Tiết kiệm: chỉ mua thứ cần thiết.
+Q: mc | Được mừng tuổi 200 nghìn đồng, em nên
+A) mua hết đồ chơi
+B) vẽ lên tờ tiền
+C) mua thật nhiều kẹo
+D) để dành, mua đồ dùng cần thiết *
+E: Chi tiêu hợp lí.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tiết kiệm | chỉ mua thứ cần thiết
+2) Bảo quản | không vẽ, xé, vò nát
+3) Vai trò của tiền | mua sắm, chi tiêu, tiết kiệm, giúp đỡ người khác
+4) Lãng phí | mua sắm theo ý thích, bỏ thừa
+E: Tiết kiệm – chỉ mua thứ cần thiết; Bảo quản – không vẽ, xé, vò nát; Vai trò của tiền – mua sắm, chi tiêu, tiết kiệm, giúp đỡ người khác; Lãng phí – mua sắm theo ý thích, bỏ thừa.
+Q: tf | Đúng hay sai?
+a) Bảo quản: không vẽ, xé, vò nát. | Đ
+b) Tiết kiệm: chỉ mua thứ cần thiết. | Đ
+c) Lãng phí: chỉ mua thứ cần thiết. | S
+d) Vai trò của tiền: mua sắm theo ý thích, bỏ thừa. | S
+E: Sửa lại – Lãng phí: mua sắm theo ý thích, bỏ thừa; Vai trò của tiền: mua sắm, chi tiêu, tiết kiệm, giúp đỡ người khác.
+Q: sa | Có 100 nghìn đồng, mua sách 45 nghìn đồng, vở 30 nghìn đồng. Còn lại bao nhiêu nghìn đồng?
+ANS: 25
+E: 100 − 45 − 30.
+
 ## Chủ đề 8. Quyền và bổn phận của trẻ em
 ### Bài 9. Quyền và bổn phận của trẻ em
+// @soan
+> Trẻ em có quyền được yêu thương, học hành và cũng có bổn phận của mình.
+MT: Nắm được: quyền trẻ em; bổn phận.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quyền trẻ em
+- Trẻ em là người **dưới 16 tuổi** (theo Luật Trẻ em năm 2016).
+LT: 2. Bổn phận
+- Với **gia đình, nhà trường, xã hội, đất nước và bản thân**.
+LT: 3. Ghi nhớ nhanh
+- **Quyền**: sống, khai sinh, học tập, vui chơi, được bảo vệ, bày tỏ ý kiến.
+- **Bổn phận với gia đình**: kính trọng, hiếu thảo, giúp đỡ.
+- **Bổn phận với nhà trường**: học tập, chấp hành nội quy.
+- **Luật Trẻ em 2016**: quy định quyền và bổn phận của trẻ em.
+- **Tổng đài 111**: bảo vệ trẻ em.
+HINH: 4-khxh/ddb9-1.svg | Tóm tắt bằng hình: Quyền, Bổn phận với gia đình, Bổn phận với nhà trường, Luật Trẻ em 2016, Tổng đài 111.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Quyền”? Nêu một ví dụ.
+B: Nhớ lại: Quyền – sống, khai sinh, học tập, vui chơi, được bảo vệ, bày tỏ ý kiến.
+KQ: Quyền: sống, khai sinh, học tập, vui chơi, được bảo vệ, bày tỏ ý kiến.
+GN: Quyền: sống, khai sinh, học tập, vui chơi, được bảo vệ, bày tỏ ý kiến.
+GN: Bổn phận với gia đình: kính trọng, hiếu thảo, giúp đỡ.
+GN: Bổn phận với nhà trường: học tập, chấp hành nội quy.
+Q: mc | Việc nào là thực hiện bổn phận của trẻ em?
+A) Được khai sinh
+B) Được khám bệnh
+C) Được vui chơi
+D) Chăm chỉ học tập *
+E: Các ý còn lại là quyền.
+Q: mc | Trẻ em bị bắt nghỉ học để đi làm là bị vi phạm quyền
+A) khai sinh
+B) học tập *
+C) có quốc tịch
+D) bày tỏ ý kiến
+E: Mọi trẻ em được đi học.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bổn phận với gia đình | kính trọng, hiếu thảo, giúp đỡ
+2) Bổn phận với nhà trường | học tập, chấp hành nội quy
+3) Quyền | sống, khai sinh, học tập, vui chơi, được bảo vệ, bày tỏ ý kiến
+4) Luật Trẻ em 2016 | quy định quyền và bổn phận của trẻ em
+5) Tổng đài 111 | bảo vệ trẻ em
+E: Bổn phận với gia đình – kính trọng, hiếu thảo, giúp đỡ; Bổn phận với nhà trường – học tập, chấp hành nội quy; Quyền – sống, khai sinh, học tập, vui chơi, được bảo vệ, bày tỏ ý kiến; Luật Trẻ em 2016 – quy định quyền và bổn phận của trẻ em; Tổng đài 111 – bảo vệ trẻ em.
+Q: tf | Đúng hay sai?
+a) Tổng đài 111: kính trọng, hiếu thảo, giúp đỡ. | S
+b) Bổn phận với nhà trường: học tập, chấp hành nội quy. | Đ
+c) Bổn phận với gia đình: sống, khai sinh, học tập, vui chơi, được bảo vệ, bày tỏ ý kiến. | S
+d) Quyền: sống, khai sinh, học tập, vui chơi, được bảo vệ, bày tỏ ý kiến. | Đ
+E: Sửa lại – Tổng đài 111: bảo vệ trẻ em; Bổn phận với gia đình: kính trọng, hiếu thảo, giúp đỡ.
+Q: sa | Theo Luật Trẻ em năm 2016, trẻ em là người dưới bao nhiêu tuổi?
+ANS: 16
+E: Điều 1.

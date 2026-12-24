@@ -3,43 +3,1824 @@
 # 2 | khxh | Tự nhiên và Xã hội 2 (phần Xã hội)
 ## Chủ đề 1. Gia đình
 ### Bài 1. Các thế hệ trong gia đình
+// @soan
+> Ông bà, bố mẹ, em: mỗi lứa là một thế hệ trong gia đình.
+MT: Nắm được: các thế hệ; chia sẻ, yêu thương.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các thế hệ
+- Gia đình có thể có **hai, ba, bốn thế hệ** cùng chung sống.
+LT: 2. Chia sẻ, yêu thương
+- Các thế hệ cần **quan tâm, chăm sóc** lẫn nhau.
+LT: 3. Ghi nhớ nhanh
+- **Thế hệ thứ nhất**: ông, bà.
+- **Thế hệ thứ hai**: bố, mẹ (cùng cô, chú, bác).
+- **Thế hệ thứ ba**: em và anh chị em.
+- **Gia đình ba thế hệ**: ông bà, bố mẹ và các con.
+- **Sơ đồ gia đình**: vẽ các thế hệ từ trên xuống.
+HINH: 2-khxh/b1-1.svg | Tóm tắt bằng hình: Thế hệ thứ nhất, Thế hệ thứ hai, Thế hệ thứ ba, Gia đình ba thế hệ, Sơ đồ gia đình.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thế hệ thứ nhất”? Nêu một ví dụ.
+B: Nhớ lại: Thế hệ thứ nhất – ông, bà.
+KQ: Thế hệ thứ nhất: ông, bà.
+GN: Thế hệ thứ nhất: ông, bà.
+GN: Thế hệ thứ hai: bố, mẹ (cùng cô, chú, bác).
+GN: Thế hệ thứ ba: em và anh chị em.
+Q: mc | Gia đình gồm ông bà, bố mẹ, em có mấy thế hệ?
+A) 3 *
+B) 2
+C) 4
+D) 1
+E: Ông bà – bố mẹ – em.
+Q: mc | Em gái của bố gọi là
+A) cô *
+B) dì
+C) mợ
+D) thím
+E: Em gái của mẹ gọi là dì.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thế hệ thứ nhất | ông, bà
+2) Gia đình ba thế hệ | ông bà, bố mẹ và các con
+3) Thế hệ thứ hai | bố, mẹ (cùng cô, chú, bác)
+4) Sơ đồ gia đình | vẽ các thế hệ từ trên xuống
+5) Thế hệ thứ ba | em và anh chị em
+E: Thế hệ thứ nhất – ông, bà; Gia đình ba thế hệ – ông bà, bố mẹ và các con; Thế hệ thứ hai – bố, mẹ (cùng cô, chú, bác); Sơ đồ gia đình – vẽ các thế hệ từ trên xuống; Thế hệ thứ ba – em và anh chị em.
+Q: tf | Đúng hay sai?
+a) Thế hệ thứ hai: bố, mẹ (cùng cô, chú, bác). | Đ
+b) Thế hệ thứ nhất: ông, bà. | Đ
+c) Thế hệ thứ ba: bố, mẹ (cùng cô, chú, bác). | S
+d) Gia đình ba thế hệ: bố, mẹ (cùng cô, chú, bác). | S
+E: Sửa lại – Thế hệ thứ ba: em và anh chị em; Gia đình ba thế hệ: ông bà, bố mẹ và các con.
+Q: sa | Gia đình chỉ có bố mẹ và các con có mấy thế hệ?
+ANS: 2
+E: Bố mẹ và các con.
+
 ### Bài 2. Nghề nghiệp của người lớn trong gia đình
+// @soan
+> Bố làm thợ xây, mẹ làm giáo viên: nghề nào cũng đáng quý.
+MT: Nắm được: nghề nghiệp và thu nhập; công việc tình nguyện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nghề nghiệp và thu nhập
+- Người lớn làm việc để có **thu nhập** nuôi gia đình và góp ích cho xã hội.
+LT: 2. Công việc tình nguyện
+- Làm vì cộng đồng, **không nhận lương**: dạy học miễn phí, hiến máu.
+LT: 3. Ghi nhớ nhanh
+- **Giáo viên**: dạy học.
+- **Thợ xây**: xây nhà cửa.
+- **Nông dân**: trồng trọt, chăn nuôi.
+- **Công nhân**: làm việc trong nhà máy.
+- **Tình nguyện viên**: giúp đỡ cộng đồng, không nhận lương.
+HINH: 2-khxh/b2-1.svg | Tóm tắt bằng hình: Giáo viên, Thợ xây, Nông dân, Công nhân, Tình nguyện viên.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Giáo viên”? Nêu một ví dụ.
+B: Nhớ lại: Giáo viên – dạy học.
+KQ: Giáo viên: dạy học.
+GN: Giáo viên: dạy học.
+GN: Thợ xây: xây nhà cửa.
+GN: Nông dân: trồng trọt, chăn nuôi.
+Q: mc | Người chữa bệnh cho bệnh nhân là
+A) thợ may
+B) đầu bếp
+C) phi công
+D) bác sĩ *
+E: Khám và chữa bệnh.
+Q: mc | Công việc nào là tình nguyện?
+A) Phát cơm miễn phí cho người nghèo *
+B) Bán hàng ở siêu thị
+C) Lái taxi
+D) Làm ở nhà máy
+E: Không nhận lương.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nông dân | trồng trọt, chăn nuôi
+2) Công nhân | làm việc trong nhà máy
+3) Giáo viên | dạy học
+4) Thợ xây | xây nhà cửa
+5) Tình nguyện viên | giúp đỡ cộng đồng, không nhận lương
+E: Nông dân – trồng trọt, chăn nuôi; Công nhân – làm việc trong nhà máy; Giáo viên – dạy học; Thợ xây – xây nhà cửa; Tình nguyện viên – giúp đỡ cộng đồng, không nhận lương.
+Q: tf | Đúng hay sai?
+a) Giáo viên: làm việc trong nhà máy. | S
+b) Tình nguyện viên: dạy học. | S
+c) Công nhân: làm việc trong nhà máy. | Đ
+d) Nông dân: trồng trọt, chăn nuôi. | Đ
+E: Sửa lại – Giáo viên: dạy học; Tình nguyện viên: giúp đỡ cộng đồng, không nhận lương.
+Q: sa | Người trồng lúa, nuôi gà làm nghề gì?
+ANS: nông dân
+E: Làm ra lương thực, thực phẩm.
+
 ### Bài 3. Phòng tránh ngộ độc khi ở nhà
+// @soan
+> Chai nước màu đẹp trong góc bếp có thể là… nước tẩy rửa!
+MT: Nắm được: nguyên nhân ngộ độc.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nguyên nhân ngộ độc
+- Ăn uống đồ **hỏng, nhầm hóa chất, thuốc** quá hạn.
+HINH: 2-khxh/b3-1.svg | Sắp xếp việc cần làm khi có người bị ngộ độc.
+LT: 2. Ghi nhớ nhanh
+- **Nguyên nhân**: thức ăn ôi thiu, nhầm thuốc, hóa chất.
+- **Để riêng hóa chất**: có nhãn, xa tầm tay trẻ em.
+- **Thuốc**: chỉ uống khi người lớn cho.
+- **Dấu hiệu**: đau bụng, nôn, chóng mặt.
+- **Gọi 115**: khi bị ngộ độc.
+HINH: 2-khxh/b3-2.svg | Tóm tắt bằng hình: Nguyên nhân, Để riêng hóa chất, Thuốc, Dấu hiệu, Gọi 115.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nguyên nhân”? Nêu một ví dụ.
+B: Nhớ lại: Nguyên nhân – thức ăn ôi thiu, nhầm thuốc, hóa chất.
+KQ: Nguyên nhân: thức ăn ôi thiu, nhầm thuốc, hóa chất.
+GN: Nguyên nhân: thức ăn ôi thiu, nhầm thuốc, hóa chất.
+GN: Để riêng hóa chất: có nhãn, xa tầm tay trẻ em.
+GN: Thuốc: chỉ uống khi người lớn cho.
+Q: mc | Thấy viên thuốc màu đẹp như kẹo, em
+A) ăn thử
+B) chia cho bạn
+C) không ăn, đưa người lớn *
+D) cất vào túi
+E: Có thể gây ngộ độc.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Để riêng hóa chất | có nhãn, xa tầm tay trẻ em
+2) Gọi 115 | khi bị ngộ độc
+3) Dấu hiệu | đau bụng, nôn, chóng mặt
+4) Nguyên nhân | thức ăn ôi thiu, nhầm thuốc, hóa chất
+5) Thuốc | chỉ uống khi người lớn cho
+E: Để riêng hóa chất – có nhãn, xa tầm tay trẻ em; Gọi 115 – khi bị ngộ độc; Dấu hiệu – đau bụng, nôn, chóng mặt; Nguyên nhân – thức ăn ôi thiu, nhầm thuốc, hóa chất; Thuốc – chỉ uống khi người lớn cho.
+Q: tf | Đúng hay sai?
+a) Thuốc: chỉ uống khi người lớn cho. | Đ
+b) Gọi 115: chỉ uống khi người lớn cho. | S
+c) Để riêng hóa chất: đau bụng, nôn, chóng mặt. | S
+d) Dấu hiệu: đau bụng, nôn, chóng mặt. | Đ
+E: Sửa lại – Gọi 115: khi bị ngộ độc; Để riêng hóa chất: có nhãn, xa tầm tay trẻ em.
+Q: sa | Hóa chất, thuốc trừ sâu nên để gần hay xa bếp ăn?
+ANS: xa
+E: Tránh nhầm lẫn.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp việc cần làm khi có người bị ngộ độc:
+1) Gọi người lớn hoặc 115
+2) Nói rõ đã ăn, uống gì
+3) Mang theo vỏ hộp, thức ăn nghi ngộ độc
+4) Đến cơ sở y tế
+E: Xử lí nhanh, bình tĩnh.
+
 ### Bài 4. Giữ sạch nhà ở
+// @soan
+> Nhà sạch thì mát, bát sạch ngon cơm.
+MT: Nắm được: vì sao cần giữ sạch nhà ở?; việc em làm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao cần giữ sạch nhà ở?
+- Phòng **bệnh tật**, nhà đẹp, tinh thần thoải mái.
+LT: 2. Việc em làm
+- Quét nhà, **gấp chăn màn**, lau bàn, đổ rác.
+LT: 3. Ghi nhớ nhanh
+- **Quét, lau nhà**: sạch bụi.
+- **Rửa bát**: ngay sau khi ăn.
+- **Dọn nhà vệ sinh**: tránh vi khuẩn.
+- **Mở cửa sổ**: thoáng khí.
+- **Phân loại rác**: bảo vệ môi trường.
+HINH: 2-khxh/b4-1.svg | Tóm tắt bằng hình: Quét, lau nhà, Rửa bát, Dọn nhà vệ sinh, Mở cửa sổ, Phân loại rác.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Quét, lau nhà”? Nêu một ví dụ.
+B: Nhớ lại: Quét, lau nhà – sạch bụi.
+KQ: Quét, lau nhà: sạch bụi.
+GN: Quét, lau nhà: sạch bụi.
+GN: Rửa bát: ngay sau khi ăn.
+GN: Dọn nhà vệ sinh: tránh vi khuẩn.
+Q: mc | Việc nào giúp nhà ở sạch sẽ?
+A) Để bát bẩn qua đêm
+B) Lau bàn ghế *
+C) Vứt rác ra sân
+D) Đóng kín cửa cả ngày
+E: Sạch bụi bẩn.
+Q: mc | Nơi nào trong nhà cần cọ rửa thường xuyên vì nhiều vi khuẩn?
+A) Trần nhà
+B) Tủ sách
+C) Khung ảnh
+D) Nhà vệ sinh *
+E: Phòng bệnh.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phân loại rác | bảo vệ môi trường
+2) Quét, lau nhà | sạch bụi
+3) Mở cửa sổ | thoáng khí
+4) Dọn nhà vệ sinh | tránh vi khuẩn
+5) Rửa bát | ngay sau khi ăn
+E: Phân loại rác – bảo vệ môi trường; Quét, lau nhà – sạch bụi; Mở cửa sổ – thoáng khí; Dọn nhà vệ sinh – tránh vi khuẩn; Rửa bát – ngay sau khi ăn.
+Q: tf | Đúng hay sai?
+a) Rửa bát: bảo vệ môi trường. | S
+b) Quét, lau nhà: bảo vệ môi trường. | S
+c) Mở cửa sổ: thoáng khí. | Đ
+d) Dọn nhà vệ sinh: tránh vi khuẩn. | Đ
+E: Sửa lại – Rửa bát: ngay sau khi ăn; Quét, lau nhà: sạch bụi.
+Q: sa | “Nhà sạch thì mát, bát sạch ngon …”. Điền từ còn thiếu.
+ANS: cơm
+E: Tục ngữ.
+
 ### Bài 5. Ôn tập chủ đề Gia đình
+// @soan
+> Ôn tập chủ đề Gia đình.
+MT: Hệ thống hóa kiến thức: các thế hệ trong gia đình; nghề nghiệp của người lớn trong gia đình; phòng tránh ngộ độc khi ở nhà; giữ sạch nhà ở.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Các thế hệ trong gia đình
+- **Thế hệ thứ nhất**: ông, bà.
+- **Thế hệ thứ hai**: bố, mẹ (cùng cô, chú, bác).
+- **Thế hệ thứ ba**: em và anh chị em.
+- **Gia đình ba thế hệ**: ông bà, bố mẹ và các con.
+- **Sơ đồ gia đình**: vẽ các thế hệ từ trên xuống.
+HINH: 2-khxh/b5-1.svg | Tóm tắt bằng hình: Thế hệ thứ nhất, Thế hệ thứ hai, Thế hệ thứ ba, Gia đình ba thế hệ, Sơ đồ gia đình.
+LT: 2. Nghề nghiệp của người lớn trong gia đình
+- **Giáo viên**: dạy học.
+- **Thợ xây**: xây nhà cửa.
+- **Nông dân**: trồng trọt, chăn nuôi.
+- **Công nhân**: làm việc trong nhà máy.
+- **Tình nguyện viên**: giúp đỡ cộng đồng, không nhận lương.
+HINH: 2-khxh/b5-2.svg | Tóm tắt bằng hình: Giáo viên, Thợ xây, Nông dân, Công nhân, Tình nguyện viên.
+LT: 3. Phòng tránh ngộ độc khi ở nhà
+- **Nguyên nhân**: thức ăn ôi thiu, nhầm thuốc, hóa chất.
+- **Để riêng hóa chất**: có nhãn, xa tầm tay trẻ em.
+- **Thuốc**: chỉ uống khi người lớn cho.
+- **Dấu hiệu**: đau bụng, nôn, chóng mặt.
+- **Gọi 115**: khi bị ngộ độc.
+HINH: 2-khxh/b5-3.svg | Tóm tắt bằng hình: Nguyên nhân, Để riêng hóa chất, Thuốc, Dấu hiệu, Gọi 115.
+LT: 4. Giữ sạch nhà ở
+- **Quét, lau nhà**: sạch bụi.
+- **Rửa bát**: ngay sau khi ăn.
+- **Dọn nhà vệ sinh**: tránh vi khuẩn.
+- **Mở cửa sổ**: thoáng khí.
+- **Phân loại rác**: bảo vệ môi trường.
+DB: Dạng 1. Các thế hệ trong gia đình
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Nghề nghiệp của người lớn trong gia đình
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Phòng tránh ngộ độc khi ở nhà
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Giữ sạch nhà ở
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Thế hệ thứ nhất”? Nêu một ví dụ.
+B: Nhớ lại: Thế hệ thứ nhất – ông, bà.
+KQ: Thế hệ thứ nhất: ông, bà.
+VD: Em hiểu thế nào về “Giáo viên”? Nêu một ví dụ.
+B: Nhớ lại: Giáo viên – dạy học.
+KQ: Giáo viên: dạy học.
+VD: Em hiểu thế nào về “Nguyên nhân”? Nêu một ví dụ.
+B: Nhớ lại: Nguyên nhân – thức ăn ôi thiu, nhầm thuốc, hóa chất.
+KQ: Nguyên nhân: thức ăn ôi thiu, nhầm thuốc, hóa chất.
+GN: Thế hệ thứ nhất: ông, bà.
+GN: Giáo viên: dạy học.
+GN: Nguyên nhân: thức ăn ôi thiu, nhầm thuốc, hóa chất.
+GN: Quét, lau nhà: sạch bụi.
+Q: mc | Em gái của bố gọi là
+A) cô *
+B) dì
+C) mợ
+D) thím
+E: Em gái của mẹ gọi là dì.
+Q: tf | Đúng hay sai?
+a) Giáo viên: làm việc trong nhà máy. | S
+b) Tình nguyện viên: dạy học. | S
+c) Công nhân: làm việc trong nhà máy. | Đ
+d) Nông dân: trồng trọt, chăn nuôi. | Đ
+E: Sửa lại – Giáo viên: dạy học; Tình nguyện viên: giúp đỡ cộng đồng, không nhận lương.
+Q: sa | Hóa chất, thuốc trừ sâu nên để gần hay xa bếp ăn?
+ANS: xa
+E: Tránh nhầm lẫn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phân loại rác | bảo vệ môi trường
+2) Quét, lau nhà | sạch bụi
+3) Mở cửa sổ | thoáng khí
+4) Dọn nhà vệ sinh | tránh vi khuẩn
+5) Rửa bát | ngay sau khi ăn
+E: Phân loại rác – bảo vệ môi trường; Quét, lau nhà – sạch bụi; Mở cửa sổ – thoáng khí; Dọn nhà vệ sinh – tránh vi khuẩn; Rửa bát – ngay sau khi ăn.
+Q: mc | Gia đình gồm ông bà, bố mẹ, em có mấy thế hệ?
+A) 3 *
+B) 2
+C) 4
+D) 1
+E: Ông bà – bố mẹ – em.
+Q: sa | Người trồng lúa, nuôi gà làm nghề gì?
+ANS: nông dân
+E: Làm ra lương thực, thực phẩm.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp việc cần làm khi có người bị ngộ độc:
+1) Gọi người lớn hoặc 115
+2) Nói rõ đã ăn, uống gì
+3) Mang theo vỏ hộp, thức ăn nghi ngộ độc
+4) Đến cơ sở y tế
+E: Xử lí nhanh, bình tĩnh.
+Q: mc | Việc nào giúp nhà ở sạch sẽ?
+A) Để bát bẩn qua đêm
+B) Lau bàn ghế *
+C) Vứt rác ra sân
+D) Đóng kín cửa cả ngày
+E: Sạch bụi bẩn.
+Q: tf | Đúng hay sai?
+a) Thế hệ thứ hai: bố, mẹ (cùng cô, chú, bác). | Đ
+b) Thế hệ thứ nhất: ông, bà. | Đ
+c) Thế hệ thứ ba: bố, mẹ (cùng cô, chú, bác). | S
+d) Gia đình ba thế hệ: bố, mẹ (cùng cô, chú, bác). | S
+E: Sửa lại – Thế hệ thứ ba: em và anh chị em; Gia đình ba thế hệ: ông bà, bố mẹ và các con.
+
 ## Chủ đề 2. Trường học
 ### Bài 6. Chào đón ngày khai giảng
+// @soan
+> Trống khai trường vang lên, cờ hoa rực rỡ, năm học mới bắt đầu!
+MT: Nắm được: hoạt động trong ngày khai giảng; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hoạt động trong ngày khai giảng
+- Chào cờ, đọc **thư của Chủ tịch nước**, diễn văn, đánh trống khai trường.
+LT: 2. Ý nghĩa
+- Mở đầu **năm học mới**, thêm yêu trường lớp.
+LT: 3. Ghi nhớ nhanh
+- **Ngày 5/9**: ngày khai giảng năm học mới.
+- **Nghi lễ**: chào cờ, hát Quốc ca, đánh trống.
+- **Đón học sinh lớp 1**: các em nhỏ vào trường.
+- **Văn nghệ**: hát, múa chào mừng.
+HINH: 2-khxh/b6-1.svg | Tóm tắt bằng hình: Ngày 5/9, Nghi lễ, Đón học sinh lớp 1, Văn nghệ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Ngày 5/9”? Nêu một ví dụ.
+B: Nhớ lại: Ngày 5/9 – ngày khai giảng năm học mới.
+KQ: Ngày 5/9: ngày khai giảng năm học mới.
+GN: Ngày 5/9: ngày khai giảng năm học mới.
+GN: Nghi lễ: chào cờ, hát Quốc ca, đánh trống.
+GN: Đón học sinh lớp 1: các em nhỏ vào trường.
+Q: mc | Lễ khai giảng thường diễn ra vào ngày
+A) 5 tháng 9 *
+B) 1 tháng 6
+C) 20 tháng 11
+D) 2 tháng 9
+E: Ngày toàn dân đưa trẻ đến trường.
+Q: mc | Trong lễ khai giảng em nên
+A) chạy nhảy
+B) ăn mặc gọn gàng, giữ trật tự *
+C) nói chuyện
+D) ăn quà
+E: Trang nghiêm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ngày 5/9 | ngày khai giảng năm học mới
+2) Nghi lễ | chào cờ, hát Quốc ca, đánh trống
+3) Đón học sinh lớp 1 | các em nhỏ vào trường
+4) Văn nghệ | hát, múa chào mừng
+E: Ngày 5/9 – ngày khai giảng năm học mới; Nghi lễ – chào cờ, hát Quốc ca, đánh trống; Đón học sinh lớp 1 – các em nhỏ vào trường; Văn nghệ – hát, múa chào mừng.
+Q: tf | Đúng hay sai?
+a) Ngày 5/9: ngày khai giảng năm học mới. | Đ
+b) Đón học sinh lớp 1: các em nhỏ vào trường. | Đ
+c) Nghi lễ: các em nhỏ vào trường. | S
+d) Văn nghệ: các em nhỏ vào trường. | S
+E: Sửa lại – Nghi lễ: chào cờ, hát Quốc ca, đánh trống; Văn nghệ: hát, múa chào mừng.
+Q: sa | Khi chào cờ, em đứng nghiêm hay ngồi?
+ANS: đứng nghiêm || nghiêm
+E: Mắt nhìn lên Quốc kì.
+
 ### Bài 7. Ngày hội đọc sách của chúng em
+// @soan
+> Mỗi trang sách mở ra một thế giới mới.
+MT: Nắm được: ngày hội đọc sách; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Ngày hội đọc sách
+- Cùng **đọc, trao đổi, giới thiệu** sách hay.
+LT: 2. Ý nghĩa
+- Hình thành **thói quen đọc sách**, mở rộng hiểu biết.
+LT: 3. Ghi nhớ nhanh
+- **Ngày Sách và Văn hóa đọc**: 21 tháng 4 hằng năm.
+- **Hoạt động**: giới thiệu sách, thi kể chuyện, quyên góp sách.
+- **Góc đọc**: thư viện, tủ sách lớp.
+- **Giữ gìn sách**: không gấp, xé.
+HINH: 2-khxh/b7-1.svg | Tóm tắt bằng hình: Ngày Sách và Văn hóa đọc, Hoạt động, Góc đọc, Giữ gìn sách.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Ngày Sách và Văn hóa đọc”? Nêu một ví dụ.
+B: Nhớ lại: Ngày Sách và Văn hóa đọc – 21 tháng 4 hằng năm.
+KQ: Ngày Sách và Văn hóa đọc: 21 tháng 4 hằng năm.
+GN: Ngày Sách và Văn hóa đọc: 21 tháng 4 hằng năm.
+GN: Hoạt động: giới thiệu sách, thi kể chuyện, quyên góp sách.
+GN: Góc đọc: thư viện, tủ sách lớp.
+Q: mc | Ngày Sách và Văn hóa đọc Việt Nam là
+A) 20/11
+B) 1/6
+C) 22/12
+D) 21/4 *
+E: Tổ chức hằng năm.
+Q: mc | Đọc sách giúp em
+A) biết nhiều điều mới *
+B) mệt mỏi
+C) mất thời gian
+D) quên bài
+E: Mở rộng hiểu biết.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ngày Sách và Văn hóa đọc | 21 tháng 4 hằng năm
+2) Hoạt động | giới thiệu sách, thi kể chuyện, quyên góp sách
+3) Góc đọc | thư viện, tủ sách lớp
+4) Giữ gìn sách | không gấp, xé
+E: Ngày Sách và Văn hóa đọc – 21 tháng 4 hằng năm; Hoạt động – giới thiệu sách, thi kể chuyện, quyên góp sách; Góc đọc – thư viện, tủ sách lớp; Giữ gìn sách – không gấp, xé.
+Q: tf | Đúng hay sai?
+a) Hoạt động: giới thiệu sách, thi kể chuyện, quyên góp sách. | Đ
+b) Ngày Sách và Văn hóa đọc: 21 tháng 4 hằng năm. | Đ
+c) Giữ gìn sách: thư viện, tủ sách lớp. | S
+d) Góc đọc: giới thiệu sách, thi kể chuyện, quyên góp sách. | S
+E: Sửa lại – Giữ gìn sách: không gấp, xé; Góc đọc: thư viện, tủ sách lớp.
+Q: sa | Nơi trong trường cho mượn sách gọi là gì?
+ANS: thư viện
+E: Nhớ giữ sách cẩn thận.
+
 ### Bài 8. An toàn khi ở trường
+// @soan
+> Chạy đuổi trên hành lang, trèo lan can: những trò chơi nguy hiểm ở trường.
+MT: Nắm được: tình huống nguy hiểm; cách phòng tránh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tình huống nguy hiểm
+- **Leo trèo, xô đẩy**, chơi vật sắc nhọn, đuổi bắt trên cầu thang.
+LT: 2. Cách phòng tránh
+- Chơi trò phù hợp, **tuân thủ hướng dẫn** của thầy cô.
+LT: 3. Ghi nhớ nhanh
+- **Kéo co, nhảy dây**: khởi động, giữ khoảng cách an toàn.
+- **Trèo lan can**: nguy hiểm, có thể ngã.
+- **Chọc bút, que**: dễ gây thương tích.
+- **Báo thầy cô**: khi có tai nạn.
+HINH: 2-khxh/b8-1.svg | Tóm tắt bằng hình: Kéo co, nhảy dây, Trèo lan can, Chọc bút, que, Báo thầy cô.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Kéo co, nhảy dây”? Nêu một ví dụ.
+B: Nhớ lại: Kéo co, nhảy dây – khởi động, giữ khoảng cách an toàn.
+KQ: Kéo co, nhảy dây: khởi động, giữ khoảng cách an toàn.
+GN: Kéo co, nhảy dây: khởi động, giữ khoảng cách an toàn.
+GN: Trèo lan can: nguy hiểm, có thể ngã.
+GN: Chọc bút, que: dễ gây thương tích.
+Q: mc | Khi chơi kéo co em cần
+A) chơi ngay trên cầu thang cho gần lớp học
+B) buông dây bất ngờ
+C) xô đẩy bạn
+D) sân bằng phẳng, dây chắc, làm theo hướng dẫn *
+E: An toàn cho mọi người.
+Q: mc | Bạn bị chảy máu khi chơi, em cần
+A) chơi tiếp
+B) báo thầy cô, đưa bạn đến phòng y tế *
+C) bỏ chạy
+D) chê bạn
+E: Xử lí kịp thời.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Báo thầy cô | khi có tai nạn
+2) Kéo co, nhảy dây | khởi động, giữ khoảng cách an toàn
+3) Trèo lan can | nguy hiểm, có thể ngã
+4) Chọc bút, que | dễ gây thương tích
+E: Báo thầy cô – khi có tai nạn; Kéo co, nhảy dây – khởi động, giữ khoảng cách an toàn; Trèo lan can – nguy hiểm, có thể ngã; Chọc bút, que – dễ gây thương tích.
+Q: tf | Đúng hay sai?
+a) Chọc bút, que: dễ gây thương tích. | Đ
+b) Kéo co, nhảy dây: dễ gây thương tích. | S
+c) Trèo lan can: khởi động, giữ khoảng cách an toàn. | S
+d) Báo thầy cô: khi có tai nạn. | Đ
+E: Sửa lại – Kéo co, nhảy dây: khởi động, giữ khoảng cách an toàn; Trèo lan can: nguy hiểm, có thể ngã.
+Q: sa | Có được trượt lan can cầu thang không? (có/không)
+ANS: không
+E: Dễ ngã.
+
 ### Bài 9. Giữ vệ sinh trường học
+// @soan
+> Sau mỗi sự kiện, sân trường đầy rác. Cùng dọn nào!
+MT: Nắm được: giữ vệ sinh trường học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Giữ vệ sinh trường học
+- Bỏ rác **đúng nơi**, trực nhật, chăm bồn hoa.
+HINH: 2-khxh/b9-1.svg | Sắp xếp các bước vệ sinh lớp học.
+LT: 2. Ghi nhớ nhanh
+- **Nhặt rác**: sau giờ chơi, sau sự kiện.
+- **Găng tay, khẩu trang**: dùng khi dọn vệ sinh.
+- **Phân loại**: giấy, nhựa, rác hữu cơ.
+- **Tưới cây**: cho trường xanh.
+HINH: 2-khxh/b9-2.svg | Tóm tắt bằng hình: Nhặt rác, Găng tay, khẩu trang, Phân loại, Tưới cây.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhặt rác”? Nêu một ví dụ.
+B: Nhớ lại: Nhặt rác – sau giờ chơi, sau sự kiện.
+KQ: Nhặt rác: sau giờ chơi, sau sự kiện.
+GN: Nhặt rác: sau giờ chơi, sau sự kiện.
+GN: Găng tay, khẩu trang: dùng khi dọn vệ sinh.
+GN: Phân loại: giấy, nhựa, rác hữu cơ.
+Q: mc | Dọn vệ sinh xong em cần
+A) ăn ngay
+B) dụi mắt
+C) rửa tay bằng xà phòng *
+D) cất chổi ra sân
+E: Sạch vi khuẩn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhặt rác | sau giờ chơi, sau sự kiện
+2) Găng tay, khẩu trang | dùng khi dọn vệ sinh
+3) Tưới cây | cho trường xanh
+4) Phân loại | giấy, nhựa, rác hữu cơ
+E: Nhặt rác – sau giờ chơi, sau sự kiện; Găng tay, khẩu trang – dùng khi dọn vệ sinh; Tưới cây – cho trường xanh; Phân loại – giấy, nhựa, rác hữu cơ.
+Q: tf | Đúng hay sai?
+a) Găng tay, khẩu trang: dùng khi dọn vệ sinh. | Đ
+b) Nhặt rác: sau giờ chơi, sau sự kiện. | Đ
+c) Phân loại: cho trường xanh. | S
+d) Tưới cây: dùng khi dọn vệ sinh. | S
+E: Sửa lại – Phân loại: giấy, nhựa, rác hữu cơ; Tưới cây: cho trường xanh.
+Q: sa | Vỏ chai nhựa là rác tái chế được hay rác hữu cơ?
+ANS: tái chế || tái chế được || rác tái chế được
+E: Có thể làm đồ mới.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước vệ sinh lớp học:
+1) Chuẩn bị chổi, khẩu trang, găng tay
+2) Quét lớp, lau bàn
+3) Đổ rác đúng nơi
+4) Rửa tay bằng xà phòng
+E: Rửa tay sau khi dọn.
+
 ### Bài 10. Ôn tập chủ đề Trường học
+// @soan
+> Ôn tập chủ đề Trường học.
+MT: Hệ thống hóa kiến thức: chào đón ngày khai giảng; ngày hội đọc sách của chúng em; an toàn khi ở trường; giữ vệ sinh trường học.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Chào đón ngày khai giảng
+- **Ngày 5/9**: ngày khai giảng năm học mới.
+- **Nghi lễ**: chào cờ, hát Quốc ca, đánh trống.
+- **Đón học sinh lớp 1**: các em nhỏ vào trường.
+- **Văn nghệ**: hát, múa chào mừng.
+HINH: 2-khxh/b10-1.svg | Tóm tắt bằng hình: Ngày 5/9, Nghi lễ, Đón học sinh lớp 1, Văn nghệ.
+LT: 2. Ngày hội đọc sách của chúng em
+- **Ngày Sách và Văn hóa đọc**: 21 tháng 4 hằng năm.
+- **Hoạt động**: giới thiệu sách, thi kể chuyện, quyên góp sách.
+- **Góc đọc**: thư viện, tủ sách lớp.
+- **Giữ gìn sách**: không gấp, xé.
+HINH: 2-khxh/b10-2.svg | Tóm tắt bằng hình: Ngày Sách và Văn hóa đọc, Hoạt động, Góc đọc, Giữ gìn sách.
+LT: 3. An toàn khi ở trường
+- **Kéo co, nhảy dây**: khởi động, giữ khoảng cách an toàn.
+- **Trèo lan can**: nguy hiểm, có thể ngã.
+- **Chọc bút, que**: dễ gây thương tích.
+- **Báo thầy cô**: khi có tai nạn.
+HINH: 2-khxh/b10-3.svg | Tóm tắt bằng hình: Kéo co, nhảy dây, Trèo lan can, Chọc bút, que, Báo thầy cô.
+LT: 4. Giữ vệ sinh trường học
+- **Nhặt rác**: sau giờ chơi, sau sự kiện.
+- **Găng tay, khẩu trang**: dùng khi dọn vệ sinh.
+- **Phân loại**: giấy, nhựa, rác hữu cơ.
+- **Tưới cây**: cho trường xanh.
+DB: Dạng 1. Chào đón ngày khai giảng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Ngày hội đọc sách của chúng em
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. An toàn khi ở trường
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Giữ vệ sinh trường học
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Ngày 5/9”? Nêu một ví dụ.
+B: Nhớ lại: Ngày 5/9 – ngày khai giảng năm học mới.
+KQ: Ngày 5/9: ngày khai giảng năm học mới.
+VD: Em hiểu thế nào về “Ngày Sách và Văn hóa đọc”? Nêu một ví dụ.
+B: Nhớ lại: Ngày Sách và Văn hóa đọc – 21 tháng 4 hằng năm.
+KQ: Ngày Sách và Văn hóa đọc: 21 tháng 4 hằng năm.
+VD: Em hiểu thế nào về “Kéo co, nhảy dây”? Nêu một ví dụ.
+B: Nhớ lại: Kéo co, nhảy dây – khởi động, giữ khoảng cách an toàn.
+KQ: Kéo co, nhảy dây: khởi động, giữ khoảng cách an toàn.
+GN: Ngày 5/9: ngày khai giảng năm học mới.
+GN: Ngày Sách và Văn hóa đọc: 21 tháng 4 hằng năm.
+GN: Kéo co, nhảy dây: khởi động, giữ khoảng cách an toàn.
+GN: Nhặt rác: sau giờ chơi, sau sự kiện.
+Q: mc | Trong lễ khai giảng em nên
+A) chạy nhảy
+B) ăn mặc gọn gàng, giữ trật tự *
+C) nói chuyện
+D) ăn quà
+E: Trang nghiêm.
+Q: tf | Đúng hay sai?
+a) Hoạt động: giới thiệu sách, thi kể chuyện, quyên góp sách. | Đ
+b) Ngày Sách và Văn hóa đọc: 21 tháng 4 hằng năm. | Đ
+c) Giữ gìn sách: thư viện, tủ sách lớp. | S
+d) Góc đọc: giới thiệu sách, thi kể chuyện, quyên góp sách. | S
+E: Sửa lại – Giữ gìn sách: không gấp, xé; Góc đọc: thư viện, tủ sách lớp.
+Q: sa | Có được trượt lan can cầu thang không? (có/không)
+ANS: không
+E: Dễ ngã.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhặt rác | sau giờ chơi, sau sự kiện
+2) Găng tay, khẩu trang | dùng khi dọn vệ sinh
+3) Tưới cây | cho trường xanh
+4) Phân loại | giấy, nhựa, rác hữu cơ
+E: Nhặt rác – sau giờ chơi, sau sự kiện; Găng tay, khẩu trang – dùng khi dọn vệ sinh; Tưới cây – cho trường xanh; Phân loại – giấy, nhựa, rác hữu cơ.
+Q: mc | Lễ khai giảng thường diễn ra vào ngày
+A) 5 tháng 9 *
+B) 1 tháng 6
+C) 20 tháng 11
+D) 2 tháng 9
+E: Ngày toàn dân đưa trẻ đến trường.
+Q: sa | Nơi trong trường cho mượn sách gọi là gì?
+ANS: thư viện
+E: Nhớ giữ sách cẩn thận.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước vệ sinh lớp học:
+1) Chuẩn bị chổi, khẩu trang, găng tay
+2) Quét lớp, lau bàn
+3) Đổ rác đúng nơi
+4) Rửa tay bằng xà phòng
+E: Rửa tay sau khi dọn.
+Q: mc | Dọn vệ sinh xong em cần
+A) ăn ngay
+B) dụi mắt
+C) rửa tay bằng xà phòng *
+D) cất chổi ra sân
+E: Sạch vi khuẩn.
+Q: tf | Đúng hay sai?
+a) Ngày 5/9: ngày khai giảng năm học mới. | Đ
+b) Đón học sinh lớp 1: các em nhỏ vào trường. | Đ
+c) Nghi lễ: các em nhỏ vào trường. | S
+d) Văn nghệ: các em nhỏ vào trường. | S
+E: Sửa lại – Nghi lễ: chào cờ, hát Quốc ca, đánh trống; Văn nghệ: hát, múa chào mừng.
+
 ## Chủ đề 3. Cộng đồng địa phương
 ### Bài 11. Hoạt động mua bán hàng hóa
+// @soan
+> Chợ quê, siêu thị, cửa hàng: nơi mua bán nhộn nhịp.
+MT: Nắm được: hàng hóa cần thiết; cách mua bán.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hàng hóa cần thiết
+- Phục vụ **ăn, mặc, học tập, chữa bệnh** hằng ngày.
+LT: 2. Cách mua bán
+- Chợ, siêu thị, trung tâm thương mại, cửa hàng, **trực tuyến**.
+LT: 3. Ghi nhớ nhanh
+- **Chợ**: mua bán trực tiếp, có thể mặc cả.
+- **Siêu thị**: hàng có giá niêm yết, tự chọn.
+- **Chợ nổi**: mua bán trên sông ở miền Tây.
+- **Mua hàng qua mạng**: đặt hàng, giao tận nhà.
+- **Hàng hóa cần thiết**: thức ăn, quần áo, thuốc, đồ dùng học tập.
+HINH: 2-khxh/b11-1.svg | Tóm tắt bằng hình: Chợ, Siêu thị, Chợ nổi, Mua hàng qua mạng, Hàng hóa cần thiết.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chợ”? Nêu một ví dụ.
+B: Nhớ lại: Chợ – mua bán trực tiếp, có thể mặc cả.
+KQ: Chợ: mua bán trực tiếp, có thể mặc cả.
+GN: Chợ: mua bán trực tiếp, có thể mặc cả.
+GN: Siêu thị: hàng có giá niêm yết, tự chọn.
+GN: Chợ nổi: mua bán trên sông ở miền Tây.
+Q: mc | Ở đâu hàng hóa có giá niêm yết và khách tự chọn?
+A) Chợ nổi
+B) Bệnh viện
+C) Siêu thị *
+D) Trường học
+E: Tính tiền ở quầy.
+Q: mc | Hàng hóa nào cần thiết hằng ngày?
+A) Trang sức
+B) Đồ chơi điện tử
+C) Gạo *
+D) Tranh quý
+E: Dùng nấu cơm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mua hàng qua mạng | đặt hàng, giao tận nhà
+2) Chợ | mua bán trực tiếp, có thể mặc cả
+3) Chợ nổi | mua bán trên sông ở miền Tây
+4) Siêu thị | hàng có giá niêm yết, tự chọn
+5) Hàng hóa cần thiết | thức ăn, quần áo, thuốc, đồ dùng học tập
+E: Mua hàng qua mạng – đặt hàng, giao tận nhà; Chợ – mua bán trực tiếp, có thể mặc cả; Chợ nổi – mua bán trên sông ở miền Tây; Siêu thị – hàng có giá niêm yết, tự chọn; Hàng hóa cần thiết – thức ăn, quần áo, thuốc, đồ dùng học tập.
+Q: tf | Đúng hay sai?
+a) Chợ nổi: mua bán trên sông ở miền Tây. | Đ
+b) Siêu thị: đặt hàng, giao tận nhà. | S
+c) Chợ: mua bán trực tiếp, có thể mặc cả. | Đ
+d) Mua hàng qua mạng: hàng có giá niêm yết, tự chọn. | S
+E: Sửa lại – Siêu thị: hàng có giá niêm yết, tự chọn; Mua hàng qua mạng: đặt hàng, giao tận nhà.
+Q: sa | Chợ nổi họp trên sông hay trên núi?
+ANS: trên sông || sông
+E: Ví dụ chợ nổi Cái Răng.
+
 ### Bài 12. Thực hành mua bán hàng hóa
+// @soan
+> Cầm danh sách đi mua đồ, em học cách chi tiêu thông minh.
+MT: Nắm được: lựa chọn hàng hóa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Lựa chọn hàng hóa
+- Phù hợp về **giá cả và chất lượng**.
+HINH: 2-khxh/b12-1.svg | Sắp xếp các bước mua hàng.
+LT: 2. Ghi nhớ nhanh
+- **Liệt kê**: những thứ cần mua trước khi đi.
+- **Xem hạn sử dụng**: chọn hàng còn hạn.
+- **So sánh giá**: chọn hàng phù hợp số tiền.
+- **Tiền thừa**: nhận lại và kiểm tra cẩn thận.
+HINH: 2-khxh/b12-2.svg | Tóm tắt bằng hình: Liệt kê, Xem hạn sử dụng, So sánh giá, Tiền thừa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Liệt kê”? Nêu một ví dụ.
+B: Nhớ lại: Liệt kê – những thứ cần mua trước khi đi.
+KQ: Liệt kê: những thứ cần mua trước khi đi.
+GN: Liệt kê: những thứ cần mua trước khi đi.
+GN: Xem hạn sử dụng: chọn hàng còn hạn.
+GN: So sánh giá: chọn hàng phù hợp số tiền.
+Q: mc | Mua hộp sữa em cần xem
+A) màu của xe chở
+B) hạn sử dụng *
+C) tên người bán
+D) thời tiết
+E: Hàng quá hạn không dùng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) So sánh giá | chọn hàng phù hợp số tiền
+2) Liệt kê | những thứ cần mua trước khi đi
+3) Xem hạn sử dụng | chọn hàng còn hạn
+4) Tiền thừa | nhận lại và kiểm tra cẩn thận
+E: So sánh giá – chọn hàng phù hợp số tiền; Liệt kê – những thứ cần mua trước khi đi; Xem hạn sử dụng – chọn hàng còn hạn; Tiền thừa – nhận lại và kiểm tra cẩn thận.
+Q: tf | Đúng hay sai?
+a) Tiền thừa: nhận lại và kiểm tra cẩn thận. | Đ
+b) Liệt kê: chọn hàng phù hợp số tiền. | S
+c) Xem hạn sử dụng: chọn hàng còn hạn. | Đ
+d) So sánh giá: những thứ cần mua trước khi đi. | S
+E: Sửa lại – Liệt kê: những thứ cần mua trước khi đi; So sánh giá: chọn hàng phù hợp số tiền.
+Q: sa | Có 50 nghìn đồng, mua vở hết 35 nghìn đồng, em nhận lại bao nhiêu nghìn đồng?
+ANS: 15
+E: 50 − 35 = 15.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước mua hàng:
+1) Lập danh sách hàng cần mua
+2) Chọn hàng, xem giá và hạn sử dụng
+3) Trả tiền ở quầy
+4) Nhận hàng và tiền thừa
+E: Mua đúng thứ cần.
+
 ### Bài 13. Hoạt động giao thông
+// @soan
+> Ô tô, tàu hỏa, thuyền, máy bay: đường nào cũng có xe tàu chạy.
+MT: Nắm được: các loại đường giao thông; tiện ích và biển báo.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các loại đường giao thông
+- **Đường bộ, đường sắt, đường thủy, đường hàng không**.
+LT: 2. Tiện ích và biển báo
+- Giúp **đi lại, vận chuyển hàng hóa**. Biển tròn viền đỏ: **cấm**; tam giác nền vàng: **nguy hiểm**; nền xanh: **chỉ dẫn, hiệu lệnh**.
+LT: 3. Ghi nhớ nhanh
+- **Đường bộ**: ô tô, xe máy, xe đạp.
+- **Đường sắt**: tàu hỏa.
+- **Đường thủy**: thuyền, tàu, phà.
+- **Đường hàng không**: máy bay.
+- **Biển báo**: chỉ dẫn, cấm, nguy hiểm.
+HINH: 2-khxh/b13-1.svg | Tóm tắt bằng hình: Đường bộ, Đường sắt, Đường thủy, Đường hàng không, Biển báo.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Đường bộ”? Nêu một ví dụ.
+B: Nhớ lại: Đường bộ – ô tô, xe máy, xe đạp.
+KQ: Đường bộ: ô tô, xe máy, xe đạp.
+GN: Đường bộ: ô tô, xe máy, xe đạp.
+GN: Đường sắt: tàu hỏa.
+GN: Đường thủy: thuyền, tàu, phà.
+Q: mc | Tàu hỏa chạy trên đường
+A) bộ
+B) sắt *
+C) thủy
+D) hàng không
+E: Có đường ray.
+Q: mc | Biển báo hình tam giác viền đỏ, nền vàng báo
+A) cấm
+B) nguy hiểm *
+C) chỉ dẫn
+D) khu vui chơi
+E: Cần chú ý quan sát.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Biển báo | chỉ dẫn, cấm, nguy hiểm
+2) Đường thủy | thuyền, tàu, phà
+3) Đường sắt | tàu hỏa
+4) Đường bộ | ô tô, xe máy, xe đạp
+5) Đường hàng không | máy bay
+E: Biển báo – chỉ dẫn, cấm, nguy hiểm; Đường thủy – thuyền, tàu, phà; Đường sắt – tàu hỏa; Đường bộ – ô tô, xe máy, xe đạp; Đường hàng không – máy bay.
+Q: tf | Đúng hay sai?
+a) Đường bộ: ô tô, xe máy, xe đạp. | Đ
+b) Biển báo: ô tô, xe máy, xe đạp. | S
+c) Đường sắt: tàu hỏa. | Đ
+d) Đường hàng không: tàu hỏa. | S
+E: Sửa lại – Biển báo: chỉ dẫn, cấm, nguy hiểm; Đường hàng không: máy bay.
+Q: sa | Máy bay đi bằng loại đường giao thông nào?
+ANS: đường hàng không || hàng không
+E: Bay trên không.
+
 ### Bài 14. Cùng tham gia giao thông
+// @soan
+> Lên xe buýt, đi thuyền, ngồi xe máy: làm thế nào cho an toàn?
+MT: Nắm được: quy định khi đi các phương tiện; tuân thủ luật giao thông.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quy định khi đi các phương tiện
+- Lên, xuống khi xe **dừng hẳn**, ngồi ngay ngắn.
+LT: 2. Tuân thủ luật giao thông
+- Nhắc nhở bạn bè, người thân **cùng thực hiện**.
+LT: 3. Ghi nhớ nhanh
+- **Xe máy**: đội mũ, ôm chắc người lái.
+- **Xe buýt**: chờ xe dừng hẳn, không thò tay ra ngoài.
+- **Thuyền**: mặc áo phao, ngồi yên.
+- **Ô tô**: thắt dây an toàn.
+HINH: 2-khxh/b14-1.svg | Tóm tắt bằng hình: Xe máy, Xe buýt, Thuyền, Ô tô.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Xe máy”? Nêu một ví dụ.
+B: Nhớ lại: Xe máy – đội mũ, ôm chắc người lái.
+KQ: Xe máy: đội mũ, ôm chắc người lái.
+GN: Xe máy: đội mũ, ôm chắc người lái.
+GN: Xe buýt: chờ xe dừng hẳn, không thò tay ra ngoài.
+GN: Thuyền: mặc áo phao, ngồi yên.
+Q: mc | Đi xe buýt em cần
+A) thò đầu ra cửa sổ
+B) chờ xe dừng hẳn mới xuống *
+C) chạy trên xe
+D) chen lấn
+E: An toàn.
+Q: mc | Ngồi trong ô tô em cần thắt
+A) khăn quàng
+B) dây giày
+C) thắt lưng
+D) dây an toàn *
+E: Giữ an toàn khi phanh gấp.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ô tô | thắt dây an toàn
+2) Xe máy | đội mũ, ôm chắc người lái
+3) Thuyền | mặc áo phao, ngồi yên
+4) Xe buýt | chờ xe dừng hẳn, không thò tay ra ngoài
+E: Ô tô – thắt dây an toàn; Xe máy – đội mũ, ôm chắc người lái; Thuyền – mặc áo phao, ngồi yên; Xe buýt – chờ xe dừng hẳn, không thò tay ra ngoài.
+Q: tf | Đúng hay sai?
+a) Ô tô: đội mũ, ôm chắc người lái. | S
+b) Xe buýt: chờ xe dừng hẳn, không thò tay ra ngoài. | Đ
+c) Thuyền: mặc áo phao, ngồi yên. | Đ
+d) Xe máy: thắt dây an toàn. | S
+E: Sửa lại – Ô tô: thắt dây an toàn; Xe máy: đội mũ, ôm chắc người lái.
+Q: sa | Đi thuyền phải mặc gì?
+ANS: áo phao
+E: Phòng đuối nước.
+
 ### Bài 15. Ôn tập chủ đề Cộng đồng địa phương
+// @soan
+> Ôn tập chủ đề Cộng đồng địa phương.
+MT: Hệ thống hóa kiến thức: hoạt động mua bán hàng hóa; thực hành mua bán hàng hóa; hoạt động giao thông; cùng tham gia giao thông.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Hoạt động mua bán hàng hóa
+- **Chợ**: mua bán trực tiếp, có thể mặc cả.
+- **Siêu thị**: hàng có giá niêm yết, tự chọn.
+- **Chợ nổi**: mua bán trên sông ở miền Tây.
+- **Mua hàng qua mạng**: đặt hàng, giao tận nhà.
+- **Hàng hóa cần thiết**: thức ăn, quần áo, thuốc, đồ dùng học tập.
+HINH: 2-khxh/b15-1.svg | Tóm tắt bằng hình: Chợ, Siêu thị, Chợ nổi, Mua hàng qua mạng, Hàng hóa cần thiết.
+LT: 2. Thực hành mua bán hàng hóa
+- **Liệt kê**: những thứ cần mua trước khi đi.
+- **Xem hạn sử dụng**: chọn hàng còn hạn.
+- **So sánh giá**: chọn hàng phù hợp số tiền.
+- **Tiền thừa**: nhận lại và kiểm tra cẩn thận.
+HINH: 2-khxh/b15-2.svg | Tóm tắt bằng hình: Liệt kê, Xem hạn sử dụng, So sánh giá, Tiền thừa.
+LT: 3. Hoạt động giao thông
+- **Đường bộ**: ô tô, xe máy, xe đạp.
+- **Đường sắt**: tàu hỏa.
+- **Đường thủy**: thuyền, tàu, phà.
+- **Đường hàng không**: máy bay.
+- **Biển báo**: chỉ dẫn, cấm, nguy hiểm.
+HINH: 2-khxh/b15-3.svg | Tóm tắt bằng hình: Đường bộ, Đường sắt, Đường thủy, Đường hàng không, Biển báo.
+LT: 4. Cùng tham gia giao thông
+- **Xe máy**: đội mũ, ôm chắc người lái.
+- **Xe buýt**: chờ xe dừng hẳn, không thò tay ra ngoài.
+- **Thuyền**: mặc áo phao, ngồi yên.
+- **Ô tô**: thắt dây an toàn.
+DB: Dạng 1. Hoạt động mua bán hàng hóa
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Thực hành mua bán hàng hóa
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Hoạt động giao thông
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Cùng tham gia giao thông
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Chợ”? Nêu một ví dụ.
+B: Nhớ lại: Chợ – mua bán trực tiếp, có thể mặc cả.
+KQ: Chợ: mua bán trực tiếp, có thể mặc cả.
+VD: Em hiểu thế nào về “Liệt kê”? Nêu một ví dụ.
+B: Nhớ lại: Liệt kê – những thứ cần mua trước khi đi.
+KQ: Liệt kê: những thứ cần mua trước khi đi.
+VD: Em hiểu thế nào về “Đường bộ”? Nêu một ví dụ.
+B: Nhớ lại: Đường bộ – ô tô, xe máy, xe đạp.
+KQ: Đường bộ: ô tô, xe máy, xe đạp.
+GN: Chợ: mua bán trực tiếp, có thể mặc cả.
+GN: Liệt kê: những thứ cần mua trước khi đi.
+GN: Đường bộ: ô tô, xe máy, xe đạp.
+GN: Xe máy: đội mũ, ôm chắc người lái.
+Q: mc | Hàng hóa nào cần thiết hằng ngày?
+A) Trang sức
+B) Đồ chơi điện tử
+C) Gạo *
+D) Tranh quý
+E: Dùng nấu cơm.
+Q: tf | Đúng hay sai?
+a) Tiền thừa: nhận lại và kiểm tra cẩn thận. | Đ
+b) Liệt kê: chọn hàng phù hợp số tiền. | S
+c) Xem hạn sử dụng: chọn hàng còn hạn. | Đ
+d) So sánh giá: những thứ cần mua trước khi đi. | S
+E: Sửa lại – Liệt kê: những thứ cần mua trước khi đi; So sánh giá: chọn hàng phù hợp số tiền.
+Q: sa | Máy bay đi bằng loại đường giao thông nào?
+ANS: đường hàng không || hàng không
+E: Bay trên không.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ô tô | thắt dây an toàn
+2) Xe máy | đội mũ, ôm chắc người lái
+3) Thuyền | mặc áo phao, ngồi yên
+4) Xe buýt | chờ xe dừng hẳn, không thò tay ra ngoài
+E: Ô tô – thắt dây an toàn; Xe máy – đội mũ, ôm chắc người lái; Thuyền – mặc áo phao, ngồi yên; Xe buýt – chờ xe dừng hẳn, không thò tay ra ngoài.
+Q: mc | Ở đâu hàng hóa có giá niêm yết và khách tự chọn?
+A) Chợ nổi
+B) Bệnh viện
+C) Siêu thị *
+D) Trường học
+E: Tính tiền ở quầy.
+Q: sa | Có 50 nghìn đồng, mua vở hết 35 nghìn đồng, em nhận lại bao nhiêu nghìn đồng?
+ANS: 15
+E: 50 − 35 = 15.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước mua hàng:
+1) Lập danh sách hàng cần mua
+2) Chọn hàng, xem giá và hạn sử dụng
+3) Trả tiền ở quầy
+4) Nhận hàng và tiền thừa
+E: Mua đúng thứ cần.
+Q: mc | Ngồi trong ô tô em cần thắt
+A) khăn quàng
+B) dây giày
+C) thắt lưng
+D) dây an toàn *
+E: Giữ an toàn khi phanh gấp.
+Q: tf | Đúng hay sai?
+a) Chợ nổi: mua bán trên sông ở miền Tây. | Đ
+b) Siêu thị: đặt hàng, giao tận nhà. | S
+c) Chợ: mua bán trực tiếp, có thể mặc cả. | Đ
+d) Mua hàng qua mạng: hàng có giá niêm yết, tự chọn. | S
+E: Sửa lại – Siêu thị: hàng có giá niêm yết, tự chọn; Mua hàng qua mạng: đặt hàng, giao tận nhà.
+
 # 2 | khxh | Đạo đức 2
 ## Chủ đề 1. Quê hương em
 ### Bài 1. Vẻ đẹp quê hương em
+// @soan
+> Quê hương em có dòng sông, cánh đồng và những người hiền hậu.
+MT: Nắm được: vẻ đẹp quê hương; địa chỉ quê hương.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vẻ đẹp quê hương
+- Đẹp ở **thiên nhiên** và **con người**.
+LT: 2. Địa chỉ quê hương
+- Em nhớ tên **thôn (tổ dân phố), xã (phường), tỉnh (thành phố)**.
+LT: 3. Ghi nhớ nhanh
+- **Thiên nhiên**: sông, núi, biển, cánh đồng.
+- **Con người**: chăm chỉ, thân thiện, mến khách.
+- **Di tích, lễ hội**: đình, chùa, hội làng.
+- **Đặc sản**: món ăn riêng của quê hương.
+HINH: 2-khxh/ddb1-1.svg | Tóm tắt bằng hình: Thiên nhiên, Con người, Di tích, lễ hội, Đặc sản.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thiên nhiên”? Nêu một ví dụ.
+B: Nhớ lại: Thiên nhiên – sông, núi, biển, cánh đồng.
+KQ: Thiên nhiên: sông, núi, biển, cánh đồng.
+GN: Thiên nhiên: sông, núi, biển, cánh đồng.
+GN: Con người: chăm chỉ, thân thiện, mến khách.
+GN: Di tích, lễ hội: đình, chùa, hội làng.
+Q: mc | Đâu là cảnh đẹp thiên nhiên?
+A) Nhà máy
+B) Siêu thị
+C) Bãi rác
+D) Vịnh Hạ Long *
+E: Di sản thiên nhiên thế giới.
+Q: mc | Đức tính đáng quý của người dân quê hương là
+A) lười biếng
+B) ích kỉ
+C) hung dữ
+D) chăm chỉ, thật thà *
+E: Con người đáng yêu.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Di tích, lễ hội | đình, chùa, hội làng
+2) Con người | chăm chỉ, thân thiện, mến khách
+3) Thiên nhiên | sông, núi, biển, cánh đồng
+4) Đặc sản | món ăn riêng của quê hương
+E: Di tích, lễ hội – đình, chùa, hội làng; Con người – chăm chỉ, thân thiện, mến khách; Thiên nhiên – sông, núi, biển, cánh đồng; Đặc sản – món ăn riêng của quê hương.
+Q: tf | Đúng hay sai?
+a) Thiên nhiên: chăm chỉ, thân thiện, mến khách. | S
+b) Đặc sản: món ăn riêng của quê hương. | Đ
+c) Con người: món ăn riêng của quê hương. | S
+d) Di tích, lễ hội: đình, chùa, hội làng. | Đ
+E: Sửa lại – Thiên nhiên: sông, núi, biển, cánh đồng; Con người: chăm chỉ, thân thiện, mến khách.
+Q: sa | Quê hương là nơi em sinh ra và lớn lên. Đúng hay sai?
+ANS: đúng
+E: Nơi gắn bó với gia đình.
+
 ### Bài 2. Em yêu quê hương
+// @soan
+> Yêu quê hương bằng những việc làm nhỏ mỗi ngày.
+MT: Nắm được: thể hiện tình yêu quê hương; việc nên tránh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Thể hiện tình yêu quê hương
+- Chăm sóc, **bảo vệ thiên nhiên**, kính trọng, biết ơn người có công.
+LT: 2. Việc nên tránh
+- Phá hoại **di tích**, chê bai quê hương.
+LT: 3. Ghi nhớ nhanh
+- **Giữ sạch đường làng**: nhặt rác, trồng hoa.
+- **Chăm ngoan học giỏi**: góp phần xây dựng quê hương.
+- **Thăm di tích**: biết ơn người có công.
+- **Giúp đỡ mọi người**: gia đình khó khăn.
+HINH: 2-khxh/ddb2-1.svg | Tóm tắt bằng hình: Giữ sạch đường làng, Chăm ngoan học giỏi, Thăm di tích, Giúp đỡ mọi người.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Giữ sạch đường làng”? Nêu một ví dụ.
+B: Nhớ lại: Giữ sạch đường làng – nhặt rác, trồng hoa.
+KQ: Giữ sạch đường làng: nhặt rác, trồng hoa.
+GN: Giữ sạch đường làng: nhặt rác, trồng hoa.
+GN: Chăm ngoan học giỏi: góp phần xây dựng quê hương.
+GN: Thăm di tích: biết ơn người có công.
+Q: mc | Việc nào thể hiện tình yêu quê hương?
+A) Tham gia trồng cây ở làng *
+B) Vứt rác xuống sông
+C) Vẽ lên tường đình
+D) Bẻ hoa công viên
+E: Làm quê hương xanh đẹp.
+Q: mc | Đi xa, người ta thường nhớ
+A) quê hương *
+B) bãi rác
+C) đường tắc
+D) tiếng ồn
+E: Tình cảm tự nhiên.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thăm di tích | biết ơn người có công
+2) Giúp đỡ mọi người | gia đình khó khăn
+3) Giữ sạch đường làng | nhặt rác, trồng hoa
+4) Chăm ngoan học giỏi | góp phần xây dựng quê hương
+E: Thăm di tích – biết ơn người có công; Giúp đỡ mọi người – gia đình khó khăn; Giữ sạch đường làng – nhặt rác, trồng hoa; Chăm ngoan học giỏi – góp phần xây dựng quê hương.
+Q: tf | Đúng hay sai?
+a) Giữ sạch đường làng: nhặt rác, trồng hoa. | Đ
+b) Thăm di tích: biết ơn người có công. | Đ
+c) Giúp đỡ mọi người: góp phần xây dựng quê hương. | S
+d) Chăm ngoan học giỏi: gia đình khó khăn. | S
+E: Sửa lại – Giúp đỡ mọi người: gia đình khó khăn; Chăm ngoan học giỏi: góp phần xây dựng quê hương.
+Q: sa | Em có nên khắc tên lên tường di tích không? (có/không)
+ANS: không
+E: Làm hỏng di tích.
+
 ## Chủ đề 2. Kính trọng thầy giáo, cô giáo và yêu quý bạn bè
 ### Bài 3. Kính trọng thầy giáo, cô giáo
+// @soan
+> Thầy cô như người lái đò đưa em qua sông tri thức.
+MT: Nắm được: vì sao kính trọng thầy cô?; việc em làm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao kính trọng thầy cô?
+- Thầy cô **dạy chữ, dạy điều hay**, yêu thương học sinh.
+LT: 2. Việc em làm
+- Học chăm, lễ phép, **hỏi thăm** khi thầy cô ốm.
+LT: 3. Ghi nhớ nhanh
+- **Chào hỏi**: lễ phép khi gặp thầy cô.
+- **Chú ý nghe giảng**: tôn trọng công sức thầy cô.
+- **Ngày 20/11**: Ngày Nhà giáo Việt Nam.
+- **Vâng lời**: làm theo lời thầy cô dạy.
+HINH: 2-khxh/ddb3-1.svg | Tóm tắt bằng hình: Chào hỏi, Chú ý nghe giảng, Ngày 20/11, Vâng lời.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chào hỏi”? Nêu một ví dụ.
+B: Nhớ lại: Chào hỏi – lễ phép khi gặp thầy cô.
+KQ: Chào hỏi: lễ phép khi gặp thầy cô.
+GN: Chào hỏi: lễ phép khi gặp thầy cô.
+GN: Chú ý nghe giảng: tôn trọng công sức thầy cô.
+GN: Ngày 20/11: Ngày Nhà giáo Việt Nam.
+Q: mc | Ngày Nhà giáo Việt Nam là
+A) 8/3
+B) 1/6
+C) 5/9
+D) 20/11 *
+E: Dịp tri ân thầy cô.
+Q: mc | Gặp thầy giáo cũ trên đường, em
+A) dừng lại chào thầy *
+B) đi thẳng
+C) trốn
+D) gọi to tên thầy
+E: Lễ phép.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chú ý nghe giảng | tôn trọng công sức thầy cô
+2) Vâng lời | làm theo lời thầy cô dạy
+3) Ngày 20/11 | Ngày Nhà giáo Việt Nam
+4) Chào hỏi | lễ phép khi gặp thầy cô
+E: Chú ý nghe giảng – tôn trọng công sức thầy cô; Vâng lời – làm theo lời thầy cô dạy; Ngày 20/11 – Ngày Nhà giáo Việt Nam; Chào hỏi – lễ phép khi gặp thầy cô.
+Q: tf | Đúng hay sai?
+a) Ngày 20/11: Ngày Nhà giáo Việt Nam. | Đ
+b) Chú ý nghe giảng: Ngày Nhà giáo Việt Nam. | S
+c) Vâng lời: làm theo lời thầy cô dạy. | Đ
+d) Chào hỏi: tôn trọng công sức thầy cô. | S
+E: Sửa lại – Chú ý nghe giảng: tôn trọng công sức thầy cô; Chào hỏi: lễ phép khi gặp thầy cô.
+Q: sa | “Nhất tự vi sư, bán tự vi sư” (một chữ cũng là thầy) nhắc ta biết ơn ai?
+ANS: thầy cô || thầy cô giáo || thầy
+E: Tôn sư trọng đạo.
+
 ### Bài 4. Yêu quý bạn bè
+// @soan
+> Có bạn cùng học, cùng chơi, ngày nào cũng vui.
+MT: Nắm được: yêu quý bạn bè; vì sao?.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Yêu quý bạn bè
+- **Quan tâm, giúp đỡ**, tôn trọng bạn.
+LT: 2. Vì sao?
+- Bạn bè giúp ta **vui hơn, học tốt hơn**.
+LT: 3. Ghi nhớ nhanh
+- **Chia sẻ**: đồ chơi, niềm vui nỗi buồn.
+- **Giúp đỡ**: khi bạn gặp khó khăn.
+- **Lời nói đẹp**: không trêu chọc, đặt biệt danh xấu.
+- **Đoàn kết**: cùng nhau tiến bộ.
+HINH: 2-khxh/ddb4-1.svg | Tóm tắt bằng hình: Chia sẻ, Giúp đỡ, Lời nói đẹp, Đoàn kết.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chia sẻ”? Nêu một ví dụ.
+B: Nhớ lại: Chia sẻ – đồ chơi, niềm vui nỗi buồn.
+KQ: Chia sẻ: đồ chơi, niềm vui nỗi buồn.
+GN: Chia sẻ: đồ chơi, niềm vui nỗi buồn.
+GN: Giúp đỡ: khi bạn gặp khó khăn.
+GN: Lời nói đẹp: không trêu chọc, đặt biệt danh xấu.
+Q: mc | Bạn quên bút chì màu, em
+A) cho bạn mượn *
+B) chê bạn
+C) mách cô
+D) cười bạn
+E: Chia sẻ với bạn.
+Q: mc | Bạn mới chuyển đến còn bỡ ngỡ, em nên
+A) làm quen, rủ bạn chơi *
+B) xa lánh
+C) trêu chọc
+D) nhìn từ xa
+E: Thân thiện.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Giúp đỡ | khi bạn gặp khó khăn
+2) Lời nói đẹp | không trêu chọc, đặt biệt danh xấu
+3) Đoàn kết | cùng nhau tiến bộ
+4) Chia sẻ | đồ chơi, niềm vui nỗi buồn
+E: Giúp đỡ – khi bạn gặp khó khăn; Lời nói đẹp – không trêu chọc, đặt biệt danh xấu; Đoàn kết – cùng nhau tiến bộ; Chia sẻ – đồ chơi, niềm vui nỗi buồn.
+Q: tf | Đúng hay sai?
+a) Giúp đỡ: khi bạn gặp khó khăn. | Đ
+b) Đoàn kết: khi bạn gặp khó khăn. | S
+c) Lời nói đẹp: không trêu chọc, đặt biệt danh xấu. | Đ
+d) Chia sẻ: khi bạn gặp khó khăn. | S
+E: Sửa lại – Đoàn kết: cùng nhau tiến bộ; Chia sẻ: đồ chơi, niềm vui nỗi buồn.
+Q: sa | Bạn nghỉ ốm, em nên hỏi thăm hay chê bạn lười?
+ANS: hỏi thăm
+E: Quan tâm bạn.
+
 ## Chủ đề 3. Quý trọng thời gian
 ### Bài 5. Quý trọng thời gian
+// @soan
+> Thời gian trôi qua không bao giờ trở lại.
+MT: Nắm được: vì sao quý trọng thời gian?; cách sử dụng hợp lí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao quý trọng thời gian?
+- Thời gian **đã qua không lấy lại được**.
+LT: 2. Cách sử dụng hợp lí
+- Làm việc **theo thời gian biểu**, việc hôm nay chớ để ngày mai.
+LT: 3. Ghi nhớ nhanh
+- **Lập kế hoạch**: việc nào trước, việc nào sau.
+- **Đúng giờ**: không để người khác chờ.
+- **Không lãng phí**: xem ti vi, chơi điện tử quá lâu.
+- **Tận dụng**: học, giúp gia đình, vui chơi hợp lí.
+HINH: 2-khxh/ddb5-1.svg | Tóm tắt bằng hình: Lập kế hoạch, Đúng giờ, Không lãng phí, Tận dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Lập kế hoạch”? Nêu một ví dụ.
+B: Nhớ lại: Lập kế hoạch – việc nào trước, việc nào sau.
+KQ: Lập kế hoạch: việc nào trước, việc nào sau.
+GN: Lập kế hoạch: việc nào trước, việc nào sau.
+GN: Đúng giờ: không để người khác chờ.
+GN: Không lãng phí: xem ti vi, chơi điện tử quá lâu.
+Q: mc | Câu nào khuyên quý trọng thời gian?
+A) “Việc hôm nay chớ để ngày mai.” *
+B) “Ăn quả nhớ kẻ trồng cây.”
+C) “Lá lành đùm lá rách.”
+D) “Đói cho sạch, rách cho thơm.”
+E: Không trì hoãn.
+Q: mc | Bạn nào biết quý thời gian?
+A) Bạn chơi điện tử cả buổi
+B) Bạn hẹn 8 giờ, 9 giờ mới đến
+C) Bạn làm xong bài rồi mới chơi *
+D) Bạn ngủ nướng đến trưa
+E: Sắp xếp hợp lí.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Không lãng phí | xem ti vi, chơi điện tử quá lâu
+2) Tận dụng | học, giúp gia đình, vui chơi hợp lí
+3) Đúng giờ | không để người khác chờ
+4) Lập kế hoạch | việc nào trước, việc nào sau
+E: Không lãng phí – xem ti vi, chơi điện tử quá lâu; Tận dụng – học, giúp gia đình, vui chơi hợp lí; Đúng giờ – không để người khác chờ; Lập kế hoạch – việc nào trước, việc nào sau.
+Q: tf | Đúng hay sai?
+a) Đúng giờ: không để người khác chờ. | Đ
+b) Không lãng phí: xem ti vi, chơi điện tử quá lâu. | Đ
+c) Tận dụng: việc nào trước, việc nào sau. | S
+d) Lập kế hoạch: xem ti vi, chơi điện tử quá lâu. | S
+E: Sửa lại – Tận dụng: học, giúp gia đình, vui chơi hợp lí; Lập kế hoạch: việc nào trước, việc nào sau.
+Q: sa | Một giờ có bao nhiêu phút?
+ANS: 60
+E: Hãy dùng thật tốt.
+
 ## Chủ đề 4. Nhận lỗi và sửa lỗi
 ### Bài 6. Nhận lỗi và sửa lỗi
+// @soan
+> Ai cũng có lúc mắc lỗi. Dũng cảm nhận lỗi là điều đáng khen.
+MT: Nắm được: vì sao cần nhận lỗi, sửa lỗi?.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao cần nhận lỗi, sửa lỗi?
+- Giúp em **tiến bộ**, được mọi người tin yêu, tha thứ.
+HINH: 2-khxh/ddb6-1.svg | Sắp xếp các bước nhận và sửa lỗi.
+LT: 2. Ghi nhớ nhanh
+- **Nhận lỗi**: tự giác nói ra lỗi của mình.
+- **Xin lỗi**: chân thành.
+- **Sửa lỗi**: khắc phục hậu quả.
+- **Bài học**: không lặp lại lỗi.
+HINH: 2-khxh/ddb6-2.svg | Tóm tắt bằng hình: Nhận lỗi, Xin lỗi, Sửa lỗi, Bài học.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhận lỗi”? Nêu một ví dụ.
+B: Nhớ lại: Nhận lỗi – tự giác nói ra lỗi của mình.
+KQ: Nhận lỗi: tự giác nói ra lỗi của mình.
+GN: Nhận lỗi: tự giác nói ra lỗi của mình.
+GN: Xin lỗi: chân thành.
+GN: Sửa lỗi: khắc phục hậu quả.
+Q: mc | Em đá bóng làm vỡ chậu cây nhà bác Tư, em
+A) xin lỗi bác và báo bố mẹ *
+B) chạy trốn
+C) đổ cho bạn
+D) giả vờ không biết
+E: Dũng cảm nhận lỗi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Sửa lỗi | khắc phục hậu quả
+2) Bài học | không lặp lại lỗi
+3) Xin lỗi | chân thành
+4) Nhận lỗi | tự giác nói ra lỗi của mình
+E: Sửa lỗi – khắc phục hậu quả; Bài học – không lặp lại lỗi; Xin lỗi – chân thành; Nhận lỗi – tự giác nói ra lỗi của mình.
+Q: tf | Đúng hay sai?
+a) Nhận lỗi: tự giác nói ra lỗi của mình. | Đ
+b) Sửa lỗi: khắc phục hậu quả. | Đ
+c) Xin lỗi: tự giác nói ra lỗi của mình. | S
+d) Bài học: chân thành. | S
+E: Sửa lại – Xin lỗi: chân thành; Bài học: không lặp lại lỗi.
+Q: sa | Sau khi xin lỗi, em còn cần làm gì với lỗi của mình?
+ANS: sửa lỗi || sửa
+E: Lời nói đi đôi với việc làm.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước nhận và sửa lỗi:
+1) Dừng lại, nhận ra lỗi
+2) Nói lời xin lỗi chân thành
+3) Sửa lỗi, khắc phục hậu quả
+4) Hứa và thực hiện không lặp lại
+E: Bốn bước.
+
 ## Chủ đề 5. Bảo quản đồ dùng cá nhân và gia đình
 ### Bài 7. Bảo quản đồ dùng cá nhân
+// @soan
+> Sách vở, bút thước là bạn thân của em. Đừng để bạn bị đau!
+MT: Nắm được: bảo quản đồ dùng cá nhân; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bảo quản đồ dùng cá nhân
+- Sắp xếp **ngăn nắp**, giữ sạch, dùng cẩn thận.
+LT: 2. Ý nghĩa
+- **Bền đẹp**, tiết kiệm tiền của bố mẹ.
+LT: 3. Ghi nhớ nhanh
+- **Bọc sách vở**: giữ sạch, bền.
+- **Đậy nắp bút**: mực không khô.
+- **Cất đúng chỗ**: không thất lạc.
+- **Lau giày, giặt cặp**: sạch đẹp.
+HINH: 2-khxh/ddb7-1.svg | Tóm tắt bằng hình: Bọc sách vở, Đậy nắp bút, Cất đúng chỗ, Lau giày, giặt cặp.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Bọc sách vở”? Nêu một ví dụ.
+B: Nhớ lại: Bọc sách vở – giữ sạch, bền.
+KQ: Bọc sách vở: giữ sạch, bền.
+GN: Bọc sách vở: giữ sạch, bền.
+GN: Đậy nắp bút: mực không khô.
+GN: Cất đúng chỗ: không thất lạc.
+Q: mc | Dùng xong bút màu em nên
+A) vứt trên bàn
+B) bẻ đôi
+C) đậy nắp, cất vào hộp *
+D) để ngoài nắng
+E: Bút dùng được lâu.
+Q: mc | Việc nào chưa đúng?
+A) Bọc vở
+B) Vẽ bậy lên bìa sách *
+C) Lau bàn học
+D) Gấp áo
+E: Làm hỏng sách.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lau giày, giặt cặp | sạch đẹp
+2) Đậy nắp bút | mực không khô
+3) Bọc sách vở | giữ sạch, bền
+4) Cất đúng chỗ | không thất lạc
+E: Lau giày, giặt cặp – sạch đẹp; Đậy nắp bút – mực không khô; Bọc sách vở – giữ sạch, bền; Cất đúng chỗ – không thất lạc.
+Q: tf | Đúng hay sai?
+a) Bọc sách vở: giữ sạch, bền. | Đ
+b) Lau giày, giặt cặp: giữ sạch, bền. | S
+c) Đậy nắp bút: mực không khô. | Đ
+d) Cất đúng chỗ: mực không khô. | S
+E: Sửa lại – Lau giày, giặt cặp: sạch đẹp; Cất đúng chỗ: không thất lạc.
+Q: sa | Bảo quản đồ dùng giúp tiết kiệm gì của bố mẹ?
+ANS: tiền || tiền bạc
+E: Không phải mua mới.
+
 ### Bài 8. Bảo quản đồ dùng gia đình
+// @soan
+> Bàn ghế, tủ lạnh, ti vi: cả nhà cùng dùng, cả nhà cùng giữ.
+MT: Nắm được: bảo quản đồ dùng gia đình; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bảo quản đồ dùng gia đình
+- Dùng **đúng cách**, nhẹ nhàng.
+LT: 2. Ý nghĩa
+- Đồ bền, **an toàn**, tiết kiệm.
+LT: 3. Ghi nhớ nhanh
+- **Tủ lạnh**: đóng nhẹ cửa, không mở lâu.
+- **Tắt ti vi, quạt**: khi không dùng.
+- **Lau chùi**: bàn ghế, tủ.
+- **Ghế, giường**: không nhảy lên, tránh hỏng.
+HINH: 2-khxh/ddb8-1.svg | Tóm tắt bằng hình: Tủ lạnh, Tắt ti vi, quạt, Lau chùi, Ghế, giường.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tủ lạnh”? Nêu một ví dụ.
+B: Nhớ lại: Tủ lạnh – đóng nhẹ cửa, không mở lâu.
+KQ: Tủ lạnh: đóng nhẹ cửa, không mở lâu.
+GN: Tủ lạnh: đóng nhẹ cửa, không mở lâu.
+GN: Tắt ti vi, quạt: khi không dùng.
+GN: Lau chùi: bàn ghế, tủ.
+Q: mc | Xem ti vi xong, em
+A) để bật
+B) tắt ti vi *
+C) đập điều khiển
+D) kéo dây điện
+E: Tiết kiệm điện, bền máy.
+Q: mc | Em trai vẽ lên tường nhà, em nên
+A) nhắc em và đưa giấy cho em vẽ *
+B) vẽ cùng
+C) mắng em
+D) kệ em
+E: Hướng dẫn em nhẹ nhàng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tủ lạnh | đóng nhẹ cửa, không mở lâu
+2) Lau chùi | bàn ghế, tủ
+3) Tắt ti vi, quạt | khi không dùng
+4) Ghế, giường | không nhảy lên, tránh hỏng
+E: Tủ lạnh – đóng nhẹ cửa, không mở lâu; Lau chùi – bàn ghế, tủ; Tắt ti vi, quạt – khi không dùng; Ghế, giường – không nhảy lên, tránh hỏng.
+Q: tf | Đúng hay sai?
+a) Tủ lạnh: khi không dùng. | S
+b) Tắt ti vi, quạt: khi không dùng. | Đ
+c) Lau chùi: không nhảy lên, tránh hỏng. | S
+d) Ghế, giường: không nhảy lên, tránh hỏng. | Đ
+E: Sửa lại – Tủ lạnh: đóng nhẹ cửa, không mở lâu; Lau chùi: bàn ghế, tủ.
+Q: sa | Lấy đồ trong tủ lạnh xong, em đóng hay mở cửa tủ?
+ANS: đóng
+E: Giữ lạnh, tiết kiệm điện.
+
 ## Chủ đề 6. Thể hiện cảm xúc bản thân
 ### Bài 9. Cảm xúc của em
+// @soan
+> Vui, buồn, giận, sợ: mỗi cảm xúc là một “vị khách” ghé thăm em.
+MT: Nắm được: cảm xúc tích cực và tiêu cực; ảnh hưởng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cảm xúc tích cực và tiêu cực
+- **Tích cực**: vui, hào hứng, tự tin. **Tiêu cực**: buồn, giận, lo lắng. Ai cũng có những cảm xúc ấy, đó là điều **bình thường**.
+LT: 2. Ảnh hưởng
+- Cảm xúc tích cực giúp em **khỏe, học tốt**.
+LT: 3. Ghi nhớ nhanh
+- **Vui**: khi được khen, được chơi với bạn.
+- **Buồn**: khi chia tay bạn.
+- **Tức giận**: khi bị trêu chọc.
+- **Lo lắng, sợ hãi**: khi gặp điều lạ, nguy hiểm.
+- **Yêu thương**: khi được quan tâm.
+HINH: 2-khxh/ddb9-1.svg | Tóm tắt bằng hình: Vui, Buồn, Tức giận, Lo lắng, sợ hãi, Yêu thương.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vui”? Nêu một ví dụ.
+B: Nhớ lại: Vui – khi được khen, được chơi với bạn.
+KQ: Vui: khi được khen, được chơi với bạn.
+GN: Vui: khi được khen, được chơi với bạn.
+GN: Buồn: khi chia tay bạn.
+GN: Tức giận: khi bị trêu chọc.
+Q: mc | Khi được cô khen em thường thấy
+A) vui *
+B) tức giận
+C) sợ hãi
+D) buồn
+E: Cảm xúc tích cực.
+Q: mc | Khi buồn em nên
+A) đập đồ đạc
+B) quát em bé
+C) trách bạn bè
+D) kể với người thân *
+E: Chia sẻ giúp em vui hơn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vui | khi được khen, được chơi với bạn
+2) Lo lắng, sợ hãi | khi gặp điều lạ, nguy hiểm
+3) Tức giận | khi bị trêu chọc
+4) Buồn | khi chia tay bạn
+5) Yêu thương | khi được quan tâm
+E: Vui – khi được khen, được chơi với bạn; Lo lắng, sợ hãi – khi gặp điều lạ, nguy hiểm; Tức giận – khi bị trêu chọc; Buồn – khi chia tay bạn; Yêu thương – khi được quan tâm.
+Q: tf | Đúng hay sai?
+a) Tức giận: khi bị trêu chọc. | Đ
+b) Lo lắng, sợ hãi: khi chia tay bạn. | S
+c) Vui: khi chia tay bạn. | S
+d) Yêu thương: khi được quan tâm. | Đ
+E: Sửa lại – Lo lắng, sợ hãi: khi gặp điều lạ, nguy hiểm; Vui: khi được khen, được chơi với bạn.
+Q: sa | “Lo lắng” là cảm xúc tích cực hay tiêu cực?
+ANS: tiêu cực
+E: Cần chia sẻ để nhẹ lòng.
+
 ### Bài 10. Kiềm chế cảm xúc tiêu cực
+// @soan
+> Khi giận, hãy hít thở thật sâu và đếm đến mười.
+MT: Nắm được: vì sao cần kiềm chế?.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao cần kiềm chế?
+- Nóng giận dễ **nói, làm điều sai**, gây tổn thương.
+HINH: 2-khxh/ddb10-1.svg | Sắp xếp các việc nên làm khi đang tức giận.
+LT: 2. Ghi nhớ nhanh
+- **Hít thở sâu**: giúp bình tĩnh.
+- **Đếm 1 đến 10**: dừng lại trước khi nói.
+- **Đi chỗ khác**: tránh cãi nhau.
+- **Chia sẻ**: nói với người tin tưởng.
+- **Vẽ, nghe nhạc**: làm dịu cảm xúc.
+HINH: 2-khxh/ddb10-2.svg | Tóm tắt bằng hình: Hít thở sâu, Đếm 1 đến 10, Đi chỗ khác, Chia sẻ, Vẽ, nghe nhạc.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Hít thở sâu”? Nêu một ví dụ.
+B: Nhớ lại: Hít thở sâu – giúp bình tĩnh.
+KQ: Hít thở sâu: giúp bình tĩnh.
+GN: Hít thở sâu: giúp bình tĩnh.
+GN: Đếm 1 đến 10: dừng lại trước khi nói.
+GN: Đi chỗ khác: tránh cãi nhau.
+Q: mc | Bạn làm đổ nước vào vở em, em nên
+A) đánh bạn
+B) bình tĩnh nói với bạn *
+C) xé vở bạn
+D) hét lên
+E: Kiềm chế cơn giận.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hít thở sâu | giúp bình tĩnh
+2) Chia sẻ | nói với người tin tưởng
+3) Đi chỗ khác | tránh cãi nhau
+4) Vẽ, nghe nhạc | làm dịu cảm xúc
+5) Đếm 1 đến 10 | dừng lại trước khi nói
+E: Hít thở sâu – giúp bình tĩnh; Chia sẻ – nói với người tin tưởng; Đi chỗ khác – tránh cãi nhau; Vẽ, nghe nhạc – làm dịu cảm xúc; Đếm 1 đến 10 – dừng lại trước khi nói.
+Q: tf | Đúng hay sai?
+a) Đếm 1 đến 10: dừng lại trước khi nói. | Đ
+b) Chia sẻ: dừng lại trước khi nói. | S
+c) Vẽ, nghe nhạc: làm dịu cảm xúc. | Đ
+d) Đi chỗ khác: làm dịu cảm xúc. | S
+E: Sửa lại – Chia sẻ: nói với người tin tưởng; Đi chỗ khác: tránh cãi nhau.
+Q: sa | Khi giận em nên hít thở sâu hay gấp?
+ANS: sâu || hít thở sâu
+E: Giúp bình tĩnh.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các việc nên làm khi đang tức giận:
+1) Dừng lại, chưa nói gì
+2) Hít thở sâu, đếm đến 10
+3) Suy nghĩ bình tĩnh
+4) Nhẹ nhàng nói ra điều mình không hài lòng
+E: Dừng – thở – nghĩ – nói.
+
 ## Chủ đề 7. Tìm kiếm sự hỗ trợ
 ### Bài 11. Tìm kiếm sự hỗ trợ khi ở nhà
+// @soan
+> Ở nhà một mình mà có chuyện, em cần biết nhờ ai.
+MT: Nắm được: khi nào cần hỗ trợ?; cách tìm hỗ trợ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khi nào cần hỗ trợ?
+- Khi **đau ốm, có cháy, người lạ gõ cửa**, bị thương.
+LT: 2. Cách tìm hỗ trợ
+- Gọi điện, gọi to, nói **rõ tên, địa chỉ, sự việc**.
+LT: 3. Ghi nhớ nhanh
+- **Người thân**: ông bà, bố mẹ, anh chị.
+- **Hàng xóm tin cậy**: khi bố mẹ vắng nhà.
+- **Số 113**: công an.
+- **Số 114**: cứu hỏa.
+- **Số 115**: cấp cứu y tế.
+HINH: 2-khxh/ddb11-1.svg | Tóm tắt bằng hình: Người thân, Hàng xóm tin cậy, Số 113, Số 114, Số 115.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Người thân”? Nêu một ví dụ.
+B: Nhớ lại: Người thân – ông bà, bố mẹ, anh chị.
+KQ: Người thân: ông bà, bố mẹ, anh chị.
+GN: Người thân: ông bà, bố mẹ, anh chị.
+GN: Hàng xóm tin cậy: khi bố mẹ vắng nhà.
+GN: Số 113: công an.
+Q: mc | Nhà bị cháy, em gọi số
+A) 114 *
+B) 113
+C) 115
+D) 111
+E: Cứu hỏa.
+Q: mc | Người lạ gõ cửa khi em ở nhà một mình, em
+A) không mở cửa, gọi cho bố mẹ *
+B) mở cửa ngay
+C) ra ngoài xem
+D) mời vào nhà
+E: An toàn là trên hết.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Người thân | ông bà, bố mẹ, anh chị
+2) Số 113 | công an
+3) Số 114 | cứu hỏa
+4) Hàng xóm tin cậy | khi bố mẹ vắng nhà
+5) Số 115 | cấp cứu y tế
+E: Người thân – ông bà, bố mẹ, anh chị; Số 113 – công an; Số 114 – cứu hỏa; Hàng xóm tin cậy – khi bố mẹ vắng nhà; Số 115 – cấp cứu y tế.
+Q: tf | Đúng hay sai?
+a) Số 115: khi bố mẹ vắng nhà. | S
+b) Số 113: khi bố mẹ vắng nhà. | S
+c) Hàng xóm tin cậy: khi bố mẹ vắng nhà. | Đ
+d) Số 114: cứu hỏa. | Đ
+E: Sửa lại – Số 115: cấp cứu y tế; Số 113: công an.
+Q: sa | Bà bị ngất, em gọi số mấy?
+ANS: 115
+E: Cấp cứu y tế.
+
 ### Bài 12. Tìm kiếm sự hỗ trợ khi ở trường
+// @soan
+> Ở trường gặp khó khăn, thầy cô và bạn bè luôn sẵn sàng giúp em.
+MT: Nắm được: tình huống cần hỗ trợ; cách tìm hỗ trợ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tình huống cần hỗ trợ
+- Bị **bắt nạt**, bị đau, mất đồ, không hiểu bài.
+LT: 2. Cách tìm hỗ trợ
+- **Bình tĩnh**, nói rõ việc cần giúp, cảm ơn khi được giúp.
+LT: 3. Ghi nhớ nhanh
+- **Thầy cô giáo**: khi bị bắt nạt, không hiểu bài.
+- **Phòng y tế**: khi đau, bị thương.
+- **Bác bảo vệ**: khi gặp người lạ.
+- **Bạn bè**: khi quên đồ dùng.
+HINH: 2-khxh/ddb12-1.svg | Tóm tắt bằng hình: Thầy cô giáo, Phòng y tế, Bác bảo vệ, Bạn bè.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thầy cô giáo”? Nêu một ví dụ.
+B: Nhớ lại: Thầy cô giáo – khi bị bắt nạt, không hiểu bài.
+KQ: Thầy cô giáo: khi bị bắt nạt, không hiểu bài.
+GN: Thầy cô giáo: khi bị bắt nạt, không hiểu bài.
+GN: Phòng y tế: khi đau, bị thương.
+GN: Bác bảo vệ: khi gặp người lạ.
+Q: mc | Bị bạn lớn bắt nạt, em cần
+A) im lặng chịu đựng
+B) đánh lại
+C) nghỉ học
+D) báo ngay thầy cô, bố mẹ *
+E: Đừng giấu một mình.
+Q: mc | Bị đau bụng trong giờ học, em
+A) cố chịu
+B) khóc to
+C) tự về nhà
+D) xin phép cô đến phòng y tế *
+E: Được chăm sóc kịp thời.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bác bảo vệ | khi gặp người lạ
+2) Bạn bè | khi quên đồ dùng
+3) Phòng y tế | khi đau, bị thương
+4) Thầy cô giáo | khi bị bắt nạt, không hiểu bài
+E: Bác bảo vệ – khi gặp người lạ; Bạn bè – khi quên đồ dùng; Phòng y tế – khi đau, bị thương; Thầy cô giáo – khi bị bắt nạt, không hiểu bài.
+Q: tf | Đúng hay sai?
+a) Bác bảo vệ: khi bị bắt nạt, không hiểu bài. | S
+b) Bạn bè: khi quên đồ dùng. | Đ
+c) Thầy cô giáo: khi quên đồ dùng. | S
+d) Phòng y tế: khi đau, bị thương. | Đ
+E: Sửa lại – Bác bảo vệ: khi gặp người lạ; Thầy cô giáo: khi bị bắt nạt, không hiểu bài.
+Q: sa | Khi được giúp đỡ, em nói lời gì?
+ANS: cảm ơn || lời cảm ơn
+E: Thể hiện sự biết ơn.
+
 ### Bài 13. Tìm kiếm sự hỗ trợ ở nơi công cộng
+// @soan
+> Lạc bố mẹ giữa siêu thị đông người, em phải làm sao?
+MT: Nắm được: tình huống cần hỗ trợ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tình huống cần hỗ trợ
+- **Bị lạc, bị người lạ làm phiền**, bị ngã, mất đồ.
+HINH: 2-khxh/ddb13-1.svg | Sắp xếp việc cần làm khi bị lạc.
+LT: 2. Ghi nhớ nhanh
+- **Đứng yên tại chỗ**: để bố mẹ dễ tìm.
+- **Nhân viên, bảo vệ, công an**: người có thể giúp.
+- **Số điện thoại**: của bố mẹ, em cần nhớ.
+- **Không đi theo người lạ**: dù họ nói biết bố mẹ.
+HINH: 2-khxh/ddb13-2.svg | Tóm tắt bằng hình: Đứng yên tại chỗ, Nhân viên, bảo vệ, công an, Số điện thoại, Không đi theo người lạ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Đứng yên tại chỗ”? Nêu một ví dụ.
+B: Nhớ lại: Đứng yên tại chỗ – để bố mẹ dễ tìm.
+KQ: Đứng yên tại chỗ: để bố mẹ dễ tìm.
+GN: Đứng yên tại chỗ: để bố mẹ dễ tìm.
+GN: Nhân viên, bảo vệ, công an: người có thể giúp.
+GN: Số điện thoại: của bố mẹ, em cần nhớ.
+Q: mc | Bị lạc ở công viên, em nên nhờ
+A) người lạ rủ đi theo
+B) chú bảo vệ *
+C) bạn nhỏ khác
+D) không ai
+E: Người mặc đồng phục làm nhiệm vụ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhân viên, bảo vệ, công an | người có thể giúp
+2) Đứng yên tại chỗ | để bố mẹ dễ tìm
+3) Số điện thoại | của bố mẹ, em cần nhớ
+4) Không đi theo người lạ | dù họ nói biết bố mẹ
+E: Nhân viên, bảo vệ, công an – người có thể giúp; Đứng yên tại chỗ – để bố mẹ dễ tìm; Số điện thoại – của bố mẹ, em cần nhớ; Không đi theo người lạ – dù họ nói biết bố mẹ.
+Q: tf | Đúng hay sai?
+a) Nhân viên, bảo vệ, công an: người có thể giúp. | Đ
+b) Số điện thoại: người có thể giúp. | S
+c) Đứng yên tại chỗ: để bố mẹ dễ tìm. | Đ
+d) Không đi theo người lạ: để bố mẹ dễ tìm. | S
+E: Sửa lại – Số điện thoại: của bố mẹ, em cần nhớ; Không đi theo người lạ: dù họ nói biết bố mẹ.
+Q: sa | Em cần nhớ thuộc số gì để gọi được cho bố mẹ?
+ANS: số điện thoại || điện thoại || số điện thoại của bố mẹ
+E: Rất quan trọng khi bị lạc.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp việc cần làm khi bị lạc:
+1) Bình tĩnh, đứng yên tại chỗ
+2) Quan sát tìm bố mẹ
+3) Nhờ bảo vệ, nhân viên giúp gọi điện
+4) Chờ bố mẹ đến đón
+E: Không đi lang thang.
+
 ## Chủ đề 8. Tuân thủ quy định nơi công cộng
 ### Bài 14. Tìm hiểu quy định nơi công cộng
+// @soan
+> Công viên, bệnh viện, rạp phim: mỗi nơi có quy định riêng.
+MT: Nắm được: quy định nơi công cộng; biển hiệu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quy định nơi công cộng
+- Để mọi người **an toàn, văn minh, thoải mái**.
+LT: 2. Biển hiệu
+- Đọc và làm theo **biển báo**: cấm hút thuốc, đi nhẹ nói khẽ, cấm hái hoa.
+LT: 3. Ghi nhớ nhanh
+- **Nơi công cộng**: công viên, bệnh viện, bến xe, thư viện.
+- **Xếp hàng**: không chen lấn.
+- **Giữ trật tự**: nói khẽ, không làm ồn.
+- **Không xả rác**: bỏ đúng nơi.
+- **Hoa, cỏ**: không hái, không giẫm lên.
+HINH: 2-khxh/ddb14-1.svg | Tóm tắt bằng hình: Nơi công cộng, Xếp hàng, Giữ trật tự, Không xả rác, Hoa, cỏ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nơi công cộng”? Nêu một ví dụ.
+B: Nhớ lại: Nơi công cộng – công viên, bệnh viện, bến xe, thư viện.
+KQ: Nơi công cộng: công viên, bệnh viện, bến xe, thư viện.
+GN: Nơi công cộng: công viên, bệnh viện, bến xe, thư viện.
+GN: Xếp hàng: không chen lấn.
+GN: Giữ trật tự: nói khẽ, không làm ồn.
+Q: mc | Ở bệnh viện em cần
+A) đi nhẹ, nói khẽ *
+B) chạy nhảy
+C) hát to
+D) vứt rác
+E: Người bệnh cần yên tĩnh.
+Q: mc | Biển “Không giẫm lên cỏ” thường có ở
+A) lớp học
+B) nhà bếp
+C) xe buýt
+D) công viên *
+E: Bảo vệ thảm cỏ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Không xả rác | bỏ đúng nơi
+2) Giữ trật tự | nói khẽ, không làm ồn
+3) Hoa, cỏ | không hái, không giẫm lên
+4) Xếp hàng | không chen lấn
+5) Nơi công cộng | công viên, bệnh viện, bến xe, thư viện
+E: Không xả rác – bỏ đúng nơi; Giữ trật tự – nói khẽ, không làm ồn; Hoa, cỏ – không hái, không giẫm lên; Xếp hàng – không chen lấn; Nơi công cộng – công viên, bệnh viện, bến xe, thư viện.
+Q: tf | Đúng hay sai?
+a) Xếp hàng: không chen lấn. | Đ
+b) Giữ trật tự: công viên, bệnh viện, bến xe, thư viện. | S
+c) Hoa, cỏ: không chen lấn. | S
+d) Không xả rác: bỏ đúng nơi. | Đ
+E: Sửa lại – Giữ trật tự: nói khẽ, không làm ồn; Hoa, cỏ: không hái, không giẫm lên.
+Q: sa | Mua vé xem phim, em cần chen lấn hay xếp hàng?
+ANS: xếp hàng
+E: Văn minh, lịch sự.
+
 ### Bài 15. Em tuân thủ quy định nơi công cộng
+// @soan
+> Người văn minh là người biết nghĩ đến người khác ở nơi công cộng.
+MT: Nắm được: tuân thủ quy định; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tuân thủ quy định
+- Thực hiện **tự giác**, kể cả khi không ai nhìn thấy.
+LT: 2. Ý nghĩa
+- Môi trường **sạch đẹp**, mọi người vui vẻ.
+LT: 3. Ghi nhớ nhanh
+- **Nhường ghế**: cho người già, em nhỏ, phụ nữ có thai.
+- **Nhắc nhở lịch sự**: khi thấy người làm sai.
+- **Bỏ rác đúng nơi**: giữ sạch chung.
+- **Đồ dùng chung**: giữ gìn ghế đá, xích đu.
+HINH: 2-khxh/ddb15-1.svg | Tóm tắt bằng hình: Nhường ghế, Nhắc nhở lịch sự, Bỏ rác đúng nơi, Đồ dùng chung.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhường ghế”? Nêu một ví dụ.
+B: Nhớ lại: Nhường ghế – cho người già, em nhỏ, phụ nữ có thai.
+KQ: Nhường ghế: cho người già, em nhỏ, phụ nữ có thai.
+GN: Nhường ghế: cho người già, em nhỏ, phụ nữ có thai.
+GN: Nhắc nhở lịch sự: khi thấy người làm sai.
+GN: Bỏ rác đúng nơi: giữ sạch chung.
+Q: mc | Trên xe buýt có cụ già đứng, em
+A) ngồi im
+B) giả vờ ngủ
+C) nhìn ra cửa sổ
+D) nhường ghế cho cụ *
+E: Hành động đẹp.
+Q: mc | Tuân thủ quy định khi
+A) chỉ khi có bảo vệ
+B) chỉ khi bố mẹ nhắc
+C) không cần
+D) mọi lúc, kể cả không ai nhìn *
+E: Tự giác.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhường ghế | cho người già, em nhỏ, phụ nữ có thai
+2) Nhắc nhở lịch sự | khi thấy người làm sai
+3) Đồ dùng chung | giữ gìn ghế đá, xích đu
+4) Bỏ rác đúng nơi | giữ sạch chung
+E: Nhường ghế – cho người già, em nhỏ, phụ nữ có thai; Nhắc nhở lịch sự – khi thấy người làm sai; Đồ dùng chung – giữ gìn ghế đá, xích đu; Bỏ rác đúng nơi – giữ sạch chung.
+Q: tf | Đúng hay sai?
+a) Nhắc nhở lịch sự: giữ sạch chung. | S
+b) Bỏ rác đúng nơi: giữ sạch chung. | Đ
+c) Đồ dùng chung: giữ gìn ghế đá, xích đu. | Đ
+d) Nhường ghế: giữ sạch chung. | S
+E: Sửa lại – Nhắc nhở lịch sự: khi thấy người làm sai; Nhường ghế: cho người già, em nhỏ, phụ nữ có thai.
+Q: sa | Thấy bạn hái hoa công viên, em nên khuyên bạn hay hái cùng?
+ANS: khuyên bạn || khuyên
+E: Hoa để mọi người ngắm.

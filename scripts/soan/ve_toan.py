@@ -132,7 +132,7 @@ def bang(tieu, dong, rong=None, co=18):
     return s
 
 def bd_cot(ten, ds, dv=''):
-    M = max(v for _, v in ds); b = max(1, next(k for k in (1, 2, 5, 10, 20, 50, 100, 200, 500) if M / k <= 6)); top = (math.ceil(M / b)) * b; s = S(640, 320); f = lambda v: 262 - v * 200 / top
+    M = max(v for _, v in ds); b = max(1, next(k for k in (1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000) if M / k <= 6)); top = (math.ceil(M / b)) * b; s = S(640, 320); f = lambda v: 262 - v * 200 / top
     s.chu(320, 28, ten, 19, X['xanh'], b=True); s.mui(80, 262, 80, 42); s.mui(80, 262, 620, 262)
     for v in range(0, top + 1, b): s.duong(80, f(v), 600, f(v), '#d9e2dc', 1); s.chu(70, f(v) + 6, fmt(v), 15, a='end')
     if dv: s.chu(90, 50, '(%s)' % dv, 14, X['xam'], 'start')

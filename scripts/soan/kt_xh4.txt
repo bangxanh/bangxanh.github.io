@@ -1,0 +1,240 @@
+F 4-khxh|Lịch sử và Địa lí 4
+B 1|Bản đồ, tranh ảnh, hiện vật: “chìa khóa” mở cánh cửa Lịch sử và Địa lí.
+K Bản đồ, lược đồ=hình vẽ thu nhỏ bề mặt Trái Đất hoặc một khu vực=🗺️;Bảng số liệu=trình bày số liệu theo hàng, cột=📊;Biểu đồ=thể hiện trực quan số liệu=📈;Trục thời gian=sắp xếp sự kiện theo thời gian=⏳;Hiện vật, tranh ảnh=giúp hình dung sự kiện=🏺
+L Một số phương tiện học tập::Đọc bản đồ: xem **tên, chú giải (kí hiệu), tỉ lệ, phương hướng** (phía trên thường là hướng bắc).
+D hh('B320,40 N320,200 T220,120 D420,120 O320,120','BN TD',t='Bắc@365,40;Nam@365,212;Tây@175,126;Đông@475,126',g='BOD')|Phương hướng trên bản đồ
+O Sắp xếp các bước đọc bản đồ:|Đọc tên bản đồ;Đọc phần chú giải;Tìm đối tượng dựa vào kí hiệu;Xác định vị trí, phương hướng|Bắt đầu từ tên bản đồ.
+M Trên bản đồ, phía trên thường là hướng|Bắc;Nam;Đông;Tây|Quy ước chung.
+S Phần giải thích các kí hiệu trên bản đồ gọi là gì?|chú giải / bảng chú giải|Giúp đọc bản đồ.
+M Để biết các sự kiện diễn ra trước, sau ta dùng|trục thời gian;bản đồ;biểu đồ quạt;quả địa cầu|Sắp theo thời gian.
+B 2|Địa phương em nằm ở đâu trên bản đồ Việt Nam? Có núi, sông, biển nào?
+K Vị trí địa lí=tiếp giáp những tỉnh, thành phố nào=📍;Tự nhiên=địa hình, khí hậu, sông hồ=⛰️;Hoạt động kinh tế=nông nghiệp, công nghiệp, dịch vụ, du lịch=🏭;Bảo vệ môi trường=trồng cây, phân loại rác, tiết kiệm nước=♻️
+L Vị trí, thiên nhiên::Dựa vào **bản đồ hành chính Việt Nam mới** (34 đơn vị cấp tỉnh) để xác định vị trí địa phương em.
+L Kinh tế và môi trường::Kể **hoạt động kinh tế** chính, nêu việc làm bảo vệ môi trường.
+O Sắp xếp các bước tìm hiểu về địa phương em:|Xác định vị trí trên bản đồ;Tìm hiểu địa hình, khí hậu, sông ngòi;Kể các hoạt động kinh tế;Viết bài giới thiệu|Có thể hỏi thầy cô, người thân.
+M Nguồn đáng tin cậy để tìm hiểu về tỉnh em là|cổng thông tin điện tử của tỉnh;tin đồn;bình luận trên mạng;quảng cáo|Thông tin chính thức.
+S Từ ngày 1/7/2025, chính quyền địa phương nước ta tổ chức theo mấy cấp?|2|Cấp tỉnh và cấp xã.
+T Viết 4 – 5 câu giới thiệu thiên nhiên hoặc hoạt động kinh tế nổi bật ở địa phương em.|Nêu tên địa phương, vị trí trên bản đồ.//Kể 1 – 2 nét nổi bật về thiên nhiên.//Kể hoạt động kinh tế chính.//Nêu cảm nghĩ và việc em làm để bảo vệ môi trường.
+B 3|Món ăn, lễ hội, bài hát dân gian: hồn quê nằm trong những điều bình dị.
+K Món ăn=đặc sản gắn với địa phương=🍲;Lễ hội=tưởng nhớ người có công, cầu mùa=🏮;Phong tục=nếp sống lâu đời=🎎;Danh nhân=người có công với đất nước, địa phương=🎖️;Phát huy=tìm hiểu, giới thiệu, tham gia lễ hội=📣
+L Văn hóa truyền thống::Nhà ở, trang phục, **ẩm thực, lễ hội, nghề truyền thống**.
+L Danh nhân địa phương::Sưu tầm chuyện kể, **tên đường, tên trường** mang tên danh nhân.
+M Việc giữ gìn văn hóa truyền thống là|học hát dân ca của quê hương;chê trang phục truyền thống;phá di tích;bỏ lễ hội|Phát huy bản sắc.
+S Người có tài đức, đóng góp lớn được lưu danh gọi là gì?|danh nhân|Ví dụ: Chu Văn An.
+V Em sẽ giới thiệu một lễ hội quê em như thế nào?|Tên lễ hội, thời gian, địa điểm.//Hoạt động chính: phần lễ và phần hội.//Ý nghĩa của lễ hội.|Trình bày theo ba ý.
+B 4|Đỉnh Phan-xi-păng cao nhất Đông Dương nằm ở vùng núi phía Bắc.
+K Địa hình=đồi núi là chủ yếu, có dãy Hoàng Liên Sơn cao, đồ sộ=⛰️;Phan-xi-păng=cao 3 143 m, “nóc nhà Đông Dương”=🏔️;Khí hậu=có mùa đông lạnh nhất cả nước=❄️;Sông ngòi=nhiều thác ghềnh, tiềm năng thủy điện: sông Hồng, sông Đà=🌊;Khó khăn=lũ quét, sạt lở, rét đậm=⚠️
+L Vị trí, địa hình::Giáp **Trung Quốc, Lào** và vùng Đồng bằng Bắc Bộ. Trung du có đồi dạng **bát úp**.
+D bd_cot('Độ cao một số đỉnh núi (m)',[('Phan-xi-păng',3143),('Ngọc Linh',2598),('Chư Yang Sin',2442),('Ba Vì',1296),('Bà Đen',986)])|Phan-xi-păng cao nhất nước ta
+L Khí hậu, sông ngòi, ảnh hưởng::Thuận lợi trồng **chè, cây ăn quả**, làm thủy điện, khai khoáng.
+M Đỉnh núi cao nhất nước ta là|Phan-xi-păng;Ba Vì;Bà Đen;Yên Tử|Cao 3 143 m.
+S Dãy núi cao và đồ sộ nhất nước ta tên là gì?|Hoàng Liên Sơn|Ở vùng Trung du và miền núi phía Bắc.
+M Mùa đông ở vùng này|lạnh nhất cả nước;nóng quanh năm;không có mùa đông;mưa bão nhiều nhất|Ảnh hưởng gió mùa Đông Bắc.
+B 5|Ruộng bậc thang như những nấc thang lên trời.
+K Dân tộc=Mường, Thái, Dao, Mông, Tày, Nùng, Kinh…=👨‍👩‍👧;Dân cư=thưa thớt, vùng thấp đông hơn vùng cao=🏘️;Ruộng bậc thang=trồng lúa nước trên sườn núi=🌾;Thủy điện=Hòa Bình, Sơn La, Lai Châu=💡;Khoáng sản=a-pa-tít, than, sắt, đồng=⛏️
+L Dân cư::Phân bố **không đều**.
+L Hoạt động sản xuất::Khai thác tự nhiên hợp lí, trồng **chè, hồi, quế**.
+M Nhà máy thủy điện Hòa Bình và Sơn La xây trên sông|Đà;Hồng;Lô;Cầu|Hai nhà máy thủy điện lớn của nước ta.
+M Làm ruộng bậc thang nhằm|giữ nước, chống xói mòn để trồng lúa trên núi;nuôi cá biển;tạo chỗ trượt cỏ;làm đường cho ô tô|Kinh nghiệm quý của đồng bào.
+S Người dân vùng cao xẻ sườn núi thành từng bậc để trồng lúa, gọi là ruộng gì?|ruộng bậc thang / bậc thang|Nổi tiếng ở Mù Cang Chải, Sa Pa.
+B 6|Điệu xòe, hát Then, chợ phiên vùng cao rực rỡ sắc màu.
+K Hát Then=của người Tày, Nùng, Thái, UNESCO ghi danh năm 2019=🪕;Múa xòe Thái=UNESCO ghi danh năm 2021=💃;Chợ phiên=nơi mua bán, gặp gỡ, giao lưu=🛖;Lễ hội Lồng Tồng=xuống đồng, cầu mùa của người Tày, Nùng=🌱;Lễ hội Gầu Tào=cầu phúc của người Mông=🎏
+L Lễ hội, hát, múa::Nhiều lễ hội tổ chức vào **mùa xuân**.
+L Chợ phiên::Họp vào **những ngày nhất định**, bán hàng thổ cẩm, nông sản.
+M Hát Then thường đệm bằng nhạc cụ|đàn tính;đàn bầu;trống cơm;đàn tranh|Đàn tính của người Tày.
+S Múa xòe là nét văn hóa đặc sắc của dân tộc nào?|Thái|UNESCO ghi danh năm 2021.
+M Lễ hội “xuống đồng” của người Tày, Nùng là|Lồng Tồng;Gầu Tào;Cồng chiêng;Chol Chnam Thmay|Cầu mùa màng tốt tươi.
+B 7|Dù ai đi ngược về xuôi, nhớ ngày giỗ Tổ mồng mười tháng ba.
+K Đền Hùng=trên núi Nghĩa Lĩnh, tỉnh Phú Thọ=⛩️;Giỗ Tổ=mùng 10 tháng 3 âm lịch=📅;Phần lễ=dâng hương, rước kiệu, tế lễ=🕯️;Phần hội=hát Xoan, đánh trống đồng, gói bánh chưng=🥁;Tín ngưỡng thờ cúng Hùng Vương=UNESCO ghi danh năm 2012=🌏
+L Khu di tích Đền Hùng::Gồm đền **Hạ, Trung, Thượng, Giếng**, lăng Hùng Vương.
+L Lễ giỗ Tổ::Thể hiện truyền thống **uống nước nhớ nguồn**, đoàn kết dân tộc.
+M Giỗ Tổ Hùng Vương vào ngày|10 tháng 3 âm lịch;2 tháng 9;15 tháng 8 âm lịch;30 tháng 4|Người lao động cả nước được nghỉ lễ.
+S Đền Hùng ở tỉnh nào?|Phú Thọ|Đất Tổ Hùng Vương.
+M Lễ giỗ Tổ nhắc nhở chúng ta|nhớ ơn các vua Hùng dựng nước;vui chơi;mua sắm;nghỉ ngơi|Lòng biết ơn tổ tiên.
+B 8|Vựa lúa phía Bắc được phù sa sông Hồng bồi đắp hàng nghìn năm.
+K Vị trí=phía bắc nước ta, giáp vịnh Bắc Bộ=📍;Địa hình=khá bằng phẳng, do phù sa sông Hồng, sông Thái Bình bồi đắp=🌾;Đê sông=ngăn lũ, chia đồng bằng thành nhiều ô=🧱;Khí hậu=nhiệt đới gió mùa, mùa đông lạnh=🌦️;Đất phù sa=màu mỡ, thuận lợi trồng lúa=🟤
+L Vị trí, địa hình::Đồng bằng lớn thứ **hai** cả nước, dạng hình **tam giác**, đỉnh ở Việt Trì.
+D hh('A210,40 B480,110 C330,215','AB BC CA',t='Việt Trì@135,46;giáp biển@478,180;đồng bằng@335,122',to='ABC')|Đồng bằng Bắc Bộ có dạng hình tam giác (sơ đồ đơn giản)
+L Khí hậu, sông ngòi, đất::Sông nhiều nước vào **mùa hạ**.
+M Đồng bằng Bắc Bộ do phù sa sông nào bồi đắp?|Sông Hồng và sông Thái Bình;Sông Tiền và sông Hậu;Sông Mã và sông Chu;Sông Đồng Nai và sông Bé|Hai hệ thống sông lớn.
+S Người dân đắp gì dọc hai bờ sông để ngăn lũ?|đê / đê sông|Hệ thống đê có từ lâu đời.
+B 9|Làng quê Bắc Bộ: lũy tre xanh, mái đình cong, nghề gốm, nghề lụa.
+K Dân cư=đông đúc bậc nhất cả nước, chủ yếu là người Kinh=👥;Trồng lúa nước=kinh nghiệm lâu đời, vựa lúa thứ hai=🌾;Nghề thủ công=gốm Bát Tràng, lụa Vạn Phúc, tranh Đông Hồ=🏺;Hệ thống đê=công trình lớn, ngăn lũ=🧱
+L Dân cư::Thuận lợi: **nguồn lao động dồi dào**; khó khăn: thiếu nhà ở, việc làm, môi trường.
+L Sản xuất::Các bước trồng lúa: **làm đất → gieo mạ → cấy → chăm sóc → gặt**.
+O Sắp xếp các công đoạn trồng lúa nước:|Làm đất;Gieo mạ, cấy lúa;Chăm sóc;Gặt, tuốt và phơi thóc|Theo thứ tự.
+M Làng nghề nổi tiếng về lụa là|Vạn Phúc;Bát Tràng;Đông Hồ;Chu Đậu|Thuộc Hà Nội.
+S Làng Đông Hồ (Bắc Ninh) nổi tiếng với nghề làm gì: tranh hay gốm?|tranh|Tranh dân gian Đông Hồ.
+B 10|Cây đa, giếng nước, sân đình và hội làng rộn ràng tiếng trống.
+K Làng quê truyền thống=lũy tre, cổng làng, giếng nước, cây đa=🎋;Đình làng=thờ Thành hoàng, nơi hội họp=🏯;Hội Gióng=đền Phù Đổng, đền Sóc (Hà Nội), UNESCO 2010=🐎;Hội Lim=hát quan họ ở Bắc Ninh=🎶;Hội chùa Hương=lễ hội lớn đầu xuân=🛶
+L Làng quê::Người dân sống **quây quần**, đoàn kết. Ngày nay làng quê đổi mới nhiều.
+L Lễ hội::Thường vào **mùa xuân, mùa thu**, có phần lễ và phần hội.
+M Đình làng thường là nơi thờ|Thành hoàng;Phật;Khổng Tử;Bà Chúa Xứ|Người có công lập làng, giúp dân.
+S Hội Gióng tưởng nhớ vị thánh nào?|Thánh Gióng / Phù Đổng Thiên Vương / Gióng|Đánh giặc Ân.
+M Dân ca quan họ là đặc sản văn hóa của vùng|Kinh Bắc (Bắc Ninh);Huế;Cần Thơ;Nghệ An|UNESCO ghi danh năm 2009.
+B 11|Dòng sông đỏ nặng phù sa đã nuôi dưỡng một nền văn minh rực rỡ.
+K Sông Hồng=bắt nguồn từ Trung Quốc, đổ ra vịnh Bắc Bộ=🌊;Văn minh sông Hồng=gắn với nước Văn Lang, Âu Lạc=🏛️;Trống đồng Đông Sơn=thành tựu tiêu biểu=🥁;Đời sống=trồng lúa nước, ở nhà sàn, ăn trầu, xăm mình=🏠;Các tên gọi=sông Cái, Nhị Hà, Nhĩ Hà=🏷️
+L Sông Hồng::Chảy qua nhiều tỉnh phía Bắc, bồi đắp phù sa cho Đồng bằng Bắc Bộ.
+L Văn minh sông Hồng::Ra đời cách nay khoảng **2 700 năm**; thành Cổ Loa, nỏ Liên Châu.
+M Thành tựu tiêu biểu của văn minh sông Hồng là|trống đồng Đông Sơn;kim tự tháp;Vạn Lí Trường Thành;tháp Chăm|Đỉnh cao đúc đồng.
+S Nhà nước đầu tiên của nước ta có tên là gì?|Văn Lang|Do vua Hùng đứng đầu.
+M Lương thực chính của người Việt cổ là|lúa gạo;lúa mì;ngô;khoai tây|Gạo nếp, gạo tẻ.
+B 12|Năm 1010, vua Lý Thái Tổ dời kinh đô về Đại La và đặt tên là Thăng Long – rồng bay lên.
+K Năm 1010=Lý Thái Tổ dời đô từ Hoa Lư ra Đại La, đổi tên Thăng Long=🐉;Chiếu dời đô=văn bản nêu lí do dời đô=📜;Các tên gọi=Đại La, Thăng Long, Đông Đô, Đông Kinh, Hà Nội=🏷️;Hoàng thành Thăng Long=Di sản Thế giới năm 2010=🏯;Hà Nội ngày nay=Thủ đô, trung tâm chính trị, văn hóa, kinh tế=🏙️
+L Vị trí, lịch sử::Nằm ở trung tâm Đồng bằng Bắc Bộ, bên **sông Hồng**.
+D bang(['Thời gian','Tên gọi'],[['Trước 1010','Đại La'],['1010 (nhà Lý)','Thăng Long'],['1397 (cuối nhà Trần)','Đông Đô'],['1430 (nhà Hậu Lê)','Đông Kinh'],['1831 (nhà Nguyễn)','Hà Nội']])|Tên gọi Thăng Long – Hà Nội qua một số thời kì
+L Hà Nội – trung tâm::Truyền thuyết **Hồ Gươm**; chiến thắng “Hà Nội – Điện Biên Phủ trên không” năm 1972.
+M Vua dời đô về Thăng Long là|Lý Thái Tổ;Lê Lợi;Đinh Tiên Hoàng;Trần Nhân Tông|Năm 1010.
+S Thăng Long nghĩa là con vật nào bay lên?|rồng / con rồng|Thăng: bay lên, Long: rồng.
+O Sắp xếp các tên gọi theo thời gian xuất hiện:|Đại La;Thăng Long;Đông Đô;Hà Nội|Từ xưa đến nay.
+B 13|Trường đại học đầu tiên của Việt Nam, nơi rùa đá đội bia tiến sĩ.
+K Văn Miếu=xây năm 1070, thờ Khổng Tử=🏛️;Quốc Tử Giám=năm 1076, nơi đào tạo con vua, quan và người tài=🎓;Khuê Văn Các=biểu tượng của Thủ đô Hà Nội=🌟;82 bia tiến sĩ=Di sản tư liệu thế giới=🪨;Truyền thống=hiếu học, tôn sư trọng đạo=📚
+L Kiến trúc::Gồm Văn Miếu Môn, Đại Trung Môn, **Khuê Văn Các**, giếng Thiên Quang, bia tiến sĩ, khu Đại Thành.
+L Ý nghĩa::Thể hiện truyền thống **hiếu học**. Cần giữ gìn: không xoa đầu rùa, viết vẽ lên bia.
+M Quốc Tử Giám được coi là|trường đại học đầu tiên của Việt Nam;chợ lớn nhất Thăng Long;cung điện của vua Lý;pháo đài chống giặc|Thành lập năm 1076.
+S Có bao nhiêu tấm bia tiến sĩ được lưu giữ ở Văn Miếu – Quốc Tử Giám?|82|UNESCO ghi danh Di sản tư liệu.
+M Khi tham quan không nên|xoa đầu rùa đá;chụp ảnh lưu niệm;đọc thông tin;giữ trật tự|Làm mòn hiện vật.
+R 14|1,4,5,7,8,9,12,13|Ôn tập các vùng phía Bắc.
+B 15|Dải đất miền Trung hẹp ngang, trước mặt là biển, sau lưng là núi; xa hơn là Tây Nguyên đất đỏ ba dan.
+K Vị trí=từ Thanh Hóa đến Khánh Hòa, Lâm Đồng, gồm cả Tây Nguyên=📍;Dãy Trường Sơn=ở phía tây dải đất miền Trung=⛰️;Đồng bằng ven biển=nhỏ, hẹp=🌾;Tây Nguyên=các cao nguyên xếp tầng, đất đỏ ba dan=🟥;Khí hậu ven biển=mưa nhiều cuối năm, gió Tây khô nóng, nhiều bão=🌀;Khí hậu Tây Nguyên=một mùa mưa, một mùa khô=🌦️
+L Thiên nhiên ven biển::Biển nhiều **bãi tắm, đảo, quần đảo Hoàng Sa (thành phố Đà Nẵng), Trường Sa (tỉnh Khánh Hòa)**. Phong Nha – Kẻ Bàng là Di sản thiên nhiên thế giới.
+L Thiên nhiên Tây Nguyên::Cao nguyên Kon Tum, Pleiku, Đắk Lắk, Lâm Viên…; **rừng** nhiều gỗ quý; mùa khô thiếu nước.
+M Loại đất chủ yếu ở Tây Nguyên là|đất đỏ ba dan;đất phù sa;đất mặn;đất phèn|Tơi xốp, thích hợp cây công nghiệp.
+M Thiên tai thường gặp ở ven biển miền Trung là|bão, lũ;động đất mạnh;núi lửa;tuyết rơi dày|Mưa bão dồn vào cuối năm.
+S Quần đảo Trường Sa thuộc tỉnh nào?|Khánh Hòa|Đặc khu Trường Sa, tỉnh Khánh Hòa.
+B 16|Làm muối, đánh cá, trồng cà phê: sức sống của miền biển và đại ngàn.
+K Dân cư ven biển=Kinh, Chăm, Thái, Mường, Bru – Vân Kiều…=👨‍👩‍👧;Dân cư Tây Nguyên=Gia Rai, Ê Đê, Ba Na, Cơ Ho…, mật độ thấp=🏘️;Kinh tế biển=đánh bắt, nuôi thủy sản, làm muối, du lịch, cảng biển=🚢;Cây công nghiệp=cà phê, hồ tiêu, cao su, chè=☕;Thủy điện=Ialy, Sê San, Buôn Kuốp=💡;Chăn nuôi=trâu, bò=🐂
+L Kinh tế biển::Làm muối nhiều do **nắng, ít mưa**: Sa Huỳnh, Cà Ná.
+L Sản xuất ở Tây Nguyên::Trồng **cà phê** nhiều nhất cả nước; cần bảo vệ rừng.
+M Cây công nghiệp được trồng nhiều nhất ở Tây Nguyên là|cà phê;lúa nước;dừa;mía|Hợp đất đỏ ba dan.
+M Hoạt động kinh tế biển là|đánh bắt cá;trồng cà phê;nuôi voi;khai thác than|Lợi thế vùng ven biển.
+S Buôn Ma Thuột nổi tiếng là “thủ phủ” của loại cây nào?|cà phê|Tỉnh Đắk Lắk.
+B 17|Dân ca ví, giặm; lễ hội Ka-tê; nhà rông cao vút giữa buôn làng.
+K Di sản=Hội An, Mỹ Sơn, Huế, Thành nhà Hồ, Phong Nha – Kẻ Bàng=🏛️;Dân ca ví, giặm Nghệ Tĩnh=UNESCO ghi danh năm 2014=🎵;Lễ hội Ka-tê=của người Chăm=🏮;Lễ hội Cầu Ngư=của ngư dân ven biển=🐳;Nhà rông=ngôi nhà chung của buôn làng Tây Nguyên=🛖;Thổ cẩm=trang phục hoa văn rực rỡ=🧵
+L Vùng đất của các di sản::Là nơi tập trung nhiều **di sản thế giới**.
+L Văn hóa Tây Nguyên::Nhà rông là nơi **hội họp, tiếp khách, tổ chức lễ hội**.
+M Lễ hội Cầu Ngư mong|đánh bắt được nhiều cá, bình an;có tuyết rơi;trồng được chè;xây nhà mới|Của ngư dân ven biển.
+S Ngôi nhà chung của buôn làng Tây Nguyên có mái cao vút gọi là nhà gì?|nhà rông / rông|Niềm tự hào của buôn làng.
+M Lễ hội Ka-tê là của người|Chăm;Tày;Mông;Khmer|Tưởng nhớ các vị thần, tổ tiên.
+B 18|Từ N’Trang Lơng đến anh hùng Núp: đất và người kiên trung.
+K N’Trang Lơng=lãnh đạo người M’nông chống Pháp đầu thế kỉ XX=🏹;Anh hùng Núp=người Ba Na, đánh Pháp bằng bẫy chông, đá=🎖️;Phan Bội Châu, Phan Châu Trinh=nhà yêu nước quê miền Trung=📚;Chủ tịch Hồ Chí Minh=quê Nghệ An=⭐;Chiến thắng Buôn Ma Thuột=tháng 3 năm 1975=🚩
+L Trong kháng chiến chống Pháp::Đồng bào Tây Nguyên dùng **chông, bẫy đá** đánh giặc.
+L Trong kháng chiến chống Mỹ::Chiến thắng **Buôn Ma Thuột** (3/1975) mở đầu Tổng tiến công mùa xuân 1975.
+M Anh hùng Núp là người dân tộc|Ba Na;Ê Đê;Kinh;Chăm|Nhân vật trong tác phẩm “Đất nước đứng lên”.
+S Quê hương của Chủ tịch Hồ Chí Minh ở tỉnh nào?|Nghệ An|Làng Sen, Kim Liên.
+M Chiến thắng mở đầu cuộc Tổng tiến công mùa xuân 1975 là|Buôn Ma Thuột;Điện Biên Phủ;Chi Lăng;Bạch Đằng|Tháng 3 năm 1975.
+B 19|Sông Hương, núi Ngự và những cung điện trầm mặc của triều Nguyễn.
+K Cố đô Huế=kinh đô triều Nguyễn (1802 – 1945)=👑;Kinh thành Huế=Ngọ Môn, điện Thái Hòa, Tử Cấm Thành=🏯;Lăng tẩm=lăng Minh Mạng, Tự Đức, Khải Định=⚱️;Di sản thế giới=UNESCO ghi danh năm 1993=🌏;Nhã nhạc cung đình=di sản phi vật thể, năm 2003=🎼;Thành phố Huế=trực thuộc Trung ương từ 1/1/2025=🏙️
+L Vẻ đẹp Cố đô::Sông **Hương**, núi **Ngự Bình**, chùa Thiên Mụ.
+L Bảo tồn::Trùng tu di tích, **giữ vệ sinh**, giới thiệu với du khách.
+M Quần thể di tích Cố đô Huế được UNESCO ghi danh năm|1993;2003;1999;2010|Di sản thế giới đầu tiên của Việt Nam.
+S Dòng sông thơ mộng chảy qua thành phố Huế là sông gì?|Hương / sông Hương|Bên cạnh núi Ngự.
+M Huế là kinh đô của triều|Nguyễn;Lý;Trần;Hậu Lê|1802 – 1945.
+B 20|Đèn lồng lung linh, mái ngói rêu phong bên bờ sông Hoài.
+K Phố cổ Hội An=thuộc thành phố Đà Nẵng (từ 1/7/2025)=📍;Thương cảng=sầm uất ở thế kỉ XVI – XVII=⛵;Chùa Cầu=biểu tượng của Hội An=🌉;Hội quán, nhà cổ=hội quán Phúc Kiến, nhà cổ Phùng Hưng=🏮;Di sản văn hóa thế giới=UNESCO ghi danh năm 1999=🌏
+L Kiến trúc::Nhà cổ thường có **nhiều gian, sân trời**, bằng gỗ.
+L Bảo tồn::Tu bổ, nâng cao ý thức **du khách và người dân**.
+M Biểu tượng của phố cổ Hội An là|Chùa Cầu;Chùa Một Cột;Tháp Rùa;Ngọ Môn|Tương truyền do thương nhân Nhật Bản xây.
+S Hội An được UNESCO ghi danh Di sản văn hóa thế giới năm nào?|1999|Cùng năm với Mỹ Sơn.
+M Ngày xưa Hội An là|thương cảng quốc tế;kinh đô;vùng mỏ;căn cứ địa|Tàu buôn nhiều nước đến trao đổi.
+B 21|Tiếng cồng, tiếng chiêng trầm hùng vang vọng đại ngàn.
+K Cồng chiêng Tây Nguyên=UNESCO ghi danh năm 2005=🌏;Chủ nhân=Ba Na, Gia Rai, Ê Đê, M’nông, Cơ Ho…=👥;Vai trò=gắn với đời người, lễ hội mừng lúa mới=🔔;Lễ hội Cồng chiêng=tổ chức luân phiên ở Tây Nguyên=🎉;Hoạt động=diễn tấu cồng chiêng, múa xoang=🔥
+L Vai trò của cồng chiêng::Là **tiếng nói tâm linh**, kết nối cộng đồng.
+L Lễ hội Cồng chiêng::Giới thiệu, bảo tồn bản sắc văn hóa.
+M Không gian văn hóa Cồng chiêng Tây Nguyên được UNESCO ghi danh năm|2005;1993;2010;2021|Di sản văn hóa phi vật thể.
+S Cồng, chiêng được làm chủ yếu bằng kim loại gì?|đồng / hợp kim đồng|Hợp kim đồng.
+M Loại nào có núm ở giữa?|Cồng;Chiêng;Trống;Đàn t’rưng|Chiêng bằng, không có núm.
+B 22|Đồng bằng rộng lớn, kênh rạch chằng chịt như mạng nhện.
+K Vị trí=phía nam đất nước, gồm Đông Nam Bộ và Tây Nam Bộ=📍;Địa hình Đông Nam Bộ=đồi thấp, đất ba dan, đất xám=🟫;Địa hình Tây Nam Bộ=đồng bằng thấp, đất phù sa, đất phèn, đất mặn=🌾;Khí hậu=nóng quanh năm, mùa mưa và mùa khô=☀️;Sông ngòi=sông Đồng Nai, sông Tiền, sông Hậu, kênh rạch=🛶
+L Địa hình, đất::Đồng bằng sông Cửu Long là đồng bằng **lớn nhất** nước ta.
+D bd_cot('Diện tích hai đồng bằng (nghìn km²)',[('Bắc Bộ',15),('Cửu Long',40)])|Đồng bằng sông Cửu Long rộng gấp hơn 2 lần Đồng bằng Bắc Bộ (số liệu làm tròn)
+L Khí hậu, sông ngòi, ảnh hưởng::Mùa khô: **xâm nhập mặn**, thiếu nước ngọt.
+M Đồng bằng lớn nhất nước ta là|Đồng bằng sông Cửu Long;Đồng bằng Bắc Bộ;đồng bằng Thanh Hóa;đồng bằng Tuy Hòa|Khoảng 40 000 km².
+S Khí hậu Nam Bộ có mấy mùa rõ rệt?|2|Mùa mưa và mùa khô.
+M Khó khăn lớn vào mùa khô ở miền Tây là|xâm nhập mặn, thiếu nước ngọt;tuyết rơi, băng giá kéo dài;bão tuyết;sương muối|Ảnh hưởng trồng lúa.
+B 23|Vựa lúa, vựa trái cây, vựa cá tôm của cả nước.
+K Dân cư=đông, có người Kinh, Khmer, Hoa, Chăm…=👥;Trồng lúa=vùng sản xuất, xuất khẩu lúa gạo lớn nhất=🌾;Cây ăn quả=sầu riêng, xoài, chôm chôm, bưởi=🥭;Thủy sản=nuôi cá tra, tôm nhiều nhất=🦐;Cao su=trồng nhiều ở Đông Nam Bộ=🌳;Công nghiệp=Đông Nam Bộ phát triển nhất cả nước=🏭
+L Dân cư::Tập trung đông ở **Thành phố Hồ Chí Minh, Đồng Nai, Cần Thơ**.
+L Sản xuất::Khai thác **dầu khí** ngoài khơi vùng biển Vũng Tàu (nay thuộc Thành phố Hồ Chí Minh).
+M Vùng xuất khẩu gạo nhiều nhất cả nước là|Đồng bằng sông Cửu Long;Tây Nguyên;Trung du và miền núi phía Bắc;Đồng bằng Bắc Bộ|Vựa lúa lớn nhất.
+S Loại cây công nghiệp lấy mủ trồng nhiều ở Đông Nam Bộ là cây gì?|cao su|Làm lốp xe, nệm.
+M Ngành khai thác quan trọng ngoài khơi Nam Bộ là|dầu khí;than;sắt;a-pa-tít|Mỏ Bạch Hổ.
+B 24|Đi chợ bằng xuồng, nghe đờn ca tài tử trên sông nước miền Tây.
+K Nhà ở=dọc kênh rạch, có nhà nổi=🏠;Chợ nổi=Cái Răng, Ngã Năm=🛶;Phương tiện=xuồng, ghe, vỏ lãi=🚤;Đờn ca tài tử=UNESCO ghi danh năm 2013=🎻;Trương Định, Nguyễn Trung Trực=thủ lĩnh chống Pháp=⚔️;Nguyễn Thị Định=nữ tướng, phong trào Đồng khởi=🎖️
+L Văn hóa sông nước::Nhà ở, chợ, đi lại đều **thích ứng với sông nước**.
+L Truyền thống yêu nước::Nguyễn Trung Trực: “Bao giờ người Tây **nhổ hết cỏ nước Nam** thì mới hết người Nam đánh Tây”.
+M Nữ tướng đầu tiên của Quân đội nhân dân Việt Nam là|Nguyễn Thị Định;Võ Thị Sáu;Nguyễn Thị Minh Khai;Lê Thị Hồng Gấm|Gắn với phong trào Đồng khởi Bến Tre.
+S Loại hình âm nhạc đặc trưng của Nam Bộ được UNESCO ghi danh năm 2013 là gì?|đờn ca tài tử|Dòng nhạc dân tộc Nam Bộ.
+M Chợ nổi nổi tiếng ở Cần Thơ là|Cái Răng;Bến Thành;Đồng Xuân;Đông Ba|Mua bán trên sông.
+B 25|Từ Sài Gòn – Gia Định đến siêu đô thị năng động nhất nước.
+K Lịch sử=Sài Gòn, Gia Định, đổi tên năm 1976=🏷️;Bến Nhà Rồng=nơi Nguyễn Tất Thành ra đi tìm đường cứu nước 5/6/1911=🚢;Dinh Độc Lập=chiến thắng 30/4/1975=🚩;Trung tâm=kinh tế, văn hóa, giáo dục, khoa học lớn=🏙️;Từ 1/7/2025=hợp nhất với Bình Dương, Bà Rịa – Vũng Tàu=🗺️
+L Vị trí, tên gọi::Thuộc vùng **Đông Nam Bộ**; là thành phố **đông dân nhất** nước (khoảng 14 triệu người).
+L Trung tâm kinh tế, văn hóa::Cảng Cát Lái, sân bay Tân Sơn Nhất, tuyến **metro số 1**.
+M Nguyễn Tất Thành ra đi tìm đường cứu nước từ|bến Nhà Rồng;cảng Hải Phòng;cảng Đà Nẵng;sân bay Nội Bài|5/6/1911.
+S Thành phố Sài Gòn – Gia Định chính thức mang tên Thành phố Hồ Chí Minh năm nào?|1976|Ngày 2/7/1976.
+M Ngày giải phóng miền Nam, thống nhất đất nước là|30/4/1975;2/9/1945;7/5/1954;19/8/1945|Xe tăng tiến vào Dinh Độc Lập.
+B 26|Hơn 200 ki-lô-mét đường hầm trong lòng “đất thép thành đồng”.
+K Vị trí=vùng Củ Chi, Thành phố Hồ Chí Minh=📍;Chiều dài=khoảng 250 km, nhiều tầng=📏;Bên trong=hầm họp, trạm y tế, bếp Hoàng Cầm, kho=🕳️;Ý nghĩa=ý chí kiên cường, thông minh của quân dân ta=🎖️
+L Giới thiệu::Hình thành trong **kháng chiến chống Pháp**, phát triển trong kháng chiến chống Mỹ.
+L Ý nghĩa::Biểu tượng của lòng **yêu nước**; nay là điểm tham quan.
+M Bếp Hoàng Cầm có ưu điểm|khói tản ra, địch khó phát hiện;nấu chín rất nhanh;chạy bằng điện;gọn nhẹ, mang theo được|Khói luồn qua nhiều rãnh.
+S Địa đạo Củ Chi dài khoảng bao nhiêu ki-lô-mét?|250|Hệ thống hầm nhiều tầng.
+M Củ Chi được mệnh danh là|“Đất thép thành đồng”;“Thành phố hoa”;“Nóc nhà Đông Dương”;“Vựa lúa”|Ghi nhận chiến công.
+R 27|15,16,17,19,22,23,25,26|Ôn tập các vùng Bắc Trung Bộ, Nam Trung Bộ và Nam Bộ.
+F 4-khxh|Đạo đức 4
+B 1|Bát cơm em ăn, chiếc áo em mặc đều có mồ hôi của bao người lao động.
+K Người lao động=nông dân, công nhân, bác sĩ, giáo viên…=👷;Đóng góp=làm ra của cải, phục vụ cuộc sống=🍚;Lời nói=chào hỏi, cảm ơn=💬;Việc làm=giữ gìn sản phẩm, giúp đỡ phù hợp=🤲
+L Vì sao phải biết ơn?::Họ tạo ra **mọi sản phẩm vật chất và tinh thần**.
+L Thể hiện lòng biết ơn::Trân trọng sản phẩm, **chăm học**, lễ phép.
+M Việc nào thể hiện biết ơn người lao động?|Ăn hết suất cơm, không lãng phí;Vứt rác bừa bãi cho cô lao công dọn;Chê nghề quét rác;Làm hỏng đồ dùng|Quý trọng sản phẩm lao động.
+S “Ai ơi bưng bát cơm đầy / Dẻo thơm một hạt, đắng … muôn phần”. Điền từ.|cay|Ca dao về công sức nông dân.
+B 2|Một miếng khi đói bằng một gói khi no.
+K Cảm thông=đặt mình vào hoàn cảnh người khác=💗;Chia sẻ=vật chất và tinh thần=🎁;Người khó khăn=nghèo, khuyết tật, thiên tai, ốm đau=🏚️;Tôn trọng=giúp đỡ tế nhị, không ban ơn=🤝
+L Biểu hiện::Hỏi thăm, động viên, **quyên góp**, giúp việc.
+L Ý nghĩa::Người khó khăn có thêm **niềm tin, nghị lực**.
+M Lớp quyên góp ủng hộ bạn vùng lũ, em|góp sách vở còn tốt;góp đồ rách hỏng;không quan tâm;chê bạn nghèo|Chân thành, tôn trọng.
+S “Lá lành đùm lá …”. Điền từ.|rách|Tinh thần tương thân tương ái.
+B 3|Có làm thì mới có ăn, không dưng ai dễ đem phần đến cho.
+K Yêu lao động=tự giác, chăm chỉ làm việc=💪;Biểu hiện=làm việc nhà, trực nhật, chăm cây=🧹;Lười lao động=ỷ lại, trốn việc=😴;Giá trị=tạo ra của cải, rèn luyện bản thân=🌟
+L Vì sao phải yêu lao động?::Lao động giúp con người **phát triển**, cuộc sống ấm no.
+L Cách rèn luyện::Làm việc **vừa sức**, quý trọng người yêu lao động.
+M Bạn nào yêu lao động?|Bạn tự giác quét nhà, tưới cây;Bạn đùn việc cho em;Bạn giả ốm để khỏi trực nhật;Bạn để đồ bừa bãi|Tự giác.
+S “Tay làm hàm …, tay quai miệng trễ”. Điền từ.|nhai|Tục ngữ.
+B 4|Đồ của bạn, thư của chị: không phải của mình thì không tự ý dùng.
+K Tài sản của người khác=đồ dùng, tiền bạc, thư từ=👜;Hỏi trước khi dùng=chỉ dùng khi được đồng ý=🙋;Giữ gìn=dùng cẩn thận, trả đúng hẹn=🔒;Làm hỏng=xin lỗi và bồi thường=🙇
+L Vì sao cần tôn trọng?::Mọi người có **quyền sở hữu** tài sản của mình.
+L Biểu hiện::Không xem trộm thư, nhật kí, **không lấy cắp**.
+M Muốn đọc truyện của bạn, em|hỏi mượn và giữ cẩn thận;tự lấy trong cặp bạn;xé trang hay;mang về không nói|Được phép mới dùng.
+S Muốn dùng đồ của người khác, em cần làm gì trước?|hỏi mượn / xin phép / hỏi|Khi được đồng ý mới dùng.
+B 5|Ghế đá công viên, bóng đèn đường, cây xanh: của chung, ai cũng phải giữ.
+K Của công=tài sản chung của tập thể, xã hội=🏛️;Ví dụ=trường học, cầu đường, công viên, cây xanh=🌳;Bảo vệ=giữ gìn, tiết kiệm, nhắc nhở nhau=🛡️;Hành vi sai=vẽ bậy, bẻ cây, phá hoại=🚫
+L Vì sao phải bảo vệ của công?::Phục vụ lợi ích **mọi người**, làm ra bằng công sức, tiền của nhân dân.
+L Việc làm cụ thể::Tắt điện nước, **không khắc vẽ** lên bàn ghế, di tích.
+M Thấy vòi nước công viên bị rò, em|khóa lại hoặc báo người quản lí;nghịch nước;bỏ qua;phá thêm|Bảo vệ của công.
+S Bóng đèn đường là tài sản riêng hay của công?|của công|Phục vụ mọi người.
+B 6|Một nụ cười, một lời chào: khởi đầu của tình bạn.
+K Tự giới thiệu=tên, sở thích, lớp=👋;Mỉm cười=thân thiện=😊;Hỏi han=quan tâm sở thích của bạn=💬;Rủ bạn chơi=cùng tham gia hoạt động=⚽
+L Vì sao cần thiết lập quan hệ bạn bè?::Có người **chia sẻ, giúp đỡ**, cùng vui.
+O Sắp xếp các bước làm quen với bạn mới:|Mỉm cười, chào bạn;Giới thiệu về bản thân;Hỏi tên, sở thích của bạn;Rủ bạn cùng học, cùng chơi|Chân thành, cởi mở.
+M Muốn làm quen với bạn mới, em nên|chủ động chào và giới thiệu;chờ bạn nói trước;trêu chọc;nhìn chằm chằm|Chủ động, thân thiện.
+S Làm quen với bạn mới, sau khi chào, em nên giới thiệu điều gì trước tiên?|tên / tên mình / tên của mình|Để bạn dễ gọi.
+B 7|Tình bạn như cái cây, cần chăm sóc mỗi ngày.
+K Tôn trọng=ý kiến, sở thích riêng của bạn=🤝;Tin tưởng=giữ lời hứa, không nói xấu=🔐;Giúp đỡ=khi bạn gặp khó khăn=🫶;Tha thứ=khi bạn có lỗi=💞;Góp ý=chân thành, nhẹ nhàng=💬
+L Duy trì quan hệ bạn bè::**Quan tâm, chân thành**, cùng tiến bộ.
+L Điều nên tránh::Ích kỉ, đố kị, **nói xấu sau lưng**.
+M Bạn thân đạt giải cao hơn em, em|chúc mừng bạn;ghen tị;nói xấu;giận bạn|Vui cùng niềm vui của bạn.
+S “Học thầy không tày học …”. Điền từ.|bạn|Tục ngữ khuyên học hỏi bạn bè.
+M Bạn rủ trốn học, em|từ chối và khuyên bạn;đi cùng;nói xấu bạn;im lặng làm theo|Bạn tốt biết khuyên nhau.
+B 8|Mỗi đồng tiền là công sức lao động của bố mẹ.
+K Vai trò của tiền=mua sắm, chi tiêu, tiết kiệm, giúp đỡ người khác=💵;Bảo quản=không vẽ, xé, vò nát=🧾;Tiết kiệm=chỉ mua thứ cần thiết=🐷;Lãng phí=mua sắm theo ý thích, bỏ thừa=🗑️
+L Vì sao phải quý trọng đồng tiền?::Tiền có được nhờ **lao động** vất vả.
+L Biểu hiện::Chi tiêu **hợp lí**, giữ gìn đồ dùng để dùng lâu.
+M Được mừng tuổi 200 nghìn đồng, em nên|để dành, mua đồ dùng cần thiết;mua hết đồ chơi;vẽ lên tờ tiền;mua thật nhiều kẹo|Chi tiêu hợp lí.
+S Có 100 nghìn đồng, mua sách 45 nghìn đồng, vở 30 nghìn đồng. Còn lại bao nhiêu nghìn đồng?|25|100 − 45 − 30.|100-45-30==25
+B 9|Trẻ em có quyền được yêu thương, học hành và cũng có bổn phận của mình.
+K Quyền=sống, khai sinh, học tập, vui chơi, được bảo vệ, bày tỏ ý kiến=🛡️;Bổn phận với gia đình=kính trọng, hiếu thảo, giúp đỡ=🏠;Bổn phận với nhà trường=học tập, chấp hành nội quy=🏫;Luật Trẻ em 2016=quy định quyền và bổn phận của trẻ em=📜;Tổng đài 111=bảo vệ trẻ em=📞
+L Quyền trẻ em::Trẻ em là người **dưới 16 tuổi** (theo Luật Trẻ em năm 2016).
+L Bổn phận::Với **gia đình, nhà trường, xã hội, đất nước và bản thân**.
+M Việc nào là thực hiện bổn phận của trẻ em?|Chăm chỉ học tập;Được khai sinh;Được khám bệnh;Được vui chơi|Các ý còn lại là quyền.
+M Trẻ em bị bắt nghỉ học để đi làm là bị vi phạm quyền|học tập;khai sinh;có quốc tịch;bày tỏ ý kiến|Mọi trẻ em được đi học.
+S Theo Luật Trẻ em năm 2016, trẻ em là người dưới bao nhiêu tuổi?|16|Điều 1.

@@ -201,5 +201,5 @@ if __name__ == '__main__':
             except Exception as e: print('LỖI', d['src'], tep, n, repr(e)); raise
         tong += len(ds)
         if 'thu' in sys.argv: print(tep, sach, len(ds), 'thiếu:', [n + ' ' + t for n, t in ten.items() if n not in ds][:80])
-        else: ghi(tep, ds, sach=sach or None, dung=(lambda s: lambda n: s + 'b' + n)({'Vật lí': 'vl', 'Hóa học': 'hh', 'Sinh học': 'sh'}.get(' '.join(sach.split(' ')[:2]), '')))
+        else: ghi(tep, ds, sach=sach or None, dung=(lambda s: lambda n: s + 'b' + n)({'Vật lí': 'vl', 'Hóa học': 'hh', 'Sinh học': 'sh', 'Đạo đức': 'dd'}.get(' '.join(sach.split(' ')[:2]), '')))
     print('tổng', tong, '| phép kiểm bằng máy:', KT[0])

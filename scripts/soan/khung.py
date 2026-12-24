@@ -48,9 +48,9 @@ class S:
 
 
 def fmt(n):
-    s = str(abs(n)); p = []
+    s, _, le = str(abs(n)).partition('.'); p = []
     while len(s) > 3: p.insert(0, s[-3:]); s = s[:-3]
-    return ('−' if n < 0 else '') + ' '.join([s] + p)
+    return ('−' if n < 0 else '') + ' '.join([s] + p) + (',' + le if le.strip('0') else '')
 
 
 class Bai:

@@ -1,0 +1,235 @@
+F 5-khxh|Lịch sử và Địa lí 5
+B 1|Đất nước hình chữ S nằm bên bờ Biển Đông, có 34 tỉnh, thành phố.
+K Vị trí=phía đông bán đảo Đông Dương, trung tâm Đông Nam Á=📍;Tiếp giáp=Trung Quốc, Lào, Cam-pu-chia, Biển Đông=🧭;Lãnh thổ=vùng đất, vùng biển, vùng trời, đất liền khoảng 331 000 km²=🗺️;Đơn vị hành chính=34 tỉnh, thành phố=🏙️;Quốc kì, Quốc huy, Quốc ca=biểu tượng thiêng liêng của đất nước=🇻🇳
+L Vị trí địa lí, lãnh thổ::Phía **bắc** giáp Trung Quốc; phía **tây** giáp Lào, Cam-pu-chia; phía **đông, nam** giáp Biển Đông. Nơi hẹp nhất chưa đầy **50 km**.
+L Đơn vị hành chính::Từ 1/7/2025 còn **34** đơn vị cấp tỉnh. Từ 20/9/2026 có **25 tỉnh và 9 thành phố**: Hà Nội, Hải Phòng, Huế, Đà Nẵng, Thành phố Hồ Chí Minh, Cần Thơ, Đồng Nai, Quảng Ninh, Bắc Ninh.
+M Phía bắc nước ta giáp với|Trung Quốc;Lào;Cam-pu-chia;Thái Lan|Đường biên giới trên đất liền dài.
+S Nước ta hiện có bao nhiêu đơn vị hành chính cấp tỉnh (tỉnh, thành phố trực thuộc Trung ương)?|34|Từ ngày 1/7/2025.
+M Tỉnh có diện tích lớn nhất nước ta hiện nay là|Lâm Đồng;Lai Châu;Hưng Yên;Cà Mau|Khoảng 24 233 km² (sau sắp xếp).
+B 2|Ba phần tư đất nước là đồi núi, quanh năm có gió mùa thổi.
+K Địa hình=3/4 đồi núi (chủ yếu đồi núi thấp), 1/4 đồng bằng=⛰️;Khí hậu=nhiệt đới ẩm gió mùa=🌦️;Sông ngòi=dày đặc, nhiều phù sa, nước theo mùa=🌊;Đất=phe-ra-lít ở đồi núi, phù sa ở đồng bằng=🟫;Rừng=rừng rậm nhiệt đới, rừng ngập mặn=🌳;Khoáng sản=than, dầu mỏ, bô-xít, a-pa-tít=⛏️
+L Địa hình, khí hậu, sông ngòi::Ranh giới khí hậu Bắc – Nam: dãy **Bạch Mã**.
+D bd_quat([('Đồi núi',75),('Đồng bằng',25)])|Tỉ lệ đồi núi và đồng bằng trên phần đất liền nước ta
+L Tài nguyên và khó khăn::Thiên tai: bão, lũ, hạn hán; cần **sử dụng hợp lí** tài nguyên.
+M Phần lớn diện tích đất liền nước ta là|đồi núi;đồng bằng;hoang mạc;băng tuyết|Khoảng 3/4.
+M Loại đất chính ở vùng đồi núi là|đất phe-ra-lít;đất phù sa;đất mặn;đất cát|Màu đỏ vàng.
+S Dãy núi được coi là ranh giới khí hậu giữa miền Bắc và miền Nam là dãy nào?|Bạch Mã / dãy Bạch Mã|Có đèo Hải Vân.
+B 3|Hoàng Sa, Trường Sa là của Việt Nam!
+K Biển Đông=vùng biển Việt Nam rộng khoảng 1 triệu km²=🌊;Quần đảo Hoàng Sa=thuộc thành phố Đà Nẵng=🏝️;Quần đảo Trường Sa=thuộc tỉnh Khánh Hòa=🏖️;Đội Hoàng Sa=do chúa Nguyễn lập, thực thi chủ quyền từ thế kỉ XVII=⛵;Lễ Khao lề thế lính=ở Lý Sơn, tưởng nhớ hải đội Hoàng Sa=🕯️;Vai trò=giao thông, khoáng sản, hải sản, du lịch, quốc phòng=⚓
+L Vị trí, vai trò::Bờ biển dài **3 260 km**; đảo lớn nhất là **Phú Quốc**.
+L Xác lập và bảo vệ chủ quyền::Nhiều **tư liệu, bản đồ cổ** (Đại Nam nhất thống toàn đồ) chứng minh chủ quyền.
+M Quần đảo Hoàng Sa thuộc đơn vị hành chính nào?|Thành phố Đà Nẵng;Tỉnh Khánh Hòa;Tỉnh Quảng Ngãi;Thành phố Huế|Đặc khu Hoàng Sa.
+S Đảo lớn nhất nước ta tên là gì?|Phú Quốc|Thuộc tỉnh An Giang (từ 1/7/2025).
+M Lễ Khao lề thế lính Hoàng Sa tổ chức ở|đảo Lý Sơn;đảo Cát Bà;Côn Đảo;đảo Phú Quý|Tỉnh Quảng Ngãi.
+B 4|Hơn 100 triệu người, 54 dân tộc cùng chung một mái nhà.
+K Số dân=khoảng 102,3 triệu người (năm 2025)=👥;Phân bố=không đều, đông ở đồng bằng, thưa ở miền núi=🗺️;54 dân tộc=Kinh chiếm khoảng 85%=🤝;Dân số đông=lao động dồi dào nhưng khó khăn về việc làm, nhà ở=⚖️;Đoàn kết=giúp nhau xây dựng và bảo vệ đất nước=💪
+L Dân cư::Việt Nam là nước **đông dân**, đứng thứ ba Đông Nam Á; dân số tăng chậm lại, đang già hóa.
+D bd_cot('Dân số Việt Nam (triệu người)',[('1979',52.7),('1999',76.3),('2009',85.8),('2019',96.2),('2025',102.3)])|Dân số nước ta qua một số năm
+L Dân tộc::Mỗi dân tộc có **ngôn ngữ, trang phục, phong tục** riêng.
+M Dân tộc có số dân đông nhất nước ta là|Kinh;Tày;Thái;Mường|Khoảng 85% dân số.
+S Dân số Việt Nam năm 2025 xếp thứ mấy ở Đông Nam Á?|3|Sau In-đô-nê-xi-a và Phi-líp-pin.
+M Dân cư nước ta tập trung đông ở|đồng bằng, ven biển;vùng núi cao;hải đảo xa;rừng sâu|Điều kiện sống thuận lợi.
+B 5|Truyền thuyết Bánh chưng bánh giầy, nỏ thần An Dương Vương kể về buổi đầu dựng nước.
+K Nhà nước Văn Lang=khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu=👑;Nhà nước Âu Lạc=năm 208 TCN, An Dương Vương, kinh đô Cổ Loa=🏯;Đời sống=trồng lúa nước, đúc đồng, làm gốm=🌾;Trống đồng, nỏ Liên Châu=thành tựu tiêu biểu=🏹;Bài học Mị Châu – Trọng Thủy=cảnh giác với kẻ thù=⚠️
+L Nhà nước Văn Lang::Truyền thuyết: **Con Rồng cháu Tiên**, Thánh Gióng, Bánh chưng bánh giầy.
+L Nhà nước Âu Lạc::Thục Phán lãnh đạo đánh **quân Tần**. Thành Cổ Loa hình **xoáy ốc**.
+M Người đứng đầu nhà nước Âu Lạc là|An Dương Vương;Hùng Vương;Triệu Đà;Lý Bí|Thục Phán.
+S Kinh đô nước Âu Lạc đặt ở đâu?|Cổ Loa|Nay thuộc Hà Nội.
+O Sắp xếp các sự kiện theo thời gian:|Nước Văn Lang ra đời;Thục Phán lập nước Âu Lạc;Triệu Đà xâm chiếm Âu Lạc|Từ sớm đến muộn.
+B 6|Vương quốc cổ hùng mạnh trên vùng đất Nam Bộ với cảng thị Óc Eo.
+K Thời gian=khoảng thế kỉ I đến thế kỉ VII=⏳;Địa bàn=chủ yếu ở Nam Bộ ngày nay=📍;Óc Eo=di tích cảng thị ở An Giang=🏺;Hiện vật=đồ gốm, trang sức vàng, tiền cổ, tượng Phật bằng gỗ=💍;Nghề nghiệp=trồng lúa, thủ công, buôn bán đường biển=⛵
+L Sự thành lập::Gắn với truyền thuyết **Hỗn Điền – Liễu Diệp**.
+L Một số hiện vật khảo cổ::Phản ánh đời sống **vật chất, tinh thần**, buôn bán với nhiều nước.
+M Di chỉ khảo cổ tiêu biểu của Phù Nam là|Óc Eo;Cổ Loa;Mỹ Sơn;Đông Sơn|Ở An Giang.
+S Vương quốc Phù Nam hình thành chủ yếu ở vùng nào của nước ta ngày nay?|Nam Bộ|Khoảng thế kỉ I.
+M Cư dân Phù Nam giỏi|buôn bán đường biển;đúc trống đồng;làm ruộng bậc thang;săn voi|Cảng thị Óc Eo sầm uất.
+B 7|Những tháp gạch đỏ sừng sững qua nghìn năm nắng gió miền Trung.
+K Thời gian=từ cuối thế kỉ II=⏳;Địa bàn=ven biển miền Trung=📍;Đền tháp=xây bằng gạch nung: Mỹ Sơn, Pô Na-ga, Pô Klông Ga-rai=🛕;Thánh địa Mỹ Sơn=Di sản văn hóa thế giới năm 1999=🌏;Lễ hội Ka-tê=văn hóa Chăm còn lưu giữ=🏮
+L Sự thành lập::**Khu Liên** lãnh đạo nhân dân Tượng Lâm nổi dậy, lập nước **Lâm Ấp**, sau gọi là Chăm-pa.
+L Đền tháp Chăm-pa::Trang trí bằng **chạm khắc** trên gạch, đá tinh xảo.
+M Thánh địa Mỹ Sơn hiện thuộc|thành phố Đà Nẵng;tỉnh Khánh Hòa;thành phố Huế;tỉnh Gia Lai|Trước 1/7/2025 thuộc tỉnh Quảng Nam.
+S Đền tháp Chăm-pa chủ yếu xây bằng vật liệu gì?|gạch / gạch nung|Kĩ thuật xây dựng độc đáo.
+M Tháp Bà Pô Na-ga ở|Nha Trang (Khánh Hòa);Hội An (Đà Nẵng);Ba Đình (Hà Nội);Ninh Kiều (Cần Thơ)|Công trình Chăm nổi tiếng.
+B 8|Hơn một nghìn năm Bắc thuộc, nhân dân ta chưa bao giờ chịu khuất phục.
+K Hai Bà Trưng=năm 40, chống quân Đông Hán, đóng đô ở Mê Linh=🐘;Bà Triệu=năm 248, chống quân Ngô=⚔️;Lý Bí=năm 542, lập nước Vạn Xuân năm 544=👑;Phùng Hưng=cuối thế kỉ VIII, Bố Cái Đại Vương=🐅;Ngô Quyền=chiến thắng Bạch Đằng năm 938=🌊
+L Các cuộc đấu tranh tiêu biểu::Bà Triệu: “Tôi muốn **cưỡi cơn gió mạnh, đạp luồng sóng dữ**…”.
+D bang(['Năm','Cuộc đấu tranh','Chống'],[['40','Hai Bà Trưng','Đông Hán'],['248','Bà Triệu','quân Ngô'],['542','Lý Bí','quân Lương'],['938','Ngô Quyền','Nam Hán']])|Một số cuộc đấu tranh thời Bắc thuộc
+L Chiến thắng Bạch Đằng năm 938::Ngô Quyền cho đóng **cọc gỗ bịt sắt** xuống lòng sông, lợi dụng **thủy triều** đánh tan quân Nam Hán, chấm dứt hơn 1 000 năm Bắc thuộc.
+O Sắp xếp theo thời gian:|Khởi nghĩa Hai Bà Trưng;Khởi nghĩa Bà Triệu;Khởi nghĩa Lý Bí;Chiến thắng Bạch Đằng của Ngô Quyền|40 – 248 – 542 – 938.
+M Ai lãnh đạo chiến thắng Bạch Đằng năm 938?|Ngô Quyền;Lê Hoàn;Trần Hưng Đạo;Lý Bí|Đánh quân Nam Hán.
+S Khởi nghĩa Hai Bà Trưng nổ ra vào năm nào?|40 / năm 40|Mùa xuân năm 40.
+B 9|Lý Thái Tổ dời đô, Lý Thường Kiệt đánh Tống bên sông Như Nguyệt.
+K Triều Lý=thành lập năm 1009, Lý Công Uẩn sáng lập=👑;Năm 1010=dời đô ra Thăng Long=🐉;Năm 1054=đổi tên nước là Đại Việt=🏷️;Phật giáo thịnh hành=chùa Một Cột, chùa Dạm=🪷;Kháng chiến chống Tống=1075 – 1077, Lý Thường Kiệt, sông Như Nguyệt=⚔️
+L Triều Lý và việc định đô::**Chiếu dời đô**: Đại La ở trung tâm trời đất, đất rộng, bằng phẳng.
+L Xây dựng, bảo vệ đất nước::Khuyến khích nông nghiệp (lễ **Tịch điền**), mở trường, đắp đê. Bài thơ “Nam quốc sơn hà”.
+M Người chỉ huy kháng chiến chống Tống (1075 – 1077) là|Lý Thường Kiệt;Trần Quốc Tuấn;Lê Lợi;Ngô Quyền|Phòng tuyến sông Như Nguyệt.
+S Tên nước Đại Việt bắt đầu có từ năm nào?|1054|Đời vua Lý Thánh Tông.
+B 10|Ba lần đánh bại quân Mông – Nguyên hùng mạnh.
+K Triều Trần=1226 – 1400=👑;Ba lần kháng chiến=1258, 1285, 1287 – 1288=🛡️;Trần Quốc Tuấn=Hưng Đạo Đại Vương, viết Hịch tướng sĩ=📜;Hội nghị Diên Hồng=các bô lão đồng thanh “Đánh!”=👴;Trận Bạch Đằng 1288=tiêu diệt thủy quân Nguyên bằng bãi cọc=🌊
+L Xây dựng đất nước::Đắp đê (**Hà đê sứ**), khai hoang, phát triển quân đội.
+L Kháng chiến chống Mông – Nguyên::Kế **“vườn không nhà trống”**. Trần Quốc Toản bóp nát quả cam.
+M Tác giả “Hịch tướng sĩ” là|Trần Quốc Tuấn;Trần Nhân Tông;Nguyễn Trãi;Lý Thường Kiệt|Khích lệ tướng sĩ.
+S Quân dân nhà Trần đánh thắng quân Mông – Nguyên mấy lần?|3|1258, 1285, 1288.
+M Trận thắng quyết định năm 1288 diễn ra trên sông|Bạch Đằng;Như Nguyệt;Hồng;Mã|Lại dùng cọc gỗ.
+R 11|5,8,9,10|Ôn tập lịch sử từ buổi đầu dựng nước đến triều Trần.
+B 12|Từ núi rừng Lam Sơn, Lê Lợi dựng cờ khởi nghĩa và mười năm sau giành lại non sông.
+K Khởi nghĩa Lam Sơn=1418 – 1427, Lê Lợi lãnh đạo, chống quân Minh=⚔️;Nguyễn Trãi=quân sư, viết Bình Ngô đại cáo=📜;Chiến thắng Chi Lăng=năm 1427, chém Liễu Thăng=🏔️;Triều Hậu Lê=Lê Lợi lên ngôi năm 1428=👑;Lê Thánh Tông=bộ luật Hồng Đức, phát triển giáo dục, thi cử=📚;Bia tiến sĩ=dựng từ năm 1484=🪨
+L Khởi nghĩa Lam Sơn::Hội thề **Đông Quan**, quân Minh rút về nước. Truyền thuyết **Hồ Gươm**.
+L Triều Hậu Lê::Thời kì phát triển rực rỡ dưới đời **Lê Thánh Tông** (1460 – 1497).
+M Người lãnh đạo khởi nghĩa Lam Sơn là|Lê Lợi;Nguyễn Trãi;Lê Lai;Trần Nguyên Hãn|Sau là vua Lê Thái Tổ.
+M “Bình Ngô đại cáo” do ai viết?|Nguyễn Trãi;Trần Quốc Tuấn;Lê Thánh Tông;Lương Thế Vinh|Được coi là bản tuyên ngôn độc lập.
+S Bộ luật nổi tiếng thời Lê Thánh Tông thường gọi là luật gì?|Hồng Đức / luật Hồng Đức / Quốc triều hình luật|Bảo vệ cả quyền lợi phụ nữ.
+B 13|Triều đại phong kiến cuối cùng trong lịch sử Việt Nam.
+K Triều Nguyễn=1802 – 1945, Nguyễn Ánh (Gia Long) lập=👑;Kinh đô=Phú Xuân (Huế)=🏯;Thời Minh Mạng=chia cả nước thành các tỉnh=🗺️;Thực thi chủ quyền=cắm mốc, đo đạc ở Hoàng Sa, Trường Sa=🏝️;Chống Pháp=Trương Định, Hàm Nghi, Tôn Thất Thuyết, Phan Đình Phùng=⚔️;Đề nghị cải cách=Nguyễn Trường Tộ=💡
+L Triều Nguyễn thành lập và công cuộc khẩn hoang::**Nguyễn Công Trứ** khai hoang, lập huyện Kim Sơn, Tiền Hải.
+L Chống thực dân Pháp::Pháp nổ súng xâm lược năm **1858** tại Đà Nẵng.
+M Vua sáng lập triều Nguyễn là|Gia Long;Minh Mạng;Tự Đức;Bảo Đại|Năm 1802.
+S Vị vua cuối cùng của triều Nguyễn là ai?|Bảo Đại|Thoái vị tháng 8/1945.
+M Vua yêu nước ra chiếu Cần vương năm 1885 là|Hàm Nghi;Đồng Khánh;Khải Định;Bảo Đại|Kêu gọi giúp vua cứu nước.
+B 14|Mùa thu lịch sử: cả dân tộc vùng lên giành chính quyền.
+K Thời cơ=Nhật đầu hàng Đồng minh, tháng 8/1945=⏰;19/8/1945=giành chính quyền ở Hà Nội=🚩;23/8, 25/8/1945=giành chính quyền ở Huế, Sài Gòn=🏙️;2/9/1945=Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình=📜;Ý nghĩa=chấm dứt ách đô hộ, khai sinh nước Việt Nam Dân chủ Cộng hòa=🇻🇳
+L Diễn biến::Tổng khởi nghĩa thắng lợi trong vòng **15 ngày**.
+L Ý nghĩa::Nhân dân làm chủ đất nước; ngày **2/9** là Quốc khánh.
+O Sắp xếp các sự kiện năm 1945 theo thời gian:|Khởi nghĩa thắng lợi ở Hà Nội;Khởi nghĩa thắng lợi ở Huế;Khởi nghĩa thắng lợi ở Sài Gòn;Bác Hồ đọc Tuyên ngôn Độc lập|19/8 – 23/8 – 25/8 – 2/9.
+M Bác Hồ đọc Tuyên ngôn Độc lập tại|Quảng trường Ba Đình;Bến Nhà Rồng;Pác Bó;Dinh Độc Lập|Hà Nội.
+S Ngày Quốc khánh nước ta là ngày nào?|2/9 / 2 tháng 9 / mùng 2 tháng 9|Từ năm 1945.
+B 15|56 ngày đêm “khoét núi, ngủ hầm, mưa dầm, cơm vắt”.
+K Thời gian=13/3 – 7/5/1954=⏳;Chỉ huy=Đại tướng Võ Nguyên Giáp=🎖️;Ba đợt tấn công=Him Lam, các cao điểm phía đông, tổng công kích=🎯;Anh hùng=Phan Đình Giót, Tô Vĩnh Diện, Bế Văn Đàn=⭐;Kết quả=bắt sống tướng Đờ Ca-xtơ-ri, Pháp kí Hiệp định Giơ-ne-vơ=🏳️
+L Diễn biến::Quân ta **kéo pháo bằng tay**, dân công hỏa tuyến chở lương bằng xe đạp thồ.
+L Ý nghĩa::Chiến thắng “**lừng lẫy năm châu, chấn động địa cầu**”, kết thúc kháng chiến chống Pháp.
+M Anh hùng lấy thân mình lấp lỗ châu mai là|Phan Đình Giót;Tô Vĩnh Diện;Bế Văn Đàn;La Văn Cầu|Trận Him Lam.
+M Tô Vĩnh Diện đã|lấy thân mình chèn pháo;lấp lỗ châu mai;làm giá súng;cắm cờ trên nóc hầm|Hi sinh cứu pháo.
+S Chiến dịch Điện Biên Phủ kéo dài bao nhiêu ngày đêm?|56|13/3 đến 7/5/1954.
+B 16|11 giờ 30 phút, 30/4/1975: lá cờ giải phóng tung bay trên nóc Dinh Độc Lập.
+K Thời gian=26/4 – 30/4/1975=⏳;Năm cánh quân=tiến vào Sài Gòn=🖐️;Xe tăng 843 và 390=tiến vào cổng Dinh Độc Lập=🚜;Bùi Quang Thận=cắm cờ trên nóc Dinh Độc Lập=🚩;Ý nghĩa=giải phóng miền Nam, thống nhất đất nước=🇻🇳
+L Diễn biến::Tổng thống Dương Văn Minh tuyên bố **đầu hàng vô điều kiện**.
+L Ý nghĩa::Kết thúc kháng chiến chống Mỹ, mở ra kỉ nguyên **độc lập, thống nhất**.
+M Người cắm lá cờ giải phóng trên nóc Dinh Độc Lập là|Bùi Quang Thận;Võ Nguyên Giáp;Văn Tiến Dũng;Phạm Tuân|Đại đội trưởng xe tăng.
+S Chiến dịch Hồ Chí Minh toàn thắng vào ngày nào của năm 1975?|30/4 / 30/4/1975 / 30 tháng 4 / 30 tháng 4 năm 1975|Ngày giải phóng miền Nam, thống nhất đất nước.
+B 17|Từ tem phiếu, xếp hàng mua gạo đến đất nước xuất khẩu gạo hàng đầu thế giới.
+K Đổi mới=khởi xướng tại Đại hội VI của Đảng, năm 1986=🔄;Thời bao cấp=phân phối bằng tem phiếu, thiếu hàng hóa=🎫;Thành tựu=kinh tế phát triển, đời sống nâng cao, xuất khẩu gạo=📈;Hội nhập=gia nhập ASEAN 1995, WTO 2007=🌐;Khoa học, công nghệ=vệ tinh VINASAT, cầu, sân bay=🛰️
+L Thời kì bao cấp::Hàng hóa **khan hiếm**, xếp hàng mua lương thực.
+L Thành tựu Đổi mới::Hàng hóa **phong phú**, giảm nghèo nhanh.
+M Công cuộc Đổi mới bắt đầu từ năm|1986;1975;1995;2000|Đại hội VI.
+S Thời bao cấp, người dân mua hàng bằng loại phiếu gì?|tem phiếu|Phân phối theo tiêu chuẩn.
+M Việt Nam gia nhập ASEAN năm|1995;1986;2007;1977|28/7/1995.
+B 18|Đất nước láng giềng rộng lớn phía bắc với Vạn Lí Trường Thành.
+K Thủ đô=Bắc Kinh=🏛️;Vị trí=Đông Á, phía bắc Việt Nam=📍;Dân số=khoảng 1,4 tỉ người, đông thứ hai thế giới=👥;Địa hình=phía tây núi, cao nguyên; phía đông đồng bằng=⛰️;Công trình=Vạn Lí Trường Thành, Cố cung Bắc Kinh=🏯
+L Tự nhiên, dân cư::Diện tích khoảng **9,6 triệu km²**. Sông lớn: Trường Giang, Hoàng Hà.
+L Công trình tiêu biểu::Vạn Lí Trường Thành dài hơn **21 000 km** (tính các đoạn xây qua nhiều thời).
+M Thủ đô của Trung Quốc là|Bắc Kinh;Thượng Hải;Quảng Châu;Nam Kinh|Ở phía đông bắc.
+S Sông dài nhất Trung Quốc là sông gì?|Trường Giang / Dương Tử / sông Trường Giang|Dài khoảng 6 300 km.
+B 19|Đất nước Triệu Voi hiền hòa bên dòng Mê Công.
+K Thủ đô=Viêng Chăn=🏛️;Đặc điểm=nước duy nhất ở Đông Nam Á không giáp biển=🏞️;Địa hình=chủ yếu núi và cao nguyên=⛰️;Dân số=gần 8 triệu người=👥;Công trình=Thạt Luổng, Cánh đồng Chum, cố đô Luông Pha-bang=🛕;Lễ hội=Bun Pi May (Tết té nước)=💦
+L Tự nhiên, dân cư::Phần lớn người dân theo đạo **Phật**, hiền hòa, mến khách.
+L Công trình tiêu biểu::**Thạt Luổng** là biểu tượng quốc gia.
+M Nước không giáp biển ở Đông Nam Á là|Lào;Thái Lan;Cam-pu-chia;Mi-an-ma|Giáp 5 nước láng giềng.
+S Thủ đô của Lào là gì?|Viêng Chăn|Bên bờ sông Mê Công.
+B 20|Quê hương của kì quan Ăng-co Vát.
+K Thủ đô=Phnôm Pênh=🏛️;Địa hình=chủ yếu đồng bằng dạng lòng chảo=🌾;Biển Hồ (Tôn-lê Sáp)=hồ nước ngọt lớn nhất Đông Nam Á, nhiều cá=🐟;Dân số=khoảng 17 triệu người, chủ yếu là người Khơ-me=👥;Ăng-co Vát=công trình kiến trúc tiêu biểu, in trên quốc kì=🛕
+L Tự nhiên, dân cư::Khí hậu **nhiệt đới**, mùa mưa và mùa khô.
+L Công trình tiêu biểu::Ăng-co Vát xây thế kỉ **XII**, thờ thần, sau thành chùa Phật giáo.
+M Hình ảnh in trên quốc kì Cam-pu-chia là|Ăng-co Vát;con voi;ngôi sao;hoa sen|Niềm tự hào dân tộc.
+S Hồ nước ngọt lớn nhất Đông Nam Á là hồ nào ở Cam-pu-chia?|Biển Hồ / Tôn-lê Sáp / Tonle Sap|Cung cấp nhiều cá.
+B 21|Mười một quốc gia, một cộng đồng: ASEAN.
+K Thành lập=8/8/1967 tại Băng Cốc (Thái Lan)=📅;Số thành viên=11 nước (Ti-mo Lét-xtê gia nhập 26/10/2025)=🌏;Việt Nam gia nhập=28/7/1995=🇻🇳;Biểu tượng=bó lúa vàng=🌾;Ý nghĩa=hòa bình, hợp tác, cùng phát triển=🤝
+L Sự ra đời::5 nước sáng lập: **In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan**.
+D bang(['Năm','Nước tham gia'],[['1967','In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan'],['1984','Bru-nây'],['1995','Việt Nam'],['1997','Lào, Mi-an-ma'],['1999','Cam-pu-chia'],['2025','Ti-mo Lét-xtê']],rong=[90,510],co=16)|Các nước ASEAN theo năm gia nhập
+L Ý nghĩa việc gia nhập::Mở rộng **hợp tác** kinh tế, văn hóa, giáo dục; nâng cao vị thế.
+M ASEAN hiện có bao nhiêu nước thành viên?|11;10;12;9|Ti-mo Lét-xtê là thành viên thứ 11.
+S Việt Nam gia nhập ASEAN năm nào?|1995|Thành viên thứ 7.
+M Biểu tượng ở giữa cờ ASEAN là|bó lúa;ngôi sao;con rồng;bông sen|Tượng trưng sự đoàn kết.
+B 22|Sáu châu lục, năm đại dương trên một hành tinh xanh.
+K Các châu lục=châu Á, Âu, Phi, Mỹ, Đại Dương, Nam Cực=🌍;Châu Á=lớn nhất, đông dân nhất=🏔️;Châu Nam Cực=lạnh nhất, không có dân cư thường xuyên=🐧;Các đại dương=Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Nam Đại Dương, Bắc Băng Dương=🌊;Thái Bình Dương=lớn và sâu nhất=🔵
+L Các châu lục::Châu Phi có hoang mạc **Xa-ha-ra**; châu Mỹ có rừng **A-ma-dôn**.
+D bd_cot('Diện tích các châu lục (triệu km²)',[('Á',44.4),('Mỹ',42),('Phi',30.3),('Nam Cực',14.1),('Âu',10.5),('Đại Dương',8.5)])|Châu Á có diện tích lớn nhất
+L Các đại dương::Đại dương chiếm khoảng **71%** bề mặt Trái Đất.
+M Châu lục có diện tích lớn nhất là|châu Á;châu Phi;châu Mỹ;châu Âu|Khoảng 44 triệu km².
+M Việt Nam nằm ở châu lục nào?|Châu Á;Châu Âu;Châu Phi;Châu Đại Dương|Đông Nam Á.
+S Đại dương lớn nhất thế giới là đại dương nào?|Thái Bình Dương|Khoảng 1/3 bề mặt Trái Đất.
+B 23|Hơn 8 tỉ người, nhiều màu da, chung một mái nhà Trái Đất.
+K Dân số thế giới=hơn 8 tỉ người=👥;Phân bố=không đều, đông ở Nam Á, Đông Á, Đông Nam Á, châu Âu=🗺️;Ơ-rô-pê-ô-ít=da sáng màu, mắt và tóc nhiều màu=👱;Môn-gô-lô-ít=da vàng, tóc đen thẳng=👩;Nê-grô-ít=da nâu đậm, tóc xoăn đen=👨;Bình đẳng=các chủng tộc đều bình đẳng=🤝
+L Dân số::Tháng 11/2022 dân số thế giới đạt **8 tỉ** người.
+D bd_cot('Dân số thế giới (tỉ người)',[('1950',2.5),('1987',5),('1999',6),('2011',7),('2022',8)])|Dân số thế giới tăng nhanh
+L Chủng tộc::Chỉ khác nhau về **hình thái bên ngoài**, như nhau về trí tuệ. Chống **phân biệt chủng tộc**.
+M Người Việt Nam chủ yếu thuộc chủng tộc|Môn-gô-lô-ít;Ơ-rô-pê-ô-ít;Nê-grô-ít;Ô-xtra-lô-ít|Da vàng, tóc đen.
+S Từ cuối năm 2022, dân số thế giới vượt mốc bao nhiêu tỉ người?|8|Theo Liên hợp quốc.
+M Thái độ đúng với người khác màu da là|tôn trọng, bình đẳng;xa lánh;chế giễu;phân biệt|Mọi người đều có quyền như nhau.
+B 24|Kim tự tháp, xác ướp, chữ tượng hình bên dòng sông Nin.
+K Sông Nin=cung cấp nước, phù sa, giao thông=🌊;Pha-ra-ông=vua Ai Cập cổ đại=👑;Kim tự tháp=lăng mộ của các pha-ra-ông, lớn nhất là Kê-ốp=🔺;Đồng hồ mặt trời=thành tựu đo thời gian=🕰️;Chữ tượng hình=viết trên giấy pa-pi-rút=📜
+L Vai trò của sông Nin::Đất đai màu mỡ, trồng **lúa mì, lúa mạch**. Người xưa ví Ai Cập là “quà tặng của sông Nin”.
+L Thành tựu tiêu biểu::Kim tự tháp **Kê-ốp** ban đầu cao khoảng 147 m.
+D hh('S320,22 A190,165 B335,215 C465,160 D322,115','SA SB SC SD- AB BC CD- DA-',to='SAB SBC')|Kim tự tháp có dạng hình chóp, đáy là hình vuông
+M Kim tự tháp là|lăng mộ của pha-ra-ông;nhà ở của nông dân;khu chợ lớn;trường học|Xây bằng đá tảng.
+S Văn minh Ai Cập hình thành bên bờ sông nào?|Nin / sông Nin|Đông Bắc châu Phi.
+B 25|Quê hương của Thế vận hội Ô-lim-píc và những vị thần trên đỉnh Ô-lem-pơ.
+K Vị trí=nam bán đảo Ban-căng, châu Âu, giáp Địa Trung Hải=📍;Đền Pác-tê-nông=thờ nữ thần A-tê-na, ở A-ten=🏛️;Lực sĩ ném đĩa=tác phẩm điêu khắc của Mi-rông=🥏;Thế vận hội=bắt đầu năm 776 TCN ở Ô-lim-pi-a=🏅;Nhà khoa học=Ác-si-mét, Pi-ta-go, Ta-lét=📐
+L Tự nhiên::Bờ biển **khúc khuỷu**, nhiều vịnh, thuận lợi thương mại đường biển.
+L Thành tựu::Kiến trúc cột đá, điêu khắc, **Thế vận hội** 4 năm một lần.
+M Đền Pác-tê-nông ở thành phố|A-ten;Rô-ma;Pa-ri;Cai-rô|Trên đồi A-crô-pôn.
+S Thế vận hội Ô-lim-píc cổ đại bắt đầu ở nước nào?|Hy Lạp|Năm 776 TCN.
+B 26|Trái Đất chỉ có một. Giữ cho hành tinh xanh – sạch – đẹp!
+K Vấn đề môi trường=ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu=🌡️;Biện pháp=trồng rừng, dùng năng lượng sạch, giảm rác thải=🌱;Giờ Trái Đất=tắt đèn một giờ vào một tối cuối tháng 3=🌍;Ngày Môi trường thế giới=5/6=📅;Việc của em=tiết kiệm điện nước, không dùng nhựa một lần=♻️
+L Vì sao phải bảo vệ môi trường?::Suy giảm tài nguyên, **thiên tai** tăng ảnh hưởng mọi quốc gia.
+L Biện pháp::Cần sự **chung tay** của tất cả các nước.
+M Ngày Môi trường thế giới là|5/6;1/5;1/6;20/11|Hằng năm.
+S Vật liệu nào khó phân hủy, gây ô nhiễm đại dương: giấy hay nhựa?|nhựa|Hàng trăm năm mới phân hủy.
+T Viết 5 câu kêu gọi mọi người chung tay xây dựng thế giới xanh – sạch – đẹp.|Trái Đất là ngôi nhà chung của chúng ta.//Rác thải nhựa và khói bụi đang làm hành tinh “ốm”.//Hãy trồng cây, tiết kiệm điện nước, dùng túi vải.//Mỗi việc nhỏ hôm nay làm nên thay đổi lớn. Cùng hành động ngay!
+B 27|Chim bồ câu trắng, cành ô liu: ước mơ hòa bình của nhân loại.
+K Hòa bình=không có chiến tranh, mọi người sống yên vui, hạnh phúc=🕊️;Biểu tượng=chim bồ câu, cành ô liu=🌿;Liên hợp quốc=thành lập 24/10/1945, gìn giữ hòa bình=🏢;Việt Nam và Liên hợp quốc=gia nhập 20/9/1977, cử lực lượng mũ nồi xanh=🪖;Tấm gương=Chủ tịch Hồ Chí Minh, Man-đê-la, Gan-đi=⭐
+L Mong ước hòa bình::Chiến tranh gây **đau thương, tàn phá**.
+L Xây dựng thế giới hòa bình::Đối thoại, **hợp tác, tôn trọng** lẫn nhau; em bắt đầu từ việc không bạo lực, đoàn kết với bạn.
+M Biểu tượng của hòa bình là|chim bồ câu;đại bàng;sư tử;thanh kiếm|Chim bồ câu trắng.
+S Hà Nội được UNESCO trao danh hiệu “Thành phố vì …” năm 1999. Điền từ.|hòa bình|Thành phố vì hòa bình.
+R 28|1,3,4,14,15,16,21,22,24,26|Ôn tập cuối năm Lịch sử và Địa lí 5.
+F 5-khxh|Đạo đức 5
+B 1|Ăn quả nhớ kẻ trồng cây.
+K Người có công=anh hùng dân tộc, thương binh, liệt sĩ, nhà khoa học, nghệ nhân…=🎖️;Ngày 27/7=Ngày Thương binh – Liệt sĩ=🕯️;Việc làm=thăm hỏi, giữ gìn nghĩa trang, tìm hiểu lịch sử=🌹;Biết ơn=học tập, rèn luyện tốt=📚
+L Đóng góp của người có công::Bảo vệ, **xây dựng, phát triển** quê hương, đất nước.
+L Thể hiện lòng biết ơn::Lời nói, việc làm cụ thể, phù hợp.
+M Ngày Thương binh – Liệt sĩ là|27/7;22/12;20/11;30/4|Từ năm 1947.
+S “Uống nước nhớ …”. Điền từ.|nguồn|Truyền thống biết ơn.
+M Việc nào thể hiện lòng biết ơn?|Dọn dẹp nghĩa trang liệt sĩ;Đùa nghịch ở đài tưởng niệm;Chê bác thương binh;Vẽ lên bia ghi công|Tri ân người hi sinh.
+B 2|Mười ngón tay có ngón dài ngón ngắn; mỗi người một vẻ khác nhau.
+K Khác biệt=ngoại hình, sở thích, dân tộc, giới tính, hoàn cảnh, tôn giáo=🌈;Tôn trọng=không chê bai, lắng nghe, đối xử bình đẳng=🤝;Ý nghĩa=học hỏi lẫn nhau, cuộc sống phong phú=🌻;Hành vi sai=trêu chọc, kì thị, xa lánh=🚫
+L Vì sao tôn trọng sự khác biệt?::Ai cũng có **giá trị riêng**, cần được tôn trọng.
+L Biểu hiện::Không **phân biệt đối xử**, bảo vệ bạn bị trêu chọc.
+M Bạn mới nói giọng địa phương khác, em|thân thiện, lắng nghe bạn;nhại giọng bạn;xa lánh;cười chế giễu|Tôn trọng sự khác biệt.
+S Bạn dùng xe lăn, em nên mời bạn cùng chơi hay xa lánh?|mời bạn cùng chơi / cùng chơi / mời bạn|Hòa nhập, bình đẳng.
+B 3|Lửa thử vàng, gian nan thử sức.
+K Khó khăn=trong học tập, sức khỏe, hoàn cảnh gia đình=⛰️;Vượt khó=xác định nguyên nhân, lập kế hoạch, kiên trì=🪜;Tấm gương=thầy Nguyễn Ngọc Ký viết bằng chân=✍️;Tìm hỗ trợ=thầy cô, gia đình, bạn bè=🤲
+L Vì sao cần vượt qua khó khăn?::Giúp ta **trưởng thành**, tự tin, thành công.
+O Sắp xếp các bước vượt qua khó khăn:|Xác định khó khăn;Tìm nguyên nhân;Lựa chọn cách giải quyết, lập kế hoạch;Thực hiện và kiên trì|Từng bước một.
+M Em học chưa tốt môn Tiếng Anh, em nên|lập kế hoạch học mỗi ngày, nhờ cô giúp;bỏ môn;chép bài;than thở|Chủ động khắc phục.
+S “Có công mài sắt, có ngày nên …”. Điền từ.|kim|Kiên trì sẽ thành công.
+M Thầy giáo viết bằng chân nổi tiếng của Việt Nam là|Nguyễn Ngọc Ký;Chu Văn An;Võ Nguyên Giáp;Lương Định Của|Tấm gương vượt khó.
+B 4|Dám lên tiếng khi thấy điều sai: đó là dũng cảm.
+K Cái đúng, cái tốt=phù hợp đạo đức, pháp luật, có lợi cho cộng đồng=✅;Bảo vệ=ủng hộ, làm theo, lên tiếng=🛡️;Cách làm=nói thẳng thắn, báo người lớn, an toàn=📣;Thờ ơ=làm cái xấu có cơ hội phát triển=😶
+L Vì sao cần bảo vệ?::Xã hội **tốt đẹp**, công bằng, cái xấu bị đẩy lùi.
+L Cách bảo vệ::Lựa chọn cách **phù hợp, bảo đảm an toàn**.
+M Thấy bạn bị bắt nạt, em|báo thầy cô, giúp bạn;quay clip;bỏ đi;hùa theo|Bảo vệ lẽ phải.
+S Bạn nhặt được ví và trả lại nhưng bị chê ngốc. Em nên ủng hộ hay chê bạn?|ủng hộ / ủng hộ bạn|Đó là việc làm tốt.
+B 5|Môi trường sống là ngôi nhà chung của tất cả chúng ta.
+K Môi trường sống=tự nhiên và xã hội quanh ta=🌳;Biện pháp=trồng cây, phân loại rác, tiết kiệm năng lượng=♻️;Hành vi phá hoại=xả rác, đốt rừng, bắt chim=🔥;Tuyên truyền=vẽ tranh, nhắc nhở mọi người=🎨
+L Vì sao bảo vệ môi trường?::Bảo vệ **sức khỏe**, sự sống của con người và muôn loài.
+L Việc làm phù hợp lứa tuổi::Giảm nhựa, **tắt điện**, chăm cây, dọn rác bãi biển.
+M Hành động bảo vệ môi trường là|mang túi vải đi chợ;đốt rác nhựa;đổ dầu xuống cống;bẻ cây non|Giảm rác nhựa.
+S Vỏ rau, cơm thừa là rác hữu cơ hay rác tái chế?|hữu cơ / rác hữu cơ|Ủ làm phân bón.
+B 6|Muốn đi xa, trước hết phải biết mình định đi đâu.
+K Mục tiêu=điều muốn đạt được, cụ thể, có thời hạn=🎯;Liệt kê việc=các việc cần làm=📝;Thời gian=việc nào làm khi nào=⏰;Điều chỉnh=theo dõi, thay đổi khi cần=🔁
+L Vì sao cần lập kế hoạch cá nhân?::Chủ động, **tiết kiệm thời gian**, đạt mục tiêu.
+O Sắp xếp các bước lập kế hoạch cá nhân:|Xác định mục tiêu;Liệt kê các việc cần làm;Sắp xếp thời gian, cách thực hiện;Thực hiện và điều chỉnh|Bốn bước.
+M Mục tiêu nào rõ ràng nhất?|Đọc xong 2 quyển sách trong tháng 3;Đọc nhiều sách;Học giỏi hơn;Cố gắng|Cụ thể, có thời hạn.
+S Bước đầu tiên khi lập kế hoạch cá nhân là xác định gì?|mục tiêu / xác định mục tiêu|Biết mình muốn gì.
+B 7|Em có quyền được an toàn. Nhận biết và nói “Không!”.
+K Các hình thức xâm hại=thể chất, tinh thần, tình dục, bỏ mặc=⚠️;Nguy cơ=nơi vắng vẻ, người lạ, làm quen qua mạng=🌐;Quy tắc=nói không – bỏ đi – kể lại=🙅;Người tin cậy=bố mẹ, thầy cô=👩‍🏫;Số 111=Tổng đài quốc gia bảo vệ trẻ em=📞
+L Biểu hiện, vì sao phải phòng tránh::Xâm hại gây **tổn thương** thể xác, tinh thần. Người bị xâm hại **không có lỗi**.
+O Sắp xếp việc cần làm khi có nguy cơ bị xâm hại:|Nói “Không!” dứt khoát, hét to;Rời khỏi ngay, đến nơi đông người;Kể lại với người tin cậy hoặc gọi 111|Hành động nhanh.
+M Người quen qua mạng xin ảnh riêng tư của em, em|từ chối, chặn và báo bố mẹ;gửi ngay;gửi rồi giấu;hẹn gặp|Bảo vệ thông tin cá nhân.
+S Bị người khác đe dọa, có nên giấu kín một mình không? (có/không)|không|Hãy kể ngay với người tin cậy.
+B 8|Phân biệt “cần” và “muốn” để tiêu tiền thông minh.
+K Cái cần=thiết yếu: ăn uống, sách vở, thuốc=🍚;Cái muốn=thích nhưng chưa cần thiết: đồ chơi mới=🎮;Lập kế hoạch chi tiêu=ghi khoản thu, chi=📒;Tiết kiệm=bỏ lợn, để dành=🐖;Chia sẻ=giúp đỡ người khó khăn=💝
+L Vì sao sử dụng tiền hợp lí?::Chủ động cuộc sống, **không lãng phí**, phòng khi cần.
+L Cách sử dụng::Ưu tiên cái **cần** trước, so sánh giá, chất lượng.
+M Có 150 nghìn đồng, em nên mua gì trước?|Sách vở còn thiếu;Đồ chơi giống bạn;Nhiều kẹo;Vòng tay|Ưu tiên cái cần.
+S Mỗi tuần để dành 20 nghìn đồng, sau 6 tuần được bao nhiêu nghìn đồng?|120|20·6 = 120.|20*6==120

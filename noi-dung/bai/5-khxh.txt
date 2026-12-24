@@ -2,52 +2,2143 @@
 # 5 | khxh | Lịch sử và Địa lí 5
 ## Chủ đề 1. Đất nước và con người Việt Nam
 ### Bài 1. Vị trí địa lí, lãnh thổ, đơn vị hành chính, Quốc kì, Quốc huy, Quốc ca
+// @soan
+> Đất nước hình chữ S nằm bên bờ Biển Đông, có 34 tỉnh, thành phố.
+MT: Nắm được: vị trí địa lí, lãnh thổ; đơn vị hành chính.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vị trí địa lí, lãnh thổ
+- Phía **bắc** giáp Trung Quốc; phía **tây** giáp Lào, Cam-pu-chia; phía **đông, nam** giáp Biển Đông. Nơi hẹp nhất chưa đầy **50 km**.
+LT: 2. Đơn vị hành chính
+- Từ 1/7/2025 còn **34** đơn vị cấp tỉnh. Từ 20/9/2026 có **25 tỉnh và 9 thành phố**: Hà Nội, Hải Phòng, Huế, Đà Nẵng, Thành phố Hồ Chí Minh, Cần Thơ, Đồng Nai, Quảng Ninh, Bắc Ninh.
+LT: 3. Ghi nhớ nhanh
+- **Vị trí**: phía đông bán đảo Đông Dương, trung tâm Đông Nam Á.
+- **Tiếp giáp**: Trung Quốc, Lào, Cam-pu-chia, Biển Đông.
+- **Lãnh thổ**: vùng đất, vùng biển, vùng trời, đất liền khoảng 331 000 km².
+- **Đơn vị hành chính**: 34 tỉnh, thành phố.
+- **Quốc kì, Quốc huy, Quốc ca**: biểu tượng thiêng liêng của đất nước.
+HINH: 5-khxh/b1-1.svg | Tóm tắt bằng hình: Vị trí, Tiếp giáp, Lãnh thổ, Đơn vị hành chính, Quốc kì, Quốc huy, Quốc ca.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vị trí”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí – phía đông bán đảo Đông Dương, trung tâm Đông Nam Á.
+KQ: Vị trí: phía đông bán đảo Đông Dương, trung tâm Đông Nam Á.
+GN: Vị trí: phía đông bán đảo Đông Dương, trung tâm Đông Nam Á.
+GN: Tiếp giáp: Trung Quốc, Lào, Cam-pu-chia, Biển Đông.
+GN: Lãnh thổ: vùng đất, vùng biển, vùng trời, đất liền khoảng 331 000 km².
+Q: mc | Phía bắc nước ta giáp với
+A) Lào
+B) Trung Quốc *
+C) Cam-pu-chia
+D) Thái Lan
+E: Đường biên giới trên đất liền dài.
+Q: mc | Tỉnh có diện tích lớn nhất nước ta hiện nay là
+A) Lai Châu
+B) Hưng Yên
+C) Lâm Đồng *
+D) Cà Mau
+E: Khoảng 24 233 km² (sau sắp xếp).
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tiếp giáp | Trung Quốc, Lào, Cam-pu-chia, Biển Đông
+2) Lãnh thổ | vùng đất, vùng biển, vùng trời, đất liền khoảng 331 000 km²
+3) Vị trí | phía đông bán đảo Đông Dương, trung tâm Đông Nam Á
+4) Đơn vị hành chính | 34 tỉnh, thành phố
+5) Quốc kì, Quốc huy, Quốc ca | biểu tượng thiêng liêng của đất nước
+E: Tiếp giáp – Trung Quốc, Lào, Cam-pu-chia, Biển Đông; Lãnh thổ – vùng đất, vùng biển, vùng trời, đất liền khoảng 331 000 km²; Vị trí – phía đông bán đảo Đông Dương, trung tâm Đông Nam Á; Đơn vị hành chính – 34 tỉnh, thành phố; Quốc kì, Quốc huy, Quốc ca – biểu tượng thiêng liêng của đất nước.
+Q: tf | Đúng hay sai?
+a) Đơn vị hành chính: 34 tỉnh, thành phố. | Đ
+b) Tiếp giáp: 34 tỉnh, thành phố. | S
+c) Lãnh thổ: phía đông bán đảo Đông Dương, trung tâm Đông Nam Á. | S
+d) Vị trí: phía đông bán đảo Đông Dương, trung tâm Đông Nam Á. | Đ
+E: Sửa lại – Tiếp giáp: Trung Quốc, Lào, Cam-pu-chia, Biển Đông; Lãnh thổ: vùng đất, vùng biển, vùng trời, đất liền khoảng 331 000 km².
+Q: sa | Nước ta hiện có bao nhiêu đơn vị hành chính cấp tỉnh (tỉnh, thành phố trực thuộc Trung ương)?
+ANS: 34
+E: Từ ngày 1/7/2025.
+
 ### Bài 2. Thiên nhiên Việt Nam
+// @soan
+> Ba phần tư đất nước là đồi núi, quanh năm có gió mùa thổi.
+MT: Nắm được: địa hình, khí hậu, sông ngòi; tài nguyên và khó khăn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Địa hình, khí hậu, sông ngòi
+- Ranh giới khí hậu Bắc – Nam: dãy **Bạch Mã**.
+HINH: 5-khxh/b2-1.svg | Tỉ lệ đồi núi và đồng bằng trên phần đất liền nước ta
+LT: 2. Tài nguyên và khó khăn
+- Thiên tai: bão, lũ, hạn hán; cần **sử dụng hợp lí** tài nguyên.
+LT: 3. Ghi nhớ nhanh
+- **Địa hình**: 3/4 đồi núi (chủ yếu đồi núi thấp), 1/4 đồng bằng.
+- **Khí hậu**: nhiệt đới ẩm gió mùa.
+- **Sông ngòi**: dày đặc, nhiều phù sa, nước theo mùa.
+- **Đất**: phe-ra-lít ở đồi núi, phù sa ở đồng bằng.
+- **Rừng**: rừng rậm nhiệt đới, rừng ngập mặn.
+- **Khoáng sản**: than, dầu mỏ, bô-xít, a-pa-tít.
+HINH: 5-khxh/b2-2.svg | Tóm tắt bằng hình: Địa hình, Khí hậu, Sông ngòi, Đất, Rừng, Khoáng sản.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Địa hình”? Nêu một ví dụ.
+B: Nhớ lại: Địa hình – 3/4 đồi núi (chủ yếu đồi núi thấp), 1/4 đồng bằng.
+KQ: Địa hình: 3/4 đồi núi (chủ yếu đồi núi thấp), 1/4 đồng bằng.
+GN: Địa hình: 3/4 đồi núi (chủ yếu đồi núi thấp), 1/4 đồng bằng.
+GN: Khí hậu: nhiệt đới ẩm gió mùa.
+GN: Sông ngòi: dày đặc, nhiều phù sa, nước theo mùa.
+Q: mc | Phần lớn diện tích đất liền nước ta là
+A) đồng bằng
+B) hoang mạc
+C) băng tuyết
+D) đồi núi *
+E: Khoảng 3/4.
+Q: mc | Loại đất chính ở vùng đồi núi là
+A) đất phù sa
+B) đất mặn
+C) đất phe-ra-lít *
+D) đất cát
+E: Màu đỏ vàng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Địa hình | 3/4 đồi núi (chủ yếu đồi núi thấp), 1/4 đồng bằng
+2) Sông ngòi | dày đặc, nhiều phù sa, nước theo mùa
+3) Khí hậu | nhiệt đới ẩm gió mùa
+4) Rừng | rừng rậm nhiệt đới, rừng ngập mặn
+5) Khoáng sản | than, dầu mỏ, bô-xít, a-pa-tít
+E: Địa hình – 3/4 đồi núi (chủ yếu đồi núi thấp), 1/4 đồng bằng; Sông ngòi – dày đặc, nhiều phù sa, nước theo mùa; Khí hậu – nhiệt đới ẩm gió mùa; Rừng – rừng rậm nhiệt đới, rừng ngập mặn; Khoáng sản – than, dầu mỏ, bô-xít, a-pa-tít.
+Q: tf | Đúng hay sai?
+a) Rừng: 3/4 đồi núi (chủ yếu đồi núi thấp), 1/4 đồng bằng. | S
+b) Địa hình: than, dầu mỏ, bô-xít, a-pa-tít. | S
+c) Sông ngòi: dày đặc, nhiều phù sa, nước theo mùa. | Đ
+d) Khí hậu: nhiệt đới ẩm gió mùa. | Đ
+E: Sửa lại – Rừng: rừng rậm nhiệt đới, rừng ngập mặn; Địa hình: 3/4 đồi núi (chủ yếu đồi núi thấp), 1/4 đồng bằng.
+Q: sa | Dãy núi được coi là ranh giới khí hậu giữa miền Bắc và miền Nam là dãy nào?
+ANS: Bạch Mã || dãy Bạch Mã
+E: Có đèo Hải Vân.
+
 ### Bài 3. Biển, đảo Việt Nam
+// @soan
+> Hoàng Sa, Trường Sa là của Việt Nam!
+MT: Nắm được: vị trí, vai trò; xác lập và bảo vệ chủ quyền.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vị trí, vai trò
+- Bờ biển dài **3 260 km**; đảo lớn nhất là **Phú Quốc**.
+LT: 2. Xác lập và bảo vệ chủ quyền
+- Nhiều **tư liệu, bản đồ cổ** (Đại Nam nhất thống toàn đồ) chứng minh chủ quyền.
+LT: 3. Ghi nhớ nhanh
+- **Biển Đông**: vùng biển Việt Nam rộng khoảng 1 triệu km².
+- **Quần đảo Hoàng Sa**: thuộc thành phố Đà Nẵng.
+- **Quần đảo Trường Sa**: thuộc tỉnh Khánh Hòa.
+- **Đội Hoàng Sa**: do chúa Nguyễn lập, thực thi chủ quyền từ thế kỉ XVII.
+- **Lễ Khao lề thế lính**: ở Lý Sơn, tưởng nhớ hải đội Hoàng Sa.
+- **Vai trò**: giao thông, khoáng sản, hải sản, du lịch, quốc phòng.
+HINH: 5-khxh/b3-1.svg | Tóm tắt bằng hình: Biển Đông, Quần đảo Hoàng Sa, Quần đảo Trường Sa, Đội Hoàng Sa, Lễ Khao lề thế lính, Vai trò.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Biển Đông”? Nêu một ví dụ.
+B: Nhớ lại: Biển Đông – vùng biển Việt Nam rộng khoảng 1 triệu km².
+KQ: Biển Đông: vùng biển Việt Nam rộng khoảng 1 triệu km².
+GN: Biển Đông: vùng biển Việt Nam rộng khoảng 1 triệu km².
+GN: Quần đảo Hoàng Sa: thuộc thành phố Đà Nẵng.
+GN: Quần đảo Trường Sa: thuộc tỉnh Khánh Hòa.
+Q: mc | Quần đảo Hoàng Sa thuộc đơn vị hành chính nào?
+A) Thành phố Đà Nẵng *
+B) Tỉnh Khánh Hòa
+C) Tỉnh Quảng Ngãi
+D) Thành phố Huế
+E: Đặc khu Hoàng Sa.
+Q: mc | Lễ Khao lề thế lính Hoàng Sa tổ chức ở
+A) đảo Lý Sơn *
+B) đảo Cát Bà
+C) Côn Đảo
+D) đảo Phú Quý
+E: Tỉnh Quảng Ngãi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đội Hoàng Sa | do chúa Nguyễn lập, thực thi chủ quyền từ thế kỉ XVII
+2) Lễ Khao lề thế lính | ở Lý Sơn, tưởng nhớ hải đội Hoàng Sa
+3) Quần đảo Trường Sa | thuộc tỉnh Khánh Hòa
+4) Biển Đông | vùng biển Việt Nam rộng khoảng 1 triệu km²
+5) Vai trò | giao thông, khoáng sản, hải sản, du lịch, quốc phòng
+E: Đội Hoàng Sa – do chúa Nguyễn lập, thực thi chủ quyền từ thế kỉ XVII; Lễ Khao lề thế lính – ở Lý Sơn, tưởng nhớ hải đội Hoàng Sa; Quần đảo Trường Sa – thuộc tỉnh Khánh Hòa; Biển Đông – vùng biển Việt Nam rộng khoảng 1 triệu km²; Vai trò – giao thông, khoáng sản, hải sản, du lịch, quốc phòng.
+Q: tf | Đúng hay sai?
+a) Quần đảo Trường Sa: thuộc tỉnh Khánh Hòa. | Đ
+b) Đội Hoàng Sa: thuộc tỉnh Khánh Hòa. | S
+c) Quần đảo Hoàng Sa: thuộc thành phố Đà Nẵng. | Đ
+d) Lễ Khao lề thế lính: thuộc thành phố Đà Nẵng. | S
+E: Sửa lại – Đội Hoàng Sa: do chúa Nguyễn lập, thực thi chủ quyền từ thế kỉ XVII; Lễ Khao lề thế lính: ở Lý Sơn, tưởng nhớ hải đội Hoàng Sa.
+Q: sa | Đảo lớn nhất nước ta tên là gì?
+ANS: Phú Quốc
+E: Thuộc tỉnh An Giang (từ 1/7/2025).
+
 ### Bài 4. Dân cư và dân tộc ở Việt Nam
+// @soan
+> Hơn 100 triệu người, 54 dân tộc cùng chung một mái nhà.
+MT: Nắm được: dân cư; dân tộc.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dân cư
+- Việt Nam là nước **đông dân**, đứng thứ ba Đông Nam Á; dân số tăng chậm lại, đang già hóa.
+HINH: 5-khxh/b4-1.svg | Dân số nước ta qua một số năm
+LT: 2. Dân tộc
+- Mỗi dân tộc có **ngôn ngữ, trang phục, phong tục** riêng.
+LT: 3. Ghi nhớ nhanh
+- **Số dân**: khoảng 102,3 triệu người (năm 2025).
+- **Phân bố**: không đều, đông ở đồng bằng, thưa ở miền núi.
+- **54 dân tộc**: Kinh chiếm khoảng 85%.
+- **Dân số đông**: lao động dồi dào nhưng khó khăn về việc làm, nhà ở.
+- **Đoàn kết**: giúp nhau xây dựng và bảo vệ đất nước.
+HINH: 5-khxh/b4-2.svg | Tóm tắt bằng hình: Số dân, Phân bố, 54 dân tộc, Dân số đông, Đoàn kết.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Số dân”? Nêu một ví dụ.
+B: Nhớ lại: Số dân – khoảng 102,3 triệu người (năm 2025).
+KQ: Số dân: khoảng 102,3 triệu người (năm 2025).
+GN: Số dân: khoảng 102,3 triệu người (năm 2025).
+GN: Phân bố: không đều, đông ở đồng bằng, thưa ở miền núi.
+GN: 54 dân tộc: Kinh chiếm khoảng 85%.
+Q: mc | Dân tộc có số dân đông nhất nước ta là
+A) Tày
+B) Thái
+C) Kinh *
+D) Mường
+E: Khoảng 85% dân số.
+Q: mc | Dân cư nước ta tập trung đông ở
+A) vùng núi cao
+B) hải đảo xa
+C) đồng bằng, ven biển *
+D) rừng sâu
+E: Điều kiện sống thuận lợi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phân bố | không đều, đông ở đồng bằng, thưa ở miền núi
+2) Đoàn kết | giúp nhau xây dựng và bảo vệ đất nước
+3) Dân số đông | lao động dồi dào nhưng khó khăn về việc làm, nhà ở
+4) 54 dân tộc | Kinh chiếm khoảng 85%
+5) Số dân | khoảng 102,3 triệu người (năm 2025)
+E: Phân bố – không đều, đông ở đồng bằng, thưa ở miền núi; Đoàn kết – giúp nhau xây dựng và bảo vệ đất nước; Dân số đông – lao động dồi dào nhưng khó khăn về việc làm, nhà ở; 54 dân tộc – Kinh chiếm khoảng 85%; Số dân – khoảng 102,3 triệu người (năm 2025).
+Q: tf | Đúng hay sai?
+a) Số dân: lao động dồi dào nhưng khó khăn về việc làm, nhà ở. | S
+b) Đoàn kết: lao động dồi dào nhưng khó khăn về việc làm, nhà ở. | S
+c) Dân số đông: lao động dồi dào nhưng khó khăn về việc làm, nhà ở. | Đ
+d) Phân bố: không đều, đông ở đồng bằng, thưa ở miền núi. | Đ
+E: Sửa lại – Số dân: khoảng 102,3 triệu người (năm 2025); Đoàn kết: giúp nhau xây dựng và bảo vệ đất nước.
+Q: sa | Dân số Việt Nam năm 2025 xếp thứ mấy ở Đông Nam Á?
+ANS: 3
+E: Sau In-đô-nê-xi-a và Phi-líp-pin.
+
 ## Chủ đề 2. Những quốc gia đầu tiên trên lãnh thổ Việt Nam
 ### Bài 5. Nhà nước Văn Lang, Nhà nước Âu Lạc
+// @soan
+> Truyền thuyết Bánh chưng bánh giầy, nỏ thần An Dương Vương kể về buổi đầu dựng nước.
+MT: Nắm được: nhà nước Văn Lang; nhà nước Âu Lạc.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nhà nước Văn Lang
+- Truyền thuyết: **Con Rồng cháu Tiên**, Thánh Gióng, Bánh chưng bánh giầy.
+HINH: 5-khxh/b5-1.svg | Sắp xếp các sự kiện theo thời gian.
+LT: 2. Nhà nước Âu Lạc
+- Thục Phán lãnh đạo đánh **quân Tần**. Thành Cổ Loa hình **xoáy ốc**.
+LT: 3. Ghi nhớ nhanh
+- **Nhà nước Văn Lang**: khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu.
+- **Nhà nước Âu Lạc**: năm 208 TCN, An Dương Vương, kinh đô Cổ Loa.
+- **Đời sống**: trồng lúa nước, đúc đồng, làm gốm.
+- **Trống đồng, nỏ Liên Châu**: thành tựu tiêu biểu.
+- **Bài học Mị Châu – Trọng Thủy**: cảnh giác với kẻ thù.
+HINH: 5-khxh/b5-2.svg | Tóm tắt bằng hình: Nhà nước Văn Lang, Nhà nước Âu Lạc, Đời sống, Trống đồng, nỏ Liên Châu, Bài học Mị Châu – Trọng Thủy.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhà nước Văn Lang”? Nêu một ví dụ.
+B: Nhớ lại: Nhà nước Văn Lang – khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu.
+KQ: Nhà nước Văn Lang: khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu.
+GN: Nhà nước Văn Lang: khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu.
+GN: Nhà nước Âu Lạc: năm 208 TCN, An Dương Vương, kinh đô Cổ Loa.
+GN: Đời sống: trồng lúa nước, đúc đồng, làm gốm.
+Q: mc | Người đứng đầu nhà nước Âu Lạc là
+A) Hùng Vương
+B) An Dương Vương *
+C) Triệu Đà
+D) Lý Bí
+E: Thục Phán.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trống đồng, nỏ Liên Châu | thành tựu tiêu biểu
+2) Bài học Mị Châu – Trọng Thủy | cảnh giác với kẻ thù
+3) Đời sống | trồng lúa nước, đúc đồng, làm gốm
+4) Nhà nước Âu Lạc | năm 208 TCN, An Dương Vương, kinh đô Cổ Loa
+5) Nhà nước Văn Lang | khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu
+E: Trống đồng, nỏ Liên Châu – thành tựu tiêu biểu; Bài học Mị Châu – Trọng Thủy – cảnh giác với kẻ thù; Đời sống – trồng lúa nước, đúc đồng, làm gốm; Nhà nước Âu Lạc – năm 208 TCN, An Dương Vương, kinh đô Cổ Loa; Nhà nước Văn Lang – khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu.
+Q: tf | Đúng hay sai?
+a) Bài học Mị Châu – Trọng Thủy: khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu. | S
+b) Trống đồng, nỏ Liên Châu: cảnh giác với kẻ thù. | S
+c) Đời sống: trồng lúa nước, đúc đồng, làm gốm. | Đ
+d) Nhà nước Văn Lang: khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu. | Đ
+E: Sửa lại – Bài học Mị Châu – Trọng Thủy: cảnh giác với kẻ thù; Trống đồng, nỏ Liên Châu: thành tựu tiêu biểu.
+Q: sa | Kinh đô nước Âu Lạc đặt ở đâu?
+ANS: Cổ Loa
+E: Nay thuộc Hà Nội.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các sự kiện theo thời gian:
+1) Nước Văn Lang ra đời
+2) Thục Phán lập nước Âu Lạc
+3) Triệu Đà xâm chiếm Âu Lạc
+E: Từ sớm đến muộn.
+
 ### Bài 6. Vương quốc Phù Nam
+// @soan
+> Vương quốc cổ hùng mạnh trên vùng đất Nam Bộ với cảng thị Óc Eo.
+MT: Nắm được: sự thành lập; một số hiện vật khảo cổ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự thành lập
+- Gắn với truyền thuyết **Hỗn Điền – Liễu Diệp**.
+LT: 2. Một số hiện vật khảo cổ
+- Phản ánh đời sống **vật chất, tinh thần**, buôn bán với nhiều nước.
+LT: 3. Ghi nhớ nhanh
+- **Thời gian**: khoảng thế kỉ I đến thế kỉ VII.
+- **Địa bàn**: chủ yếu ở Nam Bộ ngày nay.
+- **Óc Eo**: di tích cảng thị ở An Giang.
+- **Hiện vật**: đồ gốm, trang sức vàng, tiền cổ, tượng Phật bằng gỗ.
+- **Nghề nghiệp**: trồng lúa, thủ công, buôn bán đường biển.
+HINH: 5-khxh/b6-1.svg | Tóm tắt bằng hình: Thời gian, Địa bàn, Óc Eo, Hiện vật, Nghề nghiệp.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thời gian”? Nêu một ví dụ.
+B: Nhớ lại: Thời gian – khoảng thế kỉ I đến thế kỉ VII.
+KQ: Thời gian: khoảng thế kỉ I đến thế kỉ VII.
+GN: Thời gian: khoảng thế kỉ I đến thế kỉ VII.
+GN: Địa bàn: chủ yếu ở Nam Bộ ngày nay.
+GN: Óc Eo: di tích cảng thị ở An Giang.
+Q: mc | Di chỉ khảo cổ tiêu biểu của Phù Nam là
+A) Cổ Loa
+B) Mỹ Sơn
+C) Óc Eo *
+D) Đông Sơn
+E: Ở An Giang.
+Q: mc | Cư dân Phù Nam giỏi
+A) đúc trống đồng
+B) làm ruộng bậc thang
+C) buôn bán đường biển *
+D) săn voi
+E: Cảng thị Óc Eo sầm uất.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Địa bàn | chủ yếu ở Nam Bộ ngày nay
+2) Hiện vật | đồ gốm, trang sức vàng, tiền cổ, tượng Phật bằng gỗ
+3) Óc Eo | di tích cảng thị ở An Giang
+4) Nghề nghiệp | trồng lúa, thủ công, buôn bán đường biển
+5) Thời gian | khoảng thế kỉ I đến thế kỉ VII
+E: Địa bàn – chủ yếu ở Nam Bộ ngày nay; Hiện vật – đồ gốm, trang sức vàng, tiền cổ, tượng Phật bằng gỗ; Óc Eo – di tích cảng thị ở An Giang; Nghề nghiệp – trồng lúa, thủ công, buôn bán đường biển; Thời gian – khoảng thế kỉ I đến thế kỉ VII.
+Q: tf | Đúng hay sai?
+a) Địa bàn: chủ yếu ở Nam Bộ ngày nay. | Đ
+b) Nghề nghiệp: khoảng thế kỉ I đến thế kỉ VII. | S
+c) Hiện vật: đồ gốm, trang sức vàng, tiền cổ, tượng Phật bằng gỗ. | Đ
+d) Thời gian: di tích cảng thị ở An Giang. | S
+E: Sửa lại – Nghề nghiệp: trồng lúa, thủ công, buôn bán đường biển; Thời gian: khoảng thế kỉ I đến thế kỉ VII.
+Q: sa | Vương quốc Phù Nam hình thành chủ yếu ở vùng nào của nước ta ngày nay?
+ANS: Nam Bộ
+E: Khoảng thế kỉ I.
+
 ### Bài 7. Vương quốc Chăm-pa
+// @soan
+> Những tháp gạch đỏ sừng sững qua nghìn năm nắng gió miền Trung.
+MT: Nắm được: sự thành lập; đền tháp Chăm-pa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự thành lập
+- **Khu Liên** lãnh đạo nhân dân Tượng Lâm nổi dậy, lập nước **Lâm Ấp**, sau gọi là Chăm-pa.
+LT: 2. Đền tháp Chăm-pa
+- Trang trí bằng **chạm khắc** trên gạch, đá tinh xảo.
+LT: 3. Ghi nhớ nhanh
+- **Thời gian**: từ cuối thế kỉ II.
+- **Địa bàn**: ven biển miền Trung.
+- **Đền tháp**: xây bằng gạch nung: Mỹ Sơn, Pô Na-ga, Pô Klông Ga-rai.
+- **Thánh địa Mỹ Sơn**: Di sản văn hóa thế giới năm 1999.
+- **Lễ hội Ka-tê**: văn hóa Chăm còn lưu giữ.
+HINH: 5-khxh/b7-1.svg | Tóm tắt bằng hình: Thời gian, Địa bàn, Đền tháp, Thánh địa Mỹ Sơn, Lễ hội Ka-tê.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thời gian”? Nêu một ví dụ.
+B: Nhớ lại: Thời gian – từ cuối thế kỉ II.
+KQ: Thời gian: từ cuối thế kỉ II.
+GN: Thời gian: từ cuối thế kỉ II.
+GN: Địa bàn: ven biển miền Trung.
+GN: Đền tháp: xây bằng gạch nung: Mỹ Sơn, Pô Na-ga, Pô Klông Ga-rai.
+Q: mc | Thánh địa Mỹ Sơn hiện thuộc
+A) tỉnh Khánh Hòa
+B) thành phố Đà Nẵng *
+C) thành phố Huế
+D) tỉnh Gia Lai
+E: Trước 1/7/2025 thuộc tỉnh Quảng Nam.
+Q: mc | Tháp Bà Pô Na-ga ở
+A) Nha Trang (Khánh Hòa) *
+B) Hội An (Đà Nẵng)
+C) Ba Đình (Hà Nội)
+D) Ninh Kiều (Cần Thơ)
+E: Công trình Chăm nổi tiếng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thánh địa Mỹ Sơn | Di sản văn hóa thế giới năm 1999
+2) Lễ hội Ka-tê | văn hóa Chăm còn lưu giữ
+3) Thời gian | từ cuối thế kỉ II
+4) Địa bàn | ven biển miền Trung
+5) Đền tháp | xây bằng gạch nung: Mỹ Sơn, Pô Na-ga, Pô Klông Ga-rai
+E: Thánh địa Mỹ Sơn – Di sản văn hóa thế giới năm 1999; Lễ hội Ka-tê – văn hóa Chăm còn lưu giữ; Thời gian – từ cuối thế kỉ II; Địa bàn – ven biển miền Trung; Đền tháp – xây bằng gạch nung: Mỹ Sơn, Pô Na-ga, Pô Klông Ga-rai.
+Q: tf | Đúng hay sai?
+a) Lễ hội Ka-tê: Di sản văn hóa thế giới năm 1999. | S
+b) Thời gian: từ cuối thế kỉ II. | Đ
+c) Thánh địa Mỹ Sơn: từ cuối thế kỉ II. | S
+d) Địa bàn: ven biển miền Trung. | Đ
+E: Sửa lại – Lễ hội Ka-tê: văn hóa Chăm còn lưu giữ; Thánh địa Mỹ Sơn: Di sản văn hóa thế giới năm 1999.
+Q: sa | Đền tháp Chăm-pa chủ yếu xây bằng vật liệu gì?
+ANS: gạch || gạch nung
+E: Kĩ thuật xây dựng độc đáo.
+
 ## Chủ đề 3. Xây dựng và bảo vệ đất nước Việt Nam
 ### Bài 8. Đấu tranh giành độc lập thời kì Bắc thuộc
+// @soan
+> Hơn một nghìn năm Bắc thuộc, nhân dân ta chưa bao giờ chịu khuất phục.
+MT: Nắm được: các cuộc đấu tranh tiêu biểu; chiến thắng Bạch Đằng năm 938.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các cuộc đấu tranh tiêu biểu
+- Bà Triệu: “Tôi muốn **cưỡi cơn gió mạnh, đạp luồng sóng dữ**…”.
+HINH: 5-khxh/b8-1.svg | Một số cuộc đấu tranh thời Bắc thuộc
+HINH: 5-khxh/b8-2.svg | Sắp xếp theo thời gian.
+LT: 2. Chiến thắng Bạch Đằng năm 938
+- Ngô Quyền cho đóng **cọc gỗ bịt sắt** xuống lòng sông, lợi dụng **thủy triều** đánh tan quân Nam Hán, chấm dứt hơn 1 000 năm Bắc thuộc.
+LT: 3. Ghi nhớ nhanh
+- **Hai Bà Trưng**: năm 40, chống quân Đông Hán, đóng đô ở Mê Linh.
+- **Bà Triệu**: năm 248, chống quân Ngô.
+- **Lý Bí**: năm 542, lập nước Vạn Xuân năm 544.
+- **Phùng Hưng**: cuối thế kỉ VIII, Bố Cái Đại Vương.
+- **Ngô Quyền**: chiến thắng Bạch Đằng năm 938.
+HINH: 5-khxh/b8-3.svg | Tóm tắt bằng hình: Hai Bà Trưng, Bà Triệu, Lý Bí, Phùng Hưng, Ngô Quyền.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Hai Bà Trưng”? Nêu một ví dụ.
+B: Nhớ lại: Hai Bà Trưng – năm 40, chống quân Đông Hán, đóng đô ở Mê Linh.
+KQ: Hai Bà Trưng: năm 40, chống quân Đông Hán, đóng đô ở Mê Linh.
+GN: Hai Bà Trưng: năm 40, chống quân Đông Hán, đóng đô ở Mê Linh.
+GN: Bà Triệu: năm 248, chống quân Ngô.
+GN: Lý Bí: năm 542, lập nước Vạn Xuân năm 544.
+Q: mc | Ai lãnh đạo chiến thắng Bạch Đằng năm 938?
+A) Ngô Quyền *
+B) Lê Hoàn
+C) Trần Hưng Đạo
+D) Lý Bí
+E: Đánh quân Nam Hán.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lý Bí | năm 542, lập nước Vạn Xuân năm 544
+2) Hai Bà Trưng | năm 40, chống quân Đông Hán, đóng đô ở Mê Linh
+3) Ngô Quyền | chiến thắng Bạch Đằng năm 938
+4) Phùng Hưng | cuối thế kỉ VIII, Bố Cái Đại Vương
+5) Bà Triệu | năm 248, chống quân Ngô
+E: Lý Bí – năm 542, lập nước Vạn Xuân năm 544; Hai Bà Trưng – năm 40, chống quân Đông Hán, đóng đô ở Mê Linh; Ngô Quyền – chiến thắng Bạch Đằng năm 938; Phùng Hưng – cuối thế kỉ VIII, Bố Cái Đại Vương; Bà Triệu – năm 248, chống quân Ngô.
+Q: tf | Đúng hay sai?
+a) Ngô Quyền: chiến thắng Bạch Đằng năm 938. | Đ
+b) Bà Triệu: chiến thắng Bạch Đằng năm 938. | S
+c) Hai Bà Trưng: năm 40, chống quân Đông Hán, đóng đô ở Mê Linh. | Đ
+d) Lý Bí: cuối thế kỉ VIII, Bố Cái Đại Vương. | S
+E: Sửa lại – Bà Triệu: năm 248, chống quân Ngô; Lý Bí: năm 542, lập nước Vạn Xuân năm 544.
+Q: sa | Khởi nghĩa Hai Bà Trưng nổ ra vào năm nào?
+ANS: 40 || năm 40
+E: Mùa xuân năm 40.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp theo thời gian:
+1) Khởi nghĩa Hai Bà Trưng
+2) Khởi nghĩa Bà Triệu
+3) Khởi nghĩa Lý Bí
+4) Chiến thắng Bạch Đằng của Ngô Quyền
+E: 40 – 248 – 542 – 938.
+
 ### Bài 9. Triều Lý và việc định đô ở Thăng Long
+// @soan
+> Lý Thái Tổ dời đô, Lý Thường Kiệt đánh Tống bên sông Như Nguyệt.
+MT: Nắm được: triều Lý và việc định đô; xây dựng, bảo vệ đất nước.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Triều Lý và việc định đô
+- **Chiếu dời đô**: Đại La ở trung tâm trời đất, đất rộng, bằng phẳng.
+LT: 2. Xây dựng, bảo vệ đất nước
+- Khuyến khích nông nghiệp (lễ **Tịch điền**), mở trường, đắp đê. Bài thơ “Nam quốc sơn hà”.
+LT: 3. Ghi nhớ nhanh
+- **Triều Lý**: thành lập năm 1009, Lý Công Uẩn sáng lập.
+- **Năm 1010**: dời đô ra Thăng Long.
+- **Năm 1054**: đổi tên nước là Đại Việt.
+- **Phật giáo thịnh hành**: chùa Một Cột, chùa Dạm.
+- **Kháng chiến chống Tống**: 1075 – 1077, Lý Thường Kiệt, sông Như Nguyệt.
+HINH: 5-khxh/b9-1.svg | Tóm tắt bằng hình: Triều Lý, Năm 1010, Năm 1054, Phật giáo thịnh hành, Kháng chiến chống Tống.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Triều Lý”? Nêu một ví dụ.
+B: Nhớ lại: Triều Lý – thành lập năm 1009, Lý Công Uẩn sáng lập.
+KQ: Triều Lý: thành lập năm 1009, Lý Công Uẩn sáng lập.
+GN: Triều Lý: thành lập năm 1009, Lý Công Uẩn sáng lập.
+GN: Năm 1010: dời đô ra Thăng Long.
+GN: Năm 1054: đổi tên nước là Đại Việt.
+Q: mc | Người chỉ huy kháng chiến chống Tống (1075 – 1077) là
+A) Trần Quốc Tuấn
+B) Lý Thường Kiệt *
+C) Lê Lợi
+D) Ngô Quyền
+E: Phòng tuyến sông Như Nguyệt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phật giáo thịnh hành | chùa Một Cột, chùa Dạm
+2) Triều Lý | thành lập năm 1009, Lý Công Uẩn sáng lập
+3) Năm 1010 | dời đô ra Thăng Long
+4) Năm 1054 | đổi tên nước là Đại Việt
+5) Kháng chiến chống Tống | 1075 – 1077, Lý Thường Kiệt, sông Như Nguyệt
+E: Phật giáo thịnh hành – chùa Một Cột, chùa Dạm; Triều Lý – thành lập năm 1009, Lý Công Uẩn sáng lập; Năm 1010 – dời đô ra Thăng Long; Năm 1054 – đổi tên nước là Đại Việt; Kháng chiến chống Tống – 1075 – 1077, Lý Thường Kiệt, sông Như Nguyệt.
+Q: tf | Đúng hay sai?
+a) Phật giáo thịnh hành: thành lập năm 1009, Lý Công Uẩn sáng lập. | S
+b) Năm 1010: dời đô ra Thăng Long. | Đ
+c) Kháng chiến chống Tống: đổi tên nước là Đại Việt. | S
+d) Triều Lý: thành lập năm 1009, Lý Công Uẩn sáng lập. | Đ
+E: Sửa lại – Phật giáo thịnh hành: chùa Một Cột, chùa Dạm; Kháng chiến chống Tống: 1075 – 1077, Lý Thường Kiệt, sông Như Nguyệt.
+Q: sa | Tên nước Đại Việt bắt đầu có từ năm nào?
+ANS: 1054
+E: Đời vua Lý Thánh Tông.
+
 ### Bài 10. Triều Trần xây dựng đất nước và kháng chiến chống quân Mông – Nguyên xâm lược
+// @soan
+> Ba lần đánh bại quân Mông – Nguyên hùng mạnh.
+MT: Nắm được: xây dựng đất nước; kháng chiến chống Mông – Nguyên.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Xây dựng đất nước
+- Đắp đê (**Hà đê sứ**), khai hoang, phát triển quân đội.
+LT: 2. Kháng chiến chống Mông – Nguyên
+- Kế **“vườn không nhà trống”**. Trần Quốc Toản bóp nát quả cam.
+LT: 3. Ghi nhớ nhanh
+- **Triều Trần**: 1226 – 1400.
+- **Ba lần kháng chiến**: 1258, 1285, 1287 – 1288.
+- **Trần Quốc Tuấn**: Hưng Đạo Đại Vương, viết Hịch tướng sĩ.
+- **Hội nghị Diên Hồng**: các bô lão đồng thanh “Đánh!”.
+- **Trận Bạch Đằng 1288**: tiêu diệt thủy quân Nguyên bằng bãi cọc.
+HINH: 5-khxh/b10-1.svg | Tóm tắt bằng hình: Triều Trần, Ba lần kháng chiến, Trần Quốc Tuấn, Hội nghị Diên Hồng, Trận Bạch Đằng 1288.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Triều Trần”? Nêu một ví dụ.
+B: Nhớ lại: Triều Trần – 1226 – 1400.
+KQ: Triều Trần: 1226 – 1400.
+GN: Triều Trần: 1226 – 1400.
+GN: Ba lần kháng chiến: 1258, 1285, 1287 – 1288.
+GN: Trần Quốc Tuấn: Hưng Đạo Đại Vương, viết Hịch tướng sĩ.
+Q: mc | Tác giả “Hịch tướng sĩ” là
+A) Trần Nhân Tông
+B) Trần Quốc Tuấn *
+C) Nguyễn Trãi
+D) Lý Thường Kiệt
+E: Khích lệ tướng sĩ.
+Q: mc | Trận thắng quyết định năm 1288 diễn ra trên sông
+A) Như Nguyệt
+B) Hồng
+C) Bạch Đằng *
+D) Mã
+E: Lại dùng cọc gỗ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trận Bạch Đằng 1288 | tiêu diệt thủy quân Nguyên bằng bãi cọc
+2) Triều Trần | 1226 – 1400
+3) Trần Quốc Tuấn | Hưng Đạo Đại Vương, viết Hịch tướng sĩ
+4) Ba lần kháng chiến | 1258, 1285, 1287 – 1288
+5) Hội nghị Diên Hồng | các bô lão đồng thanh “Đánh!”
+E: Trận Bạch Đằng 1288 – tiêu diệt thủy quân Nguyên bằng bãi cọc; Triều Trần – 1226 – 1400; Trần Quốc Tuấn – Hưng Đạo Đại Vương, viết Hịch tướng sĩ; Ba lần kháng chiến – 1258, 1285, 1287 – 1288; Hội nghị Diên Hồng – các bô lão đồng thanh “Đánh!”.
+Q: tf | Đúng hay sai?
+a) Trận Bạch Đằng 1288: tiêu diệt thủy quân Nguyên bằng bãi cọc. | Đ
+b) Triều Trần: các bô lão đồng thanh “Đánh!”. | S
+c) Ba lần kháng chiến: Hưng Đạo Đại Vương, viết Hịch tướng sĩ. | S
+d) Trần Quốc Tuấn: Hưng Đạo Đại Vương, viết Hịch tướng sĩ. | Đ
+E: Sửa lại – Triều Trần: 1226 – 1400; Ba lần kháng chiến: 1258, 1285, 1287 – 1288.
+Q: sa | Quân dân nhà Trần đánh thắng quân Mông – Nguyên mấy lần?
+ANS: 3
+E: 1258, 1285, 1288.
+
 ### Bài 11. Ôn tập
+// @soan
+> Ôn tập lịch sử từ buổi đầu dựng nước đến triều Trần.
+MT: Hệ thống hóa kiến thức: nhà nước Văn Lang, Nhà nước Âu Lạc; đấu tranh giành độc lập thời kì Bắc thuộc; triều Lý và việc định đô ở Thăng Long; triều Trần xây dựng đất nước và kháng chiến chống quân Mông – Nguyên xâm lược.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Nhà nước Văn Lang, Nhà nước Âu Lạc
+- **Nhà nước Văn Lang**: khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu.
+- **Nhà nước Âu Lạc**: năm 208 TCN, An Dương Vương, kinh đô Cổ Loa.
+- **Đời sống**: trồng lúa nước, đúc đồng, làm gốm.
+- **Trống đồng, nỏ Liên Châu**: thành tựu tiêu biểu.
+- **Bài học Mị Châu – Trọng Thủy**: cảnh giác với kẻ thù.
+HINH: 5-khxh/b11-1.svg | Tóm tắt bằng hình: Nhà nước Văn Lang, Nhà nước Âu Lạc, Đời sống, Trống đồng, nỏ Liên Châu, Bài học Mị Châu – Trọng Thủy.
+LT: 2. Đấu tranh giành độc lập thời kì Bắc thuộc
+- **Hai Bà Trưng**: năm 40, chống quân Đông Hán, đóng đô ở Mê Linh.
+- **Bà Triệu**: năm 248, chống quân Ngô.
+- **Lý Bí**: năm 542, lập nước Vạn Xuân năm 544.
+- **Phùng Hưng**: cuối thế kỉ VIII, Bố Cái Đại Vương.
+- **Ngô Quyền**: chiến thắng Bạch Đằng năm 938.
+HINH: 5-khxh/b11-2.svg | Tóm tắt bằng hình: Hai Bà Trưng, Bà Triệu, Lý Bí, Phùng Hưng, Ngô Quyền.
+LT: 3. Triều Lý và việc định đô ở Thăng Long
+- **Triều Lý**: thành lập năm 1009, Lý Công Uẩn sáng lập.
+- **Năm 1010**: dời đô ra Thăng Long.
+- **Năm 1054**: đổi tên nước là Đại Việt.
+- **Phật giáo thịnh hành**: chùa Một Cột, chùa Dạm.
+- **Kháng chiến chống Tống**: 1075 – 1077, Lý Thường Kiệt, sông Như Nguyệt.
+HINH: 5-khxh/b11-3.svg | Tóm tắt bằng hình: Triều Lý, Năm 1010, Năm 1054, Phật giáo thịnh hành, Kháng chiến chống Tống.
+LT: 4. Triều Trần xây dựng đất nước và kháng chiến chống quân Mông – Nguyên xâm lược
+- **Triều Trần**: 1226 – 1400.
+- **Ba lần kháng chiến**: 1258, 1285, 1287 – 1288.
+- **Trần Quốc Tuấn**: Hưng Đạo Đại Vương, viết Hịch tướng sĩ.
+- **Hội nghị Diên Hồng**: các bô lão đồng thanh “Đánh!”.
+- **Trận Bạch Đằng 1288**: tiêu diệt thủy quân Nguyên bằng bãi cọc.
+DB: Dạng 1. Nhà nước Văn Lang, Nhà nước Âu Lạc
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Đấu tranh giành độc lập thời kì Bắc thuộc
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Triều Lý và việc định đô ở Thăng Long
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Triều Trần xây dựng đất nước và kháng chiến chống quân Mông – Nguyên xâm lược
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Nhà nước Văn Lang”? Nêu một ví dụ.
+B: Nhớ lại: Nhà nước Văn Lang – khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu.
+KQ: Nhà nước Văn Lang: khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu.
+VD: Em hiểu thế nào về “Hai Bà Trưng”? Nêu một ví dụ.
+B: Nhớ lại: Hai Bà Trưng – năm 40, chống quân Đông Hán, đóng đô ở Mê Linh.
+KQ: Hai Bà Trưng: năm 40, chống quân Đông Hán, đóng đô ở Mê Linh.
+VD: Em hiểu thế nào về “Triều Lý”? Nêu một ví dụ.
+B: Nhớ lại: Triều Lý – thành lập năm 1009, Lý Công Uẩn sáng lập.
+KQ: Triều Lý: thành lập năm 1009, Lý Công Uẩn sáng lập.
+GN: Nhà nước Văn Lang: khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu.
+GN: Hai Bà Trưng: năm 40, chống quân Đông Hán, đóng đô ở Mê Linh.
+GN: Triều Lý: thành lập năm 1009, Lý Công Uẩn sáng lập.
+GN: Triều Trần: 1226 – 1400.
+Q: mc | Người đứng đầu nhà nước Âu Lạc là
+A) Hùng Vương
+B) An Dương Vương *
+C) Triệu Đà
+D) Lý Bí
+E: Thục Phán.
+Q: tf | Đúng hay sai?
+a) Ngô Quyền: chiến thắng Bạch Đằng năm 938. | Đ
+b) Bà Triệu: chiến thắng Bạch Đằng năm 938. | S
+c) Hai Bà Trưng: năm 40, chống quân Đông Hán, đóng đô ở Mê Linh. | Đ
+d) Lý Bí: cuối thế kỉ VIII, Bố Cái Đại Vương. | S
+E: Sửa lại – Bà Triệu: năm 248, chống quân Ngô; Lý Bí: năm 542, lập nước Vạn Xuân năm 544.
+Q: sa | Tên nước Đại Việt bắt đầu có từ năm nào?
+ANS: 1054
+E: Đời vua Lý Thánh Tông.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trận Bạch Đằng 1288 | tiêu diệt thủy quân Nguyên bằng bãi cọc
+2) Triều Trần | 1226 – 1400
+3) Trần Quốc Tuấn | Hưng Đạo Đại Vương, viết Hịch tướng sĩ
+4) Ba lần kháng chiến | 1258, 1285, 1287 – 1288
+5) Hội nghị Diên Hồng | các bô lão đồng thanh “Đánh!”
+E: Trận Bạch Đằng 1288 – tiêu diệt thủy quân Nguyên bằng bãi cọc; Triều Trần – 1226 – 1400; Trần Quốc Tuấn – Hưng Đạo Đại Vương, viết Hịch tướng sĩ; Ba lần kháng chiến – 1258, 1285, 1287 – 1288; Hội nghị Diên Hồng – các bô lão đồng thanh “Đánh!”.
+Q: mc | Ai lãnh đạo chiến thắng Bạch Đằng năm 938?
+A) Ngô Quyền *
+B) Lê Hoàn
+C) Trần Hưng Đạo
+D) Lý Bí
+E: Đánh quân Nam Hán.
+Q: sa | Khởi nghĩa Hai Bà Trưng nổ ra vào năm nào?
+ANS: 40 || năm 40
+E: Mùa xuân năm 40.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các sự kiện theo thời gian:
+1) Nước Văn Lang ra đời
+2) Thục Phán lập nước Âu Lạc
+3) Triệu Đà xâm chiếm Âu Lạc
+E: Từ sớm đến muộn.
+Q: mc | Trận thắng quyết định năm 1288 diễn ra trên sông
+A) Như Nguyệt
+B) Hồng
+C) Bạch Đằng *
+D) Mã
+E: Lại dùng cọc gỗ.
+Q: tf | Đúng hay sai?
+a) Bài học Mị Châu – Trọng Thủy: khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu. | S
+b) Trống đồng, nỏ Liên Châu: cảnh giác với kẻ thù. | S
+c) Đời sống: trồng lúa nước, đúc đồng, làm gốm. | Đ
+d) Nhà nước Văn Lang: khoảng thế kỉ VII TCN, vua Hùng, kinh đô Phong Châu. | Đ
+E: Sửa lại – Bài học Mị Châu – Trọng Thủy: cảnh giác với kẻ thù; Trống đồng, nỏ Liên Châu: thành tựu tiêu biểu.
+
 ### Bài 12. Khởi nghĩa Lam Sơn và Triều Hậu Lê
+// @soan
+> Từ núi rừng Lam Sơn, Lê Lợi dựng cờ khởi nghĩa và mười năm sau giành lại non sông.
+MT: Nắm được: khởi nghĩa Lam Sơn; triều Hậu Lê.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khởi nghĩa Lam Sơn
+- Hội thề **Đông Quan**, quân Minh rút về nước. Truyền thuyết **Hồ Gươm**.
+LT: 2. Triều Hậu Lê
+- Thời kì phát triển rực rỡ dưới đời **Lê Thánh Tông** (1460 – 1497).
+LT: 3. Ghi nhớ nhanh
+- **Khởi nghĩa Lam Sơn**: 1418 – 1427, Lê Lợi lãnh đạo, chống quân Minh.
+- **Nguyễn Trãi**: quân sư, viết Bình Ngô đại cáo.
+- **Chiến thắng Chi Lăng**: năm 1427, chém Liễu Thăng.
+- **Triều Hậu Lê**: Lê Lợi lên ngôi năm 1428.
+- **Lê Thánh Tông**: bộ luật Hồng Đức, phát triển giáo dục, thi cử.
+- **Bia tiến sĩ**: dựng từ năm 1484.
+HINH: 5-khxh/b12-1.svg | Tóm tắt bằng hình: Khởi nghĩa Lam Sơn, Nguyễn Trãi, Chiến thắng Chi Lăng, Triều Hậu Lê, Lê Thánh Tông, Bia tiến sĩ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Khởi nghĩa Lam Sơn”? Nêu một ví dụ.
+B: Nhớ lại: Khởi nghĩa Lam Sơn – 1418 – 1427, Lê Lợi lãnh đạo, chống quân Minh.
+KQ: Khởi nghĩa Lam Sơn: 1418 – 1427, Lê Lợi lãnh đạo, chống quân Minh.
+GN: Khởi nghĩa Lam Sơn: 1418 – 1427, Lê Lợi lãnh đạo, chống quân Minh.
+GN: Nguyễn Trãi: quân sư, viết Bình Ngô đại cáo.
+GN: Chiến thắng Chi Lăng: năm 1427, chém Liễu Thăng.
+Q: mc | Người lãnh đạo khởi nghĩa Lam Sơn là
+A) Lê Lợi *
+B) Nguyễn Trãi
+C) Lê Lai
+D) Trần Nguyên Hãn
+E: Sau là vua Lê Thái Tổ.
+Q: mc | “Bình Ngô đại cáo” do ai viết?
+A) Trần Quốc Tuấn
+B) Nguyễn Trãi *
+C) Lê Thánh Tông
+D) Lương Thế Vinh
+E: Được coi là bản tuyên ngôn độc lập.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chiến thắng Chi Lăng | năm 1427, chém Liễu Thăng
+2) Triều Hậu Lê | Lê Lợi lên ngôi năm 1428
+3) Bia tiến sĩ | dựng từ năm 1484
+4) Lê Thánh Tông | bộ luật Hồng Đức, phát triển giáo dục, thi cử
+5) Khởi nghĩa Lam Sơn | 1418 – 1427, Lê Lợi lãnh đạo, chống quân Minh
+E: Chiến thắng Chi Lăng – năm 1427, chém Liễu Thăng; Triều Hậu Lê – Lê Lợi lên ngôi năm 1428; Bia tiến sĩ – dựng từ năm 1484; Lê Thánh Tông – bộ luật Hồng Đức, phát triển giáo dục, thi cử; Khởi nghĩa Lam Sơn – 1418 – 1427, Lê Lợi lãnh đạo, chống quân Minh.
+Q: tf | Đúng hay sai?
+a) Khởi nghĩa Lam Sơn: bộ luật Hồng Đức, phát triển giáo dục, thi cử. | S
+b) Lê Thánh Tông: Lê Lợi lên ngôi năm 1428. | S
+c) Triều Hậu Lê: Lê Lợi lên ngôi năm 1428. | Đ
+d) Nguyễn Trãi: quân sư, viết Bình Ngô đại cáo. | Đ
+E: Sửa lại – Khởi nghĩa Lam Sơn: 1418 – 1427, Lê Lợi lãnh đạo, chống quân Minh; Lê Thánh Tông: bộ luật Hồng Đức, phát triển giáo dục, thi cử.
+Q: sa | Bộ luật nổi tiếng thời Lê Thánh Tông thường gọi là luật gì?
+ANS: Hồng Đức || luật Hồng Đức || Quốc triều hình luật
+E: Bảo vệ cả quyền lợi phụ nữ.
+
 ### Bài 13. Triều Nguyễn
+// @soan
+> Triều đại phong kiến cuối cùng trong lịch sử Việt Nam.
+MT: Nắm được: triều Nguyễn thành lập và công cuộc khẩn hoang; chống thực dân Pháp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Triều Nguyễn thành lập và công cuộc khẩn hoang
+- **Nguyễn Công Trứ** khai hoang, lập huyện Kim Sơn, Tiền Hải.
+LT: 2. Chống thực dân Pháp
+- Pháp nổ súng xâm lược năm **1858** tại Đà Nẵng.
+LT: 3. Ghi nhớ nhanh
+- **Triều Nguyễn**: 1802 – 1945, Nguyễn Ánh (Gia Long) lập.
+- **Kinh đô**: Phú Xuân (Huế).
+- **Thời Minh Mạng**: chia cả nước thành các tỉnh.
+- **Thực thi chủ quyền**: cắm mốc, đo đạc ở Hoàng Sa, Trường Sa.
+- **Chống Pháp**: Trương Định, Hàm Nghi, Tôn Thất Thuyết, Phan Đình Phùng.
+- **Đề nghị cải cách**: Nguyễn Trường Tộ.
+HINH: 5-khxh/b13-1.svg | Tóm tắt bằng hình: Triều Nguyễn, Kinh đô, Thời Minh Mạng, Thực thi chủ quyền, Chống Pháp, Đề nghị cải cách.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Triều Nguyễn”? Nêu một ví dụ.
+B: Nhớ lại: Triều Nguyễn – 1802 – 1945, Nguyễn Ánh (Gia Long) lập.
+KQ: Triều Nguyễn: 1802 – 1945, Nguyễn Ánh (Gia Long) lập.
+GN: Triều Nguyễn: 1802 – 1945, Nguyễn Ánh (Gia Long) lập.
+GN: Kinh đô: Phú Xuân (Huế).
+GN: Thời Minh Mạng: chia cả nước thành các tỉnh.
+Q: mc | Vua sáng lập triều Nguyễn là
+A) Minh Mạng
+B) Tự Đức
+C) Gia Long *
+D) Bảo Đại
+E: Năm 1802.
+Q: mc | Vua yêu nước ra chiếu Cần vương năm 1885 là
+A) Hàm Nghi *
+B) Đồng Khánh
+C) Khải Định
+D) Bảo Đại
+E: Kêu gọi giúp vua cứu nước.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chống Pháp | Trương Định, Hàm Nghi, Tôn Thất Thuyết, Phan Đình Phùng
+2) Triều Nguyễn | 1802 – 1945, Nguyễn Ánh (Gia Long) lập
+3) Đề nghị cải cách | Nguyễn Trường Tộ
+4) Thời Minh Mạng | chia cả nước thành các tỉnh
+5) Thực thi chủ quyền | cắm mốc, đo đạc ở Hoàng Sa, Trường Sa
+E: Chống Pháp – Trương Định, Hàm Nghi, Tôn Thất Thuyết, Phan Đình Phùng; Triều Nguyễn – 1802 – 1945, Nguyễn Ánh (Gia Long) lập; Đề nghị cải cách – Nguyễn Trường Tộ; Thời Minh Mạng – chia cả nước thành các tỉnh; Thực thi chủ quyền – cắm mốc, đo đạc ở Hoàng Sa, Trường Sa.
+Q: tf | Đúng hay sai?
+a) Kinh đô: Phú Xuân (Huế). | Đ
+b) Thời Minh Mạng: chia cả nước thành các tỉnh. | Đ
+c) Chống Pháp: chia cả nước thành các tỉnh. | S
+d) Đề nghị cải cách: chia cả nước thành các tỉnh. | S
+E: Sửa lại – Chống Pháp: Trương Định, Hàm Nghi, Tôn Thất Thuyết, Phan Đình Phùng; Đề nghị cải cách: Nguyễn Trường Tộ.
+Q: sa | Vị vua cuối cùng của triều Nguyễn là ai?
+ANS: Bảo Đại
+E: Thoái vị tháng 8/1945.
+
 ### Bài 14. Cách mạng tháng Tám năm 1945
+// @soan
+> Mùa thu lịch sử: cả dân tộc vùng lên giành chính quyền.
+MT: Nắm được: diễn biến; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Diễn biến
+- Tổng khởi nghĩa thắng lợi trong vòng **15 ngày**.
+HINH: 5-khxh/b14-1.svg | Sắp xếp các sự kiện năm 1945 theo thời gian.
+LT: 2. Ý nghĩa
+- Nhân dân làm chủ đất nước; ngày **2/9** là Quốc khánh.
+LT: 3. Ghi nhớ nhanh
+- **Thời cơ**: Nhật đầu hàng Đồng minh, tháng 8/1945.
+- **19/8/1945**: giành chính quyền ở Hà Nội.
+- **23/8, 25/8/1945**: giành chính quyền ở Huế, Sài Gòn.
+- **2/9/1945**: Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình.
+- **Ý nghĩa**: chấm dứt ách đô hộ, khai sinh nước Việt Nam Dân chủ Cộng hòa.
+HINH: 5-khxh/b14-2.svg | Tóm tắt bằng hình: Thời cơ, 19/8/1945, 23/8, 25/8/1945, 2/9/1945, Ý nghĩa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thời cơ”? Nêu một ví dụ.
+B: Nhớ lại: Thời cơ – Nhật đầu hàng Đồng minh, tháng 8/1945.
+KQ: Thời cơ: Nhật đầu hàng Đồng minh, tháng 8/1945.
+GN: Thời cơ: Nhật đầu hàng Đồng minh, tháng 8/1945.
+GN: 19/8/1945: giành chính quyền ở Hà Nội.
+GN: 23/8, 25/8/1945: giành chính quyền ở Huế, Sài Gòn.
+Q: mc | Bác Hồ đọc Tuyên ngôn Độc lập tại
+A) Bến Nhà Rồng
+B) Pác Bó
+C) Dinh Độc Lập
+D) Quảng trường Ba Đình *
+E: Hà Nội.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thời cơ | Nhật đầu hàng Đồng minh, tháng 8/1945
+2) 2/9/1945 | Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình
+3) 19/8/1945 | giành chính quyền ở Hà Nội
+4) Ý nghĩa | chấm dứt ách đô hộ, khai sinh nước Việt Nam Dân chủ Cộng hòa
+5) 23/8, 25/8/1945 | giành chính quyền ở Huế, Sài Gòn
+E: Thời cơ – Nhật đầu hàng Đồng minh, tháng 8/1945; 2/9/1945 – Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình; 19/8/1945 – giành chính quyền ở Hà Nội; Ý nghĩa – chấm dứt ách đô hộ, khai sinh nước Việt Nam Dân chủ Cộng hòa; 23/8, 25/8/1945 – giành chính quyền ở Huế, Sài Gòn.
+Q: tf | Đúng hay sai?
+a) Ý nghĩa: giành chính quyền ở Hà Nội. | S
+b) Thời cơ: Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình. | S
+c) 19/8/1945: giành chính quyền ở Hà Nội. | Đ
+d) 23/8, 25/8/1945: giành chính quyền ở Huế, Sài Gòn. | Đ
+E: Sửa lại – Ý nghĩa: chấm dứt ách đô hộ, khai sinh nước Việt Nam Dân chủ Cộng hòa; Thời cơ: Nhật đầu hàng Đồng minh, tháng 8/1945.
+Q: sa | Ngày Quốc khánh nước ta là ngày nào?
+ANS: 2/9 || 2 tháng 9 || mùng 2 tháng 9
+E: Từ năm 1945.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các sự kiện năm 1945 theo thời gian:
+1) Khởi nghĩa thắng lợi ở Hà Nội
+2) Khởi nghĩa thắng lợi ở Huế
+3) Khởi nghĩa thắng lợi ở Sài Gòn
+4) Bác Hồ đọc Tuyên ngôn Độc lập
+E: 19/8 – 23/8 – 25/8 – 2/9.
+
 ### Bài 15. Chiến dịch Điện Biên Phủ năm 1954
+// @soan
+> 56 ngày đêm “khoét núi, ngủ hầm, mưa dầm, cơm vắt”.
+MT: Nắm được: diễn biến; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Diễn biến
+- Quân ta **kéo pháo bằng tay**, dân công hỏa tuyến chở lương bằng xe đạp thồ.
+LT: 2. Ý nghĩa
+- Chiến thắng “**lừng lẫy năm châu, chấn động địa cầu**”, kết thúc kháng chiến chống Pháp.
+LT: 3. Ghi nhớ nhanh
+- **Thời gian**: 13/3 – 7/5/1954.
+- **Chỉ huy**: Đại tướng Võ Nguyên Giáp.
+- **Ba đợt tấn công**: Him Lam, các cao điểm phía đông, tổng công kích.
+- **Anh hùng**: Phan Đình Giót, Tô Vĩnh Diện, Bế Văn Đàn.
+- **Kết quả**: bắt sống tướng Đờ Ca-xtơ-ri, Pháp kí Hiệp định Giơ-ne-vơ.
+HINH: 5-khxh/b15-1.svg | Tóm tắt bằng hình: Thời gian, Chỉ huy, Ba đợt tấn công, Anh hùng, Kết quả.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thời gian”? Nêu một ví dụ.
+B: Nhớ lại: Thời gian – 13/3 – 7/5/1954.
+KQ: Thời gian: 13/3 – 7/5/1954.
+GN: Thời gian: 13/3 – 7/5/1954.
+GN: Chỉ huy: Đại tướng Võ Nguyên Giáp.
+GN: Ba đợt tấn công: Him Lam, các cao điểm phía đông, tổng công kích.
+Q: mc | Anh hùng lấy thân mình lấp lỗ châu mai là
+A) Tô Vĩnh Diện
+B) Phan Đình Giót *
+C) Bế Văn Đàn
+D) La Văn Cầu
+E: Trận Him Lam.
+Q: mc | Tô Vĩnh Diện đã
+A) lấp lỗ châu mai
+B) làm giá súng
+C) lấy thân mình chèn pháo *
+D) cắm cờ trên nóc hầm
+E: Hi sinh cứu pháo.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chỉ huy | Đại tướng Võ Nguyên Giáp
+2) Anh hùng | Phan Đình Giót, Tô Vĩnh Diện, Bế Văn Đàn
+3) Ba đợt tấn công | Him Lam, các cao điểm phía đông, tổng công kích
+4) Kết quả | bắt sống tướng Đờ Ca-xtơ-ri, Pháp kí Hiệp định Giơ-ne-vơ
+5) Thời gian | 13/3 – 7/5/1954
+E: Chỉ huy – Đại tướng Võ Nguyên Giáp; Anh hùng – Phan Đình Giót, Tô Vĩnh Diện, Bế Văn Đàn; Ba đợt tấn công – Him Lam, các cao điểm phía đông, tổng công kích; Kết quả – bắt sống tướng Đờ Ca-xtơ-ri, Pháp kí Hiệp định Giơ-ne-vơ; Thời gian – 13/3 – 7/5/1954.
+Q: tf | Đúng hay sai?
+a) Chỉ huy: Đại tướng Võ Nguyên Giáp. | Đ
+b) Ba đợt tấn công: 13/3 – 7/5/1954. | S
+c) Kết quả: Him Lam, các cao điểm phía đông, tổng công kích. | S
+d) Anh hùng: Phan Đình Giót, Tô Vĩnh Diện, Bế Văn Đàn. | Đ
+E: Sửa lại – Ba đợt tấn công: Him Lam, các cao điểm phía đông, tổng công kích; Kết quả: bắt sống tướng Đờ Ca-xtơ-ri, Pháp kí Hiệp định Giơ-ne-vơ.
+Q: sa | Chiến dịch Điện Biên Phủ kéo dài bao nhiêu ngày đêm?
+ANS: 56
+E: 13/3 đến 7/5/1954.
+
 ### Bài 16. Chiến dịch Hồ Chí Minh năm 1975
+// @soan
+> 11 giờ 30 phút, 30/4/1975: lá cờ giải phóng tung bay trên nóc Dinh Độc Lập.
+MT: Nắm được: diễn biến; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Diễn biến
+- Tổng thống Dương Văn Minh tuyên bố **đầu hàng vô điều kiện**.
+LT: 2. Ý nghĩa
+- Kết thúc kháng chiến chống Mỹ, mở ra kỉ nguyên **độc lập, thống nhất**.
+LT: 3. Ghi nhớ nhanh
+- **Thời gian**: 26/4 – 30/4/1975.
+- **Năm cánh quân**: tiến vào Sài Gòn.
+- **Xe tăng 843 và 390**: tiến vào cổng Dinh Độc Lập.
+- **Bùi Quang Thận**: cắm cờ trên nóc Dinh Độc Lập.
+- **Ý nghĩa**: giải phóng miền Nam, thống nhất đất nước.
+HINH: 5-khxh/b16-1.svg | Tóm tắt bằng hình: Thời gian, Năm cánh quân, Xe tăng 843 và 390, Bùi Quang Thận, Ý nghĩa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thời gian”? Nêu một ví dụ.
+B: Nhớ lại: Thời gian – 26/4 – 30/4/1975.
+KQ: Thời gian: 26/4 – 30/4/1975.
+GN: Thời gian: 26/4 – 30/4/1975.
+GN: Năm cánh quân: tiến vào Sài Gòn.
+GN: Xe tăng 843 và 390: tiến vào cổng Dinh Độc Lập.
+Q: mc | Người cắm lá cờ giải phóng trên nóc Dinh Độc Lập là
+A) Võ Nguyên Giáp
+B) Văn Tiến Dũng
+C) Phạm Tuân
+D) Bùi Quang Thận *
+E: Đại đội trưởng xe tăng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Năm cánh quân | tiến vào Sài Gòn
+2) Ý nghĩa | giải phóng miền Nam, thống nhất đất nước
+3) Thời gian | 26/4 – 30/4/1975
+4) Xe tăng 843 và 390 | tiến vào cổng Dinh Độc Lập
+5) Bùi Quang Thận | cắm cờ trên nóc Dinh Độc Lập
+E: Năm cánh quân – tiến vào Sài Gòn; Ý nghĩa – giải phóng miền Nam, thống nhất đất nước; Thời gian – 26/4 – 30/4/1975; Xe tăng 843 và 390 – tiến vào cổng Dinh Độc Lập; Bùi Quang Thận – cắm cờ trên nóc Dinh Độc Lập.
+Q: tf | Đúng hay sai?
+a) Năm cánh quân: tiến vào Sài Gòn. | Đ
+b) Thời gian: tiến vào cổng Dinh Độc Lập. | S
+c) Xe tăng 843 và 390: tiến vào cổng Dinh Độc Lập. | Đ
+d) Ý nghĩa: 26/4 – 30/4/1975. | S
+E: Sửa lại – Thời gian: 26/4 – 30/4/1975; Ý nghĩa: giải phóng miền Nam, thống nhất đất nước.
+Q: sa | Chiến dịch Hồ Chí Minh toàn thắng vào ngày nào của năm 1975?
+ANS: 30/4 || 30/4/1975 || 30 tháng 4 || 30 tháng 4 năm 1975
+E: Ngày giải phóng miền Nam, thống nhất đất nước.
+
 ### Bài 17. Đất nước Đổi mới
+// @soan
+> Từ tem phiếu, xếp hàng mua gạo đến đất nước xuất khẩu gạo hàng đầu thế giới.
+MT: Nắm được: thời kì bao cấp; thành tựu Đổi mới.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Thời kì bao cấp
+- Hàng hóa **khan hiếm**, xếp hàng mua lương thực.
+LT: 2. Thành tựu Đổi mới
+- Hàng hóa **phong phú**, giảm nghèo nhanh.
+LT: 3. Ghi nhớ nhanh
+- **Đổi mới**: khởi xướng tại Đại hội VI của Đảng, năm 1986.
+- **Thời bao cấp**: phân phối bằng tem phiếu, thiếu hàng hóa.
+- **Thành tựu**: kinh tế phát triển, đời sống nâng cao, xuất khẩu gạo.
+- **Hội nhập**: gia nhập ASEAN 1995, WTO 2007.
+- **Khoa học, công nghệ**: vệ tinh VINASAT, cầu, sân bay.
+HINH: 5-khxh/b17-1.svg | Tóm tắt bằng hình: Đổi mới, Thời bao cấp, Thành tựu, Hội nhập, Khoa học, công nghệ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Đổi mới”? Nêu một ví dụ.
+B: Nhớ lại: Đổi mới – khởi xướng tại Đại hội VI của Đảng, năm 1986.
+KQ: Đổi mới: khởi xướng tại Đại hội VI của Đảng, năm 1986.
+GN: Đổi mới: khởi xướng tại Đại hội VI của Đảng, năm 1986.
+GN: Thời bao cấp: phân phối bằng tem phiếu, thiếu hàng hóa.
+GN: Thành tựu: kinh tế phát triển, đời sống nâng cao, xuất khẩu gạo.
+Q: mc | Công cuộc Đổi mới bắt đầu từ năm
+A) 1975
+B) 1995
+C) 2000
+D) 1986 *
+E: Đại hội VI.
+Q: mc | Việt Nam gia nhập ASEAN năm
+A) 1995 *
+B) 1986
+C) 2007
+D) 1977
+E: 28/7/1995.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Khoa học, công nghệ | vệ tinh VINASAT, cầu, sân bay
+2) Thời bao cấp | phân phối bằng tem phiếu, thiếu hàng hóa
+3) Hội nhập | gia nhập ASEAN 1995, WTO 2007
+4) Thành tựu | kinh tế phát triển, đời sống nâng cao, xuất khẩu gạo
+5) Đổi mới | khởi xướng tại Đại hội VI của Đảng, năm 1986
+E: Khoa học, công nghệ – vệ tinh VINASAT, cầu, sân bay; Thời bao cấp – phân phối bằng tem phiếu, thiếu hàng hóa; Hội nhập – gia nhập ASEAN 1995, WTO 2007; Thành tựu – kinh tế phát triển, đời sống nâng cao, xuất khẩu gạo; Đổi mới – khởi xướng tại Đại hội VI của Đảng, năm 1986.
+Q: tf | Đúng hay sai?
+a) Thành tựu: khởi xướng tại Đại hội VI của Đảng, năm 1986. | S
+b) Khoa học, công nghệ: vệ tinh VINASAT, cầu, sân bay. | Đ
+c) Đổi mới: gia nhập ASEAN 1995, WTO 2007. | S
+d) Thời bao cấp: phân phối bằng tem phiếu, thiếu hàng hóa. | Đ
+E: Sửa lại – Thành tựu: kinh tế phát triển, đời sống nâng cao, xuất khẩu gạo; Đổi mới: khởi xướng tại Đại hội VI của Đảng, năm 1986.
+Q: sa | Thời bao cấp, người dân mua hàng bằng loại phiếu gì?
+ANS: tem phiếu
+E: Phân phối theo tiêu chuẩn.
+
 ## Chủ đề 4. Các nước láng giềng
 ### Bài 18. Nước Cộng hòa Nhân dân Trung Hoa
+// @soan
+> Đất nước láng giềng rộng lớn phía bắc với Vạn Lí Trường Thành.
+MT: Nắm được: tự nhiên, dân cư; công trình tiêu biểu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tự nhiên, dân cư
+- Diện tích khoảng **9,6 triệu km²**. Sông lớn: Trường Giang, Hoàng Hà.
+LT: 2. Công trình tiêu biểu
+- Vạn Lí Trường Thành dài hơn **21 000 km** (tính các đoạn xây qua nhiều thời).
+LT: 3. Ghi nhớ nhanh
+- **Thủ đô**: Bắc Kinh.
+- **Vị trí**: Đông Á, phía bắc Việt Nam.
+- **Dân số**: khoảng 1,4 tỉ người, đông thứ hai thế giới.
+- **Địa hình**: phía tây núi, cao nguyên; phía đông đồng bằng.
+- **Công trình**: Vạn Lí Trường Thành, Cố cung Bắc Kinh.
+HINH: 5-khxh/b18-1.svg | Tóm tắt bằng hình: Thủ đô, Vị trí, Dân số, Địa hình, Công trình.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thủ đô”? Nêu một ví dụ.
+B: Nhớ lại: Thủ đô – Bắc Kinh.
+KQ: Thủ đô: Bắc Kinh.
+GN: Thủ đô: Bắc Kinh.
+GN: Vị trí: Đông Á, phía bắc Việt Nam.
+GN: Dân số: khoảng 1,4 tỉ người, đông thứ hai thế giới.
+Q: mc | Thủ đô của Trung Quốc là
+A) Thượng Hải
+B) Quảng Châu
+C) Nam Kinh
+D) Bắc Kinh *
+E: Ở phía đông bắc.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thủ đô | Bắc Kinh
+2) Dân số | khoảng 1,4 tỉ người, đông thứ hai thế giới
+3) Địa hình | phía tây núi, cao nguyên; phía đông đồng bằng
+4) Công trình | Vạn Lí Trường Thành, Cố cung Bắc Kinh
+5) Vị trí | Đông Á, phía bắc Việt Nam
+E: Thủ đô – Bắc Kinh; Dân số – khoảng 1,4 tỉ người, đông thứ hai thế giới; Địa hình – phía tây núi, cao nguyên; phía đông đồng bằng; Công trình – Vạn Lí Trường Thành, Cố cung Bắc Kinh; Vị trí – Đông Á, phía bắc Việt Nam.
+Q: tf | Đúng hay sai?
+a) Dân số: khoảng 1,4 tỉ người, đông thứ hai thế giới. | Đ
+b) Thủ đô: Bắc Kinh. | Đ
+c) Công trình: khoảng 1,4 tỉ người, đông thứ hai thế giới. | S
+d) Vị trí: phía tây núi, cao nguyên; phía đông đồng bằng. | S
+E: Sửa lại – Công trình: Vạn Lí Trường Thành, Cố cung Bắc Kinh; Vị trí: Đông Á, phía bắc Việt Nam.
+Q: sa | Sông dài nhất Trung Quốc là sông gì?
+ANS: Trường Giang || Dương Tử || sông Trường Giang
+E: Dài khoảng 6 300 km.
+
 ### Bài 19. Nước Cộng hòa Dân chủ Nhân dân Lào
+// @soan
+> Đất nước Triệu Voi hiền hòa bên dòng Mê Công.
+MT: Nắm được: tự nhiên, dân cư; công trình tiêu biểu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tự nhiên, dân cư
+- Phần lớn người dân theo đạo **Phật**, hiền hòa, mến khách.
+LT: 2. Công trình tiêu biểu
+- **Thạt Luổng** là biểu tượng quốc gia.
+LT: 3. Ghi nhớ nhanh
+- **Thủ đô**: Viêng Chăn.
+- **Đặc điểm**: nước duy nhất ở Đông Nam Á không giáp biển.
+- **Địa hình**: chủ yếu núi và cao nguyên.
+- **Dân số**: gần 8 triệu người.
+- **Công trình**: Thạt Luổng, Cánh đồng Chum, cố đô Luông Pha-bang.
+- **Lễ hội**: Bun Pi May (Tết té nước).
+HINH: 5-khxh/b19-1.svg | Tóm tắt bằng hình: Thủ đô, Đặc điểm, Địa hình, Dân số, Công trình, Lễ hội.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thủ đô”? Nêu một ví dụ.
+B: Nhớ lại: Thủ đô – Viêng Chăn.
+KQ: Thủ đô: Viêng Chăn.
+GN: Thủ đô: Viêng Chăn.
+GN: Đặc điểm: nước duy nhất ở Đông Nam Á không giáp biển.
+GN: Địa hình: chủ yếu núi và cao nguyên.
+Q: mc | Nước không giáp biển ở Đông Nam Á là
+A) Thái Lan
+B) Cam-pu-chia
+C) Lào *
+D) Mi-an-ma
+E: Giáp 5 nước láng giềng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đặc điểm | nước duy nhất ở Đông Nam Á không giáp biển
+2) Dân số | gần 8 triệu người
+3) Công trình | Thạt Luổng, Cánh đồng Chum, cố đô Luông Pha-bang
+4) Địa hình | chủ yếu núi và cao nguyên
+5) Thủ đô | Viêng Chăn
+E: Đặc điểm – nước duy nhất ở Đông Nam Á không giáp biển; Dân số – gần 8 triệu người; Công trình – Thạt Luổng, Cánh đồng Chum, cố đô Luông Pha-bang; Địa hình – chủ yếu núi và cao nguyên; Thủ đô – Viêng Chăn.
+Q: tf | Đúng hay sai?
+a) Đặc điểm: nước duy nhất ở Đông Nam Á không giáp biển. | Đ
+b) Thủ đô: gần 8 triệu người. | S
+c) Lễ hội: Bun Pi May (Tết té nước). | Đ
+d) Công trình: Viêng Chăn. | S
+E: Sửa lại – Thủ đô: Viêng Chăn; Công trình: Thạt Luổng, Cánh đồng Chum, cố đô Luông Pha-bang.
+Q: sa | Thủ đô của Lào là gì?
+ANS: Viêng Chăn
+E: Bên bờ sông Mê Công.
+
 ### Bài 20. Vương quốc Cam-pu-chia
+// @soan
+> Quê hương của kì quan Ăng-co Vát.
+MT: Nắm được: tự nhiên, dân cư; công trình tiêu biểu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tự nhiên, dân cư
+- Khí hậu **nhiệt đới**, mùa mưa và mùa khô.
+LT: 2. Công trình tiêu biểu
+- Ăng-co Vát xây thế kỉ **XII**, thờ thần, sau thành chùa Phật giáo.
+LT: 3. Ghi nhớ nhanh
+- **Thủ đô**: Phnôm Pênh.
+- **Địa hình**: chủ yếu đồng bằng dạng lòng chảo.
+- **Biển Hồ (Tôn-lê Sáp)**: hồ nước ngọt lớn nhất Đông Nam Á, nhiều cá.
+- **Dân số**: khoảng 17 triệu người, chủ yếu là người Khơ-me.
+- **Ăng-co Vát**: công trình kiến trúc tiêu biểu, in trên quốc kì.
+HINH: 5-khxh/b20-1.svg | Tóm tắt bằng hình: Thủ đô, Địa hình, Biển Hồ (Tôn-lê Sáp), Dân số, Ăng-co Vát.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thủ đô”? Nêu một ví dụ.
+B: Nhớ lại: Thủ đô – Phnôm Pênh.
+KQ: Thủ đô: Phnôm Pênh.
+GN: Thủ đô: Phnôm Pênh.
+GN: Địa hình: chủ yếu đồng bằng dạng lòng chảo.
+GN: Biển Hồ (Tôn-lê Sáp): hồ nước ngọt lớn nhất Đông Nam Á, nhiều cá.
+Q: mc | Hình ảnh in trên quốc kì Cam-pu-chia là
+A) con voi
+B) ngôi sao
+C) Ăng-co Vát *
+D) hoa sen
+E: Niềm tự hào dân tộc.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Biển Hồ (Tôn-lê Sáp) | hồ nước ngọt lớn nhất Đông Nam Á, nhiều cá
+2) Dân số | khoảng 17 triệu người, chủ yếu là người Khơ-me
+3) Ăng-co Vát | công trình kiến trúc tiêu biểu, in trên quốc kì
+4) Địa hình | chủ yếu đồng bằng dạng lòng chảo
+5) Thủ đô | Phnôm Pênh
+E: Biển Hồ (Tôn-lê Sáp) – hồ nước ngọt lớn nhất Đông Nam Á, nhiều cá; Dân số – khoảng 17 triệu người, chủ yếu là người Khơ-me; Ăng-co Vát – công trình kiến trúc tiêu biểu, in trên quốc kì; Địa hình – chủ yếu đồng bằng dạng lòng chảo; Thủ đô – Phnôm Pênh.
+Q: tf | Đúng hay sai?
+a) Dân số: chủ yếu đồng bằng dạng lòng chảo. | S
+b) Ăng-co Vát: công trình kiến trúc tiêu biểu, in trên quốc kì. | Đ
+c) Biển Hồ (Tôn-lê Sáp): chủ yếu đồng bằng dạng lòng chảo. | S
+d) Địa hình: chủ yếu đồng bằng dạng lòng chảo. | Đ
+E: Sửa lại – Dân số: khoảng 17 triệu người, chủ yếu là người Khơ-me; Biển Hồ (Tôn-lê Sáp): hồ nước ngọt lớn nhất Đông Nam Á, nhiều cá.
+Q: sa | Hồ nước ngọt lớn nhất Đông Nam Á là hồ nào ở Cam-pu-chia?
+ANS: Biển Hồ || Tôn-lê Sáp || Tonle Sap
+E: Cung cấp nhiều cá.
+
 ### Bài 21. Hiệp hội các quốc gia Đông Nam Á
+// @soan
+> Mười một quốc gia, một cộng đồng: ASEAN.
+MT: Nắm được: sự ra đời; ý nghĩa việc gia nhập.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự ra đời
+- 5 nước sáng lập: **In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan**.
+HINH: 5-khxh/b21-1.svg | Các nước ASEAN theo năm gia nhập
+LT: 2. Ý nghĩa việc gia nhập
+- Mở rộng **hợp tác** kinh tế, văn hóa, giáo dục; nâng cao vị thế.
+LT: 3. Ghi nhớ nhanh
+- **Thành lập**: 8/8/1967 tại Băng Cốc (Thái Lan).
+- **Số thành viên**: 11 nước (Ti-mo Lét-xtê gia nhập 26/10/2025).
+- **Việt Nam gia nhập**: 28/7/1995.
+- **Biểu tượng**: bó lúa vàng.
+- **Ý nghĩa**: hòa bình, hợp tác, cùng phát triển.
+HINH: 5-khxh/b21-2.svg | Tóm tắt bằng hình: Thành lập, Số thành viên, Việt Nam gia nhập, Biểu tượng, Ý nghĩa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thành lập”? Nêu một ví dụ.
+B: Nhớ lại: Thành lập – 8/8/1967 tại Băng Cốc (Thái Lan).
+KQ: Thành lập: 8/8/1967 tại Băng Cốc (Thái Lan).
+GN: Thành lập: 8/8/1967 tại Băng Cốc (Thái Lan).
+GN: Số thành viên: 11 nước (Ti-mo Lét-xtê gia nhập 26/10/2025).
+GN: Việt Nam gia nhập: 28/7/1995.
+Q: mc | ASEAN hiện có bao nhiêu nước thành viên?
+A) 10
+B) 11 *
+C) 12
+D) 9
+E: Ti-mo Lét-xtê là thành viên thứ 11.
+Q: mc | Biểu tượng ở giữa cờ ASEAN là
+A) ngôi sao
+B) con rồng
+C) bó lúa *
+D) bông sen
+E: Tượng trưng sự đoàn kết.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thành lập | 8/8/1967 tại Băng Cốc (Thái Lan)
+2) Việt Nam gia nhập | 28/7/1995
+3) Số thành viên | 11 nước (Ti-mo Lét-xtê gia nhập 26/10/2025)
+4) Ý nghĩa | hòa bình, hợp tác, cùng phát triển
+5) Biểu tượng | bó lúa vàng
+E: Thành lập – 8/8/1967 tại Băng Cốc (Thái Lan); Việt Nam gia nhập – 28/7/1995; Số thành viên – 11 nước (Ti-mo Lét-xtê gia nhập 26/10/2025); Ý nghĩa – hòa bình, hợp tác, cùng phát triển; Biểu tượng – bó lúa vàng.
+Q: tf | Đúng hay sai?
+a) Số thành viên: 11 nước (Ti-mo Lét-xtê gia nhập 26/10/2025). | Đ
+b) Việt Nam gia nhập: hòa bình, hợp tác, cùng phát triển. | S
+c) Biểu tượng: bó lúa vàng. | Đ
+d) Ý nghĩa: bó lúa vàng. | S
+E: Sửa lại – Việt Nam gia nhập: 28/7/1995; Ý nghĩa: hòa bình, hợp tác, cùng phát triển.
+Q: sa | Việt Nam gia nhập ASEAN năm nào?
+ANS: 1995
+E: Thành viên thứ 7.
+
 ## Chủ đề 5. Tìm hiểu thế giới
 ### Bài 22. Các châu lục và đại dương trên thế giới
+// @soan
+> Sáu châu lục, năm đại dương trên một hành tinh xanh.
+MT: Nắm được: các châu lục; các đại dương.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các châu lục
+- Châu Phi có hoang mạc **Xa-ha-ra**; châu Mỹ có rừng **A-ma-dôn**.
+HINH: 5-khxh/b22-1.svg | Châu Á có diện tích lớn nhất
+LT: 2. Các đại dương
+- Đại dương chiếm khoảng **71%** bề mặt Trái Đất.
+LT: 3. Ghi nhớ nhanh
+- **Các châu lục**: châu Á, Âu, Phi, Mỹ, Đại Dương, Nam Cực.
+- **Châu Á**: lớn nhất, đông dân nhất.
+- **Châu Nam Cực**: lạnh nhất, không có dân cư thường xuyên.
+- **Các đại dương**: Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Nam Đại Dương, Bắc Băng Dương.
+- **Thái Bình Dương**: lớn và sâu nhất.
+HINH: 5-khxh/b22-2.svg | Tóm tắt bằng hình: Các châu lục, Châu Á, Châu Nam Cực, Các đại dương, Thái Bình Dương.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Các châu lục”? Nêu một ví dụ.
+B: Nhớ lại: Các châu lục – châu Á, Âu, Phi, Mỹ, Đại Dương, Nam Cực.
+KQ: Các châu lục: châu Á, Âu, Phi, Mỹ, Đại Dương, Nam Cực.
+GN: Các châu lục: châu Á, Âu, Phi, Mỹ, Đại Dương, Nam Cực.
+GN: Châu Á: lớn nhất, đông dân nhất.
+GN: Châu Nam Cực: lạnh nhất, không có dân cư thường xuyên.
+Q: mc | Châu lục có diện tích lớn nhất là
+A) châu Á *
+B) châu Phi
+C) châu Mỹ
+D) châu Âu
+E: Khoảng 44 triệu km².
+Q: mc | Việt Nam nằm ở châu lục nào?
+A) Châu Âu
+B) Châu Phi
+C) Châu Đại Dương
+D) Châu Á *
+E: Đông Nam Á.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Châu Á | lớn nhất, đông dân nhất
+2) Thái Bình Dương | lớn và sâu nhất
+3) Các châu lục | châu Á, Âu, Phi, Mỹ, Đại Dương, Nam Cực
+4) Châu Nam Cực | lạnh nhất, không có dân cư thường xuyên
+5) Các đại dương | Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Nam Đại Dương, Bắc Băng Dương
+E: Châu Á – lớn nhất, đông dân nhất; Thái Bình Dương – lớn và sâu nhất; Các châu lục – châu Á, Âu, Phi, Mỹ, Đại Dương, Nam Cực; Châu Nam Cực – lạnh nhất, không có dân cư thường xuyên; Các đại dương – Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Nam Đại Dương, Bắc Băng Dương.
+Q: tf | Đúng hay sai?
+a) Các đại dương: Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Nam Đại Dương, Bắc Băng Dương. | Đ
+b) Thái Bình Dương: lớn nhất, đông dân nhất. | S
+c) Châu Á: lớn và sâu nhất. | S
+d) Các châu lục: châu Á, Âu, Phi, Mỹ, Đại Dương, Nam Cực. | Đ
+E: Sửa lại – Thái Bình Dương: lớn và sâu nhất; Châu Á: lớn nhất, đông dân nhất.
+Q: sa | Đại dương lớn nhất thế giới là đại dương nào?
+ANS: Thái Bình Dương
+E: Khoảng 1/3 bề mặt Trái Đất.
+
 ### Bài 23. Dân số và các chủng tộc chính trên thế giới
+// @soan
+> Hơn 8 tỉ người, nhiều màu da, chung một mái nhà Trái Đất.
+MT: Nắm được: dân số; chủng tộc.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dân số
+- Tháng 11/2022 dân số thế giới đạt **8 tỉ** người.
+HINH: 5-khxh/b23-1.svg | Dân số thế giới tăng nhanh
+LT: 2. Chủng tộc
+- Chỉ khác nhau về **hình thái bên ngoài**, như nhau về trí tuệ. Chống **phân biệt chủng tộc**.
+LT: 3. Ghi nhớ nhanh
+- **Dân số thế giới**: hơn 8 tỉ người.
+- **Phân bố**: không đều, đông ở Nam Á, Đông Á, Đông Nam Á, châu Âu.
+- **Ơ-rô-pê-ô-ít**: da sáng màu, mắt và tóc nhiều màu.
+- **Môn-gô-lô-ít**: da vàng, tóc đen thẳng.
+- **Nê-grô-ít**: da nâu đậm, tóc xoăn đen.
+- **Bình đẳng**: các chủng tộc đều bình đẳng.
+HINH: 5-khxh/b23-2.svg | Tóm tắt bằng hình: Dân số thế giới, Phân bố, Ơ-rô-pê-ô-ít, Môn-gô-lô-ít, Nê-grô-ít, Bình đẳng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Dân số thế giới”? Nêu một ví dụ.
+B: Nhớ lại: Dân số thế giới – hơn 8 tỉ người.
+KQ: Dân số thế giới: hơn 8 tỉ người.
+GN: Dân số thế giới: hơn 8 tỉ người.
+GN: Phân bố: không đều, đông ở Nam Á, Đông Á, Đông Nam Á, châu Âu.
+GN: Ơ-rô-pê-ô-ít: da sáng màu, mắt và tóc nhiều màu.
+Q: mc | Người Việt Nam chủ yếu thuộc chủng tộc
+A) Môn-gô-lô-ít *
+B) Ơ-rô-pê-ô-ít
+C) Nê-grô-ít
+D) Ô-xtra-lô-ít
+E: Da vàng, tóc đen.
+Q: mc | Thái độ đúng với người khác màu da là
+A) xa lánh
+B) chế giễu
+C) phân biệt
+D) tôn trọng, bình đẳng *
+E: Mọi người đều có quyền như nhau.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ơ-rô-pê-ô-ít | da sáng màu, mắt và tóc nhiều màu
+2) Nê-grô-ít | da nâu đậm, tóc xoăn đen
+3) Bình đẳng | các chủng tộc đều bình đẳng
+4) Phân bố | không đều, đông ở Nam Á, Đông Á, Đông Nam Á, châu Âu
+5) Dân số thế giới | hơn 8 tỉ người
+E: Ơ-rô-pê-ô-ít – da sáng màu, mắt và tóc nhiều màu; Nê-grô-ít – da nâu đậm, tóc xoăn đen; Bình đẳng – các chủng tộc đều bình đẳng; Phân bố – không đều, đông ở Nam Á, Đông Á, Đông Nam Á, châu Âu; Dân số thế giới – hơn 8 tỉ người.
+Q: tf | Đúng hay sai?
+a) Dân số thế giới: da nâu đậm, tóc xoăn đen. | S
+b) Môn-gô-lô-ít: da vàng, tóc đen thẳng. | Đ
+c) Phân bố: không đều, đông ở Nam Á, Đông Á, Đông Nam Á, châu Âu. | Đ
+d) Bình đẳng: hơn 8 tỉ người. | S
+E: Sửa lại – Dân số thế giới: hơn 8 tỉ người; Bình đẳng: các chủng tộc đều bình đẳng.
+Q: sa | Từ cuối năm 2022, dân số thế giới vượt mốc bao nhiêu tỉ người?
+ANS: 8
+E: Theo Liên hợp quốc.
+
 ### Bài 24. Văn minh Ai Cập
+// @soan
+> Kim tự tháp, xác ướp, chữ tượng hình bên dòng sông Nin.
+MT: Nắm được: vai trò của sông Nin; thành tựu tiêu biểu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vai trò của sông Nin
+- Đất đai màu mỡ, trồng **lúa mì, lúa mạch**. Người xưa ví Ai Cập là “quà tặng của sông Nin”.
+LT: 2. Thành tựu tiêu biểu
+- Kim tự tháp **Kê-ốp** ban đầu cao khoảng 147 m.
+HINH: 5-khxh/b24-1.svg | Kim tự tháp có dạng hình chóp, đáy là hình vuông
+LT: 3. Ghi nhớ nhanh
+- **Sông Nin**: cung cấp nước, phù sa, giao thông.
+- **Pha-ra-ông**: vua Ai Cập cổ đại.
+- **Kim tự tháp**: lăng mộ của các pha-ra-ông, lớn nhất là Kê-ốp.
+- **Đồng hồ mặt trời**: thành tựu đo thời gian.
+- **Chữ tượng hình**: viết trên giấy pa-pi-rút.
+HINH: 5-khxh/b24-2.svg | Tóm tắt bằng hình: Sông Nin, Pha-ra-ông, Kim tự tháp, Đồng hồ mặt trời, Chữ tượng hình.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Sông Nin”? Nêu một ví dụ.
+B: Nhớ lại: Sông Nin – cung cấp nước, phù sa, giao thông.
+KQ: Sông Nin: cung cấp nước, phù sa, giao thông.
+GN: Sông Nin: cung cấp nước, phù sa, giao thông.
+GN: Pha-ra-ông: vua Ai Cập cổ đại.
+GN: Kim tự tháp: lăng mộ của các pha-ra-ông, lớn nhất là Kê-ốp.
+Q: mc | Kim tự tháp là
+A) nhà ở của nông dân
+B) khu chợ lớn
+C) lăng mộ của pha-ra-ông *
+D) trường học
+E: Xây bằng đá tảng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Pha-ra-ông | vua Ai Cập cổ đại
+2) Đồng hồ mặt trời | thành tựu đo thời gian
+3) Sông Nin | cung cấp nước, phù sa, giao thông
+4) Kim tự tháp | lăng mộ của các pha-ra-ông, lớn nhất là Kê-ốp
+5) Chữ tượng hình | viết trên giấy pa-pi-rút
+E: Pha-ra-ông – vua Ai Cập cổ đại; Đồng hồ mặt trời – thành tựu đo thời gian; Sông Nin – cung cấp nước, phù sa, giao thông; Kim tự tháp – lăng mộ của các pha-ra-ông, lớn nhất là Kê-ốp; Chữ tượng hình – viết trên giấy pa-pi-rút.
+Q: tf | Đúng hay sai?
+a) Kim tự tháp: lăng mộ của các pha-ra-ông, lớn nhất là Kê-ốp. | Đ
+b) Đồng hồ mặt trời: cung cấp nước, phù sa, giao thông. | S
+c) Sông Nin: viết trên giấy pa-pi-rút. | S
+d) Chữ tượng hình: viết trên giấy pa-pi-rút. | Đ
+E: Sửa lại – Đồng hồ mặt trời: thành tựu đo thời gian; Sông Nin: cung cấp nước, phù sa, giao thông.
+Q: sa | Văn minh Ai Cập hình thành bên bờ sông nào?
+ANS: Nin || sông Nin
+E: Đông Bắc châu Phi.
+
 ### Bài 25. Văn minh Hy Lạp
+// @soan
+> Quê hương của Thế vận hội Ô-lim-píc và những vị thần trên đỉnh Ô-lem-pơ.
+MT: Nắm được: tự nhiên; thành tựu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tự nhiên
+- Bờ biển **khúc khuỷu**, nhiều vịnh, thuận lợi thương mại đường biển.
+LT: 2. Thành tựu
+- Kiến trúc cột đá, điêu khắc, **Thế vận hội** 4 năm một lần.
+LT: 3. Ghi nhớ nhanh
+- **Vị trí**: nam bán đảo Ban-căng, châu Âu, giáp Địa Trung Hải.
+- **Đền Pác-tê-nông**: thờ nữ thần A-tê-na, ở A-ten.
+- **Lực sĩ ném đĩa**: tác phẩm điêu khắc của Mi-rông.
+- **Thế vận hội**: bắt đầu năm 776 TCN ở Ô-lim-pi-a.
+- **Nhà khoa học**: Ác-si-mét, Pi-ta-go, Ta-lét.
+HINH: 5-khxh/b25-1.svg | Tóm tắt bằng hình: Vị trí, Đền Pác-tê-nông, Lực sĩ ném đĩa, Thế vận hội, Nhà khoa học.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vị trí”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí – nam bán đảo Ban-căng, châu Âu, giáp Địa Trung Hải.
+KQ: Vị trí: nam bán đảo Ban-căng, châu Âu, giáp Địa Trung Hải.
+GN: Vị trí: nam bán đảo Ban-căng, châu Âu, giáp Địa Trung Hải.
+GN: Đền Pác-tê-nông: thờ nữ thần A-tê-na, ở A-ten.
+GN: Lực sĩ ném đĩa: tác phẩm điêu khắc của Mi-rông.
+Q: mc | Đền Pác-tê-nông ở thành phố
+A) Rô-ma
+B) A-ten *
+C) Pa-ri
+D) Cai-rô
+E: Trên đồi A-crô-pôn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đền Pác-tê-nông | thờ nữ thần A-tê-na, ở A-ten
+2) Vị trí | nam bán đảo Ban-căng, châu Âu, giáp Địa Trung Hải
+3) Nhà khoa học | Ác-si-mét, Pi-ta-go, Ta-lét
+4) Thế vận hội | bắt đầu năm 776 TCN ở Ô-lim-pi-a
+5) Lực sĩ ném đĩa | tác phẩm điêu khắc của Mi-rông
+E: Đền Pác-tê-nông – thờ nữ thần A-tê-na, ở A-ten; Vị trí – nam bán đảo Ban-căng, châu Âu, giáp Địa Trung Hải; Nhà khoa học – Ác-si-mét, Pi-ta-go, Ta-lét; Thế vận hội – bắt đầu năm 776 TCN ở Ô-lim-pi-a; Lực sĩ ném đĩa – tác phẩm điêu khắc của Mi-rông.
+Q: tf | Đúng hay sai?
+a) Vị trí: thờ nữ thần A-tê-na, ở A-ten. | S
+b) Nhà khoa học: Ác-si-mét, Pi-ta-go, Ta-lét. | Đ
+c) Đền Pác-tê-nông: thờ nữ thần A-tê-na, ở A-ten. | Đ
+d) Lực sĩ ném đĩa: bắt đầu năm 776 TCN ở Ô-lim-pi-a. | S
+E: Sửa lại – Vị trí: nam bán đảo Ban-căng, châu Âu, giáp Địa Trung Hải; Lực sĩ ném đĩa: tác phẩm điêu khắc của Mi-rông.
+Q: sa | Thế vận hội Ô-lim-píc cổ đại bắt đầu ở nước nào?
+ANS: Hy Lạp
+E: Năm 776 TCN.
+
 ## Chủ đề 6. Chung tay xây dựng thế giới
 ### Bài 26. Xây dựng thế giới xanh – sạch – đẹp
+// @soan
+> Trái Đất chỉ có một. Giữ cho hành tinh xanh – sạch – đẹp!
+MT: Nắm được: vì sao phải bảo vệ môi trường?; biện pháp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao phải bảo vệ môi trường?
+- Suy giảm tài nguyên, **thiên tai** tăng ảnh hưởng mọi quốc gia.
+LT: 2. Biện pháp
+- Cần sự **chung tay** của tất cả các nước.
+LT: 3. Ghi nhớ nhanh
+- **Vấn đề môi trường**: ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu.
+- **Biện pháp**: trồng rừng, dùng năng lượng sạch, giảm rác thải.
+- **Giờ Trái Đất**: tắt đèn một giờ vào một tối cuối tháng 3.
+- **Ngày Môi trường thế giới**: 5/6.
+- **Việc của em**: tiết kiệm điện nước, không dùng nhựa một lần.
+HINH: 5-khxh/b26-1.svg | Tóm tắt bằng hình: Vấn đề môi trường, Biện pháp, Giờ Trái Đất, Ngày Môi trường thế giới, Việc của em.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vấn đề môi trường”? Nêu một ví dụ.
+B: Nhớ lại: Vấn đề môi trường – ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu.
+KQ: Vấn đề môi trường: ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu.
+GN: Vấn đề môi trường: ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu.
+GN: Biện pháp: trồng rừng, dùng năng lượng sạch, giảm rác thải.
+GN: Giờ Trái Đất: tắt đèn một giờ vào một tối cuối tháng 3.
+Q: mc | Ngày Môi trường thế giới là
+A) 1/5
+B) 5/6 *
+C) 1/6
+D) 20/11
+E: Hằng năm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ngày Môi trường thế giới | 5/6
+2) Vấn đề môi trường | ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu
+3) Biện pháp | trồng rừng, dùng năng lượng sạch, giảm rác thải
+4) Việc của em | tiết kiệm điện nước, không dùng nhựa một lần
+5) Giờ Trái Đất | tắt đèn một giờ vào một tối cuối tháng 3
+E: Ngày Môi trường thế giới – 5/6; Vấn đề môi trường – ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu; Biện pháp – trồng rừng, dùng năng lượng sạch, giảm rác thải; Việc của em – tiết kiệm điện nước, không dùng nhựa một lần; Giờ Trái Đất – tắt đèn một giờ vào một tối cuối tháng 3.
+Q: tf | Đúng hay sai?
+a) Giờ Trái Đất: tắt đèn một giờ vào một tối cuối tháng 3. | Đ
+b) Vấn đề môi trường: ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu. | Đ
+c) Biện pháp: ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu. | S
+d) Việc của em: ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu. | S
+E: Sửa lại – Biện pháp: trồng rừng, dùng năng lượng sạch, giảm rác thải; Việc của em: tiết kiệm điện nước, không dùng nhựa một lần.
+Q: sa | Vật liệu nào khó phân hủy, gây ô nhiễm đại dương: giấy hay nhựa?
+ANS: nhựa
+E: Hàng trăm năm mới phân hủy.
+TL: Viết 5 câu kêu gọi mọi người chung tay xây dựng thế giới xanh – sạch – đẹp.
+MAU: Trái Đất là ngôi nhà chung của chúng ta.
+MAU: Rác thải nhựa và khói bụi đang làm hành tinh “ốm”.
+MAU: Hãy trồng cây, tiết kiệm điện nước, dùng túi vải.
+MAU: Mỗi việc nhỏ hôm nay làm nên thay đổi lớn. Cùng hành động ngay!
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 27. Xây dựng thế giới hòa bình
+// @soan
+> Chim bồ câu trắng, cành ô liu: ước mơ hòa bình của nhân loại.
+MT: Nắm được: mong ước hòa bình; xây dựng thế giới hòa bình.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Mong ước hòa bình
+- Chiến tranh gây **đau thương, tàn phá**.
+LT: 2. Xây dựng thế giới hòa bình
+- Đối thoại, **hợp tác, tôn trọng** lẫn nhau; em bắt đầu từ việc không bạo lực, đoàn kết với bạn.
+LT: 3. Ghi nhớ nhanh
+- **Hòa bình**: không có chiến tranh, mọi người sống yên vui, hạnh phúc.
+- **Biểu tượng**: chim bồ câu, cành ô liu.
+- **Liên hợp quốc**: thành lập 24/10/1945, gìn giữ hòa bình.
+- **Việt Nam và Liên hợp quốc**: gia nhập 20/9/1977, cử lực lượng mũ nồi xanh.
+- **Tấm gương**: Chủ tịch Hồ Chí Minh, Man-đê-la, Gan-đi.
+HINH: 5-khxh/b27-1.svg | Tóm tắt bằng hình: Hòa bình, Biểu tượng, Liên hợp quốc, Việt Nam và Liên hợp quốc, Tấm gương.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Hòa bình”? Nêu một ví dụ.
+B: Nhớ lại: Hòa bình – không có chiến tranh, mọi người sống yên vui, hạnh phúc.
+KQ: Hòa bình: không có chiến tranh, mọi người sống yên vui, hạnh phúc.
+GN: Hòa bình: không có chiến tranh, mọi người sống yên vui, hạnh phúc.
+GN: Biểu tượng: chim bồ câu, cành ô liu.
+GN: Liên hợp quốc: thành lập 24/10/1945, gìn giữ hòa bình.
+Q: mc | Biểu tượng của hòa bình là
+A) đại bàng
+B) sư tử
+C) chim bồ câu *
+D) thanh kiếm
+E: Chim bồ câu trắng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Liên hợp quốc | thành lập 24/10/1945, gìn giữ hòa bình
+2) Hòa bình | không có chiến tranh, mọi người sống yên vui, hạnh phúc
+3) Việt Nam và Liên hợp quốc | gia nhập 20/9/1977, cử lực lượng mũ nồi xanh
+4) Biểu tượng | chim bồ câu, cành ô liu
+5) Tấm gương | Chủ tịch Hồ Chí Minh, Man-đê-la, Gan-đi
+E: Liên hợp quốc – thành lập 24/10/1945, gìn giữ hòa bình; Hòa bình – không có chiến tranh, mọi người sống yên vui, hạnh phúc; Việt Nam và Liên hợp quốc – gia nhập 20/9/1977, cử lực lượng mũ nồi xanh; Biểu tượng – chim bồ câu, cành ô liu; Tấm gương – Chủ tịch Hồ Chí Minh, Man-đê-la, Gan-đi.
+Q: tf | Đúng hay sai?
+a) Liên hợp quốc: gia nhập 20/9/1977, cử lực lượng mũ nồi xanh. | S
+b) Việt Nam và Liên hợp quốc: gia nhập 20/9/1977, cử lực lượng mũ nồi xanh. | Đ
+c) Hòa bình: không có chiến tranh, mọi người sống yên vui, hạnh phúc. | Đ
+d) Biểu tượng: Chủ tịch Hồ Chí Minh, Man-đê-la, Gan-đi. | S
+E: Sửa lại – Liên hợp quốc: thành lập 24/10/1945, gìn giữ hòa bình; Biểu tượng: chim bồ câu, cành ô liu.
+Q: sa | Hà Nội được UNESCO trao danh hiệu “Thành phố vì …” năm 1999. Điền từ.
+ANS: hòa bình
+E: Thành phố vì hòa bình.
+
 ### Bài 28. Ôn tập
+// @soan
+> Ôn tập cuối năm Lịch sử và Địa lí 5.
+MT: Hệ thống hóa kiến thức: vị trí địa lí, lãnh thổ, đơn vị hành chính, Quốc kì, Quốc huy, Quốc ca; biển, đảo Việt Nam; dân cư và dân tộc ở Việt Nam; cách mạng tháng Tám năm 1945; chiến dịch Điện Biên Phủ năm 1954.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Vị trí địa lí, lãnh thổ, đơn vị hành chính, Quốc kì, Quốc huy, Quốc ca
+- **Vị trí**: phía đông bán đảo Đông Dương, trung tâm Đông Nam Á.
+- **Tiếp giáp**: Trung Quốc, Lào, Cam-pu-chia, Biển Đông.
+- **Lãnh thổ**: vùng đất, vùng biển, vùng trời, đất liền khoảng 331 000 km².
+- **Đơn vị hành chính**: 34 tỉnh, thành phố.
+- **Quốc kì, Quốc huy, Quốc ca**: biểu tượng thiêng liêng của đất nước.
+HINH: 5-khxh/b28-1.svg | Tóm tắt bằng hình: Vị trí, Tiếp giáp, Lãnh thổ, Đơn vị hành chính, Quốc kì, Quốc huy, Quốc ca.
+LT: 2. Biển, đảo Việt Nam
+- **Biển Đông**: vùng biển Việt Nam rộng khoảng 1 triệu km².
+- **Quần đảo Hoàng Sa**: thuộc thành phố Đà Nẵng.
+- **Quần đảo Trường Sa**: thuộc tỉnh Khánh Hòa.
+- **Đội Hoàng Sa**: do chúa Nguyễn lập, thực thi chủ quyền từ thế kỉ XVII.
+- **Lễ Khao lề thế lính**: ở Lý Sơn, tưởng nhớ hải đội Hoàng Sa.
+HINH: 5-khxh/b28-2.svg | Tóm tắt bằng hình: Biển Đông, Quần đảo Hoàng Sa, Quần đảo Trường Sa, Đội Hoàng Sa, Lễ Khao lề thế lính, Vai trò.
+LT: 3. Dân cư và dân tộc ở Việt Nam
+- **Số dân**: khoảng 102,3 triệu người (năm 2025).
+- **Phân bố**: không đều, đông ở đồng bằng, thưa ở miền núi.
+- **54 dân tộc**: Kinh chiếm khoảng 85%.
+- **Dân số đông**: lao động dồi dào nhưng khó khăn về việc làm, nhà ở.
+- **Đoàn kết**: giúp nhau xây dựng và bảo vệ đất nước.
+HINH: 5-khxh/b28-3.svg | Tóm tắt bằng hình: Số dân, Phân bố, 54 dân tộc, Dân số đông, Đoàn kết.
+LT: 4. Cách mạng tháng Tám năm 1945
+- **Thời cơ**: Nhật đầu hàng Đồng minh, tháng 8/1945.
+- **19/8/1945**: giành chính quyền ở Hà Nội.
+- **23/8, 25/8/1945**: giành chính quyền ở Huế, Sài Gòn.
+- **2/9/1945**: Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình.
+- **Ý nghĩa**: chấm dứt ách đô hộ, khai sinh nước Việt Nam Dân chủ Cộng hòa.
+LT: 5. Chiến dịch Điện Biên Phủ năm 1954
+- **Thời gian**: 13/3 – 7/5/1954.
+- **Chỉ huy**: Đại tướng Võ Nguyên Giáp.
+- **Ba đợt tấn công**: Him Lam, các cao điểm phía đông, tổng công kích.
+- **Anh hùng**: Phan Đình Giót, Tô Vĩnh Diện, Bế Văn Đàn.
+- **Kết quả**: bắt sống tướng Đờ Ca-xtơ-ri, Pháp kí Hiệp định Giơ-ne-vơ.
+LT: 6. Chiến dịch Hồ Chí Minh năm 1975
+- **Thời gian**: 26/4 – 30/4/1975.
+- **Năm cánh quân**: tiến vào Sài Gòn.
+- **Xe tăng 843 và 390**: tiến vào cổng Dinh Độc Lập.
+- **Bùi Quang Thận**: cắm cờ trên nóc Dinh Độc Lập.
+- **Ý nghĩa**: giải phóng miền Nam, thống nhất đất nước.
+LT: 7. Hiệp hội các quốc gia Đông Nam Á
+- **Thành lập**: 8/8/1967 tại Băng Cốc (Thái Lan).
+- **Số thành viên**: 11 nước (Ti-mo Lét-xtê gia nhập 26/10/2025).
+- **Việt Nam gia nhập**: 28/7/1995.
+- **Biểu tượng**: bó lúa vàng.
+- **Ý nghĩa**: hòa bình, hợp tác, cùng phát triển.
+LT: 8. Các châu lục và đại dương trên thế giới
+- **Các châu lục**: châu Á, Âu, Phi, Mỹ, Đại Dương, Nam Cực.
+- **Châu Á**: lớn nhất, đông dân nhất.
+- **Châu Nam Cực**: lạnh nhất, không có dân cư thường xuyên.
+- **Các đại dương**: Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Nam Đại Dương, Bắc Băng Dương.
+- **Thái Bình Dương**: lớn và sâu nhất.
+LT: 9. Văn minh Ai Cập
+- **Sông Nin**: cung cấp nước, phù sa, giao thông.
+- **Pha-ra-ông**: vua Ai Cập cổ đại.
+- **Kim tự tháp**: lăng mộ của các pha-ra-ông, lớn nhất là Kê-ốp.
+- **Đồng hồ mặt trời**: thành tựu đo thời gian.
+- **Chữ tượng hình**: viết trên giấy pa-pi-rút.
+LT: 10. Xây dựng thế giới xanh – sạch – đẹp
+- **Vấn đề môi trường**: ô nhiễm không khí, nước, rác nhựa, biến đổi khí hậu.
+- **Biện pháp**: trồng rừng, dùng năng lượng sạch, giảm rác thải.
+- **Giờ Trái Đất**: tắt đèn một giờ vào một tối cuối tháng 3.
+- **Ngày Môi trường thế giới**: 5/6.
+- **Việc của em**: tiết kiệm điện nước, không dùng nhựa một lần.
+DB: Dạng 1. Vị trí địa lí, lãnh thổ, đơn vị hành chính, Quốc kì, Quốc huy, Quốc ca
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Biển, đảo Việt Nam
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Dân cư và dân tộc ở Việt Nam
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Cách mạng tháng Tám năm 1945
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Vị trí”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí – phía đông bán đảo Đông Dương, trung tâm Đông Nam Á.
+KQ: Vị trí: phía đông bán đảo Đông Dương, trung tâm Đông Nam Á.
+VD: Em hiểu thế nào về “Biển Đông”? Nêu một ví dụ.
+B: Nhớ lại: Biển Đông – vùng biển Việt Nam rộng khoảng 1 triệu km².
+KQ: Biển Đông: vùng biển Việt Nam rộng khoảng 1 triệu km².
+VD: Em hiểu thế nào về “Số dân”? Nêu một ví dụ.
+B: Nhớ lại: Số dân – khoảng 102,3 triệu người (năm 2025).
+KQ: Số dân: khoảng 102,3 triệu người (năm 2025).
+GN: Vị trí: phía đông bán đảo Đông Dương, trung tâm Đông Nam Á.
+GN: Biển Đông: vùng biển Việt Nam rộng khoảng 1 triệu km².
+GN: Số dân: khoảng 102,3 triệu người (năm 2025).
+GN: Thời cơ: Nhật đầu hàng Đồng minh, tháng 8/1945.
+Q: mc | Phía bắc nước ta giáp với
+A) Lào
+B) Trung Quốc *
+C) Cam-pu-chia
+D) Thái Lan
+E: Đường biên giới trên đất liền dài.
+Q: tf | Đúng hay sai?
+a) Quần đảo Trường Sa: thuộc tỉnh Khánh Hòa. | Đ
+b) Đội Hoàng Sa: thuộc tỉnh Khánh Hòa. | S
+c) Quần đảo Hoàng Sa: thuộc thành phố Đà Nẵng. | Đ
+d) Lễ Khao lề thế lính: thuộc thành phố Đà Nẵng. | S
+E: Sửa lại – Đội Hoàng Sa: do chúa Nguyễn lập, thực thi chủ quyền từ thế kỉ XVII; Lễ Khao lề thế lính: ở Lý Sơn, tưởng nhớ hải đội Hoàng Sa.
+Q: sa | Dân số Việt Nam năm 2025 xếp thứ mấy ở Đông Nam Á?
+ANS: 3
+E: Sau In-đô-nê-xi-a và Phi-líp-pin.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thời cơ | Nhật đầu hàng Đồng minh, tháng 8/1945
+2) 2/9/1945 | Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình
+3) 19/8/1945 | giành chính quyền ở Hà Nội
+4) Ý nghĩa | chấm dứt ách đô hộ, khai sinh nước Việt Nam Dân chủ Cộng hòa
+5) 23/8, 25/8/1945 | giành chính quyền ở Huế, Sài Gòn
+E: Thời cơ – Nhật đầu hàng Đồng minh, tháng 8/1945; 2/9/1945 – Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình; 19/8/1945 – giành chính quyền ở Hà Nội; Ý nghĩa – chấm dứt ách đô hộ, khai sinh nước Việt Nam Dân chủ Cộng hòa; 23/8, 25/8/1945 – giành chính quyền ở Huế, Sài Gòn.
+Q: mc | Tô Vĩnh Diện đã
+A) lấp lỗ châu mai
+B) làm giá súng
+C) lấy thân mình chèn pháo *
+D) cắm cờ trên nóc hầm
+E: Hi sinh cứu pháo.
+Q: sa | Chiến dịch Hồ Chí Minh toàn thắng vào ngày nào của năm 1975?
+ANS: 30/4 || 30/4/1975 || 30 tháng 4 || 30 tháng 4 năm 1975
+E: Ngày giải phóng miền Nam, thống nhất đất nước.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các sự kiện năm 1945 theo thời gian:
+1) Khởi nghĩa thắng lợi ở Hà Nội
+2) Khởi nghĩa thắng lợi ở Huế
+3) Khởi nghĩa thắng lợi ở Sài Gòn
+4) Bác Hồ đọc Tuyên ngôn Độc lập
+E: 19/8 – 23/8 – 25/8 – 2/9.
+Q: mc | Châu lục có diện tích lớn nhất là
+A) châu Á *
+B) châu Phi
+C) châu Mỹ
+D) châu Âu
+E: Khoảng 44 triệu km².
+Q: tf | Đúng hay sai?
+a) Kim tự tháp: lăng mộ của các pha-ra-ông, lớn nhất là Kê-ốp. | Đ
+b) Đồng hồ mặt trời: cung cấp nước, phù sa, giao thông. | S
+c) Sông Nin: viết trên giấy pa-pi-rút. | S
+d) Chữ tượng hình: viết trên giấy pa-pi-rút. | Đ
+E: Sửa lại – Đồng hồ mặt trời: thành tựu đo thời gian; Sông Nin: cung cấp nước, phù sa, giao thông.
+TL: Viết 5 câu kêu gọi mọi người chung tay xây dựng thế giới xanh – sạch – đẹp.
+MAU: Trái Đất là ngôi nhà chung của chúng ta.
+MAU: Rác thải nhựa và khói bụi đang làm hành tinh “ốm”.
+MAU: Hãy trồng cây, tiết kiệm điện nước, dùng túi vải.
+MAU: Mỗi việc nhỏ hôm nay làm nên thay đổi lớn. Cùng hành động ngay!
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 # 5 | khxh | Đạo đức 5
 ## Chủ đề 1. Biết ơn những người có công với quê hương, đất nước
 ### Bài 1. Biết ơn những người có công với quê hương, đất nước
+// @soan
+> Ăn quả nhớ kẻ trồng cây.
+MT: Nắm được: đóng góp của người có công; thể hiện lòng biết ơn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đóng góp của người có công
+- Bảo vệ, **xây dựng, phát triển** quê hương, đất nước.
+LT: 2. Thể hiện lòng biết ơn
+- Lời nói, việc làm cụ thể, phù hợp.
+LT: 3. Ghi nhớ nhanh
+- **Người có công**: anh hùng dân tộc, thương binh, liệt sĩ, nhà khoa học, nghệ nhân….
+- **Ngày 27/7**: Ngày Thương binh – Liệt sĩ.
+- **Việc làm**: thăm hỏi, giữ gìn nghĩa trang, tìm hiểu lịch sử.
+- **Biết ơn**: học tập, rèn luyện tốt.
+HINH: 5-khxh/ddb1-1.svg | Tóm tắt bằng hình: Người có công, Ngày 27/7, Việc làm, Biết ơn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Người có công”? Nêu một ví dụ.
+B: Nhớ lại: Người có công – anh hùng dân tộc, thương binh, liệt sĩ, nhà khoa học, nghệ nhân….
+KQ: Người có công: anh hùng dân tộc, thương binh, liệt sĩ, nhà khoa học, nghệ nhân….
+GN: Người có công: anh hùng dân tộc, thương binh, liệt sĩ, nhà khoa học, nghệ nhân….
+GN: Ngày 27/7: Ngày Thương binh – Liệt sĩ.
+GN: Việc làm: thăm hỏi, giữ gìn nghĩa trang, tìm hiểu lịch sử.
+Q: mc | Ngày Thương binh – Liệt sĩ là
+A) 27/7 *
+B) 22/12
+C) 20/11
+D) 30/4
+E: Từ năm 1947.
+Q: mc | Việc nào thể hiện lòng biết ơn?
+A) Đùa nghịch ở đài tưởng niệm
+B) Dọn dẹp nghĩa trang liệt sĩ *
+C) Chê bác thương binh
+D) Vẽ lên bia ghi công
+E: Tri ân người hi sinh.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Việc làm | thăm hỏi, giữ gìn nghĩa trang, tìm hiểu lịch sử
+2) Người có công | anh hùng dân tộc, thương binh, liệt sĩ, nhà khoa học, nghệ nhân…
+3) Ngày 27/7 | Ngày Thương binh – Liệt sĩ
+4) Biết ơn | học tập, rèn luyện tốt
+E: Việc làm – thăm hỏi, giữ gìn nghĩa trang, tìm hiểu lịch sử; Người có công – anh hùng dân tộc, thương binh, liệt sĩ, nhà khoa học, nghệ nhân…; Ngày 27/7 – Ngày Thương binh – Liệt sĩ; Biết ơn – học tập, rèn luyện tốt.
+Q: tf | Đúng hay sai?
+a) Người có công: học tập, rèn luyện tốt. | S
+b) Ngày 27/7: Ngày Thương binh – Liệt sĩ. | Đ
+c) Việc làm: học tập, rèn luyện tốt. | S
+d) Biết ơn: học tập, rèn luyện tốt. | Đ
+E: Sửa lại – Người có công: anh hùng dân tộc, thương binh, liệt sĩ, nhà khoa học, nghệ nhân…; Việc làm: thăm hỏi, giữ gìn nghĩa trang, tìm hiểu lịch sử.
+Q: sa | “Uống nước nhớ …”. Điền từ.
+ANS: nguồn
+E: Truyền thống biết ơn.
+
 ## Chủ đề 2. Tôn trọng sự khác biệt của người khác
 ### Bài 2. Tôn trọng sự khác biệt của người khác
+// @soan
+> Mười ngón tay có ngón dài ngón ngắn; mỗi người một vẻ khác nhau.
+MT: Nắm được: vì sao tôn trọng sự khác biệt?; biểu hiện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao tôn trọng sự khác biệt?
+- Ai cũng có **giá trị riêng**, cần được tôn trọng.
+LT: 2. Biểu hiện
+- Không **phân biệt đối xử**, bảo vệ bạn bị trêu chọc.
+LT: 3. Ghi nhớ nhanh
+- **Khác biệt**: ngoại hình, sở thích, dân tộc, giới tính, hoàn cảnh, tôn giáo.
+- **Tôn trọng**: không chê bai, lắng nghe, đối xử bình đẳng.
+- **Ý nghĩa**: học hỏi lẫn nhau, cuộc sống phong phú.
+- **Hành vi sai**: trêu chọc, kì thị, xa lánh.
+HINH: 5-khxh/ddb2-1.svg | Tóm tắt bằng hình: Khác biệt, Tôn trọng, Ý nghĩa, Hành vi sai.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Khác biệt”? Nêu một ví dụ.
+B: Nhớ lại: Khác biệt – ngoại hình, sở thích, dân tộc, giới tính, hoàn cảnh, tôn giáo.
+KQ: Khác biệt: ngoại hình, sở thích, dân tộc, giới tính, hoàn cảnh, tôn giáo.
+GN: Khác biệt: ngoại hình, sở thích, dân tộc, giới tính, hoàn cảnh, tôn giáo.
+GN: Tôn trọng: không chê bai, lắng nghe, đối xử bình đẳng.
+GN: Ý nghĩa: học hỏi lẫn nhau, cuộc sống phong phú.
+Q: mc | Bạn mới nói giọng địa phương khác, em
+A) nhại giọng bạn
+B) thân thiện, lắng nghe bạn *
+C) xa lánh
+D) cười chế giễu
+E: Tôn trọng sự khác biệt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tôn trọng | không chê bai, lắng nghe, đối xử bình đẳng
+2) Ý nghĩa | học hỏi lẫn nhau, cuộc sống phong phú
+3) Khác biệt | ngoại hình, sở thích, dân tộc, giới tính, hoàn cảnh, tôn giáo
+4) Hành vi sai | trêu chọc, kì thị, xa lánh
+E: Tôn trọng – không chê bai, lắng nghe, đối xử bình đẳng; Ý nghĩa – học hỏi lẫn nhau, cuộc sống phong phú; Khác biệt – ngoại hình, sở thích, dân tộc, giới tính, hoàn cảnh, tôn giáo; Hành vi sai – trêu chọc, kì thị, xa lánh.
+Q: tf | Đúng hay sai?
+a) Khác biệt: không chê bai, lắng nghe, đối xử bình đẳng. | S
+b) Hành vi sai: trêu chọc, kì thị, xa lánh. | Đ
+c) Ý nghĩa: trêu chọc, kì thị, xa lánh. | S
+d) Tôn trọng: không chê bai, lắng nghe, đối xử bình đẳng. | Đ
+E: Sửa lại – Khác biệt: ngoại hình, sở thích, dân tộc, giới tính, hoàn cảnh, tôn giáo; Ý nghĩa: học hỏi lẫn nhau, cuộc sống phong phú.
+Q: sa | Bạn dùng xe lăn, em nên mời bạn cùng chơi hay xa lánh?
+ANS: mời bạn cùng chơi || cùng chơi || mời bạn
+E: Hòa nhập, bình đẳng.
+
 ## Chủ đề 3. Vượt qua khó khăn
 ### Bài 3. Vượt qua khó khăn
+// @soan
+> Lửa thử vàng, gian nan thử sức.
+MT: Nắm được: vì sao cần vượt qua khó khăn?.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao cần vượt qua khó khăn?
+- Giúp ta **trưởng thành**, tự tin, thành công.
+HINH: 5-khxh/ddb3-1.svg | Sắp xếp các bước vượt qua khó khăn.
+LT: 2. Ghi nhớ nhanh
+- **Khó khăn**: trong học tập, sức khỏe, hoàn cảnh gia đình.
+- **Vượt khó**: xác định nguyên nhân, lập kế hoạch, kiên trì.
+- **Tấm gương**: thầy Nguyễn Ngọc Ký viết bằng chân.
+- **Tìm hỗ trợ**: thầy cô, gia đình, bạn bè.
+HINH: 5-khxh/ddb3-2.svg | Tóm tắt bằng hình: Khó khăn, Vượt khó, Tấm gương, Tìm hỗ trợ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Khó khăn”? Nêu một ví dụ.
+B: Nhớ lại: Khó khăn – trong học tập, sức khỏe, hoàn cảnh gia đình.
+KQ: Khó khăn: trong học tập, sức khỏe, hoàn cảnh gia đình.
+GN: Khó khăn: trong học tập, sức khỏe, hoàn cảnh gia đình.
+GN: Vượt khó: xác định nguyên nhân, lập kế hoạch, kiên trì.
+GN: Tấm gương: thầy Nguyễn Ngọc Ký viết bằng chân.
+Q: mc | Em học chưa tốt môn Tiếng Anh, em nên
+A) bỏ môn
+B) lập kế hoạch học mỗi ngày, nhờ cô giúp *
+C) chép bài
+D) than thở
+E: Chủ động khắc phục.
+Q: mc | Thầy giáo viết bằng chân nổi tiếng của Việt Nam là
+A) Chu Văn An
+B) Võ Nguyên Giáp
+C) Nguyễn Ngọc Ký *
+D) Lương Định Của
+E: Tấm gương vượt khó.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tìm hỗ trợ | thầy cô, gia đình, bạn bè
+2) Khó khăn | trong học tập, sức khỏe, hoàn cảnh gia đình
+3) Tấm gương | thầy Nguyễn Ngọc Ký viết bằng chân
+4) Vượt khó | xác định nguyên nhân, lập kế hoạch, kiên trì
+E: Tìm hỗ trợ – thầy cô, gia đình, bạn bè; Khó khăn – trong học tập, sức khỏe, hoàn cảnh gia đình; Tấm gương – thầy Nguyễn Ngọc Ký viết bằng chân; Vượt khó – xác định nguyên nhân, lập kế hoạch, kiên trì.
+Q: tf | Đúng hay sai?
+a) Tìm hỗ trợ: thầy Nguyễn Ngọc Ký viết bằng chân. | S
+b) Tấm gương: thầy Nguyễn Ngọc Ký viết bằng chân. | Đ
+c) Vượt khó: xác định nguyên nhân, lập kế hoạch, kiên trì. | Đ
+d) Khó khăn: thầy Nguyễn Ngọc Ký viết bằng chân. | S
+E: Sửa lại – Tìm hỗ trợ: thầy cô, gia đình, bạn bè; Khó khăn: trong học tập, sức khỏe, hoàn cảnh gia đình.
+Q: sa | “Có công mài sắt, có ngày nên …”. Điền từ.
+ANS: kim
+E: Kiên trì sẽ thành công.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước vượt qua khó khăn:
+1) Xác định khó khăn
+2) Tìm nguyên nhân
+3) Lựa chọn cách giải quyết, lập kế hoạch
+4) Thực hiện và kiên trì
+E: Từng bước một.
+
 ## Chủ đề 4. Bảo vệ cái đúng, cái tốt
 ### Bài 4. Bảo vệ cái đúng, cái tốt
+// @soan
+> Dám lên tiếng khi thấy điều sai: đó là dũng cảm.
+MT: Nắm được: vì sao cần bảo vệ?; cách bảo vệ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao cần bảo vệ?
+- Xã hội **tốt đẹp**, công bằng, cái xấu bị đẩy lùi.
+LT: 2. Cách bảo vệ
+- Lựa chọn cách **phù hợp, bảo đảm an toàn**.
+LT: 3. Ghi nhớ nhanh
+- **Cái đúng, cái tốt**: phù hợp đạo đức, pháp luật, có lợi cho cộng đồng.
+- **Bảo vệ**: ủng hộ, làm theo, lên tiếng.
+- **Cách làm**: nói thẳng thắn, báo người lớn, an toàn.
+- **Thờ ơ**: làm cái xấu có cơ hội phát triển.
+HINH: 5-khxh/ddb4-1.svg | Tóm tắt bằng hình: Cái đúng, cái tốt, Bảo vệ, Cách làm, Thờ ơ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Cái đúng, cái tốt”? Nêu một ví dụ.
+B: Nhớ lại: Cái đúng, cái tốt – phù hợp đạo đức, pháp luật, có lợi cho cộng đồng.
+KQ: Cái đúng, cái tốt: phù hợp đạo đức, pháp luật, có lợi cho cộng đồng.
+GN: Cái đúng, cái tốt: phù hợp đạo đức, pháp luật, có lợi cho cộng đồng.
+GN: Bảo vệ: ủng hộ, làm theo, lên tiếng.
+GN: Cách làm: nói thẳng thắn, báo người lớn, an toàn.
+Q: mc | Thấy bạn bị bắt nạt, em
+A) quay clip
+B) bỏ đi
+C) hùa theo
+D) báo thầy cô, giúp bạn *
+E: Bảo vệ lẽ phải.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thờ ơ | làm cái xấu có cơ hội phát triển
+2) Cách làm | nói thẳng thắn, báo người lớn, an toàn
+3) Bảo vệ | ủng hộ, làm theo, lên tiếng
+4) Cái đúng, cái tốt | phù hợp đạo đức, pháp luật, có lợi cho cộng đồng
+E: Thờ ơ – làm cái xấu có cơ hội phát triển; Cách làm – nói thẳng thắn, báo người lớn, an toàn; Bảo vệ – ủng hộ, làm theo, lên tiếng; Cái đúng, cái tốt – phù hợp đạo đức, pháp luật, có lợi cho cộng đồng.
+Q: tf | Đúng hay sai?
+a) Thờ ơ: làm cái xấu có cơ hội phát triển. | Đ
+b) Cái đúng, cái tốt: làm cái xấu có cơ hội phát triển. | S
+c) Cách làm: nói thẳng thắn, báo người lớn, an toàn. | Đ
+d) Bảo vệ: làm cái xấu có cơ hội phát triển. | S
+E: Sửa lại – Cái đúng, cái tốt: phù hợp đạo đức, pháp luật, có lợi cho cộng đồng; Bảo vệ: ủng hộ, làm theo, lên tiếng.
+Q: sa | Bạn nhặt được ví và trả lại nhưng bị chê ngốc. Em nên ủng hộ hay chê bạn?
+ANS: ủng hộ || ủng hộ bạn
+E: Đó là việc làm tốt.
+
 ## Chủ đề 5. Bảo vệ môi trường sống
 ### Bài 5. Bảo vệ môi trường sống
+// @soan
+> Môi trường sống là ngôi nhà chung của tất cả chúng ta.
+MT: Nắm được: vì sao bảo vệ môi trường?; việc làm phù hợp lứa tuổi.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao bảo vệ môi trường?
+- Bảo vệ **sức khỏe**, sự sống của con người và muôn loài.
+LT: 2. Việc làm phù hợp lứa tuổi
+- Giảm nhựa, **tắt điện**, chăm cây, dọn rác bãi biển.
+LT: 3. Ghi nhớ nhanh
+- **Môi trường sống**: tự nhiên và xã hội quanh ta.
+- **Biện pháp**: trồng cây, phân loại rác, tiết kiệm năng lượng.
+- **Hành vi phá hoại**: xả rác, đốt rừng, bắt chim.
+- **Tuyên truyền**: vẽ tranh, nhắc nhở mọi người.
+HINH: 5-khxh/ddb5-1.svg | Tóm tắt bằng hình: Môi trường sống, Biện pháp, Hành vi phá hoại, Tuyên truyền.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Môi trường sống”? Nêu một ví dụ.
+B: Nhớ lại: Môi trường sống – tự nhiên và xã hội quanh ta.
+KQ: Môi trường sống: tự nhiên và xã hội quanh ta.
+GN: Môi trường sống: tự nhiên và xã hội quanh ta.
+GN: Biện pháp: trồng cây, phân loại rác, tiết kiệm năng lượng.
+GN: Hành vi phá hoại: xả rác, đốt rừng, bắt chim.
+Q: mc | Hành động bảo vệ môi trường là
+A) đốt rác nhựa
+B) đổ dầu xuống cống
+C) bẻ cây non
+D) mang túi vải đi chợ *
+E: Giảm rác nhựa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tuyên truyền | vẽ tranh, nhắc nhở mọi người
+2) Biện pháp | trồng cây, phân loại rác, tiết kiệm năng lượng
+3) Môi trường sống | tự nhiên và xã hội quanh ta
+4) Hành vi phá hoại | xả rác, đốt rừng, bắt chim
+E: Tuyên truyền – vẽ tranh, nhắc nhở mọi người; Biện pháp – trồng cây, phân loại rác, tiết kiệm năng lượng; Môi trường sống – tự nhiên và xã hội quanh ta; Hành vi phá hoại – xả rác, đốt rừng, bắt chim.
+Q: tf | Đúng hay sai?
+a) Biện pháp: trồng cây, phân loại rác, tiết kiệm năng lượng. | Đ
+b) Tuyên truyền: vẽ tranh, nhắc nhở mọi người. | Đ
+c) Môi trường sống: vẽ tranh, nhắc nhở mọi người. | S
+d) Hành vi phá hoại: trồng cây, phân loại rác, tiết kiệm năng lượng. | S
+E: Sửa lại – Môi trường sống: tự nhiên và xã hội quanh ta; Hành vi phá hoại: xả rác, đốt rừng, bắt chim.
+Q: sa | Vỏ rau, cơm thừa là rác hữu cơ hay rác tái chế?
+ANS: hữu cơ || rác hữu cơ
+E: Ủ làm phân bón.
+
 ## Chủ đề 6. Lập kế hoạch cá nhân
 ### Bài 6. Lập kế hoạch cá nhân
+// @soan
+> Muốn đi xa, trước hết phải biết mình định đi đâu.
+MT: Nắm được: vì sao cần lập kế hoạch cá nhân?.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao cần lập kế hoạch cá nhân?
+- Chủ động, **tiết kiệm thời gian**, đạt mục tiêu.
+HINH: 5-khxh/ddb6-1.svg | Sắp xếp các bước lập kế hoạch cá nhân.
+LT: 2. Ghi nhớ nhanh
+- **Mục tiêu**: điều muốn đạt được, cụ thể, có thời hạn.
+- **Liệt kê việc**: các việc cần làm.
+- **Thời gian**: việc nào làm khi nào.
+- **Điều chỉnh**: theo dõi, thay đổi khi cần.
+HINH: 5-khxh/ddb6-2.svg | Tóm tắt bằng hình: Mục tiêu, Liệt kê việc, Thời gian, Điều chỉnh.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Mục tiêu”? Nêu một ví dụ.
+B: Nhớ lại: Mục tiêu – điều muốn đạt được, cụ thể, có thời hạn.
+KQ: Mục tiêu: điều muốn đạt được, cụ thể, có thời hạn.
+GN: Mục tiêu: điều muốn đạt được, cụ thể, có thời hạn.
+GN: Liệt kê việc: các việc cần làm.
+GN: Thời gian: việc nào làm khi nào.
+Q: mc | Mục tiêu nào rõ ràng nhất?
+A) Đọc nhiều sách
+B) Học giỏi hơn
+C) Cố gắng
+D) Đọc xong 2 quyển sách trong tháng 3 *
+E: Cụ thể, có thời hạn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Liệt kê việc | các việc cần làm
+2) Mục tiêu | điều muốn đạt được, cụ thể, có thời hạn
+3) Điều chỉnh | theo dõi, thay đổi khi cần
+4) Thời gian | việc nào làm khi nào
+E: Liệt kê việc – các việc cần làm; Mục tiêu – điều muốn đạt được, cụ thể, có thời hạn; Điều chỉnh – theo dõi, thay đổi khi cần; Thời gian – việc nào làm khi nào.
+Q: tf | Đúng hay sai?
+a) Điều chỉnh: theo dõi, thay đổi khi cần. | Đ
+b) Liệt kê việc: các việc cần làm. | Đ
+c) Thời gian: các việc cần làm. | S
+d) Mục tiêu: việc nào làm khi nào. | S
+E: Sửa lại – Thời gian: việc nào làm khi nào; Mục tiêu: điều muốn đạt được, cụ thể, có thời hạn.
+Q: sa | Bước đầu tiên khi lập kế hoạch cá nhân là xác định gì?
+ANS: mục tiêu || xác định mục tiêu
+E: Biết mình muốn gì.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước lập kế hoạch cá nhân:
+1) Xác định mục tiêu
+2) Liệt kê các việc cần làm
+3) Sắp xếp thời gian, cách thực hiện
+4) Thực hiện và điều chỉnh
+E: Bốn bước.
+
 ## Chủ đề 7. Phòng, tránh xâm hại
 ### Bài 7. Phòng, tránh xâm hại
+// @soan
+> Em có quyền được an toàn. Nhận biết và nói “Không!”.
+MT: Nắm được: biểu hiện, vì sao phải phòng tránh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Biểu hiện, vì sao phải phòng tránh
+- Xâm hại gây **tổn thương** thể xác, tinh thần. Người bị xâm hại **không có lỗi**.
+HINH: 5-khxh/ddb7-1.svg | Sắp xếp việc cần làm khi có nguy cơ bị xâm hại.
+LT: 2. Ghi nhớ nhanh
+- **Các hình thức xâm hại**: thể chất, tinh thần, tình dục, bỏ mặc.
+- **Nguy cơ**: nơi vắng vẻ, người lạ, làm quen qua mạng.
+- **Quy tắc**: nói không – bỏ đi – kể lại.
+- **Người tin cậy**: bố mẹ, thầy cô.
+- **Số 111**: Tổng đài quốc gia bảo vệ trẻ em.
+HINH: 5-khxh/ddb7-2.svg | Tóm tắt bằng hình: Các hình thức xâm hại, Nguy cơ, Quy tắc, Người tin cậy, Số 111.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Các hình thức xâm hại”? Nêu một ví dụ.
+B: Nhớ lại: Các hình thức xâm hại – thể chất, tinh thần, tình dục, bỏ mặc.
+KQ: Các hình thức xâm hại: thể chất, tinh thần, tình dục, bỏ mặc.
+GN: Các hình thức xâm hại: thể chất, tinh thần, tình dục, bỏ mặc.
+GN: Nguy cơ: nơi vắng vẻ, người lạ, làm quen qua mạng.
+GN: Quy tắc: nói không – bỏ đi – kể lại.
+Q: mc | Người quen qua mạng xin ảnh riêng tư của em, em
+A) từ chối, chặn và báo bố mẹ *
+B) gửi ngay
+C) gửi rồi giấu
+D) hẹn gặp
+E: Bảo vệ thông tin cá nhân.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nguy cơ | nơi vắng vẻ, người lạ, làm quen qua mạng
+2) Người tin cậy | bố mẹ, thầy cô
+3) Quy tắc | nói không – bỏ đi – kể lại
+4) Số 111 | Tổng đài quốc gia bảo vệ trẻ em
+5) Các hình thức xâm hại | thể chất, tinh thần, tình dục, bỏ mặc
+E: Nguy cơ – nơi vắng vẻ, người lạ, làm quen qua mạng; Người tin cậy – bố mẹ, thầy cô; Quy tắc – nói không – bỏ đi – kể lại; Số 111 – Tổng đài quốc gia bảo vệ trẻ em; Các hình thức xâm hại – thể chất, tinh thần, tình dục, bỏ mặc.
+Q: tf | Đúng hay sai?
+a) Quy tắc: nói không – bỏ đi – kể lại. | Đ
+b) Số 111: Tổng đài quốc gia bảo vệ trẻ em. | Đ
+c) Nguy cơ: bố mẹ, thầy cô. | S
+d) Các hình thức xâm hại: Tổng đài quốc gia bảo vệ trẻ em. | S
+E: Sửa lại – Nguy cơ: nơi vắng vẻ, người lạ, làm quen qua mạng; Các hình thức xâm hại: thể chất, tinh thần, tình dục, bỏ mặc.
+Q: sa | Bị người khác đe dọa, có nên giấu kín một mình không? (có/không)
+ANS: không
+E: Hãy kể ngay với người tin cậy.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp việc cần làm khi có nguy cơ bị xâm hại:
+1) Nói “Không!” dứt khoát, hét to
+2) Rời khỏi ngay, đến nơi đông người
+3) Kể lại với người tin cậy hoặc gọi 111
+E: Hành động nhanh.
+
 ## Chủ đề 8. Sử dụng tiền hợp lí
 ### Bài 8. Sử dụng tiền hợp lí
+// @soan
+> Phân biệt “cần” và “muốn” để tiêu tiền thông minh.
+MT: Nắm được: vì sao sử dụng tiền hợp lí?; cách sử dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao sử dụng tiền hợp lí?
+- Chủ động cuộc sống, **không lãng phí**, phòng khi cần.
+LT: 2. Cách sử dụng
+- Ưu tiên cái **cần** trước, so sánh giá, chất lượng.
+LT: 3. Ghi nhớ nhanh
+- **Cái cần**: thiết yếu: ăn uống, sách vở, thuốc.
+- **Cái muốn**: thích nhưng chưa cần thiết: đồ chơi mới.
+- **Lập kế hoạch chi tiêu**: ghi khoản thu, chi.
+- **Tiết kiệm**: bỏ lợn, để dành.
+- **Chia sẻ**: giúp đỡ người khó khăn.
+HINH: 5-khxh/ddb8-1.svg | Tóm tắt bằng hình: Cái cần, Cái muốn, Lập kế hoạch chi tiêu, Tiết kiệm, Chia sẻ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Cái cần”? Nêu một ví dụ.
+B: Nhớ lại: Cái cần – thiết yếu: ăn uống, sách vở, thuốc.
+KQ: Cái cần: thiết yếu: ăn uống, sách vở, thuốc.
+GN: Cái cần: thiết yếu: ăn uống, sách vở, thuốc.
+GN: Cái muốn: thích nhưng chưa cần thiết: đồ chơi mới.
+GN: Lập kế hoạch chi tiêu: ghi khoản thu, chi.
+Q: mc | Có 150 nghìn đồng, em nên mua gì trước?
+A) Đồ chơi giống bạn
+B) Nhiều kẹo
+C) Vòng tay
+D) Sách vở còn thiếu *
+E: Ưu tiên cái cần.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cái cần | thiết yếu: ăn uống, sách vở, thuốc
+2) Tiết kiệm | bỏ lợn, để dành
+3) Cái muốn | thích nhưng chưa cần thiết: đồ chơi mới
+4) Chia sẻ | giúp đỡ người khó khăn
+5) Lập kế hoạch chi tiêu | ghi khoản thu, chi
+E: Cái cần – thiết yếu: ăn uống, sách vở, thuốc; Tiết kiệm – bỏ lợn, để dành; Cái muốn – thích nhưng chưa cần thiết: đồ chơi mới; Chia sẻ – giúp đỡ người khó khăn; Lập kế hoạch chi tiêu – ghi khoản thu, chi.
+Q: tf | Đúng hay sai?
+a) Chia sẻ: giúp đỡ người khó khăn. | Đ
+b) Lập kế hoạch chi tiêu: thiết yếu: ăn uống, sách vở, thuốc. | S
+c) Cái cần: thiết yếu: ăn uống, sách vở, thuốc. | Đ
+d) Tiết kiệm: thiết yếu: ăn uống, sách vở, thuốc. | S
+E: Sửa lại – Lập kế hoạch chi tiêu: ghi khoản thu, chi; Tiết kiệm: bỏ lợn, để dành.
+Q: sa | Mỗi tuần để dành 20 nghìn đồng, sau 6 tuần được bao nhiêu nghìn đồng?
+ANS: 120
+E: 20·6 = 120.
