@@ -7,9 +7,11 @@ compatibility_date = "2026-11-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "bangxanh"
+database_id = "3df3ae4d-30de-4b6b-9016-273aa57d83ad"
 
 [[kv_namespaces]]
 binding = "KHOA"
+id = "e5342a82ff5c4ed297d55881f1845db7"
 
 [observability]
 enabled = true
