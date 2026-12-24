@@ -128,6 +128,7 @@ def sinh(m, tn):
 KT = [0]
 def kiem(a, i, m):
     if len(a) > i and a[i].strip(): KT[0] += 1; assert eval(a[i], globals()), 'KIỂM SAI: ' + m
+MON = ['']
 def lam(d, ten):
     K = [tuple(P2(y) for y in x.split('~' if '~' in d['K'][0] else '=', 2)) for x in cc(d['K'][0])] if 'K' in d else []; ck = lambda i: K[i]; lt = []; hin = {}
     for i, l in d.get('D', []): c, t = l.rsplit('|', 1); hin.setdefault(i, []).append((eval(c, globals()), t))
@@ -153,6 +154,7 @@ def lam(d, ten):
     for m in d.get('O', []): a = m.split('|'); qs.append(ord_('Sắp xếp theo đúng thứ tự – %s' % a[0], [P2(x) for x in cc(a[1])], a[2] if len(a) > 2 else 'Theo đúng trình tự trong bài.'))
     [kiem(x.split('|'), 3, x) for x in d.get('V', []) + d.get('X', [])]; vd = [(a[0], a[1].split('//'), a[2]) for a in (x.split('|') for x in d.get('V', []))]
     db = [('Dạng %d. %s' % (i + 1, a[0]), a[1].split('//')) for i, a in enumerate(x.split('|') for x in d.get('W', []))]
+    if not db and MON[0] == 'toan': db = [('Dạng 1. Nhận biết khái niệm, công thức', ['Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.', 'Loại dần các phương án vi phạm điều kiện của định nghĩa.']), ('Dạng 2. Tính toán theo công thức', ['Xác định dữ kiện đã cho và đại lượng cần tìm.', 'Chọn công thức phù hợp, thay số và tính cẩn thận.', 'Kiểm tra điều kiện, đơn vị rồi kết luận.'])]
     if not db: db = [('Dạng 1. Nhận biết, ghi nhớ kiến thức', ['Đọc kĩ câu hỏi, gạch chân từ khóa.', 'Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.']), ('Dạng 2. Vận dụng, giải thích hiện tượng thực tế', ['Xác định hiện tượng liên quan đến kiến thức nào của bài.', 'Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.'])]
     if not vd and K: a = K[0]; vd = [('Em hiểu thế nào về “%s”? Nêu một ví dụ.' % a[0], ['Nhớ lại: %s – %s.' % (a[0], a[1])], '%s: %s.' % (a[0], a[1]))]
     gn = d['G'][0].split('//') if 'G' in d else ['%s: %s.' % (k[0], k[1]) for k in K[:3]]
@@ -183,7 +185,7 @@ def on(d, B, ten):
 if __name__ == '__main__':
     fs = [a for a in sys.argv[1:] if a.endswith('.txt')] or sorted(glob.glob('kt_*.txt')); tong = 0
     for (tep, sach), B in doc(fs).items():
-        ten = {}; cur = None
+        ten = {}; cur = None; MON[0] = tep.split('-')[1]
         for l in open('%s/bai/%s.txt' % (ROOT, tep), encoding='utf-8'):
             if l.startswith('# '): cur = l.split('|')[-1].strip()
             m = re.match(r'^### (?:Bài|Unit|Chủ đề|Tiết) (\S+?)[.:]\s*(.*)$', l)

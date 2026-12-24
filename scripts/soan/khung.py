@@ -14,6 +14,13 @@ def esc(t):
     return str(t).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 
 
+def dep(t, c):
+    """chữ trong hình: vectơ (gạch trên), chỉ số dưới a_b, số mũ x^(…)"""
+    t = esc(t); t = re.sub(r"((?:[A-Z]'?){2}|[A-Za-z0]'?)\u20D7", r'<tspan text-decoration="overline">\1</tspan>', t)
+    d = c * .28; cs = lambda s, h: '<tspan dy="%.1f" font-size="%.1f">%s</tspan><tspan dy="%.1f">\u200b</tspan>' % (h, c * .74, s, -h)
+    t = re.sub(r'(?<=[\w°])_([^\W_]+)', lambda m: cs(m[1], d), t); return re.sub(r'\^\(([^)]+)\)', lambda m: cs(m[1], -d * 1.3), t)
+
+
 class S:
     def __init__(s, w=640, h=300, nen='#ffffff'):
         s.w, s.h, s.o = w, h, ['<rect width="%d" height="%d" rx="16" fill="%s"/>' % (w, h, nen)]
@@ -30,7 +37,7 @@ class S:
     def path(s, p, f='none', v='#1b2620', d=2.5, k=''):
         return s.add('<path d="%s" fill="%s" stroke="%s" stroke-width="%s" stroke-linecap="round"%s/>' % (p, f, v, d, ' stroke-dasharray="%s"' % k if k else ''))
     def chu(s, x, y, t, c=20, f='#1b2620', a='middle', b=False, i=False, ph=None):
-        return s.add('<text x="%.1f" y="%.1f" font-size="%s" fill="%s" text-anchor="%s"%s%s font-family="%s">%s</text>' % (x, y, c, f, a, ' font-weight="700"' if b else '', ' font-style="italic"' if i else '', ph or "'Be Vietnam Pro',Arial,sans-serif", esc(t)))
+        return s.add('<text x="%.1f" y="%.1f" font-size="%s" fill="%s" text-anchor="%s"%s%s font-family="%s">%s</text>' % (x, y, c, f, a, ' font-weight="700"' if b else '', ' font-style="italic"' if i else '', ph or "'Be Vietnam Pro',Arial,sans-serif", dep(t, float(c))))
     def emo(s, x, y, e, c=40):  # x, y: tâm
         return s.add('<text x="%.1f" y="%.1f" font-size="%s" text-anchor="middle" font-family="\'Apple Color Emoji\',\'Segoe UI Emoji\',\'Noto Color Emoji\',sans-serif">%s</text>' % (x, y + c * .35, c, e))
     def mui(s, x1, y1, x2, y2, v='#1b2620', d=2.5):

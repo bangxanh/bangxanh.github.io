@@ -86,12 +86,13 @@ LT: 3. Ghi nhớ nhanh
 - **Hệ vô nghiệm**: khi khử ẩn được 0x = c với c ≠ 0.
 - **Hệ vô số nghiệm**: khi khử ẩn được 0x = 0.
 HINH: 9-toan/b2-3.svg | Tóm tắt bằng hình: Phương pháp thế, Phương pháp cộng đại số, Hệ vô nghiệm, Hệ vô số nghiệm.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Giải hệ { x − 2y = 1 ; 3x + y = 10 } bằng phương pháp thế.
 B: x = 2y + 1, thế vào: 3(2y + 1) + y = 10 ⇒ 7y = 7 ⇒ y = 1.
 B: x = 2·1 + 1 = 3.
@@ -160,12 +161,13 @@ LT: 3. Ghi nhớ nhanh
 - **Bài toán làm chung**: mỗi ngày làm được 1/x công việc nếu làm một mình hết x ngày.
 - **Số có hai chữ số**: ab = 10a + b.
 HINH: 9-toan/b3-2.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Bài toán làm chung, Số có hai chữ số.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Tìm hai số có tổng 34, biết 3 lần số thứ nhất hơn 2 lần số thứ hai 2 đơn vị.
 B: Gọi hai số là x, y: x + y = 34; 3x − 2y = 2.
 B: 2x + 2y = 68, cộng: 5x = 70 ⇒ x = 14; y = 20.
@@ -237,12 +239,13 @@ LT: 3. Ghi nhớ nhanh
 - **Điều kiện xác định (ĐKXĐ)**: tất cả các mẫu khác 0.
 - **Kết luận nghiệm**: chỉ nhận giá trị thỏa mãn ĐKXĐ.
 HINH: 9-toan/b4-2.svg | Tóm tắt bằng hình: Phương trình tích, Đưa về phương trình tích, Phương trình chứa ẩn ở mẫu, Điều kiện xác định (ĐKXĐ), Kết luận nghiệm.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Giải phương trình x² − 4 = 3(x − 2).
 B: (x − 2)(x + 2) − 3(x − 2) = 0 ⇒ (x − 2)(x − 1) = 0.
 KQ: x = 2 hoặc x = 1.
@@ -369,12 +372,13 @@ LT: 3. Ghi nhớ nhanh
 - **Chuyển vế**: đổi dấu hạng tử.
 - **Chia cho số âm**: đổi chiều bất phương trình.
 HINH: 9-toan/b6-2.svg | Tóm tắt bằng hình: Bất phương trình bậc nhất một ẩn, Nghiệm, Chuyển vế, Chia cho số âm.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Giải bất phương trình −3x + 6 < 0.
 B: −3x < −6.
 B: Chia cho −3 < 0, đổi chiều.
@@ -502,12 +506,13 @@ LT: 3. Ghi nhớ nhanh
 - **Mở rộng**: √(A·B·C) = √A·√B·√C với A, B, C ≥ 0.
 - **Cẩn thận**: √(A + B) nói chung khác √A + √B.
 HINH: 9-toan/b8-1.svg | Tóm tắt bằng hình: Khai căn một tích, Khai căn một thương, Mở rộng, Cẩn thận.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Tính: a) √(25·49); b) √12·√3; c) √75 : √3.
 B: a) 5·7 = 35. b) √36 = 6. c) √25 = 5.
 KQ: 35; 6; 5.
@@ -632,12 +637,13 @@ LT: 3. Ghi nhớ nhanh
 - **Dấu**: ∛a cùng dấu với a.
 - **Tính chất**: (∛a)³ = ∛(a³) = a.
 HINH: 9-toan/b10-1.svg | Tóm tắt bằng hình: Căn bậc ba của a, Mỗi số a, Dấu, Tính chất.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Tính ∛64; ∛(−125); ∛0,008.
 B: 4³ = 64; (−5)³ = −125; 0,2³ = 0,008.
 KQ: 4; −5; 0,2.
@@ -701,12 +707,13 @@ LT: 3. Ghi nhớ nhanh
 - **cot α**: cạnh kề / cạnh đối.
 - **Hai góc phụ nhau**: sin góc này bằng cos góc kia, tan góc này bằng cot góc kia.
 HINH: 9-toan/b11-2.svg | Tóm tắt bằng hình: sin α, cos α, tan α, cot α, Hai góc phụ nhau.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: △ABC vuông tại A, AB = 3, AC = 4. Tính sin B, cos B, tan B.
 B: BC = 5.
 B: sin B = AC/BC = 4/5; cos B = AB/BC = 3/5; tan B = AC/AB = 4/3.
@@ -769,12 +776,13 @@ LT: 3. Ghi nhớ nhanh
 - **Giải tam giác vuông**: tìm các cạnh, góc còn lại khi biết hai yếu tố (có ít nhất một cạnh).
 - **Ứng dụng**: đo chiều cao, khoảng cách.
 HINH: 9-toan/b12-2.svg | Tóm tắt bằng hình: Cạnh góc vuông theo cạnh huyền, Cạnh góc vuông theo cạnh kia, Giải tam giác vuông, Ứng dụng.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Tia nắng tạo với mặt đất góc 50°, bóng của tòa tháp dài 86 m. Tính chiều cao tháp (làm tròn đến mét).
 B: h = 86·tan 50° ≈ 86·1,1918.
 KQ: Khoảng 102 m.
@@ -833,12 +841,13 @@ LT: 3. Ghi nhớ nhanh
 - **Tâm đối xứng**: đường tròn có một tâm đối xứng là tâm O.
 - **Trục đối xứng**: mọi đường kính (đường thẳng qua tâm) đều là trục đối xứng.
 HINH: 9-toan/b13-2.svg | Tóm tắt bằng hình: Đường tròn (O; R), Điểm M so với (O; R), Tâm đối xứng, Trục đối xứng.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Cho △ABC vuông tại A, AB = 6 cm, AC = 8 cm. Chứng minh A, B, C cùng thuộc một đường tròn, tính bán kính.
 B: BC = 10 cm; gọi O là trung điểm của BC.
 B: Trung tuyến ứng với cạnh huyền: OA = OB = OC = 5 cm.
@@ -895,12 +904,13 @@ LT: 3. Ghi nhớ nhanh
 - **Số đo cung nhỏ**: bằng số đo góc ở tâm chắn cung đó.
 - **Số đo cung lớn**: bằng 360° trừ số đo cung nhỏ chung hai mút.
 HINH: 9-toan/b14-2.svg | Tóm tắt bằng hình: Dây cung, Đường kính, Góc ở tâm, Số đo cung nhỏ, Số đo cung lớn.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Cho (O) và góc ở tâm AOB = 100°. Tính số đo cung nhỏ và cung lớn AB.
 B: Cung nhỏ: 100°.
 B: Cung lớn: 360° − 100°.
@@ -961,12 +971,13 @@ LT: 3. Ghi nhớ nhanh
 - **Diện tích hình quạt n°**: S = πR²n/360 = l·R/2.
 - **Diện tích hình vành khuyên**: S = π(R² − r²), R > r.
 HINH: 9-toan/b15-1.svg | Tóm tắt bằng hình: Chu vi đường tròn, Độ dài cung n°, Diện tích hình quạt n°, Diện tích hình vành khuyên.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Tính độ dài cung 60° và diện tích quạt tròn 60° của đường tròn bán kính 6 cm.
 B: l = 60/180·π·6 = 2π (cm).
 B: S = 60/360·π·36 = 6π (cm²).
@@ -1026,12 +1037,13 @@ LT: 3. Ghi nhớ nhanh
 - **Dấu hiệu tiếp tuyến**: đi qua một điểm thuộc đường tròn và vuông góc với bán kính tại điểm đó.
 - **Hai tiếp tuyến cắt nhau**: điểm chung cách đều hai tiếp điểm.
 HINH: 9-toan/b16-2.svg | Tóm tắt bằng hình: Cắt nhau, Tiếp xúc, Không giao nhau, Dấu hiệu tiếp tuyến, Hai tiếp tuyến cắt nhau.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Cho (O; 6 cm), điểm P cách O 10 cm, PA là tiếp tuyến tại A. Tính PA.
 B: △OAP vuông tại A: PA² = 100 − 36 = 64.
 KQ: 8 cm.
@@ -1090,12 +1102,13 @@ LT: 3. Ghi nhớ nhanh
 - **Ở ngoài nhau**: d > R + r, 0 điểm chung.
 - **Đựng nhau**: d < R − r, 0 điểm chung.
 HINH: 9-toan/b17-2.svg | Tóm tắt bằng hình: Cắt nhau, Tiếp xúc ngoài, Tiếp xúc trong, Ở ngoài nhau, Đựng nhau.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Cho (O; 5 cm), (O'; 3 cm), OO' = 6 cm. Xác định vị trí tương đối.
 B: R − r = 2; R + r = 8; 2 < 6 < 8.
 KQ: Hai đường tròn cắt nhau.
@@ -1155,12 +1168,13 @@ LT: 3. Ghi nhớ nhanh
 - **a > 0**: đồ thị nằm phía trên trục hoành, O là điểm thấp nhất.
 - **a < 0**: đồ thị nằm phía dưới trục hoành, O là điểm cao nhất.
 HINH: 9-toan/b18-3.svg | Tóm tắt bằng hình: Hàm số y = ax², Đồ thị, a > 0, a < 0.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Tìm a biết đồ thị y = ax² đi qua A(2; −8).
 B: −8 = a·4.
 KQ: a = −2.
@@ -1360,12 +1374,13 @@ LT: 3. Ghi nhớ nhanh
 - **Chuyển động trên sông**: xuôi dòng: v + v(nước); ngược dòng: v − v(nước).
 - **Tăng trưởng**: a(1 + x)² sau hai kì tăng với tỉ lệ x.
 HINH: 9-toan/b21-2.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Chuyển động trên sông, Tăng trưởng.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Mảnh vườn hình chữ nhật có chiều dài hơn chiều rộng 5 m, diện tích 84 m². Tính hai cạnh.
 B: Gọi chiều rộng là x (m), x > 0: x(x + 5) = 84.
 B: x² + 5x − 84 = 0, Δ = 361 = 19²; x = 7 (nhận), x = −12 (loại).
@@ -1436,12 +1451,13 @@ LT: 3. Ghi nhớ nhanh
 - **Biểu đồ tần số**: dạng cột hoặc đoạn thẳng.
 - **Tổng các tần số**: bằng số giá trị của mẫu (cỡ mẫu).
 HINH: 9-toan/b22-3.svg | Tóm tắt bằng hình: Tần số của một giá trị, Bảng tần số, Biểu đồ tần số, Tổng các tần số.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Dựa vào bảng tần số điểm của lớp 9A (5: 3; 6: 5; 7: 10; 8: 12; 9: 7; 10: 3). Có bao nhiêu học sinh đạt từ 8 điểm?
 B: 12 + 7 + 3.
 KQ: 22 học sinh.
@@ -1498,12 +1514,13 @@ LT: 3. Ghi nhớ nhanh
 - **Tổng các tần số tương đối**: bằng 100%.
 - **Biểu đồ**: thường dùng hình quạt tròn hoặc cột.
 HINH: 9-toan/b23-2.svg | Tóm tắt bằng hình: Tần số tương đối, Ý nghĩa, Tổng các tần số tương đối, Biểu đồ.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Lớp có 40 học sinh, 18 bạn xếp loại Tốt. Tính tần số tương đối của loại Tốt.
 B: 18/40·100%.
 KQ: 45%.
@@ -1557,12 +1574,13 @@ LT: 3. Ghi nhớ nhanh
 - **Tần số tương đối ghép nhóm**: tần số nhóm chia cỡ mẫu, tính theo %.
 - **Biểu đồ dạng đoạn thẳng**: nối các điểm có hoành độ là giá trị đại diện x = (a + b)/2.
 HINH: 9-toan/b24-2.svg | Tóm tắt bằng hình: Nhóm [a; b), Tần số ghép nhóm, Tần số tương đối ghép nhóm, Biểu đồ dạng đoạn thẳng.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Theo bảng chiều cao (6; 14; 15; 5), có bao nhiêu phần trăm học sinh cao từ 160 cm trở lên?
 B: (15 + 5)/40 = 50%.
 KQ: 50%.
@@ -1620,12 +1638,13 @@ LT: 3. Ghi nhớ nhanh
 - **Liệt kê**: có thể dùng bảng hoặc sơ đồ cây.
 - **Gieo hai xúc xắc**: không gian mẫu có 36 phần tử.
 HINH: 9-toan/b25-2.svg | Tóm tắt bằng hình: Phép thử ngẫu nhiên, Không gian mẫu Ω, Liệt kê, Gieo hai xúc xắc.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Hộp I có thẻ 1, 2; hộp II có thẻ 3, 4, 5. Rút mỗi hộp một thẻ. Mô tả không gian mẫu.
 B: Ω = {(1; 3), (1; 4), (1; 5), (2; 3), (2; 4), (2; 5)}.
 KQ: Ω có 6 phần tử.
@@ -1681,12 +1700,13 @@ LT: 3. Ghi nhớ nhanh
 - **Các bước**: mô tả Ω → chỉ ra đồng khả năng → đếm kết quả thuận lợi → tính tỉ số.
 - **Tổng hai xúc xắc bằng 7**: có 6 kết quả thuận lợi, xác suất 1/6.
 HINH: 9-toan/b26-1.svg | Tóm tắt bằng hình: Kết quả thuận lợi cho E, Công thức, Các bước, Tổng hai xúc xắc bằng 7.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Gieo hai xúc xắc cân đối. Tính xác suất tổng số chấm bằng 7.
 B: n(Ω) = 36.
 B: (1;6), (2;5), (3;4), (4;3), (5;2), (6;1): 6 kết quả.
@@ -1741,12 +1761,13 @@ LT: 3. Ghi nhớ nhanh
 - **Cùng chắn một cung**: các góc nội tiếp bằng nhau.
 - **Góc nội tiếp và góc ở tâm**: góc nội tiếp (≤ 90°) bằng nửa góc ở tâm cùng chắn một cung.
 HINH: 9-toan/b27-2.svg | Tóm tắt bằng hình: Góc nội tiếp, Số đo góc nội tiếp, Chắn nửa đường tròn, Cùng chắn một cung, Góc nội tiếp và góc ở tâm.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Cho A, B, C thuộc (O), góc BOC = 100°, A thuộc cung lớn BC. Tính góc BAC.
 B: sđ cung nhỏ BC = 100°.
 B: Góc BAC = 100° : 2.
@@ -1810,12 +1831,13 @@ LT: 3. Ghi nhớ nhanh
 - **Tam giác vuông**: tâm ngoại tiếp là trung điểm cạnh huyền, R = nửa cạnh huyền.
 - **Tam giác đều cạnh a**: R = a√3/3, r = a√3/6.
 HINH: 9-toan/b28-3.svg | Tóm tắt bằng hình: Đường tròn ngoại tiếp tam giác, Đường tròn nội tiếp tam giác, Tam giác vuông, Tam giác đều cạnh a.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: △ABC vuông tại A, AB = 6 cm, AC = 8 cm. Tính bán kính đường tròn ngoại tiếp và nội tiếp.
 B: BC = 10 cm, R = 5 cm.
 B: S = 24 = ½(6 + 8 + 10)·r ⇒ 24 = 12r.
@@ -1873,12 +1895,13 @@ LT: 3. Ghi nhớ nhanh
 - **Hình chữ nhật, hình vuông**: luôn nội tiếp, tâm là giao điểm hai đường chéo.
 - **Bán kính**: R bằng nửa đường chéo hình chữ nhật, hình vuông.
 HINH: 9-toan/b29-2.svg | Tóm tắt bằng hình: Tứ giác nội tiếp, Tính chất, Hình chữ nhật, hình vuông, Bán kính.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Tứ giác ABCD nội tiếp, góc A = 80°, góc B = 110°. Tính góc C, góc D.
 B: C = 180° − 80°; D = 180° − 110°.
 KQ: 100° và 70°.
@@ -1940,12 +1963,13 @@ LT: 3. Ghi nhớ nhanh
 - **Phép quay**: quay quanh tâm O góc α giữ nguyên khoảng cách đến O.
 - **Phép quay giữ nguyên n-giác đều**: các góc k·360°/n.
 HINH: 9-toan/b30-2.svg | Tóm tắt bằng hình: Đa giác đều, Góc của n-giác đều, Tâm đa giác đều, Phép quay, Phép quay giữ nguyên n-giác đều.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Tính mỗi góc của ngũ giác đều.
 B: (5 − 2)·180° : 5 = 540° : 5.
 KQ: 108°.
@@ -2010,12 +2034,13 @@ LT: 3. Ghi nhớ nhanh
 - **Diện tích xung quanh hình nón**: Sxq = πrl (l: đường sinh).
 - **Thể tích hình nón**: V = ⅓πr²h.
 HINH: 9-toan/b31-3.svg | Tóm tắt bằng hình: Hình trụ, Hình nón, Diện tích xung quanh hình trụ, Thể tích hình trụ, Diện tích xung quanh hình nón, Thể tích hình nón.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Hình nón có r = 6 cm, h = 8 cm. Tính l, Sxq, V.
 B: l = √(64 + 36) = 10 (cm).
 B: Sxq = π·6·10 = 60π (cm²); V = ⅓π·36·8 = 96π (cm³).
@@ -2068,12 +2093,13 @@ LT: 3. Ghi nhớ nhanh
 - **Thể tích hình cầu**: V = 4πR³/3.
 - **Mặt cắt**: mặt phẳng cắt hình cầu theo một hình tròn.
 HINH: 9-toan/b32-2.svg | Tóm tắt bằng hình: Hình cầu, Diện tích mặt cầu, Thể tích hình cầu, Mặt cắt.
-DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
-- Đọc kĩ câu hỏi, gạch chân từ khóa.
-- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
-DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
-- Xác định hiện tượng liên quan đến kiến thức nào của bài.
-- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+DB: Dạng 1. Nhận biết khái niệm, công thức
+- Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
+- Loại dần các phương án vi phạm điều kiện của định nghĩa.
+DB: Dạng 2. Tính toán theo công thức
+- Xác định dữ kiện đã cho và đại lượng cần tìm.
+- Chọn công thức phù hợp, thay số và tính cẩn thận.
+- Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Quả bóng có đường kính 24 cm. Tính diện tích bề mặt và thể tích.
 B: R = 12 cm.
 B: S = 4π·144 = 576π (cm²); V = 4/3·π·1728 = 2304π (cm³).

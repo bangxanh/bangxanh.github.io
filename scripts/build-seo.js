@@ -25,7 +25,7 @@ function long(s, g) {
 const level = (g) => (g <= 5 ? 'Tiểu học' : g <= 9 ? 'THCS' : 'THPT');
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function fmt(t) {
-  return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>').replace(/\^\(([^)]+)\)/g, '<sup>$1</sup>')
+  return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/((?:[A-Z](?:&#39;)?){2}|[A-Za-z0](?:&#39;)?)\u20D7/g, '<span class="vt">$1</span>').replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>').replace(/\^\(([^)]+)\)/g, '<sup>$1</sup>')
     .replace(/_\{([^}]+)\}/g, '<sub>$1</sub>').replace(/([\p{L}\p{N}°])_([\p{L}\p{N}]+)/gu, '$1<sub>$2</sub>');
 }
 function cat(t, n) { t = String(t).replace(/\*\*/g, '').replace(/\s+/g, ' ').trim(); return t.length <= n ? t : t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…'; }
@@ -101,7 +101,7 @@ a{color:var(--board)}.top{display:flex;justify-content:space-between;align-items
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700}.mark{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--chalk);color:#1f5640;font-weight:800;font-size:.85rem}
 .cta{color:#1f5640;background:var(--chalk);padding:7px 14px;border-radius:9px;text-decoration:none;font-weight:700}
 main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{font-size:1.7rem;line-height:1.25;border-left:6px solid var(--c,var(--board));padding-left:12px}
-h2{margin-top:28px;font-size:1.25rem}h3{font-size:1.05rem;margin:0 0 6px}.lead{color:var(--muted)}.crumb{font-size:.9rem;color:var(--muted)}
+h2{margin-top:28px;font-size:1.25rem}h3{font-size:1.05rem;margin:0 0 6px}.vt{position:relative;display:inline-block;line-height:1.15;padding-top:.12em}.vt::before{content:"";position:absolute;left:0;right:.08em;top:.02em;border-top:1.4px solid currentColor}.vt::after{content:"";position:absolute;right:-.04em;top:-.1em;border-left:.32em solid currentColor;border-top:.16em solid transparent;border-bottom:.16em solid transparent;margin-top:.7px}.lead{color:var(--muted)}.crumb{font-size:.9rem;color:var(--muted)}
 article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:12px 0}ul{margin:0;padding-left:1.2em}li{margin:3px 0}
 .note{background:var(--surface);border-left:4px solid var(--chalk);padding:10px 14px;border-radius:0 10px 10px 0}
 .actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--board);color:#fff;text-decoration:none;font-weight:600}.btn.ghost{background:transparent;color:var(--board);border:1px solid var(--line)}
@@ -118,8 +118,8 @@ for (const lp of lessonPages) {
   const title = name + ' – ' + b.title + ' (Kết nối tri thức) | ' + siteName;
   const desc = name + ' – ' + b.title + ': ' + (l.intro || '') + ' Lý thuyết trọng tâm, ' + l.examples.length + ' ví dụ giải mẫu, ' + l.qs.length + ' câu luyện tập có lời giải.';
   const li = (arr) => '<ul>' + arr.map((t) => '<li>' + fmt(t) + '</li>').join('') + '</ul>';
-  const figs = (arr) => (arr || []).map((f) => '<figure><img src="../../' + f.f + '" alt="' + esc(f.c || name) + '" loading="lazy">' + (f.c ? '<figcaption>' + fmt(f.c) + '</figcaption>' : '') + '</figure>').join('');
-  let body = '<nav class="crumb"><a href="../">Học liệu</a> › <a href="../lop-' + g + '.html">Lớp ' + g + '</a> › <a href="../lop-' + g + '-' + s + '.html">' + esc(short(s, g)) + ' ' + g + '</a> › ' + esc(u.t) + '</nav>\n<h1 style="--c:' + COLOR[s] + '">' + esc(name) + '</h1>\n<p class="lead">' + esc(b.title) + ' · ' + esc(u.t) + (l.intro ? ' – ' + esc(l.intro) : '') + '</p>\n' +
+  const figs = (arr) => (arr || []).map((f) => '<figure><img src="../../' + f.f + '" alt="' + esc((f.c || name).replace(/\u20D7/g, '')) + '" loading="lazy">' + (f.c ? '<figcaption>' + fmt(f.c) + '</figcaption>' : '') + '</figure>').join('');
+  let body = '<nav class="crumb"><a href="../">Học liệu</a> › <a href="../lop-' + g + '.html">Lớp ' + g + '</a> › <a href="../lop-' + g + '-' + s + '.html">' + esc(short(s, g)) + ' ' + g + '</a> › ' + esc(u.t) + '</nav>\n<h1 style="--c:' + COLOR[s] + '">' + esc(name) + '</h1>\n<p class="lead">' + esc(b.title) + ' · ' + esc(u.t) + (l.intro ? ' – ' + fmt(l.intro) : '') + '</p>\n' +
     '<p class="actions"><a class="btn" href="../../#bai/' + l.id + '">Học và luyện tập có chấm điểm</a><a class="btn ghost" href="../../#in/bai/' + l.id + '">In / lưu PDF</a></p>\n';
   if (l.figs) body += figs(l.figs);
   if (l.goals.length) body += '<section><h2>Mục tiêu</h2>' + li(l.goals) + '</section>';
@@ -130,7 +130,7 @@ for (const lp of lessonPages) {
   if (l.qs.length) body += '<section><h2>Câu hỏi luyện tập</h2>' + l.qs.map((q, i) => '<article><h3>Câu ' + (i + 1) + '</h3><p>' + fmt(q.q) + '</p>' + (q.img ? figs([q.img]) : '') +
     (q.t === 'mc' ? '<ol type="A">' + q.o.map((o) => '<li>' + fmt(o) + '</li>').join('') + '</ol>' : q.t === 'tf' ? '<ol type="a">' + q.o.map((o) => '<li>' + fmt(o) + '</li>').join('') + '</ol>' :
       q.t === 'ord' ? '<p>' + q.o.slice().sort().map((o) => '[' + fmt(o) + ']').join(' ') + '</p>' : q.t === 'match' ? '<ul>' + q.o.map((o) => '<li>' + fmt(o) + '</li>').join('') + '</ul><p>Nối với: ' + q.r.slice().sort().map(fmt).join(' · ') + '</p>' : '') +
-    '<details><summary>Đáp án và lời giải</summary><p><b>' + esc(q.t === 'mc' ? L[q.a] : q.t === 'tf' ? q.a.map((v, k) => 'abcd'[k] + ') ' + (v ? 'Đúng' : 'Sai')).join('; ') : q.t === 'ord' ? q.o.join(' → ').replace(/\*\*/g, '') : q.t === 'match' ? q.o.map((o, k) => o + ' – ' + q.r[k]).join('; ').replace(/\*\*/g, '') : q.a.join(' hoặc ')) + '</b>' + (q.e ? ' – ' + fmt(q.e) : '') + '</p></details></article>').join('') + '</section>';
+    '<details><summary>Đáp án và lời giải</summary><p><b>' + fmt(q.t === 'mc' ? L[q.a] : q.t === 'tf' ? q.a.map((v, k) => 'abcd'[k] + ') ' + (v ? 'Đúng' : 'Sai')).join('; ') : q.t === 'ord' ? q.o.join(' → ').replace(/\*\*/g, '') : q.t === 'match' ? q.o.map((o, k) => o + ' – ' + q.r[k]).join('; ').replace(/\*\*/g, '') : q.a.join(' hoặc ')) + '</b>' + (q.e ? ' – ' + fmt(q.e) : '') + '</p></details></article>').join('') + '</section>';
   body += '<p class="more">' + (lp.prev ? '← <a href="' + lp.prev.l.id + '.html">' + esc((lp.prev.l.n ? lp.prev.l.n + '. ' : '') + lp.prev.l.t) + '</a>' : '') + (lp.prev && lp.next ? ' · ' : '') + (lp.next ? '<a href="' + lp.next.l.id + '.html">' + esc((lp.next.l.n ? lp.next.l.n + '. ' : '') + lp.next.l.t) + '</a> →' : '') + '</p>';
   const ld = [crumbs([[siteName, ''], [short(s, g) + ' ' + g, 'hoc/lop-' + g + '-' + s + '.html'], [cat(name, 90), 'hoc/' + file]]),
     { '@type': 'LearningResource', name: cat(name + ' – ' + b.title, 110), description: cat(desc, 280), url: SITE + 'hoc/' + file, inLanguage: 'vi', learningResourceType: ['Bài giảng', 'Bài tập'], educationalLevel: 'Lớp ' + g, about: short(s, g), isAccessibleForFree: true, provider: { '@id': SITE + '#org' }, teaches: l.goals.slice(0, 3).map((x) => cat(x, 160)) }];

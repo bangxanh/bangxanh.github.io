@@ -127,7 +127,7 @@
     }
     return '<div class="sa-wrap"><input class="input sa-in" data-sa="' + name + '" placeholder="Nhập đáp số (vd: 2,5 hoặc 1/2)" inputmode="decimal" autocomplete="off"></div>';
   }
-  function stripTags(t) { return String(t == null ? '' : t).replace(/\*\*/g, '').replace(/<[^>]*>/g, ''); }
+  function stripTags(t) { return String(t == null ? '' : t).replace(/\*\*/g, '').replace(/<[^>]*>/g, '').replace(/((?:[A-Z]'?){2}|[A-Za-z0]'?)\u20D7/g, 'vectơ $1'); }
   function practiceBlock(qs, prefix) {
     return '<ol class="lp-list">' + qs.map(function (q, i) {
       return '<li class="lp" id="' + prefix + 'q' + i + '"><div class="lp-head"><span class="rv-no">Câu ' + (i + 1) + '</span><span class="badge">' + (App.TYPE_SHORT ? App.TYPE_SHORT[q.t] : q.t) + '</span></div>' +

@@ -11,6 +11,7 @@
   function fmtPart(t) {
     t = esc(t);
     t = t.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+    t = t.replace(/((?:[A-Z](?:&#39;)?){2}|[A-Za-z0](?:&#39;)?)\u20D7/g, '<span class="vt">$1</span>'); // vectơ: mũi tên vẽ bằng CSS để máy nào cũng hiện
     t = t.replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>').replace(/\^\(([^)]+)\)/g, '<sup>$1</sup>');
     t = t.replace(/_\{([^}]+)\}/g, '<sub>$1</sub>');
     try { t = t.replace(/([\p{L}\p{N}°])_([\p{L}\p{N}]+)/gu, '$1<sub>$2</sub>'); } catch (e) { /* trình duyệt cũ */ }
