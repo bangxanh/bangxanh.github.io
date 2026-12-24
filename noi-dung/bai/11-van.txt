@@ -816,14 +816,14 @@ MT: Nắm được: trích dẫn trong báo cáo.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trích dẫn trong báo cáo
 - Ghi **tác giả, năm, trang**; thống nhất một quy cách
-HINH: 11-van/b16-1.svg | Sắp xếp cấu trúc báo cáo nghiên cứu.
 LT: 2. Ghi nhớ nhanh
 - **Đề tài**: văn học, văn hóa, đời sống học đường.
 - **Câu hỏi nghiên cứu**: cụ thể, trả lời được.
 - **Phương pháp**: phân tích tác phẩm, khảo sát, so sánh.
 - **Trích dẫn**: trực tiếp, gián tiếp, cước chú.
 - **Cấu trúc**: tóm tắt – mở đầu – kết quả – bàn luận – kết luận – tài liệu.
-HINH: 11-van/b16-2.svg | Tóm tắt bằng hình: Đề tài, Câu hỏi nghiên cứu, Phương pháp, Trích dẫn, Cấu trúc.
+HINH: 11-van/b16-1.svg | Tóm tắt bằng hình: Đề tài, Câu hỏi nghiên cứu, Phương pháp, Trích dẫn, Cấu trúc.
+HINH: 11-van/b16-2.svg | Sắp xếp cấu trúc báo cáo nghiên cứu.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -877,14 +877,14 @@ MT: Nắm được: quy trình.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy trình
 - Chọn đối tượng → thu thập, đối chiếu nguồn → lập đề cương → viết → **biên tập, trực quan hóa**
-HINH: 11-van/b17-1.svg | Sắp xếp bố cục bài thuyết minh về nghệ thuật làm gốm Bát Tràng.
 LT: 2. Ghi nhớ nhanh
 - **Thuyết minh tổng hợp**: giải thích đối tượng bằng nhiều nguồn, có thể kèm miêu tả, tự sự, nghị luận.
 - **Bố cục**: mở đầu – nội dung chính – kết thúc, có đề mục.
 - **Phương tiện trực quan**: bảng, biểu đồ, sơ đồ.
 - **Tính chính xác**: kiểm chứng, ghi nguồn.
 - **Ngôn ngữ**: khoa học, dễ hiểu.
-HINH: 11-van/b17-2.svg | Tóm tắt bằng hình: Thuyết minh tổng hợp, Bố cục, Phương tiện trực quan, Tính chính xác, Ngôn ngữ.
+HINH: 11-van/b17-1.svg | Tóm tắt bằng hình: Thuyết minh tổng hợp, Bố cục, Phương tiện trực quan, Tính chính xác, Ngôn ngữ.
+HINH: 11-van/b17-2.svg | Sắp xếp bố cục bài thuyết minh về nghệ thuật làm gốm Bát Tràng.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

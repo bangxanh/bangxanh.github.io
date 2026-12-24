@@ -143,11 +143,11 @@ MT: Nắm được: khái niệm; biểu diễn miền nghiệm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - Bất phương trình bậc nhất hai ẩn luôn có **vô số nghiệm**.
-HINH: 10-toan/b3-1.svg | Các bước biểu diễn miền nghiệm của ax + by ≤ c.
 LT: 2. Biểu diễn miền nghiệm
 - Vẽ đường thẳng **d: ax + by = c**; lấy điểm **M₀ ∉ d**, thay tọa độ vào; nếu đúng thì miền nghiệm là nửa mặt phẳng chứa M₀.
 - Dấu ≤, ≥: **kể cả bờ**; dấu <, >: **không kể bờ**.
-HINH: 10-toan/b3-2.svg | Miền nghiệm của 2x + y ≤ 4 là nửa mặt phẳng bờ d chứa gốc O (kể cả bờ).
+HINH: 10-toan/b3-1.svg | Miền nghiệm của 2x + y ≤ 4 là nửa mặt phẳng bờ d chứa gốc O (kể cả bờ).
+HINH: 10-toan/b3-2.svg | Các bước biểu diễn miền nghiệm của ax + by ≤ c.
 LT: 3. Ghi nhớ nhanh
 - **Bất phương trình bậc nhất hai ẩn**: ax + by ≤ c (hoặc <, ≥, >), a, b không đồng thời bằng 0.
 - **Nghiệm**: cặp số (x₀; y₀) thỏa mãn bất phương trình.
@@ -212,7 +212,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Miền nghiệm của hệ
 - Trên cùng mặt phẳng tọa độ, **gạch bỏ** các miền không là nghiệm; phần còn lại là miền nghiệm.
 HINH: 10-toan/b4-1.svg | Miền nghiệm (tô màu) của hệ x + y ≤ 6, 2x + y ≤ 8, x ≥ 0, y ≥ 0 là một tứ giác.
-HINH: 10-toan/b4-2.svg | Các bước giải bài toán tối ưu.
 LT: 2. Ứng dụng
 - Biểu thức F(x; y) = ax + by trên **miền đa giác** đạt GTLN, GTNN tại **các đỉnh**. Chỉ cần tính F tại các đỉnh rồi so sánh.
 LT: 3. Ghi nhớ nhanh
@@ -220,7 +219,8 @@ LT: 3. Ghi nhớ nhanh
 - **Nghiệm của hệ**: nghiệm chung của tất cả các bất phương trình.
 - **Miền nghiệm**: giao các miền nghiệm của từng bất phương trình.
 - **Bài toán tối ưu**: F = ax + by đạt giá trị lớn nhất, nhỏ nhất tại một đỉnh của miền đa giác.
-HINH: 10-toan/b4-3.svg | Tóm tắt bằng hình: Hệ bất phương trình bậc nhất hai ẩn, Nghiệm của hệ, Miền nghiệm, Bài toán tối ưu.
+HINH: 10-toan/b4-2.svg | Tóm tắt bằng hình: Hệ bất phương trình bậc nhất hai ẩn, Nghiệm của hệ, Miền nghiệm, Bài toán tối ưu.
+HINH: 10-toan/b4-3.svg | Các bước giải bài toán tối ưu.
 DB: Dạng 1. Nhận biết khái niệm, công thức
 - Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
 - Loại dần các phương án vi phạm điều kiện của định nghĩa.
@@ -819,7 +819,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Số trung bình và trung vị
 - x̄ = (x₁ + … + xₙ)/n = (m₁x₁ + … + mₖxₖ)/n.
 - Trung vị: n lẻ → số **chính giữa**; n chẵn → **trung bình cộng hai số chính giữa**.
-HINH: 10-toan/b13-1.svg | Các bước tìm tứ phân vị.
 LT: 2. Tứ phân vị và mốt
 - Q₂ là trung vị; Q₁ là trung vị của **nửa dưới**, Q₃ là trung vị của **nửa trên** (không gồm Q₂ nếu n lẻ).
 - Mốt có thể không duy nhất.
@@ -829,7 +828,8 @@ LT: 3. Ghi nhớ nhanh
 - **Tứ phân vị**: Q₁, Q₂, Q₃ chia mẫu đã sắp xếp thành 4 phần.
 - **Mốt**: giá trị xuất hiện nhiều nhất.
 - **Giá trị bất thường**: ảnh hưởng mạnh đến số trung bình, ít ảnh hưởng trung vị.
-HINH: 10-toan/b13-2.svg | Tóm tắt bằng hình: Số trung bình, Trung vị, Tứ phân vị, Mốt, Giá trị bất thường.
+HINH: 10-toan/b13-1.svg | Tóm tắt bằng hình: Số trung bình, Trung vị, Tứ phân vị, Mốt, Giá trị bất thường.
+HINH: 10-toan/b13-2.svg | Các bước tìm tứ phân vị.
 DB: Dạng 1. Nhận biết khái niệm, công thức
 - Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
 - Loại dần các phương án vi phạm điều kiện của định nghĩa.
@@ -1108,10 +1108,10 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Dấu của tam thức bậc hai
 - Tính Δ rồi áp dụng quy tắc **trong trái – ngoài cùng**.
 HINH: 10-toan/b17-1.svg | f(x) < 0 khi 1 < x < 2; f(x) > 0 khi x < 1 hoặc x > 2.
-HINH: 10-toan/b17-2.svg | Các bước giải bất phương trình bậc hai.
 LT: 2. Bất phương trình bậc hai
 - ax² + bx + c > 0 (<, ≥, ≤): xét dấu tam thức rồi chọn **khoảng nghiệm** phù hợp.
 - ax² + bx + c > 0 với mọi x ⇔ **a > 0 và Δ < 0**.
+HINH: 10-toan/b17-2.svg | Các bước giải bất phương trình bậc hai.
 LT: 3. Ghi nhớ nhanh
 - **Tam thức bậc hai**: f(x) = ax² + bx + c, a ≠ 0.
 - **Δ < 0**: f(x) luôn cùng dấu với a.

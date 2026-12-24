@@ -241,7 +241,6 @@ MT: Nắm được: nhà nước Văn Lang; nhà nước Âu Lạc.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nhà nước Văn Lang
 - Truyền thuyết: **Con Rồng cháu Tiên**, Thánh Gióng, Bánh chưng bánh giầy.
-HINH: 5-khxh/b5-1.svg | Sắp xếp các sự kiện theo thời gian.
 LT: 2. Nhà nước Âu Lạc
 - Thục Phán lãnh đạo đánh **quân Tần**. Thành Cổ Loa hình **xoáy ốc**.
 LT: 3. Ghi nhớ nhanh
@@ -250,7 +249,8 @@ LT: 3. Ghi nhớ nhanh
 - **Đời sống**: trồng lúa nước, đúc đồng, làm gốm.
 - **Trống đồng, nỏ Liên Châu**: thành tựu tiêu biểu.
 - **Bài học Mị Châu – Trọng Thủy**: cảnh giác với kẻ thù.
-HINH: 5-khxh/b5-2.svg | Tóm tắt bằng hình: Nhà nước Văn Lang, Nhà nước Âu Lạc, Đời sống, Trống đồng, nỏ Liên Châu, Bài học Mị Châu – Trọng Thủy.
+HINH: 5-khxh/b5-1.svg | Tóm tắt bằng hình: Nhà nước Văn Lang, Nhà nước Âu Lạc, Đời sống, Trống đồng, nỏ Liên Châu, Bài học Mị Châu – Trọng Thủy.
+HINH: 5-khxh/b5-2.svg | Sắp xếp các sự kiện theo thời gian.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -414,7 +414,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Các cuộc đấu tranh tiêu biểu
 - Bà Triệu: “Tôi muốn **cưỡi cơn gió mạnh, đạp luồng sóng dữ**…”.
 HINH: 5-khxh/b8-1.svg | Một số cuộc đấu tranh thời Bắc thuộc
-HINH: 5-khxh/b8-2.svg | Sắp xếp theo thời gian.
 LT: 2. Chiến thắng Bạch Đằng năm 938
 - Ngô Quyền cho đóng **cọc gỗ bịt sắt** xuống lòng sông, lợi dụng **thủy triều** đánh tan quân Nam Hán, chấm dứt hơn 1 000 năm Bắc thuộc.
 LT: 3. Ghi nhớ nhanh
@@ -423,7 +422,8 @@ LT: 3. Ghi nhớ nhanh
 - **Lý Bí**: năm 542, lập nước Vạn Xuân năm 544.
 - **Phùng Hưng**: cuối thế kỉ VIII, Bố Cái Đại Vương.
 - **Ngô Quyền**: chiến thắng Bạch Đằng năm 938.
-HINH: 5-khxh/b8-3.svg | Tóm tắt bằng hình: Hai Bà Trưng, Bà Triệu, Lý Bí, Phùng Hưng, Ngô Quyền.
+HINH: 5-khxh/b8-2.svg | Tóm tắt bằng hình: Hai Bà Trưng, Bà Triệu, Lý Bí, Phùng Hưng, Ngô Quyền.
+HINH: 5-khxh/b8-3.svg | Sắp xếp theo thời gian.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -585,20 +585,22 @@ LT: 1. Nhà nước Văn Lang, Nhà nước Âu Lạc
 - **Trống đồng, nỏ Liên Châu**: thành tựu tiêu biểu.
 - **Bài học Mị Châu – Trọng Thủy**: cảnh giác với kẻ thù.
 HINH: 5-khxh/b11-1.svg | Tóm tắt bằng hình: Nhà nước Văn Lang, Nhà nước Âu Lạc, Đời sống, Trống đồng, nỏ Liên Châu, Bài học Mị Châu – Trọng Thủy.
+HINH: 5-khxh/b11-2.svg | Sắp xếp các sự kiện theo thời gian.
 LT: 2. Đấu tranh giành độc lập thời kì Bắc thuộc
 - **Hai Bà Trưng**: năm 40, chống quân Đông Hán, đóng đô ở Mê Linh.
 - **Bà Triệu**: năm 248, chống quân Ngô.
 - **Lý Bí**: năm 542, lập nước Vạn Xuân năm 544.
 - **Phùng Hưng**: cuối thế kỉ VIII, Bố Cái Đại Vương.
 - **Ngô Quyền**: chiến thắng Bạch Đằng năm 938.
-HINH: 5-khxh/b11-2.svg | Tóm tắt bằng hình: Hai Bà Trưng, Bà Triệu, Lý Bí, Phùng Hưng, Ngô Quyền.
+HINH: 5-khxh/b11-3.svg | Tóm tắt bằng hình: Hai Bà Trưng, Bà Triệu, Lý Bí, Phùng Hưng, Ngô Quyền.
+HINH: 5-khxh/b11-4.svg | Sắp xếp theo thời gian.
 LT: 3. Triều Lý và việc định đô ở Thăng Long
 - **Triều Lý**: thành lập năm 1009, Lý Công Uẩn sáng lập.
 - **Năm 1010**: dời đô ra Thăng Long.
 - **Năm 1054**: đổi tên nước là Đại Việt.
 - **Phật giáo thịnh hành**: chùa Một Cột, chùa Dạm.
 - **Kháng chiến chống Tống**: 1075 – 1077, Lý Thường Kiệt, sông Như Nguyệt.
-HINH: 5-khxh/b11-3.svg | Tóm tắt bằng hình: Triều Lý, Năm 1010, Năm 1054, Phật giáo thịnh hành, Kháng chiến chống Tống.
+HINH: 5-khxh/b11-5.svg | Tóm tắt bằng hình: Triều Lý, Năm 1010, Năm 1054, Phật giáo thịnh hành, Kháng chiến chống Tống.
 LT: 4. Triều Trần xây dựng đất nước và kháng chiến chống quân Mông – Nguyên xâm lược
 - **Triều Trần**: 1226 – 1400.
 - **Ba lần kháng chiến**: 1258, 1285, 1287 – 1288.
@@ -802,7 +804,6 @@ MT: Nắm được: diễn biến; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Diễn biến
 - Tổng khởi nghĩa thắng lợi trong vòng **15 ngày**.
-HINH: 5-khxh/b14-1.svg | Sắp xếp các sự kiện năm 1945 theo thời gian.
 LT: 2. Ý nghĩa
 - Nhân dân làm chủ đất nước; ngày **2/9** là Quốc khánh.
 LT: 3. Ghi nhớ nhanh
@@ -811,7 +812,8 @@ LT: 3. Ghi nhớ nhanh
 - **23/8, 25/8/1945**: giành chính quyền ở Huế, Sài Gòn.
 - **2/9/1945**: Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình.
 - **Ý nghĩa**: chấm dứt ách đô hộ, khai sinh nước Việt Nam Dân chủ Cộng hòa.
-HINH: 5-khxh/b14-2.svg | Tóm tắt bằng hình: Thời cơ, 19/8/1945, 23/8, 25/8/1945, 2/9/1945, Ý nghĩa.
+HINH: 5-khxh/b14-1.svg | Tóm tắt bằng hình: Thời cơ, 19/8/1945, 23/8, 25/8/1945, 2/9/1945, Ý nghĩa.
+HINH: 5-khxh/b14-2.svg | Sắp xếp các sự kiện năm 1945 theo thời gian.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1827,13 +1829,13 @@ MT: Nắm được: vì sao cần vượt qua khó khăn?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần vượt qua khó khăn?
 - Giúp ta **trưởng thành**, tự tin, thành công.
-HINH: 5-khxh/ddb3-1.svg | Sắp xếp các bước vượt qua khó khăn.
 LT: 2. Ghi nhớ nhanh
 - **Khó khăn**: trong học tập, sức khỏe, hoàn cảnh gia đình.
 - **Vượt khó**: xác định nguyên nhân, lập kế hoạch, kiên trì.
 - **Tấm gương**: thầy Nguyễn Ngọc Ký viết bằng chân.
 - **Tìm hỗ trợ**: thầy cô, gia đình, bạn bè.
-HINH: 5-khxh/ddb3-2.svg | Tóm tắt bằng hình: Khó khăn, Vượt khó, Tấm gương, Tìm hỗ trợ.
+HINH: 5-khxh/ddb3-1.svg | Tóm tắt bằng hình: Khó khăn, Vượt khó, Tấm gương, Tìm hỗ trợ.
+HINH: 5-khxh/ddb3-2.svg | Sắp xếp các bước vượt qua khó khăn.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1988,13 +1990,13 @@ MT: Nắm được: vì sao cần lập kế hoạch cá nhân?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần lập kế hoạch cá nhân?
 - Chủ động, **tiết kiệm thời gian**, đạt mục tiêu.
-HINH: 5-khxh/ddb6-1.svg | Sắp xếp các bước lập kế hoạch cá nhân.
 LT: 2. Ghi nhớ nhanh
 - **Mục tiêu**: điều muốn đạt được, cụ thể, có thời hạn.
 - **Liệt kê việc**: các việc cần làm.
 - **Thời gian**: việc nào làm khi nào.
 - **Điều chỉnh**: theo dõi, thay đổi khi cần.
-HINH: 5-khxh/ddb6-2.svg | Tóm tắt bằng hình: Mục tiêu, Liệt kê việc, Thời gian, Điều chỉnh.
+HINH: 5-khxh/ddb6-1.svg | Tóm tắt bằng hình: Mục tiêu, Liệt kê việc, Thời gian, Điều chỉnh.
+HINH: 5-khxh/ddb6-2.svg | Sắp xếp các bước lập kế hoạch cá nhân.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2043,14 +2045,14 @@ MT: Nắm được: biểu hiện, vì sao phải phòng tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu hiện, vì sao phải phòng tránh
 - Xâm hại gây **tổn thương** thể xác, tinh thần. Người bị xâm hại **không có lỗi**.
-HINH: 5-khxh/ddb7-1.svg | Sắp xếp việc cần làm khi có nguy cơ bị xâm hại.
 LT: 2. Ghi nhớ nhanh
 - **Các hình thức xâm hại**: thể chất, tinh thần, tình dục, bỏ mặc.
 - **Nguy cơ**: nơi vắng vẻ, người lạ, làm quen qua mạng.
 - **Quy tắc**: nói không – bỏ đi – kể lại.
 - **Người tin cậy**: bố mẹ, thầy cô.
 - **Số 111**: Tổng đài quốc gia bảo vệ trẻ em.
-HINH: 5-khxh/ddb7-2.svg | Tóm tắt bằng hình: Các hình thức xâm hại, Nguy cơ, Quy tắc, Người tin cậy, Số 111.
+HINH: 5-khxh/ddb7-1.svg | Tóm tắt bằng hình: Các hình thức xâm hại, Nguy cơ, Quy tắc, Người tin cậy, Số 111.
+HINH: 5-khxh/ddb7-2.svg | Sắp xếp việc cần làm khi có nguy cơ bị xâm hại.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

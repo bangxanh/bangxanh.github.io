@@ -9,7 +9,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Đối tượng, mục tiêu của vật lí
 - Vật lí là môn khoa học tự nhiên nghiên cứu **vật chất, năng lượng** và sự vận động của chúng.
 - Quá trình phát triển: tiền vật lí → vật lí **cổ điển** → vật lí **hiện đại**.
-HINH: 10-khtn/vlb1-1.svg | Các bước của phương pháp thực nghiệm.
 LT: 2. Phương pháp nghiên cứu
 - **Phương pháp thực nghiệm** (Galilei) và **phương pháp mô hình**.
 LT: 3. Ghi nhớ nhanh
@@ -18,7 +17,8 @@ LT: 3. Ghi nhớ nhanh
 - **Phương pháp thực nghiệm**: dùng thí nghiệm để kiểm tra giả thuyết, phát hiện quy luật.
 - **Phương pháp mô hình**: dùng mô hình vật chất, lí thuyết, toán học để tìm hiểu đối tượng.
 - **Ảnh hưởng của vật lí**: thúc đẩy bốn cuộc cách mạng công nghiệp.
-HINH: 10-khtn/vlb1-2.svg | Tóm tắt bằng hình: Đối tượng nghiên cứu, Mục tiêu, Phương pháp thực nghiệm, Phương pháp mô hình, Ảnh hưởng của vật lí.
+HINH: 10-khtn/vlb1-1.svg | Tóm tắt bằng hình: Đối tượng nghiên cứu, Mục tiêu, Phương pháp thực nghiệm, Phương pháp mô hình, Ảnh hưởng của vật lí.
+HINH: 10-khtn/vlb1-2.svg | Các bước của phương pháp thực nghiệm.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -74,7 +74,6 @@ MT: Nắm được: sử dụng các thiết bị thí nghiệm; quy tắc an to
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sử dụng các thiết bị thí nghiệm
 - Kiểm tra kí hiệu DC (một chiều), AC (xoay chiều), “+”, “−”, giới hạn đo. Không **nhìn trực tiếp vào tia laser**.
-HINH: 10-khtn/vlb2-1.svg | Khi thấy bạn bị điện giật trong phòng thực hành.
 LT: 2. Quy tắc an toàn
 - Chỉ làm thí nghiệm khi **giáo viên cho phép**; sắp xếp gọn gàng; bỏ chất thải đúng nơi quy định.
 LT: 3. Ghi nhớ nhanh
@@ -83,7 +82,8 @@ LT: 3. Ghi nhớ nhanh
 - **Kính, găng tay**: khi làm việc với vật nóng, tia laser, hóa chất.
 - **Biển cảnh báo**: tam giác vàng viền đen: cảnh báo nguy hiểm.
 - **Khi có cháy do điện**: ngắt nguồn điện, không dùng nước dập lửa.
-HINH: 10-khtn/vlb2-2.svg | Tóm tắt bằng hình: Đọc hướng dẫn, Kiểm tra điện áp, Kính, găng tay, Biển cảnh báo, Khi có cháy do điện.
+HINH: 10-khtn/vlb2-1.svg | Tóm tắt bằng hình: Đọc hướng dẫn, Kiểm tra điện áp, Kính, găng tay, Biển cảnh báo, Khi có cháy do điện.
+HINH: 10-khtn/vlb2-2.svg | Khi thấy bạn bị điện giật trong phòng thực hành.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -314,7 +314,6 @@ MT: Nắm được: dụng cụ; cách đo.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dụng cụ
 - Máng nghiêng, viên bi, thước, **đồng hồ hiện số**, **hai cổng quang điện**.
-HINH: 10-khtn/vlb6-1.svg | Đo tốc độ trung bình của viên bi trên máng.
 LT: 2. Cách đo
 - MODE **A ↔ B**: đo thời gian giữa hai cổng (tốc độ trung bình). MODE **A hoặc B**: đo thời gian chắn một cổng (tốc độ tức thời).
 LT: 3. Ghi nhớ nhanh
@@ -323,7 +322,8 @@ LT: 3. Ghi nhớ nhanh
 - **Tốc độ trung bình**: v = s/t giữa hai cổng quang.
 - **Tốc độ tức thời**: v = d/t với d là đường kính viên bi, t là thời gian chắn cổng quang.
 - **Bấm giây**: đơn giản, rẻ nhưng sai số lớn do phản xạ người bấm.
-HINH: 10-khtn/vlb6-2.svg | Tóm tắt bằng hình: Đồng hồ đo thời gian hiện số, Cổng quang điện, Tốc độ trung bình, Tốc độ tức thời, Bấm giây.
+HINH: 10-khtn/vlb6-1.svg | Tóm tắt bằng hình: Đồng hồ đo thời gian hiện số, Cổng quang điện, Tốc độ trung bình, Tốc độ tức thời, Bấm giây.
+HINH: 10-khtn/vlb6-2.svg | Đo tốc độ trung bình của viên bi trên máng.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -624,7 +624,6 @@ MT: Nắm được: thiết kế phương án; xử lí kết quả.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thiết kế phương án
 - Vật rơi tự do không vận tốc đầu: **g = 2s/t²**. Đo s bằng thước, đo t bằng đồng hồ hiện số.
-HINH: 10-khtn/vlb11-1.svg | Đo gia tốc rơi tự do.
 LT: 2. Xử lí kết quả
 - Lập bảng, tính **ḡ** và **Δg**; δg = δs + 2δt.
 LT: 3. Ghi nhớ nhanh
@@ -633,7 +632,8 @@ LT: 3. Ghi nhớ nhanh
 - **Nam châm điện N**: giữ và thả vật.
 - **Công thức**: g = 2s/t².
 - **Giảm sai số**: đo nhiều lần, thay đổi s, chỉnh giá đỡ thẳng đứng.
-HINH: 10-khtn/vlb11-2.svg | Tóm tắt bằng hình: Trụ thép, Cổng quang điện E, Nam châm điện N, Công thức, Giảm sai số.
+HINH: 10-khtn/vlb11-1.svg | Tóm tắt bằng hình: Trụ thép, Cổng quang điện E, Nam châm điện N, Công thức, Giảm sai số.
+HINH: 10-khtn/vlb11-2.svg | Đo gia tốc rơi tự do.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1140,7 +1140,6 @@ MT: Nắm được: bài toán thuận và nghịch; phương pháp.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Bài toán thuận và nghịch
 - **Thuận**: biết lực, tìm chuyển động (a, v, s). **Nghịch**: biết chuyển động, tìm lực.
-HINH: 10-khtn/vlb20-1.svg | Các bước giải bài toán động lực học.
 LT: 2. Phương pháp
 - Ox: ΣF_x = m·a; Oy: ΣF_y = 0.
 LT: 3. Ghi nhớ nhanh
@@ -1149,7 +1148,8 @@ LT: 3. Ghi nhớ nhanh
 - **Bước 3**: viết phương trình định luật 2 Newton theo Ox, Oy.
 - **Bước 4**: giải phương trình, kết hợp công thức động học.
 - **Mặt phẳng nghiêng**: a = g(sin α − μ·cos α) khi trượt xuống.
-HINH: 10-khtn/vlb20-2.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Bước 4, Mặt phẳng nghiêng.
+HINH: 10-khtn/vlb20-1.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Bước 4, Mặt phẳng nghiêng.
+HINH: 10-khtn/vlb20-2.svg | Các bước giải bài toán động lực học.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1263,7 +1263,6 @@ MT: Nắm được: tổng hợp hai lực đồng quy; tổng hợp hai lực s
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tổng hợp hai lực đồng quy
 - Kéo dây cao su đến O bằng hai lực kế, rồi bằng **một** lực kế cũng đến O: lực đó là **hợp lực**.
-HINH: 10-khtn/vlb22-1.svg | Thí nghiệm tổng hợp hai lực đồng quy.
 LT: 2. Tổng hợp hai lực song song cùng chiều
 - Treo quả cân ở hai điểm A, B của thanh, tìm điểm O treo tổng khối lượng để thanh có **cùng vị trí**.
 LT: 3. Ghi nhớ nhanh
@@ -1271,7 +1270,8 @@ LT: 3. Ghi nhớ nhanh
 - **Bảng từ**: gắn lực kế, vẽ phương các lực.
 - **Kiểm chứng**: so sánh hợp lực vẽ theo hình bình hành với lực kế đo một mình.
 - **Hợp lực song song cùng chiều**: F = F₁ + F₂, F₁/F₂ = d₂/d₁.
-HINH: 10-khtn/vlb22-2.svg | Tóm tắt bằng hình: Lực kế, dây cao su, Bảng từ, Kiểm chứng, Hợp lực song song cùng chiều.
+HINH: 10-khtn/vlb22-1.svg | Tóm tắt bằng hình: Lực kế, dây cao su, Bảng từ, Kiểm chứng, Hợp lực song song cùng chiều.
+HINH: 10-khtn/vlb22-2.svg | Thí nghiệm tổng hợp hai lực đồng quy.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1729,7 +1729,6 @@ MT: Nắm được: thí nghiệm; xử lí số liệu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thí nghiệm
 - Đo khối lượng hai xe bằng cân; đo thời gian chắn sáng **trước và sau** va chạm.
-HINH: 10-khtn/vlb30-1.svg | Các bước tiến hành thí nghiệm va chạm.
 LT: 2. Xử lí số liệu
 - Tính p trước, p sau, so sánh trong phạm vi **sai số**. Chú ý **dấu** của vận tốc theo chiều dương đã chọn.
 LT: 3. Ghi nhớ nhanh
@@ -1737,7 +1736,8 @@ LT: 3. Ghi nhớ nhanh
 - **Xe trượt có tấm chắn sáng**: đo tốc độ khi qua cổng quang.
 - **Công thức tốc độ**: v = d/t (d là bề rộng tấm chắn).
 - **Kiểm chứng**: so sánh tổng động lượng trước và sau va chạm.
-HINH: 10-khtn/vlb30-2.svg | Tóm tắt bằng hình: Đệm khí, Xe trượt có tấm chắn sáng, Công thức tốc độ, Kiểm chứng.
+HINH: 10-khtn/vlb30-1.svg | Tóm tắt bằng hình: Đệm khí, Xe trượt có tấm chắn sáng, Công thức tốc độ, Kiểm chứng.
+HINH: 10-khtn/vlb30-2.svg | Các bước tiến hành thí nghiệm va chạm.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2148,7 +2148,6 @@ MT: Nắm được: mô hình nguyên tử hiện đại, orbital; cấu hình e
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Mô hình nguyên tử hiện đại, orbital
 - AO s hình **cầu**, AO p hình **số tám nổi**. Nguyên lí Pauli: mỗi AO chứa **tối đa 2 electron** có chiều tự quay ngược nhau.
-HINH: 10-khtn/hhb3-1.svg | Các bước viết cấu hình electron nguyên tử.
 LT: 2. Cấu hình electron
 - Lớp ngoài cùng 1, 2, 3 electron: thường là **kim loại**; 5, 6, 7: thường là **phi kim**; 8 (He: 2): **khí hiếm**.
 LT: 3. Ghi nhớ nhanh
@@ -2158,7 +2157,8 @@ LT: 3. Ghi nhớ nhanh
 - **Số electron tối đa**: phân lớp s 2, p 6, d 10, f 14; lớp n tối đa 2n².
 - **Thứ tự năng lượng**: 1s 2s 2p 3s 3p 4s 3d 4p 5s….
 - **Quy tắc Hund**: phân bố electron sao cho số electron độc thân là tối đa.
-HINH: 10-khtn/hhb3-2.svg | Tóm tắt bằng hình: Orbital nguyên tử (AO), Lớp electron, Phân lớp, Số electron tối đa, Thứ tự năng lượng, Quy tắc Hund.
+HINH: 10-khtn/hhb3-1.svg | Tóm tắt bằng hình: Orbital nguyên tử (AO), Lớp electron, Phân lớp, Số electron tối đa, Thứ tự năng lượng, Quy tắc Hund.
+HINH: 10-khtn/hhb3-2.svg | Các bước viết cấu hình electron nguyên tử.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2225,6 +2225,7 @@ LT: 2. Cấu trúc lớp vỏ electron nguyên tử
 - **Số electron tối đa**: phân lớp s 2, p 6, d 10, f 14; lớp n tối đa 2n².
 - **Thứ tự năng lượng**: 1s 2s 2p 3s 3p 4s 3d 4p 5s….
 HINH: 10-khtn/hhb4-2.svg | Tóm tắt bằng hình: Orbital nguyên tử (AO), Lớp electron, Phân lớp, Số electron tối đa, Thứ tự năng lượng, Quy tắc Hund.
+HINH: 10-khtn/hhb4-3.svg | Các bước viết cấu hình electron nguyên tử.
 DB: Dạng 1. Nguyên tố hóa học
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2355,7 +2356,6 @@ MT: Nắm được: bán kính nguyên tử, độ âm điện; tính kim loại
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Bán kính nguyên tử, độ âm điện
 - Trong chu kì, số lớp không đổi, điện tích hạt nhân tăng nên hút electron **mạnh hơn**.
-HINH: 10-khtn/hhb6-1.svg | Sắp xếp theo chiều tính kim loại giảm dần.
 LT: 2. Tính kim loại, tính phi kim
 - Kim loại mạnh nhất (bền): **Cs**; phi kim mạnh nhất: **F**.
 LT: 3. Ghi nhớ nhanh
@@ -2364,7 +2364,8 @@ LT: 3. Ghi nhớ nhanh
 - **Tính kim loại**: giảm theo chu kì, tăng theo nhóm A.
 - **Tính phi kim**: tăng theo chu kì, giảm theo nhóm A.
 - **Nguyên nhân**: sự biến đổi điện tích hạt nhân và số lớp electron.
-HINH: 10-khtn/hhb6-2.svg | Tóm tắt bằng hình: Bán kính nguyên tử, Độ âm điện, Tính kim loại, Tính phi kim, Nguyên nhân.
+HINH: 10-khtn/hhb6-1.svg | Tóm tắt bằng hình: Bán kính nguyên tử, Độ âm điện, Tính kim loại, Tính phi kim, Nguyên nhân.
+HINH: 10-khtn/hhb6-2.svg | Sắp xếp theo chiều tính kim loại giảm dần.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2414,7 +2415,6 @@ MT: Nắm được: thành phần của oxide, hydroxide; tính acid – base.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thành phần của oxide, hydroxide
 - Chu kì 3: Na₂O, MgO, Al₂O₃, SiO₂, P₂O₅, SO₃, Cl₂O₇ – NaOH, Mg(OH)₂, Al(OH)₃, H₂SiO₃, H₃PO₄, H₂SO₄, HClO₄.
-HINH: 10-khtn/hhb7-1.svg | Sắp xếp theo chiều tính base giảm dần.
 LT: 2. Tính acid – base
 - Oxide của kim loại điển hình tác dụng với nước tạo **base**; oxide cao nhất của phi kim tạo **acid**.
 LT: 3. Ghi nhớ nhanh
@@ -2423,7 +2423,8 @@ LT: 3. Ghi nhớ nhanh
 - **Tính acid của oxide, hydroxide**: tăng dần theo chu kì.
 - **Al₂O₃, Al(OH)₃**: có tính lưỡng tính.
 - **HClO₄**: acid rất mạnh.
-HINH: 10-khtn/hhb7-2.svg | Tóm tắt bằng hình: Hóa trị cao nhất với oxygen, Tính base của oxide, hydroxide, Tính acid của oxide, hydroxide, Al₂O₃, Al(OH)₃, HClO₄.
+HINH: 10-khtn/hhb7-1.svg | Tóm tắt bằng hình: Hóa trị cao nhất với oxygen, Tính base của oxide, hydroxide, Tính acid của oxide, hydroxide, Al₂O₃, Al(OH)₃, HClO₄.
+HINH: 10-khtn/hhb7-2.svg | Sắp xếp theo chiều tính base giảm dần.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2538,13 +2539,15 @@ LT: 2. Xu hướng biến đổi một số tính chất của nguyên tử các
 - **Tính phi kim**: tăng theo chu kì, giảm theo nhóm A.
 - **Nguyên nhân**: sự biến đổi điện tích hạt nhân và số lớp electron.
 HINH: 10-khtn/hhb9-2.svg | Tóm tắt bằng hình: Bán kính nguyên tử, Độ âm điện, Tính kim loại, Tính phi kim, Nguyên nhân.
+HINH: 10-khtn/hhb9-3.svg | Sắp xếp theo chiều tính kim loại giảm dần.
 LT: 3. Xu hướng biến đổi thành phần và một số tính chất của hợp chất trong một chu kì
 - **Hóa trị cao nhất với oxygen**: tăng từ I đến VII theo chu kì, bằng số thứ tự nhóm A.
 - **Tính base của oxide, hydroxide**: giảm dần theo chu kì.
 - **Tính acid của oxide, hydroxide**: tăng dần theo chu kì.
 - **Al₂O₃, Al(OH)₃**: có tính lưỡng tính.
 - **HClO₄**: acid rất mạnh.
-HINH: 10-khtn/hhb9-3.svg | Tóm tắt bằng hình: Hóa trị cao nhất với oxygen, Tính base của oxide, hydroxide, Tính acid của oxide, hydroxide, Al₂O₃, Al(OH)₃, HClO₄.
+HINH: 10-khtn/hhb9-4.svg | Tóm tắt bằng hình: Hóa trị cao nhất với oxygen, Tính base của oxide, hydroxide, Tính acid của oxide, hydroxide, Al₂O₃, Al(OH)₃, HClO₄.
+HINH: 10-khtn/hhb9-5.svg | Sắp xếp theo chiều tính base giảm dần.
 LT: 4. Định luật tuần hoàn. Ý nghĩa của bảng tuần hoàn các nguyên tố hóa học
 - **Định luật tuần hoàn**: tính chất của các nguyên tố, đơn chất, hợp chất biến đổi tuần hoàn theo chiều tăng điện tích hạt nhân.
 - **Vị trí → cấu tạo**: ô cho biết Z, chu kì cho biết số lớp, nhóm A cho biết electron ngoài cùng.
@@ -2798,9 +2801,9 @@ MT: Nắm được: liên kết hydrogen; tương tác van der Waals.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Liên kết hydrogen
 - Biểu diễn bằng dấu **ba chấm**: H–O···H–O. H₂O, NH₃, HF, C₂H₅OH có liên kết hydrogen liên phân tử.
-HINH: 10-khtn/hhb13-1.svg | Sắp xếp theo nhiệt độ sôi tăng dần.
 LT: 2. Tương tác van der Waals
 - Giải thích vì sao từ F₂ đến I₂ nhiệt độ sôi **tăng dần**.
+HINH: 10-khtn/hhb13-1.svg | Sắp xếp theo nhiệt độ sôi tăng dần.
 LT: 3. Ghi nhớ nhanh
 - **Liên kết hydrogen**: giữa H (gắn với F, O, N) và cặp electron của F, O, N khác.
 - **Ảnh hưởng**: làm tăng nhiệt độ sôi, độ tan trong nước.
@@ -2964,7 +2967,6 @@ MT: Nắm được: số oxi hóa; phản ứng oxi hóa – khử.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Số oxi hóa
 - Đơn chất: 0; H: +1; O: **−2** (trừ H₂O₂, OF₂); tổng số oxi hóa trong phân tử bằng 0, trong ion bằng điện tích ion.
-HINH: 10-khtn/hhb15-1.svg | Lập phương trình theo phương pháp thăng bằng electron.
 LT: 2. Phản ứng oxi hóa – khử
 - “**Khử cho – O nhận**”: chất khử cho electron, chất oxi hóa nhận electron.
 LT: 3. Ghi nhớ nhanh
@@ -2974,7 +2976,8 @@ LT: 3. Ghi nhớ nhanh
 - **Sự oxi hóa**: quá trình nhường electron.
 - **Sự khử**: quá trình nhận electron.
 - **Thăng bằng electron**: tổng số electron nhường bằng tổng số electron nhận.
-HINH: 10-khtn/hhb15-2.svg | Tóm tắt bằng hình: Số oxi hóa, Chất khử, Chất oxi hóa, Sự oxi hóa, Sự khử, Thăng bằng electron.
+HINH: 10-khtn/hhb15-1.svg | Tóm tắt bằng hình: Số oxi hóa, Chất khử, Chất oxi hóa, Sự oxi hóa, Sự khử, Thăng bằng electron.
+HINH: 10-khtn/hhb15-2.svg | Lập phương trình theo phương pháp thăng bằng electron.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3037,6 +3040,7 @@ LT: 1. Phản ứng oxi hóa – khử
 - **Sự oxi hóa**: quá trình nhường electron.
 - **Sự khử**: quá trình nhận electron.
 HINH: 10-khtn/hhb16-1.svg | Tóm tắt bằng hình: Số oxi hóa, Chất khử, Chất oxi hóa, Sự oxi hóa, Sự khử, Thăng bằng electron.
+HINH: 10-khtn/hhb16-2.svg | Lập phương trình theo phương pháp thăng bằng electron.
 DB: Dạng 1. Phản ứng oxi hóa – khử
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3364,7 +3368,6 @@ MT: Nắm được: hydrogen halide và hydrohalic acid; muối halide.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hydrogen halide và hydrohalic acid
 - HF có nhiệt độ sôi cao bất thường do **liên kết hydrogen**.
-HINH: 10-khtn/hhb22-1.svg | Sắp xếp theo tính acid tăng dần.
 LT: 2. Muối halide
 - AgNO₃ + NaCl → **AgCl**↓ + NaNO₃; F⁻ không tạo kết tủa.
 LT: 3. Ghi nhớ nhanh
@@ -3374,7 +3377,8 @@ LT: 3. Ghi nhớ nhanh
 - **Nhận biết ion halide**: dùng AgNO₃: AgCl trắng, AgBr vàng nhạt, AgI vàng.
 - **Tính khử của ion halide**: tăng từ Cl⁻ đến I⁻.
 - **NaCl**: điều chế NaOH, Cl₂, nước muối sinh lí 0,9%.
-HINH: 10-khtn/hhb22-2.svg | Tóm tắt bằng hình: Hydrogen halide, Tính acid, HF, Nhận biết ion halide, Tính khử của ion halide, NaCl.
+HINH: 10-khtn/hhb22-1.svg | Tóm tắt bằng hình: Hydrogen halide, Tính acid, HF, Nhận biết ion halide, Tính khử của ion halide, NaCl.
+HINH: 10-khtn/hhb22-2.svg | Sắp xếp theo tính acid tăng dần.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3435,6 +3439,7 @@ LT: 2. Hydrogen halide. Muối halide
 - **Nhận biết ion halide**: dùng AgNO₃: AgCl trắng, AgBr vàng nhạt, AgI vàng.
 - **Tính khử của ion halide**: tăng từ Cl⁻ đến I⁻.
 HINH: 10-khtn/hhb23-2.svg | Tóm tắt bằng hình: Hydrogen halide, Tính acid, HF, Nhận biết ion halide, Tính khử của ion halide, NaCl.
+HINH: 10-khtn/hhb23-3.svg | Sắp xếp theo tính acid tăng dần.
 DB: Dạng 1. Nhóm halogen
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3566,7 +3571,6 @@ MT: Nắm được: phương pháp nghiên cứu; kĩ năng tiến trình.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phương pháp nghiên cứu
 - Thí nghiệm cần có **nhóm đối chứng** và chỉ thay đổi **một yếu tố** mỗi lần.
-HINH: 10-khtn/shb2-1.svg | Tiến trình nghiên cứu khoa học.
 LT: 2. Kĩ năng tiến trình
 - Quan sát, đo lường, phân loại, xử lí số liệu, viết **báo cáo**.
 LT: 3. Ghi nhớ nhanh
@@ -3575,7 +3579,8 @@ LT: 3. Ghi nhớ nhanh
 - **Phương pháp thực nghiệm khoa học**: chủ động tác động vào đối tượng, có đối chứng.
 - **Tin sinh học**: kết hợp dữ liệu sinh học với khoa học máy tính, thống kê.
 - **Tiến trình**: quan sát → câu hỏi → giả thuyết → thực nghiệm → phân tích → kết luận.
-HINH: 10-khtn/shb2-2.svg | Tóm tắt bằng hình: Phương pháp quan sát, Phương pháp làm việc trong phòng thí nghiệm, Phương pháp thực nghiệm khoa học, Tin sinh học, Tiến trình.
+HINH: 10-khtn/shb2-1.svg | Tóm tắt bằng hình: Phương pháp quan sát, Phương pháp làm việc trong phòng thí nghiệm, Phương pháp thực nghiệm khoa học, Tin sinh học, Tiến trình.
+HINH: 10-khtn/shb2-2.svg | Tiến trình nghiên cứu khoa học.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3810,7 +3815,6 @@ MT: Nắm được: cơ sở thí nghiệm; tiến hành và thu hoạch.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cơ sở thí nghiệm
 - Mỗi loại phân tử cho **màu đặc trưng** với thuốc thử.
-HINH: 10-khtn/shb6-1.svg | Nhận biết đường khử trong dịch quả.
 LT: 2. Tiến hành và thu hoạch
 - Có ống **đối chứng** (nước cất). Ghi màu trước và sau.
 LT: 3. Ghi nhớ nhanh
@@ -3818,7 +3822,8 @@ LT: 3. Ghi nhớ nhanh
 - **Đường khử**: đun với thuốc thử Benedict: đỏ gạch.
 - **Protein**: phép thử Biuret (NaOH, CuSO₄): tím.
 - **Lipid**: thử nhũ tương với ethanol: trắng đục.
-HINH: 10-khtn/shb6-2.svg | Tóm tắt bằng hình: Tinh bột, Đường khử, Protein, Lipid.
+HINH: 10-khtn/shb6-1.svg | Tóm tắt bằng hình: Tinh bột, Đường khử, Protein, Lipid.
+HINH: 10-khtn/shb6-2.svg | Nhận biết đường khử trong dịch quả.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3998,7 +4003,6 @@ MT: Nắm được: chuẩn bị; tiến hành.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chuẩn bị
 - Kính hiển vi, lam kính, lamen, thuốc nhuộm, mẫu vật.
-HINH: 10-khtn/shb9-1.svg | Làm tiêu bản tế bào biểu bì hành tây.
 LT: 2. Tiến hành
 - Làm tiêu bản **mỏng**, đậy lamen nghiêng để tránh **bọt khí**.
 LT: 3. Ghi nhớ nhanh
@@ -4007,7 +4011,8 @@ LT: 3. Ghi nhớ nhanh
 - **Tế bào động vật**: niêm mạc miệng, nhuộm xanh methylene.
 - **Kính hiển vi**: quan sát ở vật kính 10x trước rồi 40x.
 - **Vẽ hình**: chú thích thành, màng, tế bào chất, nhân.
-HINH: 10-khtn/shb9-2.svg | Tóm tắt bằng hình: Tế bào nhân sơ, Tế bào thực vật, Tế bào động vật, Kính hiển vi, Vẽ hình.
+HINH: 10-khtn/shb9-1.svg | Tóm tắt bằng hình: Tế bào nhân sơ, Tế bào thực vật, Tế bào động vật, Kính hiển vi, Vẽ hình.
+HINH: 10-khtn/shb9-2.svg | Làm tiêu bản tế bào biểu bì hành tây.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4116,7 +4121,6 @@ MT: Nắm được: cơ sở lí thuyết; tiến hành.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cơ sở lí thuyết
 - Chỉ xảy ra ở tế bào **sống** có tính thấm chọn lọc.
-HINH: 10-khtn/shb11-1.svg | Thí nghiệm co và phản co nguyên sinh.
 LT: 2. Tiến hành
 - Nhỏ dung dịch muối ở một mép lamen, dùng giấy thấm hút ở mép đối diện.
 LT: 3. Ghi nhớ nhanh
@@ -4125,7 +4129,8 @@ LT: 3. Ghi nhớ nhanh
 - **Mẫu vật**: lá thài lài tía, hành tím (có sắc tố dễ quan sát).
 - **Dung dịch**: NaCl hoặc saccharose 8 – 10%.
 - **Khí khổng**: đóng khi tế bào hạt đậu mất nước.
-HINH: 10-khtn/shb11-2.svg | Tóm tắt bằng hình: Co nguyên sinh, Phản co nguyên sinh, Mẫu vật, Dung dịch, Khí khổng.
+HINH: 10-khtn/shb11-1.svg | Tóm tắt bằng hình: Co nguyên sinh, Phản co nguyên sinh, Mẫu vật, Dung dịch, Khí khổng.
+HINH: 10-khtn/shb11-2.svg | Thí nghiệm co và phản co nguyên sinh.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4174,7 +4179,6 @@ MT: Nắm được: khái niệm, các kiểu truyền tin; quá trình truyền
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, các kiểu truyền tin
 - Nội tiết: hormone đi theo **máu** đến tế bào đích ở xa.
-HINH: 10-khtn/shb12-1.svg | Các giai đoạn truyền tin tế bào.
 LT: 2. Quá trình truyền thông tin
 - Tín hiệu **ưa nước** (insulin) gắn thụ thể **màng**; tín hiệu **kị nước** (steroid) gắn thụ thể **trong tế bào**.
 LT: 3. Ghi nhớ nhanh
@@ -4183,7 +4187,8 @@ LT: 3. Ghi nhớ nhanh
 - **Thụ thể**: phân tử tiếp nhận tín hiệu, ở màng hoặc trong tế bào.
 - **Ba giai đoạn**: tiếp nhận → truyền tin nội bào → đáp ứng.
 - **Hormone insulin**: làm tế bào tăng hấp thu glucose.
-HINH: 10-khtn/shb12-2.svg | Tóm tắt bằng hình: Truyền tin tế bào, Thông tin giữa các tế bào, Thụ thể, Ba giai đoạn, Hormone insulin.
+HINH: 10-khtn/shb12-1.svg | Tóm tắt bằng hình: Truyền tin tế bào, Thông tin giữa các tế bào, Thụ thể, Ba giai đoạn, Hormone insulin.
+HINH: 10-khtn/shb12-2.svg | Các giai đoạn truyền tin tế bào.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4290,7 +4295,6 @@ MT: Nắm được: tổng hợp các chất; phân giải các chất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tổng hợp các chất
 - Vi khuẩn hóa tổng hợp dùng năng lượng từ **phản ứng oxi hóa chất vô cơ**.
-HINH: 10-khtn/shb14-1.svg | Các giai đoạn của hô hấp hiếu khí.
 LT: 2. Phân giải các chất
 - Đường phân ở **tế bào chất**; Krebs ở **chất nền ti thể**; chuỗi truyền electron ở **màng trong ti thể** tạo nhiều ATP nhất.
 LT: 3. Ghi nhớ nhanh
@@ -4299,7 +4303,8 @@ LT: 3. Ghi nhớ nhanh
 - **Pha tối (chu trình Calvin)**: ở chất nền lục lạp, cố định CO₂ tạo đường.
 - **Hô hấp hiếu khí**: đường phân → chu trình Krebs → chuỗi truyền electron.
 - **Lên men**: không có O₂, tạo ít ATP: 2 ATP/glucose.
-HINH: 10-khtn/shb14-2.svg | Tóm tắt bằng hình: Quang hợp, Pha sáng, Pha tối (chu trình Calvin), Hô hấp hiếu khí, Lên men.
+HINH: 10-khtn/shb14-1.svg | Tóm tắt bằng hình: Quang hợp, Pha sáng, Pha tối (chu trình Calvin), Hô hấp hiếu khí, Lên men.
+HINH: 10-khtn/shb14-2.svg | Các giai đoạn của hô hấp hiếu khí.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4353,7 +4358,6 @@ MT: Nắm được: thí nghiệm với amylase; thí nghiệm với catalase.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thí nghiệm với amylase
 - Ống nào còn **màu xanh đen** với iodine là tinh bột chưa bị phân giải.
-HINH: 10-khtn/shb15-1.svg | Thí nghiệm ảnh hưởng của nhiệt độ đến amylase.
 LT: 2. Thí nghiệm với catalase
 - Nhỏ H₂O₂ lên lát khoai tây sống, chín, ướp lạnh; quan sát **bọt khí**.
 LT: 3. Ghi nhớ nhanh
@@ -4362,7 +4366,8 @@ LT: 3. Ghi nhớ nhanh
 - **Ảnh hưởng của nhiệt độ**: so sánh ống ở đá lạnh, 37°C, nước sôi.
 - **Ảnh hưởng của pH**: thêm HCl hoặc NaOH.
 - **Đối chứng**: ống không có enzyme hoặc ở điều kiện thường.
-HINH: 10-khtn/shb15-2.svg | Tóm tắt bằng hình: Enzyme amylase, Enzyme catalase, Ảnh hưởng của nhiệt độ, Ảnh hưởng của pH, Đối chứng.
+HINH: 10-khtn/shb15-1.svg | Tóm tắt bằng hình: Enzyme amylase, Enzyme catalase, Ảnh hưởng của nhiệt độ, Ảnh hưởng của pH, Đối chứng.
+HINH: 10-khtn/shb15-2.svg | Thí nghiệm ảnh hưởng của nhiệt độ đến amylase.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4412,7 +4417,6 @@ MT: Nắm được: chu kì tế bào; quá trình nguyên phân.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chu kì tế bào
 - Kì trung gian chiếm **phần lớn** thời gian chu kì.
-HINH: 10-khtn/shb16-1.svg | Các pha của chu kì tế bào.
 LT: 2. Quá trình nguyên phân
 - Kì đầu – kì giữa – kì sau – kì cuối, rồi **phân chia tế bào chất**: động vật thắt màng, thực vật tạo vách ngăn.
 LT: 3. Ghi nhớ nhanh
@@ -4421,7 +4425,8 @@ LT: 3. Ghi nhớ nhanh
 - **Điểm kiểm soát**: G₁, G₂/M, thoi phân bào.
 - **Nguyên phân**: tạo 2 tế bào con có bộ NST giống nhau và giống mẹ.
 - **Ung thư**: tế bào phân chia mất kiểm soát.
-HINH: 10-khtn/shb16-2.svg | Tóm tắt bằng hình: Chu kì tế bào, Pha S, Điểm kiểm soát, Nguyên phân, Ung thư.
+HINH: 10-khtn/shb16-1.svg | Tóm tắt bằng hình: Chu kì tế bào, Pha S, Điểm kiểm soát, Nguyên phân, Ung thư.
+HINH: 10-khtn/shb16-2.svg | Các pha của chu kì tế bào.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4533,7 +4538,6 @@ MT: Nắm được: làm tiêu bản; quan sát, thu hoạch.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Làm tiêu bản
 - Dùng **1 – 2 mm** đầu rễ, nhuộm, ép mỏng để các tế bào tách nhau.
-HINH: 10-khtn/shb18-1.svg | Làm tiêu bản nguyên phân ở rễ hành.
 LT: 2. Quan sát, thu hoạch
 - Đếm số tế bào ở mỗi kì; kì trung gian **nhiều nhất** vì kéo dài nhất.
 LT: 3. Ghi nhớ nhanh
@@ -4542,7 +4546,8 @@ LT: 3. Ghi nhớ nhanh
 - **Thuốc nhuộm**: carmine acetic hoặc aceto-orcein nhuộm NST.
 - **Dung dịch cố định**: giữ nguyên trạng thái tế bào.
 - **Nhận biết các kì**: dựa vào vị trí, hình thái NST.
-HINH: 10-khtn/shb18-2.svg | Tóm tắt bằng hình: Đầu rễ hành, Châu chấu đực, Thuốc nhuộm, Dung dịch cố định, Nhận biết các kì.
+HINH: 10-khtn/shb18-1.svg | Tóm tắt bằng hình: Đầu rễ hành, Châu chấu đực, Thuốc nhuộm, Dung dịch cố định, Nhận biết các kì.
+HINH: 10-khtn/shb18-2.svg | Làm tiêu bản nguyên phân ở rễ hành.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4591,7 +4596,6 @@ MT: Nắm được: công nghệ tế bào thực vật; công nghệ tế bào 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Công nghệ tế bào thực vật
 - Nuôi cấy mô: mẫu → **mô sẹo (callus)** → chồi, rễ → cây con.
-HINH: 10-khtn/shb19-1.svg | Các bước nhân bản cừu Dolly.
 LT: 2. Công nghệ tế bào động vật
 - Liệu pháp tế bào gốc, nhân bản vô tính, sản xuất vaccine, kháng thể.
 LT: 3. Ghi nhớ nhanh
@@ -4600,7 +4604,8 @@ LT: 3. Ghi nhớ nhanh
 - **Lai tế bào sinh dưỡng**: dung hợp tế bào trần của hai loài.
 - **Nhân bản vô tính**: chuyển nhân tế bào sinh dưỡng vào trứng đã loại nhân: cừu Dolly.
 - **Tế bào gốc**: có khả năng phân chia và biệt hóa, dùng chữa bệnh.
-HINH: 10-khtn/shb19-2.svg | Tóm tắt bằng hình: Tính toàn năng, Nuôi cấy mô tế bào thực vật, Lai tế bào sinh dưỡng, Nhân bản vô tính, Tế bào gốc.
+HINH: 10-khtn/shb19-1.svg | Tóm tắt bằng hình: Tính toàn năng, Nuôi cấy mô tế bào thực vật, Lai tế bào sinh dưỡng, Nhân bản vô tính, Tế bào gốc.
+HINH: 10-khtn/shb19-2.svg | Các bước nhân bản cừu Dolly.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4708,7 +4713,6 @@ MT: Nắm được: sinh trưởng; quá trình tổng hợp, phân giải; các
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sinh trưởng
 - **N_t = N₀·2ⁿ** với n = t/g.
-HINH: 10-khtn/shb21-1.svg | Các pha sinh trưởng trong nuôi cấy không liên tục.
 LT: 2. Quá trình tổng hợp, phân giải; các yếu tố ảnh hưởng
 - Kháng sinh tiêu diệt hoặc ức chế vi khuẩn **có chọn lọc**; không có tác dụng với **virus**.
 LT: 3. Ghi nhớ nhanh
@@ -4718,7 +4722,8 @@ LT: 3. Ghi nhớ nhanh
 - **Nuôi cấy liên tục**: bổ sung chất dinh dưỡng, lấy dịch nuôi ra thường xuyên.
 - **Sinh sản**: phân đôi, nảy chồi, bào tử.
 - **Yếu tố ảnh hưởng**: nhiệt độ, pH, độ ẩm, kháng sinh….
-HINH: 10-khtn/shb21-2.svg | Tóm tắt bằng hình: Sinh trưởng của quần thể vi sinh vật, Nuôi cấy không liên tục, Thời gian thế hệ g, Nuôi cấy liên tục, Sinh sản, Yếu tố ảnh hưởng.
+HINH: 10-khtn/shb21-1.svg | Tóm tắt bằng hình: Sinh trưởng của quần thể vi sinh vật, Nuôi cấy không liên tục, Thời gian thế hệ g, Nuôi cấy liên tục, Sinh sản, Yếu tố ảnh hưởng.
+HINH: 10-khtn/shb21-2.svg | Các pha sinh trưởng trong nuôi cấy không liên tục.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4773,7 +4778,6 @@ MT: Nắm được: vai trò; cơ sở khoa học và ứng dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò
 - Đối với tự nhiên và con người: có lợi và có hại (gây bệnh, hỏng thực phẩm).
-HINH: 10-khtn/shb22-1.svg | Làm sữa chua.
 LT: 2. Cơ sở khoa học và ứng dụng
 - Dựa vào khả năng **tổng hợp, phân giải, sinh trưởng nhanh** và đáp ứng với môi trường.
 LT: 3. Ghi nhớ nhanh
@@ -4782,7 +4786,8 @@ LT: 3. Ghi nhớ nhanh
 - **Y dược**: kháng sinh penicillin, vaccine, insulin.
 - **Nông nghiệp**: phân vi sinh, thuốc trừ sâu Bt.
 - **Môi trường**: xử lí nước thải, rác hữu cơ, tạo biogas.
-HINH: 10-khtn/shb22-2.svg | Tóm tắt bằng hình: Trong tự nhiên, Thực phẩm, Y dược, Nông nghiệp, Môi trường.
+HINH: 10-khtn/shb22-1.svg | Tóm tắt bằng hình: Trong tự nhiên, Thực phẩm, Y dược, Nông nghiệp, Môi trường.
+HINH: 10-khtn/shb22-2.svg | Làm sữa chua.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4890,7 +4895,6 @@ MT: Nắm được: khái niệm, đặc điểm; quá trình nhân lên.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, đặc điểm
 - Kích thước **20 – 300 nm**. Gai glycoprotein quyết định **tính đặc hiệu** với tế bào chủ.
-HINH: 10-khtn/shb24-1.svg | Các giai đoạn nhân lên của virus.
 LT: 2. Quá trình nhân lên
 - HIV có enzyme **phiên mã ngược** RNA → DNA.
 LT: 3. Ghi nhớ nhanh
@@ -4899,7 +4903,8 @@ LT: 3. Ghi nhớ nhanh
 - **Hình thái**: xoắn, khối, hỗn hợp.
 - **Chu trình nhân lên**: 5 giai đoạn: hấp phụ, xâm nhập, tổng hợp, lắp ráp, phóng thích.
 - **Sinh tan và tiềm tan**: làm tan tế bào chủ; hoặc gắn DNA vào hệ gene tế bào chủ.
-HINH: 10-khtn/shb24-2.svg | Tóm tắt bằng hình: Virus, Cấu tạo, Hình thái, Chu trình nhân lên, Sinh tan và tiềm tan.
+HINH: 10-khtn/shb24-1.svg | Tóm tắt bằng hình: Virus, Cấu tạo, Hình thái, Chu trình nhân lên, Sinh tan và tiềm tan.
+HINH: 10-khtn/shb24-2.svg | Các giai đoạn nhân lên của virus.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

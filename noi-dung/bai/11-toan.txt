@@ -1553,9 +1553,9 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Phép chiếu vuông góc
 - Hình chiếu của S trên (ABC) là **chân đường vuông góc** kẻ từ S.
 HINH: 11-toan/b24-1.svg | SA ⊥ (P) tại A: hình chiếu của SB trên (P) là AB, góc giữa SB và (P) là góc SBA.
-HINH: 11-toan/b24-2.svg | Các bước xác định góc giữa SB và (P).
 LT: 2. Góc giữa đường thẳng và mặt phẳng
 - Từ **0° đến 90°**. Các bước: tìm hình chiếu của đường thẳng → xác định góc → tính trong tam giác vuông.
+HINH: 11-toan/b24-2.svg | Các bước xác định góc giữa SB và (P).
 LT: 3. Ghi nhớ nhanh
 - **Phép chiếu vuông góc**: phép chiếu song song với phương chiếu vuông góc với mặt phẳng chiếu.
 - **Định lí ba đường vuông góc**: a ⊂ (P), b không vuông góc với (P), b' là hình chiếu của b: a ⊥ b ⇔ a ⊥ b'.

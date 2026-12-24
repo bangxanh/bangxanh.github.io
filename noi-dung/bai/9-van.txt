@@ -7,9 +7,9 @@ MT: Nắm được: đặc điểm; tác phẩm tiêu biểu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm
 - Yếu tố kì ảo là **phương tiện** phản ánh hiện thực, gửi gắm ước mơ
-HINH: 9-van/b1-1.svg | Sắp xếp các sự việc trong Chuyện người con gái Nam Xương.
 LT: 2. Tác phẩm tiêu biểu
 - *Chuyện người con gái Nam Xương*: Vũ Nương **đức hạnh, oan khuất**; phê phán xã hội phong kiến và thói ghen tuông mù quáng
+HINH: 9-van/b1-1.svg | Sắp xếp các sự việc trong Chuyện người con gái Nam Xương.
 LT: 3. Ghi nhớ nhanh
 - **Truyện truyền kì**: văn xuôi trung đại, yếu tố kì ảo đan xen hiện thực.
 - **Không gian**: cõi trần, cõi âm, thủy cung, cõi tiên.
@@ -500,13 +500,13 @@ MT: Nắm được: đặc điểm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm
 - Thông tin **chính xác, có nguồn**; có thể xen miêu tả, biểu cảm vừa phải
-HINH: 9-van/b10-1.svg | Sắp xếp nội dung giới thiệu Phong Nha – Kẻ Bàng.
 LT: 2. Ghi nhớ nhanh
 - **Mục đích**: giới thiệu danh lam thắng cảnh, di tích lịch sử.
 - **Nội dung**: vị trí, lịch sử, đặc điểm, giá trị, cách tham quan.
 - **Trình tự**: không gian, thời gian, mức độ quan trọng.
 - **Phương tiện**: bản đồ, ảnh, bảng, số liệu.
-HINH: 9-van/b10-2.svg | Tóm tắt bằng hình: Mục đích, Nội dung, Trình tự, Phương tiện.
+HINH: 9-van/b10-1.svg | Tóm tắt bằng hình: Mục đích, Nội dung, Trình tự, Phương tiện.
+HINH: 9-van/b10-2.svg | Sắp xếp nội dung giới thiệu Phong Nha – Kẻ Bàng.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -763,14 +763,14 @@ MT: Nắm được: quy trình.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy trình
 - Ý tưởng → nhân vật → tình huống → **xung đột → bước ngoặt** → kết thúc
-HINH: 9-van/b15-1.svg | Sắp xếp các bước sáng tác truyện.
 LT: 2. Ghi nhớ nhanh
 - **Truyện kể sáng tạo**: mô phỏng truyện đã đọc hoặc hoàn toàn mới.
 - **Cốt truyện**: thắt nút, cao trào, mở nút.
 - **Nhân vật**: có mục tiêu, trở ngại.
 - **Chi tiết**: miêu tả, đối thoại, độc thoại nội tâm.
 - **Thông điệp**: ẩn trong câu chuyện.
-HINH: 9-van/b15-2.svg | Tóm tắt bằng hình: Truyện kể sáng tạo, Cốt truyện, Nhân vật, Chi tiết, Thông điệp.
+HINH: 9-van/b15-1.svg | Tóm tắt bằng hình: Truyện kể sáng tạo, Cốt truyện, Nhân vật, Chi tiết, Thông điệp.
+HINH: 9-van/b15-2.svg | Sắp xếp các bước sáng tác truyện.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -820,14 +820,14 @@ MT: Nắm được: phân bổ thời gian.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phân bổ thời gian
 - Đọc đề, lập dàn ý **10 phút** → viết → **soát lỗi 5 phút**
-HINH: 9-van/b16-1.svg | Sắp xếp các phần bài văn phân tích tác phẩm thơ.
 LT: 2. Ghi nhớ nhanh
 - **Đề thi**: phân tích tác phẩm truyện, thơ (có thể ngoài SGK).
 - **Nội dung**: chủ đề, mạch cảm xúc, nhân vật.
 - **Nghệ thuật**: thể thơ, hình ảnh, từ ngữ, ngôi kể, tình huống.
 - **Lập luận**: luận điểm – bằng chứng – phân tích – tác dụng.
 - **Liên hệ, đánh giá**: so sánh, mở rộng vừa phải.
-HINH: 9-van/b16-2.svg | Tóm tắt bằng hình: Đề thi, Nội dung, Nghệ thuật, Lập luận, Liên hệ, đánh giá.
+HINH: 9-van/b16-1.svg | Tóm tắt bằng hình: Đề thi, Nội dung, Nghệ thuật, Lập luận, Liên hệ, đánh giá.
+HINH: 9-van/b16-2.svg | Sắp xếp các phần bài văn phân tích tác phẩm thơ.
 DB: Dạng 1. Công thức đoạn phân tích thơ
 - Câu chủ đề nêu nội dung khổ thơ
 - Trích dẫn từ ngữ, hình ảnh
@@ -881,13 +881,13 @@ MT: Nắm được: yêu cầu của giải pháp.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Yêu cầu của giải pháp
 - **Cụ thể, khả thi**, phù hợp từng đối tượng
-HINH: 9-van/b17-1.svg | Sắp xếp thân bài nghị luận về vấn đề “áp lực học tập”.
 LT: 2. Ghi nhớ nhanh
 - **Vấn đề cần giải quyết**: vấn đề có tính thời sự, gần gũi học sinh.
 - **Bố cục**: giải thích – thực trạng – nguyên nhân – hậu quả – giải pháp – phản biện.
 - **Giải pháp**: ai làm, làm gì, làm thế nào, vì sao hiệu quả.
 - **Bằng chứng**: số liệu, tấm gương.
-HINH: 9-van/b17-2.svg | Tóm tắt bằng hình: Vấn đề cần giải quyết, Bố cục, Giải pháp, Bằng chứng.
+HINH: 9-van/b17-1.svg | Tóm tắt bằng hình: Vấn đề cần giải quyết, Bố cục, Giải pháp, Bằng chứng.
+HINH: 9-van/b17-2.svg | Sắp xếp thân bài nghị luận về vấn đề “áp lực học tập”.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -942,14 +942,14 @@ MT: Nắm được: chuẩn bị.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chuẩn bị
 - Tìm tài liệu từ **nguồn chính thống**, tham quan thực tế, ghi chép
-HINH: 9-van/b18-1.svg | Sắp xếp dàn ý thuyết minh về một di tích.
 LT: 2. Ghi nhớ nhanh
 - **Yêu cầu**: thông tin chính xác, sắp xếp hợp lí, hấp dẫn.
 - **Mở bài**: giới thiệu đối tượng, ấn tượng chung.
 - **Thân bài**: vị trí, lịch sử, cấu trúc, giá trị.
 - **Kết bài**: khẳng định giá trị, lời mời.
 - **Kết hợp**: miêu tả, biểu cảm, số liệu, hình ảnh.
-HINH: 9-van/b18-2.svg | Tóm tắt bằng hình: Yêu cầu, Mở bài, Thân bài, Kết bài, Kết hợp.
+HINH: 9-van/b18-1.svg | Tóm tắt bằng hình: Yêu cầu, Mở bài, Thân bài, Kết bài, Kết hợp.
+HINH: 9-van/b18-2.svg | Sắp xếp dàn ý thuyết minh về một di tích.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

@@ -68,7 +68,6 @@ MT: Nắm được: vai trò, ý nghĩa; kết nối quá khứ với hiện t�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò, ý nghĩa
 - Trang bị hiểu biết về quá khứ; giáo dục **lòng yêu nước, trách nhiệm**; hội nhập
-HINH: 10-khxh/lsb2-1.svg | Sắp xếp quy trình thu thập và xử lí sử liệu.
 LT: 2. Kết nối quá khứ với hiện tại
 - Vận dụng tri thức để **giải thích vấn đề hiện nay**, giữ gìn di sản
 LT: 3. Ghi nhớ nhanh
@@ -77,7 +76,8 @@ LT: 3. Ghi nhớ nhanh
 - **Bài học kinh nghiệm**: ứng dụng cho hiện tại, dự báo tương lai.
 - **Học tập suốt đời**: vì tri thức lịch sử rộng lớn, luôn được bổ sung.
 - **Thu thập, xử lí sử liệu**: lập thư mục – sưu tầm – chọn lọc, phân loại – xác minh, đánh giá.
-HINH: 10-khxh/lsb2-2.svg | Tóm tắt bằng hình: Tri thức lịch sử, Vai trò, Bài học kinh nghiệm, Học tập suốt đời, Thu thập, xử lí sử liệu.
+HINH: 10-khxh/lsb2-1.svg | Tóm tắt bằng hình: Tri thức lịch sử, Vai trò, Bài học kinh nghiệm, Học tập suốt đời, Thu thập, xử lí sử liệu.
+HINH: 10-khxh/lsb2-2.svg | Sắp xếp quy trình thu thập và xử lí sử liệu.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -348,17 +348,17 @@ MT: Nắm được: lần thứ nhất; lần thứ hai.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lần thứ nhất
 - Từ lao động thủ công sang **cơ khí hóa**
-HINH: 10-khxh/lsb7-1.svg | Sắp xếp các phát minh theo thời gian.
 LT: 2. Lần thứ hai
 - **Điện khí hóa**, sản xuất dây chuyền; xuất hiện công ty độc quyền
-HINH: 10-khxh/lsb7-2.svg | Các phát minh tiêu biểu thời cận đại
+HINH: 10-khxh/lsb7-1.svg | Các phát minh tiêu biểu thời cận đại
 LT: 3. Ghi nhớ nhanh
 - **Cách mạng công nghiệp lần thứ nhất**: từ những năm 60 thế kỉ XVIII ở Anh, máy hơi nước, cơ khí hóa.
 - **Thành tựu lần 1**: máy Gien-ni, máy hơi nước Giêm Oát, đầu máy xe lửa.
 - **Cách mạng công nghiệp lần thứ hai**: nửa sau thế kỉ XIX – đầu XX ở Mỹ, Đức…, điện khí hóa.
 - **Thành tựu lần 2**: điện, động cơ đốt trong, ô tô, máy bay, điện thoại.
 - **Tác động**: sản xuất hàng loạt, đô thị hóa, hai giai cấp cơ bản.
-HINH: 10-khxh/lsb7-3.svg | Tóm tắt bằng hình: Cách mạng công nghiệp lần thứ nhất, Thành tựu lần 1, Cách mạng công nghiệp lần thứ hai, Thành tựu lần 2, Tác động.
+HINH: 10-khxh/lsb7-2.svg | Tóm tắt bằng hình: Cách mạng công nghiệp lần thứ nhất, Thành tựu lần 1, Cách mạng công nghiệp lần thứ hai, Thành tựu lần 2, Tác động.
+HINH: 10-khxh/lsb7-3.svg | Sắp xếp các phát minh theo thời gian.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1113,9 +1113,9 @@ MT: Nắm được: tác động của nội lực; tác động của ngoại l
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tác động của nội lực
 - Uốn nếp ở đá **dẻo**, đứt gãy ở đá **cứng** (địa hào, địa lũy)
-HINH: 10-khxh/b7-1.svg | Sắp xếp quá trình ngoại lực.
 LT: 2. Tác động của ngoại lực
 - **Phong hóa → bóc mòn → vận chuyển → bồi tụ**; dạng địa hình: nấm đá, khe rãnh, hang các-xtơ, đồng bằng
+HINH: 10-khxh/b7-1.svg | Sắp xếp quá trình ngoại lực.
 LT: 3. Ghi nhớ nhanh
 - **Nội lực**: sinh ra bên trong Trái Đất: phân hủy phóng xạ, dòng vật chất.
 - **Vận động**: theo phương thẳng đứng, nằm ngang: uốn nếp, đứt gãy.
@@ -2065,7 +2065,6 @@ MT: Nắm được: so sánh; tác động đến môi trường.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. So sánh
 - Quy mô và mức độ liên kết **tăng dần** từ điểm đến vùng
-HINH: 10-khxh/b24-1.svg | Sắp xếp các hình thức tổ chức lãnh thổ công nghiệp từ đơn giản đến phức tạp.
 LT: 2. Tác động đến môi trường
 - Ô nhiễm nước, không khí; giải pháp: **sản xuất sạch, năng lượng tái tạo**
 LT: 3. Ghi nhớ nhanh
@@ -2074,7 +2073,8 @@ LT: 3. Ghi nhớ nhanh
 - **Trung tâm công nghiệp**: gắn với đô thị vừa và lớn, có xí nghiệp nòng cốt.
 - **Vùng công nghiệp**: lãnh thổ rộng, hình thức cao nhất.
 - **Xu hướng**: khu công nghiệp sinh thái, công nghệ cao.
-HINH: 10-khxh/b24-2.svg | Tóm tắt bằng hình: Điểm công nghiệp, Khu công nghiệp, Trung tâm công nghiệp, Vùng công nghiệp, Xu hướng.
+HINH: 10-khxh/b24-1.svg | Tóm tắt bằng hình: Điểm công nghiệp, Khu công nghiệp, Trung tâm công nghiệp, Vùng công nghiệp, Xu hướng.
+HINH: 10-khxh/b24-2.svg | Sắp xếp các hình thức tổ chức lãnh thổ công nghiệp từ đơn giản đến phức tạp.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2865,9 +2865,9 @@ MT: Nắm được: tầm quan trọng; các bước.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tầm quan trọng
 - Chủ động tài chính, tránh nợ, đạt **mục tiêu**
-HINH: 10-khxh/gdb10-1.svg | Sắp xếp các bước lập kế hoạch tài chính cá nhân.
 LT: 2. Các bước
 - Xác định mục tiêu, thời hạn → theo dõi thu chi → đặt quy tắc → **tuân thủ, điều chỉnh**
+HINH: 10-khxh/gdb10-1.svg | Sắp xếp các bước lập kế hoạch tài chính cá nhân.
 LT: 3. Ghi nhớ nhanh
 - **Kế hoạch tài chính cá nhân**: kế hoạch thu, chi, tiết kiệm, đầu tư để đạt mục tiêu.
 - **Ngắn hạn**: dưới 3 tháng.
@@ -2976,9 +2976,9 @@ MT: Nắm được: hệ thống pháp luật; hệ thống văn bản.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hệ thống pháp luật
 - Cấu trúc bên trong: **quy phạm → chế định → ngành luật**; hình thức: hệ thống văn bản
-HINH: 10-khxh/gdb12-1.svg | Sắp xếp các văn bản theo hiệu lực pháp lí giảm dần.
 LT: 2. Hệ thống văn bản
 - **Hiến pháp** → luật, bộ luật, nghị quyết của Quốc hội → pháp lệnh → lệnh, quyết định của Chủ tịch nước → nghị định, nghị quyết của Chính phủ → quyết định của Thủ tướng → thông tư → văn bản của chính quyền địa phương
+HINH: 10-khxh/gdb12-1.svg | Sắp xếp các văn bản theo hiệu lực pháp lí giảm dần.
 LT: 3. Ghi nhớ nhanh
 - **Quy phạm pháp luật**: quy tắc xử sự chung, đơn vị nhỏ nhất.
 - **Chế định pháp luật**: nhóm quy phạm điều chỉnh quan hệ cùng loại.

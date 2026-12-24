@@ -1285,10 +1285,10 @@ LT: 1. Các yếu tố cơ bản
 - **Hình vuông**: bốn cạnh bằng nhau, bốn góc 90°, hai đường chéo bằng nhau.
 - **Lục giác đều**: sáu cạnh bằng nhau, sáu góc 120°, ba đường chéo chính bằng nhau.
 HINH: 6-toan/b18-1.svg | Lục giác đều ABCDEF với ba đường chéo chính AD, BE, CF bằng nhau.
-HINH: 6-toan/b18-2.svg | Cách vẽ hình vuông ABCD cạnh 4 cm bằng ê ke.
 LT: 2. Cách vẽ
 - **Tam giác đều** cạnh a: vẽ AB = a, dựng góc 60° tại A và B, hai tia cắt nhau ở C.
 - **Hình vuông**: vẽ cạnh, dựng hai góc vuông, lấy cạnh bên bằng nhau.
+HINH: 6-toan/b18-2.svg | Cách vẽ hình vuông ABCD cạnh 4 cm bằng ê ke.
 LT: 3. Ghi nhớ nhanh
 - **Tam giác đều**: 3 cạnh bằng nhau, 3 góc bằng nhau và bằng 60°.
 - **Hình vuông**: 4 cạnh bằng nhau, 4 góc vuông, 2 đường chéo bằng nhau.
@@ -2741,9 +2741,9 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Đọc biểu đồ cột
 - Nhìn đỉnh cột, dóng sang trục đứng (hoặc đọc số ghi trên cột) để biết số liệu.
 HINH: 6-toan/b40-1.svg | Biểu đồ cột về các câu lạc bộ.
-HINH: 6-toan/b40-2.svg | Các bước vẽ biểu đồ cột.
 LT: 2. Vẽ biểu đồ cột
 - Vẽ hai trục, chia vạch trục đứng; vẽ các cột cùng độ rộng, chiều cao đúng số liệu; ghi tên biểu đồ.
+HINH: 6-toan/b40-2.svg | Các bước vẽ biểu đồ cột.
 LT: 3. Ghi nhớ nhanh
 - **Trục ngang**: ghi các đối tượng.
 - **Trục đứng**: ghi thang số lượng.

@@ -458,13 +458,13 @@ MT: Nắm được: cách triển khai.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cách triển khai
 - Theo **trình tự thời gian** hoặc **mức độ quan trọng**
-HINH: 7-van/b9-1.svg | Sắp xếp luật chơi kéo co.
 LT: 2. Ghi nhớ nhanh
 - **Văn bản giới thiệu quy tắc, luật lệ**: hướng dẫn cách tham gia trò chơi, hoạt động.
 - **Bố cục**: giới thiệu – chuẩn bị – cách chơi, luật – lưu ý.
 - **Từ ngữ**: thuật ngữ, câu cầu khiến, số thứ tự.
 - **Phương tiện**: hình vẽ, sơ đồ, bảng.
-HINH: 7-van/b9-2.svg | Tóm tắt bằng hình: Văn bản giới thiệu quy tắc, luật lệ, Bố cục, Từ ngữ, Phương tiện.
+HINH: 7-van/b9-1.svg | Tóm tắt bằng hình: Văn bản giới thiệu quy tắc, luật lệ, Bố cục, Từ ngữ, Phương tiện.
+HINH: 7-van/b9-2.svg | Sắp xếp luật chơi kéo co.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -748,13 +748,13 @@ MT: Nắm được: dàn ý.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dàn ý
 - Mở bài: giới thiệu sự việc, nhân vật; thân bài: bối cảnh → diễn biến → kết quả (xen **miêu tả**); kết bài: ý nghĩa, cảm nghĩ
-HINH: 7-van/b14-1.svg | Sắp xếp việc cần làm khi viết bài kể về nhân vật lịch sử.
 LT: 2. Ghi nhớ nhanh
 - **Sự việc có thật**: liên quan nhân vật, sự kiện lịch sử.
 - **Yêu cầu**: tư liệu chính xác, kết hợp kể với miêu tả.
 - **Ngôi kể**: thứ nhất hoặc thứ ba phù hợp.
 - **Kết bài**: ý nghĩa, suy nghĩ.
-HINH: 7-van/b14-2.svg | Tóm tắt bằng hình: Sự việc có thật, Yêu cầu, Ngôi kể, Kết bài.
+HINH: 7-van/b14-1.svg | Tóm tắt bằng hình: Sự việc có thật, Yêu cầu, Ngôi kể, Kết bài.
+HINH: 7-van/b14-2.svg | Sắp xếp việc cần làm khi viết bài kể về nhân vật lịch sử.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -860,13 +860,13 @@ MT: Nắm được: dàn ý.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dàn ý
 - Mở bài: tác phẩm, tác giả, nhân vật; thân bài: **từng đặc điểm** + bằng chứng, nhận xét nghệ thuật, ý nghĩa; kết bài: ấn tượng, đánh giá
-HINH: 7-van/b16-1.svg | Sắp xếp các phần của đoạn văn phân tích đặc điểm nhân vật.
 LT: 2. Ghi nhớ nhanh
 - **Ý kiến về nhân vật**: nhận định đặc điểm nổi bật.
 - **Bằng chứng**: chi tiết trong tác phẩm.
 - **Phân tích**: giải thích ý nghĩa chi tiết.
 - **Nghệ thuật**: cách tả, lời thoại, ngôi kể.
-HINH: 7-van/b16-2.svg | Tóm tắt bằng hình: Ý kiến về nhân vật, Bằng chứng, Phân tích, Nghệ thuật.
+HINH: 7-van/b16-1.svg | Tóm tắt bằng hình: Ý kiến về nhân vật, Bằng chứng, Phân tích, Nghệ thuật.
+HINH: 7-van/b16-2.svg | Sắp xếp các phần của đoạn văn phân tích đặc điểm nhân vật.
 DB: Dạng 1. Viết đoạn phân tích một đặc điểm
 - Câu chủ đề nêu đặc điểm
 - Dẫn 1 – 2 chi tiết

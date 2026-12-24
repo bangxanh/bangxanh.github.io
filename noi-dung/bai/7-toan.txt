@@ -669,9 +669,9 @@ MT: Nắm được: định lí. Giả thiết và kết luận; chứng minh đ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định lí. Giả thiết và kết luận
 - Định lí thường phát biểu dạng **“Nếu … thì …”**: phần giữa “Nếu” và “thì” là **giả thiết**, phần sau “thì” là **kết luận**.
-HINH: 7-toan/b11-1.svg | Các bước chứng minh một định lí.
 LT: 2. Chứng minh định lí
 - Dùng lập luận **từ giả thiết và các khẳng định đúng đã biết** để suy ra kết luận.
+HINH: 7-toan/b11-1.svg | Các bước chứng minh một định lí.
 LT: 3. Ghi nhớ nhanh
 - **Định lí**: khẳng định được suy ra từ các khẳng định đúng đã biết.
 - **Giả thiết (GT)**: phần đã cho, nằm giữa “Nếu” và “thì”.
@@ -1160,9 +1160,9 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Đọc biểu đồ đoạn thẳng
 - Mỗi điểm cho biết giá trị tại một thời điểm. Đoạn đi lên: **tăng**; đi xuống: **giảm**; càng dốc thay đổi càng nhanh.
 HINH: 7-toan/b19-1.svg | Nhiệt độ (°C) trong ngày: tăng từ 6 giờ đến 13 giờ rồi giảm dần.
-HINH: 7-toan/b19-2.svg | Các bước vẽ biểu đồ đoạn thẳng.
 LT: 2. Vẽ biểu đồ
 - Vẽ hai trục, đánh dấu các điểm (thời gian; giá trị), nối các điểm liên tiếp bằng đoạn thẳng, ghi tên.
+HINH: 7-toan/b19-2.svg | Các bước vẽ biểu đồ đoạn thẳng.
 LT: 3. Ghi nhớ nhanh
 - **Biểu đồ đoạn thẳng**: biểu diễn sự thay đổi của một đại lượng theo thời gian.
 - **Trục ngang**: biểu diễn thời gian.
@@ -1717,9 +1717,9 @@ MT: Nắm được: chia đa thức cho đơn thức; chia hai đa thức một 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chia đa thức cho đơn thức
 - Chia **từng hạng tử** cho đơn thức rồi cộng kết quả: (6x³ − 4x²) : 2x = 3x² − 2x.
-HINH: 7-toan/b28-1.svg | Các bước chia đa thức A cho B.
 LT: 2. Chia hai đa thức một biến
 - Lấy hạng tử bậc cao nhất của A chia cho hạng tử bậc cao nhất của B, nhân ngược, trừ, lặp lại đến khi **bậc của dư nhỏ hơn bậc của B**.
+HINH: 7-toan/b28-1.svg | Các bước chia đa thức A cho B.
 LT: 3. Ghi nhớ nhanh
 - **Chia đơn thức**: axᵐ : bxⁿ = (a/b)xᵐ⁻ⁿ (m ≥ n, b ≠ 0).
 - **Chia hết**: A = B·Q, dư bằng 0.

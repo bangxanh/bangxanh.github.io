@@ -73,7 +73,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Chăm sóc và bảo vệ cây
 - Hằng ngày em có thể **tưới nước, nhổ cỏ, bắt sâu, bón phân**.
 - **Không** bẻ cành, hái hoa, giẫm lên cỏ nơi công cộng.
-HINH: 1-khtn/b16-1.svg | Các bước trồng cây trong chậu.
 LT: 2. Giữ an toàn khi tiếp xúc với cây
 - Một số cây có **gai** (hoa hồng, xương rồng) hoặc có **độc** (cây trúc đào).
 - Không ngửi, hái, ăn hoa quả lạ. Rửa tay sau khi trồng cây.
@@ -83,7 +82,8 @@ LT: 3. Ghi nhớ nhanh
 - **Bón phân**: cho cây thêm chất dinh dưỡng.
 - **Không hái hoa, bẻ cành**: để bảo vệ cây.
 - **Bắt sâu**: để lá không bị hỏng.
-HINH: 1-khtn/b16-2.svg | Tóm tắt bằng hình: Tưới cây, Nhổ cỏ, Bón phân, Không hái hoa, bẻ cành, Bắt sâu.
+HINH: 1-khtn/b16-1.svg | Tóm tắt bằng hình: Tưới cây, Nhổ cỏ, Bón phân, Không hái hoa, bẻ cành, Bắt sâu.
+HINH: 1-khtn/b16-2.svg | Các bước trồng cây trong chậu.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -269,13 +269,14 @@ LT: 2. Chăm sóc và bảo vệ cây trồng
 - **Không hái hoa, bẻ cành**: để bảo vệ cây.
 - **Bắt sâu**: để lá không bị hỏng.
 HINH: 1-khtn/b19-2.svg | Tóm tắt bằng hình: Tưới cây, Nhổ cỏ, Bón phân, Không hái hoa, bẻ cành, Bắt sâu.
+HINH: 1-khtn/b19-3.svg | Các bước trồng cây trong chậu.
 LT: 3. Con vật quanh em
 - **Đầu**: có mắt, miệng, tai hoặc mang.
 - **Mình**: phần thân của con vật.
 - **Cơ quan di chuyển**: chân, cánh hoặc vây.
 - **Con cá**: bơi bằng vây và đuôi.
 - **Con chim**: bay bằng cánh, đi bằng hai chân.
-HINH: 1-khtn/b19-3.svg | Tóm tắt bằng hình: Đầu, Mình, Cơ quan di chuyển, Con cá, Con chim, Con mèo.
+HINH: 1-khtn/b19-4.svg | Tóm tắt bằng hình: Đầu, Mình, Cơ quan di chuyển, Con cá, Con chim, Con mèo.
 LT: 4. Chăm sóc và bảo vệ vật nuôi
 - **Cho ăn, uống**: để vật nuôi lớn, khỏe.
 - **Chuồng sạch**: để vật nuôi không bị bệnh.
@@ -371,9 +372,9 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Các phần của cơ thể
 - Cơ thể người gồm **ba phần**: **đầu và cổ, mình, tay và chân**.
 - Bạn trai và bạn gái có cơ quan sinh dục khác nhau; đó là **vùng riêng tư** cần được giữ gìn.
-HINH: 1-khtn/b20-1.svg | Các việc giữ vệ sinh buổi sáng.
 LT: 2. Giữ vệ sinh cơ thể
 - Đánh răng sau khi ăn và trước khi ngủ; tắm gội, thay quần áo thường xuyên; rửa tay bằng xà phòng.
+HINH: 1-khtn/b20-1.svg | Các việc giữ vệ sinh buổi sáng.
 LT: 3. Ghi nhớ nhanh
 - **Đầu**: có tóc, mắt, mũi, miệng, tai.
 - **Mình**: có ngực, bụng, lưng.
@@ -606,7 +607,6 @@ MT: Nắm được: vùng riêng tư của cơ thể; tự bảo vệ mình.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vùng riêng tư của cơ thể
 - **Vùng riêng tư** là phần được đồ bơi che kín. Không ai được chạm vào, trừ khi bố mẹ giúp em tắm rửa hoặc bác sĩ khám bệnh có bố mẹ ở cùng.
-HINH: 1-khtn/b24-1.svg | Khi có người làm em sợ hoặc khó chịu.
 LT: 2. Tự bảo vệ mình
 - Không đi theo, không nhận quà của **người lạ**.
 - Ghi nhớ: **Nói “Không!” – Bỏ đi – Kể lại**.
@@ -616,7 +616,8 @@ LT: 3. Ghi nhớ nhanh
 - **Bỏ đi, chạy đi**: đến nơi có nhiều người.
 - **Kể lại**: với bố mẹ, thầy cô, người em tin tưởng.
 - **Số 111**: tổng đài bảo vệ trẻ em.
-HINH: 1-khtn/b24-2.svg | Tóm tắt bằng hình: Nói “Không!”, Bỏ đi, chạy đi, Kể lại, Số 111.
+HINH: 1-khtn/b24-1.svg | Tóm tắt bằng hình: Nói “Không!”, Bỏ đi, chạy đi, Kể lại, Số 111.
+HINH: 1-khtn/b24-2.svg | Khi có người làm em sợ hoặc khó chịu.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

@@ -10,6 +10,10 @@ from ve_sinh import *
 from ve_toan import *
 import khung
 R = khung.R
+def gan_nhat(chu, lt):
+    """mục lí thuyết có nhiều từ chung nhất với chữ của hình (để đặt hình đúng mục)"""
+    tu = lambda s: set(w for w in re.findall(r'\w+', s.lower()) if len(w) > 2); a = tu(chu)
+    d = [len(a & tu(str(m[0]) + ' ' + ' '.join(map(str, m[1])))) for m in lt]; return d.index(max(d))
 def boc(t, n):
     o, c = [], ''
     for w in t.split(' '):
@@ -141,7 +145,7 @@ def lam(d, ten):
     LL = [x.split('::') for x in d.get('L', [])]
     for i, x in enumerate(LL): lt.append((x[0], x[1].split('//'), hin.get(i, []) + hin.get(-1, []) * (i == 0)))
     if K: lt.append(('Ghi nhớ nhanh', ['**%s**: %s.' % (k[0], k[1]) for k in K], [kf]))
-    if d.get('O'): o = d['O'][0].split('|'); b = [P2(x) for x in cc(o[1])]; lt[0][2].append((qtrinh(b), '%s.' % o[0].rstrip(':.')))
+    if d.get('O'): o = d['O'][0].split('|'); b = [P2(x) for x in cc(o[1])]; lt[gan_nhat(o[0] + ' ' + o[1], lt)][2].append((qtrinh(b), '%s.' % o[0].rstrip(':.')))
     qs = []; ten_ = lambda k: k[0]
     for m in d.get('M', []): a = m.split('|'); kiem(a, 3, m); o = [P2(x) for x in cc(a[1])]; qs.append(mc(a[0], o[0], o[1:], a[2]))
     if len(K) >= 4:

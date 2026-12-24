@@ -126,7 +126,6 @@ MT: Nắm được: thành tựu; tác động.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thành tựu
 - Từ **dệt** lan sang luyện kim, giao thông; Anh thành “công xưởng của thế giới”; sau đó Pháp, Đức, Mỹ
-HINH: 8-khxh/b3-1.svg | Sắp xếp các phát minh theo thời gian.
 LT: 2. Tác động
 - **Sản xuất**: năng suất tăng vượt bậc; **xã hội**: hình thành hai giai cấp tư sản – vô sản; ô nhiễm, bóc lột lao động nữ, trẻ em
 LT: 3. Ghi nhớ nhanh
@@ -135,7 +134,8 @@ LT: 3. Ghi nhớ nhanh
 - **Máy hơi nước (1784)**: Giêm Oát cải tiến, đưa vào sản xuất.
 - **Đầu máy xe lửa**: Xti-phen-xơn, đường sắt đầu tiên năm 1825.
 - **Hệ quả**: sản xuất lớn, đô thị hóa, tư sản và vô sản.
-HINH: 8-khxh/b3-2.svg | Tóm tắt bằng hình: Khởi đầu, Máy kéo sợi Gien-ni (1764), Máy hơi nước (1784), Đầu máy xe lửa, Hệ quả.
+HINH: 8-khxh/b3-1.svg | Tóm tắt bằng hình: Khởi đầu, Máy kéo sợi Gien-ni (1764), Máy hơi nước (1784), Đầu máy xe lửa, Hệ quả.
+HINH: 8-khxh/b3-2.svg | Sắp xếp các phát minh theo thời gian.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -393,7 +393,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Diễn biến chính
 - Xóa bỏ ranh giới sông Gianh, đặt cơ sở **thống nhất** đất nước; đánh tan ngoại xâm **Xiêm, Thanh**
 HINH: 8-khxh/b8-1.svg | Phong trào Tây Sơn
-HINH: 8-khxh/b8-2.svg | Sắp xếp các chiến công của phong trào Tây Sơn.
 LT: 2. Nguyên nhân thắng lợi
 - Lòng yêu nước, sự ủng hộ của nhân dân; tài chỉ huy **thần tốc, táo bạo** của Quang Trung – Nguyễn Huệ
 LT: 3. Ghi nhớ nhanh
@@ -402,7 +401,8 @@ LT: 3. Ghi nhớ nhanh
 - **1785**: Rạch Gầm – Xoài Mút, đánh tan 5 vạn quân Xiêm.
 - **1786**: lật đổ chúa Trịnh.
 - **1789**: Ngọc Hồi – Đống Đa, đại phá 29 vạn quân Thanh.
-HINH: 8-khxh/b8-3.svg | Tóm tắt bằng hình: 1771, 1777, 1785, 1786, 1789.
+HINH: 8-khxh/b8-2.svg | Tóm tắt bằng hình: 1771, 1777, 1785, 1786, 1789.
+HINH: 8-khxh/b8-3.svg | Sắp xếp các chiến công của phong trào Tây Sơn.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -866,7 +866,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Diễn biến
 - Triều đình lúc **đánh**, lúc **hòa**, từng bước nhượng bộ; nhân dân tự động kháng chiến
 HINH: 8-khxh/b17-1.svg | Quá trình Pháp xâm lược Việt Nam
-HINH: 8-khxh/b17-2.svg | Sắp xếp các hiệp ước triều Nguyễn kí với Pháp.
 LT: 2. Trào lưu cải cách
 - Nhiều đề nghị **canh tân** nửa sau thế kỉ XIX nhưng phần lớn không được triều đình thực hiện
 LT: 3. Ghi nhớ nhanh
@@ -876,7 +875,8 @@ LT: 3. Ghi nhớ nhanh
 - **Nhân vật**: Nguyễn Tri Phương, Trương Định, Nguyễn Trung Trực, Hoàng Diệu.
 - **Hiệp ước Hác-măng (1883), Pa-tơ-nốt (1884)**: nước ta mất độc lập.
 - **Đề nghị cải cách**: Nguyễn Trường Tộ, Nguyễn Lộ Trạch.
-HINH: 8-khxh/b17-3.svg | Tóm tắt bằng hình: 1/9/1858, 1859 – 1867, 1873 và 1882, Nhân vật, Hiệp ước Hác-măng (1883), Pa-tơ-nốt (1884), Đề nghị cải cách.
+HINH: 8-khxh/b17-2.svg | Tóm tắt bằng hình: 1/9/1858, 1859 – 1867, 1873 và 1882, Nhân vật, Hiệp ước Hác-măng (1883), Pa-tơ-nốt (1884), Đề nghị cải cách.
+HINH: 8-khxh/b17-3.svg | Sắp xếp các hiệp ước triều Nguyễn kí với Pháp.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1937,9 +1937,9 @@ MT: Nắm được: sự cần thiết; cách xác định.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự cần thiết
 - Tạo **động lực**, định hướng hành động
-HINH: 8-khxh/gdb6-1.svg | Sắp xếp các bước thực hiện mục tiêu cá nhân.
 LT: 2. Cách xác định
 - Theo tiêu chí **SMART**; chia nhỏ thành từng bước, đánh giá, điều chỉnh
+HINH: 8-khxh/gdb6-1.svg | Sắp xếp các bước thực hiện mục tiêu cá nhân.
 LT: 3. Ghi nhớ nhanh
 - **Mục tiêu cá nhân**: kết quả cụ thể mà mỗi người muốn đạt.
 - **Phân loại**: theo thời gian: ngắn hạn, trung hạn, dài hạn; theo lĩnh vực.
@@ -2101,9 +2101,9 @@ MT: Nắm được: hậu quả; phòng ngừa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hậu quả
 - Thiệt hại **người, tài sản, môi trường**
-HINH: 8-khxh/gdb9-1.svg | Sắp xếp việc cần làm khi phát hiện cháy trong nhà.
 LT: 2. Phòng ngừa
 - Không nghịch vật lạ nghi là bom mìn; không **tự chế pháo**; tắt bếp, ngắt điện khi ra khỏi nhà; rửa sạch thực phẩm
+HINH: 8-khxh/gdb9-1.svg | Sắp xếp việc cần làm khi phát hiện cháy trong nhà.
 LT: 3. Ghi nhớ nhanh
 - **Nguy cơ vũ khí, vật liệu nổ**: bom mìn còn sót, pháo nổ tự chế.
 - **Nguy cơ cháy**: điện quá tải, bếp gas, đốt rác, vàng mã.

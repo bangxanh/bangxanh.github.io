@@ -64,14 +64,14 @@ MT: Nắm được: nguyên nhân, thiệt hại.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên nhân, thiệt hại
 - Phần lớn do **sơ suất** của con người.
-HINH: 3-khxh/b2-1.svg | Sắp xếp việc cần làm khi có cháy trong nhà.
 LT: 2. Ghi nhớ nhanh
 - **Nguyên nhân**: chập điện, quên tắt bếp, đốt vàng mã, nghịch lửa.
 - **Thiệt hại**: người, tài sản, môi trường.
 - **Số 114**: gọi cứu hỏa.
 - **Khăn ướt**: che mũi, miệng khi có khói.
 - **Cúi thấp**: khi thoát ra ngoài có khói.
-HINH: 3-khxh/b2-2.svg | Tóm tắt bằng hình: Nguyên nhân, Thiệt hại, Số 114, Khăn ướt, Cúi thấp.
+HINH: 3-khxh/b2-1.svg | Tóm tắt bằng hình: Nguyên nhân, Thiệt hại, Số 114, Khăn ướt, Cúi thấp.
+HINH: 3-khxh/b2-2.svg | Sắp xếp việc cần làm khi có cháy trong nhà.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -180,12 +180,13 @@ LT: 2. Phòng tránh hỏa hoạn khi ở nhà
 - **Khăn ướt**: che mũi, miệng khi có khói.
 - **Cúi thấp**: khi thoát ra ngoài có khói.
 HINH: 3-khxh/b4-2.svg | Tóm tắt bằng hình: Nguyên nhân, Thiệt hại, Số 114, Khăn ướt, Cúi thấp.
+HINH: 3-khxh/b4-3.svg | Sắp xếp việc cần làm khi có cháy trong nhà.
 LT: 3. Vệ sinh xung quanh nhà
 - **Phát quang bụi rậm**: muỗi không có chỗ ẩn.
 - **Khơi thông cống rãnh**: không đọng nước.
 - **Đậy dụng cụ chứa nước**: không cho muỗi đẻ trứng.
 - **Đổ rác đúng giờ**: giữ sạch đường làng, ngõ phố.
-HINH: 3-khxh/b4-3.svg | Tóm tắt bằng hình: Phát quang bụi rậm, Khơi thông cống rãnh, Đậy dụng cụ chứa nước, Đổ rác đúng giờ.
+HINH: 3-khxh/b4-4.svg | Tóm tắt bằng hình: Phát quang bụi rậm, Khơi thông cống rãnh, Đậy dụng cụ chứa nước, Đổ rác đúng giờ.
 DB: Dạng 1. Họ hàng và những ngày kỉ niệm của gia đình
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -313,7 +314,6 @@ MT: Nắm được: tìm hiểu truyền thống; phát huy truyền thống.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tìm hiểu truyền thống
 - Tham quan phòng truyền thống, **phỏng vấn** thầy cô, xem ảnh.
-HINH: 3-khxh/b6-1.svg | Sắp xếp các bước tìm hiểu truyền thống trường em.
 LT: 2. Phát huy truyền thống
 - Học tập tốt, **giữ gìn trường lớp**, tham gia phong trào.
 LT: 3. Ghi nhớ nhanh
@@ -321,7 +321,8 @@ LT: 3. Ghi nhớ nhanh
 - **Thành tích**: dạy tốt, học tốt, phong trào thi đua.
 - **Phòng truyền thống**: lưu giữ hình ảnh, cờ, bằng khen.
 - **Thầy cô, học sinh tiêu biểu**: tấm gương noi theo.
-HINH: 3-khxh/b6-2.svg | Tóm tắt bằng hình: Lịch sử trường, Thành tích, Phòng truyền thống, Thầy cô, học sinh tiêu biểu.
+HINH: 3-khxh/b6-1.svg | Tóm tắt bằng hình: Lịch sử trường, Thành tích, Phòng truyền thống, Thầy cô, học sinh tiêu biểu.
+HINH: 3-khxh/b6-2.svg | Sắp xếp các bước tìm hiểu truyền thống trường em.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -369,13 +370,13 @@ MT: Nắm được: khảo sát.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khảo sát
 - Quan sát sân chơi, cầu thang, phòng học, **khu vệ sinh**.
-HINH: 3-khxh/b7-1.svg | Sắp xếp các bước khảo sát an toàn ở trường.
 LT: 2. Ghi nhớ nhanh
 - **Lan can hỏng, sàn trơn**: dễ gây ngã.
 - **Ổ điện hở**: nguy cơ điện giật.
 - **Phiếu khảo sát**: ghi nơi nguy hiểm và đề xuất.
 - **Báo cáo thầy cô**: để sửa chữa kịp thời.
-HINH: 3-khxh/b7-2.svg | Tóm tắt bằng hình: Lan can hỏng, sàn trơn, Ổ điện hở, Phiếu khảo sát, Báo cáo thầy cô.
+HINH: 3-khxh/b7-1.svg | Tóm tắt bằng hình: Lan can hỏng, sàn trơn, Ổ điện hở, Phiếu khảo sát, Báo cáo thầy cô.
+HINH: 3-khxh/b7-2.svg | Sắp xếp các bước khảo sát an toàn ở trường.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -433,12 +434,14 @@ LT: 2. Truyền thống trường em
 - **Phòng truyền thống**: lưu giữ hình ảnh, cờ, bằng khen.
 - **Thầy cô, học sinh tiêu biểu**: tấm gương noi theo.
 HINH: 3-khxh/b8-2.svg | Tóm tắt bằng hình: Lịch sử trường, Thành tích, Phòng truyền thống, Thầy cô, học sinh tiêu biểu.
+HINH: 3-khxh/b8-3.svg | Sắp xếp các bước tìm hiểu truyền thống trường em.
 LT: 3. Giữ an toàn và vệ sinh ở trường
 - **Lan can hỏng, sàn trơn**: dễ gây ngã.
 - **Ổ điện hở**: nguy cơ điện giật.
 - **Phiếu khảo sát**: ghi nơi nguy hiểm và đề xuất.
 - **Báo cáo thầy cô**: để sửa chữa kịp thời.
-HINH: 3-khxh/b8-3.svg | Tóm tắt bằng hình: Lan can hỏng, sàn trơn, Ổ điện hở, Phiếu khảo sát, Báo cáo thầy cô.
+HINH: 3-khxh/b8-4.svg | Tóm tắt bằng hình: Lan can hỏng, sàn trơn, Ổ điện hở, Phiếu khảo sát, Báo cáo thầy cô.
+HINH: 3-khxh/b8-5.svg | Sắp xếp các bước khảo sát an toàn ở trường.
 DB: Dạng 1. Hoạt động kết nối với cộng đồng
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -778,13 +781,13 @@ MT: Nắm được: quốc hiệu, Quốc kì, Quốc ca.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quốc hiệu, Quốc kì, Quốc ca
 - Là **biểu tượng** của đất nước Việt Nam.
-HINH: 3-khxh/ddb1-1.svg | Sắp xếp các việc khi chào cờ.
 LT: 2. Ghi nhớ nhanh
 - **Quốc kì**: cờ đỏ sao vàng.
 - **Quốc ca**: Tiến quân ca, tác giả Văn Cao.
 - **Quốc hiệu**: Cộng hòa xã hội chủ nghĩa Việt Nam.
 - **Tư thế chào cờ**: đứng nghiêm, bỏ mũ, mắt nhìn Quốc kì.
-HINH: 3-khxh/ddb1-2.svg | Tóm tắt bằng hình: Quốc kì, Quốc ca, Quốc hiệu, Tư thế chào cờ.
+HINH: 3-khxh/ddb1-1.svg | Tóm tắt bằng hình: Quốc kì, Quốc ca, Quốc hiệu, Tư thế chào cờ.
+HINH: 3-khxh/ddb1-2.svg | Sắp xếp các việc khi chào cờ.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1060,13 +1063,13 @@ MT: Nắm được: tích cực hoàn thành nhiệm vụ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tích cực hoàn thành nhiệm vụ
 - **Tự giác, có trách nhiệm**, đúng thời hạn, chất lượng tốt.
-HINH: 3-khxh/ddb6-1.svg | Sắp xếp các bước hoàn thành nhiệm vụ.
 LT: 2. Ghi nhớ nhanh
 - **Xác định nhiệm vụ**: hiểu rõ việc cần làm.
 - **Lập kế hoạch**: chia nhỏ công việc, thời gian.
 - **Thực hiện nhiệt tình**: không ngại khó.
 - **Đánh giá**: xem lại kết quả.
-HINH: 3-khxh/ddb6-2.svg | Tóm tắt bằng hình: Xác định nhiệm vụ, Lập kế hoạch, Thực hiện nhiệt tình, Đánh giá.
+HINH: 3-khxh/ddb6-1.svg | Tóm tắt bằng hình: Xác định nhiệm vụ, Lập kế hoạch, Thực hiện nhiệt tình, Đánh giá.
+HINH: 3-khxh/ddb6-2.svg | Sắp xếp các bước hoàn thành nhiệm vụ.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1165,13 +1168,13 @@ MT: Nắm được: vì sao cần xử lí bất hòa?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần xử lí bất hòa?
 - Để giữ **tình bạn**, lớp đoàn kết.
-HINH: 3-khxh/ddb8-1.svg | Sắp xếp các bước xử lí bất hòa.
 LT: 2. Ghi nhớ nhanh
 - **Bất hòa**: hiểu lầm, khác ý kiến, trêu đùa quá mức.
 - **Bình tĩnh**: không cãi vã, đánh nhau.
 - **Lắng nghe**: hiểu ý kiến của bạn.
 - **Xin lỗi, tha thứ**: làm hòa.
-HINH: 3-khxh/ddb8-2.svg | Tóm tắt bằng hình: Bất hòa, Bình tĩnh, Lắng nghe, Xin lỗi, tha thứ.
+HINH: 3-khxh/ddb8-1.svg | Tóm tắt bằng hình: Bất hòa, Bình tĩnh, Lắng nghe, Xin lỗi, tha thứ.
+HINH: 3-khxh/ddb8-2.svg | Sắp xếp các bước xử lí bất hòa.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

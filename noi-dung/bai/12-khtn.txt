@@ -1472,7 +1472,6 @@ MT: Nắm được: nhà máy điện hạt nhân; ứng dụng khác, an toàn.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nhà máy điện hạt nhân
 - Ưu: năng lượng lớn, ít phát thải CO₂. Hạn chế: **chất thải phóng xạ**, nguy cơ sự cố.
-HINH: 12-khtn/vlb24-1.svg | Nguyên tắc hoạt động của nhà máy điện hạt nhân.
 LT: 2. Ứng dụng khác, an toàn
 - Biển cảnh báo phóng xạ: ba cánh **đen trên nền vàng**.
 LT: 3. Ghi nhớ nhanh
@@ -1481,7 +1480,8 @@ LT: 3. Ghi nhớ nhanh
 - **Y học**: xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET).
 - **Nông nghiệp**: chiếu xạ bảo quản, tạo giống đột biến.
 - **An toàn phóng xạ**: giảm thời gian, tăng khoảng cách, che chắn.
-HINH: 12-khtn/vlb24-2.svg | Tóm tắt bằng hình: Nhà máy điện hạt nhân, Thanh điều khiển, Y học, Nông nghiệp, An toàn phóng xạ.
+HINH: 12-khtn/vlb24-1.svg | Tóm tắt bằng hình: Nhà máy điện hạt nhân, Thanh điều khiển, Y học, Nông nghiệp, An toàn phóng xạ.
+HINH: 12-khtn/vlb24-2.svg | Nguyên tắc hoạt động của nhà máy điện hạt nhân.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1698,9 +1698,9 @@ MT: Nắm được: khái niệm, cấu tạo; sản xuất và sử dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, cấu tạo
 - Đuôi kị nước thâm nhập vết bẩn dầu mỡ, đầu ưa nước kéo ra nước.
-HINH: 12-khtn/hhb2-1.svg | Các bước nấu xà phòng.
 LT: 2. Sản xuất và sử dụng
 - Từ **chất béo** (xà phòng) hoặc **dầu mỏ**.
+HINH: 12-khtn/hhb2-1.svg | Các bước nấu xà phòng.
 LT: 3. Ghi nhớ nhanh
 - **Xà phòng**: hỗn hợp muối sodium (potassium) của acid béo và phụ gia.
 - **Chất giặt rửa tổng hợp**: muối sodium alkylsulfate, alkylbenzene sulfonate….
@@ -2103,7 +2103,6 @@ MT: Nắm được: khái niệm, danh pháp, tính chất vật lí; tính ch�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, danh pháp, tính chất vật lí
 - Methylamine, ethylamine: chất khí, mùi khai, tan nhiều trong nước.
-HINH: 12-khtn/hhb8-1.svg | Sắp xếp theo tính base tăng dần.
 LT: 2. Tính chất hóa học
 - Tính base: **amine béo > NH₃ > aniline**.
 LT: 3. Ghi nhớ nhanh
@@ -2113,7 +2112,8 @@ LT: 3. Ghi nhớ nhanh
 - **Với acid**: tạo muối: RNH₂ + HCl → RNH₃Cl.
 - **Aniline + nước bromine**: kết tủa trắng.
 - **Với HNO₂**: amine bậc I giải phóng N₂; aniline tạo muối diazonium.
-HINH: 12-khtn/hhb8-2.svg | Tóm tắt bằng hình: Amine, Bậc amine, Tính base, Với acid, Aniline + nước bromine, Với HNO₂.
+HINH: 12-khtn/hhb8-1.svg | Tóm tắt bằng hình: Amine, Bậc amine, Tính base, Với acid, Aniline + nước bromine, Với HNO₂.
+HINH: 12-khtn/hhb8-2.svg | Sắp xếp theo tính base tăng dần.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2286,20 +2286,21 @@ LT: 1. Amine
 - **Với acid**: tạo muối: RNH₂ + HCl → RNH₃Cl.
 - **Aniline + nước bromine**: kết tủa trắng.
 HINH: 12-khtn/hhb11-1.svg | Tóm tắt bằng hình: Amine, Bậc amine, Tính base, Với acid, Aniline + nước bromine, Với HNO₂.
+HINH: 12-khtn/hhb11-2.svg | Sắp xếp theo tính base tăng dần.
 LT: 2. Amino acid và peptide
 - **Amino acid**: phân tử chứa đồng thời –NH₂ và –COOH.
 - **Dạng tồn tại**: ion lưỡng cực, chất rắn kết tinh, dễ tan trong nước.
 - **Tính lưỡng tính**: tác dụng với cả acid và base.
 - **Glycine, alanine, valine**: H₂NCH₂COOH, CH₃CH(NH₂)COOH, (CH₃)₂CHCH(NH₂)COOH.
 - **Glutamic acid, lysine**: làm quỳ tím hóa đỏ; hóa xanh.
-HINH: 12-khtn/hhb11-2.svg | Tóm tắt bằng hình: Amino acid, Dạng tồn tại, Tính lưỡng tính, Glycine, alanine, valine, Glutamic acid, lysine, Peptide.
+HINH: 12-khtn/hhb11-3.svg | Tóm tắt bằng hình: Amino acid, Dạng tồn tại, Tính lưỡng tính, Glycine, alanine, valine, Glutamic acid, lysine, Peptide.
 LT: 3. Protein và enzyme
 - **Protein**: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu.
 - **Phân loại**: protein đơn giản và protein phức tạp.
 - **Đông tụ**: do nhiệt, acid, base, muối kim loại nặng.
 - **Phản ứng màu**: biuret: tím; với HNO₃ đặc: vàng.
 - **Enzyme**: hầu hết là protein, xúc tác sinh học có tính chọn lọc cao.
-HINH: 12-khtn/hhb11-3.svg | Tóm tắt bằng hình: Protein, Phân loại, Đông tụ, Phản ứng màu, Enzyme.
+HINH: 12-khtn/hhb11-4.svg | Tóm tắt bằng hình: Protein, Phân loại, Đông tụ, Phản ứng màu, Enzyme.
 DB: Dạng 1. Amine
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3682,7 +3683,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Codon mở đầu, kết thúc
 - **AUG** (methionine); **UAA, UAG, UGA** kết thúc
 HINH: 12-khtn/shb2-1.svg | Phiên mã: mRNA được tổng hợp bổ sung với mạch khuôn
-HINH: 12-khtn/shb2-2.svg | Sắp xếp quá trình dịch mã.
 LT: 2. Mối quan hệ
 - **DNA → RNA → protein → tính trạng**; phiên mã ngược ở retrovirus
 LT: 3. Ghi nhớ nhanh
@@ -3692,7 +3692,8 @@ LT: 3. Ghi nhớ nhanh
 - **Phiên mã**: tổng hợp RNA từ mạch khuôn 3' → 5'.
 - **Dịch mã**: ribosome đọc mRNA 5' → 3', tạo chuỗi polypeptide.
 - **Hệ gene**: toàn bộ thông tin di truyền của cơ thể.
-HINH: 12-khtn/shb2-3.svg | Tóm tắt bằng hình: Gene, Mã di truyền, Tính chất, Phiên mã, Dịch mã, Hệ gene.
+HINH: 12-khtn/shb2-2.svg | Tóm tắt bằng hình: Gene, Mã di truyền, Tính chất, Phiên mã, Dịch mã, Hệ gene.
+HINH: 12-khtn/shb2-3.svg | Sắp xếp quá trình dịch mã.
 DB: Dạng 1. Bài toán mã di truyền
 - Số codon trên mRNA = số nucleotide mRNA : 3
 - Số amino acid chuỗi hoàn chỉnh = N : 6 − 2 (gene không phân mảnh)
@@ -3750,10 +3751,9 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Khi không có lactose
 - Protein ức chế gắn vào **operator** → không phiên mã
 HINH: 12-khtn/shb3-1.svg | Operon Lac khi môi trường không có lactose
-HINH: 12-khtn/shb3-2.svg | Sắp xếp hoạt động của operon Lac khi có lactose.
 LT: 2. Khi có lactose
 - Lactose (allolactose) gắn protein ức chế → **phiên mã** gene cấu trúc
-HINH: 12-khtn/shb3-3.svg | Operon Lac khi môi trường có lactose
+HINH: 12-khtn/shb3-2.svg | Operon Lac khi môi trường có lactose
 LT: 3. Ghi nhớ nhanh
 - **Điều hòa biểu hiện gene**: kiểm soát lượng sản phẩm của gene.
 - **Operon Lac**: mô hình của Jacob và Monod ở E. coli.
@@ -3761,7 +3761,8 @@ LT: 3. Ghi nhớ nhanh
 - **Gene điều hòa lacI**: tạo protein ức chế, nằm ngoài operon.
 - **Lactose**: chất cảm ứng, làm bất hoạt protein ức chế.
 - **Ý nghĩa**: tiết kiệm năng lượng, thích nghi; ứng dụng y học, công nghệ.
-HINH: 12-khtn/shb3-4.svg | Tóm tắt bằng hình: Điều hòa biểu hiện gene, Operon Lac, Thành phần, Gene điều hòa lacI, Lactose, Ý nghĩa.
+HINH: 12-khtn/shb3-3.svg | Tóm tắt bằng hình: Điều hòa biểu hiện gene, Operon Lac, Thành phần, Gene điều hòa lacI, Lactose, Ý nghĩa.
+HINH: 12-khtn/shb3-4.svg | Sắp xếp hoạt động của operon Lac khi có lactose.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3873,7 +3874,6 @@ MT: Nắm được: quy trình tạo DNA tái tổ hợp.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy trình tạo DNA tái tổ hợp
 - **Tạo DNA tái tổ hợp → đưa vào tế bào nhận → phân lập dòng tế bào chứa DNA tái tổ hợp**
-HINH: 12-khtn/shb5-1.svg | Sắp xếp quy trình sản xuất insulin người nhờ vi khuẩn.
 LT: 2. Ghi nhớ nhanh
 - **DNA tái tổ hợp**: cắt bằng enzyme giới hạn, nối bằng ligase.
 - **Vector**: plasmid, virus mang gene.
@@ -3881,7 +3881,8 @@ LT: 2. Ghi nhớ nhanh
 - **Sinh vật biến đổi gene (GMO)**: insulin người, cừu cho protein, lúa vàng.
 - **Chỉnh sửa gene**: CRISPR/Cas9.
 - **An toàn sinh học**: đạo đức, ghi nhãn, quản lí.
-HINH: 12-khtn/shb5-2.svg | Tóm tắt bằng hình: DNA tái tổ hợp, Vector, Tế bào nhận, Sinh vật biến đổi gene (GMO), Chỉnh sửa gene, An toàn sinh học.
+HINH: 12-khtn/shb5-1.svg | Tóm tắt bằng hình: DNA tái tổ hợp, Vector, Tế bào nhận, Sinh vật biến đổi gene (GMO), Chỉnh sửa gene, An toàn sinh học.
+HINH: 12-khtn/shb5-2.svg | Sắp xếp quy trình sản xuất insulin người nhờ vi khuẩn.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3938,14 +3939,14 @@ MT: Nắm được: nguyên lí.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên lí
 - DNA **không tan trong cồn lạnh** nên kết tủa thành sợi trắng đục
-HINH: 12-khtn/shb6-1.svg | Sắp xếp các bước tách chiết DNA.
 LT: 2. Ghi nhớ nhanh
 - **Nguyên liệu**: chuối, dâu tây, gan gà.
 - **Nước rửa chén**: phá màng tế bào, màng nhân.
 - **Muối ăn**: giúp DNA kết tụ.
 - **Nước cốt dứa**: enzyme phân giải protein.
 - **Cồn ethanol lạnh**: kết tủa DNA.
-HINH: 12-khtn/shb6-2.svg | Tóm tắt bằng hình: Nguyên liệu, Nước rửa chén, Muối ăn, Nước cốt dứa, Cồn ethanol lạnh.
+HINH: 12-khtn/shb6-1.svg | Tóm tắt bằng hình: Nguyên liệu, Nước rửa chén, Muối ăn, Nước cốt dứa, Cồn ethanol lạnh.
+HINH: 12-khtn/shb6-2.svg | Sắp xếp các bước tách chiết DNA.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4003,7 +4004,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Cấu trúc hiển vi, siêu hiển vi
 - NST nhìn rõ nhất ở **kì giữa** của nguyên phân
 HINH: 12-khtn/shb7-1.svg | Bộ nhiễm sắc thể 2n = 8 gồm 4 cặp tương đồng
-HINH: 12-khtn/shb7-2.svg | Sắp xếp các mức cấu trúc của nhiễm sắc thể.
 LT: 2. NST và sự vận động của gene
 - Gene nằm trên NST; sự **phân li, tổ hợp** của NST là cơ sở của quy luật di truyền
 LT: 3. Ghi nhớ nhanh
@@ -4013,7 +4013,8 @@ LT: 3. Ghi nhớ nhanh
 - **Hình thái**: tâm động, đầu mút, trình tự khởi đầu tái bản.
 - **Bộ NST lưỡng bội**: 2n: người 46, ruồi giấm 8, đậu Hà Lan 14.
 - **Chức năng**: mang gene, phân chia đều vật chất di truyền.
-HINH: 12-khtn/shb7-3.svg | Tóm tắt bằng hình: Nhiễm sắc thể, Nucleosome, Mức xoắn, Hình thái, Bộ NST lưỡng bội, Chức năng.
+HINH: 12-khtn/shb7-2.svg | Tóm tắt bằng hình: Nhiễm sắc thể, Nucleosome, Mức xoắn, Hình thái, Bộ NST lưỡng bội, Chức năng.
+HINH: 12-khtn/shb7-3.svg | Sắp xếp các mức cấu trúc của nhiễm sắc thể.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4136,13 +4137,13 @@ MT: Nắm được: mục đích.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Mục đích
 - Nhận biết **thể đột biến số lượng, cấu trúc**
-HINH: 12-khtn/shb9-1.svg | Sắp xếp các bước quan sát tiêu bản nhiễm sắc thể.
 LT: 2. Ghi nhớ nhanh
 - **Mẫu vật**: tiêu bản cố định NST người, hành tây, tinh hoàn châu chấu.
 - **Kĩ thuật**: quan sát bội giác 10× rồi 40×.
 - **Đếm NST**: đếm nhiều tế bào ở kì giữa.
 - **Karyotype**: ảnh chụp sắp xếp cặp tương đồng theo kích thước.
-HINH: 12-khtn/shb9-2.svg | Tóm tắt bằng hình: Mẫu vật, Kĩ thuật, Đếm NST, Karyotype.
+HINH: 12-khtn/shb9-1.svg | Tóm tắt bằng hình: Mẫu vật, Kĩ thuật, Đếm NST, Karyotype.
+HINH: 12-khtn/shb9-2.svg | Sắp xếp các bước quan sát tiêu bản nhiễm sắc thể.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4736,7 +4737,6 @@ MT: Nắm được: nội dung học thuyết; đóng góp và hạn chế.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nội dung học thuyết
 - Loài biến đổi từ **tổ tiên chung** qua chọn lọc tự nhiên
-HINH: 12-khtn/shb19-1.svg | Sắp xếp lập luận về chọn lọc tự nhiên của Darwin.
 LT: 2. Đóng góp và hạn chế
 - Giải thích thích nghi, nguồn gốc loài; chưa biết **nguyên nhân biến dị, cơ chế di truyền**
 LT: 3. Ghi nhớ nhanh
@@ -4745,7 +4745,8 @@ LT: 3. Ghi nhớ nhanh
 - **Đấu tranh sinh tồn**: sinh ra nhiều hơn số sống được.
 - **Chọn lọc nhân tạo**: con người chọn giống theo nhu cầu.
 - **Kết quả**: quần thể mang đặc điểm thích nghi; hình thành loài.
-HINH: 12-khtn/shb19-2.svg | Tóm tắt bằng hình: Biến dị cá thể, Chọn lọc tự nhiên, Đấu tranh sinh tồn, Chọn lọc nhân tạo, Kết quả.
+HINH: 12-khtn/shb19-1.svg | Tóm tắt bằng hình: Biến dị cá thể, Chọn lọc tự nhiên, Đấu tranh sinh tồn, Chọn lọc nhân tạo, Kết quả.
+HINH: 12-khtn/shb19-2.svg | Sắp xếp lập luận về chọn lọc tự nhiên của Darwin.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4854,14 +4855,14 @@ MT: Nắm được: cơ chế hình thành loài.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cơ chế hình thành loài
 - Cách li địa lí → **khác biệt vốn gene** → **cách li sinh sản** → loài mới
-HINH: 12-khtn/shb21-1.svg | Sắp xếp quá trình hình thành loài khác khu vực địa lí.
 LT: 2. Ghi nhớ nhanh
 - **Khái niệm loài sinh học**: nhóm quần thể giao phối tạo đời con hữu thụ, cách li sinh sản với nhóm khác.
 - **Cách li trước hợp tử**: nơi ở, tập tính, mùa vụ, cơ học, giao tử.
 - **Cách li sau hợp tử**: con lai chết, bất thụ: con la.
 - **Hình thành loài khác khu**: cách li địa lí ngăn dòng gene.
 - **Hình thành loài cùng khu**: lai xa và đa bội hóa, cách li sinh thái, tập tính.
-HINH: 12-khtn/shb21-2.svg | Tóm tắt bằng hình: Khái niệm loài sinh học, Cách li trước hợp tử, Cách li sau hợp tử, Hình thành loài khác khu, Hình thành loài cùng khu.
+HINH: 12-khtn/shb21-1.svg | Tóm tắt bằng hình: Khái niệm loài sinh học, Cách li trước hợp tử, Cách li sau hợp tử, Hình thành loài khác khu, Hình thành loài cùng khu.
+HINH: 12-khtn/shb21-2.svg | Sắp xếp quá trình hình thành loài khác khu vực địa lí.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4918,7 +4919,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Quá trình phát sinh sự sống
 - Ba giai đoạn: **hóa học → tiền sinh học → sinh học**
 HINH: 12-khtn/shb22-1.svg | Một số mốc tiến hóa của sự sống (số liệu gần đúng)
-HINH: 12-khtn/shb22-2.svg | Sắp xếp các đại địa chất theo thời gian.
 LT: 2. Phát sinh loài người
 - Từ tổ tiên chung với tinh tinh; **Homo habilis → H. erectus → H. sapiens** (nguồn gốc châu Phi)
 LT: 3. Ghi nhớ nhanh
@@ -4929,7 +4929,8 @@ LT: 3. Ghi nhớ nhanh
 - **Trung sinh**: thời đại bò sát, khủng long.
 - **Tân sinh**: chim, thú, thực vật có hoa; loài người xuất hiện.
 - **Cây phát sinh chủng loại**: quan hệ họ hàng.
-HINH: 12-khtn/shb22-3.svg | Tóm tắt bằng hình: Tiến hóa hóa học, Tiến hóa tiền sinh học, Tiến hóa sinh học, Các đại địa chất, Trung sinh, Tân sinh.
+HINH: 12-khtn/shb22-2.svg | Tóm tắt bằng hình: Tiến hóa hóa học, Tiến hóa tiền sinh học, Tiến hóa sinh học, Các đại địa chất, Trung sinh, Tân sinh.
+HINH: 12-khtn/shb22-3.svg | Sắp xếp các đại địa chất theo thời gian.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -5105,13 +5106,13 @@ MT: Nắm được: kí hiệu trong công thức.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Kí hiệu trong công thức
 - M: số con đánh dấu lần 1; C: số con bắt lần 2; R: số con có dấu trong lần 2
-HINH: 12-khtn/shb25-1.svg | Sắp xếp các bước phương pháp đánh dấu – bắt lại.
 LT: 2. Ghi nhớ nhanh
 - **Ô tiêu chuẩn**: đếm trong ô mẫu, suy rộng.
 - **Bắt – đánh dấu – thả – bắt lại**: ước tính kích thước quần thể động vật.
 - **Công thức**: N = M · C : R.
 - **Đặc trưng khác**: tỉ lệ giới tính, nhóm tuổi.
-HINH: 12-khtn/shb25-2.svg | Tóm tắt bằng hình: Ô tiêu chuẩn, Bắt – đánh dấu – thả – bắt lại, Công thức, Đặc trưng khác.
+HINH: 12-khtn/shb25-1.svg | Tóm tắt bằng hình: Ô tiêu chuẩn, Bắt – đánh dấu – thả – bắt lại, Công thức, Đặc trưng khác.
+HINH: 12-khtn/shb25-2.svg | Sắp xếp các bước phương pháp đánh dấu – bắt lại.
 DB: Dạng 1. Ước lượng kích thước quần thể
 - Phương pháp ô: mật độ trung bình các ô × tổng diện tích
 - Phương pháp đánh dấu: N = M · C : R
@@ -5220,7 +5221,6 @@ MT: Nắm được: các giai đoạn; ý nghĩa thực tiễn.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các giai đoạn
 - **Tiên phong → trung gian → đỉnh cực** (hoặc suy thoái)
-HINH: 12-khtn/shb27-1.svg | Sắp xếp diễn thế nguyên sinh trên đảo núi lửa.
 LT: 2. Ý nghĩa thực tiễn
 - Dự đoán, **phục hồi rừng**, khai thác hợp lí tài nguyên
 LT: 3. Ghi nhớ nhanh
@@ -5229,7 +5229,8 @@ LT: 3. Ghi nhớ nhanh
 - **Diễn thế thứ sinh**: từ nơi đã có quần xã bị hủy hoại: rừng cháy.
 - **Quần xã đỉnh cực**: tương đối ổn định.
 - **Nguyên nhân**: bên ngoài (thiên tai), bên trong (cạnh tranh), con người.
-HINH: 12-khtn/shb27-2.svg | Tóm tắt bằng hình: Diễn thế sinh thái, Diễn thế nguyên sinh, Diễn thế thứ sinh, Quần xã đỉnh cực, Nguyên nhân.
+HINH: 12-khtn/shb27-1.svg | Tóm tắt bằng hình: Diễn thế sinh thái, Diễn thế nguyên sinh, Diễn thế thứ sinh, Quần xã đỉnh cực, Nguyên nhân.
+HINH: 12-khtn/shb27-2.svg | Sắp xếp diễn thế nguyên sinh trên đảo núi lửa.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -5337,7 +5338,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Hiệu suất sinh thái
 - H = năng lượng bậc sau : năng lượng bậc trước · **100%**
 HINH: 12-khtn/shb29-1.svg | Tháp năng lượng với hiệu suất sinh thái 10%
-HINH: 12-khtn/shb29-2.svg | Sắp xếp chuỗi thức ăn từ sinh vật sản xuất.
 LT: 2. Ghi nhớ nhanh
 - **Chuỗi thức ăn**: dãy loài có quan hệ dinh dưỡng.
 - **Lưới thức ăn**: nhiều chuỗi có mắt xích chung.
@@ -5345,7 +5345,8 @@ LT: 2. Ghi nhớ nhanh
 - **Tháp sinh thái**: số lượng, sinh khối, năng lượng; tháp năng lượng luôn đáy lớn.
 - **Hiệu suất sinh thái**: khoảng 10% truyền lên bậc trên.
 - **Dòng năng lượng**: một chiều, từ ánh sáng, thất thoát qua hô hấp.
-HINH: 12-khtn/shb29-3.svg | Tóm tắt bằng hình: Chuỗi thức ăn, Lưới thức ăn, Bậc dinh dưỡng, Tháp sinh thái, Hiệu suất sinh thái, Dòng năng lượng.
+HINH: 12-khtn/shb29-2.svg | Tóm tắt bằng hình: Chuỗi thức ăn, Lưới thức ăn, Bậc dinh dưỡng, Tháp sinh thái, Hiệu suất sinh thái, Dòng năng lượng.
+HINH: 12-khtn/shb29-3.svg | Sắp xếp chuỗi thức ăn từ sinh vật sản xuất.
 DB: Dạng 1. Tính hiệu suất sinh thái
 - H = E(n + 1) : E(n) · 100%
 - E(n + 1) = E(n) · H : 100

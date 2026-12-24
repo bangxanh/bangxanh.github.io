@@ -73,9 +73,9 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Ba thể của nước
 - Nước tồn tại ở **thể rắn** (băng, tuyết), **thể lỏng** (nước uống), **thể khí** (hơi nước).
 - Nước đông đặc ở **0°C**, sôi ở **100°C**.
-HINH: 4-khtn/b2-1.svg | Vòng tuần hoàn của nước trong tự nhiên.
 LT: 2. Vòng tuần hoàn của nước
 - Nước ở sông, hồ, biển **bay hơi**, lên cao **ngưng tụ** thành mây, rơi xuống thành **mưa**, chảy về sông, hồ, biển rồi lại bay hơi.
+HINH: 4-khtn/b2-1.svg | Vòng tuần hoàn của nước trong tự nhiên.
 LT: 3. Ghi nhớ nhanh
 - **Bay hơi**: nước từ thể lỏng thành thể khí.
 - **Ngưng tụ**: hơi nước từ thể khí thành thể lỏng.
@@ -135,7 +135,6 @@ MT: Nắm được: nguyên nhân ô nhiễm; bảo vệ nguồn nước.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên nhân ô nhiễm
 - Rác thải, nước thải sinh hoạt và nhà máy chưa xử lí, thuốc trừ sâu, tràn dầu, vỡ ống nước.
-HINH: 4-khtn/b3-1.svg | Các bước lọc nước đơn giản tại nhà.
 LT: 2. Bảo vệ nguồn nước
 - Không xả rác xuống sông, hồ; xử lí nước thải; giữ vệ sinh quanh giếng, bể nước; **tiết kiệm nước**.
 LT: 3. Ghi nhớ nhanh
@@ -144,7 +143,8 @@ LT: 3. Ghi nhớ nhanh
 - **Khử trùng**: dùng clo, tia cực tím diệt vi khuẩn.
 - **Đun sôi**: diệt phần lớn vi khuẩn.
 - **Tiết kiệm nước**: khóa vòi khi không dùng.
-HINH: 4-khtn/b3-2.svg | Tóm tắt bằng hình: Nước ô nhiễm, Lọc, Khử trùng, Đun sôi, Tiết kiệm nước.
+HINH: 4-khtn/b3-1.svg | Tóm tắt bằng hình: Nước ô nhiễm, Lọc, Khử trùng, Đun sôi, Tiết kiệm nước.
+HINH: 4-khtn/b3-2.svg | Các bước lọc nước đơn giản tại nhà.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -391,6 +391,7 @@ LT: 3. Sự ô nhiễm và bảo vệ nguồn nước. Một số cách làm s�
 - **Đun sôi**: diệt phần lớn vi khuẩn.
 - **Tiết kiệm nước**: khóa vòi khi không dùng.
 HINH: 4-khtn/b7-3.svg | Tóm tắt bằng hình: Nước ô nhiễm, Lọc, Khử trùng, Đun sôi, Tiết kiệm nước.
+HINH: 4-khtn/b7-4.svg | Các bước lọc nước đơn giản tại nhà.
 LT: 4. Không khí có ở đâu? Tính chất và thành phần của không khí
 - **Ni-tơ**: chiếm khoảng 78% không khí.
 - **Ô-xi**: khoảng 21%, cần cho sự sống, sự cháy.
@@ -1282,9 +1283,9 @@ MT: Nắm được: nấm ăn; nấm trong chế biến thực phẩm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nấm ăn
 - Nấm hương, nấm rơm, nấm kim châm, nấm sò, mộc nhĩ… cung cấp **chất đạm, vi-ta-min, chất khoáng, chất xơ**.
-HINH: 4-khtn/b20-1.svg | Các bước làm bánh mì dùng nấm men.
 LT: 2. Nấm trong chế biến thực phẩm
 - **Nấm men** giúp bột bánh mì **nở**, dùng làm rượu, bia. Một số nấm mốc dùng làm **tương**.
+HINH: 4-khtn/b20-1.svg | Các bước làm bánh mì dùng nấm men.
 LT: 3. Ghi nhớ nhanh
 - **Nấm ăn**: nấm hương, nấm rơm, nấm đùi gà.
 - **Giá trị**: giàu chất đạm, vi-ta-min, chất khoáng.
@@ -1672,9 +1673,9 @@ MT: Nắm được: thực phẩm an toàn; biện pháp.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thực phẩm an toàn
 - Được nuôi trồng, chế biến, bảo quản **hợp vệ sinh**; không chứa vi khuẩn, chất độc hại; **còn hạn sử dụng**.
-HINH: 4-khtn/b26-1.svg | Các bước chuẩn bị bữa ăn an toàn.
 LT: 2. Biện pháp
 - Chọn thực phẩm tươi; rửa sạch; nấu chín; bảo quản đúng cách; rửa tay và dụng cụ.
+HINH: 4-khtn/b26-1.svg | Các bước chuẩn bị bữa ăn an toàn.
 LT: 3. Ghi nhớ nhanh
 - **Thực phẩm an toàn**: tươi sạch, rõ nguồn gốc, còn hạn dùng.
 - **Ngộ độc thực phẩm**: đau bụng, nôn, tiêu chảy.
@@ -1737,9 +1738,9 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Việc nên và không nên làm
 - **Nên**: học bơi; bơi nơi an toàn, có người lớn; mặc áo phao khi đi thuyền; đậy nắp giếng, bể nước.
 - **Không nên**: tự ý ra ao hồ, sông suối; bơi khi vừa ăn no, đang ra mồ hôi, trời giông bão.
-HINH: 4-khtn/b27-1.svg | Khi thấy bạn bị đuối nước.
 LT: 2. Khi thấy người đuối nước
 - **Kêu cứu thật to**, gọi người lớn, **ném phao, gậy dài** cho nạn nhân bám; **không nhảy xuống** nếu không được huấn luyện cứu hộ.
+HINH: 4-khtn/b27-1.svg | Khi thấy bạn bị đuối nước.
 LT: 3. Ghi nhớ nhanh
 - **Không chơi gần nước**: ao, hồ, sông, giếng không có rào.
 - **Bơi có người lớn**: ở nơi có cứu hộ.
@@ -1920,14 +1921,14 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Chuỗi thức ăn
 - **Chuỗi thức ăn** là mối liên hệ về thức ăn giữa các sinh vật, viết bằng **mũi tên**: cỏ → châu chấu → ếch → rắn.
 - Đọc: cỏ là thức ăn của châu chấu, châu chấu là thức ăn của ếch…
-HINH: 4-khtn/b29-1.svg | Chuỗi thức ăn trên cánh đồng.
 LT: 2. Ghi nhớ nhanh
 - **Chuỗi thức ăn**: các sinh vật nối với nhau qua quan hệ thức ăn.
 - **Mũi tên**: chỉ từ thức ăn đến sinh vật ăn nó.
 - **Thực vật**: thường đứng đầu chuỗi.
 - **Động vật ăn cỏ**: châu chấu, thỏ, bò.
 - **Động vật ăn thịt**: rắn, cáo, đại bàng.
-HINH: 4-khtn/b29-2.svg | Tóm tắt bằng hình: Chuỗi thức ăn, Mũi tên, Thực vật, Động vật ăn cỏ, Động vật ăn thịt.
+HINH: 4-khtn/b29-1.svg | Tóm tắt bằng hình: Chuỗi thức ăn, Mũi tên, Thực vật, Động vật ăn cỏ, Động vật ăn thịt.
+HINH: 4-khtn/b29-2.svg | Chuỗi thức ăn trên cánh đồng.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2042,12 +2043,13 @@ LT: 1. Chuỗi thức ăn trong tự nhiên
 - **Động vật ăn cỏ**: châu chấu, thỏ, bò.
 - **Động vật ăn thịt**: rắn, cáo, đại bàng.
 HINH: 4-khtn/b31-1.svg | Tóm tắt bằng hình: Chuỗi thức ăn, Mũi tên, Thực vật, Động vật ăn cỏ, Động vật ăn thịt.
+HINH: 4-khtn/b31-2.svg | Chuỗi thức ăn trên cánh đồng.
 LT: 2. Vai trò của thực vật trong chuỗi thức ăn
 - **Sinh vật sản xuất**: thực vật tự tổng hợp chất dinh dưỡng.
 - **Mở đầu chuỗi thức ăn**: nguồn thức ăn cho động vật.
 - **Cung cấp ô-xi**: cho người và động vật thở.
 - **Giữ cân bằng**: mất một mắt xích ảnh hưởng cả chuỗi.
-HINH: 4-khtn/b31-2.svg | Tóm tắt bằng hình: Sinh vật sản xuất, Mở đầu chuỗi thức ăn, Cung cấp ô-xi, Giữ cân bằng.
+HINH: 4-khtn/b31-3.svg | Tóm tắt bằng hình: Sinh vật sản xuất, Mở đầu chuỗi thức ăn, Cung cấp ô-xi, Giữ cân bằng.
 DB: Dạng 1. Chuỗi thức ăn trong tự nhiên
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

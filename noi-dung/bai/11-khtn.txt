@@ -590,7 +590,6 @@ MT: Nắm được: dụng cụ; tiến hành.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dụng cụ
 - Âm thoa, búa cao su, micro, bộ khuếch đại, dao động kí.
-HINH: 11-khtn/vlb10-1.svg | Đo tần số âm thoa bằng dao động kí.
 LT: 2. Tiến hành
 - Điều chỉnh để có hình **ổn định**, đọc T, tính f, lặp lại và tính sai số.
 LT: 3. Ghi nhớ nhanh
@@ -599,7 +598,8 @@ LT: 3. Ghi nhớ nhanh
 - **Dao động kí**: hiển thị tín hiệu theo thời gian.
 - **Đọc chu kì**: số độ chia ngang nhân thang thời gian.
 - **Tính tần số**: f = 1/T.
-HINH: 11-khtn/vlb10-2.svg | Tóm tắt bằng hình: Âm thoa, Micro, Dao động kí, Đọc chu kì, Tính tần số.
+HINH: 11-khtn/vlb10-1.svg | Tóm tắt bằng hình: Âm thoa, Micro, Dao động kí, Đọc chu kì, Tính tần số.
+HINH: 11-khtn/vlb10-2.svg | Đo tần số âm thoa bằng dao động kí.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -651,7 +651,6 @@ MT: Nắm được: sóng điện từ; thang sóng điện từ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sóng điện từ
 - λ = c/f.
-HINH: 11-khtn/vlb11-1.svg | Sắp xếp theo bước sóng giảm dần.
 LT: 2. Thang sóng điện từ
 - Hồng ngoại: tác dụng **nhiệt**, điều khiển từ xa. Tử ngoại: **diệt khuẩn**. Tia X: **chụp X-quang**. Gamma: xạ trị.
 LT: 3. Ghi nhớ nhanh
@@ -660,7 +659,8 @@ LT: 3. Ghi nhớ nhanh
 - **Tính chất**: sóng ngang, truyền được trong chân không, phản xạ, khúc xạ, giao thoa.
 - **Thang sóng**: vô tuyến, vi sóng, hồng ngoại, khả kiến, tử ngoại, tia X, tia gamma.
 - **Ánh sáng khả kiến**: bước sóng khoảng 0,38 – 0,76 µm.
-HINH: 11-khtn/vlb11-2.svg | Tóm tắt bằng hình: Sóng điện từ, Tốc độ trong chân không, Tính chất, Thang sóng, Ánh sáng khả kiến.
+HINH: 11-khtn/vlb11-1.svg | Tóm tắt bằng hình: Sóng điện từ, Tốc độ trong chân không, Tính chất, Thang sóng, Ánh sáng khả kiến.
+HINH: 11-khtn/vlb11-2.svg | Sắp xếp theo bước sóng giảm dần.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -850,6 +850,7 @@ LT: 3. Sóng điện từ
 - **Thang sóng**: vô tuyến, vi sóng, hồng ngoại, khả kiến, tử ngoại, tia X, tia gamma.
 - **Ánh sáng khả kiến**: bước sóng khoảng 0,38 – 0,76 µm.
 HINH: 11-khtn/vlb14-3.svg | Tóm tắt bằng hình: Sóng điện từ, Tốc độ trong chân không, Tính chất, Thang sóng, Ánh sáng khả kiến.
+HINH: 11-khtn/vlb14-4.svg | Sắp xếp theo bước sóng giảm dần.
 LT: 4. Giao thoa sóng
 - **Giao thoa**: hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định.
 - **Nguồn kết hợp**: cùng tần số, độ lệch pha không đổi.
@@ -946,7 +947,6 @@ MT: Nắm được: dụng cụ, phương án; xử lí kết quả.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dụng cụ, phương án
 - Ống cộng hưởng có pít-tông di chuyển, loa (âm thoa) tần số f đã biết.
-HINH: 11-khtn/vlb15-1.svg | Đo tốc độ truyền âm.
 LT: 2. Xử lí kết quả
 - Tính v̄, Δv; so sánh với giá trị tham khảo.
 LT: 3. Ghi nhớ nhanh
@@ -955,7 +955,8 @@ LT: 3. Ghi nhớ nhanh
 - **Bước sóng**: λ = 2(l₂ − l₁).
 - **Tốc độ**: v = λ·f = 2(l₂ − l₁)·f.
 - **Tham khảo**: tốc độ âm trong không khí khoảng 340 m/s.
-HINH: 11-khtn/vlb15-2.svg | Tóm tắt bằng hình: Nguyên tắc, Đo, Bước sóng, Tốc độ, Tham khảo.
+HINH: 11-khtn/vlb15-1.svg | Tóm tắt bằng hình: Nguyên tắc, Đo, Bước sóng, Tốc độ, Tham khảo.
+HINH: 11-khtn/vlb15-2.svg | Đo tốc độ truyền âm.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1557,7 +1558,6 @@ MT: Nắm được: phương án thí nghiệm; xử lí số liệu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phương án thí nghiệm
 - Thay đổi biến trở để có nhiều cặp **(I; U)**.
-HINH: 11-khtn/vlb26-1.svg | Đo suất điện động và điện trở trong của pin.
 LT: 2. Xử lí số liệu
 - Vẽ đồ thị, kéo dài cắt trục tung tại **ξ**; độ dốc cho **r**.
 LT: 3. Ghi nhớ nhanh
@@ -1567,7 +1567,8 @@ LT: 3. Ghi nhớ nhanh
 - **Suất điện động**: giao điểm của đồ thị với trục U.
 - **Điện trở trong**: r = ∣ΔU/ΔI∣.
 - **Pin cũ**: điện trở trong tăng mạnh.
-HINH: 11-khtn/vlb26-2.svg | Tóm tắt bằng hình: Cơ sở, Dụng cụ, Đồ thị U – I, Suất điện động, Điện trở trong, Pin cũ.
+HINH: 11-khtn/vlb26-1.svg | Tóm tắt bằng hình: Cơ sở, Dụng cụ, Đồ thị U – I, Suất điện động, Điện trở trong, Pin cũ.
+HINH: 11-khtn/vlb26-2.svg | Đo suất điện động và điện trở trong của pin.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2026,7 +2027,6 @@ MT: Nắm được: sulfuric acid; muối sulfate.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sulfuric acid
 - Cu + 2H₂SO₄(đặc, nóng) → CuSO₄ + SO₂ + 2H₂O. C₁₂H₂₂O₁₁ bị **hóa than**.
-HINH: 11-khtn/hhb8-1.svg | Sản xuất H₂SO₄ bằng phương pháp tiếp xúc.
 LT: 2. Muối sulfate
 - Phân (NH₄)₂SO₄, thạch cao CaSO₄, BaSO₄ (chụp X-quang), MgSO₄.
 LT: 3. Ghi nhớ nhanh
@@ -2036,7 +2036,8 @@ LT: 3. Ghi nhớ nhanh
 - **Pha loãng**: rót từ từ acid vào nước.
 - **Sản xuất (tiếp xúc)**: S hoặc FeS₂ → SO₂ → SO₃ → oleum → H₂SO₄.
 - **Nhận biết SO₄²⁻**: dùng Ba²⁺: BaSO₄ trắng, không tan trong acid.
-HINH: 11-khtn/hhb8-2.svg | Tóm tắt bằng hình: H₂SO₄, H₂SO₄ loãng, H₂SO₄ đặc, Pha loãng, Sản xuất (tiếp xúc), Nhận biết SO₄²⁻.
+HINH: 11-khtn/hhb8-1.svg | Tóm tắt bằng hình: H₂SO₄, H₂SO₄ loãng, H₂SO₄ đặc, Pha loãng, Sản xuất (tiếp xúc), Nhận biết SO₄²⁻.
+HINH: 11-khtn/hhb8-2.svg | Sản xuất H₂SO₄ bằng phương pháp tiếp xúc.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2263,7 +2264,6 @@ MT: Nắm được: chưng cất, chiết; kết tinh, sắc kí.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chưng cất, chiết
 - Rượu nấu truyền thống dùng **chưng cất**; ngâm thuốc bắc bằng rượu là **chiết lỏng – rắn**.
-HINH: 11-khtn/hhb11-1.svg | Các bước kết tinh.
 LT: 2. Kết tinh, sắc kí
 - Làm **đường phèn** từ đường kính là kết tinh.
 LT: 3. Ghi nhớ nhanh
@@ -2272,7 +2272,8 @@ LT: 3. Ghi nhớ nhanh
 - **Kết tinh**: tách, tinh chế chất rắn nhờ độ tan khác nhau theo nhiệt độ.
 - **Sắc kí cột**: tách nhờ khả năng hấp phụ, hòa tan khác nhau giữa pha động và pha tĩnh.
 - **Chưng cất lôi cuốn hơi nước**: tách tinh dầu.
-HINH: 11-khtn/hhb11-2.svg | Tóm tắt bằng hình: Chưng cất, Chiết, Kết tinh, Sắc kí cột, Chưng cất lôi cuốn hơi nước.
+HINH: 11-khtn/hhb11-1.svg | Tóm tắt bằng hình: Chưng cất, Chiết, Kết tinh, Sắc kí cột, Chưng cất lôi cuốn hơi nước.
+HINH: 11-khtn/hhb11-2.svg | Các bước kết tinh.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2321,7 +2322,6 @@ MT: Nắm được: khái niệm; lập công thức phân tử.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - C₂H₄O₂ có công thức đơn giản nhất **CH₂O**.
-HINH: 11-khtn/hhb12-1.svg | Lập công thức phân tử.
 LT: 2. Lập công thức phân tử
 - (CₚH_qO_r)ₙ = M ⇒ tìm n.
 LT: 3. Ghi nhớ nhanh
@@ -2329,7 +2329,8 @@ LT: 3. Ghi nhớ nhanh
 - **Công thức đơn giản nhất**: tỉ lệ tối giản số nguyên tử các nguyên tố.
 - **Phổ khối lượng MS**: peak ion phân tử [M⁺] có m/z lớn nhất cho biết phân tử khối.
 - **Thiết lập**: x : y : z = %C/12 : %H/1 : %O/16.
-HINH: 11-khtn/hhb12-2.svg | Tóm tắt bằng hình: Công thức phân tử, Công thức đơn giản nhất, Phổ khối lượng MS, Thiết lập.
+HINH: 11-khtn/hhb12-1.svg | Tóm tắt bằng hình: Công thức phân tử, Công thức đơn giản nhất, Phổ khối lượng MS, Thiết lập.
+HINH: 11-khtn/hhb12-2.svg | Lập công thức phân tử.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2447,12 +2448,14 @@ LT: 2. Phương pháp tách biệt và tinh chế hợp chất hữu cơ
 - **Sắc kí cột**: tách nhờ khả năng hấp phụ, hòa tan khác nhau giữa pha động và pha tĩnh.
 - **Chưng cất lôi cuốn hơi nước**: tách tinh dầu.
 HINH: 11-khtn/hhb14-2.svg | Tóm tắt bằng hình: Chưng cất, Chiết, Kết tinh, Sắc kí cột, Chưng cất lôi cuốn hơi nước.
+HINH: 11-khtn/hhb14-3.svg | Các bước kết tinh.
 LT: 3. Công thức phân tử hợp chất hữu cơ
 - **Công thức phân tử**: cho biết số nguyên tử mỗi nguyên tố trong phân tử.
 - **Công thức đơn giản nhất**: tỉ lệ tối giản số nguyên tử các nguyên tố.
 - **Phổ khối lượng MS**: peak ion phân tử [M⁺] có m/z lớn nhất cho biết phân tử khối.
 - **Thiết lập**: x : y : z = %C/12 : %H/1 : %O/16.
-HINH: 11-khtn/hhb14-3.svg | Tóm tắt bằng hình: Công thức phân tử, Công thức đơn giản nhất, Phổ khối lượng MS, Thiết lập.
+HINH: 11-khtn/hhb14-4.svg | Tóm tắt bằng hình: Công thức phân tử, Công thức đơn giản nhất, Phổ khối lượng MS, Thiết lập.
+HINH: 11-khtn/hhb14-5.svg | Lập công thức phân tử.
 LT: 4. Cấu tạo hóa học hợp chất hữu cơ
 - **Thuyết cấu tạo hóa học**: các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định.
 - **Công thức cấu tạo**: đầy đủ, thu gọn, khung phân tử.
@@ -3123,7 +3126,6 @@ MT: Nắm được: khái niệm, danh pháp; tính chất hóa học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, danh pháp
 - HCOOH methanoic; CH₃COOH ethanoic; no, đơn chức, mạch hở: CₙH₂ₙO₂.
-HINH: 11-khtn/hhb24-1.svg | Sắp xếp theo nhiệt độ sôi tăng dần.
 LT: 2. Tính chất hóa học
 - 2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + CO₂ + H₂O.
 LT: 3. Ghi nhớ nhanh
@@ -3133,7 +3135,8 @@ LT: 3. Ghi nhớ nhanh
 - **Ester hóa**: RCOOH + R'OH ⇌ RCOOR' + H₂O (H₂SO₄ đặc).
 - **Điều chế**: lên men giấm, oxi hóa alkane.
 - **Tên thường**: formic (kiến), acetic (giấm), citric (chanh).
-HINH: 11-khtn/hhb24-2.svg | Tóm tắt bằng hình: Carboxylic acid, Nhiệt độ sôi, Tính acid yếu, Ester hóa, Điều chế, Tên thường.
+HINH: 11-khtn/hhb24-1.svg | Tóm tắt bằng hình: Carboxylic acid, Nhiệt độ sôi, Tính acid yếu, Ester hóa, Điều chế, Tên thường.
+HINH: 11-khtn/hhb24-2.svg | Sắp xếp theo nhiệt độ sôi tăng dần.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3195,6 +3198,7 @@ LT: 2. Carboxylic acid
 - **Ester hóa**: RCOOH + R'OH ⇌ RCOOR' + H₂O (H₂SO₄ đặc).
 - **Điều chế**: lên men giấm, oxi hóa alkane.
 HINH: 11-khtn/hhb25-2.svg | Tóm tắt bằng hình: Carboxylic acid, Nhiệt độ sôi, Tính acid yếu, Ester hóa, Điều chế, Tên thường.
+HINH: 11-khtn/hhb25-3.svg | Sắp xếp theo nhiệt độ sôi tăng dần.
 DB: Dạng 1. Hợp chất carbonyl
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3381,7 +3385,6 @@ MT: Nắm được: chuẩn bị, tiến hành; giải thích.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chuẩn bị, tiến hành
 - Mỗi thí nghiệm có mẫu **đối chứng**; ghi thời gian, hiện tượng
-HINH: 11-khtn/shb3-1.svg | Sắp xếp các bước thí nghiệm chứng minh sự vận chuyển nước.
 LT: 2. Giải thích
 - Màu xuất hiện ở cánh hoa vì nước theo **mạch gỗ** đi lên
 LT: 3. Ghi nhớ nhanh
@@ -3389,7 +3392,8 @@ LT: 3. Ghi nhớ nhanh
 - **Thí nghiệm vận chuyển**: cắt ngang thân quan sát mạch gỗ nhuộm màu.
 - **Thí nghiệm thoát hơi nước**: giấy cobalt chloride chuyển xanh sang hồng.
 - **Tưới, bón phân**: theo dõi chậu cây đối chứng.
-HINH: 11-khtn/shb3-2.svg | Tóm tắt bằng hình: Thí nghiệm hút nước, Thí nghiệm vận chuyển, Thí nghiệm thoát hơi nước, Tưới, bón phân.
+HINH: 11-khtn/shb3-1.svg | Tóm tắt bằng hình: Thí nghiệm hút nước, Thí nghiệm vận chuyển, Thí nghiệm thoát hơi nước, Tưới, bón phân.
+HINH: 11-khtn/shb3-2.svg | Sắp xếp các bước thí nghiệm chứng minh sự vận chuyển nước.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3509,14 +3513,14 @@ MT: Nắm được: nguyên tắc.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên tắc
 - Sắc tố **tan trong dung môi hữu cơ**; mỗi sắc tố di chuyển khác nhau trên giấy sắc kí
-HINH: 11-khtn/shb5-1.svg | Sắp xếp thí nghiệm chứng minh quang hợp tạo tinh bột.
 LT: 2. Ghi nhớ nhanh
 - **Tách sắc tố**: dùng cồn/acetone, sắc kí giấy.
 - **Diệp lục**: xanh lục, tan trong cồn.
 - **Carotenoid**: vàng, cam, đỏ.
 - **Thí nghiệm tạo tinh bột**: nhỏ iodine: xanh tím.
 - **Thí nghiệm thải O₂**: rong đuôi chó, tàn đóm bùng cháy.
-HINH: 11-khtn/shb5-2.svg | Tóm tắt bằng hình: Tách sắc tố, Diệp lục, Carotenoid, Thí nghiệm tạo tinh bột, Thí nghiệm thải O₂.
+HINH: 11-khtn/shb5-1.svg | Tóm tắt bằng hình: Tách sắc tố, Diệp lục, Carotenoid, Thí nghiệm tạo tinh bột, Thí nghiệm thải O₂.
+HINH: 11-khtn/shb5-2.svg | Sắp xếp thí nghiệm chứng minh quang hợp tạo tinh bột.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3632,13 +3636,13 @@ MT: Nắm được: vì sao dùng hạt nảy mầm?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao dùng hạt nảy mầm?
 - Hạt nảy mầm **hô hấp mạnh**
-HINH: 11-khtn/shb7-1.svg | Sắp xếp thí nghiệm phát hiện CO₂ khi hạt hô hấp.
 LT: 2. Ghi nhớ nhanh
 - **Thí nghiệm tỏa nhiệt**: đo nhiệt độ bình hạt nảy mầm.
 - **Thí nghiệm thải CO₂**: nước vôi trong vẩn đục.
 - **Thí nghiệm hút O₂**: que diêm tắt trong bình hạt nảy mầm.
 - **Đối chứng**: hạt đã luộc chín.
-HINH: 11-khtn/shb7-2.svg | Tóm tắt bằng hình: Thí nghiệm tỏa nhiệt, Thí nghiệm thải CO₂, Thí nghiệm hút O₂, Đối chứng.
+HINH: 11-khtn/shb7-1.svg | Tóm tắt bằng hình: Thí nghiệm tỏa nhiệt, Thí nghiệm thải CO₂, Thí nghiệm hút O₂, Đối chứng.
+HINH: 11-khtn/shb7-2.svg | Sắp xếp thí nghiệm phát hiện CO₂ khi hạt hô hấp.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3694,7 +3698,6 @@ MT: Nắm được: các hình thức tiêu hóa; dinh dưỡng ở người.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các hình thức tiêu hóa
 - Chưa có cơ quan → **túi** → **ống tiêu hóa** (chuyên hóa cao)
-HINH: 11-khtn/shb8-1.svg | Sắp xếp đường đi của thức ăn trong ống tiêu hóa người.
 LT: 2. Dinh dưỡng ở người
 - Cân đối nhóm chất, vệ sinh an toàn thực phẩm; phòng bệnh dạ dày, béo phì
 LT: 3. Ghi nhớ nhanh
@@ -3704,7 +3707,8 @@ LT: 3. Ghi nhớ nhanh
 - **Ống tiêu hóa người**: miệng – thực quản – dạ dày – ruột non – ruột già.
 - **Ruột non**: hấp thụ chủ yếu nhờ lông ruột.
 - **Động vật nhai lại**: dạ dày 4 ngăn, vi sinh vật phân giải cellulose.
-HINH: 11-khtn/shb8-2.svg | Tóm tắt bằng hình: Quá trình dinh dưỡng, Tiêu hóa nội bào, Tiêu hóa ngoại bào, Ống tiêu hóa người, Ruột non, Động vật nhai lại.
+HINH: 11-khtn/shb8-1.svg | Tóm tắt bằng hình: Quá trình dinh dưỡng, Tiêu hóa nội bào, Tiêu hóa ngoại bào, Ống tiêu hóa người, Ruột non, Động vật nhai lại.
+HINH: 11-khtn/shb8-2.svg | Sắp xếp đường đi của thức ăn trong ống tiêu hóa người.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3884,13 +3888,13 @@ MT: Nắm được: lưu ý khi đo.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lưu ý khi đo
 - Ngồi nghỉ **5 – 10 phút** trước khi đo; tay ngang tim
-HINH: 11-khtn/shb11-1.svg | Sắp xếp các bước đo huyết áp.
 LT: 2. Ghi nhớ nhanh
 - **Đo nhịp tim**: đếm mạch ở cổ tay trong 1 phút.
 - **Đo huyết áp**: huyết áp kế ở cánh tay.
 - **Tính tự động của tim**: tim ếch cắt rời vẫn đập trong dung dịch sinh lí.
 - **Trước và sau vận động**: nhịp tim, huyết áp tăng.
-HINH: 11-khtn/shb11-2.svg | Tóm tắt bằng hình: Đo nhịp tim, Đo huyết áp, Tính tự động của tim, Trước và sau vận động.
+HINH: 11-khtn/shb11-1.svg | Tóm tắt bằng hình: Đo nhịp tim, Đo huyết áp, Tính tự động của tim, Trước và sau vận động.
+HINH: 11-khtn/shb11-2.svg | Sắp xếp các bước đo huyết áp.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4173,14 +4177,14 @@ MT: Nắm được: yêu cầu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Yêu cầu
 - Có chậu **đối chứng**; chỉ thay đổi một yếu tố
-HINH: 11-khtn/shb16-1.svg | Sắp xếp các bước thí nghiệm hướng sáng.
 LT: 2. Ghi nhớ nhanh
 - **Hướng sáng**: hộp kín khoét lỗ một bên.
 - **Hướng đất**: đặt cây nằm ngang trong tối.
 - **Hướng nước**: chậu cát có nguồn ẩm một phía.
 - **Hướng tiếp xúc**: trồng cây có giàn.
 - **Ứng động**: chạm lá trinh nữ.
-HINH: 11-khtn/shb16-2.svg | Tóm tắt bằng hình: Hướng sáng, Hướng đất, Hướng nước, Hướng tiếp xúc, Ứng động.
+HINH: 11-khtn/shb16-1.svg | Tóm tắt bằng hình: Hướng sáng, Hướng đất, Hướng nước, Hướng tiếp xúc, Ứng động.
+HINH: 11-khtn/shb16-2.svg | Sắp xếp các bước thí nghiệm hướng sáng.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4230,10 +4234,9 @@ MT: Nắm được: dẫn truyền xung thần kinh; cung phản xạ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dẫn truyền xung thần kinh
 - Sợi có bao myelin truyền **nhảy cóc** nhanh hơn sợi không có bao myelin; qua synapse chỉ **một chiều**
-HINH: 11-khtn/shb17-1.svg | Sắp xếp quá trình truyền tin qua synapse hóa học.
 LT: 2. Cung phản xạ
 - **Thụ thể → neuron cảm giác → trung ương → neuron vận động → cơ quan trả lời**; tránh chất kích thích, ma túy
-HINH: 11-khtn/shb17-2.svg | Cung phản xạ
+HINH: 11-khtn/shb17-1.svg | Cung phản xạ
 LT: 3. Ghi nhớ nhanh
 - **Hệ thần kinh**: dạng lưới (thủy tức), chuỗi hạch (giun, côn trùng), dạng ống (có xương sống).
 - **Điện thế nghỉ**: trong màng âm hơn ngoài, khoảng −70 mV.
@@ -4241,7 +4244,8 @@ LT: 3. Ghi nhớ nhanh
 - **Synapse**: diện tiếp xúc giữa các neuron, neuron – cơ quan.
 - **Chất trung gian hóa học**: acetylcholine….
 - **Phản xạ**: không điều kiện và có điều kiện.
-HINH: 11-khtn/shb17-3.svg | Tóm tắt bằng hình: Hệ thần kinh, Điện thế nghỉ, Điện thế hoạt động, Synapse, Chất trung gian hóa học, Phản xạ.
+HINH: 11-khtn/shb17-2.svg | Tóm tắt bằng hình: Hệ thần kinh, Điện thế nghỉ, Điện thế hoạt động, Synapse, Chất trung gian hóa học, Phản xạ.
+HINH: 11-khtn/shb17-3.svg | Sắp xếp quá trình truyền tin qua synapse hóa học.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4587,13 +4591,13 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Kết quả
 - Vẽ **sơ đồ vòng đời** và so sánh biến thái hoàn toàn, không hoàn toàn
 HINH: 11-khtn/shb23-1.svg | Biến thái hoàn toàn ở bướm
-HINH: 11-khtn/shb23-2.svg | Sắp xếp vòng đời của ếch.
 LT: 2. Ghi nhớ nhanh
 - **Mẫu vật**: tằm, bướm, ếch, châu chấu.
 - **Quan sát**: trứng, ấu trùng, nhộng, trưởng thành.
 - **Ghi chép**: thời gian, hình thái, thức ăn.
 - **Báo cáo**: ảnh, sơ đồ vòng đời.
-HINH: 11-khtn/shb23-3.svg | Tóm tắt bằng hình: Mẫu vật, Quan sát, Ghi chép, Báo cáo.
+HINH: 11-khtn/shb23-2.svg | Tóm tắt bằng hình: Mẫu vật, Quan sát, Ghi chép, Báo cáo.
+HINH: 11-khtn/shb23-3.svg | Sắp xếp vòng đời của ếch.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4691,7 +4695,6 @@ MT: Nắm được: hình thành giao tử.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hình thành giao tử
 - Hạt phấn (thể giao tử đực), túi phôi (thể giao tử cái)
-HINH: 11-khtn/shb25-1.svg | Sắp xếp quá trình sinh sản hữu tính ở thực vật có hoa.
 LT: 2. Ghi nhớ nhanh
 - **Sinh sản bào tử**: rêu, dương xỉ.
 - **Sinh sản sinh dưỡng**: thân củ, thân rễ, lá, rễ củ.
@@ -4699,7 +4702,8 @@ LT: 2. Ghi nhớ nhanh
 - **Thụ phấn**: hạt phấn đến đầu nhụy: tự thụ, giao phấn.
 - **Thụ tinh kép**: một tinh tử + trứng → hợp tử (2n), một tinh tử + nhân cực → nội nhũ (3n).
 - **Quả, hạt**: bầu nhụy → quả, noãn → hạt.
-HINH: 11-khtn/shb25-2.svg | Tóm tắt bằng hình: Sinh sản bào tử, Sinh sản sinh dưỡng, Phương pháp nhân giống, Thụ phấn, Thụ tinh kép, Quả, hạt.
+HINH: 11-khtn/shb25-1.svg | Tóm tắt bằng hình: Sinh sản bào tử, Sinh sản sinh dưỡng, Phương pháp nhân giống, Thụ phấn, Thụ tinh kép, Quả, hạt.
+HINH: 11-khtn/shb25-2.svg | Sắp xếp quá trình sinh sản hữu tính ở thực vật có hoa.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -4756,13 +4760,13 @@ MT: Nắm được: lưu ý khi ghép.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lưu ý khi ghép
 - Phải cắt bỏ **lá** ở cành ghép để giảm thoát hơi nước, buộc **chặt** để mô liền
-HINH: 11-khtn/shb26-1.svg | Sắp xếp các bước chiết cành.
 LT: 2. Ghi nhớ nhanh
 - **Giâm cành**: cắt đoạn thân cắm xuống đất ẩm.
 - **Chiết cành**: bóc khoanh vỏ, bọc đất cho ra rễ rồi cắt.
 - **Ghép mắt, ghép cành**: lắp mắt giống tốt vào gốc ghép.
 - **Thụ phấn nhân tạo**: quét hạt phấn lên đầu nhụy.
-HINH: 11-khtn/shb26-2.svg | Tóm tắt bằng hình: Giâm cành, Chiết cành, Ghép mắt, ghép cành, Thụ phấn nhân tạo.
+HINH: 11-khtn/shb26-1.svg | Tóm tắt bằng hình: Giâm cành, Chiết cành, Ghép mắt, ghép cành, Thụ phấn nhân tạo.
+HINH: 11-khtn/shb26-2.svg | Sắp xếp các bước chiết cành.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

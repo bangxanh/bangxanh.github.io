@@ -467,14 +467,14 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Cơ quan hô hấp
 - Gồm **mũi, khí quản, phế quản** và **hai lá phổi**.
 - Hoạt động thở gồm hai cử động: **hít vào** và **thở ra**.
-HINH: 2-khtn/b23-1.svg | Đường đi của không khí khi hít vào.
 LT: 2. Ghi nhớ nhanh
 - **Mũi**: đường không khí đi vào.
 - **Khí quản, phế quản**: đường dẫn khí.
 - **Hai lá phổi**: nơi trao đổi khí.
 - **Hít vào**: lấy khí ô-xi, ngực phồng lên.
 - **Thở ra**: thải khí các-bô-níc, ngực xẹp xuống.
-HINH: 2-khtn/b23-2.svg | Tóm tắt bằng hình: Mũi, Khí quản, phế quản, Hai lá phổi, Hít vào, Thở ra.
+HINH: 2-khtn/b23-1.svg | Tóm tắt bằng hình: Mũi, Khí quản, phế quản, Hai lá phổi, Hít vào, Thở ra.
+HINH: 2-khtn/b23-2.svg | Đường đi của không khí khi hít vào.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -720,6 +720,7 @@ LT: 3. Tìm hiểu cơ quan hô hấp
 - **Hít vào**: lấy khí ô-xi, ngực phồng lên.
 - **Thở ra**: thải khí các-bô-níc, ngực xẹp xuống.
 HINH: 2-khtn/b27-3.svg | Tóm tắt bằng hình: Mũi, Khí quản, phế quản, Hai lá phổi, Hít vào, Thở ra.
+HINH: 2-khtn/b27-4.svg | Đường đi của không khí khi hít vào.
 LT: 4. Chăm sóc, bảo vệ cơ quan hô hấp
 - **Thở bằng mũi**: lông mũi cản bụi, không khí được sưởi ấm.
 - **Đeo khẩu trang**: khi ra đường nhiều bụi.
@@ -943,14 +944,14 @@ LT: 1. Trước, trong và sau thiên tai
 - **Trước**: theo dõi dự báo, dự trữ đồ ăn, nước, đèn pin; cắt tỉa cây.
 - **Trong**: ở nơi an toàn, không ra ngoài, không lội qua suối, vùng ngập.
 - **Sau**: dọn vệ sinh, tránh xa dây điện đứt.
-HINH: 2-khtn/b30-1.svg | Việc cần làm khi có bão.
 LT: 2. Ghi nhớ nhanh
 - **Theo dõi tin tức**: nghe dự báo thời tiết.
 - **Dự trữ**: nước uống, đồ ăn, đèn pin, thuốc.
 - **Gia cố nhà cửa**: chằng buộc mái nhà, đóng cửa.
 - **Sơ tán**: đến nơi an toàn khi được yêu cầu.
 - **Tránh sét**: không trú dưới cây to, tắt đồ điện.
-HINH: 2-khtn/b30-2.svg | Tóm tắt bằng hình: Theo dõi tin tức, Dự trữ, Gia cố nhà cửa, Sơ tán, Tránh sét.
+HINH: 2-khtn/b30-1.svg | Tóm tắt bằng hình: Theo dõi tin tức, Dự trữ, Gia cố nhà cửa, Sơ tán, Tránh sét.
+HINH: 2-khtn/b30-2.svg | Việc cần làm khi có bão.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1024,6 +1025,7 @@ LT: 3. Luyện tập ứng phó với thiên tai
 - **Sơ tán**: đến nơi an toàn khi được yêu cầu.
 - **Tránh sét**: không trú dưới cây to, tắt đồ điện.
 HINH: 2-khtn/b31-3.svg | Tóm tắt bằng hình: Theo dõi tin tức, Dự trữ, Gia cố nhà cửa, Sơ tán, Tránh sét.
+HINH: 2-khtn/b31-4.svg | Việc cần làm khi có bão.
 DB: Dạng 1. Các mùa trong năm
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

@@ -731,9 +731,9 @@ MT: Nắm được: trước Tết; trong dịp Tết.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trước Tết
 - Mọi người **dọn nhà, gói bánh, mua hoa, chợ Tết**.
-HINH: 1-khxh/b12-1.svg | Sắp xếp các việc theo thứ tự trong dịp Tết.
 LT: 2. Trong dịp Tết
 - Đón giao thừa, **chúc Tết**, chơi các trò chơi dân gian, lễ hội.
+HINH: 1-khxh/b12-1.svg | Sắp xếp các việc theo thứ tự trong dịp Tết.
 LT: 3. Ghi nhớ nhanh
 - **Hoa đào, hoa mai**: nở đẹp vào dịp Tết.
 - **Bánh chưng, bánh tét**: món ăn ngày Tết.
@@ -962,14 +962,14 @@ MT: Nắm được: vì sao cần giữ sạch đôi tay?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần giữ sạch đôi tay?
 - Tay bẩn có **vi khuẩn** gây bệnh. Tay sạch giúp em **khỏe mạnh**.
-HINH: 1-khxh/ddb1-1.svg | Sắp xếp các bước rửa tay.
 LT: 2. Ghi nhớ nhanh
 - **Trước khi ăn**: phải rửa tay.
 - **Sau khi đi vệ sinh**: nhớ rửa tay ngay.
 - **Sau khi chơi**: tay dính bụi bẩn.
 - **Xà phòng**: giúp tay sạch vi khuẩn.
 - **Lau khô**: làm sau khi rửa.
-HINH: 1-khxh/ddb1-2.svg | Tóm tắt bằng hình: Trước khi ăn, Sau khi đi vệ sinh, Sau khi chơi, Xà phòng, Lau khô.
+HINH: 1-khxh/ddb1-1.svg | Tóm tắt bằng hình: Trước khi ăn, Sau khi đi vệ sinh, Sau khi chơi, Xà phòng, Lau khô.
+HINH: 1-khxh/ddb1-2.svg | Sắp xếp các bước rửa tay.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1024,14 +1024,14 @@ MT: Nắm được: vì sao phải giữ sạch răng miệng?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải giữ sạch răng miệng?
 - Để răng **chắc khỏe**, không sâu, miệng thơm.
-HINH: 1-khxh/ddb2-1.svg | Sắp xếp các bước đánh răng.
 LT: 2. Ghi nhớ nhanh
 - **Đánh răng buổi sáng**: sau khi thức dậy.
 - **Đánh răng buổi tối**: trước khi đi ngủ.
 - **Kẹo ngọt**: ăn nhiều dễ sâu răng.
 - **Khám răng**: định kì 6 tháng một lần.
 - **Súc miệng**: sau khi ăn.
-HINH: 1-khxh/ddb2-2.svg | Tóm tắt bằng hình: Đánh răng buổi sáng, Đánh răng buổi tối, Kẹo ngọt, Khám răng, Súc miệng.
+HINH: 1-khxh/ddb2-1.svg | Tóm tắt bằng hình: Đánh răng buổi sáng, Đánh răng buổi tối, Kẹo ngọt, Khám răng, Súc miệng.
+HINH: 1-khxh/ddb2-2.svg | Sắp xếp các bước đánh răng.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1086,13 +1086,13 @@ MT: Nắm được: vì sao cần tắm, gội?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần tắm, gội?
 - Cơ thể sạch sẽ, **thơm tho**, không bị ngứa, khỏe mạnh.
-HINH: 1-khxh/ddb3-1.svg | Sắp xếp các bước tắm.
 LT: 2. Ghi nhớ nhanh
 - **Tắm**: sạch mồ hôi, bụi bẩn.
 - **Gội đầu**: tóc sạch, thơm.
 - **Quần áo sạch**: mặc sau khi tắm.
 - **Lau khô**: tránh bị lạnh.
-HINH: 1-khxh/ddb3-2.svg | Tóm tắt bằng hình: Tắm, Gội đầu, Quần áo sạch, Lau khô.
+HINH: 1-khxh/ddb3-1.svg | Tóm tắt bằng hình: Tắm, Gội đầu, Quần áo sạch, Lau khô.
+HINH: 1-khxh/ddb3-2.svg | Sắp xếp các bước tắm.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1477,13 +1477,13 @@ MT: Nắm được: vì sao cần đi học đúng giờ?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần đi học đúng giờ?
 - Không **bỏ lỡ bài**, không ảnh hưởng thầy cô, bạn bè.
-HINH: 1-khxh/ddb10-1.svg | Sắp xếp các việc buổi sáng.
 LT: 2. Ghi nhớ nhanh
 - **Soạn sách vở**: từ tối hôm trước.
 - **Đồng hồ báo thức**: giúp dậy sớm.
 - **Ăn sáng nhanh gọn**: để không bị muộn.
 - **Đúng giờ**: không bỏ lỡ bài học.
-HINH: 1-khxh/ddb10-2.svg | Tóm tắt bằng hình: Soạn sách vở, Đồng hồ báo thức, Ăn sáng nhanh gọn, Đúng giờ.
+HINH: 1-khxh/ddb10-1.svg | Tóm tắt bằng hình: Soạn sách vở, Đồng hồ báo thức, Ăn sáng nhanh gọn, Đúng giờ.
+HINH: 1-khxh/ddb10-2.svg | Sắp xếp các việc buổi sáng.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1808,13 +1808,13 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Học tập, sinh hoạt đúng giờ
 - Lập **thời gian biểu** và làm theo.
 HINH: 1-khxh/ddb16-1.svg | Một thời gian biểu mẫu
-HINH: 1-khxh/ddb16-2.svg | Sắp xếp các việc trong ngày của em.
 LT: 2. Ghi nhớ nhanh
 - **Buổi sáng**: thức dậy, ăn sáng, đi học.
 - **Buổi trưa**: ăn trưa, nghỉ trưa.
 - **Buổi chiều**: học, chơi, giúp bố mẹ.
 - **Buổi tối**: học bài, đánh răng, đi ngủ.
-HINH: 1-khxh/ddb16-3.svg | Tóm tắt bằng hình: Buổi sáng, Buổi trưa, Buổi chiều, Buổi tối.
+HINH: 1-khxh/ddb16-2.svg | Tóm tắt bằng hình: Buổi sáng, Buổi trưa, Buổi chiều, Buổi tối.
+HINH: 1-khxh/ddb16-3.svg | Sắp xếp các việc trong ngày của em.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2087,13 +2087,13 @@ MT: Nắm được: không tự ý lấy đồ của người khác.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Không tự ý lấy đồ của người khác
 - Đồ của ai người đó **có quyền** quyết định.
-HINH: 1-khxh/ddb21-1.svg | Sắp xếp các bước khi mượn đồ của bạn.
 LT: 2. Ghi nhớ nhanh
 - **Hỏi mượn**: “Bạn cho tớ mượn nhé?”.
 - **Giữ gìn**: dùng cẩn thận đồ đã mượn.
 - **Trả lại**: đúng hẹn và cảm ơn.
 - **Tự ý lấy**: là việc làm sai.
-HINH: 1-khxh/ddb21-2.svg | Tóm tắt bằng hình: Hỏi mượn, Giữ gìn, Trả lại, Tự ý lấy.
+HINH: 1-khxh/ddb21-1.svg | Tóm tắt bằng hình: Hỏi mượn, Giữ gìn, Trả lại, Tự ý lấy.
+HINH: 1-khxh/ddb21-2.svg | Sắp xếp các bước khi mượn đồ của bạn.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2360,13 +2360,13 @@ MT: Nắm được: nguyên nhân bỏng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên nhân bỏng
 - Chạm vào vật **nóng**, nghịch lửa, đổ nước sôi.
-HINH: 1-khxh/ddb26-1.svg | Sắp xếp các việc khi bị bỏng nhẹ.
 LT: 2. Ghi nhớ nhanh
 - **Nước sôi, canh nóng**: gây bỏng.
 - **Bàn là, bô xe máy**: rất nóng, không chạm.
 - **Lửa, diêm**: không nghịch.
 - **Nước mát sạch**: xả lên vết bỏng 15 – 20 phút.
-HINH: 1-khxh/ddb26-2.svg | Tóm tắt bằng hình: Nước sôi, canh nóng, Bàn là, bô xe máy, Lửa, diêm, Nước mát sạch.
+HINH: 1-khxh/ddb26-1.svg | Tóm tắt bằng hình: Nước sôi, canh nóng, Bàn là, bô xe máy, Lửa, diêm, Nước mát sạch.
+HINH: 1-khxh/ddb26-2.svg | Sắp xếp các việc khi bị bỏng nhẹ.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2581,14 +2581,14 @@ MT: Nắm được: phòng, tránh xâm hại.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phòng, tránh xâm hại
 - Không đi một mình nơi vắng, **không nhận quà của người lạ**, không cho người khác chạm vùng riêng tư.
-HINH: 1-khxh/ddb30-1.svg | Sắp xếp các việc cần làm khi có người làm em sợ.
 LT: 2. Ghi nhớ nhanh
 - **Vùng đồ bơi che**: không ai được tự ý chạm vào.
 - **Nói “Không!”**: hét to khi thấy sợ.
 - **Bỏ chạy**: đến chỗ đông người.
 - **Kể lại**: với bố mẹ, thầy cô.
 - **Số 111**: tổng đài bảo vệ trẻ em.
-HINH: 1-khxh/ddb30-2.svg | Tóm tắt bằng hình: Vùng đồ bơi che, Nói “Không!”, Bỏ chạy, Kể lại, Số 111.
+HINH: 1-khxh/ddb30-1.svg | Tóm tắt bằng hình: Vùng đồ bơi che, Nói “Không!”, Bỏ chạy, Kể lại, Số 111.
+HINH: 1-khxh/ddb30-2.svg | Sắp xếp các việc cần làm khi có người làm em sợ.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

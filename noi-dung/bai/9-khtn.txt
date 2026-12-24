@@ -8,7 +8,6 @@ MT: Nắm được: một số dụng cụ, hóa chất; viết và trình bày 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Một số dụng cụ, hóa chất
 - Dụng cụ thí nghiệm quang học, điện từ, dụng cụ đun hóa chất, tiêu bản nhiễm sắc thể. Hóa chất: đọc **nhãn cảnh báo**.
-HINH: 9-khtn/b1-1.svg | Các bước chuẩn bị bài thuyết trình khoa học.
 LT: 2. Viết và trình bày báo cáo
 - Cấu trúc: tiêu đề – tóm tắt – giới thiệu – phương pháp – **kết quả – thảo luận** – kết luận – tài liệu tham khảo.
 LT: 3. Ghi nhớ nhanh
@@ -17,7 +16,8 @@ LT: 3. Ghi nhớ nhanh
 - **Hóa chất dễ cháy, độc**: dùng lượng nhỏ, trong tủ hút, có bảo hộ.
 - **Bài báo cáo khoa học**: tên, tóm tắt, giới thiệu, phương pháp, kết quả, thảo luận, kết luận, tài liệu tham khảo.
 - **Bài thuyết trình**: ngắn gọn, nhiều hình ảnh, ít chữ.
-HINH: 9-khtn/b1-2.svg | Tóm tắt bằng hình: Nguồn sáng, bán trụ, thấu kính, Điện kế, đồng hồ đo điện đa năng, Hóa chất dễ cháy, độc, Bài báo cáo khoa học, Bài thuyết trình.
+HINH: 9-khtn/b1-1.svg | Tóm tắt bằng hình: Nguồn sáng, bán trụ, thấu kính, Điện kế, đồng hồ đo điện đa năng, Hóa chất dễ cháy, độc, Bài báo cáo khoa học, Bài thuyết trình.
+HINH: 9-khtn/b1-2.svg | Các bước chuẩn bị bài thuyết trình khoa học.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -365,7 +365,6 @@ MT: Nắm được: đường truyền của tia sáng qua lăng kính; màu s�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đường truyền của tia sáng qua lăng kính
 - Tia ló bị **lệch về phía đáy** lăng kính. Tia tím lệch **nhiều nhất**, tia đỏ lệch **ít nhất**.
-HINH: 9-khtn/b7-1.svg | Thứ tự các màu trong quang phổ từ lệch ít đến lệch nhiều.
 LT: 2. Màu sắc của vật
 - Vật màu đỏ dưới ánh sáng trắng **phản xạ** ánh sáng đỏ, hấp thụ các màu khác. Vật trắng phản xạ mọi màu.
 LT: 3. Ghi nhớ nhanh
@@ -374,7 +373,8 @@ LT: 3. Ghi nhớ nhanh
 - **Ánh sáng đơn sắc**: có một màu nhất định, không bị tán sắc.
 - **Màu của vật**: màu của ánh sáng mà vật phản xạ (truyền qua).
 - **Vật màu đen**: hấp thụ hầu hết ánh sáng chiếu tới.
-HINH: 9-khtn/b7-2.svg | Tóm tắt bằng hình: Lăng kính, Tán sắc ánh sáng, Ánh sáng đơn sắc, Màu của vật, Vật màu đen.
+HINH: 9-khtn/b7-1.svg | Tóm tắt bằng hình: Lăng kính, Tán sắc ánh sáng, Ánh sáng đơn sắc, Màu của vật, Vật màu đen.
+HINH: 9-khtn/b7-2.svg | Thứ tự các màu trong quang phổ từ lệch ít đến lệch nhiều.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -489,9 +489,9 @@ MT: Nắm được: cơ sở lí thuyết; tiến hành.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cơ sở lí thuyết
 - Khi vật cách thấu kính hội tụ **2f**, ảnh thật cách thấu kính 2f và **bằng vật**: d + d' = 4f ⇒ **f = (d + d')/4**.
-HINH: 9-khtn/b9-1.svg | Đo tiêu cự của thấu kính hội tụ.
 LT: 2. Tiến hành
 - Đặt vật, màn sát thấu kính, dịch **đồng thời** vật và màn ra xa với khoảng cách bằng nhau đến khi ảnh rõ và cao bằng vật.
+HINH: 9-khtn/b9-1.svg | Đo tiêu cự của thấu kính hội tụ.
 LT: 3. Ghi nhớ nhanh
 - **Dụng cụ**: nguồn sáng, vật sáng hình chữ F, thấu kính, màn, giá quang học.
 - **Vị trí đặc biệt**: d bằng d' bằng 2f thì ảnh bằng vật.
@@ -1081,7 +1081,6 @@ MT: Nắm được: xây dựng dãy hoạt động hóa học; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Xây dựng dãy hoạt động hóa học
 - Dựa trên thí nghiệm: Fe đẩy Cu; Cu đẩy Ag; Fe đẩy H₂ khỏi acid còn Cu thì không; Na phản ứng mạnh với nước.
-HINH: 9-khtn/b19-1.svg | Sắp xếp theo mức độ hoạt động hóa học giảm dần.
 LT: 2. Ý nghĩa
 - Dự đoán phản ứng của kim loại với **nước, acid, dung dịch muối**.
 LT: 3. Ghi nhớ nhanh
@@ -1090,7 +1089,8 @@ LT: 3. Ghi nhớ nhanh
 - **Đứng trước Mg**: phản ứng với nước ở điều kiện thường giải phóng H₂ (K, Na, Ca).
 - **Đứng trước H**: phản ứng với dung dịch HCl, H₂SO₄ loãng giải phóng H₂.
 - **Từ Mg trở đi**: kim loại đứng trước đẩy kim loại đứng sau ra khỏi dung dịch muối.
-HINH: 9-khtn/b19-2.svg | Tóm tắt bằng hình: Dãy hoạt động hóa học, Từ trái sang phải, Đứng trước Mg, Đứng trước H, Từ Mg trở đi.
+HINH: 9-khtn/b19-1.svg | Tóm tắt bằng hình: Dãy hoạt động hóa học, Từ trái sang phải, Đứng trước Mg, Đứng trước H, Từ Mg trở đi.
+HINH: 9-khtn/b19-2.svg | Sắp xếp theo mức độ hoạt động hóa học giảm dần.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1148,7 +1148,6 @@ MT: Nắm được: tách kim loại; hợp kim.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tách kim loại
 - Nhôm: 2Al₂O₃ → 4Al + 3O₂ (điện phân nóng chảy có cryolite). Sắt: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Kẽm: ZnO + C → Zn + CO.
-HINH: 9-khtn/b20-1.svg | Sản xuất gang trong lò cao.
 LT: 2. Hợp kim
 - Hợp kim thường **cứng hơn, bền hơn** kim loại nguyên chất: **duralumin** nhẹ, bền (máy bay); **thép không gỉ** (inox) chứa Cr, Ni.
 LT: 3. Ghi nhớ nhanh
@@ -1158,7 +1157,8 @@ LT: 3. Ghi nhớ nhanh
 - **Gang**: hợp kim Fe với 2% – 5% C, cứng, giòn.
 - **Thép**: hợp kim Fe với dưới 2% C, cứng, đàn hồi.
 - **Hợp kim**: vật liệu kim loại chứa ít nhất một kim loại cơ bản và nguyên tố khác.
-HINH: 9-khtn/b20-2.svg | Tóm tắt bằng hình: Điện phân nóng chảy, Nhiệt luyện, Thủy luyện, Gang, Thép, Hợp kim.
+HINH: 9-khtn/b20-1.svg | Tóm tắt bằng hình: Điện phân nóng chảy, Nhiệt luyện, Thủy luyện, Gang, Thép, Hợp kim.
+HINH: 9-khtn/b20-2.svg | Sản xuất gang trong lò cao.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1984,7 +1984,6 @@ MT: Nắm được: khai thác đá vôi; công nghiệp silicate.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khai thác đá vôi
 - Dùng làm vật liệu xây dựng, sản xuất vôi, xi măng, khử chua đất, luyện gang. Tác động: phá cảnh quan, bụi, tiếng ồn.
-HINH: 9-khtn/b34-1.svg | Sản xuất đồ gốm.
 LT: 2. Công nghiệp silicate
 - Nung nguyên liệu ở **nhiệt độ cao**: xi măng khoảng 1 400 – 1 500°C.
 LT: 3. Ghi nhớ nhanh
@@ -1994,7 +1993,8 @@ LT: 3. Ghi nhớ nhanh
 - **Thủy tinh thường**: từ cát trắng, đá vôi, soda.
 - **Xi măng**: từ đá vôi, đất sét, quặng sắt.
 - **Công nghiệp silicate**: sản xuất gốm sứ, thủy tinh, xi măng.
-HINH: 9-khtn/b34-2.svg | Tóm tắt bằng hình: Đá vôi, Nung vôi, Gốm, sứ, Thủy tinh thường, Xi măng, Công nghiệp silicate.
+HINH: 9-khtn/b34-1.svg | Tóm tắt bằng hình: Đá vôi, Nung vôi, Gốm, sứ, Thủy tinh thường, Xi măng, Công nghiệp silicate.
+HINH: 9-khtn/b34-2.svg | Sản xuất đồ gốm.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2340,7 +2340,6 @@ MT: Nắm được: mã di truyền và dịch mã; mối quan hệ gene – tí
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Mã di truyền và dịch mã
 - tRNA mang amino acid, **anticodon** khớp với **codon** trên mRNA theo nguyên tắc bổ sung.
-HINH: 9-khtn/b40-1.svg | Mối quan hệ từ gene đến tính trạng.
 LT: 2. Mối quan hệ gene – tính trạng
 - Trình tự nucleotide trên DNA quy định trình tự trên **mRNA**, quy định trình tự **amino acid** trong protein, từ đó biểu hiện **tính trạng**.
 LT: 3. Ghi nhớ nhanh
@@ -2349,7 +2348,8 @@ LT: 3. Ghi nhớ nhanh
 - **AUG**: bộ ba mở đầu, mã hóa methionine.
 - **Dịch mã**: tổng hợp chuỗi polypeptide tại ribosome.
 - **Từ gene đến tính trạng**: DNA → mRNA → protein → tính trạng.
-HINH: 9-khtn/b40-2.svg | Tóm tắt bằng hình: Mã di truyền, 64 bộ ba, AUG, Dịch mã, Từ gene đến tính trạng.
+HINH: 9-khtn/b40-1.svg | Tóm tắt bằng hình: Mã di truyền, 64 bộ ba, AUG, Dịch mã, Từ gene đến tính trạng.
+HINH: 9-khtn/b40-2.svg | Mối quan hệ từ gene đến tính trạng.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2817,7 +2817,6 @@ MT: Nắm được: ứng dụng; đạo đức sinh học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ứng dụng
 - Trong **nông nghiệp, y tế, pháp y, bảo vệ môi trường, an toàn sinh học**.
-HINH: 9-khtn/b48-1.svg | Tạo vi khuẩn sản xuất insulin người.
 LT: 2. Đạo đức sinh học
 - Các quy tắc ứng xử phù hợp trong nghiên cứu và ứng dụng: tôn trọng con người, tránh rủi ro cho sức khỏe, môi trường.
 LT: 3. Ghi nhớ nhanh
@@ -2827,7 +2826,8 @@ LT: 3. Ghi nhớ nhanh
 - **Pháp y**: xác định danh tính, huyết thống bằng DNA.
 - **Làm sạch môi trường**: vi khuẩn phân giải dầu tràn.
 - **Đạo đức sinh học**: không nhân bản vô tính người, dán nhãn sản phẩm biến đổi gene.
-HINH: 9-khtn/b48-2.svg | Tóm tắt bằng hình: Công nghệ di truyền, Nông nghiệp, Y tế, Pháp y, Làm sạch môi trường, Đạo đức sinh học.
+HINH: 9-khtn/b48-1.svg | Tóm tắt bằng hình: Công nghệ di truyền, Nông nghiệp, Y tế, Pháp y, Làm sạch môi trường, Đạo đức sinh học.
+HINH: 9-khtn/b48-2.svg | Tạo vi khuẩn sản xuất insulin người.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2999,7 +2999,6 @@ MT: Nắm được: sự phát sinh sự sống; sự phát triển sự sống 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự phát sinh sự sống
 - Ba giai đoạn: **tiến hóa hóa học → tiền sinh học → sinh học**.
-HINH: 9-khtn/b51-1.svg | Các giai đoạn phát sinh loài người.
 LT: 2. Sự phát triển sự sống và loài người
 - Đại Cổ sinh: sinh vật lên cạn; đại Trung sinh: **khủng long**, thực vật hạt trần; đại Tân sinh: thú, thực vật hạt kín, **loài người**.
 LT: 3. Ghi nhớ nhanh
@@ -3008,7 +3007,8 @@ LT: 3. Ghi nhớ nhanh
 - **Tiến hóa sinh học**: từ tế bào nhân sơ đến nhân thực, đa bào.
 - **Sinh vật nhân thực**: xuất hiện khoảng 2,1 tỉ năm trước (đơn bào).
 - **Loài người Homo sapiens**: xuất hiện khoảng 200 000 – 300 000 năm trước ở châu Phi.
-HINH: 9-khtn/b51-2.svg | Tóm tắt bằng hình: Tiến hóa hóa học, Tiến hóa tiền sinh học, Tiến hóa sinh học, Sinh vật nhân thực, Loài người Homo sapiens.
+HINH: 9-khtn/b51-1.svg | Tóm tắt bằng hình: Tiến hóa hóa học, Tiến hóa tiền sinh học, Tiến hóa sinh học, Sinh vật nhân thực, Loài người Homo sapiens.
+HINH: 9-khtn/b51-2.svg | Các giai đoạn phát sinh loài người.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

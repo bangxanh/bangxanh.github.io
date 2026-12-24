@@ -477,14 +477,14 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Cơ quan tuần hoàn
 - Gồm **tim** và các **mạch máu** (động mạch, tĩnh mạch, mao mạch).
 - Tim co bóp đưa máu mang **ô-xi và chất dinh dưỡng** đi nuôi cơ thể, mang **chất thải** đến cơ quan bài tiết.
-HINH: 3-khtn/b20-1.svg | Đường đi của máu nuôi cơ thể.
 LT: 2. Ghi nhớ nhanh
 - **Tim**: co bóp đẩy máu đi khắp cơ thể.
 - **Mạch máu**: đường ống dẫn máu.
 - **Động mạch**: đưa máu từ tim đến các cơ quan.
 - **Tĩnh mạch**: đưa máu từ các cơ quan về tim.
 - **Mao mạch**: mạch rất nhỏ nối động mạch và tĩnh mạch.
-HINH: 3-khtn/b20-2.svg | Tóm tắt bằng hình: Tim, Mạch máu, Động mạch, Tĩnh mạch, Mao mạch.
+HINH: 3-khtn/b20-1.svg | Tóm tắt bằng hình: Tim, Mạch máu, Động mạch, Tĩnh mạch, Mao mạch.
+HINH: 3-khtn/b20-2.svg | Đường đi của máu nuôi cơ thể.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -779,12 +779,13 @@ LT: 2. Cơ quan tuần hoàn
 - **Tĩnh mạch**: đưa máu từ các cơ quan về tim.
 - **Mao mạch**: mạch rất nhỏ nối động mạch và tĩnh mạch.
 HINH: 3-khtn/b25-2.svg | Tóm tắt bằng hình: Tim, Mạch máu, Động mạch, Tĩnh mạch, Mao mạch.
+HINH: 3-khtn/b25-3.svg | Đường đi của máu nuôi cơ thể.
 LT: 3. Cơ quan thần kinh
 - **Não**: trung ương, điều khiển mọi hoạt động.
 - **Tủy sống**: nằm trong cột sống, dẫn truyền tín hiệu.
 - **Dây thần kinh**: nối não, tủy sống với các cơ quan.
 - **Phản xạ**: phản ứng nhanh trước kích thích.
-HINH: 3-khtn/b25-3.svg | Tóm tắt bằng hình: Não, Tủy sống, Dây thần kinh, Phản xạ.
+HINH: 3-khtn/b25-4.svg | Tóm tắt bằng hình: Não, Tủy sống, Dây thần kinh, Phản xạ.
 LT: 4. Thu thập thông tin về các chất và hoạt động có hại cho sức khỏe
 - **Thuốc lá**: gây bệnh phổi, tim, ung thư.
 - **Rượu, bia**: hại gan, não, dễ gây tai nạn.

@@ -138,9 +138,9 @@ MT: Nắm được: đặc điểm; tác phẩm tiêu biểu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm
 - Có **cốt lõi lịch sử** và **yếu tố tưởng tượng, kì ảo**
-HINH: 6-van/b3-1.svg | Sắp xếp các sự việc trong truyện Thánh Gióng.
 LT: 2. Tác phẩm tiêu biểu
 - *Thánh Gióng*: sức mạnh chống giặc; *Sơn Tinh, Thủy Tinh*: giải thích lũ lụt, ước mơ **chế ngự thiên tai**; *Bánh chưng, bánh giầy*: phong tục ngày Tết
+HINH: 6-van/b3-1.svg | Sắp xếp các sự việc trong truyện Thánh Gióng.
 LT: 3. Ghi nhớ nhanh
 - **Truyền thuyết**: truyện dân gian kể về sự kiện, nhân vật liên quan đến lịch sử.
 - **Yếu tố kì ảo**: chi tiết hoang đường, tạo vẻ thiêng liêng.
@@ -206,9 +206,9 @@ MT: Nắm được: đặc điểm; tác phẩm tiêu biểu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm
 - Nhân vật chia **hai tuyến thiện – ác**; cốt truyện theo trình tự thời gian
-HINH: 6-van/b4-1.svg | Sắp xếp các thử thách của Thạch Sanh.
 LT: 2. Tác phẩm tiêu biểu
 - *Thạch Sanh* (dũng sĩ), *Cây khế* (người em, bài học về lòng **tham**), *Em bé thông minh*, *Vua chích chòe* (Grim)
+HINH: 6-van/b4-1.svg | Sắp xếp các thử thách của Thạch Sanh.
 LT: 3. Ghi nhớ nhanh
 - **Truyện cổ tích**: kể về số phận nhân vật quen thuộc: mồ côi, người em, dũng sĩ, người thông minh.
 - **Yếu tố kì ảo**: bụt, chim thần, vật thần kì giúp người tốt.
@@ -514,7 +514,6 @@ MT: Nắm được: cách triển khai; đọc hiểu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cách triển khai
 - **Trình tự thời gian** (trước, trong, sau) hoặc **quan hệ nhân quả**
-HINH: 6-van/b9-1.svg | Sắp xếp thông tin thuật lại lễ khai giảng theo trình tự thời gian.
 LT: 2. Đọc hiểu
 - Trả lời câu hỏi **5W1H**; kiểm tra nguồn tin; phân biệt sự thật và ý kiến
 LT: 3. Ghi nhớ nhanh
@@ -523,7 +522,8 @@ LT: 3. Ghi nhớ nhanh
 - **Nhan đề, sa pô, đề mục**: giúp nắm nhanh nội dung.
 - **Trình tự**: thời gian hoặc nguyên nhân – kết quả.
 - **Phương tiện phi ngôn ngữ**: ảnh, sơ đồ, số liệu.
-HINH: 6-van/b9-2.svg | Tóm tắt bằng hình: Văn bản thông tin, Thuật lại sự kiện, Nhan đề, sa pô, đề mục, Trình tự, Phương tiện phi ngôn ngữ.
+HINH: 6-van/b9-1.svg | Tóm tắt bằng hình: Văn bản thông tin, Thuật lại sự kiện, Nhan đề, sa pô, đề mục, Trình tự, Phương tiện phi ngôn ngữ.
+HINH: 6-van/b9-2.svg | Sắp xếp thông tin thuật lại lễ khai giảng theo trình tự thời gian.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -985,13 +985,13 @@ MT: Nắm được: cách viết.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cách viết
 - Nêu **cảm xúc cụ thể** gắn với từ ngữ, hình ảnh, vần nhịp
-HINH: 6-van/b17-1.svg | Sắp xếp các phần của đoạn văn ghi lại cảm xúc về bài thơ.
 LT: 2. Ghi nhớ nhanh
 - **Yêu cầu**: đoạn văn, giới thiệu bài thơ, tác giả, nêu cảm xúc.
 - **Mở đoạn**: tên bài, tác giả, cảm xúc chung.
 - **Thân đoạn**: cảm xúc về nội dung, nghệ thuật, dẫn từ ngữ.
 - **Kết đoạn**: khái quát cảm xúc, ý nghĩa.
-HINH: 6-van/b17-2.svg | Tóm tắt bằng hình: Yêu cầu, Mở đoạn, Thân đoạn, Kết đoạn.
+HINH: 6-van/b17-1.svg | Tóm tắt bằng hình: Yêu cầu, Mở đoạn, Thân đoạn, Kết đoạn.
+HINH: 6-van/b17-2.svg | Sắp xếp các phần của đoạn văn ghi lại cảm xúc về bài thơ.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

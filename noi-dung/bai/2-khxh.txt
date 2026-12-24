@@ -123,14 +123,14 @@ MT: Nắm được: nguyên nhân ngộ độc.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên nhân ngộ độc
 - Ăn uống đồ **hỏng, nhầm hóa chất, thuốc** quá hạn.
-HINH: 2-khxh/b3-1.svg | Sắp xếp việc cần làm khi có người bị ngộ độc.
 LT: 2. Ghi nhớ nhanh
 - **Nguyên nhân**: thức ăn ôi thiu, nhầm thuốc, hóa chất.
 - **Để riêng hóa chất**: có nhãn, xa tầm tay trẻ em.
 - **Thuốc**: chỉ uống khi người lớn cho.
 - **Dấu hiệu**: đau bụng, nôn, chóng mặt.
 - **Gọi 115**: khi bị ngộ độc.
-HINH: 2-khxh/b3-2.svg | Tóm tắt bằng hình: Nguyên nhân, Để riêng hóa chất, Thuốc, Dấu hiệu, Gọi 115.
+HINH: 2-khxh/b3-1.svg | Tóm tắt bằng hình: Nguyên nhân, Để riêng hóa chất, Thuốc, Dấu hiệu, Gọi 115.
+HINH: 2-khxh/b3-2.svg | Sắp xếp việc cần làm khi có người bị ngộ độc.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -255,6 +255,7 @@ LT: 3. Phòng tránh ngộ độc khi ở nhà
 - **Dấu hiệu**: đau bụng, nôn, chóng mặt.
 - **Gọi 115**: khi bị ngộ độc.
 HINH: 2-khxh/b5-3.svg | Tóm tắt bằng hình: Nguyên nhân, Để riêng hóa chất, Thuốc, Dấu hiệu, Gọi 115.
+HINH: 2-khxh/b5-4.svg | Sắp xếp việc cần làm khi có người bị ngộ độc.
 LT: 4. Giữ sạch nhà ở
 - **Quét, lau nhà**: sạch bụi.
 - **Rửa bát**: ngay sau khi ăn.
@@ -509,13 +510,13 @@ MT: Nắm được: giữ vệ sinh trường học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Giữ vệ sinh trường học
 - Bỏ rác **đúng nơi**, trực nhật, chăm bồn hoa.
-HINH: 2-khxh/b9-1.svg | Sắp xếp các bước vệ sinh lớp học.
 LT: 2. Ghi nhớ nhanh
 - **Nhặt rác**: sau giờ chơi, sau sự kiện.
 - **Găng tay, khẩu trang**: dùng khi dọn vệ sinh.
 - **Phân loại**: giấy, nhựa, rác hữu cơ.
 - **Tưới cây**: cho trường xanh.
-HINH: 2-khxh/b9-2.svg | Tóm tắt bằng hình: Nhặt rác, Găng tay, khẩu trang, Phân loại, Tưới cây.
+HINH: 2-khxh/b9-1.svg | Tóm tắt bằng hình: Nhặt rác, Găng tay, khẩu trang, Phân loại, Tưới cây.
+HINH: 2-khxh/b9-2.svg | Sắp xếp các bước vệ sinh lớp học.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -723,13 +724,13 @@ MT: Nắm được: lựa chọn hàng hóa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lựa chọn hàng hóa
 - Phù hợp về **giá cả và chất lượng**.
-HINH: 2-khxh/b12-1.svg | Sắp xếp các bước mua hàng.
 LT: 2. Ghi nhớ nhanh
 - **Liệt kê**: những thứ cần mua trước khi đi.
 - **Xem hạn sử dụng**: chọn hàng còn hạn.
 - **So sánh giá**: chọn hàng phù hợp số tiền.
 - **Tiền thừa**: nhận lại và kiểm tra cẩn thận.
-HINH: 2-khxh/b12-2.svg | Tóm tắt bằng hình: Liệt kê, Xem hạn sử dụng, So sánh giá, Tiền thừa.
+HINH: 2-khxh/b12-1.svg | Tóm tắt bằng hình: Liệt kê, Xem hạn sử dụng, So sánh giá, Tiền thừa.
+HINH: 2-khxh/b12-2.svg | Sắp xếp các bước mua hàng.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -900,13 +901,14 @@ LT: 2. Thực hành mua bán hàng hóa
 - **So sánh giá**: chọn hàng phù hợp số tiền.
 - **Tiền thừa**: nhận lại và kiểm tra cẩn thận.
 HINH: 2-khxh/b15-2.svg | Tóm tắt bằng hình: Liệt kê, Xem hạn sử dụng, So sánh giá, Tiền thừa.
+HINH: 2-khxh/b15-3.svg | Sắp xếp các bước mua hàng.
 LT: 3. Hoạt động giao thông
 - **Đường bộ**: ô tô, xe máy, xe đạp.
 - **Đường sắt**: tàu hỏa.
 - **Đường thủy**: thuyền, tàu, phà.
 - **Đường hàng không**: máy bay.
 - **Biển báo**: chỉ dẫn, cấm, nguy hiểm.
-HINH: 2-khxh/b15-3.svg | Tóm tắt bằng hình: Đường bộ, Đường sắt, Đường thủy, Đường hàng không, Biển báo.
+HINH: 2-khxh/b15-4.svg | Tóm tắt bằng hình: Đường bộ, Đường sắt, Đường thủy, Đường hàng không, Biển báo.
 LT: 4. Cùng tham gia giao thông
 - **Xe máy**: đội mũ, ôm chắc người lái.
 - **Xe buýt**: chờ xe dừng hẳn, không thò tay ra ngoài.
@@ -1273,13 +1275,13 @@ MT: Nắm được: vì sao cần nhận lỗi, sửa lỗi?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần nhận lỗi, sửa lỗi?
 - Giúp em **tiến bộ**, được mọi người tin yêu, tha thứ.
-HINH: 2-khxh/ddb6-1.svg | Sắp xếp các bước nhận và sửa lỗi.
 LT: 2. Ghi nhớ nhanh
 - **Nhận lỗi**: tự giác nói ra lỗi của mình.
 - **Xin lỗi**: chân thành.
 - **Sửa lỗi**: khắc phục hậu quả.
 - **Bài học**: không lặp lại lỗi.
-HINH: 2-khxh/ddb6-2.svg | Tóm tắt bằng hình: Nhận lỗi, Xin lỗi, Sửa lỗi, Bài học.
+HINH: 2-khxh/ddb6-1.svg | Tóm tắt bằng hình: Nhận lỗi, Xin lỗi, Sửa lỗi, Bài học.
+HINH: 2-khxh/ddb6-2.svg | Sắp xếp các bước nhận và sửa lỗi.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1496,14 +1498,14 @@ MT: Nắm được: vì sao cần kiềm chế?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần kiềm chế?
 - Nóng giận dễ **nói, làm điều sai**, gây tổn thương.
-HINH: 2-khxh/ddb10-1.svg | Sắp xếp các việc nên làm khi đang tức giận.
 LT: 2. Ghi nhớ nhanh
 - **Hít thở sâu**: giúp bình tĩnh.
 - **Đếm 1 đến 10**: dừng lại trước khi nói.
 - **Đi chỗ khác**: tránh cãi nhau.
 - **Chia sẻ**: nói với người tin tưởng.
 - **Vẽ, nghe nhạc**: làm dịu cảm xúc.
-HINH: 2-khxh/ddb10-2.svg | Tóm tắt bằng hình: Hít thở sâu, Đếm 1 đến 10, Đi chỗ khác, Chia sẻ, Vẽ, nghe nhạc.
+HINH: 2-khxh/ddb10-1.svg | Tóm tắt bằng hình: Hít thở sâu, Đếm 1 đến 10, Đi chỗ khác, Chia sẻ, Vẽ, nghe nhạc.
+HINH: 2-khxh/ddb10-2.svg | Sắp xếp các việc nên làm khi đang tức giận.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1665,13 +1667,13 @@ MT: Nắm được: tình huống cần hỗ trợ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tình huống cần hỗ trợ
 - **Bị lạc, bị người lạ làm phiền**, bị ngã, mất đồ.
-HINH: 2-khxh/ddb13-1.svg | Sắp xếp việc cần làm khi bị lạc.
 LT: 2. Ghi nhớ nhanh
 - **Đứng yên tại chỗ**: để bố mẹ dễ tìm.
 - **Nhân viên, bảo vệ, công an**: người có thể giúp.
 - **Số điện thoại**: của bố mẹ, em cần nhớ.
 - **Không đi theo người lạ**: dù họ nói biết bố mẹ.
-HINH: 2-khxh/ddb13-2.svg | Tóm tắt bằng hình: Đứng yên tại chỗ, Nhân viên, bảo vệ, công an, Số điện thoại, Không đi theo người lạ.
+HINH: 2-khxh/ddb13-1.svg | Tóm tắt bằng hình: Đứng yên tại chỗ, Nhân viên, bảo vệ, công an, Số điện thoại, Không đi theo người lạ.
+HINH: 2-khxh/ddb13-2.svg | Sắp xếp việc cần làm khi bị lạc.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

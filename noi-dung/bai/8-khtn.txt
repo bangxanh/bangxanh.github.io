@@ -9,7 +9,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Nhận biết hóa chất và quy tắc sử dụng an toàn
 - Hóa chất đựng trong lọ kín **có dán nhãn**; không dùng hóa chất mất nhãn.
 - Không ngửi trực tiếp, không nếm, không dùng tay lấy hóa chất; hóa chất dùng xong **không đổ lại** bình chứa.
-HINH: 8-khtn/b1-1.svg | Đun nóng hóa chất trong ống nghiệm.
 LT: 2. Một số dụng cụ, thiết bị
 - Khi đun ống nghiệm: hơ nóng đều, để **nghiêng khoảng 60°**, miệng ống hướng về nơi không có người. Lấy chất lỏng bằng **ống hút nhỏ giọt**, chất rắn bằng **thìa**.
 LT: 3. Ghi nhớ nhanh
@@ -19,7 +18,8 @@ LT: 3. Ghi nhớ nhanh
 - **Máy đo pH**: xác định pH của dung dịch.
 - **Ampe kế, vôn kế**: đo cường độ dòng điện, hiệu điện thế.
 - **Kính bảo hộ**: bảo vệ mắt khi làm thí nghiệm.
-HINH: 8-khtn/b1-2.svg | Tóm tắt bằng hình: Nhãn hóa chất, Ống nghiệm, Đèn cồn, Máy đo pH, Ampe kế, vôn kế, Kính bảo hộ.
+HINH: 8-khtn/b1-1.svg | Tóm tắt bằng hình: Nhãn hóa chất, Ống nghiệm, Đèn cồn, Máy đo pH, Ampe kế, vôn kế, Kính bảo hộ.
+HINH: 8-khtn/b1-2.svg | Đun nóng hóa chất trong ống nghiệm.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -272,7 +272,6 @@ MT: Nắm được: định luật bảo toàn khối lượng; phương trình 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định luật bảo toàn khối lượng
 - A + B → C + D thì **m_A + m_B = m_C + m_D**.
-HINH: 8-khtn/b5-1.svg | Các bước lập phương trình hóa học.
 LT: 2. Phương trình hóa học
 - Lập theo ba bước. Tỉ lệ hệ số = **tỉ lệ số mol, số phân tử** các chất.
 LT: 3. Ghi nhớ nhanh
@@ -281,7 +280,8 @@ LT: 3. Ghi nhớ nhanh
 - **Phương trình hóa học**: biểu diễn ngắn gọn phản ứng bằng công thức hóa học.
 - **Hệ số cân bằng**: đặt trước công thức, không thay đổi chỉ số.
 - **Ý nghĩa PTHH**: cho biết tỉ lệ số mol các chất.
-HINH: 8-khtn/b5-2.svg | Tóm tắt bằng hình: Định luật bảo toàn khối lượng, Nguyên nhân, Phương trình hóa học, Hệ số cân bằng, Ý nghĩa PTHH.
+HINH: 8-khtn/b5-1.svg | Tóm tắt bằng hình: Định luật bảo toàn khối lượng, Nguyên nhân, Phương trình hóa học, Hệ số cân bằng, Ý nghĩa PTHH.
+HINH: 8-khtn/b5-2.svg | Các bước lập phương trình hóa học.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -341,7 +341,6 @@ MT: Nắm được: tính lượng chất theo phương trình hóa học; hiệ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tính lượng chất theo phương trình hóa học
 - Dựa vào **tỉ lệ mol** trong phương trình.
-HINH: 8-khtn/b6-1.svg | Các bước tính theo phương trình hóa học.
 LT: 2. Hiệu suất phản ứng
 - **H = m(thực tế)/m(lí thuyết)·100%**. Thực tế H thường nhỏ hơn 100% vì phản ứng không hoàn toàn, hao hụt.
 LT: 3. Ghi nhớ nhanh
@@ -350,7 +349,8 @@ LT: 3. Ghi nhớ nhanh
 - **Bước 3**: dùng tỉ lệ mol để tính số mol chất cần tìm.
 - **Bước 4**: đổi ra khối lượng hoặc thể tích.
 - **Hiệu suất H**: lượng thực tế chia lượng theo lí thuyết, nhân 100%.
-HINH: 8-khtn/b6-2.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Bước 4, Hiệu suất H.
+HINH: 8-khtn/b6-1.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Bước 4, Hiệu suất H.
+HINH: 8-khtn/b6-2.svg | Các bước tính theo phương trình hóa học.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -470,9 +470,9 @@ MT: Nắm được: khái niệm và tính chất; một số acid thông dụng
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm và tính chất
 - Dung dịch acid làm **quỳ tím hóa đỏ**; tác dụng với một số kim loại (Mg, Zn, Fe…) giải phóng **H₂**: Fe + 2HCl → FeCl₂ + H₂.
-HINH: 8-khtn/b8-1.svg | Pha loãng sulfuric acid đặc an toàn.
 LT: 2. Một số acid thông dụng
 - Pha loãng H₂SO₄ đặc: **rót từ từ acid vào nước**, không làm ngược lại vì tỏa nhiệt mạnh gây bắn acid.
+HINH: 8-khtn/b8-1.svg | Pha loãng sulfuric acid đặc an toàn.
 LT: 3. Ghi nhớ nhanh
 - **Acid**: phân tử có H liên kết với gốc acid, tan trong nước tạo ion H⁺.
 - **Quỳ tím**: acid làm quỳ tím chuyển đỏ.
@@ -840,7 +840,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Xác định D của vật hình hộp và chất lỏng
 - Khối hộp: đo a, b, c ⇒ V = a·b·c, cân m ⇒ **D = m/V**.
 - Chất lỏng: cân ống đong rỗng m₁, cân ống đong chứa chất lỏng m₂ ⇒ m = m₂ − m₁.
-HINH: 8-khtn/b14-1.svg | Xác định khối lượng riêng của hòn sỏi.
 LT: 2. Xác định D của vật không thấm nước, hình dạng bất kì
 - Đo thể tích nước trước V₁ và sau khi thả vật V₂: **V = V₂ − V₁**.
 LT: 3. Ghi nhớ nhanh
@@ -849,7 +848,8 @@ LT: 3. Ghi nhớ nhanh
 - **Ống đong**: đo thể tích chất lỏng.
 - **Phương pháp dời nước**: đo thể tích vật rắn không thấm nước, hình dạng bất kì.
 - **Đo nhiều lần**: lấy giá trị trung bình để giảm sai số.
-HINH: 8-khtn/b14-2.svg | Tóm tắt bằng hình: Cân, Thước, Ống đong, Phương pháp dời nước, Đo nhiều lần.
+HINH: 8-khtn/b14-1.svg | Tóm tắt bằng hình: Cân, Thước, Ống đong, Phương pháp dời nước, Đo nhiều lần.
+HINH: 8-khtn/b14-2.svg | Xác định khối lượng riêng của hòn sỏi.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1511,7 +1511,6 @@ MT: Nắm được: đo cường độ dòng điện; đo hiệu điện thế.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đo cường độ dòng điện
 - Mắc nguồn, công tắc, ampe kế, bóng đèn **nối tiếp**; đóng công tắc, đọc số chỉ, đo nhiều lần.
-HINH: 8-khtn/b25-1.svg | Các bước đo cường độ dòng điện qua bóng đèn.
 LT: 2. Đo hiệu điện thế
 - Mắc vôn kế **song song** hai đầu bóng đèn; so sánh với hiệu điện thế ghi trên nguồn.
 LT: 3. Ghi nhớ nhanh
@@ -1520,7 +1519,8 @@ LT: 3. Ghi nhớ nhanh
 - **Mắc vôn kế**: song song, cực (+) nối về phía cực (+) của nguồn.
 - **Đọc số chỉ**: nhìn thẳng góc với mặt số khi kim đã đứng yên.
 - **An toàn**: kiểm tra mạch trước khi đóng công tắc.
-HINH: 8-khtn/b25-2.svg | Tóm tắt bằng hình: Chọn thang đo, Mắc ampe kế, Mắc vôn kế, Đọc số chỉ, An toàn.
+HINH: 8-khtn/b25-1.svg | Tóm tắt bằng hình: Chọn thang đo, Mắc ampe kế, Mắc vôn kế, Đọc số chỉ, An toàn.
+HINH: 8-khtn/b25-2.svg | Các bước đo cường độ dòng điện qua bóng đèn.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1866,7 +1866,6 @@ MT: Nắm được: cấu tạo và chức năng; bảo vệ hệ vận động.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cấu tạo và chức năng
 - Xương – khớp – cơ hoạt động như **đòn bẩy**: khớp là điểm tựa, cơ tạo lực.
-HINH: 8-khtn/b31-1.svg | Sơ cứu người bị gãy xương cẳng tay.
 LT: 2. Bảo vệ hệ vận động
 - Ăn đủ **calcium, vitamin D**, vận động vừa sức, ngồi đúng tư thế, tắm nắng sớm.
 LT: 3. Ghi nhớ nhanh
@@ -1876,7 +1875,8 @@ LT: 3. Ghi nhớ nhanh
 - **Cơ vân**: bám vào xương, co duỗi kéo xương chuyển động.
 - **Loãng xương**: mật độ chất khoáng giảm, xương giòn, dễ gãy.
 - **Tật cong vẹo cột sống**: do ngồi sai tư thế, mang vác nặng.
-HINH: 8-khtn/b31-2.svg | Tóm tắt bằng hình: Bộ xương, Thành phần của xương, Khớp, Cơ vân, Loãng xương, Tật cong vẹo cột sống.
+HINH: 8-khtn/b31-1.svg | Tóm tắt bằng hình: Bộ xương, Thành phần của xương, Khớp, Cơ vân, Loãng xương, Tật cong vẹo cột sống.
+HINH: 8-khtn/b31-2.svg | Sơ cứu người bị gãy xương cẳng tay.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1990,9 +1990,9 @@ MT: Nắm được: máu và miễn dịch; hệ tuần hoàn.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Máu và miễn dịch
 - Kháng nguyên – kháng thể phản ứng **đặc hiệu**. Truyền máu phải **xét nghiệm nhóm máu** để tránh kết dính hồng cầu.
-HINH: 8-khtn/b33-1.svg | Vòng tuần hoàn nhỏ.
 LT: 2. Hệ tuần hoàn
 - Tim (4 ngăn) và mạch máu. **Vòng tuần hoàn nhỏ**: tim → phổi → tim. **Vòng tuần hoàn lớn**: tim → cơ quan → tim.
+HINH: 8-khtn/b33-1.svg | Vòng tuần hoàn nhỏ.
 LT: 3. Ghi nhớ nhanh
 - **Huyết tương**: vận chuyển chất dinh dưỡng, chất thải, chiếm khoảng 55% thể tích máu.
 - **Hồng cầu**: vận chuyển oxygen và carbon dioxide.
@@ -2056,7 +2056,6 @@ MT: Nắm được: cấu tạo và chức năng hệ hô hấp; bảo vệ hệ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cấu tạo và chức năng hệ hô hấp
 - Phổi có hàng trăm triệu **phế nang**, thành mỏng, mạng mao mạch dày đặc giúp trao đổi khí hiệu quả.
-HINH: 8-khtn/b34-1.svg | Hô hấp nhân tạo bằng cách thổi ngạt.
 LT: 2. Bảo vệ hệ hô hấp
 - Đeo khẩu trang nơi bụi, không hút thuốc, trồng cây, tập thở sâu, tiêm phòng.
 LT: 3. Ghi nhớ nhanh
@@ -2066,7 +2065,8 @@ LT: 3. Ghi nhớ nhanh
 - **Trao đổi khí ở phổi**: oxygen vào máu, carbon dioxide ra phế nang.
 - **Khói thuốc lá**: chứa nicotine, CO, chất gây ung thư.
 - **Hô hấp nhân tạo**: cứu người ngừng thở.
-HINH: 8-khtn/b34-2.svg | Tóm tắt bằng hình: Đường dẫn khí, Phế nang, Thông khí, Trao đổi khí ở phổi, Khói thuốc lá, Hô hấp nhân tạo.
+HINH: 8-khtn/b34-1.svg | Tóm tắt bằng hình: Đường dẫn khí, Phế nang, Thông khí, Trao đổi khí ở phổi, Khói thuốc lá, Hô hấp nhân tạo.
+HINH: 8-khtn/b34-2.svg | Hô hấp nhân tạo bằng cách thổi ngạt.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2121,7 +2121,6 @@ MT: Nắm được: hệ bài tiết nước tiểu; phòng bệnh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hệ bài tiết nước tiểu
 - Gồm **thận, ống dẫn nước tiểu, bóng đái, ống đái**. Mỗi nephron gồm **cầu thận** và **ống thận**.
-HINH: 8-khtn/b35-1.svg | Quá trình tạo thành nước tiểu.
 LT: 2. Phòng bệnh
 - Uống đủ nước, không nhịn tiểu, ăn ít mặn, không lạm dụng thuốc. Suy thận nặng cần **chạy thận nhân tạo** hoặc **ghép thận**.
 LT: 3. Ghi nhớ nhanh
@@ -2130,7 +2129,8 @@ LT: 3. Ghi nhớ nhanh
 - **Nephron**: đơn vị chức năng của thận, mỗi thận khoảng 1 triệu.
 - **Da, phổi**: cũng tham gia bài tiết: mồ hôi, carbon dioxide.
 - **Sỏi thận**: chất khoáng lắng đọng trong đường tiết niệu.
-HINH: 8-khtn/b35-2.svg | Tóm tắt bằng hình: Bài tiết, Thận, Nephron, Da, phổi, Sỏi thận.
+HINH: 8-khtn/b35-1.svg | Tóm tắt bằng hình: Bài tiết, Thận, Nephron, Da, phổi, Sỏi thận.
+HINH: 8-khtn/b35-2.svg | Quá trình tạo thành nước tiểu.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2242,7 +2242,6 @@ MT: Nắm được: hệ thần kinh; giác quan.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hệ thần kinh
 - Bảo vệ: ngủ đủ, học tập nghỉ ngơi hợp lí, **không dùng chất gây nghiện**.
-HINH: 8-khtn/b37-1.svg | Quá trình thu nhận ánh sáng của mắt.
 LT: 2. Giác quan
 - Đường truyền ánh sáng: giác mạc → thủy dịch → **thể thủy tinh** → dịch kính → **màng lưới**. Sóng âm: ống tai → màng nhĩ → chuỗi xương tai → **ốc tai**.
 LT: 3. Ghi nhớ nhanh
@@ -2252,7 +2251,8 @@ LT: 3. Ghi nhớ nhanh
 - **Tai**: tiếp nhận âm thanh qua ốc tai.
 - **Cận thị**: nhìn xa không rõ, đeo kính phân kì.
 - **Chất gây nghiện**: gây tổn thương hệ thần kinh.
-HINH: 8-khtn/b37-2.svg | Tóm tắt bằng hình: Hệ thần kinh, Chức năng, Mắt, Tai, Cận thị, Chất gây nghiện.
+HINH: 8-khtn/b37-1.svg | Tóm tắt bằng hình: Hệ thần kinh, Chức năng, Mắt, Tai, Cận thị, Chất gây nghiện.
+HINH: 8-khtn/b37-2.svg | Quá trình thu nhận ánh sáng của mắt.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2366,9 +2366,9 @@ MT: Nắm được: cấu tạo và chức năng của da; điều hòa thân nh
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cấu tạo và chức năng của da
 - Bảo vệ, điều hòa thân nhiệt, nhận biết kích thích, bài tiết mồ hôi.
-HINH: 8-khtn/b39-1.svg | Sơ cứu người bị cảm nóng (say nắng).
 LT: 2. Điều hòa thân nhiệt
 - Hệ **thần kinh** giữ vai trò chủ đạo. **Cảm nóng, cảm lạnh** xảy ra khi rối loạn điều hòa thân nhiệt.
+HINH: 8-khtn/b39-1.svg | Sơ cứu người bị cảm nóng (say nắng).
 LT: 3. Ghi nhớ nhanh
 - **Lớp biểu bì**: lớp ngoài cùng, có tầng sừng và tế bào sống.
 - **Lớp bì**: chứa mạch máu, tuyến mồ hôi, thụ quan, nang lông.
@@ -2666,7 +2666,6 @@ MT: Nắm được: khái niệm và thành phần; trao đổi chất và năng
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm và thành phần
 - Gồm thành phần **vô sinh** và **hữu sinh** (sản xuất, tiêu thụ, phân giải). Có hệ sinh thái **tự nhiên** và **nhân tạo**.
-HINH: 8-khtn/b44-1.svg | Chuỗi thức ăn trong hệ sinh thái đồng cỏ.
 LT: 2. Trao đổi chất và năng lượng
 - Vật chất được **tuần hoàn**; năng lượng truyền **một chiều**, giảm dần qua mỗi bậc dinh dưỡng (chỉ khoảng 10% được chuyển lên bậc sau).
 LT: 3. Ghi nhớ nhanh
@@ -2677,7 +2676,8 @@ LT: 3. Ghi nhớ nhanh
 - **Chuỗi thức ăn**: dãy các loài có quan hệ dinh dưỡng.
 - **Lưới thức ăn**: nhiều chuỗi thức ăn có mắt xích chung.
 - **Tháp sinh thái**: biểu diễn số lượng, sinh khối, năng lượng các bậc dinh dưỡng.
-HINH: 8-khtn/b44-2.svg | Tóm tắt bằng hình: Hệ sinh thái, Sinh vật sản xuất, Sinh vật tiêu thụ, Sinh vật phân giải, Chuỗi thức ăn, Lưới thức ăn.
+HINH: 8-khtn/b44-1.svg | Tóm tắt bằng hình: Hệ sinh thái, Sinh vật sản xuất, Sinh vật tiêu thụ, Sinh vật phân giải, Chuỗi thức ăn, Lưới thức ăn.
+HINH: 8-khtn/b44-2.svg | Chuỗi thức ăn trong hệ sinh thái đồng cỏ.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

@@ -124,7 +124,6 @@ MT: Nắm được: hỗn hợp; dung dịch.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hỗn hợp
 - **Hỗn hợp** gồm hai hay nhiều chất trộn lẫn, mỗi chất vẫn **giữ nguyên tính chất**: gạo lẫn sạn, muối tiêu.
-HINH: 5-khtn/b3-1.svg | Cách làm muối từ nước biển.
 LT: 2. Dung dịch
 - **Dung dịch** là hỗn hợp trong đó chất tan **phân bố đều** trong chất lỏng: nước muối, nước đường. Cát và nước **không** phải dung dịch.
 LT: 3. Ghi nhớ nhanh
@@ -133,7 +132,8 @@ LT: 3. Ghi nhớ nhanh
 - **Lọc**: tách chất rắn không tan khỏi nước.
 - **Làm bay hơi**: tách muối khỏi nước muối.
 - **Sàng, nhặt**: tách gạo và sạn.
-HINH: 5-khtn/b3-2.svg | Tóm tắt bằng hình: Hỗn hợp, Dung dịch, Lọc, Làm bay hơi, Sàng, nhặt.
+HINH: 5-khtn/b3-1.svg | Tóm tắt bằng hình: Hỗn hợp, Dung dịch, Lọc, Làm bay hơi, Sàng, nhặt.
+HINH: 5-khtn/b3-2.svg | Cách làm muối từ nước biển.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -321,6 +321,7 @@ LT: 3. Hỗn hợp và dung dịch
 - **Làm bay hơi**: tách muối khỏi nước muối.
 - **Sàng, nhặt**: tách gạo và sạn.
 HINH: 5-khtn/b6-3.svg | Tóm tắt bằng hình: Hỗn hợp, Dung dịch, Lọc, Làm bay hơi, Sàng, nhặt.
+HINH: 5-khtn/b6-4.svg | Cách làm muối từ nước biển.
 LT: 4. Đặc điểm của chất ở trạng thái rắn, lỏng, khí
 - **Chất rắn**: có hình dạng xác định, chiếm khoảng không gian xác định.
 - **Chất lỏng**: không có hình dạng xác định, có hình dạng vật chứa.
@@ -472,7 +473,6 @@ MT: Nắm được: sử dụng điện an toàn; tiết kiệm điện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sử dụng điện an toàn
 - Không chạm vào ổ điện, dây điện hở; không cắm nhiều thiết bị vào một ổ; không thả diều gần đường dây; thấy dây đứt phải **tránh xa** và báo người lớn.
-HINH: 5-khtn/b8-1.svg | Khi thấy người bị điện giật.
 LT: 2. Tiết kiệm điện
 - Tắt đèn, quạt khi ra khỏi phòng; dùng đèn LED; đặt điều hòa 26 – 28°C; tận dụng ánh sáng tự nhiên.
 LT: 3. Ghi nhớ nhanh
@@ -481,7 +481,8 @@ LT: 3. Ghi nhớ nhanh
 - **Cầu chì, cầu dao**: ngắt điện khi có sự cố.
 - **Tiết kiệm điện**: tắt thiết bị khi không dùng.
 - **Cứu người bị điện giật**: ngắt điện, dùng vật khô cách điện.
-HINH: 5-khtn/b8-2.svg | Tóm tắt bằng hình: An toàn điện, Tay ướt, Cầu chì, cầu dao, Tiết kiệm điện, Cứu người bị điện giật.
+HINH: 5-khtn/b8-1.svg | Tóm tắt bằng hình: An toàn điện, Tay ướt, Cầu chì, cầu dao, Tiết kiệm điện, Cứu người bị điện giật.
+HINH: 5-khtn/b8-2.svg | Khi thấy người bị điện giật.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -595,10 +596,10 @@ MT: Nắm được: các loại chất đốt; sử dụng an toàn, tiết ki�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các loại chất đốt
 - Ở thể **rắn, lỏng, khí**; dùng để đun nấu, sưởi ấm, chạy máy, phát điện.
-HINH: 5-khtn/b10-1.svg | Khi ngửi thấy mùi ga trong bếp.
 LT: 2. Sử dụng an toàn, tiết kiệm
 - Khóa van bình ga sau khi nấu; không để xăng dầu gần lửa; đun nấu vừa đủ.
 - Than đá, dầu mỏ, khí đốt **không vô tận** → cần tiết kiệm.
+HINH: 5-khtn/b10-1.svg | Khi ngửi thấy mùi ga trong bếp.
 LT: 3. Ghi nhớ nhanh
 - **Chất đốt rắn**: củi, than, rơm.
 - **Chất đốt lỏng**: xăng, dầu hỏa.
@@ -729,13 +730,14 @@ LT: 2. Sử dụng năng lượng điện
 - **Tiết kiệm điện**: tắt thiết bị khi không dùng.
 - **Cứu người bị điện giật**: ngắt điện, dùng vật khô cách điện.
 HINH: 5-khtn/b12-2.svg | Tóm tắt bằng hình: An toàn điện, Tay ướt, Cầu chì, cầu dao, Tiết kiệm điện, Cứu người bị điện giật.
+HINH: 5-khtn/b12-3.svg | Khi thấy người bị điện giật.
 LT: 3. Mạch điện đơn giản. Vật dẫn điện và vật cách điện
 - **Nguồn điện**: pin, ắc quy.
 - **Dây dẫn**: nối các bộ phận.
 - **Công tắc**: đóng, ngắt mạch điện.
 - **Mạch kín**: dòng điện chạy qua, đèn sáng.
 - **Vật dẫn điện**: đồng, nhôm, sắt, nước.
-HINH: 5-khtn/b12-3.svg | Tóm tắt bằng hình: Nguồn điện, Dây dẫn, Công tắc, Mạch kín, Vật dẫn điện, Vật cách điện.
+HINH: 5-khtn/b12-4.svg | Tóm tắt bằng hình: Nguồn điện, Dây dẫn, Công tắc, Mạch kín, Vật dẫn điện, Vật cách điện.
 LT: 4. Năng lượng chất đốt
 - **Chất đốt rắn**: củi, than, rơm.
 - **Chất đốt lỏng**: xăng, dầu hỏa.
@@ -831,7 +833,6 @@ MT: Nắm được: cơ quan sinh sản của thực vật có hoa; sự thụ p
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cơ quan sinh sản của thực vật có hoa
 - **Hoa đơn tính** chỉ có nhị hoặc nhụy (hoa mướp); **hoa lưỡng tính** có cả nhị và nhụy (hoa bưởi, hoa phượng).
-HINH: 5-khtn/b13-1.svg | Quá trình tạo quả và hạt.
 LT: 2. Sự thụ phấn, thụ tinh
 - Hoa thụ phấn nhờ **côn trùng** (màu sặc sỡ, thơm) hoặc nhờ **gió** (nhỏ, nhẹ, không thơm: ngô, lúa).
 LT: 3. Ghi nhớ nhanh
@@ -840,7 +841,8 @@ LT: 3. Ghi nhớ nhanh
 - **Thụ phấn**: hạt phấn rơi vào đầu nhụy.
 - **Thụ tinh**: tế bào sinh dục đực gặp tế bào sinh dục cái.
 - **Quả và hạt**: bầu nhụy thành quả, noãn thành hạt.
-HINH: 5-khtn/b13-2.svg | Tóm tắt bằng hình: Nhị hoa, Nhụy hoa, Thụ phấn, Thụ tinh, Quả và hạt.
+HINH: 5-khtn/b13-1.svg | Tóm tắt bằng hình: Nhị hoa, Nhụy hoa, Thụ phấn, Thụ tinh, Quả và hạt.
+HINH: 5-khtn/b13-2.svg | Quá trình tạo quả và hạt.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1016,7 +1018,6 @@ MT: Nắm được: vòng đời của động vật đẻ trứng; vòng đời
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vòng đời của động vật đẻ trứng
 - Có loài con non **khác hẳn** con trưởng thành (bướm, ếch, muỗi); có loài con non **giống** con trưởng thành (gà, gián).
-HINH: 5-khtn/b16-1.svg | Vòng đời của bướm cải.
 LT: 2. Vòng đời của động vật đẻ con
 - Phôi phát triển trong bụng mẹ → con non → con trưởng thành (chó, mèo, bò).
 LT: 3. Ghi nhớ nhanh
@@ -1025,7 +1026,8 @@ LT: 3. Ghi nhớ nhanh
 - **Ếch**: trứng, nòng nọc, ếch con, ếch.
 - **Gà**: trứng, gà con, gà trưởng thành.
 - **Muỗi**: trứng, bọ gậy, lăng quăng, muỗi.
-HINH: 5-khtn/b16-2.svg | Tóm tắt bằng hình: Vòng đời, Bướm, Ếch, Gà, Muỗi.
+HINH: 5-khtn/b16-1.svg | Tóm tắt bằng hình: Vòng đời, Bướm, Ếch, Gà, Muỗi.
+HINH: 5-khtn/b16-2.svg | Vòng đời của bướm cải.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1085,20 +1087,21 @@ LT: 1. Sinh sản ở thực vật có hoa
 - **Thụ tinh**: tế bào sinh dục đực gặp tế bào sinh dục cái.
 - **Quả và hạt**: bầu nhụy thành quả, noãn thành hạt.
 HINH: 5-khtn/b17-1.svg | Tóm tắt bằng hình: Nhị hoa, Nhụy hoa, Thụ phấn, Thụ tinh, Quả và hạt.
+HINH: 5-khtn/b17-2.svg | Quá trình tạo quả và hạt.
 LT: 2. Sự phát triển của cây con
 - **Cây mọc từ hạt**: đậu, lúa, ngô, cam.
 - **Mọc từ thân**: mía, khoai tây, rau ngót.
 - **Mọc từ rễ**: khoai lang.
 - **Mọc từ lá**: cây bỏng (sống đời).
 - **Hạt gồm**: vỏ, phôi, chất dinh dưỡng dự trữ.
-HINH: 5-khtn/b17-2.svg | Tóm tắt bằng hình: Cây mọc từ hạt, Mọc từ thân, Mọc từ rễ, Mọc từ lá, Hạt gồm.
+HINH: 5-khtn/b17-3.svg | Tóm tắt bằng hình: Cây mọc từ hạt, Mọc từ thân, Mọc từ rễ, Mọc từ lá, Hạt gồm.
 LT: 3. Sinh sản của động vật
 - **Đẻ trứng**: gà, vịt, cá, ếch, rắn, bướm.
 - **Đẻ con**: chó, mèo, bò, voi, cá heo.
 - **Con đực**: có cơ quan sinh dục tạo tinh trùng.
 - **Con cái**: có cơ quan sinh dục tạo trứng.
 - **Hợp tử**: trứng kết hợp với tinh trùng.
-HINH: 5-khtn/b17-3.svg | Tóm tắt bằng hình: Đẻ trứng, Đẻ con, Con đực, Con cái, Hợp tử.
+HINH: 5-khtn/b17-4.svg | Tóm tắt bằng hình: Đẻ trứng, Đẻ con, Con đực, Con cái, Hợp tử.
 LT: 4. Vòng đời và sự phát triển của động vật
 - **Vòng đời**: các giai đoạn từ khi sinh ra đến khi sinh sản.
 - **Bướm**: trứng, sâu, nhộng, bướm.
@@ -1188,7 +1191,6 @@ MT: Nắm được: đặc điểm của vi khuẩn; ích lợi và tác hại.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm của vi khuẩn
 - Vi khuẩn **rất nhỏ**, có ở **khắp nơi**: đất, nước, không khí, thức ăn, trên da và trong ruột người.
-HINH: 5-khtn/b18-1.svg | Các bước rửa tay đúng cách.
 LT: 2. Ích lợi và tác hại
 - Có vi khuẩn **có ích** (lên men, phân hủy xác sinh vật) và vi khuẩn **có hại** (gây bệnh).
 LT: 3. Ghi nhớ nhanh
@@ -1197,7 +1199,8 @@ LT: 3. Ghi nhớ nhanh
 - **Vi khuẩn có ích**: làm sữa chua, phân hủy rác.
 - **Vi khuẩn có hại**: gây bệnh, hỏng thức ăn.
 - **Rửa tay**: loại bỏ vi khuẩn.
-HINH: 5-khtn/b18-2.svg | Tóm tắt bằng hình: Kích thước, Nơi sống, Vi khuẩn có ích, Vi khuẩn có hại, Rửa tay.
+HINH: 5-khtn/b18-1.svg | Tóm tắt bằng hình: Kích thước, Nơi sống, Vi khuẩn có ích, Vi khuẩn có hại, Rửa tay.
+HINH: 5-khtn/b18-2.svg | Các bước rửa tay đúng cách.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1374,19 +1377,20 @@ LT: 1. Vi khuẩn xung quanh chúng ta
 - **Vi khuẩn có hại**: gây bệnh, hỏng thức ăn.
 - **Rửa tay**: loại bỏ vi khuẩn.
 HINH: 5-khtn/b21-1.svg | Tóm tắt bằng hình: Kích thước, Nơi sống, Vi khuẩn có ích, Vi khuẩn có hại, Rửa tay.
+HINH: 5-khtn/b21-2.svg | Các bước rửa tay đúng cách.
 LT: 2. Vi khuẩn có ích trong chế biến thực phẩm
 - **Vi khuẩn lac-tic**: làm sữa chua, muối dưa, cà.
 - **Lên men**: vi khuẩn biến đổi đường thành a-xít.
 - **Giấm**: nhờ vi khuẩn a-xê-tic.
 - **Lợi ích**: giúp tiêu hóa tốt, bảo quản thực phẩm.
-HINH: 5-khtn/b21-2.svg | Tóm tắt bằng hình: Vi khuẩn lac-tic, Lên men, Giấm, Lợi ích.
+HINH: 5-khtn/b21-3.svg | Tóm tắt bằng hình: Vi khuẩn lac-tic, Lên men, Giấm, Lợi ích.
 LT: 3. Vi khuẩn gây bệnh ở người và cách phòng tránh
 - **Bệnh tả**: tiêu chảy, mất nước, lây qua ăn uống.
 - **Bệnh lao phổi**: ho kéo dài, lây qua hô hấp.
 - **Sâu răng**: vi khuẩn phá men răng.
 - **Phòng bệnh tiêu hóa**: ăn chín, uống sôi, rửa tay.
 - **Phòng bệnh hô hấp**: đeo khẩu trang, tiêm vắc-xin.
-HINH: 5-khtn/b21-3.svg | Tóm tắt bằng hình: Bệnh tả, Bệnh lao phổi, Sâu răng, Phòng bệnh tiêu hóa, Phòng bệnh hô hấp.
+HINH: 5-khtn/b21-4.svg | Tóm tắt bằng hình: Bệnh tả, Bệnh lao phổi, Sâu răng, Phòng bệnh tiêu hóa, Phòng bệnh hô hấp.
 DB: Dạng 1. Vi khuẩn xung quanh chúng ta
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1710,7 +1714,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Nhận biết nguy cơ
 - Ở một mình nơi vắng vẻ; nhận quà, đi nhờ xe **người lạ**; có người nhìn, chạm vào **vùng riêng tư** hoặc bảo em **giữ bí mật**.
 - Người gây hại có thể là người lạ hoặc **người quen**.
-HINH: 5-khtn/b26-1.svg | Khi có nguy cơ bị xâm hại.
 LT: 2. Cách ứng phó
 - **Nói không – rời đi – kể lại**. Em **không có lỗi**; hãy kể với người em tin tưởng, nếu chưa được giúp thì kể tiếp với người khác.
 - Không gửi ảnh, thông tin cá nhân cho người lạ trên mạng.
@@ -1720,7 +1723,8 @@ LT: 3. Ghi nhớ nhanh
 - **Rời đi**: chạy đến nơi đông người.
 - **Kể lại**: với người lớn tin cậy cho đến khi được giúp.
 - **Tổng đài 111**: bảo vệ trẻ em, miễn phí, 24/24 giờ.
-HINH: 5-khtn/b26-2.svg | Tóm tắt bằng hình: Quyền được an toàn, Nói “Không!”, Rời đi, Kể lại, Tổng đài 111.
+HINH: 5-khtn/b26-1.svg | Tóm tắt bằng hình: Quyền được an toàn, Nói “Không!”, Rời đi, Kể lại, Tổng đài 111.
+HINH: 5-khtn/b26-2.svg | Khi có nguy cơ bị xâm hại.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

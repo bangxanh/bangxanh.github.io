@@ -73,7 +73,6 @@ MT: Nắm được: vị trí, thiên nhiên; kinh tế và môi trường.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vị trí, thiên nhiên
 - Dựa vào **bản đồ hành chính Việt Nam mới** (34 đơn vị cấp tỉnh) để xác định vị trí địa phương em.
-HINH: 4-khxh/b2-1.svg | Sắp xếp các bước tìm hiểu về địa phương em.
 LT: 2. Kinh tế và môi trường
 - Kể **hoạt động kinh tế** chính, nêu việc làm bảo vệ môi trường.
 LT: 3. Ghi nhớ nhanh
@@ -81,7 +80,8 @@ LT: 3. Ghi nhớ nhanh
 - **Tự nhiên**: địa hình, khí hậu, sông hồ.
 - **Hoạt động kinh tế**: nông nghiệp, công nghiệp, dịch vụ, du lịch.
 - **Bảo vệ môi trường**: trồng cây, phân loại rác, tiết kiệm nước.
-HINH: 4-khxh/b2-2.svg | Tóm tắt bằng hình: Vị trí địa lí, Tự nhiên, Hoạt động kinh tế, Bảo vệ môi trường.
+HINH: 4-khxh/b2-1.svg | Tóm tắt bằng hình: Vị trí địa lí, Tự nhiên, Hoạt động kinh tế, Bảo vệ môi trường.
+HINH: 4-khxh/b2-2.svg | Sắp xếp các bước tìm hiểu về địa phương em.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -472,9 +472,9 @@ MT: Nắm được: dân cư; sản xuất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dân cư
 - Thuận lợi: **nguồn lao động dồi dào**; khó khăn: thiếu nhà ở, việc làm, môi trường.
-HINH: 4-khxh/b9-1.svg | Sắp xếp các công đoạn trồng lúa nước.
 LT: 2. Sản xuất
 - Các bước trồng lúa: **làm đất → gieo mạ → cấy → chăm sóc → gặt**.
+HINH: 4-khxh/b9-1.svg | Sắp xếp các công đoạn trồng lúa nước.
 LT: 3. Ghi nhớ nhanh
 - **Dân cư**: đông đúc bậc nhất cả nước, chủ yếu là người Kinh.
 - **Trồng lúa nước**: kinh nghiệm lâu đời, vựa lúa thứ hai.
@@ -643,7 +643,6 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Vị trí, lịch sử
 - Nằm ở trung tâm Đồng bằng Bắc Bộ, bên **sông Hồng**.
 HINH: 4-khxh/b12-1.svg | Tên gọi Thăng Long – Hà Nội qua một số thời kì
-HINH: 4-khxh/b12-2.svg | Sắp xếp các tên gọi theo thời gian xuất hiện.
 LT: 2. Hà Nội – trung tâm
 - Truyền thuyết **Hồ Gươm**; chiến thắng “Hà Nội – Điện Biên Phủ trên không” năm 1972.
 LT: 3. Ghi nhớ nhanh
@@ -652,7 +651,8 @@ LT: 3. Ghi nhớ nhanh
 - **Các tên gọi**: Đại La, Thăng Long, Đông Đô, Đông Kinh, Hà Nội.
 - **Hoàng thành Thăng Long**: Di sản Thế giới năm 2010.
 - **Hà Nội ngày nay**: Thủ đô, trung tâm chính trị, văn hóa, kinh tế.
-HINH: 4-khxh/b12-3.svg | Tóm tắt bằng hình: Năm 1010, Chiếu dời đô, Các tên gọi, Hoàng thành Thăng Long, Hà Nội ngày nay.
+HINH: 4-khxh/b12-2.svg | Tóm tắt bằng hình: Năm 1010, Chiếu dời đô, Các tên gọi, Hoàng thành Thăng Long, Hà Nội ngày nay.
+HINH: 4-khxh/b12-3.svg | Sắp xếp các tên gọi theo thời gian xuất hiện.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1958,13 +1958,13 @@ MT: Nắm được: vì sao cần thiết lập quan hệ bạn bè?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần thiết lập quan hệ bạn bè?
 - Có người **chia sẻ, giúp đỡ**, cùng vui.
-HINH: 4-khxh/ddb6-1.svg | Sắp xếp các bước làm quen với bạn mới.
 LT: 2. Ghi nhớ nhanh
 - **Tự giới thiệu**: tên, sở thích, lớp.
 - **Mỉm cười**: thân thiện.
 - **Hỏi han**: quan tâm sở thích của bạn.
 - **Rủ bạn chơi**: cùng tham gia hoạt động.
-HINH: 4-khxh/ddb6-2.svg | Tóm tắt bằng hình: Tự giới thiệu, Mỉm cười, Hỏi han, Rủ bạn chơi.
+HINH: 4-khxh/ddb6-1.svg | Tóm tắt bằng hình: Tự giới thiệu, Mỉm cười, Hỏi han, Rủ bạn chơi.
+HINH: 4-khxh/ddb6-2.svg | Sắp xếp các bước làm quen với bạn mới.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

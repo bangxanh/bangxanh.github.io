@@ -76,10 +76,10 @@ MT: Nắm được: phương pháp thế; phương pháp cộng đại số.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phương pháp thế
 - **Bước 1**: từ một phương trình biểu diễn một ẩn theo ẩn kia rồi thế vào phương trình còn lại. **Bước 2**: giải phương trình một ẩn, suy ra nghiệm của hệ.
-HINH: 9-toan/b2-1.svg | Các bước giải hệ bằng phương pháp cộng đại số.
 LT: 2. Phương pháp cộng đại số
 - Nhân hai vế với số thích hợp để hệ số của một ẩn **bằng nhau hoặc đối nhau**, rồi **trừ hoặc cộng** từng vế.
-HINH: 9-toan/b2-2.svg | Nghiệm (2; 1) của hệ là giao điểm của hai đường thẳng.
+HINH: 9-toan/b2-1.svg | Nghiệm (2; 1) của hệ là giao điểm của hai đường thẳng.
+HINH: 9-toan/b2-2.svg | Các bước giải hệ bằng phương pháp cộng đại số.
 LT: 3. Ghi nhớ nhanh
 - **Phương pháp thế**: rút một ẩn từ một phương trình rồi thế vào phương trình kia.
 - **Phương pháp cộng đại số**: cộng hoặc trừ từng vế để khử một ẩn.
@@ -229,7 +229,6 @@ MT: Nắm được: phương trình tích; phương trình chứa ẩn ở mẫu
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phương trình tích
 - Giải từng phương trình **ax + b = 0** và **cx + d = 0** rồi lấy **tất cả** các nghiệm.
-HINH: 9-toan/b4-1.svg | Các bước giải phương trình chứa ẩn ở mẫu.
 LT: 2. Phương trình chứa ẩn ở mẫu
 - Tìm **ĐKXĐ** → **quy đồng, khử mẫu** → **giải** → **đối chiếu ĐKXĐ**, kết luận.
 LT: 3. Ghi nhớ nhanh
@@ -238,7 +237,8 @@ LT: 3. Ghi nhớ nhanh
 - **Phương trình chứa ẩn ở mẫu**: phải tìm điều kiện xác định trước.
 - **Điều kiện xác định (ĐKXĐ)**: tất cả các mẫu khác 0.
 - **Kết luận nghiệm**: chỉ nhận giá trị thỏa mãn ĐKXĐ.
-HINH: 9-toan/b4-2.svg | Tóm tắt bằng hình: Phương trình tích, Đưa về phương trình tích, Phương trình chứa ẩn ở mẫu, Điều kiện xác định (ĐKXĐ), Kết luận nghiệm.
+HINH: 9-toan/b4-1.svg | Tóm tắt bằng hình: Phương trình tích, Đưa về phương trình tích, Phương trình chứa ẩn ở mẫu, Điều kiện xác định (ĐKXĐ), Kết luận nghiệm.
+HINH: 9-toan/b4-2.svg | Các bước giải phương trình chứa ẩn ở mẫu.
 DB: Dạng 1. Nhận biết khái niệm, công thức
 - Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
 - Loại dần các phương án vi phạm điều kiện của định nghĩa.

@@ -1495,10 +1495,10 @@ MT: Nắm được: tính chất cơ bản; rút gọn và quy đồng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tính chất cơ bản
 - Nhân (chia) cả tử và mẫu với **cùng một đa thức khác 0** thì được phân thức bằng nó.
-HINH: 8-toan/b22-1.svg | Các bước rút gọn phân thức.
 LT: 2. Rút gọn và quy đồng
 - **Rút gọn**: phân tích thành nhân tử → chia cho nhân tử chung.
 - **Quy đồng**: phân tích các mẫu thành nhân tử → tìm MTC → nhân với nhân tử phụ.
+HINH: 8-toan/b22-1.svg | Các bước rút gọn phân thức.
 LT: 3. Ghi nhớ nhanh
 - **Tính chất cơ bản**: A/B = (A·M)/(B·M), M khác đa thức 0.
 - **Chia nhân tử chung**: A/B = (A : N)/(B : N), N là nhân tử chung.
@@ -1707,10 +1707,10 @@ MT: Nắm được: phương trình một ẩn; cách giải ax + b = 0 (a ≠ 0
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phương trình một ẩn
 - A(x) = B(x). **Nghiệm** là giá trị của ẩn làm hai vế bằng nhau.
-HINH: 8-toan/b25-1.svg | Các bước giải phương trình đưa được về dạng ax + b = 0.
 LT: 2. Cách giải ax + b = 0 (a ≠ 0)
 - ax + b = 0 → ax = −b → **x = −b/a**.
 - Phương trình đưa được về dạng này: quy đồng khử mẫu, bỏ ngoặc, chuyển vế, thu gọn.
+HINH: 8-toan/b25-1.svg | Các bước giải phương trình đưa được về dạng ax + b = 0.
 LT: 3. Ghi nhớ nhanh
 - **Phương trình bậc nhất một ẩn**: dạng ax + b = 0 với a ≠ 0.
 - **Nghiệm**: x = −b/a (nghiệm duy nhất).
@@ -1778,7 +1778,6 @@ MT: Nắm được: các bước giải; một số dạng thường gặp.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các bước giải
 - **Lập phương trình** → **giải** → **kiểm tra điều kiện, trả lời**.
-HINH: 8-toan/b26-1.svg | Các bước giải bài toán bằng cách lập phương trình.
 LT: 2. Một số dạng thường gặp
 - Chuyển động (s = vt), tuổi, giá tiền, phần trăm, hình học, năng suất.
 LT: 3. Ghi nhớ nhanh
@@ -1787,7 +1786,8 @@ LT: 3. Ghi nhớ nhanh
 - **Bước 3**: đối chiếu điều kiện rồi trả lời.
 - **Chuyển động**: s = v·t.
 - **Công việc, giá tiền**: thành tiền = đơn giá · số lượng.
-HINH: 8-toan/b26-2.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Chuyển động, Công việc, giá tiền.
+HINH: 8-toan/b26-1.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Chuyển động, Công việc, giá tiền.
+HINH: 8-toan/b26-2.svg | Các bước giải bài toán bằng cách lập phương trình.
 DB: Dạng 1. Nhận biết khái niệm, công thức
 - Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
 - Loại dần các phương án vi phạm điều kiện của định nghĩa.
@@ -1922,16 +1922,16 @@ MT: Nắm được: khái niệm; đồ thị.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - Hàm số bậc nhất cho bởi công thức **y = ax + b**, a, b là số cho trước, **a ≠ 0**.
-HINH: 8-toan/b28-1.svg | Các bước vẽ đồ thị y = ax + b (a, b ≠ 0).
 LT: 2. Đồ thị
 - Là **đường thẳng** cắt trục tung tại điểm có tung độ **b**, cắt trục hoành tại điểm có hoành độ **−b/a**.
-HINH: 8-toan/b28-2.svg | Đồ thị hàm số y = 2x + 2 và y = −x + 3.
+HINH: 8-toan/b28-1.svg | Đồ thị hàm số y = 2x + 2 và y = −x + 3.
 LT: 3. Ghi nhớ nhanh
 - **Hàm số bậc nhất**: y = ax + b với a ≠ 0.
 - **Đồ thị**: là một đường thẳng.
 - **Khi b = 0**: y = ax, đồ thị đi qua gốc tọa độ O.
 - **Cách vẽ**: nối điểm P(0; b) với Q(−b/a; 0).
-HINH: 8-toan/b28-3.svg | Tóm tắt bằng hình: Hàm số bậc nhất, Đồ thị, Khi b = 0, Cách vẽ.
+HINH: 8-toan/b28-2.svg | Tóm tắt bằng hình: Hàm số bậc nhất, Đồ thị, Khi b = 0, Cách vẽ.
+HINH: 8-toan/b28-3.svg | Các bước vẽ đồ thị y = ax + b (a, b ≠ 0).
 DB: Dạng 1. Nhận biết khái niệm, công thức
 - Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
 - Loại dần các phương án vi phạm điều kiện của định nghĩa.
@@ -2124,7 +2124,6 @@ MT: Nắm được: công thức; các bước tính.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Công thức
 - Nếu các kết quả có thể **đồng khả năng** thì **P(E) = (số kết quả thuận lợi cho E)/(tổng số kết quả có thể)**.
-HINH: 8-toan/b31-1.svg | Các bước tính xác suất của biến cố E.
 LT: 2. Các bước tính
 - Đếm các kết quả có thể; kiểm tra tính đồng khả năng; đếm kết quả thuận lợi; lập tỉ số.
 LT: 3. Ghi nhớ nhanh
@@ -2132,7 +2131,8 @@ LT: 3. Ghi nhớ nhanh
 - **Điều kiện**: các kết quả có thể phải đồng khả năng.
 - **Giá trị**: 0 ≤ P(E) ≤ 1.
 - **Các bước**: đếm kết quả có thể → chỉ ra đồng khả năng → đếm kết quả thuận lợi → lập tỉ số.
-HINH: 8-toan/b31-2.svg | Tóm tắt bằng hình: Công thức, Điều kiện, Giá trị, Các bước.
+HINH: 8-toan/b31-1.svg | Tóm tắt bằng hình: Công thức, Điều kiện, Giá trị, Các bước.
+HINH: 8-toan/b31-2.svg | Các bước tính xác suất của biến cố E.
 DB: Dạng 1. Nhận biết khái niệm, công thức
 - Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
 - Loại dần các phương án vi phạm điều kiện của định nghĩa.

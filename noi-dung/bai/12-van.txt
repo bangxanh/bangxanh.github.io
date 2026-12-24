@@ -600,9 +600,9 @@ LT: 1. Các lỗi thường gặp
 - **Lỗi lô-gíc**: “Anh ấy bị hai vết thương: một ở đùi, một ở Quảng Trị”
 - **Câu mơ hồ**: “Mẹ con đi chợ rồi”
 HINH: 12-van/bt8-1.svg | Một số lỗi và cách sửa
-HINH: 12-van/bt8-2.svg | Sắp xếp quy trình sửa một câu sai.
 LT: 2. Quy trình sửa câu
 - Đọc chậm → tìm chủ ngữ, vị ngữ → kiểm tra quan hệ từ → kiểm tra nghĩa, lô-gíc → viết lại **ngắn gọn, đúng ý**
+HINH: 12-van/bt8-2.svg | Sắp xếp quy trình sửa một câu sai.
 LT: 3. Ghi nhớ nhanh
 - **Lỗi thành phần câu**: thiếu chủ ngữ, vị ngữ.
 - **Lỗi trật tự từ**: xếp từ gây hiểu sai.

@@ -430,7 +430,6 @@ MT: Nắm được: bố cục.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Bố cục
 - 4 phần: **luận đề chính nghĩa – tội ác giặc – khởi nghĩa Lam Sơn – tuyên bố**
-HINH: 10-van/b9-1.svg | Sắp xếp bố cục Bình Ngô đại cáo.
 LT: 2. Ghi nhớ nhanh
 - **Hoàn cảnh**: 1428, Nguyễn Trãi thay lời Lê Lợi công bố thắng lợi chống Minh.
 - **Thể loại**: cáo, văn biền ngẫu.
@@ -438,7 +437,8 @@ LT: 2. Ghi nhớ nhanh
 - **Bản cáo trạng**: tội ác của giặc Minh.
 - **Quá trình khởi nghĩa**: gian khổ đến chiến thắng.
 - **Lời tuyên bố**: kỉ nguyên độc lập, thái bình.
-HINH: 10-van/b9-2.svg | Tóm tắt bằng hình: Hoàn cảnh, Thể loại, Luận đề chính nghĩa, Bản cáo trạng, Quá trình khởi nghĩa, Lời tuyên bố.
+HINH: 10-van/b9-1.svg | Tóm tắt bằng hình: Hoàn cảnh, Thể loại, Luận đề chính nghĩa, Bản cáo trạng, Quá trình khởi nghĩa, Lời tuyên bố.
+HINH: 10-van/b9-2.svg | Sắp xếp bố cục Bình Ngô đại cáo.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -699,7 +699,6 @@ MT: Nắm được: với truyện; với thơ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Với truyện
 - **Chủ đề, nhân vật, cốt truyện, người kể, điểm nhìn**
-HINH: 10-van/b14-1.svg | Sắp xếp thân bài phân tích “Chữ người tử tù”.
 LT: 2. Với thơ
 - **Chủ thể trữ tình, hình ảnh, từ ngữ, vần nhịp, cấu tứ**
 LT: 3. Ghi nhớ nhanh
@@ -708,7 +707,8 @@ LT: 3. Ghi nhớ nhanh
 - **Phân tích nghệ thuật**: nét đặc sắc hình thức và hiệu quả.
 - **Đánh giá**: giá trị, ý nghĩa, đóng góp.
 - **Lập luận**: luận điểm rõ, dẫn chứng tiêu biểu.
-HINH: 10-van/b14-2.svg | Tóm tắt bằng hình: Mở bài, Phân tích chủ đề, Phân tích nghệ thuật, Đánh giá, Lập luận.
+HINH: 10-van/b14-1.svg | Tóm tắt bằng hình: Mở bài, Phân tích chủ đề, Phân tích nghệ thuật, Đánh giá, Lập luận.
+HINH: 10-van/b14-2.svg | Sắp xếp thân bài phân tích “Chữ người tử tù”.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -762,14 +762,14 @@ MT: Nắm được: dàn ý.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dàn ý
 - Giải thích → bàn luận → chứng minh → **phản đề** → bài học
-HINH: 10-van/b15-1.svg | Sắp xếp các bước viết bài nghị luận xã hội.
 LT: 2. Ghi nhớ nhanh
 - **Vấn đề xã hội**: hiện tượng, tư tưởng đạo lí.
 - **Luận điểm**: quan điểm rõ ràng.
 - **Lí lẽ, bằng chứng**: thuyết phục, thời sự.
 - **Phản biện**: nhìn nhiều chiều.
 - **Ngôn ngữ**: chuẩn mực, có cảm xúc vừa phải.
-HINH: 10-van/b15-2.svg | Tóm tắt bằng hình: Vấn đề xã hội, Luận điểm, Lí lẽ, bằng chứng, Phản biện, Ngôn ngữ.
+HINH: 10-van/b15-1.svg | Tóm tắt bằng hình: Vấn đề xã hội, Luận điểm, Lí lẽ, bằng chứng, Phản biện, Ngôn ngữ.
+HINH: 10-van/b15-2.svg | Sắp xếp các bước viết bài nghị luận xã hội.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -821,7 +821,6 @@ MT: Nắm được: cấu trúc báo cáo.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cấu trúc báo cáo
 - **Đặt vấn đề – giải quyết vấn đề – kết luận** – tài liệu tham khảo
-HINH: 10-van/b16-1.svg | Sắp xếp quy trình nghiên cứu.
 LT: 2. Ghi nhớ nhanh
 - **Đề tài**: vấn đề cụ thể, vừa sức.
 - **Mục tiêu, câu hỏi nghiên cứu**: muốn trả lời điều gì?.
@@ -829,7 +828,8 @@ LT: 2. Ghi nhớ nhanh
 - **Kết quả**: số liệu, phân tích, biểu đồ.
 - **Kết luận**: trả lời câu hỏi, đề xuất.
 - **Tài liệu tham khảo**: liệt kê đúng quy cách.
-HINH: 10-van/b16-2.svg | Tóm tắt bằng hình: Đề tài, Mục tiêu, câu hỏi nghiên cứu, Phương pháp, Kết quả, Kết luận, Tài liệu tham khảo.
+HINH: 10-van/b16-1.svg | Tóm tắt bằng hình: Đề tài, Mục tiêu, câu hỏi nghiên cứu, Phương pháp, Kết quả, Kết luận, Tài liệu tham khảo.
+HINH: 10-van/b16-2.svg | Sắp xếp quy trình nghiên cứu.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -880,14 +880,14 @@ MT: Nắm được: lưu ý.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lưu ý
 - Dùng câu khẳng định, từ ngữ **chính xác, lịch sự**
-HINH: 10-van/b17-1.svg | Sắp xếp các phần của bản nội quy thư viện.
 LT: 2. Ghi nhớ nhanh
 - **Nội quy**: quy định cần tuân thủ ở nơi công cộng.
 - **Bản hướng dẫn**: chỉ dẫn các bước thực hiện.
 - **Bố cục**: tên, đối tượng, nội dung, đơn vị ban hành, ngày.
 - **Ngôn ngữ**: rõ ràng, ngắn gọn, đơn nghĩa.
 - **Trình bày**: gạch đầu dòng, biểu tượng.
-HINH: 10-van/b17-2.svg | Tóm tắt bằng hình: Nội quy, Bản hướng dẫn, Bố cục, Ngôn ngữ, Trình bày.
+HINH: 10-van/b17-1.svg | Tóm tắt bằng hình: Nội quy, Bản hướng dẫn, Bố cục, Ngôn ngữ, Trình bày.
+HINH: 10-van/b17-2.svg | Sắp xếp các phần của bản nội quy thư viện.
 DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
