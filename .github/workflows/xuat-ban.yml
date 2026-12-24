@@ -68,3 +68,9 @@ jobs:
         id: lan2
         if: steps.lan1.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+      # Bao Bing va cac cong cu dung IndexNow cac trang vua doi (chi khi co sua noi dung, khong chay theo lich tin tuc)
+      - name: Bao cong cu tim kiem
+        if: github.event_name != 'schedule'
+        continue-on-error: true
+        run: sleep 20 && node scripts/bao-tim-kiem.js site

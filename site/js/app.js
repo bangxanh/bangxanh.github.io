@@ -316,6 +316,7 @@
       if (tk === routeToken) main.innerHTML = '<div class="page"><div class="empty">Không tải được trang: ' + esc(e.userMessage || e.message) + '</div></div>';
       console.error(e);
     }
+    U.$$('.chon-lop', main).forEach(function (c) { var on = U.$('.on', c); if (on) c.scrollLeft = on.offsetLeft - c.offsetLeft - c.clientWidth / 2 + on.offsetWidth / 2; });
     if (tk === routeToken) window.scrollTo(0, keep ? keepY : 0);
   }
   window.addEventListener('hashchange', function () { route(); });

@@ -371,7 +371,6 @@
       App.S.quizSetup = { g: g, s: s, b: App.partKey(part), n: 10, types: { mc: true, tf: true, sa: true }, limit: 0 };
       App.go('quiz');
     };
-    var cl = U.$('.chon-lop', main), on = U.$('.on', cl); if (on) cl.scrollLeft = on.offsetLeft - cl.offsetLeft - cl.clientWidth / 2 + on.offsetWidth / 2;
     var inp = U.$('#lsearch', main);
     inp.oninput = function () { L.q = inp.value; showSearch(inp.value, idx); };
     if (L.q) showSearch(L.q, idx);
@@ -597,7 +596,7 @@
     var nq = function (s) { return (D.questions || []).filter(function (q) { return q.g === g && q.s === s; }).length + (stat(s).questions || 0); };
     main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Thư viện tài liệu</h1><p class="muted">Tài liệu học tập cho từng môn, từng lớp: sổ tay kiến thức, phiếu bài tập có đáp án (in hoặc lưu PDF), danh mục bài học và sách giáo khoa điện tử.</p></div>' + (App.isAdmin() ? '<a class="btn primary" href="#admin" id="add-doc">' + icon('plus') + 'Thêm tài liệu</a>' : '') + '</header>' +
       '<div class="tabs"><button class="tab on">' + icon('book') + 'Theo lớp – môn</button><button class="tab" data-dt="docs">' + icon('folder') + 'Tài liệu giáo viên chia sẻ</button><button class="tab" data-dt="news">' + icon('rss') + 'Tin giáo dục</button></div>' +
-      '<section class="levels">' + App.LEVELS.map(function (lv) { return '<div class="lv"><span class="lv-name">' + lv.name + '</span><div class="chips">' + lv.grades.map(function (x) { return '<button class="chip ' + (x === g ? 'on' : '') + '" data-dg="' + x + '">Lớp ' + x + '</button>'; }).join('') + '</div></div>'; }).join('') + '</section>' +
+      '<nav class="chon-lop" aria-label="Chọn lớp">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) { return '<button class="' + (x === g ? 'on' : '') + '" data-dg="' + x + '"><span>Lớp </span>' + x + '</button>'; }).join('') + '</nav>' +
       '<div class="doc-grid">' + App.SUBJ_KEYS.filter(function (s) { return ((D.curriculum[String(g)] || {})[s] || []).length; }).map(function (s) {
         var st = stat(s);
         return '<article class="doc-subj" style="--c:' + App.SUBJ_COLOR[s] + '"><header><span class="sc-tag">' + esc(App.subjShort(s, g)) + ' ' + g + '</span><h3>' + esc(App.subjLong(s, g)) + '</h3><p class="muted small">' + (st.lessons ? st.lessons + ' bài' + (st.ready ? ' · ' + st.ready + ' bài giảng chi tiết' : '') : (st.units || 0) + ' chủ đề') + ' · ' + nq(s) + ' câu hỏi</p></header>' +

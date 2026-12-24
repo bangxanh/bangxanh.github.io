@@ -822,6 +822,7 @@ a.brand{color:inherit;text-decoration:none}
 .subj-card{border-top-width:1px;border-left:6px solid var(--c)}
 .kpi{border-top-width:1px} .card>.seg{align-self:flex-start}
 body[data-trang=learn] .page-head .searchbox,#lresults:empty{display:none}
+#res-body,#xh,#ql,#rank-body{display:flex;flex-direction:column;gap:20px}
 .page-head>.row-btns{flex-direction:row}
 .hoc-ba tbody tr:last-child th{border-bottom:0!important}
 .ch-val{paint-order:stroke;stroke:var(--surface);stroke-width:5px;stroke-linejoin:round}

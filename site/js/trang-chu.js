@@ -90,7 +90,6 @@
     U.$$('[data-ml]', main).forEach(function (a) { a.addEventListener('click', function (e) { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); var p = a.getAttribute('data-ml').split('-'); App.S.learn = { grade: Number(p[0]), subj: p[1], book: 0 }; App.go('learn'); }); });
     U.$$('[data-doctab]', main).forEach(function (a) { a.onclick = function () { App.S.docTab = 'news'; }; });
     U.$$('[data-dangki]', main).forEach(function (b) { b.onclick = function () { App.showAuth('reg'); }; });
-    var cl = U.$('.chon-lop', main), on = cl && U.$('.on', cl); if (on) cl.scrollLeft = on.offsetLeft - cl.clientWidth / 2 + on.offsetWidth / 2 - cl.offsetLeft;
     var m = U.$('#muoi', main); if (m) m.onclick = function () { m.disabled = true; App.muoiCau(g).catch(App.fail).then(function () { m.disabled = false; }); };
     App.fillFeed(U.$('#feed-home', main), 5);
   };
