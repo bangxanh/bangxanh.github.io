@@ -1,0 +1,63 @@
+1|a:ba 👨,cá 🐟,lá 🍃,gà 🐔|Nam và Hà ca hát.
+2|b:bà 👵,ba 👨,bò 🐄,bé 👶|A, bà! Bé chào bà.
+3|c:cá 🐟,cò 🦢,cà 🍆,cỏ 🌿|A, cá! Bé nhìn thấy cá.
+4|e:bé 👶,xe 🚗,mẹ 👩,tre 🎋;ê:bê 🐮,dê 🐐,lê 🍐,ghế 🪑|Bé kể mẹ nghe về bà.
+6|o:bò 🐄,cỏ 🌿,thỏ 🐰,mỏ 🦜|Bò bê có cỏ.
+7|ô:cô 👩‍🏫,ô tô 🚗,bố 👨,hổ 🐯|Bố bê bể cá.
+8|d:dê 🐐,da 🖐️,dế 🦗,dù ☂️;đ:đỏ 🔴,đá 🪨,đu đủ 🥭,đò 🛶|Đá dế là trò chơi của bé.
+9|ơ:cờ 🚩,bơ 🥑,nơ 🎀,mơ 💭|Bố đỡ bé.
+11|i:bí 🎃,ví 👛,chị 👧,bi 🔵;k:kẻ 📏,kẹo 🍬,kéo ✂️,kem 🍦|Kì đà kìa, bé kể bà nghe.
+12|h:hoa 🌸,hổ 🐯,hồ 🏞️,hè ☀️;l:lá 🍃,lê 🍐,lọ 🏺,lửa 🔥|Le le bơi trên hồ.
+13|u:dù ☂️,đu đủ 🥭,thu 🍂,cú 🦉;ư:sư tử 🦁,thư ✉️,từ điển 📕,chữ 🔤|Cá hổ là cá dữ.
+14|ch:chó 🐶,chợ 🏪,chị 👧,chữ 🔤;kh:khế ⭐,khỉ 🐵,kho 🏚️,kho cá 🍲|Chị có cá kho khế.
+16|m:mẹ 👩,mèo 🐱,mũ 🎩,me 🌳;n:nơ 🎀,nơi 📍,nấm 🍄,nón 👒|Bố mẹ cho Hà đi ca nô.
+17|g:gà 🐔,gỗ 🪵,ga 🚉,gối 🛌;gi:giỏ 🧺,giá 🗄️,giày 👟,gió 💨|Bà che gió cho ba chú gà.
+18|gh:ghế 🪑,ghi 📝,ghẹ 🦀,ghé 🚶;nh:nhà 🏠,nho 🍇,nhẫn 💍,nhỏ 🐜|Hà ghé nhà bà. Nhà bà ở ngõ nhỏ.
+19|ng:ngô 🌽,ngựa 🐴,ngà 🐘,ngủ 😴;ngh:nghé 🐃,nghỉ 🛋️,nghe 👂,nghệ 🎨|Nghé đi theo mẹ ra ngõ.
+21|r:rổ 🧺,rùa 🐢,rễ 🌱,rau 🥬;s:sò 🐚,sư tử 🦁,sao ⭐,sữa 🥛|Bầy sẻ non ríu ra ríu rít bên mẹ.
+22|t:tô 🍜,táo 🍎,tủ 🗄️,tê tê 🦔;tr:tre 🎋,trứng 🥚,trà 🍵,trống 🥁|Nam tô bức tranh cây tre.
+23|th:thỏ 🐰,thư ✉️,thìa 🥄,thu 🍂;ia:tấm bia 🎯,thìa 🥄,mía 🎋,tía tô 🌿|Bà chia thìa cho cả nhà.
+24|ua:rùa 🐢,cua 🦀,mua 🛒,đũa 🥢;ưa:ngựa 🐴,mưa 🌧️,dưa 🍉,cửa 🚪|Mẹ đưa Hà đến lớp học múa.
+26|ph:phở 🍜,phà ⛴️,phim 🎬,phố 🏙️;qu:quà 🎁,quả 🍎,quạ 🐦‍⬛,quê 🌾|Bà ra thủ đô. Bà cho bé quà quê.
+27|v:vé 🎫,voi 🐘,ví 👛,vẽ 🖍️;x:xe 🚗,xô 🪣,xa 🔭,xương 🦴|Hà vẽ xe đạp.
+28|y:y tá 👩‍⚕️,ý 💡,y sĩ 👨‍⚕️,y tế 🏥|Dì Kha là y tá. Bé rất quý dì.
+31|an:bàn 🪑,ngan 🦆,đàn 🎹,lan 🌸;ăn:khăn 🧣,rắn 🐍,chăn 🛌,mặn 🧂;ân:cân ⚖️,sân 🏟️,chân 🦶,bạn thân 🤝|Đàn gà con ăn thóc trên sân.
+32|on:nón 👒,con 👶,giòn 🥖,son 💄;ôn:chồn 🦨,bốn 4️⃣,thôn 🏘️,trốn 🙈;ơn:sơn 🎨,lợn 🐖,cơn mưa 🌧️,lớn 🐘|Sơn ca véo von trên cành, lợn con ngủ say.
+33|en:đèn 💡,sen 🪷,kèn 🎺,len 🧶;ên:nến 🕯️,tên 📛,bên 👉,mền 🛌;in:tin 📰,chín 9️⃣,xin 🙏,pin 🔋;un:giun 🪱,bún 🍜,phun ⛲,run 🥶|Cún con nhìn thấy sên và giun.
+34|am:cam 🍊,tám 8️⃣,trạm xe 🚏,lam 🔵;ăm:tăm 🪥,năm 5️⃣,chăm 📖,tắm 🛁;âm:nấm 🍄,ấm 🫖,mầm 🌱,đầm sen 🪷|Tháng năm, cam chín thơm ngon.
+36|om:đom đóm ✨,nhóm 👥,xóm 🏘️,chòm râu 🧔;ôm:tôm 🦐,cốm 🌾,hôm nay 📅,ôm 🤗;ơm:cơm 🍚,bờm 🦁,thơm 🍍,rơm 🌾|Mẹ nấu cơm với tôm rất thơm.
+37|em:kem 🍦,tem 🏷️,rèm 🪟,em 👧;êm:đêm 🌙,mềm 🧸,nệm 🛏️,thêm ➕;im:chim 🐦,tim ❤️,phim 🎬,kìm 🔧;um:trùm khăn 🧕,chùm nho 🍇,cúm 🤧,chum 🏺|Đêm hè, chim ngủ im trong tổ ấm.
+38|ai:nai 🦌,tai 👂,chai 🍾,trái 🍎;ay:tay ✋,máy bay ✈️,gà gáy 🐓,váy 👗;ây:cây 🌳,mây ☁️,dây 🪢,thầy giáo 👨‍🏫|Hai bạn thi chạy dưới hàng cây.
+39|oi:voi 🐘,còi 📯,nói 🗣️,ngòi bút ✒️;ôi:môi 👄,gối 🛌,đôi 👟,xôi 🍚;ơi:bơi 🏊,dơi 🦇,trời ☀️,chơi 🎲|Voi con mời bạn đi xem hội.
+41|ui:núi ⛰️,túi 👜,vui 😄,mùi 👃;ưi:gửi thư 📮,ngửi hoa 🌸,khung cửi 🧵|Bà gửi cho Hà túi kẹo vui vui.
+42|ao:sao ⭐,táo 🍎,cáo 🦊,chào 👋;eo:mèo 🐱,kẹo 🍬,leo 🧗,béo 🐼|Mèo con leo lên cây táo.
+43|au:rau 🥬,tàu 🚢,sáu 6️⃣,cau 🌴;âu:trâu 🐃,cầu 🌉,gấu 🐻,đầu 🙂;êu:lều ⛺,rêu 🪨,sếu 🦩,kêu 🔊|Đàn sếu bay cao, trâu gặm cỏ bên cầu.
+44|iu:rìu 🪓,địu con 👶,chịu khó 💪,ríu rít 🐦;ưu:cừu 🐑,lựu 🍒,về hưu 👴,cứu hỏa 🚒|Mẹ con cừu non bên cây lựu.
+46|ac:bác 👨‍🌾,lạc 🥜,vạc 🦩,nhạc 🎵;ăc:mắc áo 👕,mặc 🧥,lắc 🔔,bắc cầu 🌉;âc:gấc 🟠,bậc 🪜,giấc ngủ 😴,nhấc 🏋️|Bác Bắc mặc áo ấm, nhấc quả gấc lên.
+47|oc:sóc 🐿️,cóc 🐸,học 📚,tóc 💇;ôc:ốc 🐌,cốc 🥤,lốc 🌪️,gốc cây 🪵;uc:cúc 🌼,chục 🔟,múc 🥄,trúc 🎋;ưc:mực 🦑,thức 👀,lực sĩ 🏋️,đức 🌟|Sóc con học bài dưới gốc cây.
+48|at:hát 🎤,cát 🏖️,bát 🥣,quạt 🪭;ăt:mắt 👁️,mặt trời ☀️,cắt ✂️,bắt 🫴;ât:mật ong 🍯,đất 🟤,vật 🤼,phất cờ 🚩|Chim hót, mặt trời chiếu sáng, bé hát vang.
+49|ot:chim hót 🐦,ngọt 🍬,rót 🫖,vót 🔪;ôt:cà rốt 🥕,cột cờ 🚩,một 1️⃣,sốt 🤒;ơt:ớt 🌶️,vợt 🏸,thớt 🔪,bớt ➖|Vườn nhà bà có ớt, cà rốt và rau ngót.
+51|et:vẹt 🦜,mét 📏,sấm sét ⚡,nét ✍️;êt:tết 🧧,dệt 🧵,vết 🐾,mệt 😫;it:mít 🍈,thịt 🥩,vịt 🦆,hít thở 😮‍💨|Tết đến, bà làm mứt, gói bánh, nấu thịt.
+52|ut:bút ✏️,cút 🐣,hút 🥤,sút bóng ⚽;ưt:mứt 🍓,nứt 🏜️,đứt ✂️,vứt rác 🚮|Cầu thủ sút bóng vào lưới, cả sân reo vang.
+53|ap:tháp 🗼,xe đạp 🚲,sạp hàng 🏪,múa sạp 💃;ăp:bắp 🌽,cặp 🎒,thắp nến 🕯️,sắp xếp 🗂️;âp:mập 🐋,tập 🏋️,bập bênh 🛝,ấp trứng 🥚|Hà đi xe đạp, mang cặp đến trường tập văn nghệ.
+54|op:họp 👥,cọp 🐯,góp 🤲,chóp núi 🏔️;ôp:hộp 📦,tốp ca 🎤,cốp xe 🚗,xốp 🧽;ơp:lớp 🏫,chớp ⚡,khớp tay 🦾,lợp nhà 🏠|Mưa rào, chớp lóe, đàn ếch ộp oạp họp lớp.
+56|ep:dép 🩴,đẹp 🌹,kép 👥,chép bài ✍️;êp:bếp 🍳,xếp hình 🧩,nếp 🌾,nếp nhà 🏠;ip:nhịp cầu 🌉,kịp 🏃,líp xe 🚲,dịp lễ 🎉;up:búp sen 🪷,giúp 🤝,cúp 🏆,chụp ảnh 📷|Trong bếp, em giúp mẹ xếp bát đũa.
+57|anh:tranh 🖼️,chanh 🍋,bánh 🍰,cánh 🪽;ênh:kênh 🛶,bệnh 🤒,lênh đênh ⛵,vênh 📐;inh:kính 👓,bình 🏺,đỉnh núi 🏔️,xinh 👧|Con kênh xinh xinh chảy quanh làng.
+58|ach:sách 📚,khách 🧳,gạch 🧱,cách 📐;êch:ếch 🐸,lệch 📐,chênh chếch ↗️,mũi hếch 👃;ich:lịch 📅,xích 🔗,phích nước 🧉,kịch 🎭|Ếch con thích đọc sách bên bờ ao.
+59|ang:vàng 🟡,thang 🪜,làng 🏘️,bàng 🌳;ăng:trăng 🌙,măng 🎋,răng 🦷,nắng ☀️;âng:vâng 🙇,tầng 🏢,nâng 🏋️,vầng trăng 🌕|Vầng trăng vàng tỏa sáng khắp làng.
+61|ong:ong 🐝,bóng ⚽,võng 🛌,vòng 💍;ông:ông 👴,trống 🥁,công 🦚,sông 🏞️;ung:thùng 🗑️,cung 🏹,trung thu 🏮;ưng:trứng 🥚,rừng 🌲,sừng 🦏,gừng 🫚|Ông mua trống và đèn trung thu cho cháu.
+62|iêc:xiếc 🎪,tiệc 🎉,việc 💼,xanh biếc 🔵;iên:biển 🌊,kiến 🐜,điện ⚡,tiên 🧚;iêp:tấm thiệp 💌,rau diếp 🥬,liên tiếp 🔁,tiếp sức 🏃|Biển xanh biếc, chiến sĩ gác biển đêm ngày.
+63|iêng:sầu riêng 🍈,miệng 👄,giếng 🪣,nghiêng 📐;iêm:kiếm 🗡️,diêm 🔥,điểm 💯,kiểm tra 📝;yên:chim yến 🐦,yên xe 🚲,yên tĩnh 🤫,yên ngựa 🐎|Chim yến làm tổ, giếng làng yên tĩnh.
+64|iêt:viết ✍️,nhiệt kế 🌡️,biết 💡,tiết học 🏫;iêu:diều 🪁,sáo diều 🎐,chiều 🌇,thiếu nhi 🧒;yêu:yêu quý ❤️,yêu cầu 📋,yểu điệu 💃,yếu 🤕|Buổi chiều, thiếu nhi thả diều trên đê.
+66|uôi:chuối 🍌,đuôi 🐕,muối 🧂,ruồi 🪰;uôm:nhuộm 🎨,buồm ⛵,muỗm 🥭,luộm thuộm 🧺|Thuyền buồm xuôi dòng, đàn cá đuôi đỏ bơi theo.
+67|uôc:thuốc 💊,cuốc 🔨,đuốc 🔥,ruốc thịt 🥣;uôt:chuột 🐭,tuốt lúa 🌾,vuốt 🐈,suốt 🧵|Chuột nhắt trốn sau hộp thuốc.
+68|uôn:chuồn chuồn 🪰,cuộn 🧻,buồn 😢,khuôn 🍪;uông:chuông 🔔,rau muống 🥬,xuống ⬇️,luống rau 🌱|Chuồn chuồn bay thấp, chuông gió leng keng.
+69|ươi:bưởi 🍊,lưới 🥅,mười 🔟,cười 😄;ươu:hươu 🦌,chim khướu 🐦,ốc bươu 🐌,bướu 🐫|Hươu cao cổ cười tươi bên cây bưởi.
+71|ươc:nước 💧,thước 📏,lược 🪮,bước 👣;ươt:lướt ván 🏄,trượt 🛷,ướt 💦,mượt 🧶|Bé trượt cầu trượt, bước nhanh qua vũng nước.
+72|ươm:bướm 🦋,thanh gươm 🗡️,hạt cườm 📿,lượm 🌾;ươp:mướp 🥒,ướp cá 🐟,nườm nượp 👥,cướp cờ 🚩|Bướm vàng đậu trên giàn mướp.
+73|ươn:vườn 🌳,lươn 🐍,sườn đồi ⛰️,vượn 🐒;ương:gương 🪞,đường 🛣️,sương 🌫️,trường 🏫|Vườn trường có hướng dương và hoa hồng.
+74|oa:hoa 🌸,đóa hoa 💐,tòa nhà 🏢,khóa 🔒;oe:chích chòe 🐦,vàng hoe 👱,xòe ô ☂️,khỏe 💪|Hoa sen nở, chích chòe hót líu lo.
+76|oan:ngoan 👼,giàn khoan 🏗️,đoàn tàu 🚂,toán ➕;oăn:tóc xoăn 👩‍🦱,băn khoăn 🤔,xoắn 🌀;oat:hoạt hình 📺,đoạt cúp 🏆,thoát 🚪,loạt 🔢;oăt:nhọn hoắt 📌,chỗ ngoặt ↩️,loắt choắt 🧒,thoăn thoắt 🏃|Bé ngoan xem hoạt hình rồi học toán.
+77|oai:khoai 🍠,xoài 🥭,điện thoại 📱,ngoài 🚪;uê:hoa huệ 🪷,vạn tuế 🌴,xum xuê 🌳,thuê 💵;uy:tàu thủy 🚢,huy hiệu 🎖️,lũy tre 🎋,khuy áo 🧥|Tàu thủy chở khoai và xoài ra đảo.
+78|uân:mùa xuân 🌸,khuân vác 📦,tuần 📅,huân chương 🏅;uât:sản xuất 🏭,luật 📜,mĩ thuật 🎨,xuất phát 🏁|Mùa xuân, trường em tổ chức triển lãm mĩ thuật.
+79|uyên:thuyền ⛵,chuyền bóng 🏐,chim quyên 🐦,truyện 📖;uyêt:tuyết ❄️,duyệt binh 🎖️,trăng khuyết 🌙,thuyết trình 🎤|Trăng khuyết như con thuyền trôi trên mây.

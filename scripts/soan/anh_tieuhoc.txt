@@ -1,0 +1,566 @@
+U 1.1|Bạn Bill mang bóng ra sân trường chơi. Cùng chào bạn và học âm B nhé!
+V ball=quả bóng=⚽;bike=xe đạp=🚲;book=quyển sách=📖;bag=cái cặp=🎒;boy=bạn trai=👦
+P Hi, I'm Bill. ~ Hello, Bill. = Chào hỏi và giới thiệu tên.;Bye, Bill. ~ Bye. = Chào tạm biệt.
+O Hello, I'm Ba. = Xin chào, tớ là Ba.
+L b|âm /b/: mím hai môi rồi bật hơi ra – ball, bike, book
+U 1.2|Trong phòng ăn có bánh ngọt, có chiếc cốc và một chú mèo. Các từ này đều bắt đầu bằng chữ C!
+V cake=bánh ngọt=🍰;car=ô tô=🚗;cat=con mèo=🐱;cup=cái cốc=☕;cow=con bò=🐄
+P What do you have? ~ I have a car. = Nói mình có đồ vật gì.
+O I have a cake. = Tớ có một cái bánh.
+L c|âm /k/: cuống lưỡi chạm vòm miệng rồi bật hơi – cake, car, cat, cup
+U 1.3|Dạo chợ phố, em thấy táo, túi xách, hộp đồ ăn và những chiếc mũ.
+V apple=quả táo=🍎;bag=cái túi=👜;can=hộp thiếc=🥫;hat=cái mũ=👒;ant=con kiến=🐜
+P This is my bag. ~ Oh, nice! = Giới thiệu đồ vật của mình.
+O This is my hat. = Đây là cái mũ của tớ.
+L a|âm /æ/: mở rộng miệng, đọc gần giống “a–e” ngắn – apple, bag, can, hat
+U 1.4|Trong phòng ngủ có chiếc bàn, cánh cửa, chú chó và một con vịt đồ chơi.
+V desk=cái bàn=🪑;dog=con chó=🐶;door=cánh cửa=🚪;duck=con vịt=🦆;doll=búp bê=🪆
+P What is it? ~ It's a dog. = Hỏi và nói tên đồ vật, con vật.
+O This is a door. = Đây là một cánh cửa.
+L d|âm /d/: đầu lưỡi chạm lợi trên rồi bật ra – desk, dog, door, duck
+U 1.5|Cửa hàng cá và khoai tây chiên thơm lừng! Em thích ăn gì?
+V chicken=thịt gà=🍗;chips=khoai tây chiên=🍟;fish=cá=🐟;milk=sữa=🥛;big=to=🐘
+P Do you like chips? ~ Yes, I do. = Hỏi, trả lời về món ăn yêu thích.
+O I like milk. = Tớ thích sữa.
+L i|âm /ɪ/: đọc ngắn, gần giống “i” – chicken, chips, fish, milk
+U 1.6|Lớp học của chúng mình có chuông, bút mực, bút chì và rất nhiều màu sắc.
+V bell=cái chuông=🔔;pen=bút mực=🖊️;pencil=bút chì=✏️;red=màu đỏ=🔴;egg=quả trứng=🥚
+P What is it? ~ It's a red pen. = Nói đồ vật kèm màu sắc.
+O It's a red pencil. = Đó là một cây bút chì màu đỏ.
+L e|âm /e/: đọc ngắn, giống “e” – bell, pen, pencil, red
+U 1.7|Trong khu vườn có một bạn gái, một chú dê và chiếc cổng nhỏ.
+V garden=khu vườn=🏡;gate=cái cổng=⛩️;girl=bạn gái=👧;goat=con dê=🐐;green=màu xanh lá=🟢
+P Is there a goat? ~ Yes, there is. = Hỏi trong vườn có gì.
+O There is a garden. = Có một khu vườn.
+L g|âm /g/: cuống lưỡi chạm vòm miệng, giống “g” – garden, gate, girl, goat
+U 1.8|Ra công viên chơi trò “Touch your hair!” – chạm tay vào tóc nào!
+V hair=mái tóc=💇;hand=bàn tay=✋;head=cái đầu=🙂;horse=con ngựa=🐴;hat=cái mũ=👒
+P Touch your hair. ~ OK! = Yêu cầu chạm vào bộ phận cơ thể.
+O Touch your head. = Hãy chạm vào đầu của bạn.
+L h|âm /h/: thở nhẹ hơi ra – hair, hand, head, horse
+U 1.9|Trong cửa hàng có những chiếc đồng hồ, ổ khóa, cây lau nhà và những cái nồi. Có bao nhiêu cái?
+V clock=đồng hồ=🕐;lock=ổ khóa=🔒;mop=cây lau nhà=🧹;pot=cái nồi=🍲;box=cái hộp=📦
+P How many clocks? ~ Two clocks. = Hỏi và trả lời về số lượng.
+O How many pots? = Có bao nhiêu cái nồi?
+L o|âm /ɒ/: tròn môi, đọc ngắn giống “o” – clock, lock, mop, pot
+U 1.10|Vào sở thú xem khỉ ăn xoài và chú chuột nhỏ nhé!
+V mango=quả xoài=🥭;monkey=con khỉ=🐵;mother=mẹ=👩;mouse=con chuột=🐭;moon=mặt trăng=🌙
+P What's that? ~ That's a monkey. = Chỉ vào con vật ở xa.
+O That's a mango. = Kia là một quả xoài.
+L m|âm /m/: mím hai môi, hơi ra đằng mũi – mango, monkey, mother, mouse
+U 1.11|Ở trạm xe buýt, bạn nhỏ đang chạy, mặt trời chiếu sáng, xe tải đi qua.
+V bus=xe buýt=🚌;run=chạy=🏃;sun=mặt trời=☀️;truck=xe tải=🚚;cup=cái cốc=☕
+P What is she doing? ~ She's running. = Nói ai đó đang làm gì.
+O She's running. = Bạn ấy đang chạy.
+L u|âm /ʌ/: đọc ngắn, gần giống “ă/ơ” – bus, run, sun, truck
+U 1.12|Bên hồ nước có chiếc lá, những quả chanh vàng và mặt hồ xanh.
+V lake=cái hồ=🏞️;leaf=chiếc lá=🍃;lemon=quả chanh vàng=🍋;lion=sư tử=🦁;leg=cái chân=🦵
+P Look at the lake! ~ Wow! = Rủ bạn nhìn một vật.
+O Look at the lemons. = Hãy nhìn những quả chanh kìa.
+L l|âm /l/: đầu lưỡi chạm lợi trên – lake, leaf, lemon
+U 1.13|Căng tin trường có mì, chuối và các loại hạt. Bạn ấy đang ăn gì?
+V banana=quả chuối=🍌;noodles=mì sợi=🍜;nut=hạt (quả hạch)=🥜;nine=số chín=9️⃣;nose=cái mũi=👃
+P What's he having? ~ He's having noodles. = Nói ai đó đang ăn gì.
+O She's having noodles. = Bạn ấy đang ăn mì.
+L n|âm /n/: đầu lưỡi chạm lợi trên, hơi ra đằng mũi – noodles, nut
+U 1.14|Cửa hàng đồ chơi có gấu bông, hổ bông, con quay và chú rùa.
+V teddy bear=gấu bông=🧸;tiger=con hổ=🐯;top=con quay=🪀;turtle=con rùa=🐢;train=tàu hỏa=🚂
+P What can you see? ~ I can see a tiger. = Hỏi, nói mình nhìn thấy gì.
+O I can see a turtle. = Tớ nhìn thấy một con rùa.
+L t|âm /t/: đầu lưỡi chạm lợi trên rồi bật hơi – teddy bear, tiger, top, turtle
+U 1.15|Trận bóng đá thật vui! Bố cổ vũ, em vẽ mặt đội nhà.
+V face=khuôn mặt=😀;father=bố=👨;foot=bàn chân=🦶;football=bóng đá=⚽;fan=cái quạt=🪭
+P Point to your face. ~ OK! = Yêu cầu chỉ vào bộ phận cơ thể.
+O Point to your foot. = Hãy chỉ vào bàn chân của bạn.
+L f|âm /f/: răng trên chạm môi dưới, thổi hơi – face, father, foot, football
+U 1.16|Ở nhà, em giúp mẹ rửa rau, lau cửa sổ và uống nước.
+V wash=rửa, giặt=🧼;water=nước=💧;window=cửa sổ=🪟;watch=đồng hồ đeo tay=⌚;whale=cá voi=🐋
+P How many windows can you see? ~ I can see six. = Hỏi số lượng đồ vật nhìn thấy.
+O I can see a window. = Tớ nhìn thấy một ô cửa sổ.
+L w|âm /w/: chu tròn môi rồi mở ra – wash, water, window
+U 2.1|Bữa tiệc sinh nhật có mì ống, bỏng ngô và pizza thật ngon!
+V pasta=mì ống=🍝;popcorn=bỏng ngô=🍿;pizza=bánh pizza=🍕;party=bữa tiệc=🎉;yummy=ngon tuyệt=😋
+P How is the popcorn? ~ The popcorn is yummy. = Khen món ăn ngon.
+O The pizza is yummy. = Bánh pizza ngon tuyệt.
+L p|âm /p/: mím môi rồi bật hơi – pasta, popcorn, pizza
+U 2.2|Sân sau nhà có chú mèo con, chiếc diều và chiếc xe đạp.
+V kite=con diều=🪁;kitten=mèo con=🐱;bike=xe đạp=🚲;fly=thả (diều), bay=🦋;ride=đi, cưỡi (xe)=🚴
+P Is she flying a kite? ~ Yes, she is. = Hỏi có phải ai đó đang làm gì không.
+O She is flying a kite. = Bạn ấy đang thả diều.
+L k|âm /k/: bật hơi từ cuống họng – kite, kitten, bike
+U 2.3|Ra bờ biển ngắm sóng, chơi cát và xem những cánh buồm.
+V sea=biển=🌊;sand=cát=🏖️;sail=cánh buồm=⛵;sun=mặt trời=☀️;shell=vỏ sò=🐚
+P Let's look at the sea. ~ OK, let's go! = Rủ bạn cùng làm gì.
+O Let's look at the sail. = Chúng mình cùng ngắm cánh buồm nhé.
+L s|âm /s/: thổi hơi nhẹ qua khe răng – sea, sand, sail
+U 2.4|Sau cơn mưa ở vùng quê, cầu vồng bắc qua dòng sông.
+V rainbow=cầu vồng=🌈;river=dòng sông=🏞️;road=con đường=🛣️;rain=mưa=🌧️;rice=lúa, gạo=🌾
+P What can you see? ~ I can see a rainbow. = Hỏi, nói mình nhìn thấy gì.
+O I can see a river. = Tớ nhìn thấy một dòng sông.
+L r|âm /r/: cong nhẹ đầu lưỡi, không chạm vòm miệng – rainbow, river, road
+U 2.5|Trong lớp học, bạn Quân trả lời câu hỏi rất giỏi.
+V question=câu hỏi=❓;square=hình vuông=🟦;box=cái hộp=📦;answer=trả lời=🙋;teacher=giáo viên=👩‍🏫
+P What's he doing? ~ He's answering a question. = Hỏi ai đó đang làm gì.
+O He's answering a question. = Bạn ấy đang trả lời câu hỏi.
+L qu|âm /kw/: đọc nhanh “k” và “u” – question, square
+U 2.6|Ở nông trại có con cáo ranh mãnh, con bò đực và chiếc hộp gỗ.
+V fox=con cáo=🦊;ox=con bò đực=🐂;box=cái hộp=📦;farm=nông trại=🚜;hen=gà mái=🐔
+P Is there a fox? ~ Yes, there is. = Hỏi có con gì, vật gì không.
+O There is an ox. = Có một con bò đực.
+L x|âm /ks/: đọc nhanh “k” và “s” – fox, ox, box
+U 2.7|Trong bếp có nước ép, mứt dâu và thạch. Hãy nói lịch sự khi nhờ lấy đồ!
+V juice=nước ép=🧃;jam=mứt=🍓;jelly=thạch=🍮;bread=bánh mì=🍞;kitchen=nhà bếp=🍳
+P Pass me the jam, please. ~ Here you are. = Nhờ lấy đồ và đưa đồ lịch sự.
+O Pass me the juice, please. = Làm ơn đưa cho tớ nước ép.
+L j|âm /dʒ/: gần giống “ch” nhưng có rung cổ họng – juice, jam, jelly
+U 2.8|Ngôi làng có chiếc xe tải nhỏ và sân bóng chuyền.
+V village=ngôi làng=🏘️;van=xe tải nhỏ=🚐;volleyball=bóng chuyền=🏐;draw=vẽ=🖍️;vet=bác sĩ thú y=🧑‍⚕️
+P Can you draw a van? ~ Yes, I can. = Hỏi khả năng làm việc gì.
+O Can you draw a village? = Bạn có vẽ được ngôi làng không?
+L v|âm /v/: răng trên chạm môi dưới, rung cổ họng – village, van, volleyball
+U 2.9|Cửa hàng tạp hóa bán sữa chua, khoai lang và cả yo-yo.
+V yogurt=sữa chua=🥣;yam=khoai=🍠;yo-yo=đồ chơi yo-yo=🪀;yellow=màu vàng=🟡;shop=cửa hàng=🏪
+P What do you want? ~ I want some yogurt. = Hỏi, nói mình muốn mua gì.
+O I want some yams. = Tớ muốn một ít khoai.
+L y|âm /j/: đọc lướt nhanh như “i–ơ” – yogurt, yam, yo-yo
+U 2.10|Sở thú có ngựa vằn sọc trắng đen. Bạn có thích không?
+V zebra=ngựa vằn=🦓;zebu=bò u=🐂;zoo=sở thú=🦁;elephant=con voi=🐘;like=thích=❤️
+P Do you like the zoo? ~ Yes, I do. = Hỏi sở thích.
+O Do you like the zebra? = Bạn có thích ngựa vằn không?
+L z|âm /z/: giống /s/ nhưng rung cổ họng – zebra, zoo
+U 2.11|Sân chơi thật vui: các bạn đang chơi cầu trượt, đạp xe, lái ô tô đồ chơi.
+V slide=trượt cầu trượt=🛝;ride=đi (xe đạp)=🚴;drive=lái (xe)=🚗;swing=đu xích đu=🎠;playground=sân chơi=🤸
+P What are they doing? ~ They're driving cars. = Hỏi các bạn đang làm gì.
+O They're riding bikes. = Các bạn ấy đang đi xe đạp.
+L i|âm /aɪ/ (chữ i dài): đọc “ai” – slide, ride, drive
+U 2.12|Trong quán cà phê, chiếc bánh và chùm nho ở trên bàn.
+V cake=bánh ngọt=🍰;grapes=quả nho=🍇;table=cái bàn=🪑;tape=cuộn băng dính=📼;café=quán cà phê=☕
+P Where's the cake? ~ The cake is on the table. = Hỏi, nói vị trí đồ vật.
+O The grapes are on the table. = Những quả nho ở trên bàn.
+L a|âm /eɪ/ (chữ a dài): đọc “ây” – cake, grapes, table
+U 2.13|Giờ toán thật vui với các số từ 11 đến 15!
+V eleven=mười một=11;twelve=mười hai=12;thirteen=mười ba=13;fourteen=mười bốn=14;fifteen=mười lăm=15
+P What number is it? ~ It's eleven. = Hỏi, nói về số.
+O What number is it? = Đó là số mấy?
+L t|đuôi -teen: 13 đến 19 đều có “teen”, nhấn vào cuối từ – thirteen, fourteen
+U 2.14|Giới thiệu gia đình: anh trai em mười chín tuổi.
+V brother=anh, em trai=👦;sister=chị, em gái=👧;grandmother=bà=👵;grandfather=ông=👴;home=nhà=🏠
+P How old is your brother? ~ He's nineteen. = Hỏi tuổi người thân.
+O How old is your sister? = Chị gái bạn bao nhiêu tuổi?
+L th|âm /ð/: đặt đầu lưỡi giữa hai hàm răng, rung cổ họng – brother, mother, father
+U 2.15|Cửa hàng quần áo có áo sơ mi, quần đùi và những đôi giày.
+V shirt=áo sơ mi=👕;shorts=quần đùi=🩳;shoes=đôi giày=👟;dress=váy liền=👗;hat=cái mũ=👒
+P Where are the shoes? ~ Over there. = Hỏi vị trí đồ vật (số nhiều).
+O Where are the shorts? = Quần đùi ở đâu?
+L sh|âm /ʃ/: chu môi, thổi hơi như “s” nặng – shirt, shorts, shoes
+U 2.16|Khu cắm trại có lều, ấm trà và chăn ấm. Bạn ấy đang ở gần lều phải không?
+V tent=cái lều=⛺;teapot=ấm trà=🫖;blanket=cái chăn=🛌;fence=hàng rào=🚧;fire=lửa trại=🔥
+P Is he near the tent? ~ No, he isn't. = Hỏi vị trí của ai đó.
+O Is he near the fence? = Bạn ấy có ở gần hàng rào không?
+L e|âm /e/: đọc ngắn – tent, bell, pen
+U 3.2|Làm quen bạn mới: hỏi tên, hỏi tuổi thật tự tin.
+V name=tên=📛;seven=bảy=7️⃣;eight=tám=8️⃣;nine=chín=9️⃣;ten=mười=🔟;years old=tuổi=🎂
+P What's your name? ~ My name's Mary. = Hỏi, trả lời về tên.;How old are you? ~ I'm eight years old. = Hỏi, trả lời về tuổi.
+O How old are you? = Bạn bao nhiêu tuổi?;My name is Linh. = Tên tớ là Linh.
+M ______ your name? – My name's Ben.|What's;How;Who;Where|Hỏi tên dùng What's your name?
+F How ______ are you? – I'm nine.|old|Hỏi tuổi: How old …?
+T Viết 3 câu giới thiệu tên và tuổi của em.|Hello. // My name's Minh. // I'm eight years old.
+U 3.3|Giới thiệu bạn bè, thầy cô: This is… (ở gần), That is… (ở xa).
+V friend=bạn bè=🧑‍🤝‍🧑;teacher=giáo viên=👩‍🏫;this=đây, này=👇;that=kia, đó=👉;Mr=thầy, ông=👨;Ms=cô, bà=👩
+P This is Ben. ~ Hi, Ben. = Giới thiệu người ở gần.;Is that Linh? ~ Yes, it is. = Hỏi người ở xa.
+O Is this your friend? = Đây là bạn của bạn à?;That's my teacher. = Kia là cô giáo của tớ.
+M Is that Tony? – No, it ______.|isn't;is;aren't;don't|Trả lời phủ định: No, it isn't.
+F ______ is my friend, Mai. (người ở gần)|This|Người, vật ở gần dùng This.
+T Viết 3 câu giới thiệu một người bạn.|This is my friend. // Her name's Lan. // She's eight years old.
+U 3.4|Mắt, tai, miệng, tay… cùng chơi trò “Simon says”: Touch your nose!
+V ear=tai=👂;eye=mắt=👁️;face=khuôn mặt=😀;hand=bàn tay=✋;mouth=miệng=👄;nose=mũi=👃;hair=tóc=💇;open=mở=📖
+P What's this? ~ It's an ear. = Hỏi tên bộ phận cơ thể.;Touch your nose! ~ OK! = Ra lệnh, yêu cầu.
+O Open your mouth, please. = Hãy mở miệng ra.;What's this? = Đây là cái gì?
+M It's ______ eye.|an;a;two;are|Trước nguyên âm (e) dùng an.
+F Touch your ______! (cái mũi)|nose|nose = mũi.
+T Viết 3 câu về các bộ phận trên khuôn mặt.|This is my face. // I have two eyes. // I have a small nose.
+U 3.5|Sở thích của bạn là gì? Hát, nhảy, vẽ hay bơi lội?
+V hobby=sở thích=🎯;singing=ca hát=🎤;dancing=nhảy múa=💃;drawing=vẽ=🖍️;swimming=bơi=🏊;running=chạy=🏃;cooking=nấu ăn=🍳;painting=tô màu=🎨
+P What's your hobby? ~ It's singing. = Hỏi, nói về sở thích.;What's your hobby? ~ I like swimming. = Cách trả lời khác: I like + V-ing.
+O What's your hobby? = Sở thích của bạn là gì?;I like drawing. = Tớ thích vẽ.
+M I like ______.|dancing;dance;dances;danced|Sau like dùng V-ing: dancing.
+F My hobby is ______. (nấu ăn)|cooking|cooking = nấu ăn.
+T Viết 3 câu về sở thích của em.|I'm Nam. // My hobby is drawing. // I like swimming, too.
+U 3.6|Tham quan trường: thư viện, phòng nhạc, phòng máy tính, sân chơi.
+V school=trường học=🏫;classroom=lớp học=🧑‍🏫;library=thư viện=📚;gym=phòng tập thể dục=🏋️;playground=sân chơi=🛝;art room=phòng mĩ thuật=🎨;music room=phòng âm nhạc=🎵;computer room=phòng máy tính=💻
+P Is this our gym? ~ Yes, it is. = Hỏi về phòng trong trường.;Let's go to the library. ~ OK, let's go. = Rủ bạn đi đâu.
+O Let's go to the playground. = Chúng mình ra sân chơi nhé.;Is this our school? = Đây có phải trường mình không?
+M ______ go to the music room.|Let's;Is;This;What|Rủ rê dùng Let's + động từ.
+F Let's go to the ______ to read books.|library|Đọc sách ở thư viện.
+T Viết 3 câu giới thiệu trường em.|This is my school. // It's big. // That's the library.
+U 3.7|“May I come in?” – xin phép lịch sự khi vào lớp muộn.
+V come in=đi vào=🚪;go out=đi ra=🚶;sit down=ngồi xuống=🪑;stand up=đứng lên=🧍;open=mở=📖;close=đóng=📕;speak=nói=🗣️;write=viết=✍️
+P May I come in? ~ Yes, you can. = Xin phép.;Open your book, please! ~ Yes, teacher. = Yêu cầu trong lớp học.
+O May I go out? = Em xin phép ra ngoài ạ?;Stand up, please. = Mời em đứng lên.
+M ______ I speak Vietnamese? – No, you can't.|May;Let's;Do;Am|Xin phép dùng May I …?
+F Please ______ down. (ngồi xuống)|sit|sit down = ngồi xuống.
+T Viết 3 mệnh lệnh cô giáo thường nói trong lớp.|Open your book, please. // Sit down, please. // Don't talk!
+U 3.8|Trong cặp sách của em có gì? Bút, thước, tẩy, vở…
+V pen=bút mực=🖊️;pencil=bút chì=✏️;ruler=thước kẻ=📏;book=quyển sách=📖;eraser=cục tẩy=🧽;notebook=quyển vở=📓;school bag=cặp sách=🎒;pencil case=hộp bút=👝
+P I have a pen. ~ Great! = Nói mình có gì.;Do you have a ruler? ~ Yes, I do. = Hỏi bạn có gì không.
+O Do you have an eraser? = Bạn có cục tẩy không?;I have a school bag. = Tớ có một chiếc cặp sách.
+M Do you have a pen? – No, I ______.|don't;do;am not;can't|Trả lời: No, I don't.
+F I have ______ eraser. (a/an)|an|eraser bắt đầu bằng nguyên âm nên dùng an.
+T Viết 3 câu về đồ dùng học tập của em.|I have a school bag. // I have a ruler and an eraser. // I don't have a pencil case.
+U 3.9|Đỏ, cam, vàng, xanh… thế giới của em đầy màu sắc!
+V red=màu đỏ=🔴;orange=màu cam=🟠;yellow=màu vàng=🟡;green=màu xanh lá=🟢;blue=màu xanh dương=🔵;brown=màu nâu=🟤;white=màu trắng=⚪;black=màu đen=⚫
+P What colour is it? ~ It's red. = Hỏi màu của một vật.;What colour are they? ~ They're blue. = Hỏi màu của nhiều vật.
+O What colour is your school bag? = Cặp sách của bạn màu gì?;They are yellow. = Chúng màu vàng.
+M What colour ______ they? – They're green.|are;is;do;has|they đi với are.
+F The sky is ______. (màu xanh dương)|blue|Bầu trời màu xanh dương.
+T Viết 3 câu nói màu sắc đồ dùng học tập của em.|My pen is blue. // My ruler is white. // My books are green.
+U 3.10|Giờ ra chơi, bạn chơi cờ, đá bóng hay trò chuyện với bạn bè?
+V break time=giờ ra chơi=🔔;chess=cờ vua=♟️;volleyball=bóng chuyền=🏐;football=bóng đá=⚽;table tennis=bóng bàn=🏓;basketball=bóng rổ=🏀;word puzzles=giải ô chữ=🧩;chat=trò chuyện=💬
+P What do you do at break time? ~ I play football. = Hỏi hoạt động giờ ra chơi.
+O I play chess at break time. = Tớ chơi cờ vào giờ ra chơi.;What do you do at break time? = Bạn làm gì vào giờ ra chơi?
+M I ______ basketball at break time.|play;plays;playing;am|Chủ ngữ I đi với play.
+F I ______ with my friends at break time. (trò chuyện)|chat|chat with = trò chuyện với.
+T Viết 3 câu về hoạt động giờ ra chơi của em.|At break time, I play football. // My friends play chess. // We are happy.
+U 3.11|Đây là gia đình của em: bố, mẹ, ông, bà, anh chị em.
+V family=gia đình=👨‍👩‍👧‍👦;father=bố=👨;mother=mẹ=👩;brother=anh, em trai=👦;sister=chị, em gái=👧;grandfather=ông=👴;grandmother=bà=👵;baby=em bé=👶
+P Who's this? ~ It's my mother. = Hỏi đây là ai.;How old is she? ~ She's forty years old. = Hỏi tuổi của người thân.
+O Who is that? = Kia là ai?;He's my brother. = Anh ấy là anh trai tớ.
+M ______ this? – It's my grandfather.|Who's;What's;Where's;How's|Hỏi người dùng Who.
+F This is my father. ______ is forty-two years old.|He|Bố là nam, dùng He.
+T Viết 4 câu giới thiệu gia đình em.|This is my family. // This is my father. He's forty. // This is my mother. // I love my family.
+U 3.12|Bác sĩ, giáo viên, công nhân… lớn lên em muốn làm nghề gì?
+V job=nghề nghiệp=💼;doctor=bác sĩ=👨‍⚕️;teacher=giáo viên=👩‍🏫;driver=lái xe=🚕;cook=đầu bếp=👨‍🍳;farmer=nông dân=👨‍🌾;singer=ca sĩ=🎤;worker=công nhân=👷
+P What's his job? ~ He's a driver. = Hỏi nghề nghiệp.;Is she a teacher? ~ Yes, she is. = Hỏi có phải làm nghề gì không.
+O What's her job? = Nghề của cô ấy là gì?;He is a farmer. = Ông ấy là nông dân.
+M She's ______ doctor.|a;an;two;the job|Trước tên nghề số ít dùng a/an.
+F My mother cooks in a restaurant. She's a ______.|cook|cook = đầu bếp.
+T Viết 3 câu về nghề nghiệp của bố hoặc mẹ em.|This is my mother. // She's a teacher. // She works at a school.
+U 3.13|Tham quan ngôi nhà: phòng khách, phòng ngủ, nhà bếp, phòng tắm.
+V house=ngôi nhà=🏠;living room=phòng khách=🛋️;bedroom=phòng ngủ=🛏️;kitchen=nhà bếp=🍳;bathroom=phòng tắm=🛁;chair=cái ghế=🪑;table=cái bàn=🍽️;lamp=cái đèn=💡
+P Where's the lamp? ~ It's in the living room. = Hỏi vị trí một vật.;Where are the chairs? ~ They're in the kitchen. = Hỏi vị trí nhiều vật.
+O Where are the books? = Những quyển sách ở đâu?;It's in the bedroom. = Nó ở trong phòng ngủ.
+M Where ______ the tables? – They're here.|are;is;do;can|tables số nhiều dùng are.
+F We cook in the ______.|kitchen|Nấu ăn trong nhà bếp.
+T Viết 3 câu về ngôi nhà của em.|This is my house. // The living room is big. // My bedroom is small.
+U 3.14|Phòng ngủ của em có gì? Có một cái giường và hai cửa sổ.
+V bed=cái giường=🛏️;door=cửa ra vào=🚪;window=cửa sổ=🪟;desk=bàn học=🖥️;big=to=🐘;small=nhỏ=🐭;new=mới=✨;old=cũ=🏚️
+P There's a desk in the room. ~ Is it big? = Nói trong phòng có gì.;There are two windows. ~ They're small. = Có nhiều vật.
+O There are two beds in the room. = Có hai chiếc giường trong phòng.;The door is big. = Cánh cửa to.
+M There ______ three chairs in the room.|are;is;have;has|three chairs số nhiều: There are.
+F There ______ a desk in my bedroom.|is|a desk số ít: There is.
+T Viết 3–4 câu tả phòng ngủ của em.|This is my bedroom. // There's a bed and a desk. // There are two windows. // The room is small.
+U 3.15|Bữa cơm gia đình: mời nhau ăn, uống bằng tiếng Anh thật lịch sự.
+V bread=bánh mì=🍞;rice=cơm=🍚;meat=thịt=🥩;fish=cá=🐟;egg=trứng=🥚;bean=đậu=🫘;juice=nước ép=🧃;water=nước=💧
+P Would you like some bread? ~ Yes, please. = Mời ăn uống.;What would you like to drink? ~ I'd like some juice. = Hỏi muốn uống gì.
+O Would you like some milk? = Bạn uống sữa nhé?;I'd like some rice, please. = Cho tớ xin một ít cơm.
+M Would you like some meat? – No, ______.|thanks;please;I'd like;yes|Từ chối lịch sự: No, thanks.
+F What would you like to ______? – I'd like some water.|drink|water là đồ uống: drink.
+T Viết đoạn hội thoại ngắn mời bạn ăn uống.|Would you like some juice? // Yes, please. // Here you are. // Thank you.
+U 3.16|Bạn có nuôi thú cưng không? Chó, mèo, cá vàng hay vẹt?
+V pet=thú cưng=🐾;dog=con chó=🐶;cat=con mèo=🐱;bird=con chim=🐦;goldfish=cá vàng=🐠;parrot=con vẹt=🦜;rabbit=con thỏ=🐰;many=nhiều=🔢
+P Do you have any pets? ~ Yes, I do. = Hỏi có thú cưng không.;How many cats do you have? ~ I have two. = Hỏi số lượng.
+O How many dogs do you have? = Bạn có mấy con chó?;I have a parrot. = Tớ có một con vẹt.
+M How many ______ do you have?|rabbits;rabbit;a rabbit;the rabbit|Sau How many là danh từ số nhiều.
+F Do you have ______ pets? – No, I don't.|any|Câu hỏi dùng any.
+T Viết 3 câu về thú cưng của em (hoặc em mong muốn).|I have a dog. // His name is Milu. // He is black and white.
+U 3.17|Góc đồ chơi: diều, ô tô, tàu hỏa, thuyền, gấu bông.
+V kite=con diều=🪁;car=ô tô=🚗;train=tàu hỏa=🚂;plane=máy bay=✈️;bus=xe buýt=🚌;ship=tàu thủy=🚢;teddy bear=gấu bông=🧸;truck=xe tải=🚚
+P He has a car. ~ She has a teddy bear. = Nói ai có đồ chơi gì.;They have some planes. ~ Wow! = Nói nhiều người có gì.
+O She has two trucks. = Bạn ấy có hai chiếc xe tải.;They have a kite. = Họ có một con diều.
+M She ______ a teddy bear.|has;have;having;is|She/He đi với has.
+F They ______ two ships.|have|They đi với have.
+T Viết 3 câu về đồ chơi của em và của bạn.|I have a kite. // My friend has a car. // We like our toys.
+U 3.18|Bạn đang làm gì đấy? – Tớ đang đọc sách!
+V reading=đang đọc=📖;writing=đang viết=✍️;listening to music=đang nghe nhạc=🎧;watching TV=đang xem TV=📺;singing=đang hát=🎤;dancing=đang nhảy=💃;drawing a picture=đang vẽ tranh=🖼️;playing basketball=đang chơi bóng rổ=🏀
+P What are you doing? ~ I'm reading. = Hỏi bạn đang làm gì.
+O What are you doing? = Bạn đang làm gì?;I am watching TV. = Tớ đang xem ti vi.
+M I'm ______ a picture.|drawing;draw;draws;to draw|Đang làm: I'm + V-ing.
+F What are you doing? – I'm ______ to music.|listening|listening to music = nghe nhạc.
+T Viết 3 câu nói em và người thân đang làm gì.|I'm writing. // My mother is cooking. // My father is watching TV.
+U 3.19|Ngoài trời nắng đẹp, các bạn đang chạy, đạp xe, thả diều.
+V running=đang chạy=🏃;walking=đang đi bộ=🚶;cycling=đang đạp xe=🚴;skating=đang trượt băng, pa-tanh=⛸️;skipping=đang nhảy dây=🤸;flying a kite=đang thả diều=🪁;playing badminton=đang chơi cầu lông=🏸;painting=đang tô vẽ=🎨
+P He's running. ~ She's walking. = Nói ai đó đang làm gì.;What's she doing? ~ She's skipping. = Hỏi ai đó đang làm gì.
+O What is he doing? = Bạn ấy đang làm gì?;She is flying a kite. = Bạn ấy đang thả diều.
+M What's he doing? – He's ______.|cycling;cycle;cycles;cycled|He's + V-ing.
+F She ______ playing badminton.|is|She is + V-ing.
+T Nhìn ra sân chơi, viết 3 câu nói các bạn đang làm gì.|Nam is running. // Mai is skipping. // They are playing football.
+U 3.20|Sở thú có hổ, công, trăn, khỉ. Chú khỉ đang đu cây!
+V tiger=con hổ=🐯;elephant=con voi=🐘;monkey=con khỉ=🐵;peacock=con công=🦚;horse=con ngựa=🐴;parrot=con vẹt=🦜;swing=đu=🐒;count=đếm=🔢
+P What can you see? ~ I can see a tiger. = Hỏi nhìn thấy gì.;What's the parrot doing? ~ It's counting. = Hỏi con vật đang làm gì.
+O I can see a peacock. = Tớ nhìn thấy một con công.;The monkey is swinging. = Con khỉ đang đu.
+M What can you ______? – I can see an elephant.|see;sees;seeing;saw|Sau can là động từ nguyên thể.
+F The elephant is ______. (nhảy múa)|dancing|is + V-ing.
+T Viết 4 câu về chuyến đi sở thú.|I'm at the zoo. // I can see a tiger. // I can see two monkeys. // They are swinging.
+U 4.2|Mấy giờ em thức dậy, đi học, đi ngủ? Nói về thời gian biểu của mình nhé!
+V get up=thức dậy=⏰;have breakfast=ăn sáng=🍳;go to school=đi học=🏫;go to bed=đi ngủ=🛏️;o'clock=giờ đúng=🕖;at=vào lúc=⌚;fifteen=mười lăm=🕒;thirty=ba mươi=🕡
+P What time is it? ~ It's seven o'clock. = Hỏi mấy giờ.;What time do you get up? ~ I get up at six thirty. = Hỏi giờ làm việc gì.
+O What time do you go to bed? = Bạn đi ngủ lúc mấy giờ?;I have breakfast at six forty-five. = Tớ ăn sáng lúc 6 giờ 45.
+M I go to school ______ seven o'clock.|at;in;on;to|Trước giờ dùng at.
+F What ______ do you get up? – At six.|time|What time = mấy giờ.
+T Viết 4 câu về thời gian biểu buổi sáng của em.|I get up at six o'clock. // I have breakfast at six thirty. // I go to school at seven. // I love mornings.
+U 4.3|Một tuần của em có gì vui? Thứ Hai học, cuối tuần giúp mẹ.
+V Monday=thứ Hai=1️⃣;Tuesday=thứ Ba=2️⃣;Wednesday=thứ Tư=3️⃣;Thursday=thứ Năm=4️⃣;Friday=thứ Sáu=5️⃣;Saturday=thứ Bảy=6️⃣;Sunday=Chủ nhật=🌞;stay at home=ở nhà=🏠
+P What day is it today? ~ It's Monday. = Hỏi hôm nay là thứ mấy.;What do you do on Sundays? ~ I do housework. = Hỏi hoạt động trong ngày.
+O What day is it today? = Hôm nay là thứ mấy?;I listen to music on Saturdays. = Tớ nghe nhạc vào các thứ Bảy.
+M What do you do ______ Sundays?|on;in;at;to|Trước ngày trong tuần dùng on.
+F The day after Tuesday is ______.|Wednesday|Sau thứ Ba là thứ Tư.
+T Viết 4 câu về hoạt động trong tuần của em.|I go to school on Mondays. // I play football on Fridays. // I stay at home on Sundays. // I do housework.
+U 4.4|Sinh nhật của bạn vào tháng mấy? Bữa tiệc có bánh, nho và nước cam!
+V January=tháng Một=❄️;February=tháng Hai=🌸;March=tháng Ba=🌱;April=tháng Tư=🌧️;May=tháng Năm=🌺;birthday=sinh nhật=🎂;grapes=nho=🍇;lemonade=nước chanh=🍋
+P When's your birthday? ~ It's in March. = Hỏi sinh nhật tháng nào.;What do you want to eat? ~ I want some chips. = Hỏi muốn ăn gì.
+O When is your birthday? = Sinh nhật bạn khi nào?;I want some grapes. = Tớ muốn một ít nho.
+M My birthday is ______ May.|in;on;at;of|Trước tháng dùng in.
+F What do you want to ______? – I want some lemonade.|drink|lemonade là đồ uống.
+T Viết 4 câu về sinh nhật của em.|My birthday is in April. // I have a party. // I want some cake and juice. // I am very happy.
+U 4.5|Khoe tài năng nào: bạn biết đi xe đạp, chơi đàn hay nấu ăn?
+V ride a bike=đi xe đạp=🚲;ride a horse=cưỡi ngựa=🏇;play the piano=chơi đàn piano=🎹;play the guitar=chơi đàn ghi-ta=🎸;swim=bơi=🏊;cook=nấu ăn=🍳;roller skate=trượt pa-tanh=🛼;draw=vẽ=🖍️
+P Can you ride a bike? ~ Yes, I can. = Hỏi khả năng.;Can he swim? ~ No, he can't, but he can cook. = Nói biết và không biết làm gì.
+O Can she play the guitar? = Bạn ấy có biết chơi ghi-ta không?;I can swim but I can't cook. = Tớ biết bơi nhưng không biết nấu ăn.
+M He can ______ the piano.|play;plays;playing;to play|Sau can là động từ nguyên thể.
+F I can draw, ______ I can't sing.|but|but = nhưng (nối hai ý trái ngược).
+T Viết 4 câu nói em biết và không biết làm gì.|I can ride a bike. // I can swim. // I can't play the piano. // My sister can cook.
+U 4.6|Trường em ở làng quê hay thành phố? Có mấy tòa nhà, mấy khu vườn?
+V building=tòa nhà=🏢;garden=khu vườn=🌳;playground=sân chơi=🛝;yard=sân=🏫;village=làng=🏘️;town=thị trấn=🏙️;mountains=vùng núi=⛰️;city=thành phố=🌆
+P Where's your school? ~ It's in the village. = Hỏi trường ở đâu.;How many playgrounds are there at your school? ~ There is one. = Hỏi số lượng.
+O How many buildings are there at your school? = Trường bạn có mấy tòa nhà?;My school is in the mountains. = Trường tớ ở vùng núi.
+M How many gardens ______ there? – There are two.|are;is;do;have|How many + số nhiều + are there.
+F There ______ one playground at my school.|is|one playground: There is.
+T Viết 4 câu giới thiệu trường em.|My school is in the town. // There are three buildings. // There is a big playground. // I love my school.
+U 4.7|Hôm nay bạn có môn gì? Cùng nói về thời khóa biểu!
+V subject=môn học=📚;maths=môn Toán=➗;science=môn Khoa học=🔬;art=môn Mĩ thuật=🎨;music=môn Âm nhạc=🎵;PE=môn Thể dục=🤸;IT=môn Tin học=💻;history and geography=môn Lịch sử và Địa lí=🌏
+P What subjects do you have today? ~ I have English and maths. = Hỏi các môn học hôm nay.;When do you have music? ~ I have it on Tuesdays. = Hỏi khi nào học.
+O When do you have science? = Khi nào bạn có môn Khoa học?;I have English on Mondays. = Tớ học tiếng Anh vào các thứ Hai.
+M I have art ______ Fridays.|on;in;at;to|Trước ngày dùng on.
+F What ______ do you have today? – I have maths and PE.|subjects|subjects = các môn học.
+T Viết 4 câu về thời khóa biểu của em.|Today is Monday. // I have maths and Vietnamese. // I have English on Tuesdays. // I like music.
+U 4.8|Vì sao bạn thích môn đó? Vì tớ muốn trở thành họa sĩ!
+V favourite=yêu thích nhất=❤️;painter=họa sĩ=👨‍🎨;maths teacher=giáo viên Toán=👩‍🏫;because=bởi vì=💡;why=tại sao=❓;Vietnamese=môn Tiếng Việt=🇻🇳;English=môn Tiếng Anh=🔤;PE teacher=giáo viên Thể dục=🏃
+P What's your favourite subject? ~ It's art. = Hỏi môn yêu thích.;Why do you like art? ~ Because I want to be a painter. = Hỏi lí do.
+O Why do you like maths? = Vì sao bạn thích Toán?;My favourite subject is English. = Môn yêu thích của tớ là tiếng Anh.
+M ______ do you like music? – Because I like singing.|Why;What;When;Where|Trả lời Because → hỏi Why.
+F I like PE ______ I want to be a PE teacher.|because|because = bởi vì.
+T Viết 3–4 câu về môn học yêu thích và lí do.|My favourite subject is science. // I like it because it is fun. // I want to be a doctor.
+U 4.9|Ngày hội thể thao của trường vào tháng mấy?
+V sports day=ngày hội thể thao=🏅;June=tháng Sáu=☀️;July=tháng Bảy=🏖️;August=tháng Tám=🌻;September=tháng Chín=🍂;October=tháng Mười=🎃;November=tháng Mười một=🍁;December=tháng Mười hai=🎄
+P Is your sports day in October? ~ No, it isn't. It's in November. = Hỏi đúng/sai về tháng.;When's your sports day? ~ It's in December. = Hỏi thời gian.
+O When is your sports day? = Ngày hội thể thao của bạn khi nào?;Our sports day is in September. = Ngày hội thể thao của chúng tớ vào tháng Chín.
+M The month after June is ______.|July;May;August;April|Sau tháng Sáu là tháng Bảy.
+F Christmas is in ______.|December|Giáng sinh vào tháng Mười hai.
+T Viết 3–4 câu về ngày hội thể thao trường em.|Our sports day is in March. // We play football and run. // It is great fun.
+U 4.10|Mùa hè năm ngoái bạn ở đâu? Biển, quê hay khu cắm trại?
+V beach=bãi biển=🏖️;campsite=khu cắm trại=🏕️;countryside=vùng quê=🌾;yesterday=hôm qua=⬅️;last weekend=cuối tuần trước=📅;summer=mùa hè=🌞;Sydney=thành phố Sydney=🇦🇺;Bangkok=thành phố Bangkok=🇹🇭
+P Were you on the beach last weekend? ~ Yes, I was. = Hỏi ở đâu trong quá khứ.;Where were you last summer? ~ I was in Da Nang. = Hỏi nơi đã ở.
+O Where were you yesterday? = Hôm qua bạn ở đâu?;I was at the campsite. = Tớ đã ở khu cắm trại.
+M Where ______ you last summer?|were;was;are;do|you đi với were (quá khứ).
+F I ______ in Hue last weekend.|was|I đi với was.
+T Viết 4 câu về kì nghỉ hè năm ngoái.|Last summer, I was in Nha Trang. // I was with my family. // The beach was beautiful. // We were happy.
+U 4.11|Nhà bạn ở đâu? Con phố nơi bạn sống yên tĩnh hay đông đúc?
+V street=đường phố=🛣️;road=con đường=🚗;live=sống=🏠;big=to, rộng=🐘;busy=đông đúc, nhộn nhịp=🚦;quiet=yên tĩnh=🤫;noisy=ồn ào=📢;number=số=🔢
+P Where do you live? ~ I live at 81 Tran Hung Dao Street. = Hỏi địa chỉ.;What's the street like? ~ It's a busy street. = Hỏi đặc điểm con phố.
+O Where do you live? = Bạn sống ở đâu?;It's a quiet village. = Đó là một ngôi làng yên tĩnh.
+M I live ______ 15 Le Loi Street.|at;in;on;to|Trước số nhà dùng at.
+F What's the street ______? – It's noisy.|like|What's … like? hỏi đặc điểm.
+T Viết 4 câu về nơi em ở.|I live in Ha Noi. // I live at 20 Nguyen Trai Street. // It's a busy street. // I like my home.
+U 4.12|Bố bạn làm nghề gì, làm việc ở đâu?
+V actor=diễn viên=🎭;farmer=nông dân=👨‍🌾;nurse=y tá=👩‍⚕️;office worker=nhân viên văn phòng=👨‍💼;policeman=chú cảnh sát=👮;factory=nhà máy=🏭;farm=nông trại=🚜;hospital=bệnh viện=🏥
+P What does he do? ~ He's a farmer. = Hỏi nghề nghiệp.;Where does she work? ~ She works at a hospital. = Hỏi nơi làm việc.
+O Where does he work? = Chú ấy làm việc ở đâu?;She works at a nursing home. = Cô ấy làm việc ở viện dưỡng lão.
+M What ______ your father do?|does;do;is;are|Chủ ngữ số ít (your father) dùng does.
+F A nurse works at a ______.|hospital|Y tá làm việc ở bệnh viện.
+T Viết 4 câu về nghề nghiệp của người thân.|My mother is a nurse. // She works at a hospital. // She helps sick people. // I'm proud of her.
+U 4.13|Bạn ấy trông thế nào? Cao, gầy, tóc dài hay tóc ngắn?
+V tall=cao=🦒;short=thấp, ngắn=📏;big=to lớn=🐘;slim=mảnh mai=🧍‍♀️;long hair=tóc dài=👩;short hair=tóc ngắn=👨;round face=mặt tròn=🌝;big eyes=mắt to=👀
+P What does he look like? ~ He's tall. = Hỏi ngoại hình.;What does she look like? ~ She has long hair. = Tả tóc, mắt, mặt dùng has.
+O What does she look like? = Bạn ấy trông thế nào?;He has short hair. = Anh ấy có mái tóc ngắn.
+M She ______ a round face.|has;is;have;does|Tả bộ phận dùng has.
+F My brother ______ tall and slim.|is|Tả dáng người dùng is.
+T Viết 4 câu tả một người bạn.|This is my friend, Hoa. // She is tall. // She has long hair. // She has big eyes.
+U 4.14|Buổi sáng, trưa, chiều, tối bạn làm gì?
+V in the morning=vào buổi sáng=🌅;at noon=vào buổi trưa=🕛;in the afternoon=vào buổi chiều=🌤️;in the evening=vào buổi tối=🌙;watch TV=xem ti vi=📺;clean the floor=lau sàn=🧹;wash the clothes=giặt quần áo=👕;help with the cooking=giúp nấu ăn=🍳
+P When do you watch TV? ~ I watch TV in the evening. = Hỏi thời gian làm gì.;What does she do in the afternoon? ~ She cleans the floor. = Hỏi hoạt động của người khác.
+O When do you wash the clothes? = Khi nào bạn giặt quần áo?;She helps with the cooking in the evening. = Cô ấy giúp nấu ăn vào buổi tối.
+M My mother ______ the floor in the morning.|cleans;clean;cleaning;to clean|Chủ ngữ số ít: động từ thêm -s.
+F I have lunch ______ noon.|at|at noon = vào buổi trưa.
+T Viết 4 câu về hoạt động hằng ngày của em.|I go to school in the morning. // I play football in the afternoon. // I watch TV in the evening. // I help my mother, too.
+U 4.15|Cuối tuần gia đình bạn đi đâu: rạp chiếu phim, trung tâm mua sắm hay bể bơi?
+V cinema=rạp chiếu phim=🎬;shopping centre=trung tâm mua sắm=🏬;sports centre=trung tâm thể thao=🏟️;swimming pool=bể bơi=🏊;cook meals=nấu bữa ăn=🍲;do yoga=tập yoga=🧘;play tennis=chơi quần vợt=🎾;watch films=xem phim=🍿
+P Where does he go on Saturdays? ~ He goes to the cinema. = Hỏi nơi đến cuối tuần.;What does she do on Sundays? ~ She does yoga. = Hỏi hoạt động.
+O Where does she go on Saturdays? = Bạn ấy đi đâu vào các thứ Bảy?;My father plays tennis on Sundays. = Bố tớ chơi quần vợt vào Chủ nhật.
+M He ______ to the swimming pool on Sundays.|goes;go;going;gos|go → goes với he/she/it.
+F My sister ______ yoga on Saturdays. (do)|does|do → does với he/she/it.
+T Viết 4 câu về cuối tuần của gia đình em.|On Saturdays, my family goes to the park. // My father plays tennis. // My mother cooks meals. // We are happy together.
+U 4.16|Cuối tuần trước trời nắng hay mưa? Có đi chơi được không?
+V sunny=có nắng=☀️;rainy=có mưa=🌧️;windy=có gió=💨;cloudy=nhiều mây=☁️;weather=thời tiết=🌦️;bakery=tiệm bánh=🥐;bookshop=hiệu sách=📚;water park=công viên nước=🌊
+P What was the weather like last weekend? ~ It was sunny. = Hỏi thời tiết trong quá khứ.;Do you want to go to the bakery? ~ Great! Let's go. = Rủ bạn đi đâu.
+O What was the weather like yesterday? = Thời tiết hôm qua thế nào?;Do you want to go to the bookshop? = Bạn muốn đi hiệu sách không?
+M It ______ rainy yesterday.|was;is;were;are|yesterday → quá khứ: was.
+F What was the ______ like last Sunday? – It was cloudy.|weather|weather = thời tiết.
+T Viết 4 câu về thời tiết và hoạt động cuối tuần trước.|Last weekend, it was sunny. // I was at the water park. // It was windy in the evening. // I was happy.
+U 4.17|Đi trong thành phố, em cần đọc biển báo và hỏi đường.
+V stop=dừng lại=🛑;turn left=rẽ trái=⬅️;turn right=rẽ phải=➡️;go straight=đi thẳng=⬆️;turn round=quay lại=↩️;sign=biển báo=🚸;get to=đi đến=📍;city=thành phố=🏙️
+P What does it say? ~ It says “stop”. = Hỏi nội dung biển báo.;How can I get to the cinema? ~ Go straight and turn left. = Hỏi đường.
+O How can I get to the bakery? = Làm thế nào để tớ đến tiệm bánh?;It says turn right. = Biển báo chỉ rẽ phải.
+M How can I ______ to the library?|get;gets;getting;go in|How can I get to …? hỏi đường.
+F Go ______. (đi thẳng)|straight|go straight = đi thẳng.
+T Viết chỉ dẫn đường từ nhà em đến trường (3–4 câu).|Go out of my house and turn left. // Go straight. // Turn right at the bakery. // The school is on the left.
+U 4.18|Trung tâm mua sắm có nhiều cửa hàng. Chiếc áo này giá bao nhiêu?
+V behind=ở phía sau=⬅️;between=ở giữa=↔️;near=ở gần=📍;opposite=đối diện=🔄;gift shop=cửa hàng quà tặng=🎁;skirt=chân váy=👗;T-shirt=áo phông=👕;thousand=nghìn=💵
+P Where's the bookshop? ~ It's near the bakery. = Hỏi vị trí cửa hàng.;How much is the T-shirt? ~ It's eighty thousand dong. = Hỏi giá tiền.
+O How much is the skirt? = Chiếc chân váy giá bao nhiêu?;The gift shop is opposite the cinema. = Cửa hàng quà tặng đối diện rạp chiếu phim.
+M How ______ is the T-shirt? – It's 90,000 dong.|much;many;old;often|Hỏi giá: How much …?
+F The bakery is ______ the bookshop and the gift shop. (ở giữa)|between|between A and B = ở giữa A và B.
+T Viết đoạn hội thoại ngắn hỏi vị trí cửa hàng và giá một món đồ.|Where's the gift shop? // It's opposite the bookshop. // How much is this pen? // It's ten thousand dong.
+U 4.19|Vì sao bạn thích con công? Vì nó múa rất đẹp!
+V crocodile=cá sấu=🐊;giraffe=hươu cao cổ=🦒;hippo=hà mã=🦛;lion=sư tử=🦁;peacock=con công=🦚;run quickly=chạy nhanh=🏃;sing merrily=hót vui vẻ=🎶;dance beautifully=múa đẹp=💃
+P What are these animals? ~ They're giraffes. = Hỏi tên các con vật.;Why do you like lions? ~ Because they run quickly. = Hỏi lí do yêu thích.
+O What are these animals? = Đây là những con vật gì?;I like peacocks because they dance beautifully. = Tớ thích công vì chúng múa đẹp.
+M Lions run ______.|quickly;quick;slow;quicker|Bổ nghĩa cho động từ run dùng trạng từ quickly.
+F Why do you like birds? – ______ they sing merrily.|Because|Trả lời Why bằng Because.
+T Viết 3–4 câu về con vật em thích và lí do.|I like giraffes. // They are very tall. // They have long necks. // I like them because they are gentle.
+U 4.20|Trại hè thật vui: dựng lều, kể chuyện quanh lửa trại, kéo co!
+V camp=trại=🏕️;put up a tent=dựng lều=⛺;tell a story=kể chuyện=📖;build a campfire=nhóm lửa trại=🔥;play tug of war=chơi kéo co=🪢;take a photo=chụp ảnh=📷;play card games=chơi bài=🃏;sing songs=hát=🎤
+P What are you doing? ~ I'm telling a story. = Hỏi đang làm gì.;What are they doing? ~ They're putting up a tent. = Hỏi nhiều người đang làm gì.
+O What are they doing? = Họ đang làm gì?;They are playing tug of war. = Họ đang chơi kéo co.
+M They're ______ a campfire.|building;build;builds;built|They're + V-ing.
+F We ______ singing songs now.|are|We are + V-ing.
+T Viết 4 câu tả hoạt động ở trại hè.|We are at a summer camp. // Nam is taking photos. // They are playing tug of war. // It's great fun.
+U 5.1|Tự giới thiệu bản thân: lớp học, món ăn, con vật, màu sắc yêu thích.
+V dolphin=cá heo=🐬;pink=màu hồng=🩷;sandwich=bánh mì kẹp=🥪;table tennis=bóng bàn=🏓;city=thành phố=🌆;countryside=vùng quê=🌾;class=lớp học=🏫;favourite=yêu thích nhất=❤️
+P Can you tell me about yourself? ~ I'm in Class 5A. I live in the city. = Hỏi, giới thiệu về bản thân.;What's your favourite animal? ~ It's a dolphin. = Hỏi điều yêu thích.
+O Can you tell me about yourself? = Bạn kể cho tớ nghe về bản thân được không?;My favourite sport is table tennis. = Môn thể thao yêu thích của tớ là bóng bàn.
+M I live ______ the countryside.|in;on;at;to|in the countryside = ở vùng quê.
+F What's your ______ food? – It's a sandwich.|favourite|favourite = yêu thích nhất.
+T Viết 5 câu giới thiệu bản thân.|Hello, I'm Lan. // I'm in Class 5B. // I live in the countryside. // My favourite colour is pink. // My favourite animal is the dolphin.
+U 5.2|Bạn sống trong căn hộ, tòa tháp hay ngôi nhà nhỏ? Địa chỉ ở đâu?
+V flat=căn hộ=🏢;tower=tòa tháp=🗼;building=tòa nhà=🏬;house=ngôi nhà=🏠;address=địa chỉ=📮;street=phố=🛣️;live=sống=🧑;big=to=🐘
+P Do you live in this house? ~ Yes, I do. = Hỏi nơi ở.;What's your address? ~ It's 116 Tran Hung Dao Street. = Hỏi địa chỉ.
+O Do you live in that building? = Bạn sống trong tòa nhà kia à?;What is your address? = Địa chỉ của bạn là gì?
+M Do you live in this flat? – No, I ______.|don't;do;am not;doesn't|Trả lời: No, I don't.
+F What's your ______? – It's 20 Le Loi Street.|address|address = địa chỉ.
+T Viết 4 câu về ngôi nhà của em.|I live in a house in Hue. // My address is 12 Le Loi Street. // My house is small. // I love it.
+U 5.3|Bạn mới đến từ nhiều nước: hỏi quốc tịch và tính cách của bạn.
+V American=người Mỹ=🇺🇸;Australian=người Úc=🇦🇺;Japanese=người Nhật=🇯🇵;Malaysian=người Ma-lai-xi-a=🇲🇾;active=năng động=🏃;clever=thông minh=🧠;friendly=thân thiện=😊;helpful=hay giúp đỡ=🤝
+P What nationality is he? ~ He's Japanese. = Hỏi quốc tịch.;What's she like? ~ She's friendly. = Hỏi tính cách.
+O What nationality is she? = Bạn ấy là người nước nào?;He is clever and active. = Bạn ấy thông minh và năng động.
+M What's he ______? – He's helpful.|like;likes;liking;look|What's he like? hỏi tính cách.
+F Tom is from America. He's ______.|American|America → American.
+T Viết 4 câu về một người bạn nước ngoài.|My friend is Akiko. // She is from Japan. // She is Japanese. // She is friendly and clever.
+U 5.4|Lúc rảnh bạn thích làm gì? Lướt mạng, cho chó đi dạo hay tưới hoa?
+V surf the Internet=lướt mạng=🌐;ride my bike=đi xe đạp=🚲;walk the dog=dắt chó đi dạo=🐕;water the flowers=tưới hoa=🌷;play the violin=chơi đàn vi-ô-lông=🎻;always=luôn luôn=💯;usually=thường xuyên=🔁;sometimes=thỉnh thoảng=🔀
+P What do you like doing in your free time? ~ I like surfing the Internet. = Hỏi sở thích lúc rảnh.;What do you do at the weekend? ~ I always water the flowers. = Dùng trạng từ tần suất.
+O I usually ride my bike at the weekend. = Tớ thường đi xe đạp vào cuối tuần.;What do you like doing in your free time? = Bạn thích làm gì lúc rảnh?
+M I like ______ the violin.|playing;play;plays;played|like + V-ing.
+F I ______ walk the dog. (luôn luôn)|always|Trạng từ tần suất đứng trước động từ thường.
+T Viết 4 câu về hoạt động lúc rảnh của em.|In my free time, I like reading books. // I usually ride my bike on Sundays. // I sometimes water the flowers. // It's relaxing.
+U 5.5|Nghề nghiệp tương lai: phi công, lính cứu hỏa, nhà văn hay phóng viên?
+V firefighter=lính cứu hỏa=👨‍🚒;gardener=người làm vườn=👨‍🌾;reporter=phóng viên=🎙️;writer=nhà văn=✍️;teacher=giáo viên=👩‍🏫;grow flowers=trồng hoa=🌻;teach children=dạy trẻ em=🧒;put out fires=dập lửa=🔥
+P What would you like to be in the future? ~ I'd like to be a writer. = Hỏi nghề tương lai.;Why would you like to be a teacher? ~ Because I'd like to teach children. = Hỏi lí do.
+O What would you like to be in the future? = Tương lai bạn muốn làm nghề gì?;I'd like to be a firefighter. = Tớ muốn làm lính cứu hỏa.
+M I'd like ______ a reporter.|to be;be;being;am|would like + to V.
+F A person who writes stories is a ______.|writer|writer = nhà văn.
+T Viết 4 câu về nghề nghiệp tương lai của em.|I'd like to be a gardener in the future. // I love flowers. // I'd like to grow flowers and trees. // I will study hard.
+U 5.6|Tòa nhà trường em có nhiều tầng. Phòng máy tính ở tầng mấy?
+V ground floor=tầng trệt=🏢;first floor=tầng một (trên tầng trệt)=1️⃣;second floor=tầng hai=2️⃣;third floor=tầng ba=3️⃣;go upstairs=lên cầu thang=⬆️;go downstairs=xuống cầu thang=⬇️;go along the corridor=đi dọc hành lang=🚶;go past=đi qua=➡️
+P Where's the library? ~ It's on the second floor. = Hỏi vị trí phòng.;Could you tell me the way to the music room, please? ~ Go upstairs and turn left. = Hỏi đường lịch sự.
+O Where is the computer room? = Phòng máy tính ở đâu?;It's on the first floor. = Nó ở tầng một.
+M The library is ______ the third floor.|on;in;at;to|on + tầng.
+F Could you tell me the ______ to the gym, please?|way|tell me the way to … = chỉ đường.
+T Viết chỉ dẫn từ lớp em đến thư viện (3–4 câu).|Go out of the classroom. // Go along the corridor. // Go upstairs and turn right. // The library is on the second floor.
+U 5.7|Làm dự án, chơi trò chơi, giải toán… hoạt động ở trường thật thú vị.
+V do projects=làm dự án=📊;play games=chơi trò chơi=🎲;read books=đọc sách=📚;solve maths problems=giải toán=➗;fun=vui=😄;good for group work=tốt cho làm việc nhóm=👥;interesting=thú vị=🤩;useful=hữu ích=💡
+P What school activity does she like? ~ She likes doing projects. = Hỏi hoạt động yêu thích.;Why does he like reading books? ~ Because he thinks it's interesting. = Hỏi lí do.
+O What school activity does he like? = Bạn ấy thích hoạt động nào ở trường?;She thinks it is useful. = Bạn ấy nghĩ nó hữu ích.
+M She likes ______ maths problems.|solving;solve;solves;solved|like + V-ing.
+F Why does Nam like playing games? – ______ he thinks it's fun.|Because|Why → Because.
+T Viết 4 câu về hoạt động ở trường em thích.|I like reading books at school. // I think it's interesting. // My friend likes doing projects. // She thinks it's good for group work.
+U 5.8|Đồ dùng ở đâu? Của ai? Cùng dọn lớp học gọn gàng.
+V crayon=bút sáp màu=🖍️;glue=keo dán=🧴;pencil sharpener=gọt bút chì=✏️;set square=ê ke=📐;above=phía trên=⬆️;beside=bên cạnh=↔️;in front of=phía trước=⏩;under=phía dưới=⬇️
+P Where are the crayons? ~ They're beside the books. = Hỏi vị trí.;Whose glue stick is this? ~ It's Mary's. = Hỏi đồ vật của ai.
+O Whose set square is this? = Chiếc ê ke này của ai?;The crayons are under the table. = Bút sáp ở dưới bàn.
+M ______ pencil sharpener is this? – It's Nam's.|Whose;Who;What;Where|Whose hỏi sự sở hữu.
+F This is ______ ruler. (của Mai)|Mai's|Sở hữu cách: tên + 's.
+T Viết 4 câu về đồ vật trong lớp em.|There are crayons on the desk. // They are Lan's. // The glue is beside the books. // Our classroom is tidy.
+U 5.9|Hôm qua cả lớp đi cắm trại: nhảy quanh lửa trại, nghe kể chuyện.
+V aquarium=thủy cung=🐠;campsite=khu cắm trại=🏕️;theatre=nhà hát=🎭;funfair=hội chợ vui chơi=🎡;danced=đã nhảy=💃;listened=đã nghe=🎧;played chess=đã chơi cờ=♟️;watched=đã xem=👀
+P Were you at the campsite yesterday? ~ Yes, we were. = Hỏi nơi đã ở.;What did you do yesterday? ~ We danced around the campfire. = Hỏi đã làm gì.
+O What did you do yesterday? = Hôm qua các bạn đã làm gì?;We listened to music at the theatre. = Chúng tớ đã nghe nhạc ở nhà hát.
+M They ______ chess yesterday.|played;play;plays;playing|yesterday → quá khứ đơn, thêm -ed.
+F What ______ you do last Sunday?|did|Câu hỏi quá khứ dùng did.
+T Viết 4 câu về một hoạt động ngoài trời đã qua.|Last Sunday, we were at the campsite. // We danced and sang. // We played games. // It was fun.
+U 5.10|Chuyến tham quan của trường: thăm vườn thực vật, trồng cây, ngắm cảnh.
+V visit=tham quan=🏛️;plant trees=trồng cây=🌳;eat=ăn=🍽️;walk=đi bộ=🚶;went=đã đi=🚌;saw=đã nhìn thấy=👀;took photos=đã chụp ảnh=📷;trip=chuyến đi=🧳
+P Did they go to Ba Na Hills? ~ Yes, they did. = Hỏi đã đi đâu chưa.;What did they do there? ~ They planted some trees. = Hỏi đã làm gì ở đó.
+O Did you go to Suoi Tien Theme Park? = Bạn đã đi công viên Suối Tiên chứ?;They planted trees in the garden. = Họ đã trồng cây trong vườn.
+M Did they ______ to the museum?|go;went;goes;going|Sau did là động từ nguyên thể.
+F We ______ to Cuc Phuong yesterday. (go)|went|go → went (bất quy tắc).
+T Viết 5 câu kể về chuyến tham quan của lớp em.|Last month, my class went on a trip. // We went to a farm. // We planted trees. // We took many photos. // I was happy.
+U 5.11|Cuối tuần gia đình bạn đã làm gì cùng nhau?
+V family time=thời gian bên gia đình=👨‍👩‍👧;bought souvenirs=đã mua quà lưu niệm=🎁;ate seafood=đã ăn hải sản=🦐;took a boat trip=đã đi thuyền=⛵;collected shells=đã nhặt vỏ sò=🐚;swam in the sea=đã tắm biển=🏊;visited grandparents=đã thăm ông bà=👵;last weekend=cuối tuần trước=📅
+P Did your family go to Ha Long Bay last weekend? ~ No, we didn't. = Hỏi hoạt động của gia đình.;What did your family do in Nha Trang? ~ We took a boat trip. = Hỏi đã làm gì.
+O What did your family do last weekend? = Cuối tuần trước gia đình bạn đã làm gì?;We ate seafood in Da Nang. = Chúng tớ đã ăn hải sản ở Đà Nẵng.
+M We ______ souvenirs for our friends.|bought;buyed;buy;buying|buy → bought.
+F Did you swim in the sea? – No, we ______.|didn't|Trả lời: No, we didn't.
+T Viết 5 câu về thời gian bên gia đình.|Last weekend, my family went to the beach. // We swam in the sea. // I collected shells. // We ate seafood. // It was wonderful.
+U 5.12|Tết đến rồi! Gói bánh chưng, đi chợ hoa, trang trí nhà cửa.
+V Tet holiday=kì nghỉ Tết=🧧;make spring rolls=làm nem=🥟;decorate the house=trang trí nhà=🏮;buy roses=mua hoa hồng=🌹;flower festival=lễ hội hoa=🌸;watch fireworks=xem pháo hoa=🎆;lucky money=tiền mừng tuổi=💰;flower market=chợ hoa=💐
+P Will you buy roses for Tet? ~ Yes, I will. = Hỏi dự định dịp Tết.;Where will you go at Tet? ~ I'll go to the flower market. = Hỏi sẽ đi đâu.
+O Will you decorate your house for Tet? = Bạn sẽ trang trí nhà đón Tết chứ?;We will watch the fireworks. = Chúng tớ sẽ xem pháo hoa.
+M Where ______ you go at Tet?|will;did;do be;are|Tương lai: will + V.
+F I'll ______ spring rolls with my mother. (làm)|make|make spring rolls = làm nem.
+T Viết 5 câu về kế hoạch đón Tết của em.|Tet is coming. // I will decorate my house. // We will go to the flower market. // I will visit my grandparents. // I love Tet.
+U 5.13|Ngày Quốc tế Thiếu nhi, Trung thu, Ngày Nhà giáo… bạn sẽ làm gì?
+V Children's Day=Ngày Quốc tế Thiếu nhi=🧒;Teachers' Day=Ngày Nhà giáo=👩‍🏫;Mid-Autumn Festival=Tết Trung thu=🏮;Sports Day=Ngày hội thể thao=🏅;pizza=bánh pizza=🍕;burger=bánh kẹp thịt=🍔;apple juice=nước ép táo=🧃;milk tea=trà sữa=🧋
+P What will you do on Children's Day? ~ We'll have a class party. = Hỏi kế hoạch ngày đặc biệt.;What food will you have? ~ We'll have pizza. = Hỏi đồ ăn sẽ có.
+O What will you do on Teachers' Day? = Bạn sẽ làm gì vào Ngày Nhà giáo?;We will have milk tea at the party. = Chúng tớ sẽ có trà sữa trong bữa tiệc.
+M We'll have a party ______ Children's Day.|on;in;at;to|Trước ngày cụ thể dùng on.
+F What drinks ______ you have at the party? – We'll have juice.|will|Hỏi tương lai: will.
+T Viết 5 câu về một ngày đặc biệt.|Mid-Autumn Festival is my favourite day. // We will make lanterns. // We will eat mooncakes. // I will watch the moon with my family. // It will be fun.
+U 5.14|Làm thế nào để khỏe mạnh? Tập yoga, ăn rau, uống đủ nước.
+V stay healthy=giữ gìn sức khỏe=💪;do yoga=tập yoga=🧘;do morning exercise=tập thể dục buổi sáng=🌅;drink fresh juice=uống nước ép tươi=🧃;eat healthy food=ăn đồ ăn tốt cho sức khỏe=🥗;every day=mỗi ngày=📆;once a week=một lần một tuần=1️⃣;twice a week=hai lần một tuần=2️⃣
+P How does he stay healthy? ~ He does yoga. = Hỏi cách giữ sức khỏe.;How often does she do yoga? ~ She does yoga twice a week. = Hỏi mức độ thường xuyên.
+O How often do you do morning exercise? = Bạn tập thể dục buổi sáng bao lâu một lần?;She eats healthy food every day. = Cô ấy ăn đồ ăn lành mạnh mỗi ngày.
+M How ______ do you play sports? – Every day.|often;much;old;many|How often hỏi mức độ thường xuyên.
+F He goes swimming ______ a week. (hai lần)|twice|twice = hai lần.
+T Viết 4–5 câu về cách em giữ gìn sức khỏe.|I do morning exercise every day. // I eat vegetables and fruit. // I drink a lot of water. // I play football twice a week.
+U 5.15|Bạn bị đau họng ư? Bạn nên uống nước ấm và nghỉ ngơi.
+V sore throat=đau họng=😷;toothache=đau răng=🦷;headache=đau đầu=🤕;stomach ache=đau bụng=🤢;have a rest=nghỉ ngơi=🛌;go to the dentist=đi nha sĩ=👨‍⚕️;drink warm water=uống nước ấm=🍵;take some medicine=uống thuốc=💊
+P What's the matter? ~ I have a sore throat. = Hỏi thăm sức khỏe.;I have a headache. ~ You should have a rest. = Cho lời khuyên.
+O What's the matter with you? = Bạn bị làm sao vậy?;You should go to the dentist. = Bạn nên đi gặp nha sĩ.
+M You have a toothache. You ______ eat candy.|shouldn't;should;can;will|Không nên: shouldn't.
+F I have a headache. – You ______ have a rest. (nên)|should|should + V = nên.
+T Viết 4 câu khuyên một bạn bị đau bụng.|You have a stomach ache. // You should drink warm water. // You should have a rest. // You shouldn't eat ice cream.
+U 5.16|Bốn mùa xuân, hạ, thu, đông – bạn mặc gì trong mỗi mùa?
+V spring=mùa xuân=🌸;summer=mùa hè=☀️;autumn=mùa thu=🍂;winter=mùa đông=⛄;cool=mát mẻ=🍃;warm=ấm áp=🌤️;blouse=áo cánh nữ=👚;jumper=áo len chui đầu=🧥
+P How many seasons are there in the North of Viet Nam? ~ There are four. = Hỏi số mùa.;What's the weather like in winter? ~ It's cold. = Hỏi thời tiết theo mùa.
+O What's the weather like in autumn? = Thời tiết mùa thu thế nào?;I usually wear a jumper in winter. = Tớ thường mặc áo len vào mùa đông.
+M It's usually cold ______ winter.|in;on;at;to|Trước mùa dùng in.
+F There are four ______ in Ha Noi.|seasons|seasons = các mùa.
+T Viết 5 câu về mùa em thích nhất.|My favourite season is spring. // It is warm. // There are many flowers. // I usually wear a blouse. // I like Tet in spring.
+U 5.17|Truyện rùa và thỏ: Thỏ chạy nhanh, rùa chạy chậm. Ai chiến thắng?
+V main character=nhân vật chính=👑;hare=thỏ rừng=🐇;tortoise=con rùa cạn=🐢;fox=con cáo=🦊;crow=con quạ=🐦‍⬛;race=cuộc đua=🏁;fast=nhanh=💨;slowly=chậm=🐌
+P What were the main characters in the story? ~ They were a hare and a tortoise. = Hỏi nhân vật chính.;How did the hare run? ~ He ran fast. = Hỏi cách thức hành động.
+O How did the tortoise run? = Rùa chạy như thế nào?;The tortoise won the race. = Rùa đã thắng cuộc đua.
+M The tortoise ran ______.|slowly;slow;slower;fast|Bổ nghĩa cho động từ dùng trạng từ slowly.
+F The hare ______ fast. (run – quá khứ)|ran|run → ran.
+T Viết 5 câu kể tóm tắt một câu chuyện em thích.|I like the story The Hare and the Tortoise. // The hare ran fast. // He slept under a tree. // The tortoise ran slowly but he won. // Don't be lazy.
+U 5.18|Đi bằng gì đến nơi bạn muốn? Xe buýt, tàu hỏa hay máy bay?
+V bus=xe buýt=🚌;coach=xe khách=🚍;train=tàu hỏa=🚆;plane=máy bay=✈️;taxi=xe tắc xi=🚕;motorbike=xe máy=🏍️;on foot=đi bộ=🚶;by=bằng (phương tiện)=🎫
+P How do you go to school? ~ By bus. = Hỏi phương tiện.;How can we get to the airport? ~ You can get there by taxi. = Hỏi cách đi đến một nơi.
+O How did you get to Phu Quoc? = Bạn đã đến Phú Quốc bằng gì?;I go to school by bus. = Tớ đi học bằng xe buýt.
+M My father goes to work ______ motorbike.|by;on;in;with|by + phương tiện.
+F I live near the school. I go to school on ______.|foot|on foot = đi bộ.
+T Viết 4 câu về phương tiện gia đình em sử dụng.|I go to school by bike. // My father goes to work by motorbike. // We go to Da Nang by plane. // I like trains best.
+U 5.19|Giới thiệu những cảnh đẹp: vịnh Hạ Long, phố cổ Hội An, cầu Rồng.
+V bay=vịnh=🏞️;bridge=cây cầu=🌉;island=hòn đảo=🏝️;pagoda=ngôi chùa=🛕;museum=bảo tàng=🏛️;beautiful=đẹp=😍;peaceful=yên bình=🕊️;kilometre=ki-lô-mét=📏
+P What do you think of Ha Long Bay? ~ I think it's beautiful. = Hỏi ý kiến về địa danh.;How far is it from Ha Noi to Hai Phong? ~ It's about 120 kilometres. = Hỏi khoảng cách.
+O How far is it from here to the museum? = Từ đây đến bảo tàng bao xa?;I think it is peaceful. = Tớ nghĩ nơi đó yên bình.
+M How ______ is it from Hue to Da Nang?|far;long time;old;often|How far hỏi khoảng cách.
+F What do you ______ of the pagoda? – I think it's beautiful.|think|think of = nghĩ về.
+T Viết 5 câu giới thiệu một cảnh đẹp quê em.|Trang An is in Ninh Binh. // It's about 100 kilometres from Ha Noi. // It is beautiful and peaceful. // We can take a boat trip. // I love it.
+U 5.20|Kì nghỉ hè sắp tới bạn định đi đâu, làm gì?
+V summer holidays=kì nghỉ hè=🏖️;ancient town=phố cổ=🏮;eco-farm=nông trại sinh thái=🌱;national park=vườn quốc gia=🏞️;visit=thăm=🧳;mountain=núi=⛰️;take a boat trip=đi thuyền=⛵;try local food=thử món ăn địa phương=🍜
+P Where are you going to visit this summer? ~ I'm going to visit an eco-farm. = Hỏi dự định.;What are you going to do? ~ I'm going to try local food. = Nói kế hoạch: be going to + V.
+O Where are you going to visit this summer? = Hè này bạn định đi đâu?;We are going to take a boat trip. = Chúng tớ định đi thuyền.
+M I'm going ______ my grandparents.|to visit;visit;visiting;visited|be going to + động từ nguyên thể.
+F What ______ you going to do this summer?|are|you đi với are.
+T Viết 5 câu về kế hoạch nghỉ hè.|This summer, I'm going to visit Hoi An. // It's an ancient town. // I'm going to take many photos. // I'm going to try local food. // I can't wait!

@@ -7,3 +7,4 @@ site/data/bai/
 site/hinh/
 __pycache__/
 *.pyc
+site/404.html

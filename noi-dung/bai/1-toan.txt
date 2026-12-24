@@ -2,52 +2,3013 @@
 # 1 | toan | Toán 1
 ## Chủ đề 1. Các số từ 0 đến 10
 ### Bài 1. Các số 0, 1, 2, 3, 4, 5
+// @soan
+> Trên bàn có bao nhiêu quả chuối? Cùng đếm và làm quen với các số 0, 1, 2, 3, 4, 5 nhé!
+MT: Đếm đúng số lượng đồ vật trong phạm vi 5.
+MT: Đọc, viết được các số từ 0 đến 5.
+LT: 1. Đếm và đọc số
+- Khi đếm, em chỉ tay vào **từng vật một**, mỗi vật đếm một lần: 1, 2, 3…
+- Số cuối cùng em đếm được chính là **số lượng** của cả nhóm.
+- Cách đọc: 0 – không; 1 – một; 2 – hai; 3 – ba; 4 – bốn; 5 – năm.
+HINH: 1-toan/b1-1.svg | Đếm từng vật: có 2 quả chuối.
+LT: 2. Thứ tự các số
+- Thứ tự từ bé đến lớn: 0, 1, 2, 3, 4, 5.
+- Số **0** nghĩa là không có vật nào.
+HINH: 1-toan/b1-2.svg | Các số được xếp theo thứ tự trên tia số, càng về bên phải số càng lớn.
+DB: Dạng 1. Đếm rồi viết số
+- Đếm lần lượt từng vật.
+- Viết số cuối cùng vừa đếm.
+DB: Dạng 2. Điền số còn thiếu vào dãy số
+- Đọc các số theo thứ tự.
+- Tìm số đứng giữa hai số đã biết.
+VD: Có mấy con ếch trong hình?
+HINH: 1-toan/b1-3.svg | Hình cho ví dụ.
+B: Đếm từng vật: 1, 2.
+KQ: Có 2 con ếch.
+GN: Mỗi vật chỉ đếm một lần, không bỏ sót.
+GN: Đếm xuôi: số sau hơn số trước 1 đơn vị.
+Q: mc | Trong hình có mấy quả cam?
+HINH: 1-toan/b1-4.svg | Đếm số quả cam.
+A) 6
+B) 5 *
+C) 4
+D) 3
+E: Đếm lần lượt từng vật được 5.
+Q: sa | Số nào đứng giữa 3 và 5?
+ANS: 4
+E: Đếm: 3, 4, 5.
+Q: match | Nối số với cách đọc:
+1) 1 | một
+2) 2 | hai
+3) 4 | bốn
+4) 5 | năm
+E: Đọc to từng số: 1 là một, 2 là hai, 4 là bốn, 5 là năm.
+Q: ord | Xếp các số theo thứ tự từ bé đến lớn:
+1) 1
+2) 2
+3) 3
+4) 4
+5) 5
+E: Đếm xuôi: 1, 2, 3, 4, 5.
+Q: tf | Đúng hay sai?
+a) Số 5 đọc là “năm”. | Đ
+b) Số liền sau số 3 là số 4. | Đ
+c) Số 5 đứng trước số 4 khi đếm xuôi. | S
+d) Đếm nhóm có 4 vật thì số cuối cùng em đọc là bốn. | Đ
+E: Khi đếm xuôi, số 5 đứng sau số 4.
+TL: Vẽ 2 hình tròn rồi viết số chỉ số hình tròn em vừa vẽ.
+MAU: Vẽ đủ 2 hình tròn: ○ ○ 
+MAU: Viết số 2.
+TC: Vẽ đủ số hình | 1
+TC: Viết đúng số | 1
+
 ### Bài 2. Các số 6, 7, 8, 9, 10
+// @soan
+> Trên bàn có bao nhiêu quả dâu tây? Cùng đếm và làm quen với các số 6, 7, 8, 9, 10 nhé!
+MT: Đếm đúng số lượng đồ vật trong phạm vi 10.
+MT: Đọc, viết được các số từ 6 đến 10.
+LT: 1. Đếm và đọc số
+- Khi đếm, em chỉ tay vào **từng vật một**, mỗi vật đếm một lần: 1, 2, 3…
+- Số cuối cùng em đếm được chính là **số lượng** của cả nhóm.
+- Cách đọc: 6 – sáu; 7 – bảy; 8 – tám; 9 – chín; 10 – mười.
+HINH: 1-toan/b2-1.svg | Đếm từng vật: có 10 quả dâu tây.
+LT: 2. Thứ tự các số
+- Thứ tự từ bé đến lớn: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.
+- Số **10** gồm hai chữ số: chữ số 1 đứng trước, chữ số 0 đứng sau.
+HINH: 1-toan/b2-2.svg | Các số được xếp theo thứ tự trên tia số, càng về bên phải số càng lớn.
+DB: Dạng 1. Đếm rồi viết số
+- Đếm lần lượt từng vật.
+- Viết số cuối cùng vừa đếm.
+DB: Dạng 2. Điền số còn thiếu vào dãy số
+- Đọc các số theo thứ tự.
+- Tìm số đứng giữa hai số đã biết.
+VD: Có mấy con cá trong hình?
+HINH: 1-toan/b2-3.svg | Hình cho ví dụ.
+B: Đếm từng vật: 1, 2, 3, 4, 5, 6, 7.
+KQ: Có 7 con cá.
+GN: Mỗi vật chỉ đếm một lần, không bỏ sót.
+GN: Đếm xuôi: số sau hơn số trước 1 đơn vị.
+Q: mc | Trong hình có mấy con cá?
+HINH: 1-toan/b2-4.svg | Đếm số con cá.
+A) 7
+B) 8 *
+C) 9
+D) 10
+E: Đếm lần lượt từng vật được 8.
+Q: sa | Số nào đứng giữa 8 và 10?
+ANS: 9
+E: Đếm: 8, 9, 10.
+Q: match | Nối số với cách đọc:
+1) 6 | sáu
+2) 8 | tám
+3) 9 | chín
+4) 10 | mười
+E: Đọc to từng số: 6 là sáu, 8 là tám, 9 là chín, 10 là mười.
+Q: ord | Xếp các số theo thứ tự từ bé đến lớn:
+1) 6
+2) 7
+3) 8
+4) 9
+5) 10
+E: Đếm xuôi: 6, 7, 8, 9, 10.
+Q: tf | Đúng hay sai?
+a) Số 10 đọc là “mười”. | Đ
+b) Số liền sau số 8 là số 9. | Đ
+c) Số 10 đứng trước số 9 khi đếm xuôi. | S
+d) Đếm nhóm có 9 vật thì số cuối cùng em đọc là chín. | Đ
+E: Khi đếm xuôi, số 10 đứng sau số 9.
+TL: Vẽ 7 hình tròn rồi viết số chỉ số hình tròn em vừa vẽ.
+MAU: Vẽ đủ 7 hình tròn: ○ ○ ○ ○ ○ ○ ○ 
+MAU: Viết số 7.
+TC: Vẽ đủ số hình | 1
+TC: Viết đúng số | 1
+
 ### Bài 3. Nhiều hơn, ít hơn, bằng nhau
+// @soan
+> Mỗi chú thỏ muốn ăn một củ cà rốt. Có đủ cà rốt cho tất cả các chú thỏ không nhỉ?
+MT: So sánh được số lượng hai nhóm đồ vật bằng cách nối từng cặp.
+MT: Dùng đúng các từ “nhiều hơn”, “ít hơn”, “bằng nhau”.
+LT: 1. Nối từng cặp để so sánh
+- Nối mỗi vật ở nhóm này với **một** vật ở nhóm kia.
+- Nhóm nào còn **thừa** thì nhóm đó **nhiều hơn**; nhóm kia **ít hơn**.
+- Nếu hai nhóm đều vừa hết thì số lượng **bằng nhau**.
+HINH: 1-toan/b3-1.svg | Nối mỗi chú thỏ với một củ cà rốt: thỏ còn thừa nên số thỏ nhiều hơn số cà rốt.
+DB: Dạng 1. So sánh hai nhóm vật
+- Nối từng cặp một vật nhóm này với một vật nhóm kia.
+- Xem nhóm nào còn thừa.
+VD: Có 3 cái bát và 8 cái thìa. Số bát hay số thìa nhiều hơn?
+B: Đặt mỗi cái thìa vào một cái bát.
+B: Hết bát mà vẫn còn thừa thìa.
+KQ: Số thìa nhiều hơn số bát, số bát ít hơn số thìa.
+GN: Nhóm còn thừa khi nối cặp là nhóm nhiều hơn.
+GN: Vật to hay nhỏ không ảnh hưởng đến số lượng nhiều hay ít.
+Q: mc | Có 7 bông hoa và 6 con bướm. Mỗi con bướm đậu một bông hoa. Câu nào đúng?
+A) Số bướm nhiều hơn số hoa
+B) Số hoa nhiều hơn số bướm *
+C) Số hoa bằng số bướm
+E: Mỗi bướm đậu một hoa, còn thừa 1 bông hoa nên hoa nhiều hơn.
+Q: mc | Lớp có 5 bạn và 5 cái ghế. Số bạn và số ghế thế nào?
+A) Số bạn nhiều hơn
+B) Số ghế nhiều hơn
+C) Bằng nhau *
+E: Mỗi bạn ngồi một ghế thì vừa hết nên bằng nhau.
+Q: tf | Có 4 con gà và 6 quả trứng. Đúng hay sai?
+a) Số trứng nhiều hơn số gà. | Đ
+b) Số gà ít hơn số trứng. | Đ
+c) Số gà bằng số trứng. | S
+d) Nối mỗi con gà với một quả trứng thì còn thừa trứng. | Đ
+E: Nối cặp xong còn thừa 2 quả trứng nên số trứng nhiều hơn.
+Q: match | Nối tranh với câu đúng:
+1) 3 con mèo, 5 con cá | mèo ít hơn cá
+2) 4 cái cốc, 4 cái đĩa | bằng nhau
+3) 6 cái kẹo, 2 cái bánh | kẹo nhiều hơn bánh
+E: So sánh từng cặp để tìm nhóm còn thừa.
+Q: sa | Có 5 bạn nhỏ và 3 chiếc mũ. Mỗi bạn đội một chiếc thì còn mấy bạn chưa có mũ?
+ANS: 2
+E: Nối 3 bạn với 3 mũ, còn 2 bạn chưa có mũ.
+TL: Vẽ 4 hình vuông và số hình tròn nhiều hơn số hình vuông.
+MAU: Vẽ 4 hình vuông: □ □ □ □
+MAU: Vẽ từ 5 hình tròn trở lên, ví dụ: ○ ○ ○ ○ ○
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ### Bài 4. So sánh số
+// @soan
+> Bạn có 4 viên bi, tớ có 3 viên bi: 4 > 3. Bạn có nhiều bi hơn tớ!
+MT: So sánh được hai số trong phạm vi 10.
+MT: Tìm được số lớn nhất, bé nhất; sắp xếp các số theo thứ tự.
+MT: Dùng đúng các dấu >, <, =.
+LT: 1. Cách so sánh hai số
+- Đếm số lượng của mỗi nhóm rồi nối từng cặp; nhóm còn thừa có số **lớn hơn**.
+- Khi đếm 0, 1, 2, …, 10, số đếm trước **bé hơn** số đếm sau.
+- Ví dụ: 6 < 9.
+HINH: 1-toan/b4-1.svg | Trên tia số, số đứng bên phải luôn lớn hơn số đứng bên trái.
+LT: 2. Dấu so sánh và tia số
+- Dấu **>** đọc là “lớn hơn”, dấu **<** đọc là “bé hơn”, dấu **=** đọc là “bằng”.
+- Đầu nhọn của dấu luôn quay về phía **số bé hơn**.
+DB: Dạng 1. Điền dấu >, <, =
+- So sánh số chữ số.
+- So sánh từng hàng từ trái sang phải.
+DB: Dạng 2. Sắp xếp các số
+- Tìm số bé nhất (hoặc lớn nhất) trước.
+- Lần lượt tìm số tiếp theo trong các số còn lại.
+VD: So sánh 10 và 3.
+B: So sánh số chữ số, rồi so sánh từng hàng từ trái sang phải.
+B: Dừng ở hàng đầu tiên khác nhau.
+KQ: 10 > 3.
+GN: Mũi nhọn của dấu chỉ vào số bé hơn.
+GN: Phải so sánh từ hàng cao nhất, không so sánh từ hàng đơn vị.
+GN: Trên tia số, số đứng bên phải lớn hơn số đứng bên trái.
+Q: mc | Dấu thích hợp điền vào chỗ chấm: 8 … 10 là:
+A) >
+B) =
+C) < *
+E: So sánh từng hàng từ trái sang phải: 8 < 10.
+Q: mc | Số lớn nhất trong các số 2; 5; 0; 1 là:
+A) 0
+B) 5 *
+C) 1
+D) 2
+E: Sắp xếp từ bé đến lớn: 0 < 1 < 2 < 5. Số lớn nhất là 5.
+Q: tf | Đúng hay sai?
+a) 0 < 1 | Đ
+b) 7 < 6 | S
+c) 4 > 5 | S
+d) 0 < 7 | Đ
+E: Viết lại cho đúng: 7 > 6; 4 < 5.
+Q: ord | Sắp xếp các số theo thứ tự từ bé đến lớn:
+1) 0
+2) 2
+3) 6
+4) 7
+5) 10
+E: 0 < 2 < 6 < 7 < 10.
+Q: sa | Số bé nhất trong các số 6; 7; 10; 2; 0 là số nào?
+ANS: 0
+E: So sánh các số, số bé nhất là 0.
+TL: Viết các số 7; 2; 6; 10; 0 theo thứ tự từ lớn đến bé.
+MAU: So sánh các số với nhau, tìm số lớn nhất trước: 10.
+MAU: Thứ tự từ lớn đến bé: 10; 7; 6; 2; 0.
+TC: Tìm đúng số lớn nhất và bé nhất | 1
+TC: Sắp xếp đúng toàn bộ dãy | 2
+
 ### Bài 5. Mấy và mấy
+// @soan
+> Tách 9 quả dâu tây vào hai đĩa, em có thể tách thành mấy và mấy?
+MT: Biết tách một số thành hai phần và gộp hai phần thành một số.
+MT: Nhớ các cách tách số trong phạm vi 10.
+LT: 1. Tách và gộp
+- **Tách**: 9 gồm 5 và 4.
+- **Gộp**: 5 và 4 được 9.
+- Một số có thể tách theo nhiều cách: 8 gồm 1 và 7; 2 và 6; 3 và 5; 4 và 4.
+HINH: 1-toan/b5-1.svg | Gộp hai nhóm: 5 và 4 được 9.
+DB: Dạng 1. Tìm số còn thiếu khi tách số
+- Đếm số vật của cả nhóm.
+- Bớt đi phần đã biết, đếm phần còn lại.
+VD: 9 gồm 5 và mấy?
+B: Xòe 9 ngón tay, gập lại 5 ngón.
+B: Đếm số ngón còn lại: 4.
+KQ: 9 gồm 5 và 4.
+GN: Đổi chỗ hai phần thì tổng số không thay đổi: 2 và 3 cũng như 3 và 2.
+GN: Có thể dùng ngón tay hoặc que tính để tách.
+Q: mc | 10 gồm 6 và mấy?
+A) 3
+B) 5
+C) 4 *
+D) 6
+E: 10 bớt 6 còn 4 nên 10 gồm 6 và 4.
+Q: sa | 3 và 6 được mấy?
+ANS: 9
+E: Gộp 3 và 6 được 9.
+Q: match | Nối để được 10:
+1) 1 | 9
+2) 3 | 7
+3) 6 | 4
+4) 8 | 2
+E: 1 và 9; 3 và 7; 6 và 4; 8 và 2 đều gộp thành 10.
+Q: tf | Đúng hay sai?
+a) 5 gồm 2 và 3. | Đ
+b) 7 gồm 4 và 4. | S
+c) 8 gồm 5 và 3. | Đ
+d) 6 gồm 1 và 5. | Đ
+E: 4 và 4 được 8, còn 7 gồm 4 và 3.
+Q: sa | Có 7 quả trứng, 5 quả đã nở. Còn mấy quả chưa nở?
+ANS: 2
+E: 7 gồm 5 và 2.
+TL: Viết tất cả các cách tách số 6 thành hai phần (mỗi phần ít nhất 1).
+MAU: 6 gồm 1 và 5; 2 và 4; 3 và 3; 4 và 2; 5 và 1.
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ### Bài 6. Luyện tập chung
+// @soan
+> Luyện tập giúp em nhớ lâu và làm nhanh. Cùng “khởi động” với các bài tập tổng hợp!
+MT: Củng cố: các số 0, 1, 2, 3, 4, 5; các số 6, 7, 8, 9, 10; so sánh số; mấy và mấy.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Các số 0, 1, 2, 3, 4, 5
+- Khi đếm, em chỉ tay vào **từng vật một**, mỗi vật đếm một lần: 1, 2, 3…
+- Số cuối cùng em đếm được chính là **số lượng** của cả nhóm.
+- Cách đọc: 0 – không; 1 – một; 2 – hai; 3 – ba; 4 – bốn; 5 – năm.
+HINH: 1-toan/b6-1.svg | Đếm từng vật: có 2 con bướm.
+LT: 2. Các số 6, 7, 8, 9, 10
+- Khi đếm, em chỉ tay vào **từng vật một**, mỗi vật đếm một lần: 1, 2, 3…
+- Số cuối cùng em đếm được chính là **số lượng** của cả nhóm.
+- Cách đọc: 6 – sáu; 7 – bảy; 8 – tám; 9 – chín; 10 – mười.
+HINH: 1-toan/b6-2.svg | Đếm từng vật: có 9 quả cam.
+LT: 3. So sánh số
+- Đếm số lượng của mỗi nhóm rồi nối từng cặp; nhóm còn thừa có số **lớn hơn**.
+- Khi đếm 0, 1, 2, …, 10, số đếm trước **bé hơn** số đếm sau.
+- Ví dụ: 0 < 10.
+LT: 4. Mấy và mấy
+- **Tách**: 8 gồm 6 và 2.
+- **Gộp**: 6 và 2 được 8.
+- Một số có thể tách theo nhiều cách: 7 gồm 1 và 6; 2 và 5; 3 và 4; 4 và 3.
+DB: Dạng 1. Các số 0, 1, 2, 3, 4, 5
+- Đếm lần lượt từng vật.
+- Viết số cuối cùng vừa đếm.
+DB: Dạng 2. Các số 6, 7, 8, 9, 10
+- Đếm lần lượt từng vật.
+- Viết số cuối cùng vừa đếm.
+DB: Dạng 3. So sánh số
+- So sánh số chữ số.
+- So sánh từng hàng từ trái sang phải.
+DB: Dạng 4. Mấy và mấy
+- Đếm số vật của cả nhóm.
+- Bớt đi phần đã biết, đếm phần còn lại.
+VD: Có mấy chiếc bánh trong hình?
+HINH: 1-toan/b6-3.svg | Hình cho ví dụ.
+B: Đếm từng vật: 1.
+KQ: Có 1 chiếc bánh.
+VD: Có mấy con cá trong hình?
+HINH: 1-toan/b6-4.svg | Hình cho ví dụ.
+B: Đếm từng vật: 1, 2, 3, 4, 5, 6, 7, 8, 9.
+KQ: Có 9 con cá.
+VD: So sánh 3 và 4.
+B: So sánh số chữ số, rồi so sánh từng hàng từ trái sang phải.
+B: Dừng ở hàng đầu tiên khác nhau.
+KQ: 3 < 4.
+GN: Mỗi vật chỉ đếm một lần, không bỏ sót.
+GN: Mũi nhọn của dấu chỉ vào số bé hơn.
+GN: Đổi chỗ hai phần thì tổng số không thay đổi: 2 và 3 cũng như 3 và 2.
+Q: mc | Trong hình có mấy bông hoa?
+HINH: 1-toan/b6-5.svg | Đếm số bông hoa.
+A) 2
+B) 5
+C) 1
+D) 3 *
+E: Đếm lần lượt từng vật được 3.
+Q: sa | Số nào đứng giữa 8 và 10?
+ANS: 9
+E: Đếm: 8, 9, 10.
+Q: tf | Đúng hay sai?
+a) 2 > 0 | Đ
+b) 1 > 10 | S
+c) 6 < 5 | S
+d) 6 < 10 | Đ
+E: Viết lại cho đúng: 1 < 10; 6 > 5.
+Q: match | Nối để được 10:
+1) 1 | 9
+2) 3 | 7
+3) 6 | 4
+4) 8 | 2
+E: 1 và 9; 3 và 7; 6 và 4; 8 và 2 đều gộp thành 10.
+Q: mc | Trong hình có mấy con ếch?
+HINH: 1-toan/b6-6.svg | Đếm số con ếch.
+A) 10 *
+B) 11
+C) 9
+D) 8
+E: Đếm lần lượt từng vật được 10.
+Q: sa | Số bé nhất trong các số 9; 10; 1; 2; 8 là số nào?
+ANS: 1
+E: So sánh các số, số bé nhất là 1.
+Q: ord | Sắp xếp các số theo thứ tự từ bé đến lớn:
+1) 1
+2) 2
+3) 8
+4) 9
+5) 10
+E: 1 < 2 < 8 < 9 < 10.
+Q: sa | Có 7 quả trứng, 5 quả đã nở. Còn mấy quả chưa nở?
+ANS: 2
+E: 7 gồm 5 và 2.
+Q: mc | Số lớn nhất trong các số 9; 7; 6; 8 là:
+A) 9 *
+B) 6
+C) 7
+D) 8
+E: Sắp xếp từ bé đến lớn: 6 < 7 < 8 < 9. Số lớn nhất là 9.
+TL: Viết tất cả các cách tách số 6 thành hai phần (mỗi phần ít nhất 1).
+MAU: 6 gồm 1 và 5; 2 và 4; 3 và 3; 4 và 2; 5 và 1.
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ## Chủ đề 2. Làm quen với một số hình phẳng
 ### Bài 7. Hình vuông, hình tròn, hình tam giác, hình chữ nhật
+// @soan
+> Cửa sổ hình vuông, bánh xe hình tròn, biển báo hình tam giác… Hình có ở khắp nơi quanh em!
+MT: Nhận ra hình vuông, hình tròn, hình tam giác, hình chữ nhật.
+MT: Tìm được đồ vật có dạng các hình đã học.
+LT: 1. Nhận biết các hình
+- **Hình vuông**: 4 cạnh dài bằng nhau.
+- **Hình chữ nhật**: 2 cạnh dài và 2 cạnh ngắn.
+- **Hình tam giác**: 3 cạnh, 3 đỉnh.
+- **Hình tròn**: đường viền cong tròn, không có cạnh thẳng.
+HINH: 1-toan/b7-1.svg | Bốn hình phẳng quen thuộc.
+LT: 2. Hình ở quanh em
+- Viên gạch lát nền có dạng hình vuông; quyển vở có dạng hình chữ nhật; cái đĩa có dạng hình tròn.
+- Ghép 2 hình tam giác bằng nhau có thể được 1 hình vuông.
+- Ghép 2 hình vuông bằng nhau cạnh nhau được 1 hình chữ nhật.
+HINH: 1-toan/b7-2.svg | Ngôi nhà ghép từ hình tam giác, hình chữ nhật, hình vuông; ông mặt trời là hình tròn.
+DB: Dạng 1. Gọi tên hình
+- Xem hình có cạnh thẳng hay cong tròn.
+- Đếm số cạnh, so sánh độ dài các cạnh.
+DB: Dạng 2. Đếm hình trong tranh
+- Chọn một loại hình.
+- Đếm lần lượt từ trái sang phải, đánh dấu hình đã đếm.
+VD: Trong tranh ngôi nhà có mấy hình vuông?
+HINH: 1-toan/b7-3.svg | Ngôi nhà ghép từ hình tam giác, hình chữ nhật, hình vuông; ông mặt trời là hình tròn.
+B: Hình vuông là hai ô cửa sổ.
+B: Đếm: 1, 2.
+KQ: Có 2 hình vuông.
+GN: Hình tam giác có 3 cạnh; hình vuông và hình chữ nhật có 4 cạnh.
+GN: Xoay hình đi hướng khác thì tên hình không thay đổi.
+Q: mc | Hình nào có 3 cạnh?
+A) Hình tam giác *
+B) Hình tròn
+C) Hình vuông
+D) Hình chữ nhật
+E: Hình tam giác có 3 cạnh, 3 đỉnh.
+Q: mc | Mặt đồng hồ treo tường trong hình có dạng hình gì?
+HINH: 1-toan/b7-4.svg | Đồng hồ treo tường.
+A) Hình tam giác
+B) Hình vuông
+C) Hình tròn *
+E: Đường viền của mặt đồng hồ cong tròn.
+Q: match | Nối đồ vật với hình:
+1) Bánh xe đạp | hình tròn
+2) Quyển vở | hình chữ nhật
+3) Lá cờ đuôi nheo | hình tam giác
+4) Viên gạch lát có 4 cạnh bằng nhau | hình vuông
+E: Quan sát số cạnh và hình dạng của từng đồ vật.
+Q: tf | Đúng hay sai?
+a) Hình vuông có 4 cạnh dài bằng nhau. | Đ
+b) Hình tròn có 4 cạnh. | S
+c) Hình tam giác có 3 cạnh. | Đ
+d) Ghép 2 hình vuông bằng nhau cạnh nhau được 1 hình chữ nhật. | Đ
+E: Hình tròn không có cạnh thẳng nào.
+Q: sa | Ghép 3 que tính bằng nhau được 1 hình tam giác. Hình vuông cần mấy que tính như thế?
+ANS: 4
+E: Hình vuông có 4 cạnh nên cần 4 que tính.
+TL: Vẽ một con cá bằng các hình đã học và cho biết em dùng những hình nào.
+MAU: Thân cá: hình tròn; đuôi cá: hình tam giác; mắt cá: hình tròn nhỏ.
+MAU: Em đã dùng 2 hình tròn và 1 hình tam giác.
+TC: Vẽ được con cá từ các hình | 2
+TC: Gọi đúng tên các hình | 1
+
 ### Bài 8. Thực hành lắp ghép, xếp hình
+// @soan
+> Chỉ với vài miếng bìa hình vuông, tam giác, em có thể ghép thành ngôi nhà, con thuyền, chú cá.
+MT: Nhận ra hình vuông, hình tròn, hình tam giác, hình chữ nhật.
+MT: Ghép được hình mới từ các hình đã học.
+LT: 1. Nhận biết các hình
+- **Hình vuông**: 4 cạnh dài bằng nhau.
+- **Hình chữ nhật**: 2 cạnh dài và 2 cạnh ngắn.
+- **Hình tam giác**: 3 cạnh, 3 đỉnh.
+- **Hình tròn**: đường viền cong tròn, không có cạnh thẳng.
+HINH: 1-toan/b8-1.svg | Bốn hình phẳng quen thuộc.
+LT: 2. Lắp ghép, xếp hình
+- Viên gạch lát nền có dạng hình vuông; quyển vở có dạng hình chữ nhật; cái đĩa có dạng hình tròn.
+- Ghép 2 hình tam giác bằng nhau có thể được 1 hình vuông.
+- Ghép 2 hình vuông bằng nhau cạnh nhau được 1 hình chữ nhật.
+HINH: 1-toan/b8-2.svg | Ngôi nhà ghép từ hình tam giác, hình chữ nhật, hình vuông; ông mặt trời là hình tròn.
+DB: Dạng 1. Gọi tên hình
+- Xem hình có cạnh thẳng hay cong tròn.
+- Đếm số cạnh, so sánh độ dài các cạnh.
+DB: Dạng 2. Đếm hình trong tranh
+- Chọn một loại hình.
+- Đếm lần lượt từ trái sang phải, đánh dấu hình đã đếm.
+VD: Trong tranh ngôi nhà có mấy hình vuông?
+HINH: 1-toan/b8-3.svg | Ngôi nhà ghép từ hình tam giác, hình chữ nhật, hình vuông; ông mặt trời là hình tròn.
+B: Hình vuông là hai ô cửa sổ.
+B: Đếm: 1, 2.
+KQ: Có 2 hình vuông.
+GN: Hình tam giác có 3 cạnh; hình vuông và hình chữ nhật có 4 cạnh.
+GN: Xoay hình đi hướng khác thì tên hình không thay đổi.
+Q: mc | Hình nào có 3 cạnh?
+A) Hình tròn
+B) Hình vuông
+C) Hình chữ nhật
+D) Hình tam giác *
+E: Hình tam giác có 3 cạnh, 3 đỉnh.
+Q: mc | Mặt đồng hồ treo tường trong hình có dạng hình gì?
+HINH: 1-toan/b8-4.svg | Đồng hồ treo tường.
+A) Hình tam giác
+B) Hình tròn *
+C) Hình vuông
+E: Đường viền của mặt đồng hồ cong tròn.
+Q: match | Nối đồ vật với hình:
+1) Bánh xe đạp | hình tròn
+2) Quyển vở | hình chữ nhật
+3) Lá cờ đuôi nheo | hình tam giác
+4) Viên gạch lát có 4 cạnh bằng nhau | hình vuông
+E: Quan sát số cạnh và hình dạng của từng đồ vật.
+Q: tf | Đúng hay sai?
+a) Hình vuông có 4 cạnh dài bằng nhau. | Đ
+b) Hình tròn có 4 cạnh. | S
+c) Hình tam giác có 3 cạnh. | Đ
+d) Ghép 2 hình vuông bằng nhau cạnh nhau được 1 hình chữ nhật. | Đ
+E: Hình tròn không có cạnh thẳng nào.
+Q: sa | Ghép 3 que tính bằng nhau được 1 hình tam giác. Hình vuông cần mấy que tính như thế?
+ANS: 4
+E: Hình vuông có 4 cạnh nên cần 4 que tính.
+TL: Vẽ một con cá bằng các hình đã học và cho biết em dùng những hình nào.
+MAU: Thân cá: hình tròn; đuôi cá: hình tam giác; mắt cá: hình tròn nhỏ.
+MAU: Em đã dùng 2 hình tròn và 1 hình tam giác.
+TC: Vẽ được con cá từ các hình | 2
+TC: Gọi đúng tên các hình | 1
+
 ### Bài 9. Luyện tập chung
+// @soan
+> Luyện tập giúp em nhớ lâu và làm nhanh. Cùng “khởi động” với các bài tập tổng hợp!
+MT: Củng cố: hình vuông, hình tròn, hình tam giác, hình chữ nhật; thực hành lắp ghép, xếp hình.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Hình vuông, hình tròn, hình tam giác, hình chữ nhật
+- **Hình vuông**: 4 cạnh dài bằng nhau.
+- **Hình chữ nhật**: 2 cạnh dài và 2 cạnh ngắn.
+- **Hình tam giác**: 3 cạnh, 3 đỉnh.
+HINH: 1-toan/b9-1.svg | Bốn hình phẳng quen thuộc.
+LT: 2. Thực hành lắp ghép, xếp hình
+- **Hình vuông**: 4 cạnh dài bằng nhau.
+- **Hình chữ nhật**: 2 cạnh dài và 2 cạnh ngắn.
+- **Hình tam giác**: 3 cạnh, 3 đỉnh.
+HINH: 1-toan/b9-2.svg | Bốn hình phẳng quen thuộc.
+DB: Dạng 1. Hình vuông, hình tròn, hình tam giác, hình chữ nhật
+- Xem hình có cạnh thẳng hay cong tròn.
+- Đếm số cạnh, so sánh độ dài các cạnh.
+DB: Dạng 2. Thực hành lắp ghép, xếp hình
+- Xem hình có cạnh thẳng hay cong tròn.
+- Đếm số cạnh, so sánh độ dài các cạnh.
+VD: Trong tranh ngôi nhà có mấy hình vuông?
+HINH: 1-toan/b9-3.svg | Ngôi nhà ghép từ hình tam giác, hình chữ nhật, hình vuông; ông mặt trời là hình tròn.
+B: Hình vuông là hai ô cửa sổ.
+B: Đếm: 1, 2.
+KQ: Có 2 hình vuông.
+VD: Trong tranh ngôi nhà có mấy hình vuông?
+HINH: 1-toan/b9-4.svg | Ngôi nhà ghép từ hình tam giác, hình chữ nhật, hình vuông; ông mặt trời là hình tròn.
+B: Hình vuông là hai ô cửa sổ.
+B: Đếm: 1, 2.
+KQ: Có 2 hình vuông.
+GN: Hình tam giác có 3 cạnh; hình vuông và hình chữ nhật có 4 cạnh.
+Q: mc | Hình nào có 3 cạnh?
+A) Hình tam giác *
+B) Hình tròn
+C) Hình vuông
+D) Hình chữ nhật
+E: Hình tam giác có 3 cạnh, 3 đỉnh.
+Q: sa | Ghép 3 que tính bằng nhau được 1 hình tam giác. Hình vuông cần mấy que tính như thế?
+ANS: 4
+E: Hình vuông có 4 cạnh nên cần 4 que tính.
+Q: tf | Đúng hay sai?
+a) Hình vuông có 4 cạnh dài bằng nhau. | Đ
+b) Hình tròn có 4 cạnh. | S
+c) Hình tam giác có 3 cạnh. | Đ
+d) Ghép 2 hình vuông bằng nhau cạnh nhau được 1 hình chữ nhật. | Đ
+E: Hình tròn không có cạnh thẳng nào.
+Q: match | Nối đồ vật với hình:
+1) Bánh xe đạp | hình tròn
+2) Quyển vở | hình chữ nhật
+3) Lá cờ đuôi nheo | hình tam giác
+4) Viên gạch lát có 4 cạnh bằng nhau | hình vuông
+E: Quan sát số cạnh và hình dạng của từng đồ vật.
+Q: mc | Mặt đồng hồ treo tường trong hình có dạng hình gì?
+HINH: 1-toan/b9-5.svg | Đồng hồ treo tường.
+A) Hình tam giác
+B) Hình tròn *
+C) Hình vuông
+E: Đường viền của mặt đồng hồ cong tròn.
+Q: mc | Mặt đồng hồ treo tường trong hình có dạng hình gì?
+HINH: 1-toan/b9-6.svg | Đồng hồ treo tường.
+A) Hình tam giác
+B) Hình vuông
+C) Hình tròn *
+E: Đường viền của mặt đồng hồ cong tròn.
+TL: Vẽ một con cá bằng các hình đã học và cho biết em dùng những hình nào.
+MAU: Thân cá: hình tròn; đuôi cá: hình tam giác; mắt cá: hình tròn nhỏ.
+MAU: Em đã dùng 2 hình tròn và 1 hình tam giác.
+TC: Vẽ được con cá từ các hình | 2
+TC: Gọi đúng tên các hình | 1
+
 ## Chủ đề 3. Phép cộng, phép trừ trong phạm vi 10
 ### Bài 10. Phép cộng trong phạm vi 10
+// @soan
+> Có 3 chú vịt bơi trên ao, thêm 2 chú nữa bơi đến. Trên ao có tất cả mấy chú vịt?
+MT: Thực hiện được phép cộng trong phạm vi 10.
+MT: Vận dụng vào các tình huống gộp lại, thêm vào.
+LT: 1. Cách tính
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 2 + 7 = 9 đọc là “hai cộng bảy bằng chín”.
+HINH: 1-toan/b10-1.svg | Có 2 chiếc bánh, thêm 7 nữa được 9.
+LT: 2. Ghi nhớ kết quả
+- 7 + 2 = 9; 1 + 1 = 2; 6 + 4 = 10; 4 + 1 = 5.
+- Đổi chỗ hai số trong phép cộng, kết quả **không thay đổi**.
+DB: Dạng 1. Tính nhẩm
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 2 + 7 = 9 đọc là “hai cộng bảy bằng chín”.
+DB: Dạng 2. Nêu phép tính thích hợp với tranh
+- Xem tranh nói về gộp lại hay thêm vào.
+- Viết phép tính cộng.
+VD: Tính nhẩm: 3 + 3.
+B: Cộng: đếm thêm 3 từ 3.
+KQ: 3 + 3 = 6.
+VD: Cành trên có 5 con chim, cành dưới có 3 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+B: Em làm phép tính cộng.
+B: 5 + 3 = 8.
+KQ: 8 con chim.
+GN: Cộng với 0 hoặc trừ đi 0 thì số đó không thay đổi.
+GN: Thêm vào, gộp lại → phép cộng.
+Q: mc | 2 + 1 = ?
+A) 13
+B) 4
+C) 3 *
+D) 8
+E: 2 + 1 = 3.
+Q: sa | 1 + 4 = ?
+ANS: 5
+E: 1 + 4 = 5.
+Q: match | Nối phép tính với kết quả:
+1) 2 + 8 | 10
+2) 1 + 5 | 6
+3) 1 + 3 | 4
+4) 1 + 1 | 2
+E: 2 + 8 = 10; 1 + 5 = 6; 1 + 3 = 4; 1 + 1 = 2.
+Q: tf | Đúng hay sai?
+a) 7 + 2 = 9 | Đ
+b) 1 + 1 = 3 | S
+c) 6 + 4 = 11 | S
+d) 4 + 1 = 5 | Đ
+E: Kết quả đúng: 7 + 2 = 9; 1 + 1 = 2; 6 + 4 = 10; 4 + 1 = 5.
+Q: sa | Cành trên có 4 con chim, cành dưới có 1 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+ANS: 5
+E: 4 + 1 = 5 (con chim).
+TL: Cành trên có 2 con chim, cành dưới có 7 con chim. Hỏi cả hai cành có bao nhiêu con chim? Viết phép tính và trả lời.
+MAU: 2 + 7 = 9
+MAU: Trả lời: có tất cả 9 con chim.
+TC: Viết đúng phép tính | 1
+TC: Trả lời đúng | 1
+
 ### Bài 11. Phép trừ trong phạm vi 10
+// @soan
+> Có 6 quả bóng bay, 2 quả bay mất. Còn lại mấy quả bóng bay?
+MT: Thực hiện được phép trừ trong phạm vi 10.
+MT: Vận dụng vào các tình huống bớt đi, còn lại.
+LT: 1. Cách tính
+- Gạch bớt rồi đếm số còn lại, hoặc **đếm lùi**.
+- 6 − 1 = 5 đọc là “sáu trừ một bằng năm”.
+HINH: 1-toan/b11-1.svg | Có 6 quả bóng, bớt đi 1 còn lại 5.
+LT: 2. Ghi nhớ kết quả
+- 3 − 2 = 1; 9 − 4 = 5; 8 − 1 = 7; 4 − 1 = 3.
+- Phép trừ là phép tính **ngược** của phép cộng: 5 + 1 = 6 nên 6 − 1 = 5.
+DB: Dạng 1. Tính nhẩm
+- Gạch bớt rồi đếm số còn lại, hoặc **đếm lùi**.
+- 6 − 1 = 5 đọc là “sáu trừ một bằng năm”.
+DB: Dạng 2. Nêu phép tính thích hợp với tranh
+- Xem tranh nói về bớt đi, bay đi, cho đi.
+- Viết phép tính trừ.
+VD: Tính nhẩm: 8 − 2.
+B: Trừ: đếm lùi 2 từ 8.
+KQ: 8 − 2 = 6.
+VD: Trên cành có 9 con chim, 7 con bay đi. Hỏi trên cành còn lại bao nhiêu con chim?
+B: Em làm phép tính trừ.
+B: 9 − 7 = 2.
+KQ: 2 con chim.
+GN: Cộng với 0 hoặc trừ đi 0 thì số đó không thay đổi.
+GN: Bớt đi, bay đi, cho đi → phép trừ.
+Q: mc | 9 − 5 = ?
+A) 7
+B) 4 *
+C) 9
+D) 14
+E: 9 − 5 = 4.
+Q: sa | 4 − 1 = ?
+ANS: 3
+E: 4 − 1 = 3.
+Q: match | Nối phép tính với kết quả:
+1) 7 − 2 | 5
+2) 4 − 1 | 3
+3) 2 − 1 | 1
+4) 5 − 3 | 2
+E: 7 − 2 = 5; 4 − 1 = 3; 2 − 1 = 1; 5 − 3 = 2.
+Q: tf | Đúng hay sai?
+a) 3 − 2 = 1 | Đ
+b) 9 − 4 = 6 | S
+c) 8 − 1 = 8 | S
+d) 4 − 1 = 3 | Đ
+E: Kết quả đúng: 3 − 2 = 1; 9 − 4 = 5; 8 − 1 = 7; 4 − 1 = 3.
+Q: sa | Trên cành có 4 con chim, 1 con bay đi. Hỏi trên cành còn lại bao nhiêu con chim?
+ANS: 3
+E: 4 − 1 = 3 (con chim).
+TL: Trên cành có 6 con chim, 1 con bay đi. Hỏi trên cành còn lại bao nhiêu con chim? Viết phép tính và trả lời.
+MAU: 6 − 1 = 5
+MAU: Trả lời: còn lại 5 con chim.
+TC: Viết đúng phép tính | 1
+TC: Trả lời đúng | 1
+
 ### Bài 12. Bảng cộng, bảng trừ trong phạm vi 10
+// @soan
+> Lập bảng cộng, bảng trừ trong phạm vi 10 để tính nhẩm thật nhanh nhé!
+MT: Thực hiện được phép cộng trong phạm vi 10.
+MT: Vận dụng vào các tình huống gộp lại, thêm vào.
+LT: 1. Cách tính
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 3 + 3 = 6 đọc là “ba cộng ba bằng sáu”.
+HINH: 1-toan/b12-1.svg | Có 3 quả bóng, thêm 3 nữa được 6.
+LT: 2. Ghi nhớ kết quả
+- 3 + 1 = 4; 3 + 6 = 9; 1 + 2 = 3; 1 + 5 = 6.
+- Đổi chỗ hai số trong phép cộng, kết quả **không thay đổi**.
+DB: Dạng 1. Tính nhẩm
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 3 + 3 = 6 đọc là “ba cộng ba bằng sáu”.
+DB: Dạng 2. Nêu phép tính thích hợp với tranh
+- Xem tranh nói về gộp lại hay thêm vào.
+- Viết phép tính cộng.
+VD: Tính nhẩm: 1 + 6.
+B: Cộng: đếm thêm 6 từ 1.
+KQ: 1 + 6 = 7.
+VD: Cành trên có 7 con chim, cành dưới có 1 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+B: Em làm phép tính cộng.
+B: 7 + 1 = 8.
+KQ: 8 con chim.
+GN: Cộng với 0 hoặc trừ đi 0 thì số đó không thay đổi.
+GN: Thêm vào, gộp lại → phép cộng.
+Q: mc | 2 + 8 = ?
+A) 20
+B) 11
+C) 15
+D) 10 *
+E: 2 + 8 = 10.
+Q: sa | 4 + 2 = ?
+ANS: 6
+E: 4 + 2 = 6.
+Q: match | Nối phép tính với kết quả:
+1) 1 + 9 | 10
+2) 7 + 2 | 9
+3) 3 + 5 | 8
+4) 3 + 3 | 6
+E: 1 + 9 = 10; 7 + 2 = 9; 3 + 5 = 8; 3 + 3 = 6.
+Q: tf | Đúng hay sai?
+a) 3 + 1 = 4 | Đ
+b) 3 + 6 = 10 | S
+c) 1 + 2 = 4 | S
+d) 1 + 5 = 6 | Đ
+E: Kết quả đúng: 3 + 1 = 4; 3 + 6 = 9; 1 + 2 = 3; 1 + 5 = 6.
+Q: sa | Cành trên có 4 con chim, cành dưới có 6 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+ANS: 10
+E: 4 + 6 = 10 (con chim).
+TL: Cành trên có 3 con chim, cành dưới có 3 con chim. Hỏi cả hai cành có bao nhiêu con chim? Viết phép tính và trả lời.
+MAU: 3 + 3 = 6
+MAU: Trả lời: có tất cả 6 con chim.
+TC: Viết đúng phép tính | 1
+TC: Trả lời đúng | 1
+
 ### Bài 13. Luyện tập chung
+// @soan
+> Ghép các mảnh kiến thức của chủ đề lại với nhau, em sẽ thấy chúng liên quan thú vị thế nào.
+MT: Củng cố: phép cộng trong phạm vi 10; phép trừ trong phạm vi 10; bảng cộng, bảng trừ trong phạm vi 10.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Phép cộng trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 4 + 4 = 8 đọc là “bốn cộng bốn bằng tám”.
+HINH: 1-toan/b13-1.svg | Có 4 con gà con, thêm 4 nữa được 8.
+LT: 2. Phép trừ trong phạm vi 10
+- Gạch bớt rồi đếm số còn lại, hoặc **đếm lùi**.
+- 5 − 2 = 3 đọc là “năm trừ hai bằng ba”.
+HINH: 1-toan/b13-2.svg | Có 5 quả dâu tây, bớt đi 2 còn lại 3.
+LT: 3. Bảng cộng, bảng trừ trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 7 + 1 = 8 đọc là “bảy cộng một bằng tám”.
+DB: Dạng 1. Phép cộng trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 4 + 4 = 8 đọc là “bốn cộng bốn bằng tám”.
+DB: Dạng 2. Phép trừ trong phạm vi 10
+- Gạch bớt rồi đếm số còn lại, hoặc **đếm lùi**.
+- 5 − 2 = 3 đọc là “năm trừ hai bằng ba”.
+DB: Dạng 3. Bảng cộng, bảng trừ trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 7 + 1 = 8 đọc là “bảy cộng một bằng tám”.
+VD: Cành trên có 2 con chim, cành dưới có 7 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+B: Em làm phép tính cộng.
+B: 2 + 7 = 9.
+KQ: 9 con chim.
+VD: Trên cành có 2 con chim, 1 con bay đi. Hỏi trên cành còn lại bao nhiêu con chim?
+B: Em làm phép tính trừ.
+B: 2 − 1 = 1.
+KQ: 1 con chim.
+VD: Cành trên có 1 con chim, cành dưới có 5 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+B: Em làm phép tính cộng.
+B: 1 + 5 = 6.
+KQ: 6 con chim.
+GN: Cộng với 0 hoặc trừ đi 0 thì số đó không thay đổi.
+Q: mc | 3 + 7 = ?
+A) 12
+B) 7
+C) 10 *
+D) 11
+E: 3 + 7 = 10.
+Q: sa | 9 − 5 = ?
+ANS: 4
+E: 9 − 5 = 4.
+Q: tf | Đúng hay sai?
+a) 7 + 3 = 10 | Đ
+b) 2 + 6 = 9 | S
+c) 2 + 1 = 4 | S
+d) 5 + 1 = 6 | Đ
+E: Kết quả đúng: 7 + 3 = 10; 2 + 6 = 8; 2 + 1 = 3; 5 + 1 = 6.
+Q: match | Nối phép tính với kết quả:
+1) 1 + 3 | 4
+2) 5 + 4 | 9
+3) 8 + 2 | 10
+4) 2 + 1 | 3
+E: 1 + 3 = 4; 5 + 4 = 9; 8 + 2 = 10; 2 + 1 = 3.
+Q: mc | 8 − 1 = ?
+A) 8
+B) 6
+C) 12
+D) 7 *
+E: 8 − 1 = 7.
+Q: sa | Cành trên có 2 con chim, cành dưới có 7 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+ANS: 9
+E: 2 + 7 = 9 (con chim).
+Q: sa | Trên cành có 2 con chim, 1 con bay đi. Hỏi trên cành còn lại bao nhiêu con chim?
+ANS: 1
+E: 2 − 1 = 1 (con chim).
+Q: mc | 3 + 6 = ?
+A) 9 *
+B) 4
+C) 19
+D) 7
+E: 3 + 6 = 9.
+Q: tf | Đúng hay sai?
+a) 4 + 3 = 7 | Đ
+b) 3 + 2 = 6 | S
+c) 2 + 4 = 7 | S
+d) 3 + 1 = 4 | Đ
+E: Kết quả đúng: 4 + 3 = 7; 3 + 2 = 5; 2 + 4 = 6; 3 + 1 = 4.
+TL: Cành trên có 7 con chim, cành dưới có 1 con chim. Hỏi cả hai cành có bao nhiêu con chim? Viết phép tính và trả lời.
+MAU: 7 + 1 = 8
+MAU: Trả lời: có tất cả 8 con chim.
+TC: Viết đúng phép tính | 1
+TC: Trả lời đúng | 1
+
 ## Chủ đề 4. Làm quen với một số hình khối
 ### Bài 14. Khối lập phương, khối hộp chữ nhật
+// @soan
+> Hộp quà, con xúc xắc, viên gạch… mỗi đồ vật có hình khối riêng.
+MT: Nhận biết được khối lập phương và khối hộp chữ nhật qua đồ vật thật.
+MT: Gọi đúng tên và nêu đặc điểm của khối.
+LT: 1. Đặc điểm của các khối
+- **Khối lập phương**: có 6 mặt đều là hình vuông. Ví dụ: con xúc xắc, khối ru-bích.
+- **Khối hộp chữ nhật**: các mặt có dạng hình chữ nhật (có thể có mặt là hình vuông). Ví dụ: hộp sữa, viên gạch.
+HINH: 1-toan/b14-1.svg | Hình dạng của khối lập phương và khối hộp chữ nhật.
+LT: 2. Đồ vật quanh em
+- Hãy tìm trong nhà em những đồ vật có dạng các khối vừa học.
+- Chú ý phân biệt **hình phẳng** (vẽ trên giấy) và **hình khối** (cầm nắm được).
+HINH: 1-toan/b14-2.svg | Một số đồ vật có dạng hình khối.
+DB: Dạng 1. Nhận dạng khối
+- Quan sát các mặt: phẳng hay cong, là hình vuông, hình chữ nhật hay hình tròn.
+- So với đặc điểm của từng khối để gọi tên.
+VD: Chiếc bể cá hình hộp có mặt đáy và các mặt bên đều là hình chữ nhật. Bể cá có dạng khối gì?
+B: Các mặt đều là hình chữ nhật.
+B: Đó là đặc điểm của khối hộp chữ nhật.
+KQ: Khối hộp chữ nhật.
+GN: Khối lập phương: tất cả các mặt là hình vuông.
+GN: Quan sát tất cả các mặt trước khi gọi tên khối.
+Q: mc | Con xúc xắc có dạng khối gì?
+A) Khối lập phương *
+B) Khối hộp chữ nhật
+C) Hình vuông
+D) Hình tròn
+E: Sáu mặt của xúc xắc đều là hình vuông nên là khối lập phương.
+Q: mc | Đồ vật nào có dạng khối hộp chữ nhật?
+A) Quả bóng
+B) Viên gạch *
+C) Con xúc xắc
+D) Cái đĩa
+E: Viên gạch có các mặt là hình chữ nhật.
+Q: match | Nối đồ vật với khối:
+1) Khối ru-bích | khối lập phương
+2) Bao diêm | khối hộp chữ nhật
+3) Quả bóng | không phải hai khối trên
+E: Quan sát các mặt của đồ vật.
+Q: tf | Đúng hay sai?
+a) Khối lập phương có các mặt là hình vuông. | Đ
+b) Tủ lạnh có dạng khối hộp chữ nhật. | Đ
+c) Quả bóng là khối lập phương. | S
+d) Khối lập phương có 6 mặt. | Đ
+E: Quả bóng tròn đều, không có mặt phẳng.
+Q: sa | Xếp 2 khối lập phương nhỏ chồng lên 3 khối lập phương nhỏ. Có tất cả mấy khối?
+ANS: 5
+E: 2 + 3 = 5 (khối).
+TL: Kể tên 4 đồ vật trong nhà em và cho biết mỗi đồ vật có dạng khối gì.
+MAU: Ví dụ: tủ lạnh – khối hộp chữ nhật; xúc xắc – khối lập phương; quả bóng – khối cầu; hộp sữa bột – khối trụ.
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ### Bài 15. Vị trí, định hướng trong không gian
+// @soan
+> Chú mèo ở trên bàn hay dưới bàn? Bạn thỏ đứng bên trái hay bên phải? Cùng chơi trò tìm vị trí!
+MT: Nhận biết vị trí: trên – dưới, phải – trái, trước – sau, ở giữa.
+MT: Chỉ đúng tay phải, tay trái của mình.
+LT: 1. Các vị trí trong không gian
+- **Trên – dưới**: mèo ở trên mặt bàn, chó ở dưới gầm bàn.
+- **Trái – phải**: tay em thường cầm bút viết là tay phải (với người thuận tay phải).
+- **Trước – sau**, **ở giữa**: khi xếp hàng, bạn đứng giữa có người ở trước và người ở sau.
+HINH: 1-toan/b15-1.svg | Mèo ở trên bàn, chó ở dưới gầm bàn, thỏ ở bên trái, gà con ở bên phải cái bàn.
+DB: Dạng 1. Xác định vị trí của vật
+- Chọn một vật làm mốc.
+- Nói vật cần tìm ở trên/dưới, trái/phải, trước/sau vật mốc.
+VD: Nhìn tranh, con vật nào ở bên trái cái bàn?
+B: Lấy cái bàn làm mốc.
+B: Nhìn sang phía tay trái của em.
+KQ: Bạn thỏ ở bên trái cái bàn.
+GN: Bên trái, bên phải thay đổi khi em quay người lại.
+GN: Khi sang đường, em nhìn bên trái rồi nhìn bên phải.
+Q: mc | Trong tranh, con mèo ở đâu?
+HINH: 1-toan/b15-2.svg | Mèo ở trên bàn, chó ở dưới gầm bàn, thỏ ở bên trái, gà con ở bên phải cái bàn.
+A) Trên bàn *
+B) Dưới bàn
+C) Bên trái bàn
+D) Bên phải bàn
+E: Con mèo ngồi trên mặt bàn.
+Q: mc | Hàng dọc có Mai đứng đầu, rồi đến Nam, rồi đến Hoa. Ai đứng ở giữa?
+A) Mai
+B) Nam *
+C) Hoa
+E: Nam đứng sau Mai và trước Hoa.
+Q: match | Nối các cặp từ trái ngược:
+1) trên | dưới
+2) trước | sau
+3) trái | phải
+E: Trên – dưới; trước – sau; trái – phải.
+Q: tf | Đúng hay sai?
+a) Mái nhà ở trên nền nhà. | Đ
+b) Đôi dép thường ở dưới chân em. | Đ
+c) Trần nhà ở dưới sàn nhà. | S
+d) Bạn đứng giữa có bạn ở hai bên. | Đ
+E: Trần nhà ở phía trên sàn nhà.
+Q: sa | Xếp hàng dọc, trước Lan có 2 bạn, sau Lan có 3 bạn. Hàng có mấy bạn?
+ANS: 6
+E: 2 + 1 + 3 = 6 (bạn), nhớ tính cả Lan.
+TL: Em hãy tả vị trí của 3 đồ vật trên bàn học của em.
+MAU: Ví dụ: Quyển vở ở giữa bàn, hộp bút ở bên phải quyển vở, đèn học ở phía trước quyển vở.
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ### Bài 16. Luyện tập chung
+// @soan
+> Ghép các mảnh kiến thức của chủ đề lại với nhau, em sẽ thấy chúng liên quan thú vị thế nào.
+MT: Củng cố: khối lập phương, khối hộp chữ nhật; vị trí, định hướng trong không gian.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Khối lập phương, khối hộp chữ nhật
+- **Khối lập phương**: có 6 mặt đều là hình vuông. Ví dụ: con xúc xắc, khối ru-bích.
+- **Khối hộp chữ nhật**: các mặt có dạng hình chữ nhật (có thể có mặt là hình vuông). Ví dụ: hộp sữa, viên gạch.
+HINH: 1-toan/b16-1.svg | Hình dạng của khối lập phương và khối hộp chữ nhật.
+LT: 2. Vị trí, định hướng trong không gian
+- **Trên – dưới**: mèo ở trên mặt bàn, chó ở dưới gầm bàn.
+- **Trái – phải**: tay em thường cầm bút viết là tay phải (với người thuận tay phải).
+- **Trước – sau**, **ở giữa**: khi xếp hàng, bạn đứng giữa có người ở trước và người ở sau.
+HINH: 1-toan/b16-2.svg | Mèo ở trên bàn, chó ở dưới gầm bàn, thỏ ở bên trái, gà con ở bên phải cái bàn.
+DB: Dạng 1. Khối lập phương, khối hộp chữ nhật
+- Quan sát các mặt: phẳng hay cong, là hình vuông, hình chữ nhật hay hình tròn.
+- So với đặc điểm của từng khối để gọi tên.
+DB: Dạng 2. Vị trí, định hướng trong không gian
+- Chọn một vật làm mốc.
+- Nói vật cần tìm ở trên/dưới, trái/phải, trước/sau vật mốc.
+VD: Chiếc bể cá hình hộp có mặt đáy và các mặt bên đều là hình chữ nhật. Bể cá có dạng khối gì?
+B: Các mặt đều là hình chữ nhật.
+B: Đó là đặc điểm của khối hộp chữ nhật.
+KQ: Khối hộp chữ nhật.
+VD: Nhìn tranh, con vật nào ở bên trái cái bàn?
+B: Lấy cái bàn làm mốc.
+B: Nhìn sang phía tay trái của em.
+KQ: Bạn thỏ ở bên trái cái bàn.
+GN: Khối lập phương: tất cả các mặt là hình vuông.
+GN: Bên trái, bên phải thay đổi khi em quay người lại.
+Q: mc | Con xúc xắc có dạng khối gì?
+A) Khối lập phương *
+B) Khối hộp chữ nhật
+C) Hình vuông
+D) Hình tròn
+E: Sáu mặt của xúc xắc đều là hình vuông nên là khối lập phương.
+Q: sa | Xếp hàng dọc, trước Lan có 2 bạn, sau Lan có 3 bạn. Hàng có mấy bạn?
+ANS: 6
+E: 2 + 1 + 3 = 6 (bạn), nhớ tính cả Lan.
+Q: tf | Đúng hay sai?
+a) Khối lập phương có các mặt là hình vuông. | Đ
+b) Tủ lạnh có dạng khối hộp chữ nhật. | Đ
+c) Quả bóng là khối lập phương. | S
+d) Khối lập phương có 6 mặt. | Đ
+E: Quả bóng tròn đều, không có mặt phẳng.
+Q: match | Nối các cặp từ trái ngược:
+1) trên | dưới
+2) trước | sau
+3) trái | phải
+E: Trên – dưới; trước – sau; trái – phải.
+Q: mc | Đồ vật nào có dạng khối hộp chữ nhật?
+A) Viên gạch *
+B) Quả bóng
+C) Con xúc xắc
+D) Cái đĩa
+E: Viên gạch có các mặt là hình chữ nhật.
+Q: sa | Xếp 2 khối lập phương nhỏ chồng lên 3 khối lập phương nhỏ. Có tất cả mấy khối?
+ANS: 5
+E: 2 + 3 = 5 (khối).
+Q: mc | Trong tranh, con mèo ở đâu?
+HINH: 1-toan/b16-3.svg | Mèo ở trên bàn, chó ở dưới gầm bàn, thỏ ở bên trái, gà con ở bên phải cái bàn.
+A) Dưới bàn
+B) Trên bàn *
+C) Bên trái bàn
+D) Bên phải bàn
+E: Con mèo ngồi trên mặt bàn.
+Q: tf | Đúng hay sai?
+a) Mái nhà ở trên nền nhà. | Đ
+b) Đôi dép thường ở dưới chân em. | Đ
+c) Trần nhà ở dưới sàn nhà. | S
+d) Bạn đứng giữa có bạn ở hai bên. | Đ
+E: Trần nhà ở phía trên sàn nhà.
+TL: Em hãy tả vị trí của 3 đồ vật trên bàn học của em.
+MAU: Ví dụ: Quyển vở ở giữa bàn, hộp bút ở bên phải quyển vở, đèn học ở phía trước quyển vở.
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ## Chủ đề 5. Ôn tập học kì 1
 ### Bài 17. Ôn tập các số trong phạm vi 10
+// @soan
+> Thử sức xem em đã nắm chắc chủ đề này chưa nhé!
+MT: Củng cố: các số 0, 1, 2, 3, 4, 5; các số 6, 7, 8, 9, 10; so sánh số.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Các số 0, 1, 2, 3, 4, 5
+- Khi đếm, em chỉ tay vào **từng vật một**, mỗi vật đếm một lần: 1, 2, 3…
+- Số cuối cùng em đếm được chính là **số lượng** của cả nhóm.
+- Cách đọc: 0 – không; 1 – một; 2 – hai; 3 – ba; 4 – bốn; 5 – năm.
+HINH: 1-toan/b17-1.svg | Đếm từng vật: có 3 bông hoa.
+LT: 2. Các số 6, 7, 8, 9, 10
+- Khi đếm, em chỉ tay vào **từng vật một**, mỗi vật đếm một lần: 1, 2, 3…
+- Số cuối cùng em đếm được chính là **số lượng** của cả nhóm.
+- Cách đọc: 6 – sáu; 7 – bảy; 8 – tám; 9 – chín; 10 – mười.
+HINH: 1-toan/b17-2.svg | Đếm từng vật: có 7 chiếc kẹo.
+LT: 3. So sánh số
+- Đếm số lượng của mỗi nhóm rồi nối từng cặp; nhóm còn thừa có số **lớn hơn**.
+- Khi đếm 0, 1, 2, …, 10, số đếm trước **bé hơn** số đếm sau.
+- Ví dụ: 1 < 10.
+DB: Dạng 1. Các số 0, 1, 2, 3, 4, 5
+- Đếm lần lượt từng vật.
+- Viết số cuối cùng vừa đếm.
+DB: Dạng 2. Các số 6, 7, 8, 9, 10
+- Đếm lần lượt từng vật.
+- Viết số cuối cùng vừa đếm.
+DB: Dạng 3. So sánh số
+- So sánh số chữ số.
+- So sánh từng hàng từ trái sang phải.
+VD: Có mấy bông hoa trong hình?
+HINH: 1-toan/b17-3.svg | Hình cho ví dụ.
+B: Đếm từng vật: 1, 2.
+KQ: Có 2 bông hoa.
+VD: Có mấy quả cam trong hình?
+HINH: 1-toan/b17-4.svg | Hình cho ví dụ.
+B: Đếm từng vật: 1, 2, 3, 4, 5, 6, 7, 8, 9.
+KQ: Có 9 quả cam.
+VD: So sánh 8 và 2.
+B: So sánh số chữ số, rồi so sánh từng hàng từ trái sang phải.
+B: Dừng ở hàng đầu tiên khác nhau.
+KQ: 8 > 2.
+GN: Mỗi vật chỉ đếm một lần, không bỏ sót.
+GN: Mũi nhọn của dấu chỉ vào số bé hơn.
+Q: mc | Trong hình có mấy quả dâu tây?
+HINH: 1-toan/b17-5.svg | Đếm số quả dâu tây.
+A) 3
+B) 2
+C) 0
+D) 1 *
+E: Đếm lần lượt từng vật được 1.
+Q: sa | Số nào đứng giữa 8 và 10?
+ANS: 9
+E: Đếm: 8, 9, 10.
+Q: tf | Đúng hay sai?
+a) 7 > 10 | S
+b) 0 < 10 | Đ
+c) 9 > 10 | S
+d) 8 < 9 | Đ
+E: Viết lại cho đúng: 7 < 10; 9 < 10.
+Q: match | Nối số với cách đọc:
+1) 1 | một
+2) 3 | ba
+3) 4 | bốn
+4) 5 | năm
+E: Đọc to từng số: 1 là một, 3 là ba, 4 là bốn, 5 là năm.
+Q: mc | Trong hình có mấy con thỏ?
+HINH: 1-toan/b17-6.svg | Đếm số con thỏ.
+A) 7
+B) 8 *
+C) 6
+D) 9
+E: Đếm lần lượt từng vật được 8.
+Q: sa | Số bé nhất trong các số 6; 5; 10; 3; 8 là số nào?
+ANS: 3
+E: So sánh các số, số bé nhất là 3.
+Q: ord | Xếp các số theo thứ tự từ bé đến lớn:
+1) 1
+2) 2
+3) 3
+4) 4
+5) 5
+E: Đếm xuôi: 1, 2, 3, 4, 5.
+Q: sa | Số nào đứng giữa 3 và 5?
+ANS: 4
+E: Đếm: 3, 4, 5.
+Q: mc | Số lớn nhất trong các số 3; 8; 5; 7 là:
+A) 3
+B) 8 *
+C) 5
+D) 7
+E: Sắp xếp từ bé đến lớn: 3 < 5 < 7 < 8. Số lớn nhất là 8.
+TL: Viết các số 10; 3; 5; 6; 8 theo thứ tự từ lớn đến bé.
+MAU: So sánh các số với nhau, tìm số lớn nhất trước: 10.
+MAU: Thứ tự từ lớn đến bé: 10; 8; 6; 5; 3.
+TC: Tìm đúng số lớn nhất và bé nhất | 1
+TC: Sắp xếp đúng toàn bộ dãy | 2
+
 ### Bài 18. Ôn tập phép cộng, phép trừ trong phạm vi 10
+// @soan
+> Luyện tập giúp em nhớ lâu và làm nhanh. Cùng “khởi động” với các bài tập tổng hợp!
+MT: Củng cố: phép cộng trong phạm vi 10; phép trừ trong phạm vi 10; bảng cộng, bảng trừ trong phạm vi 10.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Phép cộng trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 1 + 8 = 9 đọc là “một cộng tám bằng chín”.
+HINH: 1-toan/b18-1.svg | Có 1 quả cam, thêm 8 nữa được 9.
+LT: 2. Phép trừ trong phạm vi 10
+- Gạch bớt rồi đếm số còn lại, hoặc **đếm lùi**.
+- 10 − 5 = 5 đọc là “mười trừ năm bằng năm”.
+HINH: 1-toan/b18-2.svg | Có 10 bông hoa, bớt đi 5 còn lại 5.
+LT: 3. Bảng cộng, bảng trừ trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 6 + 1 = 7 đọc là “sáu cộng một bằng bảy”.
+DB: Dạng 1. Phép cộng trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 1 + 8 = 9 đọc là “một cộng tám bằng chín”.
+DB: Dạng 2. Phép trừ trong phạm vi 10
+- Gạch bớt rồi đếm số còn lại, hoặc **đếm lùi**.
+- 10 − 5 = 5 đọc là “mười trừ năm bằng năm”.
+DB: Dạng 3. Bảng cộng, bảng trừ trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 6 + 1 = 7 đọc là “sáu cộng một bằng bảy”.
+VD: Cành trên có 1 con chim, cành dưới có 9 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+B: Em làm phép tính cộng.
+B: 1 + 9 = 10.
+KQ: 10 con chim.
+VD: Trên cành có 5 con chim, 1 con bay đi. Hỏi trên cành còn lại bao nhiêu con chim?
+B: Em làm phép tính trừ.
+B: 5 − 1 = 4.
+KQ: 4 con chim.
+VD: Cành trên có 6 con chim, cành dưới có 1 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+B: Em làm phép tính cộng.
+B: 6 + 1 = 7.
+KQ: 7 con chim.
+GN: Cộng với 0 hoặc trừ đi 0 thì số đó không thay đổi.
+Q: mc | 7 + 2 = ?
+A) 4
+B) 6
+C) 10
+D) 9 *
+E: 7 + 2 = 9.
+Q: sa | Trên cành có 5 con chim, 4 con bay đi. Hỏi trên cành còn lại bao nhiêu con chim?
+ANS: 1
+E: 5 − 4 = 1 (con chim).
+Q: tf | Đúng hay sai?
+a) 3 + 2 = 5 | Đ
+b) 4 + 2 = 7 | S
+c) 1 + 2 = 4 | S
+d) 1 + 1 = 2 | Đ
+E: Kết quả đúng: 3 + 2 = 5; 4 + 2 = 6; 1 + 2 = 3; 1 + 1 = 2.
+Q: match | Nối phép tính với kết quả:
+1) 1 + 4 | 5
+2) 6 + 1 | 7
+3) 7 + 1 | 8
+4) 5 + 5 | 10
+E: 1 + 4 = 5; 6 + 1 = 7; 7 + 1 = 8; 5 + 5 = 10.
+Q: mc | 7 − 5 = ?
+A) 12
+B) 1
+C) 3
+D) 2 *
+E: 7 − 5 = 2.
+Q: sa | 2 + 8 = ?
+ANS: 10
+E: 2 + 8 = 10.
+Q: sa | 8 − 5 = ?
+ANS: 3
+E: 8 − 5 = 3.
+Q: mc | 2 + 7 = ?
+A) 10
+B) 4
+C) 7
+D) 9 *
+E: 2 + 7 = 9.
+Q: tf | Đúng hay sai?
+a) 1 + 5 = 6 | Đ
+b) 3 + 2 = 6 | S
+c) 1 + 1 = 3 | S
+d) 7 + 3 = 10 | Đ
+E: Kết quả đúng: 1 + 5 = 6; 3 + 2 = 5; 1 + 1 = 2; 7 + 3 = 10.
+TL: Cành trên có 6 con chim, cành dưới có 1 con chim. Hỏi cả hai cành có bao nhiêu con chim? Viết phép tính và trả lời.
+MAU: 6 + 1 = 7
+MAU: Trả lời: có tất cả 7 con chim.
+TC: Viết đúng phép tính | 1
+TC: Trả lời đúng | 1
+
 ### Bài 19. Ôn tập hình học
+// @soan
+> Ghép các mảnh kiến thức của chủ đề lại với nhau, em sẽ thấy chúng liên quan thú vị thế nào.
+MT: Củng cố: hình vuông, hình tròn, hình tam giác, hình chữ nhật; khối lập phương, khối hộp chữ nhật; vị trí, định hướng trong không gian.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Hình vuông, hình tròn, hình tam giác, hình chữ nhật
+- **Hình vuông**: 4 cạnh dài bằng nhau.
+- **Hình chữ nhật**: 2 cạnh dài và 2 cạnh ngắn.
+- **Hình tam giác**: 3 cạnh, 3 đỉnh.
+HINH: 1-toan/b19-1.svg | Bốn hình phẳng quen thuộc.
+LT: 2. Khối lập phương, khối hộp chữ nhật
+- **Khối lập phương**: có 6 mặt đều là hình vuông. Ví dụ: con xúc xắc, khối ru-bích.
+- **Khối hộp chữ nhật**: các mặt có dạng hình chữ nhật (có thể có mặt là hình vuông). Ví dụ: hộp sữa, viên gạch.
+HINH: 1-toan/b19-2.svg | Hình dạng của khối lập phương và khối hộp chữ nhật.
+LT: 3. Vị trí, định hướng trong không gian
+- **Trên – dưới**: mèo ở trên mặt bàn, chó ở dưới gầm bàn.
+- **Trái – phải**: tay em thường cầm bút viết là tay phải (với người thuận tay phải).
+- **Trước – sau**, **ở giữa**: khi xếp hàng, bạn đứng giữa có người ở trước và người ở sau.
+DB: Dạng 1. Hình vuông, hình tròn, hình tam giác, hình chữ nhật
+- Xem hình có cạnh thẳng hay cong tròn.
+- Đếm số cạnh, so sánh độ dài các cạnh.
+DB: Dạng 2. Khối lập phương, khối hộp chữ nhật
+- Quan sát các mặt: phẳng hay cong, là hình vuông, hình chữ nhật hay hình tròn.
+- So với đặc điểm của từng khối để gọi tên.
+DB: Dạng 3. Vị trí, định hướng trong không gian
+- Chọn một vật làm mốc.
+- Nói vật cần tìm ở trên/dưới, trái/phải, trước/sau vật mốc.
+VD: Trong tranh ngôi nhà có mấy hình vuông?
+HINH: 1-toan/b19-3.svg | Ngôi nhà ghép từ hình tam giác, hình chữ nhật, hình vuông; ông mặt trời là hình tròn.
+B: Hình vuông là hai ô cửa sổ.
+B: Đếm: 1, 2.
+KQ: Có 2 hình vuông.
+VD: Chiếc bể cá hình hộp có mặt đáy và các mặt bên đều là hình chữ nhật. Bể cá có dạng khối gì?
+B: Các mặt đều là hình chữ nhật.
+B: Đó là đặc điểm của khối hộp chữ nhật.
+KQ: Khối hộp chữ nhật.
+VD: Nhìn tranh, con vật nào ở bên trái cái bàn?
+B: Lấy cái bàn làm mốc.
+B: Nhìn sang phía tay trái của em.
+KQ: Bạn thỏ ở bên trái cái bàn.
+GN: Hình tam giác có 3 cạnh; hình vuông và hình chữ nhật có 4 cạnh.
+GN: Khối lập phương: tất cả các mặt là hình vuông.
+GN: Bên trái, bên phải thay đổi khi em quay người lại.
+Q: mc | Mặt đồng hồ treo tường trong hình có dạng hình gì?
+HINH: 1-toan/b19-4.svg | Đồng hồ treo tường.
+A) Hình tam giác
+B) Hình vuông
+C) Hình tròn *
+E: Đường viền của mặt đồng hồ cong tròn.
+Q: sa | Xếp 2 khối lập phương nhỏ chồng lên 3 khối lập phương nhỏ. Có tất cả mấy khối?
+ANS: 5
+E: 2 + 3 = 5 (khối).
+Q: tf | Đúng hay sai?
+a) Mái nhà ở trên nền nhà. | Đ
+b) Đôi dép thường ở dưới chân em. | Đ
+c) Trần nhà ở dưới sàn nhà. | S
+d) Bạn đứng giữa có bạn ở hai bên. | Đ
+E: Trần nhà ở phía trên sàn nhà.
+Q: match | Nối đồ vật với hình:
+1) Bánh xe đạp | hình tròn
+2) Quyển vở | hình chữ nhật
+3) Lá cờ đuôi nheo | hình tam giác
+4) Viên gạch lát có 4 cạnh bằng nhau | hình vuông
+E: Quan sát số cạnh và hình dạng của từng đồ vật.
+Q: mc | Con xúc xắc có dạng khối gì?
+A) Khối hộp chữ nhật
+B) Hình vuông
+C) Hình tròn
+D) Khối lập phương *
+E: Sáu mặt của xúc xắc đều là hình vuông nên là khối lập phương.
+Q: sa | Xếp hàng dọc, trước Lan có 2 bạn, sau Lan có 3 bạn. Hàng có mấy bạn?
+ANS: 6
+E: 2 + 1 + 3 = 6 (bạn), nhớ tính cả Lan.
+Q: sa | Ghép 3 que tính bằng nhau được 1 hình tam giác. Hình vuông cần mấy que tính như thế?
+ANS: 4
+E: Hình vuông có 4 cạnh nên cần 4 que tính.
+Q: mc | Trong tranh, con mèo ở đâu?
+HINH: 1-toan/b19-5.svg | Mèo ở trên bàn, chó ở dưới gầm bàn, thỏ ở bên trái, gà con ở bên phải cái bàn.
+A) Dưới bàn
+B) Trên bàn *
+C) Bên trái bàn
+D) Bên phải bàn
+E: Con mèo ngồi trên mặt bàn.
+Q: tf | Đúng hay sai?
+a) Hình vuông có 4 cạnh dài bằng nhau. | Đ
+b) Hình tròn có 4 cạnh. | S
+c) Hình tam giác có 3 cạnh. | Đ
+d) Ghép 2 hình vuông bằng nhau cạnh nhau được 1 hình chữ nhật. | Đ
+E: Hình tròn không có cạnh thẳng nào.
+TL: Em hãy tả vị trí của 3 đồ vật trên bàn học của em.
+MAU: Ví dụ: Quyển vở ở giữa bàn, hộp bút ở bên phải quyển vở, đèn học ở phía trước quyển vở.
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ### Bài 20. Ôn tập chung
+// @soan
+> Thử sức xem em đã nắm chắc chủ đề này chưa nhé!
+MT: Củng cố: các số 6, 7, 8, 9, 10; phép cộng trong phạm vi 10; phép trừ trong phạm vi 10; hình vuông, hình tròn, hình tam giác, hình chữ nhật.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Các số 6, 7, 8, 9, 10
+- Khi đếm, em chỉ tay vào **từng vật một**, mỗi vật đếm một lần: 1, 2, 3…
+- Số cuối cùng em đếm được chính là **số lượng** của cả nhóm.
+- Cách đọc: 6 – sáu; 7 – bảy; 8 – tám; 9 – chín; 10 – mười.
+HINH: 1-toan/b20-1.svg | Đếm từng vật: có 7 con thỏ.
+LT: 2. Phép cộng trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 6 + 3 = 9 đọc là “sáu cộng ba bằng chín”.
+HINH: 1-toan/b20-2.svg | Có 6 con bướm, thêm 3 nữa được 9.
+LT: 3. Phép trừ trong phạm vi 10
+- Gạch bớt rồi đếm số còn lại, hoặc **đếm lùi**.
+- 2 − 1 = 1 đọc là “hai trừ một bằng một”.
+LT: 4. Hình vuông, hình tròn, hình tam giác, hình chữ nhật
+- **Hình vuông**: 4 cạnh dài bằng nhau.
+- **Hình chữ nhật**: 2 cạnh dài và 2 cạnh ngắn.
+- **Hình tam giác**: 3 cạnh, 3 đỉnh.
+DB: Dạng 1. Các số 6, 7, 8, 9, 10
+- Đếm lần lượt từng vật.
+- Viết số cuối cùng vừa đếm.
+DB: Dạng 2. Phép cộng trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 6 + 3 = 9 đọc là “sáu cộng ba bằng chín”.
+DB: Dạng 3. Phép trừ trong phạm vi 10
+- Gạch bớt rồi đếm số còn lại, hoặc **đếm lùi**.
+- 2 − 1 = 1 đọc là “hai trừ một bằng một”.
+DB: Dạng 4. Hình vuông, hình tròn, hình tam giác, hình chữ nhật
+- Xem hình có cạnh thẳng hay cong tròn.
+- Đếm số cạnh, so sánh độ dài các cạnh.
+VD: Có mấy quả táo trong hình?
+HINH: 1-toan/b20-3.svg | Hình cho ví dụ.
+B: Đếm từng vật: 1, 2, 3, 4, 5, 6, 7, 8.
+KQ: Có 8 quả táo.
+VD: Cành trên có 1 con chim, cành dưới có 2 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+B: Em làm phép tính cộng.
+B: 1 + 2 = 3.
+KQ: 3 con chim.
+VD: Trên cành có 2 con chim, 1 con bay đi. Hỏi trên cành còn lại bao nhiêu con chim?
+B: Em làm phép tính trừ.
+B: 2 − 1 = 1.
+KQ: 1 con chim.
+GN: Mỗi vật chỉ đếm một lần, không bỏ sót.
+GN: Cộng với 0 hoặc trừ đi 0 thì số đó không thay đổi.
+GN: Hình tam giác có 3 cạnh; hình vuông và hình chữ nhật có 4 cạnh.
+Q: mc | Trong hình có mấy quả cam?
+HINH: 1-toan/b20-4.svg | Đếm số quả cam.
+A) 8 *
+B) 10
+C) 7
+D) 6
+E: Đếm lần lượt từng vật được 8.
+Q: sa | 2 + 5 = ?
+ANS: 7
+E: 2 + 5 = 7.
+Q: tf | Đúng hay sai?
+a) 10 − 5 = 5 | Đ
+b) 10 − 4 = 7 | S
+c) 9 − 2 = 8 | S
+d) 7 − 1 = 6 | Đ
+E: Kết quả đúng: 10 − 5 = 5; 10 − 4 = 6; 9 − 2 = 7; 7 − 1 = 6.
+Q: match | Nối đồ vật với hình:
+1) Bánh xe đạp | hình tròn
+2) Quyển vở | hình chữ nhật
+3) Lá cờ đuôi nheo | hình tam giác
+4) Viên gạch lát có 4 cạnh bằng nhau | hình vuông
+E: Quan sát số cạnh và hình dạng của từng đồ vật.
+Q: mc | 1 + 1 = ?
+A) 2 *
+B) 4
+C) 7
+D) 5
+E: 1 + 1 = 2.
+Q: sa | Cành trên có 1 con chim, cành dưới có 1 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+ANS: 2
+E: 1 + 1 = 2 (con chim).
+Q: ord | Xếp các số theo thứ tự từ bé đến lớn:
+1) 6
+2) 7
+3) 8
+4) 9
+5) 10
+E: Đếm xuôi: 6, 7, 8, 9, 10.
+Q: sa | Ghép 3 que tính bằng nhau được 1 hình tam giác. Hình vuông cần mấy que tính như thế?
+ANS: 4
+E: Hình vuông có 4 cạnh nên cần 4 que tính.
+Q: mc | 6 − 2 = ?
+A) 3
+B) 4 *
+C) 1
+D) 9
+E: 6 − 2 = 4.
+TL: Vẽ một con cá bằng các hình đã học và cho biết em dùng những hình nào.
+MAU: Thân cá: hình tròn; đuôi cá: hình tam giác; mắt cá: hình tròn nhỏ.
+MAU: Em đã dùng 2 hình tròn và 1 hình tam giác.
+TC: Vẽ được con cá từ các hình | 2
+TC: Gọi đúng tên các hình | 1
+
 ## Chủ đề 6. Các số đến 100
 ### Bài 21. Số có hai chữ số
+// @soan
+> Đếm que tính: cứ 10 que bó thành một bó 1 chục. 3 bó và 5 que rời là 35 que.
+MT: Đọc, viết được các số có hai chữ số.
+MT: Nhận biết giá trị của chữ số theo hàng.
+MT: Viết được số thành tổng các hàng.
+LT: 1. Cấu tạo, cách đọc và viết số
+- Số 78 gồm 7 chục, 8 đơn vị.
+- Viết là **78**, đọc là **bảy mươi tám**.
+- Viết số từ hàng cao nhất đến hàng thấp nhất; hàng nào không có đơn vị nào thì viết chữ số **0**.
+HINH: 1-toan/b21-1.svg | Mỗi tấm là 1 trăm, mỗi thanh là 1 chục, mỗi ô vuông nhỏ là 1 đơn vị.
+LT: 2. Viết số thành tổng
+- 83 = 80 + 3.
+- Hai số liền nhau hơn hoặc kém nhau **1 đơn vị**.
+DB: Dạng 1. Đọc và viết số
+- Tách số theo từng hàng.
+- Đọc (viết) lần lượt từ trái sang phải.
+DB: Dạng 2. Tìm giá trị của chữ số
+- Xác định chữ số đứng ở hàng nào.
+- Lấy chữ số nhân với 1, 10, 100… tương ứng với hàng đó.
+DB: Dạng 3. Viết số thành tổng các hàng
+- Lấy giá trị của từng chữ số khác 0.
+- Viết thành tổng, bỏ qua các hàng bằng 0.
+VD: Viết số 93 thành tổng các hàng.
+B: Số 93 gồm 9 chục, 3 đơn vị.
+B: Cộng giá trị của các hàng khác 0.
+KQ: 93 = 90 + 3.
+VD: Đọc số 11 và cho biết số liền trước, số liền sau của nó.
+B: Đọc từ trái sang phải: mười một.
+B: Số liền trước: 11 − 1; số liền sau: 11 + 1.
+KQ: Số liền trước là 10, số liền sau là 12.
+GN: Hàng nào không có đơn vị thì viết chữ số 0, không được bỏ trống.
+GN: Khi đọc: 21 là “hai mươi mốt”, 24 là “hai mươi tư”, 15 là “mười lăm”.
+GN: Giá trị của chữ số tùy thuộc vào hàng mà nó đứng.
+Q: mc | Số “bảy mươi tám” viết là:
+A) 87
+B) 88
+C) 68
+D) 78 *
+E: Bảy mươi tám: 7 chục, 8 đơn vị.
+Q: mc | Trong số 76, chữ số 6 có giá trị là:
+A) 60
+B) 16
+C) 600
+D) 6 *
+E: Chữ số 6 đứng ở hàng đơn vị nên có giá trị 6.
+Q: sa | Viết số gồm: 3 chục, 3 đơn vị.
+ANS: 33
+E: Viết các chữ số lần lượt từ hàng cao đến hàng thấp: 33.
+Q: tf | Cho số 83. Đúng hay sai?
+a) Số này đọc là “tám mươi ba”. | Đ
+b) Chữ số hàng đơn vị là 3. | Đ
+c) Số liền sau của nó là 84. | Đ
+d) Số liền trước của nó là 84. | S
+E: Số liền sau hơn 1 đơn vị (84), số liền trước kém 1 đơn vị (82).
+Q: match | Nối mỗi số với cách đọc đúng:
+1) 98 | chín mươi tám
+2) 63 | sáu mươi ba
+3) 53 | năm mươi ba
+4) 24 | hai mươi tư
+E: Đọc từ hàng cao đến hàng thấp, chú ý các từ “linh, mốt, tư, lăm”.
+Q: ord | Sắp xếp các số theo thứ tự từ bé đến lớn:
+1) 13
+2) 24
+3) 34
+4) 43
+E: So sánh số chữ số, rồi so sánh từng hàng từ trái sang phải: 13 < 24 < 34 < 43.
+TL: Viết số liền trước, số liền sau của 76 rồi viết số 76 thành tổng các hàng.
+MAU: Số liền trước: 75; số liền sau: 77.
+MAU: 76 = 70 + 6.
+TC: Viết đúng số liền trước, liền sau | 1
+TC: Viết đúng tổng các hàng | 2
+
 ### Bài 22. So sánh số có hai chữ số
+// @soan
+> Hộp thứ nhất có 38 viên kẹo, hộp thứ hai có 41 viên kẹo. Hộp nào nhiều kẹo hơn?
+MT: So sánh được hai số có hai chữ số.
+MT: Tìm được số lớn nhất, bé nhất; sắp xếp các số theo thứ tự.
+MT: Dùng đúng các dấu >, <, =.
+LT: 1. Cách so sánh hai số
+- So sánh **số chục** trước: số nào có số chục lớn hơn thì lớn hơn.
+- Nếu số chục bằng nhau thì so sánh **số đơn vị**.
+- Ví dụ: 27 < 99.
+HINH: 1-toan/b22-1.svg | Trên tia số, số đứng bên phải luôn lớn hơn số đứng bên trái.
+LT: 2. Dấu so sánh và tia số
+- Dấu **>** đọc là “lớn hơn”, dấu **<** đọc là “bé hơn”, dấu **=** đọc là “bằng”.
+- Đầu nhọn của dấu luôn quay về phía **số bé hơn**.
+DB: Dạng 1. Điền dấu >, <, =
+- So sánh số chữ số.
+- So sánh từng hàng từ trái sang phải.
+DB: Dạng 2. Sắp xếp các số
+- Tìm số bé nhất (hoặc lớn nhất) trước.
+- Lần lượt tìm số tiếp theo trong các số còn lại.
+VD: So sánh 80 và 79.
+B: So sánh số chữ số, rồi so sánh từng hàng từ trái sang phải.
+B: Dừng ở hàng đầu tiên khác nhau.
+KQ: 80 > 79.
+GN: Mũi nhọn của dấu chỉ vào số bé hơn.
+GN: Phải so sánh từ hàng cao nhất, không so sánh từ hàng đơn vị.
+GN: Trên tia số, số đứng bên phải lớn hơn số đứng bên trái.
+Q: mc | Dấu thích hợp điền vào chỗ chấm: 57 … 61 là:
+A) >
+B) < *
+C) =
+E: So sánh từng hàng từ trái sang phải: 57 < 61.
+Q: mc | Số lớn nhất trong các số 30; 59; 18; 72 là:
+A) 18
+B) 72 *
+C) 30
+D) 59
+E: Sắp xếp từ bé đến lớn: 18 < 30 < 59 < 72. Số lớn nhất là 72.
+Q: tf | Đúng hay sai?
+a) 51 > 11 | Đ
+b) 27 < 17 | S
+c) 71 < 79 | Đ
+d) 68 < 67 | S
+E: Viết lại cho đúng: 27 > 17; 68 > 67.
+Q: ord | Sắp xếp các số theo thứ tự từ bé đến lớn:
+1) 42
+2) 55
+3) 78
+4) 84
+5) 98
+E: 42 < 55 < 78 < 84 < 98.
+Q: sa | Số bé nhất trong các số 98; 42; 55; 84; 78 là số nào?
+ANS: 42
+E: So sánh các số, số bé nhất là 42.
+Q: sa | Tìm chữ số x lớn nhất để: 2x < 27.
+ANS: 6
+E: Chỉ còn hàng đơn vị khác nhau: x < 7 nên x lớn nhất là 6.
+TL: Viết các số 55; 98; 84; 42; 78 theo thứ tự từ lớn đến bé.
+MAU: So sánh các số với nhau, tìm số lớn nhất trước: 98.
+MAU: Thứ tự từ lớn đến bé: 98; 84; 78; 55; 42.
+TC: Tìm đúng số lớn nhất và bé nhất | 1
+TC: Sắp xếp đúng toàn bộ dãy | 2
+
 ### Bài 23. Bảng các số từ 1 đến 100
+// @soan
+> Bảng 100 số như một tòa nhà 10 tầng, mỗi tầng 10 phòng. Số nào ở phòng nào?
+MT: Đọc, viết, tìm được vị trí các số trong bảng từ 1 đến 100.
+MT: Biết số 100 và số liền trước, liền sau.
+LT: 1. Bảng các số từ 1 đến 100
+- Mỗi hàng có 10 số; đi sang **phải** một ô thì **thêm 1**.
+- Đi **xuống** một ô thì **thêm 10**.
+- **100** đọc là một trăm, là số liền sau của 99.
+HINH: 1-toan/b23-1.svg | Bảng các số từ 1 đến 100: cột cuối cùng là các số tròn chục.
+DB: Dạng 1. Tìm số trong bảng
+- Sang phải: thêm 1; sang trái: bớt 1.
+- Xuống dưới: thêm 10; lên trên: bớt 10.
+VD: Từ số 44, đi xuống một ô rồi sang phải một ô thì gặp số nào? (số không ở cột cuối)
+B: Xuống một ô: 44 + 10 = 54.
+B: Sang phải một ô: thêm 1.
+KQ: Gặp số 55.
+GN: Số liền sau hơn số liền trước nó 1 đơn vị.
+GN: Các số tròn chục: 10, 20, 30, …, 90, 100.
+Q: mc | Số liền sau của 99 là:
+A) 98
+B) 90
+C) 110
+D) 100 *
+E: 99 thêm 1 được 100.
+Q: sa | Số liền trước của 81 là số nào?
+ANS: 80
+E: 81 bớt 1 được 80.
+Q: tf | Đúng hay sai?
+a) Số 100 có ba chữ số. | Đ
+b) Số lớn nhất có hai chữ số là 99. | Đ
+c) Số bé nhất có hai chữ số là 11. | S
+d) Số tròn chục đứng sau 50 là 60. | Đ
+E: Số bé nhất có hai chữ số là 10.
+Q: ord | Xếp các số tròn chục từ bé đến lớn:
+1) 20
+2) 40
+3) 50
+4) 70
+5) 100
+E: 20 < 40 < 50 < 70 < 100.
+Q: match | Nối với số thích hợp:
+1) Số liền sau của 45 | 46
+2) Số liền trước của 45 | 44
+3) Số ở ngay dưới 45 trong bảng | 55
+4) Số ở ngay trên 45 trong bảng | 35
+E: Phải +1, trái −1, xuống +10, lên −10.
+TL: Viết các số có hai chữ số giống nhau trong bảng 100 số.
+MAU: 11, 22, 33, 44, 55, 66, 77, 88, 99.
+MAU: Có tất cả 9 số.
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ### Bài 24. Luyện tập chung
+// @soan
+> Luyện tập giúp em nhớ lâu và làm nhanh. Cùng “khởi động” với các bài tập tổng hợp!
+MT: Củng cố: số có hai chữ số; so sánh số có hai chữ số; bảng các số từ 1 đến 100.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Số có hai chữ số
+- Số 92 gồm 9 chục, 2 đơn vị.
+- Viết là **92**, đọc là **chín mươi hai**.
+- Viết số từ hàng cao nhất đến hàng thấp nhất; hàng nào không có đơn vị nào thì viết chữ số **0**.
+HINH: 1-toan/b24-1.svg | Mỗi tấm là 1 trăm, mỗi thanh là 1 chục, mỗi ô vuông nhỏ là 1 đơn vị.
+LT: 2. So sánh số có hai chữ số
+- So sánh **số chục** trước: số nào có số chục lớn hơn thì lớn hơn.
+- Nếu số chục bằng nhau thì so sánh **số đơn vị**.
+- Ví dụ: 31 < 58.
+HINH: 1-toan/b24-2.svg | Trên tia số, số đứng bên phải luôn lớn hơn số đứng bên trái.
+LT: 3. Bảng các số từ 1 đến 100
+- Mỗi hàng có 10 số; đi sang **phải** một ô thì **thêm 1**.
+- Đi **xuống** một ô thì **thêm 10**.
+- **100** đọc là một trăm, là số liền sau của 99.
+DB: Dạng 1. Số có hai chữ số
+- Tách số theo từng hàng.
+- Đọc (viết) lần lượt từ trái sang phải.
+DB: Dạng 2. So sánh số có hai chữ số
+- So sánh số chữ số.
+- So sánh từng hàng từ trái sang phải.
+DB: Dạng 3. Bảng các số từ 1 đến 100
+- Sang phải: thêm 1; sang trái: bớt 1.
+- Xuống dưới: thêm 10; lên trên: bớt 10.
+VD: Đọc số 79 và cho biết số liền trước, số liền sau của nó.
+B: Đọc từ trái sang phải: bảy mươi chín.
+B: Số liền trước: 79 − 1; số liền sau: 79 + 1.
+KQ: Số liền trước là 78, số liền sau là 80.
+VD: So sánh 91 và 65.
+B: So sánh số chữ số, rồi so sánh từng hàng từ trái sang phải.
+B: Dừng ở hàng đầu tiên khác nhau.
+KQ: 91 > 65.
+VD: Từ số 34, đi xuống một ô rồi sang phải một ô thì gặp số nào? (số không ở cột cuối)
+B: Xuống một ô: 34 + 10 = 44.
+B: Sang phải một ô: thêm 1.
+KQ: Gặp số 45.
+GN: Hàng nào không có đơn vị thì viết chữ số 0, không được bỏ trống.
+GN: Mũi nhọn của dấu chỉ vào số bé hơn.
+GN: Số liền sau hơn số liền trước nó 1 đơn vị.
+Q: mc | Trong số 71, chữ số 1 có giá trị là:
+A) 10
+B) 11
+C) 1 *
+D) 100
+E: Chữ số 1 đứng ở hàng đơn vị nên có giá trị 1.
+Q: sa | Tìm chữ số x lớn nhất để: 3x < 37.
+ANS: 6
+E: Chỉ còn hàng đơn vị khác nhau: x < 7 nên x lớn nhất là 6.
+Q: tf | Đúng hay sai?
+a) Số 100 có ba chữ số. | Đ
+b) Số lớn nhất có hai chữ số là 99. | Đ
+c) Số bé nhất có hai chữ số là 11. | S
+d) Số tròn chục đứng sau 50 là 60. | Đ
+E: Số bé nhất có hai chữ số là 10.
+Q: match | Nối mỗi số với cách đọc đúng:
+1) 96 | chín mươi sáu
+2) 36 | ba mươi sáu
+3) 95 | chín mươi lăm
+4) 71 | bảy mươi mốt
+E: Đọc từ hàng cao đến hàng thấp, chú ý các từ “linh, mốt, tư, lăm”.
+Q: mc | Dấu thích hợp điền vào chỗ chấm: 97 … 29 là:
+A) <
+B) =
+C) > *
+E: So sánh từng hàng từ trái sang phải: 97 > 29.
+Q: sa | Số liền trước của 82 là số nào?
+ANS: 81
+E: 82 bớt 1 được 81.
+Q: ord | Sắp xếp các số theo thứ tự từ bé đến lớn:
+1) 20
+2) 27
+3) 51
+4) 57
+E: So sánh số chữ số, rồi so sánh từng hàng từ trái sang phải: 20 < 27 < 51 < 57.
+Q: sa | Số bé nhất trong các số 53; 39; 98; 66; 79 là số nào?
+ANS: 39
+E: So sánh các số, số bé nhất là 39.
+Q: mc | Số liền sau của 99 là:
+A) 98
+B) 90
+C) 110
+D) 100 *
+E: 99 thêm 1 được 100.
+TL: Viết các số có hai chữ số giống nhau trong bảng 100 số.
+MAU: 11, 22, 33, 44, 55, 66, 77, 88, 99.
+MAU: Có tất cả 9 số.
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ## Chủ đề 7. Độ dài và đo độ dài
 ### Bài 25. Dài hơn, ngắn hơn
+// @soan
+> Hươu cao cổ có cái cổ rất dài. Vật nào dài hơn, vật nào ngắn hơn? Cùng so sánh nhé!
+MT: So sánh được độ dài của hai vật.
+MT: Dùng đúng từ “dài hơn, ngắn hơn, cao hơn, thấp hơn”.
+LT: 1. So sánh độ dài
+- Đặt **một đầu của hai vật thẳng nhau**, xem đầu kia: vật nào nhô ra thì **dài hơn**, vật kia **ngắn hơn**.
+- Với người, cây cối: **cao hơn – thấp hơn**.
+HINH: 1-toan/b25-1.svg | Đặt một đầu của hai chiếc bút thẳng nhau: bút chì dài hơn bút sáp.
+DB: Dạng 1. So sánh độ dài
+- Đặt một đầu hai vật thẳng nhau.
+- So sánh đầu còn lại (hoặc so sánh hai số đo).
+DB: Dạng 2. Đo độ dài bằng thước
+- Đặt vạch 0 trùng một đầu của vật.
+- Đọc số ở đầu kia, viết kèm chữ cm.
+VD: Bút chì dài 5 cm, thước kẻ dài 9 cm. Vật nào dài hơn?
+B: So sánh hai số đo: 9 > 5.
+KQ: Thước kẻ dài hơn bút chì.
+GN: Khi so sánh trực tiếp, phải đặt một đầu của hai vật thẳng nhau.
+GN: Khi đo phải bắt đầu từ vạch 0, không phải từ mép thước.
+Q: mc | Chiếc bút trong hình dài bao nhiêu xăng-ti-mét?
+HINH: 1-toan/b25-2.svg | Đọc số đo trên thước.
+A) 7 cm *
+B) 6 cm
+C) 8 cm
+D) 5 cm
+E: Đầu bút trùng vạch 7 nên bút dài 7 cm.
+Q: mc | Vật nào dài khoảng 15 cm?
+A) Cái giường
+B) Chiếc bút chì mới *
+C) Hạt gạo
+D) Ngôi nhà
+E: Hạt gạo ngắn hơn 1 cm; giường, nhà dài hơn rất nhiều.
+Q: ord | Xếp các vật theo thứ tự từ ngắn đến dài:
+1) Hạt gạo
+2) Chiếc bút chì
+3) Cái bàn học
+4) Chiếc xe buýt
+E: Hạt gạo ngắn nhất, xe buýt dài nhất.
+Q: tf | Bút đỏ dài 8 cm, bút xanh dài 6 cm. Đúng hay sai?
+a) Bút đỏ dài hơn bút xanh. | Đ
+b) Bút xanh ngắn hơn bút đỏ. | Đ
+c) Hai bút dài bằng nhau. | S
+d) Bút đỏ dài hơn bút xanh 2 cm. | Đ
+E: 8 cm > 6 cm và 8 − 6 = 2 (cm).
+Q: sa | Sợi dây dài 9 cm, cắt đi 3 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?
+ANS: 6 || 6 cm
+E: 9 − 3 = 6 (cm).
+TL: Đo độ dài bút chì, cục tẩy, hộp bút của em rồi cho biết vật nào dài nhất.
+MAU: Ví dụ: bút chì 14 cm, cục tẩy 4 cm, hộp bút 20 cm.
+MAU: Hộp bút dài nhất, cục tẩy ngắn nhất.
+TC: Đo đúng cách, có đơn vị cm | 2
+TC: So sánh đúng | 1
+
 ### Bài 26. Đơn vị đo độ dài
+// @soan
+> Bố đo mép bàn được 5 gang tay, em đo được 9 gang tay. Vì sao lại khác nhau?
+MT: Biết đơn vị đo độ dài xăng-ti-mét (cm).
+MT: Đo được độ dài vật nhỏ bằng thước thẳng.
+LT: 1. Đơn vị đo xăng-ti-mét
+- Em có thể đo bằng **gang tay**, **bước chân**, nhưng mỗi người ra một kết quả khác nhau.
+- **Xăng-ti-mét** là đơn vị đo độ dài, viết tắt là **cm**.
+- Cách đo: đặt **vạch số 0** của thước trùng với một đầu của vật, đọc số ở vạch trùng với đầu kia.
+HINH: 1-toan/b26-1.svg | Đặt vạch 0 của thước trùng với một đầu của vật, đọc số ở đầu kia: 4 cm.
+DB: Dạng 1. So sánh độ dài
+- Đặt một đầu hai vật thẳng nhau.
+- So sánh đầu còn lại (hoặc so sánh hai số đo).
+DB: Dạng 2. Đo độ dài bằng thước
+- Đặt vạch 0 trùng một đầu của vật.
+- Đọc số ở đầu kia, viết kèm chữ cm.
+VD: Bút chì dài 4 cm, thước kẻ dài 12 cm. Vật nào dài hơn?
+B: So sánh hai số đo: 12 > 4.
+KQ: Thước kẻ dài hơn bút chì.
+GN: Khi so sánh trực tiếp, phải đặt một đầu của hai vật thẳng nhau.
+GN: Khi đo phải bắt đầu từ vạch 0, không phải từ mép thước.
+Q: mc | Chiếc bút trong hình dài bao nhiêu xăng-ti-mét?
+HINH: 1-toan/b26-2.svg | Đọc số đo trên thước.
+A) 5 cm
+B) 7 cm
+C) 6 cm *
+D) 4 cm
+E: Đầu bút trùng vạch 6 nên bút dài 6 cm.
+Q: mc | Vật nào dài khoảng 15 cm?
+A) Cái giường
+B) Hạt gạo
+C) Ngôi nhà
+D) Chiếc bút chì mới *
+E: Hạt gạo ngắn hơn 1 cm; giường, nhà dài hơn rất nhiều.
+Q: ord | Xếp các vật theo thứ tự từ ngắn đến dài:
+1) Hạt gạo
+2) Chiếc bút chì
+3) Cái bàn học
+4) Chiếc xe buýt
+E: Hạt gạo ngắn nhất, xe buýt dài nhất.
+Q: tf | Bút đỏ dài 8 cm, bút xanh dài 6 cm. Đúng hay sai?
+a) Bút đỏ dài hơn bút xanh. | Đ
+b) Bút xanh ngắn hơn bút đỏ. | Đ
+c) Hai bút dài bằng nhau. | S
+d) Bút đỏ dài hơn bút xanh 2 cm. | Đ
+E: 8 cm > 6 cm và 8 − 6 = 2 (cm).
+Q: sa | Sợi dây dài 12 cm, cắt đi 3 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?
+ANS: 9 || 9 cm
+E: 12 − 3 = 9 (cm).
+TL: Đo độ dài bút chì, cục tẩy, hộp bút của em rồi cho biết vật nào dài nhất.
+MAU: Ví dụ: bút chì 14 cm, cục tẩy 4 cm, hộp bút 20 cm.
+MAU: Hộp bút dài nhất, cục tẩy ngắn nhất.
+TC: Đo đúng cách, có đơn vị cm | 2
+TC: So sánh đúng | 1
+
 ### Bài 27. Thực hành ước lượng và đo độ dài
+// @soan
+> Em thử đoán xem chiếc bút chì của mình dài khoảng bao nhiêu xăng-ti-mét?
+MT: Ước lượng được độ dài các vật quen thuộc.
+MT: Thực hành đo bằng gang tay, bước chân, thước thẳng.
+LT: 1. Ước lượng rồi đo
+- **Ước lượng** là đoán xem vật dài khoảng bao nhiêu trước khi đo.
+- Đốt ngón tay trỏ của em dài khoảng **2 cm**, gang tay em dài khoảng **12 – 15 cm**.
+- Ước lượng xong, dùng thước có vạch cm để **đo kiểm tra**.
+HINH: 1-toan/b27-1.svg | Đặt vạch 0 của thước trùng với một đầu của vật, đọc số ở đầu kia: 4 cm.
+DB: Dạng 1. So sánh độ dài
+- Đặt một đầu hai vật thẳng nhau.
+- So sánh đầu còn lại (hoặc so sánh hai số đo).
+DB: Dạng 2. Đo độ dài bằng thước
+- Đặt vạch 0 trùng một đầu của vật.
+- Đọc số ở đầu kia, viết kèm chữ cm.
+VD: Bút chì dài 4 cm, thước kẻ dài 9 cm. Vật nào dài hơn?
+B: So sánh hai số đo: 9 > 4.
+KQ: Thước kẻ dài hơn bút chì.
+GN: Khi so sánh trực tiếp, phải đặt một đầu của hai vật thẳng nhau.
+GN: Khi đo phải bắt đầu từ vạch 0, không phải từ mép thước.
+Q: mc | Chiếc bút trong hình dài bao nhiêu xăng-ti-mét?
+HINH: 1-toan/b27-2.svg | Đọc số đo trên thước.
+A) 6 cm *
+B) 5 cm
+C) 7 cm
+D) 4 cm
+E: Đầu bút trùng vạch 6 nên bút dài 6 cm.
+Q: mc | Vật nào dài khoảng 15 cm?
+A) Cái giường
+B) Hạt gạo
+C) Ngôi nhà
+D) Chiếc bút chì mới *
+E: Hạt gạo ngắn hơn 1 cm; giường, nhà dài hơn rất nhiều.
+Q: ord | Xếp các vật theo thứ tự từ ngắn đến dài:
+1) Hạt gạo
+2) Chiếc bút chì
+3) Cái bàn học
+4) Chiếc xe buýt
+E: Hạt gạo ngắn nhất, xe buýt dài nhất.
+Q: tf | Bút đỏ dài 8 cm, bút xanh dài 6 cm. Đúng hay sai?
+a) Bút đỏ dài hơn bút xanh. | Đ
+b) Bút xanh ngắn hơn bút đỏ. | Đ
+c) Hai bút dài bằng nhau. | S
+d) Bút đỏ dài hơn bút xanh 2 cm. | Đ
+E: 8 cm > 6 cm và 8 − 6 = 2 (cm).
+Q: sa | Sợi dây dài 9 cm, cắt đi 3 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?
+ANS: 6 || 6 cm
+E: 9 − 3 = 6 (cm).
+TL: Đo độ dài bút chì, cục tẩy, hộp bút của em rồi cho biết vật nào dài nhất.
+MAU: Ví dụ: bút chì 14 cm, cục tẩy 4 cm, hộp bút 20 cm.
+MAU: Hộp bút dài nhất, cục tẩy ngắn nhất.
+TC: Đo đúng cách, có đơn vị cm | 2
+TC: So sánh đúng | 1
+
 ### Bài 28. Luyện tập chung
+// @soan
+> Ghép các mảnh kiến thức của chủ đề lại với nhau, em sẽ thấy chúng liên quan thú vị thế nào.
+MT: Củng cố: dài hơn, ngắn hơn; đơn vị đo độ dài; thực hành ước lượng và đo độ dài.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Dài hơn, ngắn hơn
+- Đặt **một đầu của hai vật thẳng nhau**, xem đầu kia: vật nào nhô ra thì **dài hơn**, vật kia **ngắn hơn**.
+- Với người, cây cối: **cao hơn – thấp hơn**.
+HINH: 1-toan/b28-1.svg | Đặt một đầu của hai chiếc bút thẳng nhau: bút chì dài hơn bút sáp.
+LT: 2. Đơn vị đo độ dài
+- Em có thể đo bằng **gang tay**, **bước chân**, nhưng mỗi người ra một kết quả khác nhau.
+- **Xăng-ti-mét** là đơn vị đo độ dài, viết tắt là **cm**.
+- Cách đo: đặt **vạch số 0** của thước trùng với một đầu của vật, đọc số ở vạch trùng với đầu kia.
+HINH: 1-toan/b28-2.svg | Đặt vạch 0 của thước trùng với một đầu của vật, đọc số ở đầu kia: 4 cm.
+LT: 3. Thực hành ước lượng và đo độ dài
+- **Ước lượng** là đoán xem vật dài khoảng bao nhiêu trước khi đo.
+- Đốt ngón tay trỏ của em dài khoảng **2 cm**, gang tay em dài khoảng **12 – 15 cm**.
+- Ước lượng xong, dùng thước có vạch cm để **đo kiểm tra**.
+DB: Dạng 1. Dài hơn, ngắn hơn
+- Đặt một đầu hai vật thẳng nhau.
+- So sánh đầu còn lại (hoặc so sánh hai số đo).
+DB: Dạng 2. Đơn vị đo độ dài
+- Đặt một đầu hai vật thẳng nhau.
+- So sánh đầu còn lại (hoặc so sánh hai số đo).
+DB: Dạng 3. Thực hành ước lượng và đo độ dài
+- Đặt một đầu hai vật thẳng nhau.
+- So sánh đầu còn lại (hoặc so sánh hai số đo).
+VD: Bút chì dài 7 cm, thước kẻ dài 12 cm. Vật nào dài hơn?
+B: So sánh hai số đo: 12 > 7.
+KQ: Thước kẻ dài hơn bút chì.
+VD: Bút chì dài 4 cm, thước kẻ dài 9 cm. Vật nào dài hơn?
+B: So sánh hai số đo: 9 > 4.
+KQ: Thước kẻ dài hơn bút chì.
+VD: Bút chì dài 4 cm, thước kẻ dài 9 cm. Vật nào dài hơn?
+B: So sánh hai số đo: 9 > 4.
+KQ: Thước kẻ dài hơn bút chì.
+GN: Khi so sánh trực tiếp, phải đặt một đầu của hai vật thẳng nhau.
+Q: mc | Chiếc bút trong hình dài bao nhiêu xăng-ti-mét?
+HINH: 1-toan/b28-3.svg | Đọc số đo trên thước.
+A) 9 cm *
+B) 8 cm
+C) 10 cm
+D) 7 cm
+E: Đầu bút trùng vạch 9 nên bút dài 9 cm.
+Q: sa | Sợi dây dài 9 cm, cắt đi 3 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?
+ANS: 6 || 6 cm
+E: 9 − 3 = 6 (cm).
+Q: tf | Bút đỏ dài 8 cm, bút xanh dài 6 cm. Đúng hay sai?
+a) Bút đỏ dài hơn bút xanh. | Đ
+b) Bút xanh ngắn hơn bút đỏ. | Đ
+c) Hai bút dài bằng nhau. | S
+d) Bút đỏ dài hơn bút xanh 2 cm. | Đ
+E: 8 cm > 6 cm và 8 − 6 = 2 (cm).
+Q: mc | Chiếc bút trong hình dài bao nhiêu xăng-ti-mét?
+HINH: 1-toan/b28-4.svg | Đọc số đo trên thước.
+A) 5 cm
+B) 7 cm
+C) 6 cm *
+D) 4 cm
+E: Đầu bút trùng vạch 6 nên bút dài 6 cm.
+Q: sa | Sợi dây dài 12 cm, cắt đi 3 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?
+ANS: 9 || 9 cm
+E: 12 − 3 = 9 (cm).
+Q: ord | Xếp các vật theo thứ tự từ ngắn đến dài:
+1) Hạt gạo
+2) Chiếc bút chì
+3) Cái bàn học
+4) Chiếc xe buýt
+E: Hạt gạo ngắn nhất, xe buýt dài nhất.
+Q: mc | Chiếc bút trong hình dài bao nhiêu xăng-ti-mét?
+HINH: 1-toan/b28-5.svg | Đọc số đo trên thước.
+A) 5 cm
+B) 6 cm *
+C) 7 cm
+D) 4 cm
+E: Đầu bút trùng vạch 6 nên bút dài 6 cm.
+TL: Đo độ dài bút chì, cục tẩy, hộp bút của em rồi cho biết vật nào dài nhất.
+MAU: Ví dụ: bút chì 14 cm, cục tẩy 4 cm, hộp bút 20 cm.
+MAU: Hộp bút dài nhất, cục tẩy ngắn nhất.
+TC: Đo đúng cách, có đơn vị cm | 2
+TC: So sánh đúng | 1
+
 ## Chủ đề 8. Phép cộng, phép trừ (không nhớ) trong phạm vi 100
 ### Bài 29. Phép cộng số có hai chữ số với số có một chữ số
+// @soan
+> Mẹ có 34 quả trứng, mẹ mua thêm 5 quả nữa. Muốn biết mẹ có bao nhiêu quả trứng, em làm phép cộng 34 + 5.
+MT: Biết đặt tính và thực hiện đúng phép cộng số có hai chữ số với số có một chữ số.
+MT: Biết viết số có một chữ số thẳng cột đơn vị.
+MT: Giải được bài toán có lời văn dùng phép cộng.
+LT: 1. Cách đặt tính và tính
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu +, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 55 + 2. 5 cộng 2 bằng 7, viết 7; hạ 5, viết 5.
+- Vậy 55 + 2 = 57.
+HINH: 1-toan/b29-1.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+LT: 2. Điều cần chú ý
+- Các chữ số cùng hàng phải viết **thẳng cột**: đơn vị dưới đơn vị, chục dưới chục.
+- Số có một chữ số được viết ở cột **đơn vị**, không viết sang cột chục.
+DB: Dạng 1. Đặt tính rồi tính
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép trừ: tổng trừ đi một số hạng được số hạng kia.
+DB: Dạng 2. Bài toán có lời văn
+- Đọc đề, xác định đề cho biết gì, hỏi gì.
+- Chọn phép cộng, viết câu lời giải và phép tính.
+- Ghi đơn vị trong ngoặc và viết đáp số.
+VD: Đặt tính rồi tính: 36 + 1.
+HINH: 1-toan/b29-2.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+B: Đặt tính theo cột.
+B: 6 cộng 1 bằng 7, viết 7.
+B: Hạ 3, viết 3.
+KQ: 36 + 1 = 37.
+VD: Vườn nhà bác Tư có 67 cây cam và 1 cây bưởi. Hỏi vườn có tất cả bao nhiêu cây cam và bưởi?
+B: Vườn có tất cả số cây là:
+B: 67 + 1 = 68 (cây)
+KQ: Đáp số: 68 cây.
+GN: Các chữ số cùng hàng phải viết **thẳng cột**: đơn vị dưới đơn vị, chục dưới chục.
+GN: Số có một chữ số được viết ở cột **đơn vị**, không viết sang cột chục.
+GN: Tính xong nên thử lại để chắc chắn kết quả đúng.
+Q: mc | Kết quả của phép tính 43 + 1 là:
+A) 44 *
+B) 54
+C) 45
+D) 144
+E: 3 cộng 1 bằng 4, viết 4; Hạ 4, viết 4. Vậy 43 + 1 = 44.
+Q: sa | Tính: 30 + 6 = ?
+ANS: 36
+E: 0 cộng 6 bằng 6, viết 6; hạ 3, viết 3.
+Q: tf | Đúng hay sai?
+a) 22 + 5 = 27 | Đ
+b) 56 + 2 = 59 | S
+c) 95 + 1 = 96 | Đ
+d) 25 + 4 = 19 | S
+E: Phép tính sai được sửa lại: 56 + 2 = 58; 25 + 4 = 29.
+Q: match | Nối mỗi phép tính với kết quả đúng:
+1) 17 + 1 | 18
+2) 78 + 1 | 79
+3) 34 + 1 | 35
+4) 80 + 8 | 88
+E: Đặt tính rồi tính từng phép: 17 + 1 = 18; 78 + 1 = 79; 34 + 1 = 35; 80 + 8 = 88.
+Q: sa | Vườn nhà bác Tư có 40 cây cam và 2 cây bưởi. Hỏi vườn có tất cả bao nhiêu cây cam và bưởi?
+ANS: 42 || 42 cây
+E: Vườn có tất cả số cây là: 40 + 2 = 42 (cây). Đáp số: 42 cây.
+Q: ord | Sắp xếp các bước đặt tính rồi tính theo đúng thứ tự:
+1) Viết hai số sao cho các chữ số cùng hàng thẳng cột
+2) Viết dấu phép tính và kẻ vạch ngang
+3) Tính ở hàng đơn vị trước
+4) Tính lần lượt các hàng còn lại, từ phải sang trái
+E: Luôn đặt tính trước, sau đó tính từ phải sang trái.
+TL: Một cửa hàng buổi sáng bán được 46 kg gạo, buổi chiều bán được 2 kg gạo. Hỏi cả ngày cửa hàng bán được bao nhiêu ki-lô-gam gạo? (Trình bày bài giải)
+MAU: Bài giải
+MAU: Cả ngày cửa hàng bán được số ki-lô-gam gạo là:
+MAU: 46 + 2 = 48 (kg)
+MAU: Đáp số: 48 kg.
+TC: Viết đúng câu lời giải | 1
+TC: Viết đúng phép tính và kết quả | 1
+TC: Ghi đúng đơn vị và đáp số | 1
+
 ### Bài 30. Phép cộng số có hai chữ số với số có hai chữ số
+// @soan
+> Lớp 1A có 32 bạn, lớp 1B có 35 bạn. Hai lớp có bao nhiêu bạn? Em cùng đặt tính 32 + 35 nhé!
+MT: Biết đặt tính và thực hiện đúng phép cộng số có hai chữ số với số có hai chữ số.
+MT: Biết cộng đơn vị với đơn vị, chục với chục.
+MT: Giải được bài toán có lời văn dùng phép cộng.
+LT: 1. Cách đặt tính và tính
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu +, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 20 + 67. 0 cộng 7 bằng 7, viết 7; 2 cộng 6 bằng 8, viết 8.
+- Vậy 20 + 67 = 87.
+HINH: 1-toan/b30-1.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+LT: 2. Điều cần chú ý
+- Cộng **đơn vị với đơn vị**, **chục với chục**.
+- Các chữ số cùng hàng phải viết **thẳng cột**: đơn vị dưới đơn vị, chục dưới chục.
+DB: Dạng 1. Đặt tính rồi tính
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép trừ: tổng trừ đi một số hạng được số hạng kia.
+DB: Dạng 2. Bài toán có lời văn
+- Đọc đề, xác định đề cho biết gì, hỏi gì.
+- Chọn phép cộng, viết câu lời giải và phép tính.
+- Ghi đơn vị trong ngoặc và viết đáp số.
+VD: Đặt tính rồi tính: 11 + 28.
+HINH: 1-toan/b30-2.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+B: Đặt tính theo cột.
+B: 1 cộng 8 bằng 9, viết 9.
+B: 1 cộng 2 bằng 3, viết 3.
+KQ: 11 + 28 = 39.
+VD: Lớp 2A nhặt được 23 vỏ chai, lớp 2B nhặt được 14 vỏ chai để tái chế. Hỏi cả hai lớp nhặt được bao nhiêu vỏ chai?
+B: Cả hai lớp nhặt được số vỏ chai là:
+B: 23 + 14 = 37 (vỏ chai)
+KQ: Đáp số: 37 vỏ chai.
+GN: Cộng **đơn vị với đơn vị**, **chục với chục**.
+GN: Các chữ số cùng hàng phải viết **thẳng cột**: đơn vị dưới đơn vị, chục dưới chục.
+GN: Tính xong nên thử lại để chắc chắn kết quả đúng.
+Q: mc | Kết quả của phép tính 31 + 11 là:
+A) 43
+B) 142
+C) 42 *
+D) 32
+E: 1 cộng 1 bằng 2, viết 2; 3 cộng 1 bằng 4, viết 4. Vậy 31 + 11 = 42.
+Q: sa | Tính: 42 + 15 = ?
+ANS: 57
+E: 2 cộng 5 bằng 7, viết 7; 4 cộng 1 bằng 5, viết 5.
+Q: tf | Đúng hay sai?
+a) 60 + 30 = 91 | S
+b) 16 + 30 = 36 | S
+c) 42 + 57 = 99 | Đ
+d) 21 + 72 = 93 | Đ
+E: Phép tính sai được sửa lại: 60 + 30 = 90; 16 + 30 = 46.
+Q: match | Nối mỗi phép tính với kết quả đúng:
+1) 33 + 15 | 48
+2) 51 + 10 | 61
+3) 71 + 12 | 83
+4) 67 + 32 | 99
+E: Đặt tính rồi tính từng phép: 33 + 15 = 48; 51 + 10 = 61; 71 + 12 = 83; 67 + 32 = 99.
+Q: sa | Một cửa hàng buổi sáng bán được 13 kg gạo, buổi chiều bán được 10 kg gạo. Hỏi cả ngày cửa hàng bán được bao nhiêu ki-lô-gam gạo?
+ANS: 23 || 23 kg
+E: Cả ngày cửa hàng bán được số ki-lô-gam gạo là: 13 + 10 = 23 (kg). Đáp số: 23 kg.
+Q: ord | Sắp xếp các bước đặt tính rồi tính theo đúng thứ tự:
+1) Viết hai số sao cho các chữ số cùng hàng thẳng cột
+2) Viết dấu phép tính và kẻ vạch ngang
+3) Tính ở hàng đơn vị trước
+4) Tính lần lượt các hàng còn lại, từ phải sang trái
+E: Luôn đặt tính trước, sau đó tính từ phải sang trái.
+TL: Vườn nhà bác Tư có 23 cây cam và 31 cây bưởi. Hỏi vườn có tất cả bao nhiêu cây cam và bưởi? (Trình bày bài giải)
+MAU: Bài giải
+MAU: Vườn có tất cả số cây là:
+MAU: 23 + 31 = 54 (cây)
+MAU: Đáp số: 54 cây.
+TC: Viết đúng câu lời giải | 1
+TC: Viết đúng phép tính và kết quả | 1
+TC: Ghi đúng đơn vị và đáp số | 1
+
 ### Bài 31. Phép trừ số có hai chữ số cho số có một chữ số
+// @soan
+> Trên cây có 27 quả cam, bà hái xuống 4 quả. Trên cây còn lại mấy quả?
+MT: Biết đặt tính và thực hiện đúng phép trừ số có hai chữ số cho số có một chữ số.
+MT: Biết viết số có một chữ số thẳng cột đơn vị.
+MT: Giải được bài toán có lời văn dùng phép trừ.
+LT: 1. Cách đặt tính và tính
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu −, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 17 − 1. 7 trừ 1 bằng 6, viết 6; hạ 1, viết 1.
+- Vậy 17 − 1 = 16.
+HINH: 1-toan/b31-1.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+LT: 2. Điều cần chú ý
+- Các chữ số cùng hàng phải viết **thẳng cột**: đơn vị dưới đơn vị, chục dưới chục.
+- Số có một chữ số được viết ở cột **đơn vị**, không viết sang cột chục.
+DB: Dạng 1. Đặt tính rồi tính
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép cộng: hiệu cộng số trừ bằng số bị trừ.
+DB: Dạng 2. Bài toán có lời văn
+- Đọc đề, xác định đề cho biết gì, hỏi gì.
+- Chọn phép trừ, viết câu lời giải và phép tính.
+- Ghi đơn vị trong ngoặc và viết đáp số.
+VD: Đặt tính rồi tính: 17 − 6.
+HINH: 1-toan/b31-2.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+B: Đặt tính theo cột.
+B: 7 trừ 6 bằng 1, viết 1.
+B: Hạ 1, viết 1.
+KQ: 17 − 6 = 11.
+VD: Tủ sách của lớp có 39 quyển truyện, đã cho mượn 4 quyển. Hỏi tủ sách còn lại bao nhiêu quyển truyện?
+B: Tủ sách còn lại số quyển truyện là:
+B: 39 − 4 = 35 (quyển)
+KQ: Đáp số: 35 quyển.
+GN: Các chữ số cùng hàng phải viết **thẳng cột**: đơn vị dưới đơn vị, chục dưới chục.
+GN: Số có một chữ số được viết ở cột **đơn vị**, không viết sang cột chục.
+GN: Tính xong nên thử lại để chắc chắn kết quả đúng.
+Q: mc | Kết quả của phép tính 19 − 8 là:
+A) 11 *
+B) 6
+C) 16
+D) 9
+E: 9 trừ 8 bằng 1, viết 1; Hạ 1, viết 1. Vậy 19 − 8 = 11.
+Q: sa | Tính: 79 − 2 = ?
+ANS: 77
+E: 9 trừ 2 bằng 7, viết 7; hạ 7, viết 7.
+Q: tf | Đúng hay sai?
+a) 96 − 6 = 90 | Đ
+b) 36 − 6 = 30 | Đ
+c) 18 − 8 = 11 | S
+d) 27 − 4 = 33 | S
+E: Phép tính sai được sửa lại: 18 − 8 = 10; 27 − 4 = 23.
+Q: match | Nối mỗi phép tính với kết quả đúng:
+1) 86 − 5 | 81
+2) 43 − 3 | 40
+3) 59 − 6 | 53
+4) 56 − 5 | 51
+E: Đặt tính rồi tính từng phép: 86 − 5 = 81; 43 − 3 = 40; 59 − 6 = 53; 56 − 5 = 51.
+Q: sa | Tủ sách của lớp có 57 quyển truyện, đã cho mượn 7 quyển. Hỏi tủ sách còn lại bao nhiêu quyển truyện?
+ANS: 50 || 50 quyển
+E: Tủ sách còn lại số quyển truyện là: 57 − 7 = 50 (quyển). Đáp số: 50 quyển.
+Q: ord | Sắp xếp các bước đặt tính rồi tính theo đúng thứ tự:
+1) Viết hai số sao cho các chữ số cùng hàng thẳng cột
+2) Viết dấu phép tính và kẻ vạch ngang
+3) Tính ở hàng đơn vị trước
+4) Tính lần lượt các hàng còn lại, từ phải sang trái
+E: Luôn đặt tính trước, sau đó tính từ phải sang trái.
+TL: Bác nông dân thu được 39 quả dưa, đã bán 3 quả. Hỏi bác còn lại bao nhiêu quả dưa? (Trình bày bài giải)
+MAU: Bài giải
+MAU: Bác còn lại số quả dưa là:
+MAU: 39 − 3 = 36 (quả)
+MAU: Đáp số: 36 quả.
+TC: Viết đúng câu lời giải | 1
+TC: Viết đúng phép tính và kết quả | 1
+TC: Ghi đúng đơn vị và đáp số | 1
+
 ### Bài 32. Phép trừ số có hai chữ số cho số có hai chữ số
+// @soan
+> Cửa hàng có 76 chiếc bút, đã bán 32 chiếc. Cửa hàng còn lại bao nhiêu chiếc bút?
+MT: Biết đặt tính và thực hiện đúng phép trừ số có hai chữ số cho số có hai chữ số.
+MT: Biết trừ đơn vị cho đơn vị, chục cho chục.
+MT: Giải được bài toán có lời văn dùng phép trừ.
+LT: 1. Cách đặt tính và tính
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu −, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 75 − 30. 5 trừ 0 bằng 5, viết 5; 7 trừ 3 bằng 4, viết 4.
+- Vậy 75 − 30 = 45.
+HINH: 1-toan/b32-1.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+LT: 2. Điều cần chú ý
+- Trừ **đơn vị cho đơn vị**, **chục cho chục**.
+- Các chữ số cùng hàng phải viết **thẳng cột**: đơn vị dưới đơn vị, chục dưới chục.
+DB: Dạng 1. Đặt tính rồi tính
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép cộng: hiệu cộng số trừ bằng số bị trừ.
+DB: Dạng 2. Bài toán có lời văn
+- Đọc đề, xác định đề cho biết gì, hỏi gì.
+- Chọn phép trừ, viết câu lời giải và phép tính.
+- Ghi đơn vị trong ngoặc và viết đáp số.
+VD: Đặt tính rồi tính: 79 − 46.
+HINH: 1-toan/b32-2.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+B: Đặt tính theo cột.
+B: 9 trừ 6 bằng 3, viết 3.
+B: 7 trừ 4 bằng 3, viết 3.
+KQ: 79 − 46 = 33.
+VD: Bác nông dân thu được 99 quả dưa, đã bán 72 quả. Hỏi bác còn lại bao nhiêu quả dưa?
+B: Bác còn lại số quả dưa là:
+B: 99 − 72 = 27 (quả)
+KQ: Đáp số: 27 quả.
+GN: Trừ **đơn vị cho đơn vị**, **chục cho chục**.
+GN: Các chữ số cùng hàng phải viết **thẳng cột**: đơn vị dưới đơn vị, chục dưới chục.
+GN: Tính xong nên thử lại để chắc chắn kết quả đúng.
+Q: mc | Kết quả của phép tính 48 − 17 là:
+A) 32
+B) 41
+C) 31 *
+D) 30
+E: 8 trừ 7 bằng 1, viết 1; 4 trừ 1 bằng 3, viết 3. Vậy 48 − 17 = 31.
+Q: sa | Tính: 69 − 62 = ?
+ANS: 7
+E: 9 trừ 2 bằng 7, viết 7; 6 trừ 6 bằng 0, viết 0.
+Q: tf | Đúng hay sai?
+a) 24 − 14 = 10 | Đ
+b) 94 − 43 = 41 | S
+c) 66 − 15 = 41 | S
+d) 37 − 27 = 10 | Đ
+E: Phép tính sai được sửa lại: 94 − 43 = 51; 66 − 15 = 51.
+Q: match | Nối mỗi phép tính với kết quả đúng:
+1) 66 − 36 | 30
+2) 97 − 22 | 75
+3) 97 − 70 | 27
+4) 65 − 41 | 24
+E: Đặt tính rồi tính từng phép: 66 − 36 = 30; 97 − 22 = 75; 97 − 70 = 27; 65 − 41 = 24.
+Q: sa | Tủ sách của lớp có 51 quyển truyện, đã cho mượn 31 quyển. Hỏi tủ sách còn lại bao nhiêu quyển truyện?
+ANS: 20 || 20 quyển
+E: Tủ sách còn lại số quyển truyện là: 51 − 31 = 20 (quyển). Đáp số: 20 quyển.
+Q: ord | Sắp xếp các bước đặt tính rồi tính theo đúng thứ tự:
+1) Viết hai số sao cho các chữ số cùng hàng thẳng cột
+2) Viết dấu phép tính và kẻ vạch ngang
+3) Tính ở hàng đơn vị trước
+4) Tính lần lượt các hàng còn lại, từ phải sang trái
+E: Luôn đặt tính trước, sau đó tính từ phải sang trái.
+TL: Một xe chở 67 bao xi măng, đã dỡ xuống 51 bao. Hỏi trên xe còn lại bao nhiêu bao xi măng? (Trình bày bài giải)
+MAU: Bài giải
+MAU: Trên xe còn lại số bao xi măng là:
+MAU: 67 − 51 = 16 (bao)
+MAU: Đáp số: 16 bao.
+TC: Viết đúng câu lời giải | 1
+TC: Viết đúng phép tính và kết quả | 1
+TC: Ghi đúng đơn vị và đáp số | 1
+
 ### Bài 33. Luyện tập chung
+// @soan
+> Luyện tập giúp em nhớ lâu và làm nhanh. Cùng “khởi động” với các bài tập tổng hợp!
+MT: Củng cố: phép cộng số có hai chữ số với số có một chữ số; phép cộng số có hai chữ số với số có hai chữ số; phép trừ số có hai chữ số cho số có một chữ số; phép trừ số có hai chữ số cho số có hai chữ số.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Phép cộng số có hai chữ số với số có một chữ số
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu +, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 73 + 6. 3 cộng 6 bằng 9, viết 9; hạ 7, viết 7.
+HINH: 1-toan/b33-1.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+LT: 2. Phép cộng số có hai chữ số với số có hai chữ số
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu +, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 31 + 48. 1 cộng 8 bằng 9, viết 9; 3 cộng 4 bằng 7, viết 7.
+HINH: 1-toan/b33-2.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+LT: 3. Phép trừ số có hai chữ số cho số có một chữ số
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu −, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 86 − 4. 6 trừ 4 bằng 2, viết 2; hạ 8, viết 8.
+LT: 4. Phép trừ số có hai chữ số cho số có hai chữ số
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu −, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 39 − 37. 9 trừ 7 bằng 2, viết 2; 3 trừ 3 bằng 0, viết 0.
+DB: Dạng 1. Phép cộng số có hai chữ số với số có một chữ số
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép trừ: tổng trừ đi một số hạng được số hạng kia.
+DB: Dạng 2. Phép cộng số có hai chữ số với số có hai chữ số
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép trừ: tổng trừ đi một số hạng được số hạng kia.
+DB: Dạng 3. Phép trừ số có hai chữ số cho số có một chữ số
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép cộng: hiệu cộng số trừ bằng số bị trừ.
+DB: Dạng 4. Phép trừ số có hai chữ số cho số có hai chữ số
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép cộng: hiệu cộng số trừ bằng số bị trừ.
+VD: Lớp 2A nhặt được 61 vỏ chai, lớp 2B nhặt được 5 vỏ chai để tái chế. Hỏi cả hai lớp nhặt được bao nhiêu vỏ chai?
+B: Cả hai lớp nhặt được số vỏ chai là:
+B: 61 + 5 = 66 (vỏ chai)
+KQ: Đáp số: 66 vỏ chai.
+VD: Một cửa hàng buổi sáng bán được 20 kg gạo, buổi chiều bán được 41 kg gạo. Hỏi cả ngày cửa hàng bán được bao nhiêu ki-lô-gam gạo?
+B: Cả ngày cửa hàng bán được số ki-lô-gam gạo là:
+B: 20 + 41 = 61 (kg)
+KQ: Đáp số: 61 kg.
+VD: Một xe chở 52 bao xi măng, đã dỡ xuống 1 bao. Hỏi trên xe còn lại bao nhiêu bao xi măng?
+B: Trên xe còn lại số bao xi măng là:
+B: 52 − 1 = 51 (bao)
+KQ: Đáp số: 51 bao.
+GN: Các chữ số cùng hàng phải viết **thẳng cột**: đơn vị dưới đơn vị, chục dưới chục.
+GN: Cộng **đơn vị với đơn vị**, **chục với chục**.
+GN: Trừ **đơn vị cho đơn vị**, **chục cho chục**.
+Q: mc | Kết quả của phép tính 81 + 2 là:
+A) 84
+B) 83 *
+C) 183
+D) 82
+E: 1 cộng 2 bằng 3, viết 3; Hạ 8, viết 8. Vậy 81 + 2 = 83.
+Q: sa | Một cửa hàng buổi sáng bán được 41 kg gạo, buổi chiều bán được 56 kg gạo. Hỏi cả ngày cửa hàng bán được bao nhiêu ki-lô-gam gạo?
+ANS: 97 || 97 kg
+E: Cả ngày cửa hàng bán được số ki-lô-gam gạo là: 41 + 56 = 97 (kg). Đáp số: 97 kg.
+Q: tf | Đúng hay sai?
+a) 56 − 5 = 51 | Đ
+b) 16 − 5 = 13 | S
+c) 27 − 2 = 15 | S
+d) 18 − 5 = 13 | Đ
+E: Phép tính sai được sửa lại: 16 − 5 = 11; 27 − 2 = 25.
+Q: match | Nối mỗi phép tính với kết quả đúng:
+1) 58 − 21 | 37
+2) 57 − 27 | 30
+3) 78 − 17 | 61
+4) 46 − 35 | 11
+E: Đặt tính rồi tính từng phép: 58 − 21 = 37; 57 − 27 = 30; 78 − 17 = 61; 46 − 35 = 11.
+Q: mc | Kết quả của phép tính 12 + 16 là:
+A) 18
+B) 29
+C) 27
+D) 28 *
+E: 2 cộng 6 bằng 8, viết 8; 1 cộng 1 bằng 2, viết 2. Vậy 12 + 16 = 28.
+Q: sa | Tính: 20 + 32 = ?
+ANS: 52
+E: 0 cộng 2 bằng 2, viết 2; 2 cộng 3 bằng 5, viết 5.
+Q: ord | Sắp xếp các bước đặt tính rồi tính theo đúng thứ tự:
+1) Viết hai số sao cho các chữ số cùng hàng thẳng cột
+2) Viết dấu phép tính và kẻ vạch ngang
+3) Tính ở hàng đơn vị trước
+4) Tính lần lượt các hàng còn lại, từ phải sang trái
+E: Luôn đặt tính trước, sau đó tính từ phải sang trái.
+Q: sa | Tính: 95 − 30 = ?
+ANS: 65
+E: 5 trừ 0 bằng 5, viết 5; 9 trừ 3 bằng 6, viết 6.
+Q: mc | Kết quả của phép tính 89 − 3 là:
+A) 87
+B) 76
+C) 85
+D) 86 *
+E: 9 trừ 3 bằng 6, viết 6; Hạ 8, viết 8. Vậy 89 − 3 = 86.
+TL: Bác nông dân thu được 73 quả dưa, đã bán 53 quả. Hỏi bác còn lại bao nhiêu quả dưa? (Trình bày bài giải)
+MAU: Bài giải
+MAU: Bác còn lại số quả dưa là:
+MAU: 73 − 53 = 20 (quả)
+MAU: Đáp số: 20 quả.
+TC: Viết đúng câu lời giải | 1
+TC: Viết đúng phép tính và kết quả | 1
+TC: Ghi đúng đơn vị và đáp số | 1
+
 ## Chủ đề 9. Thời gian. Giờ và lịch
 ### Bài 34. Xem giờ đúng trên đồng hồ
+// @soan
+> Tích tắc, tích tắc! 7 giờ em đến trường, 9 giờ tối em đi ngủ. Cùng học xem đồng hồ nhé!
+MT: Đọc được giờ trên đồng hồ khi kim dài chỉ số 12.
+MT: Biết sắp xếp công việc theo thời gian trong ngày.
+LT: 1. Cách xem đồng hồ
+- Đồng hồ có **kim ngắn chỉ giờ**, **kim dài chỉ phút**.
+- Khi **kim dài chỉ số 12**, kim ngắn chỉ vào số nào thì đồng hồ chỉ **đúng giờ** đó.
+HINH: 1-toan/b34-1.svg | Kim ngắn (đỏ) chỉ giờ, kim dài (xanh) chỉ phút.
+DB: Dạng 1. Đọc giờ trên đồng hồ
+- Nhìn kim dài để biết số phút.
+- Nhìn kim ngắn để biết số giờ (nếu kim ngắn nằm giữa hai số thì lấy số bé hơn đã đi qua).
+DB: Dạng 2. Tính thời gian trôi qua
+- Xác định giờ bắt đầu và giờ kết thúc.
+- Đếm thêm từ giờ bắt đầu đến giờ kết thúc.
+VD: Đồng hồ chỉ mấy giờ?
+HINH: 1-toan/b34-2.svg | Xem kim ngắn trước, kim dài sau.
+B: Kim dài chỉ số 12: 0 phút.
+B: Kim ngắn cho biết 4 giờ.
+KQ: Đồng hồ chỉ 4 giờ.
+GN: Kim ngắn chỉ giờ, kim dài chỉ phút – đừng nhầm lẫn!
+GN: Kim dài chỉ số 12 là giờ đúng.
+Q: mc | Đồng hồ trong hình chỉ:
+HINH: 1-toan/b34-3.svg | Đồng hồ chỉ mấy giờ?
+A) 4 giờ
+B) 6 giờ
+C) 10 giờ
+D) 7 giờ *
+E: Đọc kim ngắn rồi đến kim dài: 7 giờ.
+Q: sa | Lớp học bắt đầu lúc 7 giờ và kết thúc lúc 10 giờ. Buổi học kéo dài mấy giờ?
+ANS: 3 || 3 giờ
+E: 10 − 7 = 3 (giờ).
+Q: ord | Xếp các việc trong ngày theo thứ tự thời gian:
+1) Thức dậy, đánh răng
+2) Đến trường học
+3) Ăn cơm trưa
+4) Tan học về nhà
+5) Đi ngủ buổi tối
+E: Sáng – trưa – chiều – tối.
+Q: match | Nối giờ với hoạt động thích hợp:
+1) 6 giờ sáng | thức dậy
+2) 11 giờ trưa | ăn trưa
+3) 5 giờ chiều | chơi thể thao
+4) 9 giờ tối | đi ngủ
+E: Dựa vào thời gian biểu hằng ngày.
+Q: tf | Đúng hay sai?
+a) Kim ngắn chỉ giờ. | Đ
+b) 1 giờ có 100 phút. | S
+c) Một ngày có 24 giờ. | Đ
+d) Khi kim dài chỉ số 12 là giờ đúng. | Đ
+E: 1 giờ = 60 phút.
+TL: Viết thời gian biểu một ngày chủ nhật của em (ít nhất 4 việc, có ghi giờ).
+MAU: 7 giờ: thức dậy, tập thể dục.
+MAU: 8 giờ: ăn sáng.
+MAU: 9 giờ: đọc sách.
+MAU: 16 giờ: đi công viên cùng gia đình.
+TC: Có đủ 4 việc, đúng thứ tự thời gian | 2
+TC: Ghi giờ hợp lí | 1
+
 ### Bài 35. Các ngày trong tuần
+// @soan
+> Thứ Hai là đầu tuần, bé hứa cố gắng… Một tuần có mấy ngày, đó là những ngày nào?
+MT: Kể được tên và thứ tự các ngày trong tuần.
+MT: Đọc được thứ, ngày, tháng trên tờ lịch.
+LT: 1. Tuần lễ và tờ lịch
+- Một tuần có **7 ngày**: Thứ Hai, Thứ Ba, Thứ Tư, Thứ Năm, Thứ Sáu, Thứ Bảy, Chủ nhật.
+- Cách nhau 7 ngày thì **cùng thứ**: ngày 12 và ngày 19 đều là thứ bảy.
+- Em thường đi học từ thứ Hai đến thứ Sáu.
+HINH: 1-toan/b35-1.svg | Tờ lịch tháng 9: mỗi hàng là một tuần lễ, tháng này có 30 ngày.
+DB: Dạng 1. Xem lịch
+- Tìm số chỉ ngày trong tờ lịch.
+- Dóng thẳng lên đầu cột để biết thứ.
+VD: Xem tờ lịch trên, ngày 12 tháng 9 là thứ mấy?
+HINH: 1-toan/b35-2.svg | Tờ lịch tháng 9: mỗi hàng là một tuần lễ, tháng này có 30 ngày.
+B: Tìm số 12 trong tờ lịch.
+B: Dóng lên đầu cột.
+KQ: Thứ Bảy.
+GN: Hôm qua – hôm nay – ngày mai: hôm nay thứ Tư thì hôm qua thứ Ba, ngày mai thứ Năm.
+GN: Thêm 7 ngày thì được cùng thứ ở tuần sau.
+Q: mc | Hôm nay là thứ Năm. Ngày mai là thứ mấy?
+A) Thứ Tư
+B) Thứ Sáu *
+C) Thứ Bảy
+D) Thứ Ba
+E: Sau thứ Năm là thứ Sáu.
+Q: sa | Một tuần có mấy ngày?
+ANS: 7 || 7 ngày
+E: Từ thứ Hai đến Chủ nhật có 7 ngày.
+Q: ord | Xếp các ngày theo thứ tự trong tuần:
+1) Thứ Hai
+2) Thứ Ba
+3) Thứ Tư
+4) Thứ Năm
+5) Thứ Sáu
+6) Thứ Bảy
+E: Thứ Hai, thứ Ba, thứ Tư, thứ Năm, thứ Sáu, thứ Bảy.
+Q: tf | Xem tờ lịch tháng 9. Đúng hay sai?
+HINH: 1-toan/b35-3.svg | Tờ lịch tháng 9: mỗi hàng là một tuần lễ, tháng này có 30 ngày.
+a) Tháng này có 30 ngày. | Đ
+b) Ngày 13 là chủ nhật. | Đ
+c) Ngày 14 là thứ bảy. | S
+d) Ngày 12 và ngày 19 cùng thứ. | Đ
+E: Ngày 14 là thứ hai.
+Q: sa | Ngày 5 là thứ Ba. Thứ Ba tuần sau là ngày bao nhiêu?
+ANS: 12 || ngày 12
+E: 5 + 7 = 12.
+TL: Hôm nay là thứ mấy, ngày mấy, tháng mấy? Kể một việc em sẽ làm vào ngày mai.
+MAU: Học sinh xem lịch và viết đúng thứ, ngày, tháng.
+MAU: Ví dụ: Ngày mai em sẽ giúp mẹ tưới cây.
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ### Bài 36. Thực hành xem lịch và giờ
+// @soan
+> Tích tắc, tích tắc! 7 giờ em đến trường, 9 giờ tối em đi ngủ. Cùng học xem đồng hồ nhé!
+MT: Đọc được giờ trên đồng hồ khi kim dài chỉ số 12.
+MT: Biết sắp xếp công việc theo thời gian trong ngày.
+LT: 1. Cách xem đồng hồ
+- Đồng hồ có **kim ngắn chỉ giờ**, **kim dài chỉ phút**.
+- Khi **kim dài chỉ số 12**, kim ngắn chỉ vào số nào thì đồng hồ chỉ **đúng giờ** đó.
+HINH: 1-toan/b36-1.svg | Kim ngắn (đỏ) chỉ giờ, kim dài (xanh) chỉ phút.
+DB: Dạng 1. Đọc giờ trên đồng hồ
+- Nhìn kim dài để biết số phút.
+- Nhìn kim ngắn để biết số giờ (nếu kim ngắn nằm giữa hai số thì lấy số bé hơn đã đi qua).
+DB: Dạng 2. Tính thời gian trôi qua
+- Xác định giờ bắt đầu và giờ kết thúc.
+- Đếm thêm từ giờ bắt đầu đến giờ kết thúc.
+VD: Đồng hồ chỉ mấy giờ?
+HINH: 1-toan/b36-2.svg | Xem kim ngắn trước, kim dài sau.
+B: Kim dài chỉ số 12: 0 phút.
+B: Kim ngắn cho biết 6 giờ.
+KQ: Đồng hồ chỉ 6 giờ.
+GN: Kim ngắn chỉ giờ, kim dài chỉ phút – đừng nhầm lẫn!
+GN: Kim dài chỉ số 12 là giờ đúng.
+Q: mc | Đồng hồ trong hình chỉ:
+HINH: 1-toan/b36-3.svg | Đồng hồ chỉ mấy giờ?
+A) 6 giờ
+B) 1 giờ *
+C) 3 giờ
+D) 10 giờ
+E: Đọc kim ngắn rồi đến kim dài: 1 giờ.
+Q: sa | Lớp học bắt đầu lúc 7 giờ và kết thúc lúc 10 giờ. Buổi học kéo dài mấy giờ?
+ANS: 3 || 3 giờ
+E: 10 − 7 = 3 (giờ).
+Q: ord | Xếp các việc trong ngày theo thứ tự thời gian:
+1) Thức dậy, đánh răng
+2) Đến trường học
+3) Ăn cơm trưa
+4) Tan học về nhà
+5) Đi ngủ buổi tối
+E: Sáng – trưa – chiều – tối.
+Q: match | Nối giờ với hoạt động thích hợp:
+1) 6 giờ sáng | thức dậy
+2) 11 giờ trưa | ăn trưa
+3) 5 giờ chiều | chơi thể thao
+4) 9 giờ tối | đi ngủ
+E: Dựa vào thời gian biểu hằng ngày.
+Q: tf | Đúng hay sai?
+a) Kim ngắn chỉ giờ. | Đ
+b) 1 giờ có 100 phút. | S
+c) Một ngày có 24 giờ. | Đ
+d) Khi kim dài chỉ số 12 là giờ đúng. | Đ
+E: 1 giờ = 60 phút.
+TL: Viết thời gian biểu một ngày chủ nhật của em (ít nhất 4 việc, có ghi giờ).
+MAU: 7 giờ: thức dậy, tập thể dục.
+MAU: 8 giờ: ăn sáng.
+MAU: 9 giờ: đọc sách.
+MAU: 16 giờ: đi công viên cùng gia đình.
+TC: Có đủ 4 việc, đúng thứ tự thời gian | 2
+TC: Ghi giờ hợp lí | 1
+
 ### Bài 37. Luyện tập chung
+// @soan
+> Ghép các mảnh kiến thức của chủ đề lại với nhau, em sẽ thấy chúng liên quan thú vị thế nào.
+MT: Củng cố: xem giờ đúng trên đồng hồ; các ngày trong tuần.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Xem giờ đúng trên đồng hồ
+- Đồng hồ có **kim ngắn chỉ giờ**, **kim dài chỉ phút**.
+- Khi **kim dài chỉ số 12**, kim ngắn chỉ vào số nào thì đồng hồ chỉ **đúng giờ** đó.
+HINH: 1-toan/b37-1.svg | Kim ngắn (đỏ) chỉ giờ, kim dài (xanh) chỉ phút.
+LT: 2. Các ngày trong tuần
+- Một tuần có **7 ngày**: Thứ Hai, Thứ Ba, Thứ Tư, Thứ Năm, Thứ Sáu, Thứ Bảy, Chủ nhật.
+- Cách nhau 7 ngày thì **cùng thứ**: ngày 15 và ngày 22 đều là thứ tư.
+- Em thường đi học từ thứ Hai đến thứ Sáu.
+HINH: 1-toan/b37-2.svg | Tờ lịch tháng 1: mỗi hàng là một tuần lễ, tháng này có 31 ngày.
+DB: Dạng 1. Xem giờ đúng trên đồng hồ
+- Nhìn kim dài để biết số phút.
+- Nhìn kim ngắn để biết số giờ (nếu kim ngắn nằm giữa hai số thì lấy số bé hơn đã đi qua).
+DB: Dạng 2. Các ngày trong tuần
+- Tìm số chỉ ngày trong tờ lịch.
+- Dóng thẳng lên đầu cột để biết thứ.
+VD: Đồng hồ chỉ mấy giờ?
+HINH: 1-toan/b37-3.svg | Xem kim ngắn trước, kim dài sau.
+B: Kim dài chỉ số 12: 0 phút.
+B: Kim ngắn cho biết 9 giờ.
+KQ: Đồng hồ chỉ 9 giờ.
+VD: Xem tờ lịch trên, ngày 15 tháng 1 là thứ mấy?
+HINH: 1-toan/b37-4.svg | Tờ lịch tháng 1: mỗi hàng là một tuần lễ, tháng này có 31 ngày.
+B: Tìm số 15 trong tờ lịch.
+B: Dóng lên đầu cột.
+KQ: Thứ Tư.
+GN: Kim ngắn chỉ giờ, kim dài chỉ phút – đừng nhầm lẫn!
+GN: Hôm qua – hôm nay – ngày mai: hôm nay thứ Tư thì hôm qua thứ Ba, ngày mai thứ Năm.
+Q: mc | Đồng hồ trong hình chỉ:
+HINH: 1-toan/b37-5.svg | Đồng hồ chỉ mấy giờ?
+A) 9 giờ
+B) 3 giờ *
+C) 8 giờ
+D) 10 giờ
+E: Đọc kim ngắn rồi đến kim dài: 3 giờ.
+Q: sa | Một tuần có mấy ngày?
+ANS: 7 || 7 ngày
+E: Từ thứ Hai đến Chủ nhật có 7 ngày.
+Q: tf | Đúng hay sai?
+a) Kim ngắn chỉ giờ. | Đ
+b) 1 giờ có 100 phút. | S
+c) Một ngày có 24 giờ. | Đ
+d) Khi kim dài chỉ số 12 là giờ đúng. | Đ
+E: 1 giờ = 60 phút.
+Q: match | Nối giờ với hoạt động thích hợp:
+1) 6 giờ sáng | thức dậy
+2) 11 giờ trưa | ăn trưa
+3) 5 giờ chiều | chơi thể thao
+4) 9 giờ tối | đi ngủ
+E: Dựa vào thời gian biểu hằng ngày.
+Q: mc | Hôm nay là thứ Năm. Ngày mai là thứ mấy?
+A) Thứ Tư
+B) Thứ Bảy
+C) Thứ Ba
+D) Thứ Sáu *
+E: Sau thứ Năm là thứ Sáu.
+Q: sa | Ngày 5 là thứ Ba. Thứ Ba tuần sau là ngày bao nhiêu?
+ANS: 12 || ngày 12
+E: 5 + 7 = 12.
+Q: ord | Xếp các việc trong ngày theo thứ tự thời gian:
+1) Thức dậy, đánh răng
+2) Đến trường học
+3) Ăn cơm trưa
+4) Tan học về nhà
+5) Đi ngủ buổi tối
+E: Sáng – trưa – chiều – tối.
+Q: sa | Lớp học bắt đầu lúc 7 giờ và kết thúc lúc 10 giờ. Buổi học kéo dài mấy giờ?
+ANS: 3 || 3 giờ
+E: 10 − 7 = 3 (giờ).
+Q: tf | Xem tờ lịch tháng 1. Đúng hay sai?
+HINH: 1-toan/b37-6.svg | Tờ lịch tháng 1: mỗi hàng là một tuần lễ, tháng này có 31 ngày.
+a) Tháng này có 31 ngày. | Đ
+b) Ngày 16 là thứ năm. | Đ
+c) Ngày 17 là thứ tư. | S
+d) Ngày 15 và ngày 22 cùng thứ. | Đ
+E: Ngày 17 là thứ sáu.
+TL: Hôm nay là thứ mấy, ngày mấy, tháng mấy? Kể một việc em sẽ làm vào ngày mai.
+MAU: Học sinh xem lịch và viết đúng thứ, ngày, tháng.
+MAU: Ví dụ: Ngày mai em sẽ giúp mẹ tưới cây.
+TC: Trả lời đúng yêu cầu | 2
+TC: Trình bày rõ ràng | 1
+
 ## Chủ đề 10. Ôn tập cuối năm
 ### Bài 38. Ôn tập các số và phép tính trong phạm vi 10
+// @soan
+> Thử sức xem em đã nắm chắc chủ đề này chưa nhé!
+MT: Củng cố: các số 6, 7, 8, 9, 10; so sánh số; phép cộng trong phạm vi 10; phép trừ trong phạm vi 10.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Các số 6, 7, 8, 9, 10
+- Khi đếm, em chỉ tay vào **từng vật một**, mỗi vật đếm một lần: 1, 2, 3…
+- Số cuối cùng em đếm được chính là **số lượng** của cả nhóm.
+- Cách đọc: 6 – sáu; 7 – bảy; 8 – tám; 9 – chín; 10 – mười.
+HINH: 1-toan/b38-1.svg | Đếm từng vật: có 8 chiếc kẹo.
+LT: 2. So sánh số
+- Đếm số lượng của mỗi nhóm rồi nối từng cặp; nhóm còn thừa có số **lớn hơn**.
+- Khi đếm 0, 1, 2, …, 10, số đếm trước **bé hơn** số đếm sau.
+- Ví dụ: 2 > 1.
+HINH: 1-toan/b38-2.svg | Trên tia số, số đứng bên phải luôn lớn hơn số đứng bên trái.
+LT: 3. Phép cộng trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 6 + 4 = 10 đọc là “sáu cộng bốn bằng mười”.
+LT: 4. Phép trừ trong phạm vi 10
+- Gạch bớt rồi đếm số còn lại, hoặc **đếm lùi**.
+- 8 − 1 = 7 đọc là “tám trừ một bằng bảy”.
+DB: Dạng 1. Các số 6, 7, 8, 9, 10
+- Đếm lần lượt từng vật.
+- Viết số cuối cùng vừa đếm.
+DB: Dạng 2. So sánh số
+- So sánh số chữ số.
+- So sánh từng hàng từ trái sang phải.
+DB: Dạng 3. Phép cộng trong phạm vi 10
+- Gộp hai nhóm rồi đếm tất cả, hoặc **đếm thêm** từ số lớn hơn.
+- 6 + 4 = 10 đọc là “sáu cộng bốn bằng mười”.
+DB: Dạng 4. Phép trừ trong phạm vi 10
+- Gạch bớt rồi đếm số còn lại, hoặc **đếm lùi**.
+- 8 − 1 = 7 đọc là “tám trừ một bằng bảy”.
+VD: Có mấy quả chuối trong hình?
+HINH: 1-toan/b38-3.svg | Hình cho ví dụ.
+B: Đếm từng vật: 1, 2, 3, 4, 5, 6, 7, 8, 9.
+KQ: Có 9 quả chuối.
+VD: So sánh 3 và 2.
+B: So sánh số chữ số, rồi so sánh từng hàng từ trái sang phải.
+B: Dừng ở hàng đầu tiên khác nhau.
+KQ: 3 > 2.
+VD: Cành trên có 3 con chim, cành dưới có 4 con chim. Hỏi cả hai cành có bao nhiêu con chim?
+B: Em làm phép tính cộng.
+B: 3 + 4 = 7.
+KQ: 7 con chim.
+GN: Mỗi vật chỉ đếm một lần, không bỏ sót.
+GN: Mũi nhọn của dấu chỉ vào số bé hơn.
+GN: Cộng với 0 hoặc trừ đi 0 thì số đó không thay đổi.
+Q: mc | Trong hình có mấy chiếc kẹo?
+HINH: 1-toan/b38-4.svg | Đếm số chiếc kẹo.
+A) 4
+B) 7
+C) 6 *
+D) 5
+E: Đếm lần lượt từng vật được 6.
+Q: sa | Số bé nhất trong các số 0; 6; 5; 8; 7 là số nào?
+ANS: 0
+E: So sánh các số, số bé nhất là 0.
+Q: tf | Đúng hay sai?
+a) 1 + 8 = 9 | Đ
+b) 4 + 1 = 6 | S
+c) 4 + 6 = 11 | S
+d) 2 + 2 = 4 | Đ
+E: Kết quả đúng: 1 + 8 = 9; 4 + 1 = 5; 4 + 6 = 10; 2 + 2 = 4.
+Q: match | Nối phép tính với kết quả:
+1) 10 − 3 | 7
+2) 10 − 5 | 5
+3) 9 − 1 | 8
+4) 4 − 3 | 1
+E: 10 − 3 = 7; 10 − 5 = 5; 9 − 1 = 8; 4 − 3 = 1.
+Q: mc | Số lớn nhất trong các số 1; 5; 4; 10 là:
+A) 1
+B) 10 *
+C) 4
+D) 5
+E: Sắp xếp từ bé đến lớn: 1 < 4 < 5 < 10. Số lớn nhất là 10.
+Q: sa | 5 + 1 = ?
+ANS: 6
+E: 5 + 1 = 6.
+Q: ord | Xếp các số theo thứ tự từ bé đến lớn:
+1) 6
+2) 7
+3) 8
+4) 9
+5) 10
+E: Đếm xuôi: 6, 7, 8, 9, 10.
+Q: sa | Trên cành có 7 con chim, 1 con bay đi. Hỏi trên cành còn lại bao nhiêu con chim?
+ANS: 6
+E: 7 − 1 = 6 (con chim).
+Q: mc | Dấu thích hợp điền vào chỗ chấm: 6 … 9 là:
+A) < *
+B) >
+C) =
+E: So sánh từng hàng từ trái sang phải: 6 < 9.
+TL: Trên cành có 8 con chim, 1 con bay đi. Hỏi trên cành còn lại bao nhiêu con chim? Viết phép tính và trả lời.
+MAU: 8 − 1 = 7
+MAU: Trả lời: còn lại 7 con chim.
+TC: Viết đúng phép tính | 1
+TC: Trả lời đúng | 1
+
 ### Bài 39. Ôn tập các số và phép tính trong phạm vi 100
+// @soan
+> Luyện tập giúp em nhớ lâu và làm nhanh. Cùng “khởi động” với các bài tập tổng hợp!
+MT: Củng cố: số có hai chữ số; so sánh số có hai chữ số; phép cộng số có hai chữ số với số có hai chữ số; phép trừ số có hai chữ số cho số có hai chữ số.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Số có hai chữ số
+- Số 91 gồm 9 chục, 1 đơn vị.
+- Viết là **91**, đọc là **chín mươi mốt**.
+- Viết số từ hàng cao nhất đến hàng thấp nhất; hàng nào không có đơn vị nào thì viết chữ số **0**.
+HINH: 1-toan/b39-1.svg | Mỗi tấm là 1 trăm, mỗi thanh là 1 chục, mỗi ô vuông nhỏ là 1 đơn vị.
+LT: 2. So sánh số có hai chữ số
+- So sánh **số chục** trước: số nào có số chục lớn hơn thì lớn hơn.
+- Nếu số chục bằng nhau thì so sánh **số đơn vị**.
+- Ví dụ: 76 > 70.
+HINH: 1-toan/b39-2.svg | Trên tia số, số đứng bên phải luôn lớn hơn số đứng bên trái.
+LT: 3. Phép cộng số có hai chữ số với số có hai chữ số
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu +, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 24 + 43. 4 cộng 3 bằng 7, viết 7; 2 cộng 4 bằng 6, viết 6.
+LT: 4. Phép trừ số có hai chữ số cho số có hai chữ số
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu −, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 87 − 11. 7 trừ 1 bằng 6, viết 6; 8 trừ 1 bằng 7, viết 7.
+DB: Dạng 1. Số có hai chữ số
+- Tách số theo từng hàng.
+- Đọc (viết) lần lượt từ trái sang phải.
+DB: Dạng 2. So sánh số có hai chữ số
+- So sánh số chữ số.
+- So sánh từng hàng từ trái sang phải.
+DB: Dạng 3. Phép cộng số có hai chữ số với số có hai chữ số
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép trừ: tổng trừ đi một số hạng được số hạng kia.
+DB: Dạng 4. Phép trừ số có hai chữ số cho số có hai chữ số
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép cộng: hiệu cộng số trừ bằng số bị trừ.
+VD: Đọc số 92 và cho biết số liền trước, số liền sau của nó.
+B: Đọc từ trái sang phải: chín mươi hai.
+B: Số liền trước: 92 − 1; số liền sau: 92 + 1.
+KQ: Số liền trước là 91, số liền sau là 93.
+VD: So sánh 98 và 99.
+B: So sánh số chữ số, rồi so sánh từng hàng từ trái sang phải.
+B: Dừng ở hàng đầu tiên khác nhau.
+KQ: 98 < 99.
+VD: Một cửa hàng buổi sáng bán được 25 kg gạo, buổi chiều bán được 32 kg gạo. Hỏi cả ngày cửa hàng bán được bao nhiêu ki-lô-gam gạo?
+B: Cả ngày cửa hàng bán được số ki-lô-gam gạo là:
+B: 25 + 32 = 57 (kg)
+KQ: Đáp số: 57 kg.
+GN: Hàng nào không có đơn vị thì viết chữ số 0, không được bỏ trống.
+GN: Mũi nhọn của dấu chỉ vào số bé hơn.
+GN: Cộng **đơn vị với đơn vị**, **chục với chục**.
+GN: Trừ **đơn vị cho đơn vị**, **chục cho chục**.
+Q: mc | Số “chín mươi mốt” viết là:
+A) 19
+B) 101
+C) 91 *
+D) 81
+E: Chín mươi mốt: 9 chục, 1 đơn vị.
+Q: sa | Số bé nhất trong các số 25; 91; 16; 18; 44 là số nào?
+ANS: 16
+E: So sánh các số, số bé nhất là 16.
+Q: tf | Đúng hay sai?
+a) 33 + 30 = 53 | S
+b) 72 + 26 = 99 | S
+c) 59 + 10 = 69 | Đ
+d) 54 + 10 = 64 | Đ
+E: Phép tính sai được sửa lại: 33 + 30 = 63; 72 + 26 = 98.
+Q: match | Nối mỗi phép tính với kết quả đúng:
+1) 66 − 36 | 30
+2) 85 − 52 | 33
+3) 56 − 35 | 21
+4) 98 − 85 | 13
+E: Đặt tính rồi tính từng phép: 66 − 36 = 30; 85 − 52 = 33; 56 − 35 = 21; 98 − 85 = 13.
+Q: mc | Trong số 89, chữ số 9 có giá trị là:
+A) 9 *
+B) 90
+C) 19
+D) 900
+E: Chữ số 9 đứng ở hàng đơn vị nên có giá trị 9.
+Q: sa | Tìm chữ số x lớn nhất để: 7x < 77.
+ANS: 6
+E: Chỉ còn hàng đơn vị khác nhau: x < 7 nên x lớn nhất là 6.
+Q: ord | Sắp xếp các bước đặt tính rồi tính theo đúng thứ tự:
+1) Viết hai số sao cho các chữ số cùng hàng thẳng cột
+2) Viết dấu phép tính và kẻ vạch ngang
+3) Tính ở hàng đơn vị trước
+4) Tính lần lượt các hàng còn lại, từ phải sang trái
+E: Luôn đặt tính trước, sau đó tính từ phải sang trái.
+Q: sa | Bác nông dân thu được 95 quả dưa, đã bán 50 quả. Hỏi bác còn lại bao nhiêu quả dưa?
+ANS: 45 || 45 quả
+E: Bác còn lại số quả dưa là: 95 − 50 = 45 (quả). Đáp số: 45 quả.
+Q: mc | Số lớn nhất trong các số 89; 56; 75; 97 là:
+A) 56
+B) 97 *
+C) 75
+D) 89
+E: Sắp xếp từ bé đến lớn: 56 < 75 < 89 < 97. Số lớn nhất là 97.
+TL: Bác nông dân thu được 96 quả dưa, đã bán 54 quả. Hỏi bác còn lại bao nhiêu quả dưa? (Trình bày bài giải)
+MAU: Bài giải
+MAU: Bác còn lại số quả dưa là:
+MAU: 96 − 54 = 42 (quả)
+MAU: Đáp số: 42 quả.
+TC: Viết đúng câu lời giải | 1
+TC: Viết đúng phép tính và kết quả | 1
+TC: Ghi đúng đơn vị và đáp số | 1
+
 ### Bài 40. Ôn tập hình học và đo lường
+// @soan
+> Ghép các mảnh kiến thức của chủ đề lại với nhau, em sẽ thấy chúng liên quan thú vị thế nào.
+MT: Củng cố: hình vuông, hình tròn, hình tam giác, hình chữ nhật; khối lập phương, khối hộp chữ nhật; đơn vị đo độ dài; xem giờ đúng trên đồng hồ.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. Hình vuông, hình tròn, hình tam giác, hình chữ nhật
+- **Hình vuông**: 4 cạnh dài bằng nhau.
+- **Hình chữ nhật**: 2 cạnh dài và 2 cạnh ngắn.
+- **Hình tam giác**: 3 cạnh, 3 đỉnh.
+HINH: 1-toan/b40-1.svg | Bốn hình phẳng quen thuộc.
+LT: 2. Khối lập phương, khối hộp chữ nhật
+- **Khối lập phương**: có 6 mặt đều là hình vuông. Ví dụ: con xúc xắc, khối ru-bích.
+- **Khối hộp chữ nhật**: các mặt có dạng hình chữ nhật (có thể có mặt là hình vuông). Ví dụ: hộp sữa, viên gạch.
+HINH: 1-toan/b40-2.svg | Hình dạng của khối lập phương và khối hộp chữ nhật.
+LT: 3. Đơn vị đo độ dài
+- Em có thể đo bằng **gang tay**, **bước chân**, nhưng mỗi người ra một kết quả khác nhau.
+- **Xăng-ti-mét** là đơn vị đo độ dài, viết tắt là **cm**.
+- Cách đo: đặt **vạch số 0** của thước trùng với một đầu của vật, đọc số ở vạch trùng với đầu kia.
+LT: 4. Xem giờ đúng trên đồng hồ
+- Đồng hồ có **kim ngắn chỉ giờ**, **kim dài chỉ phút**.
+- Khi **kim dài chỉ số 12**, kim ngắn chỉ vào số nào thì đồng hồ chỉ **đúng giờ** đó.
+DB: Dạng 1. Hình vuông, hình tròn, hình tam giác, hình chữ nhật
+- Xem hình có cạnh thẳng hay cong tròn.
+- Đếm số cạnh, so sánh độ dài các cạnh.
+DB: Dạng 2. Khối lập phương, khối hộp chữ nhật
+- Quan sát các mặt: phẳng hay cong, là hình vuông, hình chữ nhật hay hình tròn.
+- So với đặc điểm của từng khối để gọi tên.
+DB: Dạng 3. Đơn vị đo độ dài
+- Đặt một đầu hai vật thẳng nhau.
+- So sánh đầu còn lại (hoặc so sánh hai số đo).
+DB: Dạng 4. Xem giờ đúng trên đồng hồ
+- Nhìn kim dài để biết số phút.
+- Nhìn kim ngắn để biết số giờ (nếu kim ngắn nằm giữa hai số thì lấy số bé hơn đã đi qua).
+VD: Trong tranh ngôi nhà có mấy hình vuông?
+HINH: 1-toan/b40-3.svg | Ngôi nhà ghép từ hình tam giác, hình chữ nhật, hình vuông; ông mặt trời là hình tròn.
+B: Hình vuông là hai ô cửa sổ.
+B: Đếm: 1, 2.
+KQ: Có 2 hình vuông.
+VD: Chiếc bể cá hình hộp có mặt đáy và các mặt bên đều là hình chữ nhật. Bể cá có dạng khối gì?
+B: Các mặt đều là hình chữ nhật.
+B: Đó là đặc điểm của khối hộp chữ nhật.
+KQ: Khối hộp chữ nhật.
+VD: Bút chì dài 7 cm, thước kẻ dài 9 cm. Vật nào dài hơn?
+B: So sánh hai số đo: 9 > 7.
+KQ: Thước kẻ dài hơn bút chì.
+GN: Hình tam giác có 3 cạnh; hình vuông và hình chữ nhật có 4 cạnh.
+GN: Khối lập phương: tất cả các mặt là hình vuông.
+GN: Khi so sánh trực tiếp, phải đặt một đầu của hai vật thẳng nhau.
+GN: Kim ngắn chỉ giờ, kim dài chỉ phút – đừng nhầm lẫn!
+Q: mc | Hình nào có 3 cạnh?
+A) Hình tròn
+B) Hình vuông
+C) Hình chữ nhật
+D) Hình tam giác *
+E: Hình tam giác có 3 cạnh, 3 đỉnh.
+Q: sa | Xếp 2 khối lập phương nhỏ chồng lên 3 khối lập phương nhỏ. Có tất cả mấy khối?
+ANS: 5
+E: 2 + 3 = 5 (khối).
+Q: tf | Bút đỏ dài 8 cm, bút xanh dài 6 cm. Đúng hay sai?
+a) Bút đỏ dài hơn bút xanh. | Đ
+b) Bút xanh ngắn hơn bút đỏ. | Đ
+c) Hai bút dài bằng nhau. | S
+d) Bút đỏ dài hơn bút xanh 2 cm. | Đ
+E: 8 cm > 6 cm và 8 − 6 = 2 (cm).
+Q: match | Nối giờ với hoạt động thích hợp:
+1) 6 giờ sáng | thức dậy
+2) 11 giờ trưa | ăn trưa
+3) 5 giờ chiều | chơi thể thao
+4) 9 giờ tối | đi ngủ
+E: Dựa vào thời gian biểu hằng ngày.
+Q: mc | Mặt đồng hồ treo tường trong hình có dạng hình gì?
+HINH: 1-toan/b40-4.svg | Đồng hồ treo tường.
+A) Hình tam giác
+B) Hình tròn *
+C) Hình vuông
+E: Đường viền của mặt đồng hồ cong tròn.
+Q: sa | Sợi dây dài 9 cm, cắt đi 3 cm. Sợi dây còn lại dài bao nhiêu xăng-ti-mét?
+ANS: 6 || 6 cm
+E: 9 − 3 = 6 (cm).
+Q: ord | Xếp các vật theo thứ tự từ ngắn đến dài:
+1) Hạt gạo
+2) Chiếc bút chì
+3) Cái bàn học
+4) Chiếc xe buýt
+E: Hạt gạo ngắn nhất, xe buýt dài nhất.
+Q: sa | Lớp học bắt đầu lúc 7 giờ và kết thúc lúc 10 giờ. Buổi học kéo dài mấy giờ?
+ANS: 3 || 3 giờ
+E: 10 − 7 = 3 (giờ).
+Q: mc | Đồ vật nào có dạng khối hộp chữ nhật?
+A) Viên gạch *
+B) Quả bóng
+C) Con xúc xắc
+D) Cái đĩa
+E: Viên gạch có các mặt là hình chữ nhật.
+TL: Viết thời gian biểu một ngày chủ nhật của em (ít nhất 4 việc, có ghi giờ).
+MAU: 7 giờ: thức dậy, tập thể dục.
+MAU: 8 giờ: ăn sáng.
+MAU: 9 giờ: đọc sách.
+MAU: 16 giờ: đi công viên cùng gia đình.
+TC: Có đủ 4 việc, đúng thứ tự thời gian | 2
+TC: Ghi giờ hợp lí | 1
+
 ### Bài 41. Ôn tập chung
+// @soan
+> Thử sức xem em đã nắm chắc chủ đề này chưa nhé!
+MT: Củng cố: so sánh số có hai chữ số; phép cộng số có hai chữ số với số có hai chữ số; phép trừ số có hai chữ số cho số có hai chữ số; xem giờ đúng trên đồng hồ.
+MT: Rèn kĩ năng tính toán và giải toán tổng hợp.
+LT: 1. So sánh số có hai chữ số
+- So sánh **số chục** trước: số nào có số chục lớn hơn thì lớn hơn.
+- Nếu số chục bằng nhau thì so sánh **số đơn vị**.
+- Ví dụ: 21 < 99.
+HINH: 1-toan/b41-1.svg | Trên tia số, số đứng bên phải luôn lớn hơn số đứng bên trái.
+LT: 2. Phép cộng số có hai chữ số với số có hai chữ số
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu +, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 33 + 45. 3 cộng 5 bằng 8, viết 8; 3 cộng 4 bằng 7, viết 7.
+HINH: 1-toan/b41-2.svg | Đặt tính: viết các chữ số cùng hàng thẳng cột, tính từ phải sang trái.
+LT: 3. Phép trừ số có hai chữ số cho số có hai chữ số
+- Viết số thứ hai dưới số thứ nhất sao cho các chữ số **cùng một hàng thẳng cột** với nhau, viết dấu −, kẻ vạch ngang.
+- Tính từ **phải sang trái**, bắt đầu từ hàng đơn vị.
+- Ví dụ: 83 − 53. 3 trừ 3 bằng 0, viết 0; 8 trừ 5 bằng 3, viết 3.
+LT: 4. Xem giờ đúng trên đồng hồ
+- Đồng hồ có **kim ngắn chỉ giờ**, **kim dài chỉ phút**.
+- Khi **kim dài chỉ số 12**, kim ngắn chỉ vào số nào thì đồng hồ chỉ **đúng giờ** đó.
+DB: Dạng 1. So sánh số có hai chữ số
+- So sánh số chữ số.
+- So sánh từng hàng từ trái sang phải.
+DB: Dạng 2. Phép cộng số có hai chữ số với số có hai chữ số
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép trừ: tổng trừ đi một số hạng được số hạng kia.
+DB: Dạng 3. Phép trừ số có hai chữ số cho số có hai chữ số
+- Đặt tính thẳng cột theo hàng.
+- Tính lần lượt từng hàng, nhớ (nếu có).
+- Thử lại bằng phép cộng: hiệu cộng số trừ bằng số bị trừ.
+DB: Dạng 4. Xem giờ đúng trên đồng hồ
+- Nhìn kim dài để biết số phút.
+- Nhìn kim ngắn để biết số giờ (nếu kim ngắn nằm giữa hai số thì lấy số bé hơn đã đi qua).
+VD: So sánh 16 và 15.
+B: So sánh số chữ số, rồi so sánh từng hàng từ trái sang phải.
+B: Dừng ở hàng đầu tiên khác nhau.
+KQ: 16 > 15.
+VD: Vườn nhà bác Tư có 63 cây cam và 15 cây bưởi. Hỏi vườn có tất cả bao nhiêu cây cam và bưởi?
+B: Vườn có tất cả số cây là:
+B: 63 + 15 = 78 (cây)
+KQ: Đáp số: 78 cây.
+VD: Bác nông dân thu được 99 quả dưa, đã bán 78 quả. Hỏi bác còn lại bao nhiêu quả dưa?
+B: Bác còn lại số quả dưa là:
+B: 99 − 78 = 21 (quả)
+KQ: Đáp số: 21 quả.
+GN: Mũi nhọn của dấu chỉ vào số bé hơn.
+GN: Cộng **đơn vị với đơn vị**, **chục với chục**.
+GN: Trừ **đơn vị cho đơn vị**, **chục cho chục**.
+GN: Kim ngắn chỉ giờ, kim dài chỉ phút – đừng nhầm lẫn!
+Q: mc | Dấu thích hợp điền vào chỗ chấm: 14 … 64 là:
+A) >
+B) < *
+C) =
+E: So sánh từng hàng từ trái sang phải: 14 < 64.
+Q: sa | Lớp 2A nhặt được 78 vỏ chai, lớp 2B nhặt được 21 vỏ chai để tái chế. Hỏi cả hai lớp nhặt được bao nhiêu vỏ chai?
+ANS: 99 || 99 vỏ chai
+E: Cả hai lớp nhặt được số vỏ chai là: 78 + 21 = 99 (vỏ chai). Đáp số: 99 vỏ chai.
+Q: tf | Đúng hay sai?
+a) 69 − 66 = 5 | S
+b) 84 − 63 = 21 | Đ
+c) 84 − 52 = 22 | S
+d) 94 − 43 = 51 | Đ
+E: Phép tính sai được sửa lại: 69 − 66 = 3; 84 − 52 = 32.
+Q: match | Nối giờ với hoạt động thích hợp:
+1) 6 giờ sáng | thức dậy
+2) 11 giờ trưa | ăn trưa
+3) 5 giờ chiều | chơi thể thao
+4) 9 giờ tối | đi ngủ
+E: Dựa vào thời gian biểu hằng ngày.
+Q: mc | Số lớn nhất trong các số 80; 78; 47; 52 là:
+A) 80 *
+B) 47
+C) 52
+D) 78
+E: Sắp xếp từ bé đến lớn: 47 < 52 < 78 < 80. Số lớn nhất là 80.
+Q: sa | Tính: 32 + 51 = ?
+ANS: 83
+E: 2 cộng 1 bằng 3, viết 3; 3 cộng 5 bằng 8, viết 8.
+Q: ord | Sắp xếp các bước đặt tính rồi tính theo đúng thứ tự:
+1) Viết hai số sao cho các chữ số cùng hàng thẳng cột
+2) Viết dấu phép tính và kẻ vạch ngang
+3) Tính ở hàng đơn vị trước
+4) Tính lần lượt các hàng còn lại, từ phải sang trái
+E: Luôn đặt tính trước, sau đó tính từ phải sang trái.
+Q: sa | Lớp học bắt đầu lúc 7 giờ và kết thúc lúc 10 giờ. Buổi học kéo dài mấy giờ?
+ANS: 3 || 3 giờ
+E: 10 − 7 = 3 (giờ).
+Q: mc | Kết quả của phép tính 24 + 15 là:
+A) 38
+B) 49
+C) 39 *
+D) 40
+E: 4 cộng 5 bằng 9, viết 9; 2 cộng 1 bằng 3, viết 3. Vậy 24 + 15 = 39.
+TL: Viết thời gian biểu một ngày chủ nhật của em (ít nhất 4 việc, có ghi giờ).
+MAU: 7 giờ: thức dậy, tập thể dục.
+MAU: 8 giờ: ăn sáng.
+MAU: 9 giờ: đọc sách.
+MAU: 16 giờ: đi công viên cùng gia đình.
+TC: Có đủ 4 việc, đúng thứ tự thời gian | 2
+TC: Ghi giờ hợp lí | 1

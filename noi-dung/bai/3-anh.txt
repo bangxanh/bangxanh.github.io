@@ -68,24 +68,1717 @@ TC: Có câu hỏi và trả lời về sức khỏe đúng mẫu | 1
 TC: Có câu chào tạm biệt; viết hoa và dấu câu đúng | 1
 
 ### Unit 2. Our names
+// @soan
+> Làm quen bạn mới: hỏi tên, hỏi tuổi thật tự tin.
+MT: Nhớ và dùng được từ vựng về chủ đề “Our names”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **name**: tên
+- **seven**: bảy
+- **eight**: tám
+- **nine**: chín
+- **ten**: mười
+- **years old**: tuổi
+HINH: 3-anh/u2-1.svg | Từ vựng Unit 2: Our names.
+LT: 2. Mẫu câu (Sentence patterns)
+- **What's your name?** – My name's Mary. (Hỏi, trả lời về tên)
+- **How old are you?** – I'm eight years old. (Hỏi, trả lời về tuổi)
+HINH: 3-anh/u2-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: How ______ are you? – I'm nine.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: Hỏi tuổi: How old …?
+KQ: How **old** are you? – I'm nine.
+VD: Dịch sang tiếng Anh: “Tên tớ là Linh.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: My name is Linh.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “ten” có nghĩa là gì?
+A) tên
+B) mười *
+C) chín
+D) bảy
+E: ten = mười.
+Q: mc | ______ your name? – My name's Ben.
+A) How
+B) Who
+C) Where
+D) What's *
+E: Hỏi tên dùng What's your name?
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) ten | mười
+2) years old | tuổi
+3) nine | chín
+4) seven | bảy
+E: ten = mười; years old = tuổi; nine = chín; seven = bảy.
+Q: tf | Đúng hay sai?
+a) “eight” nghĩa là “bảy”. | S
+b) “name” nghĩa là “tên”. | Đ
+c) “ten” nghĩa là “bảy”. | S
+d) “years old” nghĩa là “tuổi”. | Đ
+E: Sửa lại: eight = tám; ten = mười.
+Q: sa | Điền vào chỗ trống: How ______ are you? – I'm nine.
+ANS: old
+E: Hỏi tuổi: How old …?
+Q: sa | Viết từ tiếng Anh có nghĩa “tám”: e _ _ _ t
+ANS: eight
+E: eight = tám.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Bạn bao nhiêu tuổi?”:
+1) How
+2) old
+3) are
+4) you?
+E: How old are you?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Tên tớ là Linh.”:
+1) My
+2) name
+3) is
+4) Linh.
+E: My name is Linh.
+TL: Viết 3 câu giới thiệu tên và tuổi của em.
+MAU: Hello.
+MAU: My name's Minh.
+MAU: I'm eight years old.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 3. Our friends
+// @soan
+> Giới thiệu bạn bè, thầy cô: This is… (ở gần), That is… (ở xa).
+MT: Nhớ và dùng được từ vựng về chủ đề “Our friends”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **friend**: bạn bè
+- **teacher**: giáo viên
+- **this**: đây, này
+- **that**: kia, đó
+- **Mr**: thầy, ông
+- **Ms**: cô, bà
+HINH: 3-anh/u3-1.svg | Từ vựng Unit 3: Our friends.
+LT: 2. Mẫu câu (Sentence patterns)
+- **This is Ben.** – Hi, Ben. (Giới thiệu người ở gần)
+- **Is that Linh?** – Yes, it is. (Hỏi người ở xa)
+HINH: 3-anh/u3-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: ______ is my friend, Mai. (người ở gần)
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: Người, vật ở gần dùng This.
+KQ: **This** is my friend, Mai.
+VD: Dịch sang tiếng Anh: “Kia là cô giáo của tớ.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: That's my teacher.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “friend” có nghĩa là gì?
+A) cô, bà
+B) thầy, ông
+C) giáo viên
+D) bạn bè *
+E: friend = bạn bè.
+Q: mc | Is that Tony? – No, it ______.
+A) is
+B) aren't
+C) don't
+D) isn't *
+E: Trả lời phủ định: No, it isn't.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) friend | bạn bè
+2) teacher | giáo viên
+3) Mr | thầy, ông
+4) Ms | cô, bà
+E: friend = bạn bè; teacher = giáo viên; Mr = thầy, ông; Ms = cô, bà.
+Q: tf | Đúng hay sai?
+a) “Mr” nghĩa là “thầy, ông”. | Đ
+b) “friend” nghĩa là “cô, bà”. | S
+c) “this” nghĩa là “giáo viên”. | S
+d) “that” nghĩa là “kia, đó”. | Đ
+E: Sửa lại: friend = bạn bè; this = đây, này.
+Q: sa | Điền vào chỗ trống: ______ is my friend, Mai. (người ở gần)
+ANS: This
+E: Người, vật ở gần dùng This.
+Q: sa | Viết từ tiếng Anh có nghĩa “đây, này”: t _ _ s
+ANS: this
+E: this = đây, này.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Đây là bạn của bạn à?”:
+1) Is
+2) this
+3) your
+4) friend?
+E: Is this your friend?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Kia là cô giáo của tớ.”:
+1) That's
+2) my
+3) teacher.
+E: That's my teacher.
+TL: Viết 3 câu giới thiệu một người bạn.
+MAU: This is my friend.
+MAU: Her name's Lan.
+MAU: She's eight years old.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 4. Our bodies
+// @soan
+> Mắt, tai, miệng, tay… cùng chơi trò “Simon says”: Touch your nose!
+MT: Nhớ và dùng được từ vựng về chủ đề “Our bodies”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **ear**: tai
+- **eye**: mắt
+- **face**: khuôn mặt
+- **hand**: bàn tay
+- **mouth**: miệng
+- **nose**: mũi
+- **hair**: tóc
+- **open**: mở
+HINH: 3-anh/u4-1.svg | Từ vựng Unit 4: Our bodies.
+LT: 2. Mẫu câu (Sentence patterns)
+- **What's this?** – It's an ear. (Hỏi tên bộ phận cơ thể)
+- **Touch your nose!** – OK! (Ra lệnh, yêu cầu)
+HINH: 3-anh/u4-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: Touch your ______! (cái mũi)
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: nose = mũi.
+KQ: Touch your **nose**!
+VD: Dịch sang tiếng Anh: “Đây là cái gì?”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: What's this?
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “face” có nghĩa là gì?
+A) tai
+B) khuôn mặt *
+C) mắt
+D) bàn tay
+E: face = khuôn mặt.
+Q: mc | It's ______ eye.
+A) a
+B) an *
+C) two
+D) are
+E: Trước nguyên âm (e) dùng an.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) face | khuôn mặt
+2) eye | mắt
+3) hand | bàn tay
+4) mouth | miệng
+E: face = khuôn mặt; eye = mắt; hand = bàn tay; mouth = miệng.
+Q: tf | Đúng hay sai?
+a) “ear” nghĩa là “bàn tay”. | S
+b) “open” nghĩa là “bàn tay”. | S
+c) “face” nghĩa là “khuôn mặt”. | Đ
+d) “nose” nghĩa là “mũi”. | Đ
+E: Sửa lại: ear = tai; open = mở.
+Q: sa | Điền vào chỗ trống: Touch your ______! (cái mũi)
+ANS: nose
+E: nose = mũi.
+Q: sa | Viết từ tiếng Anh có nghĩa “miệng”: m _ _ _ h
+ANS: mouth
+E: mouth = miệng.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Hãy mở miệng ra.”:
+1) Open
+2) your
+3) mouth,
+4) please.
+E: Open your mouth, please.
+TL: Viết 3 câu về các bộ phận trên khuôn mặt.
+MAU: This is my face.
+MAU: I have two eyes.
+MAU: I have a small nose.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 5. My hobbies
+// @soan
+> Sở thích của bạn là gì? Hát, nhảy, vẽ hay bơi lội?
+MT: Nhớ và dùng được từ vựng về chủ đề “My hobbies”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **hobby**: sở thích
+- **singing**: ca hát
+- **dancing**: nhảy múa
+- **drawing**: vẽ
+- **swimming**: bơi
+- **running**: chạy
+- **cooking**: nấu ăn
+- **painting**: tô màu
+HINH: 3-anh/u5-1.svg | Từ vựng Unit 5: My hobbies.
+LT: 2. Mẫu câu (Sentence patterns)
+- **What's your hobby?** – It's singing. (Hỏi, nói về sở thích)
+- **What's your hobby?** – I like swimming. (Cách trả lời khác: I like + V-ing)
+HINH: 3-anh/u5-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: My hobby is ______. (nấu ăn)
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: cooking = nấu ăn.
+KQ: My hobby is **cooking**.
+VD: Dịch sang tiếng Anh: “Tớ thích vẽ.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: I like drawing.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “dancing” có nghĩa là gì?
+A) chạy
+B) nhảy múa *
+C) ca hát
+D) tô màu
+E: dancing = nhảy múa.
+Q: mc | I like ______.
+A) dance
+B) dancing *
+C) dances
+D) danced
+E: Sau like dùng V-ing: dancing.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) dancing | nhảy múa
+2) swimming | bơi
+3) cooking | nấu ăn
+4) drawing | vẽ
+E: dancing = nhảy múa; swimming = bơi; cooking = nấu ăn; drawing = vẽ.
+Q: tf | Đúng hay sai?
+a) “painting” nghĩa là “nấu ăn”. | S
+b) “swimming” nghĩa là “vẽ”. | S
+c) “dancing” nghĩa là “nhảy múa”. | Đ
+d) “singing” nghĩa là “ca hát”. | Đ
+E: Sửa lại: painting = tô màu; swimming = bơi.
+Q: sa | Điền vào chỗ trống: My hobby is ______. (nấu ăn)
+ANS: cooking
+E: cooking = nấu ăn.
+Q: sa | Viết từ tiếng Anh có nghĩa “vẽ”: d _ _ _ _ _ g
+ANS: drawing
+E: drawing = vẽ.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Sở thích của bạn là gì?”:
+1) What's
+2) your
+3) hobby?
+E: What's your hobby?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Tớ thích vẽ.”:
+1) I
+2) like
+3) drawing.
+E: I like drawing.
+TL: Viết 3 câu về sở thích của em.
+MAU: I'm Nam.
+MAU: My hobby is drawing.
+MAU: I like swimming, too.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ## Units 6–10: Our school · Classroom instructions · My school things · Colours · Break time activities
 ### Unit 6. Our school
+// @soan
+> Tham quan trường: thư viện, phòng nhạc, phòng máy tính, sân chơi.
+MT: Nhớ và dùng được từ vựng về chủ đề “Our school”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **school**: trường học
+- **classroom**: lớp học
+- **library**: thư viện
+- **gym**: phòng tập thể dục
+- **playground**: sân chơi
+- **art room**: phòng mĩ thuật
+- **music room**: phòng âm nhạc
+- **computer room**: phòng máy tính
+HINH: 3-anh/u6-1.svg | Từ vựng Unit 6: Our school.
+LT: 2. Mẫu câu (Sentence patterns)
+- **Is this our gym?** – Yes, it is. (Hỏi về phòng trong trường)
+- **Let's go to the library.** – OK, let's go. (Rủ bạn đi đâu)
+HINH: 3-anh/u6-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: Let's go to the ______ to read books.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: Đọc sách ở thư viện.
+KQ: Let's go to the **library** to read books.
+VD: Dịch sang tiếng Anh: “Đây có phải trường mình không?”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: Is this our school?
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “music room” có nghĩa là gì?
+A) phòng âm nhạc *
+B) phòng tập thể dục
+C) phòng mĩ thuật
+D) phòng máy tính
+E: music room = phòng âm nhạc.
+Q: mc | ______ go to the music room.
+A) Let's *
+B) Is
+C) This
+D) What
+E: Rủ rê dùng Let's + động từ.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) music room | phòng âm nhạc
+2) playground | sân chơi
+3) classroom | lớp học
+4) library | thư viện
+E: music room = phòng âm nhạc; playground = sân chơi; classroom = lớp học; library = thư viện.
+Q: tf | Đúng hay sai?
+a) “art room” nghĩa là “phòng mĩ thuật”. | Đ
+b) “school” nghĩa là “thư viện”. | S
+c) “computer room” nghĩa là “phòng máy tính”. | Đ
+d) “playground” nghĩa là “phòng âm nhạc”. | S
+E: Sửa lại: school = trường học; playground = sân chơi.
+Q: sa | Điền vào chỗ trống: Let's go to the ______ to read books.
+ANS: library
+E: Đọc sách ở thư viện.
+Q: sa | Viết từ tiếng Anh có nghĩa “trường học”: s _ _ _ _ l
+ANS: school
+E: school = trường học.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Chúng mình ra sân chơi nhé.”:
+1) Let's
+2) go
+3) to
+4) the
+5) playground.
+E: Let's go to the playground.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Đây có phải trường mình không?”:
+1) Is
+2) this
+3) our
+4) school?
+E: Is this our school?
+TL: Viết 3 câu giới thiệu trường em.
+MAU: This is my school.
+MAU: It's big.
+MAU: That's the library.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 7. Classroom instructions
+// @soan
+> “May I come in?” – xin phép lịch sự khi vào lớp muộn.
+MT: Nhớ và dùng được từ vựng về chủ đề “Classroom instructions”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **come in**: đi vào
+- **go out**: đi ra
+- **sit down**: ngồi xuống
+- **stand up**: đứng lên
+- **open**: mở
+- **close**: đóng
+- **speak**: nói
+- **write**: viết
+HINH: 3-anh/u7-1.svg | Từ vựng Unit 7: Classroom instructions.
+LT: 2. Mẫu câu (Sentence patterns)
+- **May I come in?** – Yes, you can. (Xin phép)
+- **Open your book, please!** – Yes, teacher. (Yêu cầu trong lớp học)
+HINH: 3-anh/u7-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: Please ______ down. (ngồi xuống)
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: sit down = ngồi xuống.
+KQ: Please **sit** down.
+VD: Dịch sang tiếng Anh: “Mời em đứng lên.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: Stand up, please.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “open” có nghĩa là gì?
+A) đứng lên
+B) ngồi xuống
+C) đi vào
+D) mở *
+E: open = mở.
+Q: mc | ______ I speak Vietnamese? – No, you can't.
+A) Let's
+B) May *
+C) Do
+D) Am
+E: Xin phép dùng May I …?
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) open | mở
+2) speak | nói
+3) close | đóng
+4) sit down | ngồi xuống
+E: open = mở; speak = nói; close = đóng; sit down = ngồi xuống.
+Q: tf | Đúng hay sai?
+a) “close” nghĩa là “mở”. | S
+b) “come in” nghĩa là “đi vào”. | Đ
+c) “go out” nghĩa là “đi ra”. | Đ
+d) “stand up” nghĩa là “nói”. | S
+E: Sửa lại: close = đóng; stand up = đứng lên.
+Q: sa | Điền vào chỗ trống: Please ______ down. (ngồi xuống)
+ANS: sit
+E: sit down = ngồi xuống.
+Q: sa | Viết từ tiếng Anh có nghĩa “nói”: s _ _ _ k
+ANS: speak
+E: speak = nói.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Em xin phép ra ngoài ạ?”:
+1) May
+2) I
+3) go
+4) out?
+E: May I go out?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Mời em đứng lên.”:
+1) Stand
+2) up,
+3) please.
+E: Stand up, please.
+TL: Viết 3 mệnh lệnh cô giáo thường nói trong lớp.
+MAU: Open your book, please.
+MAU: Sit down, please.
+MAU: Don't talk!
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 8. My school things
+// @soan
+> Trong cặp sách của em có gì? Bút, thước, tẩy, vở…
+MT: Nhớ và dùng được từ vựng về chủ đề “My school things”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **pen**: bút mực
+- **pencil**: bút chì
+- **ruler**: thước kẻ
+- **book**: quyển sách
+- **eraser**: cục tẩy
+- **notebook**: quyển vở
+- **school bag**: cặp sách
+- **pencil case**: hộp bút
+HINH: 3-anh/u8-1.svg | Từ vựng Unit 8: My school things.
+LT: 2. Mẫu câu (Sentence patterns)
+- **I have a pen.** – Great! (Nói mình có gì)
+- **Do you have a ruler?** – Yes, I do. (Hỏi bạn có gì không)
+HINH: 3-anh/u8-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: I have ______ eraser. (a/an)
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: eraser bắt đầu bằng nguyên âm nên dùng an.
+KQ: I have **an** eraser.
+VD: Dịch sang tiếng Anh: “Tớ có một chiếc cặp sách.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: I have a school bag.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “ruler” có nghĩa là gì?
+A) hộp bút
+B) thước kẻ *
+C) quyển vở
+D) quyển sách
+E: ruler = thước kẻ.
+Q: mc | Do you have a pen? – No, I ______.
+A) do
+B) am not
+C) can't
+D) don't *
+E: Trả lời: No, I don't.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) ruler | thước kẻ
+2) pencil | bút chì
+3) book | quyển sách
+4) pencil case | hộp bút
+E: ruler = thước kẻ; pencil = bút chì; book = quyển sách; pencil case = hộp bút.
+Q: tf | Đúng hay sai?
+a) “eraser” nghĩa là “bút chì”. | S
+b) “school bag” nghĩa là “cặp sách”. | Đ
+c) “notebook” nghĩa là “quyển vở”. | Đ
+d) “book” nghĩa là “bút mực”. | S
+E: Sửa lại: eraser = cục tẩy; book = quyển sách.
+Q: sa | Điền vào chỗ trống: I have ______ eraser. (a/an)
+ANS: an
+E: eraser bắt đầu bằng nguyên âm nên dùng an.
+Q: sa | Viết từ tiếng Anh có nghĩa “bút mực”: p _ _
+ANS: pen
+E: pen = bút mực.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Bạn có cục tẩy không?”:
+1) Do
+2) you
+3) have
+4) an
+5) eraser?
+E: Do you have an eraser?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Tớ có một chiếc cặp sách.”:
+1) I
+2) have
+3) a
+4) school
+5) bag.
+E: I have a school bag.
+TL: Viết 3 câu về đồ dùng học tập của em.
+MAU: I have a school bag.
+MAU: I have a ruler and an eraser.
+MAU: I don't have a pencil case.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 9. Colours
+// @soan
+> Đỏ, cam, vàng, xanh… thế giới của em đầy màu sắc!
+MT: Nhớ và dùng được từ vựng về chủ đề “Colours”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **red**: màu đỏ
+- **orange**: màu cam
+- **yellow**: màu vàng
+- **green**: màu xanh lá
+- **blue**: màu xanh dương
+- **brown**: màu nâu
+- **white**: màu trắng
+- **black**: màu đen
+HINH: 3-anh/u9-1.svg | Từ vựng Unit 9: Colours.
+LT: 2. Mẫu câu (Sentence patterns)
+- **What colour is it?** – It's red. (Hỏi màu của một vật)
+- **What colour are they?** – They're blue. (Hỏi màu của nhiều vật)
+HINH: 3-anh/u9-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: The sky is ______. (màu xanh dương)
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: Bầu trời màu xanh dương.
+KQ: The sky is **blue**.
+VD: Dịch sang tiếng Anh: “Chúng màu vàng.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: They are yellow.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “orange” có nghĩa là gì?
+A) màu vàng
+B) màu đen
+C) màu trắng
+D) màu cam *
+E: orange = màu cam.
+Q: mc | What colour ______ they? – They're green.
+A) are *
+B) is
+C) do
+D) has
+E: they đi với are.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) orange | màu cam
+2) yellow | màu vàng
+3) red | màu đỏ
+4) black | màu đen
+E: orange = màu cam; yellow = màu vàng; red = màu đỏ; black = màu đen.
+Q: tf | Đúng hay sai?
+a) “yellow” nghĩa là “màu vàng”. | Đ
+b) “white” nghĩa là “màu đỏ”. | S
+c) “brown” nghĩa là “màu nâu”. | Đ
+d) “black” nghĩa là “màu đỏ”. | S
+E: Sửa lại: white = màu trắng; black = màu đen.
+Q: sa | Điền vào chỗ trống: The sky is ______. (màu xanh dương)
+ANS: blue
+E: Bầu trời màu xanh dương.
+Q: sa | Viết từ tiếng Anh có nghĩa “màu nâu”: b _ _ _ n
+ANS: brown
+E: brown = màu nâu.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Cặp sách của bạn màu gì?”:
+1) What
+2) colour
+3) is
+4) your
+5) school
+6) bag?
+E: What colour is your school bag?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Chúng màu vàng.”:
+1) They
+2) are
+3) yellow.
+E: They are yellow.
+TL: Viết 3 câu nói màu sắc đồ dùng học tập của em.
+MAU: My pen is blue.
+MAU: My ruler is white.
+MAU: My books are green.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 10. Break time activities
+// @soan
+> Giờ ra chơi, bạn chơi cờ, đá bóng hay trò chuyện với bạn bè?
+MT: Nhớ và dùng được từ vựng về chủ đề “Break time activities”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **break time**: giờ ra chơi
+- **chess**: cờ vua
+- **volleyball**: bóng chuyền
+- **football**: bóng đá
+- **table tennis**: bóng bàn
+- **basketball**: bóng rổ
+- **word puzzles**: giải ô chữ
+- **chat**: trò chuyện
+HINH: 3-anh/u10-1.svg | Từ vựng Unit 10: Break time activities.
+LT: 2. Mẫu câu (Sentence patterns)
+- **What do you do at break time?** – I play football. (Hỏi hoạt động giờ ra chơi)
+HINH: 3-anh/u10-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: I ______ with my friends at break time. (trò chuyện)
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: chat with = trò chuyện với.
+KQ: I **chat** with my friends at break time.
+VD: Dịch sang tiếng Anh: “Bạn làm gì vào giờ ra chơi?”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: What do you do at break time?
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “chess” có nghĩa là gì?
+A) bóng đá
+B) bóng rổ
+C) cờ vua *
+D) giải ô chữ
+E: chess = cờ vua.
+Q: mc | I ______ basketball at break time.
+A) plays
+B) playing
+C) play *
+D) am
+E: Chủ ngữ I đi với play.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) chess | cờ vua
+2) chat | trò chuyện
+3) basketball | bóng rổ
+4) volleyball | bóng chuyền
+E: chess = cờ vua; chat = trò chuyện; basketball = bóng rổ; volleyball = bóng chuyền.
+Q: tf | Đúng hay sai?
+a) “chat” nghĩa là “trò chuyện”. | Đ
+b) “football” nghĩa là “bóng chuyền”. | S
+c) “basketball” nghĩa là “bóng bàn”. | S
+d) “chess” nghĩa là “cờ vua”. | Đ
+E: Sửa lại: football = bóng đá; basketball = bóng rổ.
+Q: sa | Điền vào chỗ trống: I ______ with my friends at break time. (trò chuyện)
+ANS: chat
+E: chat with = trò chuyện với.
+Q: sa | Viết từ tiếng Anh có nghĩa “bóng chuyền”: v _ _ _ _ _ _ _ _ l
+ANS: volleyball
+E: volleyball = bóng chuyền.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Tớ chơi cờ vào giờ ra chơi.”:
+1) I
+2) play
+3) chess
+4) at
+5) break
+6) time.
+E: I play chess at break time.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Bạn làm gì vào giờ ra chơi?”:
+1) What
+2) do
+3) you
+4) do
+5) at
+6) break
+7) time?
+E: What do you do at break time?
+TL: Viết 3 câu về hoạt động giờ ra chơi của em.
+MAU: At break time, I play football.
+MAU: My friends play chess.
+MAU: We are happy.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ## Units 11–15: My family · Jobs · My house · My bedroom · At the dining table
 ### Unit 11. My family
+// @soan
+> Đây là gia đình của em: bố, mẹ, ông, bà, anh chị em.
+MT: Nhớ và dùng được từ vựng về chủ đề “My family”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **family**: gia đình
+- **father**: bố
+- **mother**: mẹ
+- **brother**: anh, em trai
+- **sister**: chị, em gái
+- **grandfather**: ông
+- **grandmother**: bà
+- **baby**: em bé
+HINH: 3-anh/u11-1.svg | Từ vựng Unit 11: My family.
+LT: 2. Mẫu câu (Sentence patterns)
+- **Who's this?** – It's my mother. (Hỏi đây là ai)
+- **How old is she?** – She's forty years old. (Hỏi tuổi của người thân)
+HINH: 3-anh/u11-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: This is my father. ______ is forty-two years old.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: Bố là nam, dùng He.
+KQ: This is my father. **He** is forty-two years old.
+VD: Dịch sang tiếng Anh: “Anh ấy là anh trai tớ.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: He's my brother.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “sister” có nghĩa là gì?
+A) chị, em gái *
+B) anh, em trai
+C) bố
+D) mẹ
+E: sister = chị, em gái.
+Q: mc | ______ this? – It's my grandfather.
+A) What's
+B) Where's
+C) How's
+D) Who's *
+E: Hỏi người dùng Who.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) sister | chị, em gái
+2) mother | mẹ
+3) grandfather | ông
+4) family | gia đình
+E: sister = chị, em gái; mother = mẹ; grandfather = ông; family = gia đình.
+Q: tf | Đúng hay sai?
+a) “brother” nghĩa là “anh, em trai”. | Đ
+b) “grandfather” nghĩa là “chị, em gái”. | S
+c) “mother” nghĩa là “chị, em gái”. | S
+d) “grandmother” nghĩa là “bà”. | Đ
+E: Sửa lại: grandfather = ông; mother = mẹ.
+Q: sa | Điền vào chỗ trống: This is my father. ______ is forty-two years old.
+ANS: He
+E: Bố là nam, dùng He.
+Q: sa | Viết từ tiếng Anh có nghĩa “em bé”: b _ _ y
+ANS: baby
+E: baby = em bé.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Kia là ai?”:
+1) Who
+2) is
+3) that?
+E: Who is that?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Anh ấy là anh trai tớ.”:
+1) He's
+2) my
+3) brother.
+E: He's my brother.
+TL: Viết 4 câu giới thiệu gia đình em.
+MAU: This is my family.
+MAU: This is my father. He's forty.
+MAU: This is my mother.
+MAU: I love my family.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 12. Jobs
+// @soan
+> Bác sĩ, giáo viên, công nhân… lớn lên em muốn làm nghề gì?
+MT: Nhớ và dùng được từ vựng về chủ đề “Jobs”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **job**: nghề nghiệp
+- **doctor**: bác sĩ
+- **teacher**: giáo viên
+- **driver**: lái xe
+- **cook**: đầu bếp
+- **farmer**: nông dân
+- **singer**: ca sĩ
+- **worker**: công nhân
+HINH: 3-anh/u12-1.svg | Từ vựng Unit 12: Jobs.
+LT: 2. Mẫu câu (Sentence patterns)
+- **What's his job?** – He's a driver. (Hỏi nghề nghiệp)
+- **Is she a teacher?** – Yes, she is. (Hỏi có phải làm nghề gì không)
+HINH: 3-anh/u12-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: My mother cooks in a restaurant. She's a ______.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: cook = đầu bếp.
+KQ: My mother cooks in a restaurant. She's a **cook**.
+VD: Dịch sang tiếng Anh: “Ông ấy là nông dân.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: He is a farmer.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “teacher” có nghĩa là gì?
+A) lái xe
+B) bác sĩ
+C) ca sĩ
+D) giáo viên *
+E: teacher = giáo viên.
+Q: mc | She's ______ doctor.
+A) an
+B) two
+C) the job
+D) a *
+E: Trước tên nghề số ít dùng a/an.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) teacher | giáo viên
+2) farmer | nông dân
+3) driver | lái xe
+4) job | nghề nghiệp
+E: teacher = giáo viên; farmer = nông dân; driver = lái xe; job = nghề nghiệp.
+Q: tf | Đúng hay sai?
+a) “doctor” nghĩa là “đầu bếp”. | S
+b) “teacher” nghĩa là “lái xe”. | S
+c) “farmer” nghĩa là “nông dân”. | Đ
+d) “singer” nghĩa là “ca sĩ”. | Đ
+E: Sửa lại: doctor = bác sĩ; teacher = giáo viên.
+Q: sa | Điền vào chỗ trống: My mother cooks in a restaurant. She's a ______.
+ANS: cook
+E: cook = đầu bếp.
+Q: sa | Viết từ tiếng Anh có nghĩa “công nhân”: w _ _ _ _ r
+ANS: worker
+E: worker = công nhân.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Nghề của cô ấy là gì?”:
+1) What's
+2) her
+3) job?
+E: What's her job?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Ông ấy là nông dân.”:
+1) He
+2) is
+3) a
+4) farmer.
+E: He is a farmer.
+TL: Viết 3 câu về nghề nghiệp của bố hoặc mẹ em.
+MAU: This is my mother.
+MAU: She's a teacher.
+MAU: She works at a school.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 13. My house
+// @soan
+> Tham quan ngôi nhà: phòng khách, phòng ngủ, nhà bếp, phòng tắm.
+MT: Nhớ và dùng được từ vựng về chủ đề “My house”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **house**: ngôi nhà
+- **living room**: phòng khách
+- **bedroom**: phòng ngủ
+- **kitchen**: nhà bếp
+- **bathroom**: phòng tắm
+- **chair**: cái ghế
+- **table**: cái bàn
+- **lamp**: cái đèn
+HINH: 3-anh/u13-1.svg | Từ vựng Unit 13: My house.
+LT: 2. Mẫu câu (Sentence patterns)
+- **Where's the lamp?** – It's in the living room. (Hỏi vị trí một vật)
+- **Where are the chairs?** – They're in the kitchen. (Hỏi vị trí nhiều vật)
+HINH: 3-anh/u13-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: We cook in the ______.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: Nấu ăn trong nhà bếp.
+KQ: We cook in the **kitchen**.
+VD: Dịch sang tiếng Anh: “Nó ở trong phòng ngủ.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: It's in the bedroom.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “bedroom” có nghĩa là gì?
+A) phòng khách
+B) cái đèn
+C) phòng ngủ *
+D) ngôi nhà
+E: bedroom = phòng ngủ.
+Q: mc | Where ______ the tables? – They're here.
+A) is
+B) do
+C) are *
+D) can
+E: tables số nhiều dùng are.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) bedroom | phòng ngủ
+2) chair | cái ghế
+3) kitchen | nhà bếp
+4) table | cái bàn
+E: bedroom = phòng ngủ; chair = cái ghế; kitchen = nhà bếp; table = cái bàn.
+Q: tf | Đúng hay sai?
+a) “house” nghĩa là “ngôi nhà”. | Đ
+b) “living room” nghĩa là “phòng khách”. | Đ
+c) “kitchen” nghĩa là “phòng tắm”. | S
+d) “chair” nghĩa là “cái bàn”. | S
+E: Sửa lại: kitchen = nhà bếp; chair = cái ghế.
+Q: sa | Điền vào chỗ trống: We cook in the ______.
+ANS: kitchen
+E: Nấu ăn trong nhà bếp.
+Q: sa | Viết từ tiếng Anh có nghĩa “phòng khách”: l _ _ _ _ _   _ _ _ m
+ANS: living room
+E: living room = phòng khách.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Những quyển sách ở đâu?”:
+1) Where
+2) are
+3) the
+4) books?
+E: Where are the books?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Nó ở trong phòng ngủ.”:
+1) It's
+2) in
+3) the
+4) bedroom.
+E: It's in the bedroom.
+TL: Viết 3 câu về ngôi nhà của em.
+MAU: This is my house.
+MAU: The living room is big.
+MAU: My bedroom is small.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 14. My bedroom
+// @soan
+> Phòng ngủ của em có gì? Có một cái giường và hai cửa sổ.
+MT: Nhớ và dùng được từ vựng về chủ đề “My bedroom”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **bed**: cái giường
+- **door**: cửa ra vào
+- **window**: cửa sổ
+- **desk**: bàn học
+- **big**: to
+- **small**: nhỏ
+- **new**: mới
+- **old**: cũ
+HINH: 3-anh/u14-1.svg | Từ vựng Unit 14: My bedroom.
+LT: 2. Mẫu câu (Sentence patterns)
+- **There's a desk in the room.** – Is it big? (Nói trong phòng có gì)
+- **There are two windows.** – They're small. (Có nhiều vật)
+HINH: 3-anh/u14-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: There ______ a desk in my bedroom.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: a desk số ít: There is.
+KQ: There **is** a desk in my bedroom.
+VD: Dịch sang tiếng Anh: “Cánh cửa to.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: The door is big.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “desk” có nghĩa là gì?
+A) mới
+B) bàn học *
+C) cũ
+D) cửa sổ
+E: desk = bàn học.
+Q: mc | There ______ three chairs in the room.
+A) is
+B) have
+C) has
+D) are *
+E: three chairs số nhiều: There are.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) desk | bàn học
+2) old | cũ
+3) bed | cái giường
+4) door | cửa ra vào
+E: desk = bàn học; old = cũ; bed = cái giường; door = cửa ra vào.
+Q: tf | Đúng hay sai?
+a) “desk” nghĩa là “bàn học”. | Đ
+b) “old” nghĩa là “cửa ra vào”. | S
+c) “big” nghĩa là “cái giường”. | S
+d) “new” nghĩa là “mới”. | Đ
+E: Sửa lại: old = cũ; big = to.
+Q: sa | Điền vào chỗ trống: There ______ a desk in my bedroom.
+ANS: is
+E: a desk số ít: There is.
+Q: sa | Viết từ tiếng Anh có nghĩa “cũ”: o _ _
+ANS: old
+E: old = cũ.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Có hai chiếc giường trong phòng.”:
+1) There
+2) are
+3) two
+4) beds
+5) in
+6) the
+7) room.
+E: There are two beds in the room.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Cánh cửa to.”:
+1) The
+2) door
+3) is
+4) big.
+E: The door is big.
+TL: Viết 3–4 câu tả phòng ngủ của em.
+MAU: This is my bedroom.
+MAU: There's a bed and a desk.
+MAU: There are two windows.
+MAU: The room is small.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 15. At the dining table
+// @soan
+> Bữa cơm gia đình: mời nhau ăn, uống bằng tiếng Anh thật lịch sự.
+MT: Nhớ và dùng được từ vựng về chủ đề “At the dining table”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **bread**: bánh mì
+- **rice**: cơm
+- **meat**: thịt
+- **fish**: cá
+- **egg**: trứng
+- **bean**: đậu
+- **juice**: nước ép
+- **water**: nước
+HINH: 3-anh/u15-1.svg | Từ vựng Unit 15: At the dining table.
+LT: 2. Mẫu câu (Sentence patterns)
+- **Would you like some bread?** – Yes, please. (Mời ăn uống)
+- **What would you like to drink?** – I'd like some juice. (Hỏi muốn uống gì)
+HINH: 3-anh/u15-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: What would you like to ______? – I'd like some water.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: water là đồ uống: drink.
+KQ: What would you like to **drink**? – I'd like some water.
+VD: Dịch sang tiếng Anh: “Cho tớ xin một ít cơm.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: I'd like some rice, please.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “juice” có nghĩa là gì?
+A) nước ép *
+B) thịt
+C) trứng
+D) bánh mì
+E: juice = nước ép.
+Q: mc | Would you like some meat? – No, ______.
+A) please
+B) thanks *
+C) I'd like
+D) yes
+E: Từ chối lịch sự: No, thanks.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) juice | nước ép
+2) bean | đậu
+3) fish | cá
+4) meat | thịt
+E: juice = nước ép; bean = đậu; fish = cá; meat = thịt.
+Q: tf | Đúng hay sai?
+a) “egg” nghĩa là “trứng”. | Đ
+b) “rice” nghĩa là “bánh mì”. | S
+c) “bean” nghĩa là “cá”. | S
+d) “meat” nghĩa là “thịt”. | Đ
+E: Sửa lại: rice = cơm; bean = đậu.
+Q: sa | Điền vào chỗ trống: What would you like to ______? – I'd like some water.
+ANS: drink
+E: water là đồ uống: drink.
+Q: sa | Viết từ tiếng Anh có nghĩa “cơm”: r _ _ e
+ANS: rice
+E: rice = cơm.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Bạn uống sữa nhé?”:
+1) Would
+2) you
+3) like
+4) some
+5) milk?
+E: Would you like some milk?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Cho tớ xin một ít cơm.”:
+1) I'd
+2) like
+3) some
+4) rice,
+5) please.
+E: I'd like some rice, please.
+TL: Viết đoạn hội thoại ngắn mời bạn ăn uống.
+MAU: Would you like some juice?
+MAU: Yes, please.
+MAU: Here you are.
+MAU: Thank you.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ## Units 16–20: My pets · Our toys · Playing and doing · Outdoor activities · At the zoo
 ### Unit 16. My pets
+// @soan
+> Bạn có nuôi thú cưng không? Chó, mèo, cá vàng hay vẹt?
+MT: Nhớ và dùng được từ vựng về chủ đề “My pets”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **pet**: thú cưng
+- **dog**: con chó
+- **cat**: con mèo
+- **bird**: con chim
+- **goldfish**: cá vàng
+- **parrot**: con vẹt
+- **rabbit**: con thỏ
+- **many**: nhiều
+HINH: 3-anh/u16-1.svg | Từ vựng Unit 16: My pets.
+LT: 2. Mẫu câu (Sentence patterns)
+- **Do you have any pets?** – Yes, I do. (Hỏi có thú cưng không)
+- **How many cats do you have?** – I have two. (Hỏi số lượng)
+HINH: 3-anh/u16-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: Do you have ______ pets? – No, I don't.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: Câu hỏi dùng any.
+KQ: Do you have **any** pets? – No, I don't.
+VD: Dịch sang tiếng Anh: “Tớ có một con vẹt.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: I have a parrot.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “pet” có nghĩa là gì?
+A) nhiều
+B) con mèo
+C) con thỏ
+D) thú cưng *
+E: pet = thú cưng.
+Q: mc | How many ______ do you have?
+A) rabbits *
+B) rabbit
+C) a rabbit
+D) the rabbit
+E: Sau How many là danh từ số nhiều.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) pet | thú cưng
+2) rabbit | con thỏ
+3) many | nhiều
+4) cat | con mèo
+E: pet = thú cưng; rabbit = con thỏ; many = nhiều; cat = con mèo.
+Q: tf | Đúng hay sai?
+a) “many” nghĩa là “con mèo”. | S
+b) “goldfish” nghĩa là “con vẹt”. | S
+c) “pet” nghĩa là “thú cưng”. | Đ
+d) “bird” nghĩa là “con chim”. | Đ
+E: Sửa lại: many = nhiều; goldfish = cá vàng.
+Q: sa | Điền vào chỗ trống: Do you have ______ pets? – No, I don't.
+ANS: any
+E: Câu hỏi dùng any.
+Q: sa | Viết từ tiếng Anh có nghĩa “nhiều”: m _ _ y
+ANS: many
+E: many = nhiều.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Bạn có mấy con chó?”:
+1) How
+2) many
+3) dogs
+4) do
+5) you
+6) have?
+E: How many dogs do you have?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Tớ có một con vẹt.”:
+1) I
+2) have
+3) a
+4) parrot.
+E: I have a parrot.
+TL: Viết 3 câu về thú cưng của em (hoặc em mong muốn).
+MAU: I have a dog.
+MAU: His name is Milu.
+MAU: He is black and white.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 17. Our toys
+// @soan
+> Góc đồ chơi: diều, ô tô, tàu hỏa, thuyền, gấu bông.
+MT: Nhớ và dùng được từ vựng về chủ đề “Our toys”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **kite**: con diều
+- **car**: ô tô
+- **train**: tàu hỏa
+- **plane**: máy bay
+- **bus**: xe buýt
+- **ship**: tàu thủy
+- **teddy bear**: gấu bông
+- **truck**: xe tải
+HINH: 3-anh/u17-1.svg | Từ vựng Unit 17: Our toys.
+LT: 2. Mẫu câu (Sentence patterns)
+- **He has a car.** – She has a teddy bear. (Nói ai có đồ chơi gì)
+- **They have some planes.** – Wow! (Nói nhiều người có gì)
+HINH: 3-anh/u17-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: They ______ two ships.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: They đi với have.
+KQ: They **have** two ships.
+VD: Dịch sang tiếng Anh: “Họ có một con diều.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: They have a kite.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “truck” có nghĩa là gì?
+A) ô tô
+B) gấu bông
+C) xe buýt
+D) xe tải *
+E: truck = xe tải.
+Q: mc | She ______ a teddy bear.
+A) have
+B) having
+C) is
+D) has *
+E: She/He đi với has.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) truck | xe tải
+2) kite | con diều
+3) ship | tàu thủy
+4) plane | máy bay
+E: truck = xe tải; kite = con diều; ship = tàu thủy; plane = máy bay.
+Q: tf | Đúng hay sai?
+a) “truck” nghĩa là “xe tải”. | Đ
+b) “ship” nghĩa là “xe buýt”. | S
+c) “train” nghĩa là “tàu hỏa”. | Đ
+d) “teddy bear” nghĩa là “máy bay”. | S
+E: Sửa lại: ship = tàu thủy; teddy bear = gấu bông.
+Q: sa | Điền vào chỗ trống: They ______ two ships.
+ANS: have
+E: They đi với have.
+Q: sa | Viết từ tiếng Anh có nghĩa “tàu thủy”: s _ _ p
+ANS: ship
+E: ship = tàu thủy.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Bạn ấy có hai chiếc xe tải.”:
+1) She
+2) has
+3) two
+4) trucks.
+E: She has two trucks.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Họ có một con diều.”:
+1) They
+2) have
+3) a
+4) kite.
+E: They have a kite.
+TL: Viết 3 câu về đồ chơi của em và của bạn.
+MAU: I have a kite.
+MAU: My friend has a car.
+MAU: We like our toys.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 18. Playing and doing
+// @soan
+> Bạn đang làm gì đấy? – Tớ đang đọc sách!
+MT: Nhớ và dùng được từ vựng về chủ đề “Playing and doing”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **reading**: đang đọc
+- **writing**: đang viết
+- **listening to music**: đang nghe nhạc
+- **watching TV**: đang xem TV
+- **singing**: đang hát
+- **dancing**: đang nhảy
+- **drawing a picture**: đang vẽ tranh
+- **playing basketball**: đang chơi bóng rổ
+HINH: 3-anh/u18-1.svg | Từ vựng Unit 18: Playing and doing.
+LT: 2. Mẫu câu (Sentence patterns)
+- **What are you doing?** – I'm reading. (Hỏi bạn đang làm gì)
+HINH: 3-anh/u18-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: What are you doing? – I'm ______ to music.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: listening to music = nghe nhạc.
+KQ: What are you doing? – I'm **listening** to music.
+VD: Dịch sang tiếng Anh: “Tớ đang xem ti vi.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: I am watching TV.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “reading” có nghĩa là gì?
+A) đang nhảy
+B) đang vẽ tranh
+C) đang xem TV
+D) đang đọc *
+E: reading = đang đọc.
+Q: mc | I'm ______ a picture.
+A) draw
+B) draws
+C) to draw
+D) drawing *
+E: Đang làm: I'm + V-ing.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) reading | đang đọc
+2) watching TV | đang xem TV
+3) drawing a picture | đang vẽ tranh
+4) dancing | đang nhảy
+E: reading = đang đọc; watching TV = đang xem TV; drawing a picture = đang vẽ tranh; dancing = đang nhảy.
+Q: tf | Đúng hay sai?
+a) “dancing” nghĩa là “đang nhảy”. | Đ
+b) “playing basketball” nghĩa là “đang đọc”. | S
+c) “drawing a picture” nghĩa là “đang vẽ tranh”. | Đ
+d) “writing” nghĩa là “đang hát”. | S
+E: Sửa lại: playing basketball = đang chơi bóng rổ; writing = đang viết.
+Q: sa | Điền vào chỗ trống: What are you doing? – I'm ______ to music.
+ANS: listening
+E: listening to music = nghe nhạc.
+Q: sa | Viết từ tiếng Anh có nghĩa “đang nhảy”: d _ _ _ _ _ g
+ANS: dancing
+E: dancing = đang nhảy.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Bạn đang làm gì?”:
+1) What
+2) are
+3) you
+4) doing?
+E: What are you doing?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Tớ đang xem ti vi.”:
+1) I
+2) am
+3) watching
+4) TV.
+E: I am watching TV.
+TL: Viết 3 câu nói em và người thân đang làm gì.
+MAU: I'm writing.
+MAU: My mother is cooking.
+MAU: My father is watching TV.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 19. Outdoor activities
+// @soan
+> Ngoài trời nắng đẹp, các bạn đang chạy, đạp xe, thả diều.
+MT: Nhớ và dùng được từ vựng về chủ đề “Outdoor activities”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **running**: đang chạy
+- **walking**: đang đi bộ
+- **cycling**: đang đạp xe
+- **skating**: đang trượt băng, pa-tanh
+- **skipping**: đang nhảy dây
+- **flying a kite**: đang thả diều
+- **playing badminton**: đang chơi cầu lông
+- **painting**: đang tô vẽ
+HINH: 3-anh/u19-1.svg | Từ vựng Unit 19: Outdoor activities.
+LT: 2. Mẫu câu (Sentence patterns)
+- **He's running.** – She's walking. (Nói ai đó đang làm gì)
+- **What's she doing?** – She's skipping. (Hỏi ai đó đang làm gì)
+HINH: 3-anh/u19-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: She ______ playing badminton.
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: She is + V-ing.
+KQ: She **is** playing badminton.
+VD: Dịch sang tiếng Anh: “Bạn ấy đang thả diều.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: She is flying a kite.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “cycling” có nghĩa là gì?
+A) đang thả diều
+B) đang chạy
+C) đang đạp xe *
+D) đang đi bộ
+E: cycling = đang đạp xe.
+Q: mc | What's he doing? – He's ______.
+A) cycling *
+B) cycle
+C) cycles
+D) cycled
+E: He's + V-ing.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) cycling | đang đạp xe
+2) running | đang chạy
+3) flying a kite | đang thả diều
+4) skipping | đang nhảy dây
+E: cycling = đang đạp xe; running = đang chạy; flying a kite = đang thả diều; skipping = đang nhảy dây.
+Q: tf | Đúng hay sai?
+a) “flying a kite” nghĩa là “đang thả diều”. | Đ
+b) “painting” nghĩa là “đang trượt băng, pa-tanh”. | S
+c) “walking” nghĩa là “đang đi bộ”. | Đ
+d) “skipping” nghĩa là “đang trượt băng, pa-tanh”. | S
+E: Sửa lại: painting = đang tô vẽ; skipping = đang nhảy dây.
+Q: sa | Điền vào chỗ trống: She ______ playing badminton.
+ANS: is
+E: She is + V-ing.
+Q: sa | Viết từ tiếng Anh có nghĩa “đang chạy”: r _ _ _ _ _ g
+ANS: running
+E: running = đang chạy.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Bạn ấy đang làm gì?”:
+1) What
+2) is
+3) he
+4) doing?
+E: What is he doing?
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Bạn ấy đang thả diều.”:
+1) She
+2) is
+3) flying
+4) a
+5) kite.
+E: She is flying a kite.
+TL: Nhìn ra sân chơi, viết 3 câu nói các bạn đang làm gì.
+MAU: Nam is running.
+MAU: Mai is skipping.
+MAU: They are playing football.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1
+
 ### Unit 20. At the zoo
+// @soan
+> Sở thú có hổ, công, trăn, khỉ. Chú khỉ đang đu cây!
+MT: Nhớ và dùng được từ vựng về chủ đề “At the zoo”.
+MT: Sử dụng được mẫu câu của bài trong giao tiếp.
+MT: Viết được câu, đoạn ngắn theo chủ đề.
+LT: 1. Từ vựng (Vocabulary)
+- **tiger**: con hổ
+- **elephant**: con voi
+- **monkey**: con khỉ
+- **peacock**: con công
+- **horse**: con ngựa
+- **parrot**: con vẹt
+- **swing**: đu
+- **count**: đếm
+HINH: 3-anh/u20-1.svg | Từ vựng Unit 20: At the zoo.
+LT: 2. Mẫu câu (Sentence patterns)
+- **What can you see?** – I can see a tiger. (Hỏi nhìn thấy gì)
+- **What's the parrot doing?** – It's counting. (Hỏi con vật đang làm gì)
+HINH: 3-anh/u20-2.svg | Luyện nói theo cặp với mẫu câu của bài.
+DB: Dạng 1. Nối từ với nghĩa, nhìn hình đoán từ
+- Đọc to từ, nhớ hình ảnh đi kèm.
+- Loại trừ các từ đã biết chắc.
+DB: Dạng 2. Hỏi và trả lời theo mẫu câu
+- Nhìn từ để hỏi (What, Where, How…) để biết câu hỏi về điều gì.
+- Trả lời đúng mẫu, đổi từ vựng cho phù hợp.
+DB: Dạng 3. Sắp xếp từ thành câu
+- Tìm từ viết hoa để đặt đầu câu.
+- Câu kể: chủ ngữ – động từ – phần còn lại; câu hỏi: từ để hỏi – trợ động từ – chủ ngữ.
+VD: Hoàn thành câu: The elephant is ______. (nhảy múa)
+B: Đọc cả câu để hiểu nghĩa và xác định loại từ, thì cần điền.
+B: is + V-ing.
+KQ: The elephant is **dancing**.
+VD: Dịch sang tiếng Anh: “Con khỉ đang đu.”
+B: Xác định mẫu câu cần dùng.
+B: Ghép từ theo đúng trật tự tiếng Anh, viết hoa đầu câu, thêm dấu câu.
+KQ: The monkey is swinging.
+GN: Học từ vựng bằng cách nhìn hình, nói to và chỉ vào đồ vật thật.
+GN: Luyện mẫu câu với bạn: một người hỏi, một người trả lời.
+GN: Viết hoa chữ cái đầu câu và tên riêng; câu hỏi kết thúc bằng dấu “?”.
+Q: mc | “count” có nghĩa là gì?
+A) con ngựa
+B) con khỉ
+C) con hổ
+D) đếm *
+E: count = đếm.
+Q: mc | What can you ______? – I can see an elephant.
+A) sees
+B) seeing
+C) see *
+D) saw
+E: Sau can là động từ nguyên thể.
+Q: match | Nối từ tiếng Anh với nghĩa tiếng Việt:
+1) count | đếm
+2) horse | con ngựa
+3) parrot | con vẹt
+4) tiger | con hổ
+E: count = đếm; horse = con ngựa; parrot = con vẹt; tiger = con hổ.
+Q: tf | Đúng hay sai?
+a) “elephant” nghĩa là “con voi”. | Đ
+b) “parrot” nghĩa là “con công”. | S
+c) “horse” nghĩa là “đếm”. | S
+d) “monkey” nghĩa là “con khỉ”. | Đ
+E: Sửa lại: parrot = con vẹt; horse = con ngựa.
+Q: sa | Điền vào chỗ trống: The elephant is ______. (nhảy múa)
+ANS: dancing
+E: is + V-ing.
+Q: sa | Viết từ tiếng Anh có nghĩa “con công”: p _ _ _ _ _ k
+ANS: peacock
+E: peacock = con công.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Tớ nhìn thấy một con công.”:
+1) I
+2) can
+3) see
+4) a
+5) peacock.
+E: I can see a peacock.
+Q: ord | Sắp xếp các từ thành câu có nghĩa “Con khỉ đang đu.”:
+1) The
+2) monkey
+3) is
+4) swinging.
+E: The monkey is swinging.
+TL: Viết 4 câu về chuyến đi sở thú.
+MAU: I'm at the zoo.
+MAU: I can see a tiger.
+MAU: I can see two monkeys.
+MAU: They are swinging.
+TC: Đúng yêu cầu, đủ ý | 2
+TC: Dùng đúng từ vựng, mẫu câu, ngữ pháp | 2
+TC: Đúng chính tả, dấu câu | 1

@@ -263,7 +263,7 @@
     if (name === 'login' && App.isGuest() && App.server) { App.showAuth('login'); return; }
     if (!item || (item.admin && !App.isAdmin()) || (item.member && App.isGuest()) || !App.views[name]) { name = 'home'; }
     document.body.classList.remove('nav-open');
-    if (name !== 'bai' && name !== 'in') document.title = App.settings.siteName || 'Bảng Xanh';
+    if (name !== 'bai' && name !== 'in') document.title = (App.settings.siteName || 'Bảng Xanh') + (name === 'home' ? ' – Học online miễn phí lớp 1 đến lớp 12: bài giảng, bài tập có lời giải' : '');
     U.$$('[data-nav]').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-nav') === (HIDDEN_ROUTES[name] || name)); if (a.classList.contains('on')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     var main = U.$('#main');
     if (!main) return;
@@ -340,6 +340,12 @@
         return '<article class="news ' + (n.pinned ? 'pinned' : '') + '"><h3>' + (n.pinned ? '<span class="badge">Ghim</span>' : '') + esc(n.title) + '</h3><p class="muted small">' + esc(U.dt(n.at, true)) + '</p><div class="prose">' + fmt(n.body) + '</div></article>';
       }).join('') : '<div class="empty small">Chưa có thông báo.</div>') + '</section>' +
       '<section class="card"><div class="card-head"><h2>' + icon('rss') + 'Tin giáo dục mới nhất</h2><a class="linkish" href="#docs" data-doctab="news">Xem thêm</a></div><div id="feed-home"><div class="loading small">Đang tải tin…</div></div></section>' +
+      '<section class="card" id="muc-luc"><div class="card-head"><h2>Tất cả bài học theo lớp và môn</h2><a class="linkish" href="hoc/">Mục lục đầy đủ</a></div><div class="ml-grid">' +
+      [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) {
+        return '<div class="ml-lop"><a class="ml-ten" href="hoc/lop-' + x + '.html">Lớp ' + x + '</a>' + SUBJ_KEYS.filter(function (s) { return ((D.curriculum[String(x)] || {})[s] || []).length; }).map(function (s) {
+          return '<a href="hoc/lop-' + x + '-' + s + '.html">' + esc(subjShort(s, x)) + ' ' + x + '</a>';
+        }).join('') + '</div>';
+      }).join('') + '</div></section>' +
       (mine.length ? '<section class="card"><div class="card-head"><h2>Điểm các bài gần đây</h2><a class="linkish" href="#results">Chi tiết</a></div>' + U.lineChart(mine.slice().sort(function (a, b) { return String(a.at).localeCompare(String(b.at)); }).slice(-15).map(function (r) { return { v: r.score || 0, label: U.dt(r.at) }; })) + '</section>' : '') +
       '</div>';
     main.innerHTML = html;
