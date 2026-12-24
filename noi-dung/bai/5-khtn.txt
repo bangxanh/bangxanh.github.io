@@ -2,37 +2,2092 @@
 # 5 | khtn | Khoa học 5
 ## Chủ đề 1. Chất
 ### Bài 1. Thành phần và vai trò của đất đối với cây trồng
+// @soan
+> Đất không chỉ là “đất”: trong đất có mùn, nước, không khí và cả những sinh vật nhỏ bé.
+MT: Nắm được: thành phần của đất; vai trò với cây trồng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Thành phần của đất
+- Đất gồm **chất khoáng, mùn, không khí, nước** và một số thành phần khác.
+LT: 2. Vai trò với cây trồng
+- Đất **giữ cho cây đứng vững**, cung cấp **chất dinh dưỡng, nước, không khí** cho cây.
+- Đất nhiều mùn thì tơi xốp, cây tốt.
+LT: 3. Ghi nhớ nhanh
+- **Chất khoáng**: chiếm phần lớn, cây hút qua rễ.
+- **Mùn**: xác sinh vật phân hủy, làm đất tơi xốp.
+- **Không khí**: nằm trong khe hở, rễ cần để thở.
+- **Nước**: hòa tan chất khoáng cho rễ hút.
+- **Sinh vật**: giun đất, vi khuẩn, nấm.
+HINH: 5-khtn/b1-1.svg | Tóm tắt bằng hình: Chất khoáng, Mùn, Không khí, Nước, Sinh vật.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chất khoáng”? Nêu một ví dụ.
+B: Nhớ lại: Chất khoáng – chiếm phần lớn, cây hút qua rễ.
+KQ: Chất khoáng: chiếm phần lớn, cây hút qua rễ.
+GN: Chất khoáng: chiếm phần lớn, cây hút qua rễ.
+GN: Mùn: xác sinh vật phân hủy, làm đất tơi xốp.
+GN: Không khí: nằm trong khe hở, rễ cần để thở.
+Q: mc | Thành phần nào làm đất tơi xốp, giàu dinh dưỡng?
+A) Sỏi
+B) Cát
+C) Mùn *
+D) Ni lông
+E: Mùn hình thành từ xác động, thực vật phân hủy.
+Q: mc | Bỏ cục đất khô vào nước thấy bọt khí, chứng tỏ trong đất có:
+A) Không khí *
+B) Muối
+C) Dầu
+D) Đường
+E: Nước chiếm chỗ đẩy không khí ra.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nước | hòa tan chất khoáng cho rễ hút
+2) Sinh vật | giun đất, vi khuẩn, nấm
+3) Không khí | nằm trong khe hở, rễ cần để thở
+4) Chất khoáng | chiếm phần lớn, cây hút qua rễ
+5) Mùn | xác sinh vật phân hủy, làm đất tơi xốp
+E: Nước – hòa tan chất khoáng cho rễ hút; Sinh vật – giun đất, vi khuẩn, nấm; Không khí – nằm trong khe hở, rễ cần để thở; Chất khoáng – chiếm phần lớn, cây hút qua rễ; Mùn – xác sinh vật phân hủy, làm đất tơi xốp.
+Q: tf | Đúng hay sai?
+a) Không khí: nằm trong khe hở, rễ cần để thở. | Đ
+b) Mùn: chiếm phần lớn, cây hút qua rễ. | S
+c) Nước: hòa tan chất khoáng cho rễ hút. | Đ
+d) Sinh vật: nằm trong khe hở, rễ cần để thở. | S
+E: Sửa lại – Mùn: xác sinh vật phân hủy, làm đất tơi xốp; Sinh vật: giun đất, vi khuẩn, nấm.
+Q: sa | Con vật nào sống trong đất, giúp đất tơi xốp?
+ANS: giun đất || giun
+E: Giun đào hang làm đất thoáng khí.
+
 ### Bài 2. Ô nhiễm, xói mòn đất và bảo vệ môi trường đất
+// @soan
+> Mưa lớn cuốn trôi lớp đất màu mỡ trên đồi trọc. Làm sao giữ được đất?
+MT: Nắm được: nguyên nhân và tác hại; biện pháp bảo vệ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nguyên nhân và tác hại
+- **Ô nhiễm**: chất thải, thuốc trừ sâu, phân hóa học dùng quá mức → hại cây, người.
+- **Xói mòn**: mưa lớn, gió, dốc, chặt phá rừng → đất bạc màu, sạt lở.
+LT: 2. Biện pháp bảo vệ
+- Thu gom, xử lí rác; dùng phân hữu cơ; trồng rừng, làm ruộng bậc thang, trồng cây chắn gió.
+LT: 3. Ghi nhớ nhanh
+- **Ô nhiễm đất**: do rác thải, thuốc trừ sâu, nước thải.
+- **Xói mòn đất**: lớp đất mặt bị nước, gió cuốn đi.
+- **Trồng cây gây rừng**: rễ giữ đất, tán cản mưa.
+- **Ruộng bậc thang**: giảm tốc độ dòng chảy.
+- **Phân bón hữu cơ**: cải tạo đất.
+HINH: 5-khtn/b2-1.svg | Tóm tắt bằng hình: Ô nhiễm đất, Xói mòn đất, Trồng cây gây rừng, Ruộng bậc thang, Phân bón hữu cơ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Ô nhiễm đất”? Nêu một ví dụ.
+B: Nhớ lại: Ô nhiễm đất – do rác thải, thuốc trừ sâu, nước thải.
+KQ: Ô nhiễm đất: do rác thải, thuốc trừ sâu, nước thải.
+GN: Ô nhiễm đất: do rác thải, thuốc trừ sâu, nước thải.
+GN: Xói mòn đất: lớp đất mặt bị nước, gió cuốn đi.
+GN: Trồng cây gây rừng: rễ giữ đất, tán cản mưa.
+Q: mc | Biện pháp chống xói mòn đất đồi là:
+A) Đốt rừng
+B) Cày xới quanh năm
+C) Trồng cây phủ xanh đồi *
+D) Đổ rác lên đồi
+E: Rễ cây giữ đất.
+Q: mc | Chất nào gây ô nhiễm đất?
+A) Pin đã qua sử dụng vứt bừa bãi *
+B) Lá cây mục
+C) Phân chuồng ủ hoai
+D) Nước mưa sạch
+E: Pin chứa kim loại nặng độc hại.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trồng cây gây rừng | rễ giữ đất, tán cản mưa
+2) Xói mòn đất | lớp đất mặt bị nước, gió cuốn đi
+3) Ô nhiễm đất | do rác thải, thuốc trừ sâu, nước thải
+4) Phân bón hữu cơ | cải tạo đất
+5) Ruộng bậc thang | giảm tốc độ dòng chảy
+E: Trồng cây gây rừng – rễ giữ đất, tán cản mưa; Xói mòn đất – lớp đất mặt bị nước, gió cuốn đi; Ô nhiễm đất – do rác thải, thuốc trừ sâu, nước thải; Phân bón hữu cơ – cải tạo đất; Ruộng bậc thang – giảm tốc độ dòng chảy.
+Q: tf | Đúng hay sai?
+a) Phân bón hữu cơ: do rác thải, thuốc trừ sâu, nước thải. | S
+b) Xói mòn đất: lớp đất mặt bị nước, gió cuốn đi. | Đ
+c) Ruộng bậc thang: giảm tốc độ dòng chảy. | Đ
+d) Trồng cây gây rừng: do rác thải, thuốc trừ sâu, nước thải. | S
+E: Sửa lại – Phân bón hữu cơ: cải tạo đất; Trồng cây gây rừng: rễ giữ đất, tán cản mưa.
+Q: sa | Hiện tượng lớp đất mặt bị nước mưa cuốn trôi gọi là gì?
+ANS: xói mòn || xói mòn đất
+E: Xói mòn làm đất bạc màu.
+
 ### Bài 3. Hỗn hợp và dung dịch
+// @soan
+> Trộn muối, tiêu, ớt được hỗn hợp gia vị; hòa đường vào nước được dung dịch nước đường.
+MT: Nắm được: hỗn hợp; dung dịch.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hỗn hợp
+- **Hỗn hợp** gồm hai hay nhiều chất trộn lẫn, mỗi chất vẫn **giữ nguyên tính chất**: gạo lẫn sạn, muối tiêu.
+HINH: 5-khtn/b3-1.svg | Cách làm muối từ nước biển.
+LT: 2. Dung dịch
+- **Dung dịch** là hỗn hợp trong đó chất tan **phân bố đều** trong chất lỏng: nước muối, nước đường. Cát và nước **không** phải dung dịch.
+LT: 3. Ghi nhớ nhanh
+- **Hỗn hợp**: nhiều chất trộn lẫn, mỗi chất giữ tính chất.
+- **Dung dịch**: hỗn hợp chất lỏng và chất hòa tan đều trong đó.
+- **Lọc**: tách chất rắn không tan khỏi nước.
+- **Làm bay hơi**: tách muối khỏi nước muối.
+- **Sàng, nhặt**: tách gạo và sạn.
+HINH: 5-khtn/b3-2.svg | Tóm tắt bằng hình: Hỗn hợp, Dung dịch, Lọc, Làm bay hơi, Sàng, nhặt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Hỗn hợp”? Nêu một ví dụ.
+B: Nhớ lại: Hỗn hợp – nhiều chất trộn lẫn, mỗi chất giữ tính chất.
+KQ: Hỗn hợp: nhiều chất trộn lẫn, mỗi chất giữ tính chất.
+GN: Hỗn hợp: nhiều chất trộn lẫn, mỗi chất giữ tính chất.
+GN: Dung dịch: hỗn hợp chất lỏng và chất hòa tan đều trong đó.
+GN: Lọc: tách chất rắn không tan khỏi nước.
+Q: mc | Dung dịch là:
+A) Nước lẫn cát
+B) Gạo lẫn trấu
+C) Nước muối *
+D) Dầu ăn và nước
+E: Muối tan đều trong nước.
+Q: mc | Tách muối ra khỏi nước muối bằng cách:
+A) Lọc qua giấy
+B) Dùng nam châm
+C) Đun cho nước bay hơi *
+D) Nhặt bằng tay
+E: Nước bay hơi, muối ở lại.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Làm bay hơi | tách muối khỏi nước muối
+2) Lọc | tách chất rắn không tan khỏi nước
+3) Hỗn hợp | nhiều chất trộn lẫn, mỗi chất giữ tính chất
+4) Sàng, nhặt | tách gạo và sạn
+5) Dung dịch | hỗn hợp chất lỏng và chất hòa tan đều trong đó
+E: Làm bay hơi – tách muối khỏi nước muối; Lọc – tách chất rắn không tan khỏi nước; Hỗn hợp – nhiều chất trộn lẫn, mỗi chất giữ tính chất; Sàng, nhặt – tách gạo và sạn; Dung dịch – hỗn hợp chất lỏng và chất hòa tan đều trong đó.
+Q: tf | Đúng hay sai?
+a) Sàng, nhặt: tách gạo và sạn. | Đ
+b) Hỗn hợp: nhiều chất trộn lẫn, mỗi chất giữ tính chất. | Đ
+c) Dung dịch: tách gạo và sạn. | S
+d) Lọc: hỗn hợp chất lỏng và chất hòa tan đều trong đó. | S
+E: Sửa lại – Dung dịch: hỗn hợp chất lỏng và chất hòa tan đều trong đó; Lọc: tách chất rắn không tan khỏi nước.
+Q: sa | Dùng dụng cụ gì để tách vụn sắt lẫn trong cát?
+ANS: nam châm
+E: Nam châm hút sắt.
+Q: ord | Sắp xếp theo đúng thứ tự – Cách làm muối từ nước biển:
+1) Dẫn nước biển vào ruộng muối
+2) Nước bay hơi dưới nắng
+3) Muối kết tinh lại
+4) Thu gom muối
+E: Dựa vào sự bay hơi của nước.
+
 ### Bài 4. Đặc điểm của chất ở trạng thái rắn, lỏng, khí
+// @soan
+> Viên đá, cốc nước, làn hơi – ba trạng thái khác nhau. Điều gì làm chúng khác nhau?
+MT: Nắm được: ba trạng thái của chất; sự biến đổi trạng thái.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Ba trạng thái của chất
+- **Rắn** (đá, sắt), **lỏng** (nước, dầu), **khí** (ô-xi, ni-tơ).
+LT: 2. Sự biến đổi trạng thái
+- Khi **nhiệt độ thay đổi**, chất có thể chuyển từ trạng thái này sang trạng thái khác: nến, bơ nóng chảy khi đun; nước đông đặc khi làm lạnh.
+LT: 3. Ghi nhớ nhanh
+- **Chất rắn**: có hình dạng xác định, chiếm khoảng không gian xác định.
+- **Chất lỏng**: không có hình dạng xác định, có hình dạng vật chứa.
+- **Chất khí**: không có hình dạng, chiếm toàn bộ vật chứa.
+- **Nóng chảy**: rắn thành lỏng.
+- **Đông đặc**: lỏng thành rắn.
+HINH: 5-khtn/b4-1.svg | Tóm tắt bằng hình: Chất rắn, Chất lỏng, Chất khí, Nóng chảy, Đông đặc.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chất rắn”? Nêu một ví dụ.
+B: Nhớ lại: Chất rắn – có hình dạng xác định, chiếm khoảng không gian xác định.
+KQ: Chất rắn: có hình dạng xác định, chiếm khoảng không gian xác định.
+GN: Chất rắn: có hình dạng xác định, chiếm khoảng không gian xác định.
+GN: Chất lỏng: không có hình dạng xác định, có hình dạng vật chứa.
+GN: Chất khí: không có hình dạng, chiếm toàn bộ vật chứa.
+Q: mc | Chất nào ở trạng thái khí trong điều kiện thường?
+A) Ô-xi *
+B) Muối
+C) Dầu ăn
+D) Sắt
+E: Ô-xi là chất khí.
+Q: mc | Rót nước từ cốc sang bát, hình dạng của nước:
+A) Thay đổi theo vật chứa *
+B) Giữ nguyên
+C) Biến mất
+D) Thành chất rắn
+E: Chất lỏng không có hình dạng xác định.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chất rắn | có hình dạng xác định, chiếm khoảng không gian xác định
+2) Đông đặc | lỏng thành rắn
+3) Nóng chảy | rắn thành lỏng
+4) Chất khí | không có hình dạng, chiếm toàn bộ vật chứa
+5) Chất lỏng | không có hình dạng xác định, có hình dạng vật chứa
+E: Chất rắn – có hình dạng xác định, chiếm khoảng không gian xác định; Đông đặc – lỏng thành rắn; Nóng chảy – rắn thành lỏng; Chất khí – không có hình dạng, chiếm toàn bộ vật chứa; Chất lỏng – không có hình dạng xác định, có hình dạng vật chứa.
+Q: tf | Đúng hay sai?
+a) Chất khí: lỏng thành rắn. | S
+b) Chất lỏng: không có hình dạng xác định, có hình dạng vật chứa. | Đ
+c) Đông đặc: lỏng thành rắn. | Đ
+d) Chất rắn: rắn thành lỏng. | S
+E: Sửa lại – Chất khí: không có hình dạng, chiếm toàn bộ vật chứa; Chất rắn: có hình dạng xác định, chiếm khoảng không gian xác định.
+Q: sa | Nến bị đun nóng chuyển từ rắn sang lỏng gọi là hiện tượng gì?
+ANS: nóng chảy
+E: Rắn → lỏng là nóng chảy.
+
 ### Bài 5. Sự biến đổi hóa học của chất
+// @soan
+> Tờ giấy cháy thành tro, đinh sắt để ngoài mưa bị gỉ. Chất cũ đã biến thành chất mới!
+MT: Nắm được: sự biến đổi hóa học; phân biệt.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự biến đổi hóa học
+- Là sự biến đổi **từ chất này thành chất khác** có tính chất khác hẳn: đốt giấy, sắt gỉ, thức ăn ôi thiu, nướng bánh.
+LT: 2. Phân biệt
+- Xé giấy, hòa đường, nước đá tan **không** phải biến đổi hóa học vì **chất không đổi**.
+LT: 3. Ghi nhớ nhanh
+- **Biến đổi hóa học**: chất này biến thành chất khác.
+- **Biến đổi trạng thái**: chỉ đổi thể, chất không đổi.
+- **Đốt giấy**: giấy thành tro và khói.
+- **Đinh gỉ**: sắt thành gỉ sắt màu nâu.
+- **Đun đường**: thành chất màu nâu đen, vị đắng.
+HINH: 5-khtn/b5-1.svg | Tóm tắt bằng hình: Biến đổi hóa học, Biến đổi trạng thái, Đốt giấy, Đinh gỉ, Đun đường.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Biến đổi hóa học”? Nêu một ví dụ.
+B: Nhớ lại: Biến đổi hóa học – chất này biến thành chất khác.
+KQ: Biến đổi hóa học: chất này biến thành chất khác.
+GN: Biến đổi hóa học: chất này biến thành chất khác.
+GN: Biến đổi trạng thái: chỉ đổi thể, chất không đổi.
+GN: Đốt giấy: giấy thành tro và khói.
+Q: mc | Hiện tượng nào là biến đổi hóa học?
+A) Đinh sắt bị gỉ *
+B) Nước đá tan
+C) Xé vụn tờ giấy
+D) Hòa muối vào nước
+E: Sắt biến thành gỉ sắt – chất mới.
+Q: mc | Nướng bánh quy từ bột nhão là:
+A) Biến đổi trạng thái đơn thuần
+B) Không biến đổi
+C) Biến đổi hóa học *
+D) Sự ngưng tụ
+E: Bột biến thành chất khác có mùi vị mới.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đun đường | thành chất màu nâu đen, vị đắng
+2) Đốt giấy | giấy thành tro và khói
+3) Đinh gỉ | sắt thành gỉ sắt màu nâu
+4) Biến đổi trạng thái | chỉ đổi thể, chất không đổi
+5) Biến đổi hóa học | chất này biến thành chất khác
+E: Đun đường – thành chất màu nâu đen, vị đắng; Đốt giấy – giấy thành tro và khói; Đinh gỉ – sắt thành gỉ sắt màu nâu; Biến đổi trạng thái – chỉ đổi thể, chất không đổi; Biến đổi hóa học – chất này biến thành chất khác.
+Q: tf | Đúng hay sai?
+a) Đốt giấy: sắt thành gỉ sắt màu nâu. | S
+b) Đinh gỉ: sắt thành gỉ sắt màu nâu. | Đ
+c) Biến đổi hóa học: chất này biến thành chất khác. | Đ
+d) Biến đổi trạng thái: sắt thành gỉ sắt màu nâu. | S
+E: Sửa lại – Đốt giấy: giấy thành tro và khói; Biến đổi trạng thái: chỉ đổi thể, chất không đổi.
+Q: sa | Đốt cháy tờ giấy, chất mới màu đen, xám tạo thành là gì?
+ANS: tro || than || tro than
+E: Giấy cháy thành tro.
+
 ### Bài 6. Ôn tập chủ đề Chất
+// @soan
+> Ôn lại về đất, hỗn hợp, dung dịch và sự biến đổi của chất.
+MT: Hệ thống hóa kiến thức: thành phần và vai trò của đất đối với cây trồng; ô nhiễm, xói mòn đất và bảo vệ môi trường đất; hỗn hợp và dung dịch; đặc điểm của chất ở trạng thái rắn, lỏng, khí; sự biến đổi hóa học của chất.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Thành phần và vai trò của đất đối với cây trồng
+- **Chất khoáng**: chiếm phần lớn, cây hút qua rễ.
+- **Mùn**: xác sinh vật phân hủy, làm đất tơi xốp.
+- **Không khí**: nằm trong khe hở, rễ cần để thở.
+- **Nước**: hòa tan chất khoáng cho rễ hút.
+- **Sinh vật**: giun đất, vi khuẩn, nấm.
+HINH: 5-khtn/b6-1.svg | Tóm tắt bằng hình: Chất khoáng, Mùn, Không khí, Nước, Sinh vật.
+LT: 2. Ô nhiễm, xói mòn đất và bảo vệ môi trường đất
+- **Ô nhiễm đất**: do rác thải, thuốc trừ sâu, nước thải.
+- **Xói mòn đất**: lớp đất mặt bị nước, gió cuốn đi.
+- **Trồng cây gây rừng**: rễ giữ đất, tán cản mưa.
+- **Ruộng bậc thang**: giảm tốc độ dòng chảy.
+- **Phân bón hữu cơ**: cải tạo đất.
+HINH: 5-khtn/b6-2.svg | Tóm tắt bằng hình: Ô nhiễm đất, Xói mòn đất, Trồng cây gây rừng, Ruộng bậc thang, Phân bón hữu cơ.
+LT: 3. Hỗn hợp và dung dịch
+- **Hỗn hợp**: nhiều chất trộn lẫn, mỗi chất giữ tính chất.
+- **Dung dịch**: hỗn hợp chất lỏng và chất hòa tan đều trong đó.
+- **Lọc**: tách chất rắn không tan khỏi nước.
+- **Làm bay hơi**: tách muối khỏi nước muối.
+- **Sàng, nhặt**: tách gạo và sạn.
+HINH: 5-khtn/b6-3.svg | Tóm tắt bằng hình: Hỗn hợp, Dung dịch, Lọc, Làm bay hơi, Sàng, nhặt.
+LT: 4. Đặc điểm của chất ở trạng thái rắn, lỏng, khí
+- **Chất rắn**: có hình dạng xác định, chiếm khoảng không gian xác định.
+- **Chất lỏng**: không có hình dạng xác định, có hình dạng vật chứa.
+- **Chất khí**: không có hình dạng, chiếm toàn bộ vật chứa.
+- **Nóng chảy**: rắn thành lỏng.
+- **Đông đặc**: lỏng thành rắn.
+LT: 5. Sự biến đổi hóa học của chất
+- **Biến đổi hóa học**: chất này biến thành chất khác.
+- **Biến đổi trạng thái**: chỉ đổi thể, chất không đổi.
+- **Đốt giấy**: giấy thành tro và khói.
+- **Đinh gỉ**: sắt thành gỉ sắt màu nâu.
+- **Đun đường**: thành chất màu nâu đen, vị đắng.
+DB: Dạng 1. Thành phần và vai trò của đất đối với cây trồng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Ô nhiễm, xói mòn đất và bảo vệ môi trường đất
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Hỗn hợp và dung dịch
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Đặc điểm của chất ở trạng thái rắn, lỏng, khí
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Chất khoáng”? Nêu một ví dụ.
+B: Nhớ lại: Chất khoáng – chiếm phần lớn, cây hút qua rễ.
+KQ: Chất khoáng: chiếm phần lớn, cây hút qua rễ.
+VD: Em hiểu thế nào về “Ô nhiễm đất”? Nêu một ví dụ.
+B: Nhớ lại: Ô nhiễm đất – do rác thải, thuốc trừ sâu, nước thải.
+KQ: Ô nhiễm đất: do rác thải, thuốc trừ sâu, nước thải.
+VD: Em hiểu thế nào về “Hỗn hợp”? Nêu một ví dụ.
+B: Nhớ lại: Hỗn hợp – nhiều chất trộn lẫn, mỗi chất giữ tính chất.
+KQ: Hỗn hợp: nhiều chất trộn lẫn, mỗi chất giữ tính chất.
+GN: Chất khoáng: chiếm phần lớn, cây hút qua rễ.
+GN: Ô nhiễm đất: do rác thải, thuốc trừ sâu, nước thải.
+GN: Hỗn hợp: nhiều chất trộn lẫn, mỗi chất giữ tính chất.
+GN: Chất rắn: có hình dạng xác định, chiếm khoảng không gian xác định.
+Q: mc | Thành phần nào làm đất tơi xốp, giàu dinh dưỡng?
+A) Sỏi
+B) Cát
+C) Mùn *
+D) Ni lông
+E: Mùn hình thành từ xác động, thực vật phân hủy.
+Q: tf | Đúng hay sai?
+a) Phân bón hữu cơ: do rác thải, thuốc trừ sâu, nước thải. | S
+b) Xói mòn đất: lớp đất mặt bị nước, gió cuốn đi. | Đ
+c) Ruộng bậc thang: giảm tốc độ dòng chảy. | Đ
+d) Trồng cây gây rừng: do rác thải, thuốc trừ sâu, nước thải. | S
+E: Sửa lại – Phân bón hữu cơ: cải tạo đất; Trồng cây gây rừng: rễ giữ đất, tán cản mưa.
+Q: sa | Dùng dụng cụ gì để tách vụn sắt lẫn trong cát?
+ANS: nam châm
+E: Nam châm hút sắt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chất rắn | có hình dạng xác định, chiếm khoảng không gian xác định
+2) Đông đặc | lỏng thành rắn
+3) Nóng chảy | rắn thành lỏng
+4) Chất khí | không có hình dạng, chiếm toàn bộ vật chứa
+5) Chất lỏng | không có hình dạng xác định, có hình dạng vật chứa
+E: Chất rắn – có hình dạng xác định, chiếm khoảng không gian xác định; Đông đặc – lỏng thành rắn; Nóng chảy – rắn thành lỏng; Chất khí – không có hình dạng, chiếm toàn bộ vật chứa; Chất lỏng – không có hình dạng xác định, có hình dạng vật chứa.
+Q: mc | Nướng bánh quy từ bột nhão là:
+A) Biến đổi trạng thái đơn thuần
+B) Không biến đổi
+C) Biến đổi hóa học *
+D) Sự ngưng tụ
+E: Bột biến thành chất khác có mùi vị mới.
+Q: sa | Con vật nào sống trong đất, giúp đất tơi xốp?
+ANS: giun đất || giun
+E: Giun đào hang làm đất thoáng khí.
+Q: ord | Sắp xếp theo đúng thứ tự – Cách làm muối từ nước biển:
+1) Dẫn nước biển vào ruộng muối
+2) Nước bay hơi dưới nắng
+3) Muối kết tinh lại
+4) Thu gom muối
+E: Dựa vào sự bay hơi của nước.
+Q: mc | Tách muối ra khỏi nước muối bằng cách:
+A) Lọc qua giấy
+B) Dùng nam châm
+C) Đun cho nước bay hơi *
+D) Nhặt bằng tay
+E: Nước bay hơi, muối ở lại.
+Q: tf | Đúng hay sai?
+a) Chất khí: lỏng thành rắn. | S
+b) Chất lỏng: không có hình dạng xác định, có hình dạng vật chứa. | Đ
+c) Đông đặc: lỏng thành rắn. | Đ
+d) Chất rắn: rắn thành lỏng. | S
+E: Sửa lại – Chất khí: không có hình dạng, chiếm toàn bộ vật chứa; Chất rắn: có hình dạng xác định, chiếm khoảng không gian xác định.
+
 ## Chủ đề 2. Năng lượng
 ### Bài 7. Vai trò của năng lượng
+// @soan
+> Ô tô cần xăng, em cần thức ăn, đèn cần điện. Mọi hoạt động đều cần năng lượng!
+MT: Nắm được: vai trò của năng lượng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vai trò của năng lượng
+- Mọi vật muốn **biến đổi, hoạt động** đều cần được cung cấp **năng lượng**.
+- Nguồn năng lượng: thức ăn, Mặt Trời, gió, nước chảy, chất đốt, pin, điện.
+LT: 2. Ghi nhớ nhanh
+- **Năng lượng thức ăn**: giúp người, động vật hoạt động.
+- **Năng lượng điện**: thắp sáng, chạy máy.
+- **Năng lượng chất đốt**: xăng, dầu, ga, than.
+- **Năng lượng mặt trời**: sưởi ấm, chiếu sáng, phát điện.
+- **Năng lượng gió, nước**: chạy thuyền buồm, phát điện.
+HINH: 5-khtn/b7-1.svg | Tóm tắt bằng hình: Năng lượng thức ăn, Năng lượng điện, Năng lượng chất đốt, Năng lượng mặt trời, Năng lượng gió, nước.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Năng lượng thức ăn”? Nêu một ví dụ.
+B: Nhớ lại: Năng lượng thức ăn – giúp người, động vật hoạt động.
+KQ: Năng lượng thức ăn: giúp người, động vật hoạt động.
+GN: Năng lượng thức ăn: giúp người, động vật hoạt động.
+GN: Năng lượng điện: thắp sáng, chạy máy.
+GN: Năng lượng chất đốt: xăng, dầu, ga, than.
+Q: mc | Nguồn năng lượng giúp em chạy nhảy là:
+A) Xăng
+B) Pin
+C) Gió
+D) Thức ăn *
+E: Cơ thể lấy năng lượng từ thức ăn.
+Q: mc | Diều bay cao nhờ năng lượng:
+A) Điện
+B) Than
+C) Pin
+D) Gió *
+E: Gió nâng diều lên.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Năng lượng mặt trời | sưởi ấm, chiếu sáng, phát điện
+2) Năng lượng gió, nước | chạy thuyền buồm, phát điện
+3) Năng lượng thức ăn | giúp người, động vật hoạt động
+4) Năng lượng chất đốt | xăng, dầu, ga, than
+5) Năng lượng điện | thắp sáng, chạy máy
+E: Năng lượng mặt trời – sưởi ấm, chiếu sáng, phát điện; Năng lượng gió, nước – chạy thuyền buồm, phát điện; Năng lượng thức ăn – giúp người, động vật hoạt động; Năng lượng chất đốt – xăng, dầu, ga, than; Năng lượng điện – thắp sáng, chạy máy.
+Q: tf | Đúng hay sai?
+a) Năng lượng chất đốt: xăng, dầu, ga, than. | Đ
+b) Năng lượng gió, nước: thắp sáng, chạy máy. | S
+c) Năng lượng điện: sưởi ấm, chiếu sáng, phát điện. | S
+d) Năng lượng mặt trời: sưởi ấm, chiếu sáng, phát điện. | Đ
+E: Sửa lại – Năng lượng gió, nước: chạy thuyền buồm, phát điện; Năng lượng điện: thắp sáng, chạy máy.
+Q: sa | Đèn pin hoạt động nhờ nguồn năng lượng nào?
+ANS: pin || năng lượng điện từ pin || điện
+E: Pin cung cấp điện cho bóng đèn.
+
 ### Bài 8. Sử dụng năng lượng điện
+// @soan
+> Điện giúp cuộc sống tiện nghi, nhưng dùng sai cách rất nguy hiểm.
+MT: Nắm được: sử dụng điện an toàn; tiết kiệm điện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sử dụng điện an toàn
+- Không chạm vào ổ điện, dây điện hở; không cắm nhiều thiết bị vào một ổ; không thả diều gần đường dây; thấy dây đứt phải **tránh xa** và báo người lớn.
+HINH: 5-khtn/b8-1.svg | Khi thấy người bị điện giật.
+LT: 2. Tiết kiệm điện
+- Tắt đèn, quạt khi ra khỏi phòng; dùng đèn LED; đặt điều hòa 26 – 28°C; tận dụng ánh sáng tự nhiên.
+LT: 3. Ghi nhớ nhanh
+- **An toàn điện**: không chạm ổ điện, dây hở.
+- **Tay ướt**: không cầm phích cắm.
+- **Cầu chì, cầu dao**: ngắt điện khi có sự cố.
+- **Tiết kiệm điện**: tắt thiết bị khi không dùng.
+- **Cứu người bị điện giật**: ngắt điện, dùng vật khô cách điện.
+HINH: 5-khtn/b8-2.svg | Tóm tắt bằng hình: An toàn điện, Tay ướt, Cầu chì, cầu dao, Tiết kiệm điện, Cứu người bị điện giật.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “An toàn điện”? Nêu một ví dụ.
+B: Nhớ lại: An toàn điện – không chạm ổ điện, dây hở.
+KQ: An toàn điện: không chạm ổ điện, dây hở.
+GN: An toàn điện: không chạm ổ điện, dây hở.
+GN: Tay ướt: không cầm phích cắm.
+GN: Cầu chì, cầu dao: ngắt điện khi có sự cố.
+Q: mc | Việc nào nguy hiểm?
+A) Tắt điện khi sửa đèn
+B) Cắm điện khi tay ướt *
+C) Rút phích bằng cách cầm vào thân phích
+D) Báo thợ điện khi hỏng
+E: Nước dẫn điện, dễ bị giật.
+Q: mc | Việc nào giúp tiết kiệm điện?
+A) Tắt quạt khi ra khỏi phòng *
+B) Mở tủ lạnh thật lâu
+C) Bật đèn ban ngày
+D) Để điều hòa 16°C
+E: Không dùng thì tắt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cứu người bị điện giật | ngắt điện, dùng vật khô cách điện
+2) Tay ướt | không cầm phích cắm
+3) Tiết kiệm điện | tắt thiết bị khi không dùng
+4) Cầu chì, cầu dao | ngắt điện khi có sự cố
+5) An toàn điện | không chạm ổ điện, dây hở
+E: Cứu người bị điện giật – ngắt điện, dùng vật khô cách điện; Tay ướt – không cầm phích cắm; Tiết kiệm điện – tắt thiết bị khi không dùng; Cầu chì, cầu dao – ngắt điện khi có sự cố; An toàn điện – không chạm ổ điện, dây hở.
+Q: tf | Đúng hay sai?
+a) Tiết kiệm điện: tắt thiết bị khi không dùng. | Đ
+b) Tay ướt: ngắt điện, dùng vật khô cách điện. | S
+c) An toàn điện: không chạm ổ điện, dây hở. | Đ
+d) Cứu người bị điện giật: tắt thiết bị khi không dùng. | S
+E: Sửa lại – Tay ướt: không cầm phích cắm; Cứu người bị điện giật: ngắt điện, dùng vật khô cách điện.
+Q: sa | Nên dùng loại bóng đèn nào để tiết kiệm điện: đèn LED hay đèn sợi đốt?
+ANS: đèn LED || LED
+E: Đèn LED tốn ít điện hơn.
+Q: ord | Sắp xếp theo đúng thứ tự – Khi thấy người bị điện giật:
+1) Ngắt ngay cầu dao, rút phích điện
+2) Dùng vật khô không dẫn điện tách dây khỏi nạn nhân
+3) Gọi người lớn, gọi 115
+4) Sơ cứu và đưa đến cơ sở y tế
+E: Không chạm tay trực tiếp vào nạn nhân khi chưa ngắt điện.
+
 ### Bài 9. Mạch điện đơn giản. Vật dẫn điện và vật cách điện
+// @soan
+> Lắp pin, dây điện, công tắc và bóng đèn: khi nào đèn sáng?
+MT: Nắm được: mạch điện đơn giản; vật dẫn điện, vật cách điện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Mạch điện đơn giản
+- Gồm **nguồn điện, dây dẫn, công tắc, bóng đèn**. **Mạch kín** (đóng công tắc) đèn sáng; **mạch hở** (ngắt công tắc) đèn tắt.
+HINH: 5-khtn/b9-1.svg | Mạch điện kín: dòng điện đi từ cực dương của pin qua bóng đèn về cực âm.
+LT: 2. Vật dẫn điện, vật cách điện
+- **Dẫn điện**: kim loại, nước (không tinh khiết), than chì. **Cách điện**: nhựa, cao su, thủy tinh, sứ, gỗ khô.
+LT: 3. Ghi nhớ nhanh
+- **Nguồn điện**: pin, ắc quy.
+- **Dây dẫn**: nối các bộ phận.
+- **Công tắc**: đóng, ngắt mạch điện.
+- **Mạch kín**: dòng điện chạy qua, đèn sáng.
+- **Vật dẫn điện**: đồng, nhôm, sắt, nước.
+- **Vật cách điện**: nhựa, cao su, gỗ khô, sứ.
+HINH: 5-khtn/b9-2.svg | Tóm tắt bằng hình: Nguồn điện, Dây dẫn, Công tắc, Mạch kín, Vật dẫn điện, Vật cách điện.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nguồn điện”? Nêu một ví dụ.
+B: Nhớ lại: Nguồn điện – pin, ắc quy.
+KQ: Nguồn điện: pin, ắc quy.
+GN: Nguồn điện: pin, ắc quy.
+GN: Dây dẫn: nối các bộ phận.
+GN: Công tắc: đóng, ngắt mạch điện.
+Q: mc | Vật nào cách điện?
+A) Đồng
+B) Cao su *
+C) Nhôm
+D) Sắt
+E: Găng tay thợ điện làm bằng cao su.
+Q: mc | Mạch điện có đủ pin, dây, đèn nhưng công tắc đang mở (ngắt) thì đèn:
+A) Sáng mạnh
+B) Sáng yếu
+C) Không sáng *
+D) Nhấp nháy
+E: Mạch hở không có dòng điện.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nguồn điện | pin, ắc quy
+2) Mạch kín | dòng điện chạy qua, đèn sáng
+3) Công tắc | đóng, ngắt mạch điện
+4) Vật dẫn điện | đồng, nhôm, sắt, nước
+5) Vật cách điện | nhựa, cao su, gỗ khô, sứ
+E: Nguồn điện – pin, ắc quy; Mạch kín – dòng điện chạy qua, đèn sáng; Công tắc – đóng, ngắt mạch điện; Vật dẫn điện – đồng, nhôm, sắt, nước; Vật cách điện – nhựa, cao su, gỗ khô, sứ.
+Q: tf | Đúng hay sai?
+a) Vật cách điện: đồng, nhôm, sắt, nước. | S
+b) Dây dẫn: dòng điện chạy qua, đèn sáng. | S
+c) Nguồn điện: pin, ắc quy. | Đ
+d) Vật dẫn điện: đồng, nhôm, sắt, nước. | Đ
+E: Sửa lại – Vật cách điện: nhựa, cao su, gỗ khô, sứ; Dây dẫn: nối các bộ phận.
+Q: sa | Lõi dây điện thường làm bằng kim loại nào?
+ANS: đồng || nhôm || đồng hoặc nhôm
+E: Đồng dẫn điện rất tốt.
+
 ### Bài 10. Năng lượng chất đốt
+// @soan
+> Than, củi, xăng, ga giúp nấu ăn, chạy xe. Dùng thế nào để an toàn và không làm hại môi trường?
+MT: Nắm được: các loại chất đốt; sử dụng an toàn, tiết kiệm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các loại chất đốt
+- Ở thể **rắn, lỏng, khí**; dùng để đun nấu, sưởi ấm, chạy máy, phát điện.
+HINH: 5-khtn/b10-1.svg | Khi ngửi thấy mùi ga trong bếp.
+LT: 2. Sử dụng an toàn, tiết kiệm
+- Khóa van bình ga sau khi nấu; không để xăng dầu gần lửa; đun nấu vừa đủ.
+- Than đá, dầu mỏ, khí đốt **không vô tận** → cần tiết kiệm.
+LT: 3. Ghi nhớ nhanh
+- **Chất đốt rắn**: củi, than, rơm.
+- **Chất đốt lỏng**: xăng, dầu hỏa.
+- **Chất đốt khí**: khí ga, khí sinh học bi-ô-ga.
+- **Phòng cháy**: khóa van ga, để xa chất dễ cháy.
+- **Tác hại**: khói thải gây ô nhiễm, nóng lên toàn cầu.
+HINH: 5-khtn/b10-2.svg | Tóm tắt bằng hình: Chất đốt rắn, Chất đốt lỏng, Chất đốt khí, Phòng cháy, Tác hại.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chất đốt rắn”? Nêu một ví dụ.
+B: Nhớ lại: Chất đốt rắn – củi, than, rơm.
+KQ: Chất đốt rắn: củi, than, rơm.
+GN: Chất đốt rắn: củi, than, rơm.
+GN: Chất đốt lỏng: xăng, dầu hỏa.
+GN: Chất đốt khí: khí ga, khí sinh học bi-ô-ga.
+Q: mc | Xăng là chất đốt ở thể:
+A) Rắn
+B) Khí
+C) Hơi nước
+D) Lỏng *
+E: Xăng, dầu là chất lỏng.
+Q: mc | Số điện thoại gọi khi có cháy là:
+A) 113
+B) 115
+C) 114 *
+D) 111
+E: 114 là cứu hỏa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chất đốt lỏng | xăng, dầu hỏa
+2) Chất đốt rắn | củi, than, rơm
+3) Tác hại | khói thải gây ô nhiễm, nóng lên toàn cầu
+4) Chất đốt khí | khí ga, khí sinh học bi-ô-ga
+5) Phòng cháy | khóa van ga, để xa chất dễ cháy
+E: Chất đốt lỏng – xăng, dầu hỏa; Chất đốt rắn – củi, than, rơm; Tác hại – khói thải gây ô nhiễm, nóng lên toàn cầu; Chất đốt khí – khí ga, khí sinh học bi-ô-ga; Phòng cháy – khóa van ga, để xa chất dễ cháy.
+Q: tf | Đúng hay sai?
+a) Chất đốt khí: khí ga, khí sinh học bi-ô-ga. | Đ
+b) Phòng cháy: khói thải gây ô nhiễm, nóng lên toàn cầu. | S
+c) Chất đốt lỏng: khói thải gây ô nhiễm, nóng lên toàn cầu. | S
+d) Tác hại: khói thải gây ô nhiễm, nóng lên toàn cầu. | Đ
+E: Sửa lại – Phòng cháy: khóa van ga, để xa chất dễ cháy; Chất đốt lỏng: xăng, dầu hỏa.
+Q: sa | Khí đốt lấy từ hầm ủ phân gia súc gọi là khí gì?
+ANS: bi-ô-ga || biogas || khí sinh học
+E: Khí sinh học giúp tiết kiệm và sạch môi trường.
+Q: ord | Sắp xếp theo đúng thứ tự – Khi ngửi thấy mùi ga trong bếp:
+1) Khóa van bình ga
+2) Mở hết cửa cho thoáng
+3) Không bật, tắt thiết bị điện, không châm lửa
+4) Ra ngoài và báo người lớn
+E: Tia lửa điện có thể gây nổ.
+
 ### Bài 11. Sử dụng năng lượng mặt trời, năng lượng gió, năng lượng nước chảy
+// @soan
+> Tấm pin mặt trời trên mái nhà, cánh quạt gió khổng lồ, đập thủy điện – nguồn năng lượng sạch!
+MT: Nắm được: sử dụng trong cuộc sống; năng lượng sạch.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sử dụng trong cuộc sống
+- **Mặt trời**: phơi thóc, làm muối, pin mặt trời, bình nước nóng. **Gió**: rê thóc, diều, điện gió. **Nước chảy**: bè gỗ xuôi dòng, bánh xe nước, thủy điện.
+LT: 2. Năng lượng sạch
+- Không tạo khói bụi, **tái tạo** được, nên được khuyến khích sử dụng.
+LT: 3. Ghi nhớ nhanh
+- **Năng lượng mặt trời**: phơi khô, đun nước, tạo điện.
+- **Năng lượng gió**: chạy thuyền buồm, tua-bin gió.
+- **Năng lượng nước chảy**: cối giã gạo, thủy điện.
+- **Ưu điểm**: sạch, không cạn kiệt.
+- **Nhược điểm**: phụ thuộc thời tiết.
+HINH: 5-khtn/b11-1.svg | Tóm tắt bằng hình: Năng lượng mặt trời, Năng lượng gió, Năng lượng nước chảy, Ưu điểm, Nhược điểm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Năng lượng mặt trời”? Nêu một ví dụ.
+B: Nhớ lại: Năng lượng mặt trời – phơi khô, đun nước, tạo điện.
+KQ: Năng lượng mặt trời: phơi khô, đun nước, tạo điện.
+GN: Năng lượng mặt trời: phơi khô, đun nước, tạo điện.
+GN: Năng lượng gió: chạy thuyền buồm, tua-bin gió.
+GN: Năng lượng nước chảy: cối giã gạo, thủy điện.
+Q: mc | Nhà máy thủy điện sử dụng năng lượng:
+A) Gió
+B) Than
+C) Nước chảy *
+D) Mặt trời
+E: Nước chảy làm quay tua-bin.
+Q: mc | Làm muối từ nước biển dùng năng lượng:
+A) Mặt trời *
+B) Than
+C) Điện
+D) Xăng
+E: Nắng làm nước bay hơi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Năng lượng mặt trời | phơi khô, đun nước, tạo điện
+2) Năng lượng nước chảy | cối giã gạo, thủy điện
+3) Năng lượng gió | chạy thuyền buồm, tua-bin gió
+4) Nhược điểm | phụ thuộc thời tiết
+5) Ưu điểm | sạch, không cạn kiệt
+E: Năng lượng mặt trời – phơi khô, đun nước, tạo điện; Năng lượng nước chảy – cối giã gạo, thủy điện; Năng lượng gió – chạy thuyền buồm, tua-bin gió; Nhược điểm – phụ thuộc thời tiết; Ưu điểm – sạch, không cạn kiệt.
+Q: tf | Đúng hay sai?
+a) Năng lượng gió: chạy thuyền buồm, tua-bin gió. | Đ
+b) Nhược điểm: phơi khô, đun nước, tạo điện. | S
+c) Năng lượng mặt trời: phơi khô, đun nước, tạo điện. | Đ
+d) Năng lượng nước chảy: phụ thuộc thời tiết. | S
+E: Sửa lại – Nhược điểm: phụ thuộc thời tiết; Năng lượng nước chảy: cối giã gạo, thủy điện.
+Q: sa | Kể tên thiết bị biến ánh nắng thành điện trên mái nhà: tấm … mặt trời.
+ANS: pin || pin mặt trời
+E: Tấm pin mặt trời.
+
 ### Bài 12. Ôn tập chủ đề Năng lượng
+// @soan
+> Ôn lại các nguồn năng lượng và cách sử dụng an toàn, tiết kiệm.
+MT: Hệ thống hóa kiến thức: vai trò của năng lượng; sử dụng năng lượng điện; mạch điện đơn giản. Vật dẫn điện và vật cách điện; năng lượng chất đốt; sử dụng năng lượng mặt trời, năng lượng gió, năng lượng nước chảy.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Vai trò của năng lượng
+- **Năng lượng thức ăn**: giúp người, động vật hoạt động.
+- **Năng lượng điện**: thắp sáng, chạy máy.
+- **Năng lượng chất đốt**: xăng, dầu, ga, than.
+- **Năng lượng mặt trời**: sưởi ấm, chiếu sáng, phát điện.
+- **Năng lượng gió, nước**: chạy thuyền buồm, phát điện.
+HINH: 5-khtn/b12-1.svg | Tóm tắt bằng hình: Năng lượng thức ăn, Năng lượng điện, Năng lượng chất đốt, Năng lượng mặt trời, Năng lượng gió, nước.
+LT: 2. Sử dụng năng lượng điện
+- **An toàn điện**: không chạm ổ điện, dây hở.
+- **Tay ướt**: không cầm phích cắm.
+- **Cầu chì, cầu dao**: ngắt điện khi có sự cố.
+- **Tiết kiệm điện**: tắt thiết bị khi không dùng.
+- **Cứu người bị điện giật**: ngắt điện, dùng vật khô cách điện.
+HINH: 5-khtn/b12-2.svg | Tóm tắt bằng hình: An toàn điện, Tay ướt, Cầu chì, cầu dao, Tiết kiệm điện, Cứu người bị điện giật.
+LT: 3. Mạch điện đơn giản. Vật dẫn điện và vật cách điện
+- **Nguồn điện**: pin, ắc quy.
+- **Dây dẫn**: nối các bộ phận.
+- **Công tắc**: đóng, ngắt mạch điện.
+- **Mạch kín**: dòng điện chạy qua, đèn sáng.
+- **Vật dẫn điện**: đồng, nhôm, sắt, nước.
+HINH: 5-khtn/b12-3.svg | Tóm tắt bằng hình: Nguồn điện, Dây dẫn, Công tắc, Mạch kín, Vật dẫn điện, Vật cách điện.
+LT: 4. Năng lượng chất đốt
+- **Chất đốt rắn**: củi, than, rơm.
+- **Chất đốt lỏng**: xăng, dầu hỏa.
+- **Chất đốt khí**: khí ga, khí sinh học bi-ô-ga.
+- **Phòng cháy**: khóa van ga, để xa chất dễ cháy.
+- **Tác hại**: khói thải gây ô nhiễm, nóng lên toàn cầu.
+LT: 5. Sử dụng năng lượng mặt trời, năng lượng gió, năng lượng nước chảy
+- **Năng lượng mặt trời**: phơi khô, đun nước, tạo điện.
+- **Năng lượng gió**: chạy thuyền buồm, tua-bin gió.
+- **Năng lượng nước chảy**: cối giã gạo, thủy điện.
+- **Ưu điểm**: sạch, không cạn kiệt.
+- **Nhược điểm**: phụ thuộc thời tiết.
+DB: Dạng 1. Vai trò của năng lượng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Sử dụng năng lượng điện
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Mạch điện đơn giản. Vật dẫn điện và vật cách điện
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Năng lượng chất đốt
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Năng lượng thức ăn”? Nêu một ví dụ.
+B: Nhớ lại: Năng lượng thức ăn – giúp người, động vật hoạt động.
+KQ: Năng lượng thức ăn: giúp người, động vật hoạt động.
+VD: Em hiểu thế nào về “An toàn điện”? Nêu một ví dụ.
+B: Nhớ lại: An toàn điện – không chạm ổ điện, dây hở.
+KQ: An toàn điện: không chạm ổ điện, dây hở.
+VD: Em hiểu thế nào về “Nguồn điện”? Nêu một ví dụ.
+B: Nhớ lại: Nguồn điện – pin, ắc quy.
+KQ: Nguồn điện: pin, ắc quy.
+GN: Năng lượng thức ăn: giúp người, động vật hoạt động.
+GN: An toàn điện: không chạm ổ điện, dây hở.
+GN: Nguồn điện: pin, ắc quy.
+GN: Chất đốt rắn: củi, than, rơm.
+Q: mc | Diều bay cao nhờ năng lượng:
+A) Điện
+B) Than
+C) Pin
+D) Gió *
+E: Gió nâng diều lên.
+Q: tf | Đúng hay sai?
+a) Tiết kiệm điện: tắt thiết bị khi không dùng. | Đ
+b) Tay ướt: ngắt điện, dùng vật khô cách điện. | S
+c) An toàn điện: không chạm ổ điện, dây hở. | Đ
+d) Cứu người bị điện giật: tắt thiết bị khi không dùng. | S
+E: Sửa lại – Tay ướt: không cầm phích cắm; Cứu người bị điện giật: ngắt điện, dùng vật khô cách điện.
+Q: sa | Lõi dây điện thường làm bằng kim loại nào?
+ANS: đồng || nhôm || đồng hoặc nhôm
+E: Đồng dẫn điện rất tốt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chất đốt lỏng | xăng, dầu hỏa
+2) Chất đốt rắn | củi, than, rơm
+3) Tác hại | khói thải gây ô nhiễm, nóng lên toàn cầu
+4) Chất đốt khí | khí ga, khí sinh học bi-ô-ga
+5) Phòng cháy | khóa van ga, để xa chất dễ cháy
+E: Chất đốt lỏng – xăng, dầu hỏa; Chất đốt rắn – củi, than, rơm; Tác hại – khói thải gây ô nhiễm, nóng lên toàn cầu; Chất đốt khí – khí ga, khí sinh học bi-ô-ga; Phòng cháy – khóa van ga, để xa chất dễ cháy.
+Q: mc | Làm muối từ nước biển dùng năng lượng:
+A) Mặt trời *
+B) Than
+C) Điện
+D) Xăng
+E: Nắng làm nước bay hơi.
+Q: sa | Đèn pin hoạt động nhờ nguồn năng lượng nào?
+ANS: pin || năng lượng điện từ pin || điện
+E: Pin cung cấp điện cho bóng đèn.
+Q: ord | Sắp xếp theo đúng thứ tự – Khi thấy người bị điện giật:
+1) Ngắt ngay cầu dao, rút phích điện
+2) Dùng vật khô không dẫn điện tách dây khỏi nạn nhân
+3) Gọi người lớn, gọi 115
+4) Sơ cứu và đưa đến cơ sở y tế
+E: Không chạm tay trực tiếp vào nạn nhân khi chưa ngắt điện.
+Q: mc | Vật nào cách điện?
+A) Đồng
+B) Cao su *
+C) Nhôm
+D) Sắt
+E: Găng tay thợ điện làm bằng cao su.
+Q: tf | Đúng hay sai?
+a) Chất đốt khí: khí ga, khí sinh học bi-ô-ga. | Đ
+b) Phòng cháy: khói thải gây ô nhiễm, nóng lên toàn cầu. | S
+c) Chất đốt lỏng: khói thải gây ô nhiễm, nóng lên toàn cầu. | S
+d) Tác hại: khói thải gây ô nhiễm, nóng lên toàn cầu. | Đ
+E: Sửa lại – Phòng cháy: khóa van ga, để xa chất dễ cháy; Chất đốt lỏng: xăng, dầu hỏa.
+
 ## Chủ đề 3. Thực vật và động vật
 ### Bài 13. Sinh sản ở thực vật có hoa
+// @soan
+> Vì sao có hoa thì mới có quả? Ong, bướm bay từ hoa này sang hoa khác để làm gì?
+MT: Nắm được: cơ quan sinh sản của thực vật có hoa; sự thụ phấn, thụ tinh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ quan sinh sản của thực vật có hoa
+- **Hoa đơn tính** chỉ có nhị hoặc nhụy (hoa mướp); **hoa lưỡng tính** có cả nhị và nhụy (hoa bưởi, hoa phượng).
+HINH: 5-khtn/b13-1.svg | Quá trình tạo quả và hạt.
+LT: 2. Sự thụ phấn, thụ tinh
+- Hoa thụ phấn nhờ **côn trùng** (màu sặc sỡ, thơm) hoặc nhờ **gió** (nhỏ, nhẹ, không thơm: ngô, lúa).
+LT: 3. Ghi nhớ nhanh
+- **Nhị hoa**: cơ quan sinh dục đực, chứa hạt phấn.
+- **Nhụy hoa**: cơ quan sinh dục cái, có bầu nhụy chứa noãn.
+- **Thụ phấn**: hạt phấn rơi vào đầu nhụy.
+- **Thụ tinh**: tế bào sinh dục đực gặp tế bào sinh dục cái.
+- **Quả và hạt**: bầu nhụy thành quả, noãn thành hạt.
+HINH: 5-khtn/b13-2.svg | Tóm tắt bằng hình: Nhị hoa, Nhụy hoa, Thụ phấn, Thụ tinh, Quả và hạt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhị hoa”? Nêu một ví dụ.
+B: Nhớ lại: Nhị hoa – cơ quan sinh dục đực, chứa hạt phấn.
+KQ: Nhị hoa: cơ quan sinh dục đực, chứa hạt phấn.
+GN: Nhị hoa: cơ quan sinh dục đực, chứa hạt phấn.
+GN: Nhụy hoa: cơ quan sinh dục cái, có bầu nhụy chứa noãn.
+GN: Thụ phấn: hạt phấn rơi vào đầu nhụy.
+Q: mc | Bộ phận nào của hoa phát triển thành quả?
+A) Cánh hoa
+B) Bầu nhụy *
+C) Đài hoa
+D) Nhị hoa
+E: Bầu nhụy lớn lên thành quả.
+Q: mc | Hoa nào thụ phấn nhờ gió?
+A) Hoa hồng
+B) Hoa ngô *
+C) Hoa hướng dương
+D) Hoa bưởi
+E: Hoa ngô nhẹ, nhiều phấn, không thơm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thụ tinh | tế bào sinh dục đực gặp tế bào sinh dục cái
+2) Thụ phấn | hạt phấn rơi vào đầu nhụy
+3) Nhị hoa | cơ quan sinh dục đực, chứa hạt phấn
+4) Nhụy hoa | cơ quan sinh dục cái, có bầu nhụy chứa noãn
+5) Quả và hạt | bầu nhụy thành quả, noãn thành hạt
+E: Thụ tinh – tế bào sinh dục đực gặp tế bào sinh dục cái; Thụ phấn – hạt phấn rơi vào đầu nhụy; Nhị hoa – cơ quan sinh dục đực, chứa hạt phấn; Nhụy hoa – cơ quan sinh dục cái, có bầu nhụy chứa noãn; Quả và hạt – bầu nhụy thành quả, noãn thành hạt.
+Q: tf | Đúng hay sai?
+a) Nhị hoa: tế bào sinh dục đực gặp tế bào sinh dục cái. | S
+b) Thụ phấn: hạt phấn rơi vào đầu nhụy. | Đ
+c) Thụ tinh: tế bào sinh dục đực gặp tế bào sinh dục cái. | Đ
+d) Nhụy hoa: cơ quan sinh dục đực, chứa hạt phấn. | S
+E: Sửa lại – Nhị hoa: cơ quan sinh dục đực, chứa hạt phấn; Nhụy hoa: cơ quan sinh dục cái, có bầu nhụy chứa noãn.
+Q: sa | Hoa có cả nhị và nhụy gọi là hoa gì?
+ANS: lưỡng tính || hoa lưỡng tính
+E: Ví dụ hoa bưởi.
+Q: ord | Sắp xếp theo đúng thứ tự – Quá trình tạo quả và hạt:
+1) Hạt phấn rơi vào đầu nhụy
+2) Thụ tinh tạo hợp tử trong noãn
+3) Hợp tử phát triển thành phôi
+4) Noãn thành hạt, bầu nhụy thành quả
+E: Thụ phấn – thụ tinh – tạo hạt, quả.
+
 ### Bài 14. Sự phát triển của cây con
+// @soan
+> Hạt đậu ngâm nước nảy mầm; cành khoai lang, củ gừng cũng mọc thành cây mới!
+MT: Nắm được: cây con mọc lên từ hạt; cây con mọc từ bộ phận của cây mẹ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cây con mọc lên từ hạt
+- Hạt nảy mầm khi có **đủ độ ẩm, không khí, nhiệt độ thích hợp**.
+HINH: 5-khtn/b14-1.svg | Sự phát triển của cây con từ hạt.
+LT: 2. Cây con mọc từ bộ phận của cây mẹ
+- Từ **thân** (mía, hoa hồng), **rễ** (khoai lang), **lá** (cây bỏng).
+LT: 3. Ghi nhớ nhanh
+- **Cây mọc từ hạt**: đậu, lúa, ngô, cam.
+- **Mọc từ thân**: mía, khoai tây, rau ngót.
+- **Mọc từ rễ**: khoai lang.
+- **Mọc từ lá**: cây bỏng (sống đời).
+- **Hạt gồm**: vỏ, phôi, chất dinh dưỡng dự trữ.
+HINH: 5-khtn/b14-2.svg | Tóm tắt bằng hình: Cây mọc từ hạt, Mọc từ thân, Mọc từ rễ, Mọc từ lá, Hạt gồm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Cây mọc từ hạt”? Nêu một ví dụ.
+B: Nhớ lại: Cây mọc từ hạt – đậu, lúa, ngô, cam.
+KQ: Cây mọc từ hạt: đậu, lúa, ngô, cam.
+GN: Cây mọc từ hạt: đậu, lúa, ngô, cam.
+GN: Mọc từ thân: mía, khoai tây, rau ngót.
+GN: Mọc từ rễ: khoai lang.
+Q: mc | Trồng mía bằng:
+A) Lá
+B) Hoa
+C) Hạt
+D) Đoạn thân (hom mía) *
+E: Hom mía có chồi mọc thành cây mới.
+Q: mc | Điều kiện để hạt nảy mầm không gồm:
+A) Độ ẩm
+B) Không khí
+C) Nhiệt độ thích hợp
+D) Bóng tối hoàn toàn và lạnh giá *
+E: Quá lạnh hạt không nảy mầm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mọc từ lá | cây bỏng (sống đời)
+2) Cây mọc từ hạt | đậu, lúa, ngô, cam
+3) Hạt gồm | vỏ, phôi, chất dinh dưỡng dự trữ
+4) Mọc từ thân | mía, khoai tây, rau ngót
+5) Mọc từ rễ | khoai lang
+E: Mọc từ lá – cây bỏng (sống đời); Cây mọc từ hạt – đậu, lúa, ngô, cam; Hạt gồm – vỏ, phôi, chất dinh dưỡng dự trữ; Mọc từ thân – mía, khoai tây, rau ngót; Mọc từ rễ – khoai lang.
+Q: tf | Đúng hay sai?
+a) Mọc từ thân: mía, khoai tây, rau ngót. | Đ
+b) Mọc từ rễ: mía, khoai tây, rau ngót. | S
+c) Cây mọc từ hạt: vỏ, phôi, chất dinh dưỡng dự trữ. | S
+d) Mọc từ lá: cây bỏng (sống đời). | Đ
+E: Sửa lại – Mọc từ rễ: khoai lang; Cây mọc từ hạt: đậu, lúa, ngô, cam.
+Q: sa | Cây khoai lang có thể mọc cây mới từ bộ phận nào (củ)?
+ANS: rễ || củ || rễ củ
+E: Củ khoai lang là rễ phình to.
+Q: ord | Sắp xếp theo đúng thứ tự – Sự phát triển của cây con từ hạt:
+1) Hạt hút nước, trương lên
+2) Rễ mầm mọc ra
+3) Thân và lá mầm nhô lên
+4) Cây con lớn, ra hoa, kết quả
+E: Rễ mọc trước, sau đó đến thân, lá.
+
 ### Bài 15. Sinh sản của động vật
+// @soan
+> Gà đẻ trứng, mèo đẻ con. Các loài động vật sinh sản khác nhau thế nào?
+MT: Nắm được: sinh sản của động vật; hai hình thức.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sinh sản của động vật
+- Đa số động vật có **con đực** và **con cái**. Tinh trùng kết hợp với trứng tạo **hợp tử** (sự thụ tinh), hợp tử phát triển thành phôi rồi thành con non.
+LT: 2. Hai hình thức
+- **Đẻ trứng**: phôi phát triển trong trứng. **Đẻ con**: phôi phát triển trong bụng mẹ, con non bú sữa mẹ (thú).
+LT: 3. Ghi nhớ nhanh
+- **Đẻ trứng**: gà, vịt, cá, ếch, rắn, bướm.
+- **Đẻ con**: chó, mèo, bò, voi, cá heo.
+- **Con đực**: có cơ quan sinh dục tạo tinh trùng.
+- **Con cái**: có cơ quan sinh dục tạo trứng.
+- **Hợp tử**: trứng kết hợp với tinh trùng.
+HINH: 5-khtn/b15-1.svg | Tóm tắt bằng hình: Đẻ trứng, Đẻ con, Con đực, Con cái, Hợp tử.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Đẻ trứng”? Nêu một ví dụ.
+B: Nhớ lại: Đẻ trứng – gà, vịt, cá, ếch, rắn, bướm.
+KQ: Đẻ trứng: gà, vịt, cá, ếch, rắn, bướm.
+GN: Đẻ trứng: gà, vịt, cá, ếch, rắn, bướm.
+GN: Đẻ con: chó, mèo, bò, voi, cá heo.
+GN: Con đực: có cơ quan sinh dục tạo tinh trùng.
+Q: mc | Con vật nào đẻ con?
+A) Cá chép
+B) Gà
+C) Cá heo *
+D) Rắn hổ mang
+E: Cá heo là thú, đẻ con và nuôi con bằng sữa.
+Q: mc | Sự kết hợp giữa trứng và tinh trùng gọi là:
+A) Thụ phấn
+B) Thụ tinh *
+C) Nảy mầm
+D) Lột xác
+E: Thụ tinh tạo hợp tử.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đẻ con | chó, mèo, bò, voi, cá heo
+2) Con cái | có cơ quan sinh dục tạo trứng
+3) Đẻ trứng | gà, vịt, cá, ếch, rắn, bướm
+4) Con đực | có cơ quan sinh dục tạo tinh trùng
+5) Hợp tử | trứng kết hợp với tinh trùng
+E: Đẻ con – chó, mèo, bò, voi, cá heo; Con cái – có cơ quan sinh dục tạo trứng; Đẻ trứng – gà, vịt, cá, ếch, rắn, bướm; Con đực – có cơ quan sinh dục tạo tinh trùng; Hợp tử – trứng kết hợp với tinh trùng.
+Q: tf | Đúng hay sai?
+a) Con đực: trứng kết hợp với tinh trùng. | S
+b) Đẻ trứng: có cơ quan sinh dục tạo tinh trùng. | S
+c) Đẻ con: chó, mèo, bò, voi, cá heo. | Đ
+d) Con cái: có cơ quan sinh dục tạo trứng. | Đ
+E: Sửa lại – Con đực: có cơ quan sinh dục tạo tinh trùng; Đẻ trứng: gà, vịt, cá, ếch, rắn, bướm.
+Q: sa | Con vịt đẻ trứng hay đẻ con?
+ANS: đẻ trứng || trứng
+E: Vịt đẻ trứng.
+
 ### Bài 16. Vòng đời và sự phát triển của động vật
+// @soan
+> Sâu biến thành bướm, nòng nọc thành ếch. Cuộc đời của chúng trải qua những giai đoạn nào?
+MT: Nắm được: vòng đời của động vật đẻ trứng; vòng đời của động vật đẻ con.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vòng đời của động vật đẻ trứng
+- Có loài con non **khác hẳn** con trưởng thành (bướm, ếch, muỗi); có loài con non **giống** con trưởng thành (gà, gián).
+HINH: 5-khtn/b16-1.svg | Vòng đời của bướm cải.
+LT: 2. Vòng đời của động vật đẻ con
+- Phôi phát triển trong bụng mẹ → con non → con trưởng thành (chó, mèo, bò).
+LT: 3. Ghi nhớ nhanh
+- **Vòng đời**: các giai đoạn từ khi sinh ra đến khi sinh sản.
+- **Bướm**: trứng, sâu, nhộng, bướm.
+- **Ếch**: trứng, nòng nọc, ếch con, ếch.
+- **Gà**: trứng, gà con, gà trưởng thành.
+- **Muỗi**: trứng, bọ gậy, lăng quăng, muỗi.
+HINH: 5-khtn/b16-2.svg | Tóm tắt bằng hình: Vòng đời, Bướm, Ếch, Gà, Muỗi.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vòng đời”? Nêu một ví dụ.
+B: Nhớ lại: Vòng đời – các giai đoạn từ khi sinh ra đến khi sinh sản.
+KQ: Vòng đời: các giai đoạn từ khi sinh ra đến khi sinh sản.
+GN: Vòng đời: các giai đoạn từ khi sinh ra đến khi sinh sản.
+GN: Bướm: trứng, sâu, nhộng, bướm.
+GN: Ếch: trứng, nòng nọc, ếch con, ếch.
+Q: mc | Để diệt muỗi hiệu quả nên:
+A) Trồng nhiều cây
+B) Diệt bọ gậy, không để nước đọng *
+C) Nuôi mèo
+D) Bật đèn sáng
+E: Bọ gậy sống trong nước đọng.
+Q: mc | Con non nào khác hẳn con trưởng thành?
+A) Gà con và gà
+B) Mèo con và mèo
+C) Nòng nọc và ếch *
+D) Bê và bò
+E: Nòng nọc có đuôi, sống dưới nước.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Muỗi | trứng, bọ gậy, lăng quăng, muỗi
+2) Ếch | trứng, nòng nọc, ếch con, ếch
+3) Vòng đời | các giai đoạn từ khi sinh ra đến khi sinh sản
+4) Bướm | trứng, sâu, nhộng, bướm
+5) Gà | trứng, gà con, gà trưởng thành
+E: Muỗi – trứng, bọ gậy, lăng quăng, muỗi; Ếch – trứng, nòng nọc, ếch con, ếch; Vòng đời – các giai đoạn từ khi sinh ra đến khi sinh sản; Bướm – trứng, sâu, nhộng, bướm; Gà – trứng, gà con, gà trưởng thành.
+Q: tf | Đúng hay sai?
+a) Vòng đời: các giai đoạn từ khi sinh ra đến khi sinh sản. | Đ
+b) Ếch: trứng, sâu, nhộng, bướm. | S
+c) Muỗi: trứng, gà con, gà trưởng thành. | S
+d) Bướm: trứng, sâu, nhộng, bướm. | Đ
+E: Sửa lại – Ếch: trứng, nòng nọc, ếch con, ếch; Muỗi: trứng, bọ gậy, lăng quăng, muỗi.
+Q: sa | Giai đoạn nào của bướm gây hại cho lá cây?
+ANS: sâu || giai đoạn sâu
+E: Sâu ăn lá.
+Q: ord | Sắp xếp theo đúng thứ tự – Vòng đời của bướm cải:
+1) Trứng
+2) Sâu
+3) Nhộng
+4) Bướm
+E: Sâu ăn lá cây, nên cần diệt sâu ở giai đoạn này.
+
 ### Bài 17. Ôn tập chủ đề Thực vật và động vật
+// @soan
+> Ôn lại sự sinh sản và phát triển của thực vật, động vật.
+MT: Hệ thống hóa kiến thức: sinh sản ở thực vật có hoa; sự phát triển của cây con; sinh sản của động vật; vòng đời và sự phát triển của động vật.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Sinh sản ở thực vật có hoa
+- **Nhị hoa**: cơ quan sinh dục đực, chứa hạt phấn.
+- **Nhụy hoa**: cơ quan sinh dục cái, có bầu nhụy chứa noãn.
+- **Thụ phấn**: hạt phấn rơi vào đầu nhụy.
+- **Thụ tinh**: tế bào sinh dục đực gặp tế bào sinh dục cái.
+- **Quả và hạt**: bầu nhụy thành quả, noãn thành hạt.
+HINH: 5-khtn/b17-1.svg | Tóm tắt bằng hình: Nhị hoa, Nhụy hoa, Thụ phấn, Thụ tinh, Quả và hạt.
+LT: 2. Sự phát triển của cây con
+- **Cây mọc từ hạt**: đậu, lúa, ngô, cam.
+- **Mọc từ thân**: mía, khoai tây, rau ngót.
+- **Mọc từ rễ**: khoai lang.
+- **Mọc từ lá**: cây bỏng (sống đời).
+- **Hạt gồm**: vỏ, phôi, chất dinh dưỡng dự trữ.
+HINH: 5-khtn/b17-2.svg | Tóm tắt bằng hình: Cây mọc từ hạt, Mọc từ thân, Mọc từ rễ, Mọc từ lá, Hạt gồm.
+LT: 3. Sinh sản của động vật
+- **Đẻ trứng**: gà, vịt, cá, ếch, rắn, bướm.
+- **Đẻ con**: chó, mèo, bò, voi, cá heo.
+- **Con đực**: có cơ quan sinh dục tạo tinh trùng.
+- **Con cái**: có cơ quan sinh dục tạo trứng.
+- **Hợp tử**: trứng kết hợp với tinh trùng.
+HINH: 5-khtn/b17-3.svg | Tóm tắt bằng hình: Đẻ trứng, Đẻ con, Con đực, Con cái, Hợp tử.
+LT: 4. Vòng đời và sự phát triển của động vật
+- **Vòng đời**: các giai đoạn từ khi sinh ra đến khi sinh sản.
+- **Bướm**: trứng, sâu, nhộng, bướm.
+- **Ếch**: trứng, nòng nọc, ếch con, ếch.
+- **Gà**: trứng, gà con, gà trưởng thành.
+- **Muỗi**: trứng, bọ gậy, lăng quăng, muỗi.
+DB: Dạng 1. Sinh sản ở thực vật có hoa
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Sự phát triển của cây con
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Sinh sản của động vật
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Vòng đời và sự phát triển của động vật
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Nhị hoa”? Nêu một ví dụ.
+B: Nhớ lại: Nhị hoa – cơ quan sinh dục đực, chứa hạt phấn.
+KQ: Nhị hoa: cơ quan sinh dục đực, chứa hạt phấn.
+VD: Em hiểu thế nào về “Cây mọc từ hạt”? Nêu một ví dụ.
+B: Nhớ lại: Cây mọc từ hạt – đậu, lúa, ngô, cam.
+KQ: Cây mọc từ hạt: đậu, lúa, ngô, cam.
+VD: Em hiểu thế nào về “Đẻ trứng”? Nêu một ví dụ.
+B: Nhớ lại: Đẻ trứng – gà, vịt, cá, ếch, rắn, bướm.
+KQ: Đẻ trứng: gà, vịt, cá, ếch, rắn, bướm.
+GN: Nhị hoa: cơ quan sinh dục đực, chứa hạt phấn.
+GN: Cây mọc từ hạt: đậu, lúa, ngô, cam.
+GN: Đẻ trứng: gà, vịt, cá, ếch, rắn, bướm.
+GN: Vòng đời: các giai đoạn từ khi sinh ra đến khi sinh sản.
+Q: mc | Hoa nào thụ phấn nhờ gió?
+A) Hoa hồng
+B) Hoa ngô *
+C) Hoa hướng dương
+D) Hoa bưởi
+E: Hoa ngô nhẹ, nhiều phấn, không thơm.
+Q: tf | Đúng hay sai?
+a) Mọc từ thân: mía, khoai tây, rau ngót. | Đ
+b) Mọc từ rễ: mía, khoai tây, rau ngót. | S
+c) Cây mọc từ hạt: vỏ, phôi, chất dinh dưỡng dự trữ. | S
+d) Mọc từ lá: cây bỏng (sống đời). | Đ
+E: Sửa lại – Mọc từ rễ: khoai lang; Cây mọc từ hạt: đậu, lúa, ngô, cam.
+Q: sa | Con vịt đẻ trứng hay đẻ con?
+ANS: đẻ trứng || trứng
+E: Vịt đẻ trứng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Muỗi | trứng, bọ gậy, lăng quăng, muỗi
+2) Ếch | trứng, nòng nọc, ếch con, ếch
+3) Vòng đời | các giai đoạn từ khi sinh ra đến khi sinh sản
+4) Bướm | trứng, sâu, nhộng, bướm
+5) Gà | trứng, gà con, gà trưởng thành
+E: Muỗi – trứng, bọ gậy, lăng quăng, muỗi; Ếch – trứng, nòng nọc, ếch con, ếch; Vòng đời – các giai đoạn từ khi sinh ra đến khi sinh sản; Bướm – trứng, sâu, nhộng, bướm; Gà – trứng, gà con, gà trưởng thành.
+Q: mc | Bộ phận nào của hoa phát triển thành quả?
+A) Cánh hoa
+B) Bầu nhụy *
+C) Đài hoa
+D) Nhị hoa
+E: Bầu nhụy lớn lên thành quả.
+Q: sa | Cây khoai lang có thể mọc cây mới từ bộ phận nào (củ)?
+ANS: rễ || củ || rễ củ
+E: Củ khoai lang là rễ phình to.
+Q: ord | Sắp xếp theo đúng thứ tự – Vòng đời của bướm cải:
+1) Trứng
+2) Sâu
+3) Nhộng
+4) Bướm
+E: Sâu ăn lá cây, nên cần diệt sâu ở giai đoạn này.
+Q: mc | Để diệt muỗi hiệu quả nên:
+A) Trồng nhiều cây
+B) Diệt bọ gậy, không để nước đọng *
+C) Nuôi mèo
+D) Bật đèn sáng
+E: Bọ gậy sống trong nước đọng.
+Q: tf | Đúng hay sai?
+a) Nhị hoa: tế bào sinh dục đực gặp tế bào sinh dục cái. | S
+b) Thụ phấn: hạt phấn rơi vào đầu nhụy. | Đ
+c) Thụ tinh: tế bào sinh dục đực gặp tế bào sinh dục cái. | Đ
+d) Nhụy hoa: cơ quan sinh dục đực, chứa hạt phấn. | S
+E: Sửa lại – Nhị hoa: cơ quan sinh dục đực, chứa hạt phấn; Nhụy hoa: cơ quan sinh dục cái, có bầu nhụy chứa noãn.
+
 ## Chủ đề 4. Vi khuẩn
 ### Bài 18. Vi khuẩn xung quanh chúng ta
+// @soan
+> Trên bàn tay em có hàng triệu vi khuẩn mà mắt thường không nhìn thấy!
+MT: Nắm được: đặc điểm của vi khuẩn; ích lợi và tác hại.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đặc điểm của vi khuẩn
+- Vi khuẩn **rất nhỏ**, có ở **khắp nơi**: đất, nước, không khí, thức ăn, trên da và trong ruột người.
+HINH: 5-khtn/b18-1.svg | Các bước rửa tay đúng cách.
+LT: 2. Ích lợi và tác hại
+- Có vi khuẩn **có ích** (lên men, phân hủy xác sinh vật) và vi khuẩn **có hại** (gây bệnh).
+LT: 3. Ghi nhớ nhanh
+- **Kích thước**: rất nhỏ, chỉ thấy qua kính hiển vi.
+- **Nơi sống**: đất, nước, không khí, cơ thể người.
+- **Vi khuẩn có ích**: làm sữa chua, phân hủy rác.
+- **Vi khuẩn có hại**: gây bệnh, hỏng thức ăn.
+- **Rửa tay**: loại bỏ vi khuẩn.
+HINH: 5-khtn/b18-2.svg | Tóm tắt bằng hình: Kích thước, Nơi sống, Vi khuẩn có ích, Vi khuẩn có hại, Rửa tay.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Kích thước”? Nêu một ví dụ.
+B: Nhớ lại: Kích thước – rất nhỏ, chỉ thấy qua kính hiển vi.
+KQ: Kích thước: rất nhỏ, chỉ thấy qua kính hiển vi.
+GN: Kích thước: rất nhỏ, chỉ thấy qua kính hiển vi.
+GN: Nơi sống: đất, nước, không khí, cơ thể người.
+GN: Vi khuẩn có ích: làm sữa chua, phân hủy rác.
+Q: mc | Muốn quan sát vi khuẩn phải dùng:
+A) Kính lúp thường
+B) Kính hiển vi *
+C) Kính râm
+D) Mắt thường
+E: Vi khuẩn vô cùng nhỏ.
+Q: mc | Vi khuẩn sống ở đâu?
+A) Chỉ trong nước
+B) Chỉ trên rác
+C) Khắp nơi *
+D) Chỉ trong đất
+E: Đất, nước, không khí, cơ thể đều có vi khuẩn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vi khuẩn có hại | gây bệnh, hỏng thức ăn
+2) Vi khuẩn có ích | làm sữa chua, phân hủy rác
+3) Nơi sống | đất, nước, không khí, cơ thể người
+4) Rửa tay | loại bỏ vi khuẩn
+5) Kích thước | rất nhỏ, chỉ thấy qua kính hiển vi
+E: Vi khuẩn có hại – gây bệnh, hỏng thức ăn; Vi khuẩn có ích – làm sữa chua, phân hủy rác; Nơi sống – đất, nước, không khí, cơ thể người; Rửa tay – loại bỏ vi khuẩn; Kích thước – rất nhỏ, chỉ thấy qua kính hiển vi.
+Q: tf | Đúng hay sai?
+a) Nơi sống: gây bệnh, hỏng thức ăn. | S
+b) Kích thước: rất nhỏ, chỉ thấy qua kính hiển vi. | Đ
+c) Vi khuẩn có hại: gây bệnh, hỏng thức ăn. | Đ
+d) Vi khuẩn có ích: loại bỏ vi khuẩn. | S
+E: Sửa lại – Nơi sống: đất, nước, không khí, cơ thể người; Vi khuẩn có ích: làm sữa chua, phân hủy rác.
+Q: sa | Rửa tay với nước sạch và gì để loại bỏ vi khuẩn?
+ANS: xà phòng
+E: Xà phòng giúp cuốn trôi vi khuẩn.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước rửa tay đúng cách:
+1) Làm ướt tay, lấy xà phòng
+2) Chà lòng, mu bàn tay, kẽ ngón
+3) Xả sạch dưới vòi nước
+4) Lau khô tay
+E: Rửa tay ít nhất 20 – 30 giây.
+
 ### Bài 19. Vi khuẩn có ích trong chế biến thực phẩm
+// @soan
+> Hộp sữa chua, đĩa dưa muối thơm ngon đều nhờ những vi khuẩn tốt bụng.
+MT: Nắm được: vi khuẩn trong chế biến thực phẩm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vi khuẩn trong chế biến thực phẩm
+- **Vi khuẩn lac-tic** lên men tạo vị chua cho **sữa chua, dưa muối, nem chua**; vi khuẩn a-xê-tic làm **giấm**.
+HINH: 5-khtn/b19-1.svg | Các bước làm sữa chua.
+LT: 2. Ghi nhớ nhanh
+- **Vi khuẩn lac-tic**: làm sữa chua, muối dưa, cà.
+- **Lên men**: vi khuẩn biến đổi đường thành a-xít.
+- **Giấm**: nhờ vi khuẩn a-xê-tic.
+- **Lợi ích**: giúp tiêu hóa tốt, bảo quản thực phẩm.
+HINH: 5-khtn/b19-2.svg | Tóm tắt bằng hình: Vi khuẩn lac-tic, Lên men, Giấm, Lợi ích.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vi khuẩn lac-tic”? Nêu một ví dụ.
+B: Nhớ lại: Vi khuẩn lac-tic – làm sữa chua, muối dưa, cà.
+KQ: Vi khuẩn lac-tic: làm sữa chua, muối dưa, cà.
+GN: Vi khuẩn lac-tic: làm sữa chua, muối dưa, cà.
+GN: Lên men: vi khuẩn biến đổi đường thành a-xít.
+GN: Giấm: nhờ vi khuẩn a-xê-tic.
+Q: mc | Khi làm sữa chua, cần ủ ấm để:
+A) Diệt hết vi khuẩn
+B) Sữa bay hơi
+C) Sữa đông đá
+D) Vi khuẩn lac-tic phát triển *
+E: Nhiệt độ khoảng 40°C thích hợp cho vi khuẩn lac-tic.
+Q: mc | Món nào làm nhờ vi khuẩn lac-tic?
+A) Cơm trắng
+B) Trứng luộc
+C) Dưa cải muối *
+D) Nước cam ép
+E: Rau cải lên men chua.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vi khuẩn lac-tic | làm sữa chua, muối dưa, cà
+2) Giấm | nhờ vi khuẩn a-xê-tic
+3) Lên men | vi khuẩn biến đổi đường thành a-xít
+4) Lợi ích | giúp tiêu hóa tốt, bảo quản thực phẩm
+E: Vi khuẩn lac-tic – làm sữa chua, muối dưa, cà; Giấm – nhờ vi khuẩn a-xê-tic; Lên men – vi khuẩn biến đổi đường thành a-xít; Lợi ích – giúp tiêu hóa tốt, bảo quản thực phẩm.
+Q: tf | Đúng hay sai?
+a) Vi khuẩn lac-tic: nhờ vi khuẩn a-xê-tic. | S
+b) Giấm: nhờ vi khuẩn a-xê-tic. | Đ
+c) Lợi ích: giúp tiêu hóa tốt, bảo quản thực phẩm. | Đ
+d) Lên men: làm sữa chua, muối dưa, cà. | S
+E: Sửa lại – Vi khuẩn lac-tic: làm sữa chua, muối dưa, cà; Lên men: vi khuẩn biến đổi đường thành a-xít.
+Q: sa | Không pha sữa với nước đang sôi rồi cho ngay sữa chua cái vì sẽ làm chết gì?
+ANS: vi khuẩn || vi khuẩn lac-tic || vi khuẩn có ích
+E: Nhiệt độ quá cao diệt vi khuẩn.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước làm sữa chua:
+1) Pha sữa với nước ấm
+2) Trộn thêm một hộp sữa chua cái
+3) Rót ra hũ và ủ ấm 6 – 8 giờ
+4) Cho vào tủ lạnh
+E: Sữa chua cái cung cấp vi khuẩn lac-tic.
+
 ### Bài 20. Vi khuẩn gây bệnh ở người và cách phòng tránh
+// @soan
+> Bệnh tả, lao, sâu răng do vi khuẩn gây ra. Phòng bệnh thế nào?
+MT: Nắm được: một số bệnh do vi khuẩn; cách phòng tránh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Một số bệnh do vi khuẩn
+- **Tả, lao, sâu răng, uốn ván…** lây qua đường tiêu hóa, hô hấp hoặc vết thương.
+LT: 2. Cách phòng tránh
+- Giữ vệ sinh cá nhân, môi trường; ăn chín uống sôi; **tiêm chủng** đầy đủ; đánh răng hai lần mỗi ngày; đi khám khi có dấu hiệu bệnh.
+LT: 3. Ghi nhớ nhanh
+- **Bệnh tả**: tiêu chảy, mất nước, lây qua ăn uống.
+- **Bệnh lao phổi**: ho kéo dài, lây qua hô hấp.
+- **Sâu răng**: vi khuẩn phá men răng.
+- **Phòng bệnh tiêu hóa**: ăn chín, uống sôi, rửa tay.
+- **Phòng bệnh hô hấp**: đeo khẩu trang, tiêm vắc-xin.
+HINH: 5-khtn/b20-1.svg | Tóm tắt bằng hình: Bệnh tả, Bệnh lao phổi, Sâu răng, Phòng bệnh tiêu hóa, Phòng bệnh hô hấp.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Bệnh tả”? Nêu một ví dụ.
+B: Nhớ lại: Bệnh tả – tiêu chảy, mất nước, lây qua ăn uống.
+KQ: Bệnh tả: tiêu chảy, mất nước, lây qua ăn uống.
+GN: Bệnh tả: tiêu chảy, mất nước, lây qua ăn uống.
+GN: Bệnh lao phổi: ho kéo dài, lây qua hô hấp.
+GN: Sâu răng: vi khuẩn phá men răng.
+Q: mc | Bệnh tả lây chủ yếu qua đường:
+A) Tiêu hóa *
+B) Hô hấp
+C) Mắt
+D) Da
+E: Vi khuẩn tả theo thức ăn, nước uống nhiễm bẩn vào cơ thể.
+Q: mc | Cách phòng sâu răng tốt nhất là:
+A) Ăn nhiều kẹo
+B) Uống nước đá
+C) Không cần đánh răng
+D) Đánh răng sau ăn, hạn chế đồ ngọt *
+E: Đường là thức ăn của vi khuẩn gây sâu răng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Sâu răng | vi khuẩn phá men răng
+2) Bệnh lao phổi | ho kéo dài, lây qua hô hấp
+3) Phòng bệnh tiêu hóa | ăn chín, uống sôi, rửa tay
+4) Bệnh tả | tiêu chảy, mất nước, lây qua ăn uống
+5) Phòng bệnh hô hấp | đeo khẩu trang, tiêm vắc-xin
+E: Sâu răng – vi khuẩn phá men răng; Bệnh lao phổi – ho kéo dài, lây qua hô hấp; Phòng bệnh tiêu hóa – ăn chín, uống sôi, rửa tay; Bệnh tả – tiêu chảy, mất nước, lây qua ăn uống; Phòng bệnh hô hấp – đeo khẩu trang, tiêm vắc-xin.
+Q: tf | Đúng hay sai?
+a) Sâu răng: tiêu chảy, mất nước, lây qua ăn uống. | S
+b) Phòng bệnh tiêu hóa: ăn chín, uống sôi, rửa tay. | Đ
+c) Bệnh tả: ho kéo dài, lây qua hô hấp. | S
+d) Bệnh lao phổi: ho kéo dài, lây qua hô hấp. | Đ
+E: Sửa lại – Sâu răng: vi khuẩn phá men răng; Bệnh tả: tiêu chảy, mất nước, lây qua ăn uống.
+Q: sa | Nên đánh răng ít nhất mấy lần mỗi ngày?
+ANS: 2 || 2 lần || hai lần
+E: Buổi sáng và trước khi đi ngủ.
+
 ### Bài 21. Ôn tập chủ đề Vi khuẩn
+// @soan
+> Ôn lại vi khuẩn có ích, vi khuẩn gây bệnh và cách phòng tránh.
+MT: Hệ thống hóa kiến thức: vi khuẩn xung quanh chúng ta; vi khuẩn có ích trong chế biến thực phẩm; vi khuẩn gây bệnh ở người và cách phòng tránh.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Vi khuẩn xung quanh chúng ta
+- **Kích thước**: rất nhỏ, chỉ thấy qua kính hiển vi.
+- **Nơi sống**: đất, nước, không khí, cơ thể người.
+- **Vi khuẩn có ích**: làm sữa chua, phân hủy rác.
+- **Vi khuẩn có hại**: gây bệnh, hỏng thức ăn.
+- **Rửa tay**: loại bỏ vi khuẩn.
+HINH: 5-khtn/b21-1.svg | Tóm tắt bằng hình: Kích thước, Nơi sống, Vi khuẩn có ích, Vi khuẩn có hại, Rửa tay.
+LT: 2. Vi khuẩn có ích trong chế biến thực phẩm
+- **Vi khuẩn lac-tic**: làm sữa chua, muối dưa, cà.
+- **Lên men**: vi khuẩn biến đổi đường thành a-xít.
+- **Giấm**: nhờ vi khuẩn a-xê-tic.
+- **Lợi ích**: giúp tiêu hóa tốt, bảo quản thực phẩm.
+HINH: 5-khtn/b21-2.svg | Tóm tắt bằng hình: Vi khuẩn lac-tic, Lên men, Giấm, Lợi ích.
+LT: 3. Vi khuẩn gây bệnh ở người và cách phòng tránh
+- **Bệnh tả**: tiêu chảy, mất nước, lây qua ăn uống.
+- **Bệnh lao phổi**: ho kéo dài, lây qua hô hấp.
+- **Sâu răng**: vi khuẩn phá men răng.
+- **Phòng bệnh tiêu hóa**: ăn chín, uống sôi, rửa tay.
+- **Phòng bệnh hô hấp**: đeo khẩu trang, tiêm vắc-xin.
+HINH: 5-khtn/b21-3.svg | Tóm tắt bằng hình: Bệnh tả, Bệnh lao phổi, Sâu răng, Phòng bệnh tiêu hóa, Phòng bệnh hô hấp.
+DB: Dạng 1. Vi khuẩn xung quanh chúng ta
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vi khuẩn có ích trong chế biến thực phẩm
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Vi khuẩn gây bệnh ở người và cách phòng tránh
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Kích thước”? Nêu một ví dụ.
+B: Nhớ lại: Kích thước – rất nhỏ, chỉ thấy qua kính hiển vi.
+KQ: Kích thước: rất nhỏ, chỉ thấy qua kính hiển vi.
+VD: Em hiểu thế nào về “Vi khuẩn lac-tic”? Nêu một ví dụ.
+B: Nhớ lại: Vi khuẩn lac-tic – làm sữa chua, muối dưa, cà.
+KQ: Vi khuẩn lac-tic: làm sữa chua, muối dưa, cà.
+VD: Em hiểu thế nào về “Bệnh tả”? Nêu một ví dụ.
+B: Nhớ lại: Bệnh tả – tiêu chảy, mất nước, lây qua ăn uống.
+KQ: Bệnh tả: tiêu chảy, mất nước, lây qua ăn uống.
+GN: Kích thước: rất nhỏ, chỉ thấy qua kính hiển vi.
+GN: Vi khuẩn lac-tic: làm sữa chua, muối dưa, cà.
+GN: Bệnh tả: tiêu chảy, mất nước, lây qua ăn uống.
+Q: mc | Muốn quan sát vi khuẩn phải dùng:
+A) Kính lúp thường
+B) Kính hiển vi *
+C) Kính râm
+D) Mắt thường
+E: Vi khuẩn vô cùng nhỏ.
+Q: tf | Đúng hay sai?
+a) Vi khuẩn lac-tic: nhờ vi khuẩn a-xê-tic. | S
+b) Giấm: nhờ vi khuẩn a-xê-tic. | Đ
+c) Lợi ích: giúp tiêu hóa tốt, bảo quản thực phẩm. | Đ
+d) Lên men: làm sữa chua, muối dưa, cà. | S
+E: Sửa lại – Vi khuẩn lac-tic: làm sữa chua, muối dưa, cà; Lên men: vi khuẩn biến đổi đường thành a-xít.
+Q: sa | Nên đánh răng ít nhất mấy lần mỗi ngày?
+ANS: 2 || 2 lần || hai lần
+E: Buổi sáng và trước khi đi ngủ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vi khuẩn có hại | gây bệnh, hỏng thức ăn
+2) Vi khuẩn có ích | làm sữa chua, phân hủy rác
+3) Nơi sống | đất, nước, không khí, cơ thể người
+4) Rửa tay | loại bỏ vi khuẩn
+5) Kích thước | rất nhỏ, chỉ thấy qua kính hiển vi
+E: Vi khuẩn có hại – gây bệnh, hỏng thức ăn; Vi khuẩn có ích – làm sữa chua, phân hủy rác; Nơi sống – đất, nước, không khí, cơ thể người; Rửa tay – loại bỏ vi khuẩn; Kích thước – rất nhỏ, chỉ thấy qua kính hiển vi.
+Q: mc | Món nào làm nhờ vi khuẩn lac-tic?
+A) Cơm trắng
+B) Trứng luộc
+C) Dưa cải muối *
+D) Nước cam ép
+E: Rau cải lên men chua.
+Q: sa | Rửa tay với nước sạch và gì để loại bỏ vi khuẩn?
+ANS: xà phòng
+E: Xà phòng giúp cuốn trôi vi khuẩn.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước rửa tay đúng cách:
+1) Làm ướt tay, lấy xà phòng
+2) Chà lòng, mu bàn tay, kẽ ngón
+3) Xả sạch dưới vòi nước
+4) Lau khô tay
+E: Rửa tay ít nhất 20 – 30 giây.
+Q: mc | Khi làm sữa chua, cần ủ ấm để:
+A) Diệt hết vi khuẩn
+B) Sữa bay hơi
+C) Sữa đông đá
+D) Vi khuẩn lac-tic phát triển *
+E: Nhiệt độ khoảng 40°C thích hợp cho vi khuẩn lac-tic.
+Q: tf | Đúng hay sai?
+a) Sâu răng: tiêu chảy, mất nước, lây qua ăn uống. | S
+b) Phòng bệnh tiêu hóa: ăn chín, uống sôi, rửa tay. | Đ
+c) Bệnh tả: ho kéo dài, lây qua hô hấp. | S
+d) Bệnh lao phổi: ho kéo dài, lây qua hô hấp. | Đ
+E: Sửa lại – Sâu răng: vi khuẩn phá men răng; Bệnh tả: tiêu chảy, mất nước, lây qua ăn uống.
+
 ## Chủ đề 5. Con người và sức khỏe
 ### Bài 22. Sự hình thành cơ thể người
+// @soan
+> Em được sinh ra như thế nào? Mỗi người đều bắt đầu từ một tế bào nhỏ xíu.
+MT: Nắm được: sự hình thành cơ thể người; ý nghĩa của sự sinh sản.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự hình thành cơ thể người
+- Trứng của mẹ kết hợp với tinh trùng của bố (**thụ tinh**) tạo **hợp tử**, phát triển thành **phôi**, rồi **bào thai**; sau khoảng **9 tháng** em bé ra đời.
+HINH: 5-khtn/b22-1.svg | Sự hình thành em bé.
+LT: 2. Ý nghĩa của sự sinh sản
+- Nhờ sinh sản mà các **thế hệ** trong gia đình, dòng họ được **duy trì** kế tiếp nhau.
+LT: 3. Ghi nhớ nhanh
+- **Trứng**: tế bào sinh dục của mẹ.
+- **Tinh trùng**: tế bào sinh dục của bố.
+- **Hợp tử**: trứng kết hợp với tinh trùng.
+- **Bào thai**: phát triển trong tử cung của mẹ.
+- **Khoảng 9 tháng**: thời gian mang thai.
+HINH: 5-khtn/b22-2.svg | Tóm tắt bằng hình: Trứng, Tinh trùng, Hợp tử, Bào thai, Khoảng 9 tháng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Trứng”? Nêu một ví dụ.
+B: Nhớ lại: Trứng – tế bào sinh dục của mẹ.
+KQ: Trứng: tế bào sinh dục của mẹ.
+GN: Trứng: tế bào sinh dục của mẹ.
+GN: Tinh trùng: tế bào sinh dục của bố.
+GN: Hợp tử: trứng kết hợp với tinh trùng.
+Q: mc | Bào thai phát triển ở đâu?
+A) Trong dạ dày
+B) Trong tử cung của mẹ *
+C) Trong phổi
+D) Trong tim
+E: Tử cung nuôi dưỡng, bảo vệ thai nhi.
+Q: mc | Nhờ đâu các thế hệ trong gia đình nối tiếp nhau?
+A) Sự tiêu hóa
+B) Sự sinh sản *
+C) Sự hô hấp
+D) Sự vận động
+E: Sinh sản tạo ra thế hệ mới.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hợp tử | trứng kết hợp với tinh trùng
+2) Trứng | tế bào sinh dục của mẹ
+3) Bào thai | phát triển trong tử cung của mẹ
+4) Khoảng 9 tháng | thời gian mang thai
+5) Tinh trùng | tế bào sinh dục của bố
+E: Hợp tử – trứng kết hợp với tinh trùng; Trứng – tế bào sinh dục của mẹ; Bào thai – phát triển trong tử cung của mẹ; Khoảng 9 tháng – thời gian mang thai; Tinh trùng – tế bào sinh dục của bố.
+Q: tf | Đúng hay sai?
+a) Bào thai: phát triển trong tử cung của mẹ. | Đ
+b) Hợp tử: phát triển trong tử cung của mẹ. | S
+c) Tinh trùng: thời gian mang thai. | S
+d) Khoảng 9 tháng: thời gian mang thai. | Đ
+E: Sửa lại – Hợp tử: trứng kết hợp với tinh trùng; Tinh trùng: tế bào sinh dục của bố.
+Q: sa | Thời gian mang thai của người mẹ khoảng mấy tháng?
+ANS: 9 || 9 tháng
+E: Khoảng 9 tháng.
+Q: ord | Sắp xếp theo đúng thứ tự – Sự hình thành em bé:
+1) Trứng gặp tinh trùng
+2) Hợp tử
+3) Phôi rồi bào thai trong tử cung
+4) Em bé chào đời
+E: Khoảng 9 tháng.
+TL: Em cần làm gì để giúp đỡ mẹ (hoặc người thân) khi đang mang thai?
+MAU: Giúp làm việc nhà, xách đồ nặng.
+MAU: Nói năng nhẹ nhàng, quan tâm mẹ.
+MAU: Nhắc mẹ ăn uống đủ chất, đi khám thai.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 23. Các giai đoạn phát triển chính của con người
+// @soan
+> Từ em bé sơ sinh đến ông bà tóc bạc – con người trải qua những giai đoạn nào?
+MT: Nắm được: bốn giai đoạn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bốn giai đoạn
+- **Tuổi ấu thơ, vị thành niên, trưởng thành, tuổi già**; mỗi giai đoạn có đặc điểm riêng.
+HINH: 5-khtn/b23-1.svg | Các giai đoạn phát triển của con người.
+LT: 2. Ghi nhớ nhanh
+- **Tuổi ấu thơ**: dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh.
+- **Tuổi vị thành niên**: 10 đến 19 tuổi, có dậy thì.
+- **Tuổi trưởng thành**: 20 đến 60 tuổi, chịu trách nhiệm.
+- **Tuổi già**: trên 60 tuổi, sức khỏe giảm dần.
+HINH: 5-khtn/b23-2.svg | Tóm tắt bằng hình: Tuổi ấu thơ, Tuổi vị thành niên, Tuổi trưởng thành, Tuổi già.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tuổi ấu thơ”? Nêu một ví dụ.
+B: Nhớ lại: Tuổi ấu thơ – dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh.
+KQ: Tuổi ấu thơ: dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh.
+GN: Tuổi ấu thơ: dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh.
+GN: Tuổi vị thành niên: 10 đến 19 tuổi, có dậy thì.
+GN: Tuổi trưởng thành: 20 đến 60 tuổi, chịu trách nhiệm.
+Q: mc | Em học lớp 5 (10 – 11 tuổi) đang ở giai đoạn:
+A) Tuổi trưởng thành
+B) Tuổi già
+C) Tuổi vị thành niên *
+D) Sơ sinh
+E: Vị thành niên từ 10 đến 19 tuổi.
+Q: mc | Đặc điểm của tuổi già là:
+A) Lớn rất nhanh
+B) Sức khỏe giảm, có nhiều kinh nghiệm sống *
+C) Mới tập đi
+D) Bắt đầu dậy thì
+E: Cần được con cháu chăm sóc.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tuổi trưởng thành | 20 đến 60 tuổi, chịu trách nhiệm
+2) Tuổi già | trên 60 tuổi, sức khỏe giảm dần
+3) Tuổi vị thành niên | 10 đến 19 tuổi, có dậy thì
+4) Tuổi ấu thơ | dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh
+E: Tuổi trưởng thành – 20 đến 60 tuổi, chịu trách nhiệm; Tuổi già – trên 60 tuổi, sức khỏe giảm dần; Tuổi vị thành niên – 10 đến 19 tuổi, có dậy thì; Tuổi ấu thơ – dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh.
+Q: tf | Đúng hay sai?
+a) Tuổi ấu thơ: 10 đến 19 tuổi, có dậy thì. | S
+b) Tuổi vị thành niên: 20 đến 60 tuổi, chịu trách nhiệm. | S
+c) Tuổi già: trên 60 tuổi, sức khỏe giảm dần. | Đ
+d) Tuổi trưởng thành: 20 đến 60 tuổi, chịu trách nhiệm. | Đ
+E: Sửa lại – Tuổi ấu thơ: dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh; Tuổi vị thành niên: 10 đến 19 tuổi, có dậy thì.
+Q: sa | Giai đoạn nào con người lớn nhanh và phụ thuộc hoàn toàn vào bố mẹ?
+ANS: ấu thơ || tuổi ấu thơ
+E: Tuổi ấu thơ.
+Q: ord | Sắp xếp theo đúng thứ tự – Các giai đoạn phát triển của con người:
+1) Tuổi ấu thơ
+2) Tuổi vị thành niên
+3) Tuổi trưởng thành
+4) Tuổi già
+E: Theo thứ tự tuổi.
+
 ### Bài 24. Nam và nữ
+// @soan
+> Nam cũng nấu ăn giỏi, nữ cũng làm phi công. Điều gì do sinh học, điều gì do xã hội?
+MT: Nắm được: phân biệt; tôn trọng bạn cùng giới và khác giới.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phân biệt
+- **Đặc điểm sinh học**: nam có tinh trùng, nữ mang thai, sinh con, cho con bú.
+- **Đặc điểm xã hội**: tính cách, sở thích, nghề nghiệp, trang phục, cách làm việc nhà – cả nam và nữ đều có thể có.
+LT: 2. Tôn trọng bạn cùng giới và khác giới
+- Không trêu chọc, không phân biệt; giúp đỡ nhau trong học tập, sinh hoạt.
+LT: 3. Ghi nhớ nhanh
+- **Đặc điểm sinh học**: có từ khi sinh ra, không thay đổi: cơ quan sinh dục.
+- **Đặc điểm xã hội**: hình thành trong cuộc sống, có thể thay đổi.
+- **Tôn trọng**: không phân biệt đối xử nam, nữ.
+- **Bình đẳng**: cùng học tập, làm việc nhà.
+HINH: 5-khtn/b24-1.svg | Tóm tắt bằng hình: Đặc điểm sinh học, Đặc điểm xã hội, Tôn trọng, Bình đẳng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Đặc điểm sinh học”? Nêu một ví dụ.
+B: Nhớ lại: Đặc điểm sinh học – có từ khi sinh ra, không thay đổi: cơ quan sinh dục.
+KQ: Đặc điểm sinh học: có từ khi sinh ra, không thay đổi: cơ quan sinh dục.
+GN: Đặc điểm sinh học: có từ khi sinh ra, không thay đổi: cơ quan sinh dục.
+GN: Đặc điểm xã hội: hình thành trong cuộc sống, có thể thay đổi.
+GN: Tôn trọng: không phân biệt đối xử nam, nữ.
+Q: mc | Đặc điểm nào là đặc điểm sinh học?
+A) Nữ để tóc dài
+B) Nữ có thể mang thai *
+C) Nam thích đá bóng
+D) Nữ làm y tá
+E: Mang thai là đặc điểm sinh học của nữ.
+Q: mc | Bạn nam trong lớp thích múa. Em nên:
+A) Trêu chọc bạn
+B) Bảo bạn không được múa
+C) Tôn trọng, cổ vũ bạn *
+D) Xa lánh bạn
+E: Sở thích không phụ thuộc giới tính.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bình đẳng | cùng học tập, làm việc nhà
+2) Đặc điểm xã hội | hình thành trong cuộc sống, có thể thay đổi
+3) Tôn trọng | không phân biệt đối xử nam, nữ
+4) Đặc điểm sinh học | có từ khi sinh ra, không thay đổi: cơ quan sinh dục
+E: Bình đẳng – cùng học tập, làm việc nhà; Đặc điểm xã hội – hình thành trong cuộc sống, có thể thay đổi; Tôn trọng – không phân biệt đối xử nam, nữ; Đặc điểm sinh học – có từ khi sinh ra, không thay đổi: cơ quan sinh dục.
+Q: tf | Đúng hay sai?
+a) Bình đẳng: cùng học tập, làm việc nhà. | Đ
+b) Tôn trọng: cùng học tập, làm việc nhà. | S
+c) Đặc điểm sinh học: có từ khi sinh ra, không thay đổi: cơ quan sinh dục. | Đ
+d) Đặc điểm xã hội: có từ khi sinh ra, không thay đổi: cơ quan sinh dục. | S
+E: Sửa lại – Tôn trọng: không phân biệt đối xử nam, nữ; Đặc điểm xã hội: hình thành trong cuộc sống, có thể thay đổi.
+Q: sa | Nấu ăn, rửa bát là việc của riêng phụ nữ. Đúng hay sai?
+ANS: sai
+E: Mọi thành viên đều cần chia sẻ việc nhà.
+
 ### Bài 25. Chăm sóc sức khỏe tuổi dậy thì
+// @soan
+> Tuổi dậy thì cơ thể thay đổi nhanh. Đó là điều bình thường – hãy biết chăm sóc bản thân!
+MT: Nắm được: thay đổi ở tuổi dậy thì; chăm sóc sức khỏe.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Thay đổi ở tuổi dậy thì
+- Cơ thể **cao nhanh, nặng hơn**, da tiết nhiều mồ hôi, dầu; cơ quan sinh dục phát triển; tâm lí dễ vui buồn. Đây là thay đổi **bình thường**.
+LT: 2. Chăm sóc sức khỏe
+- Giữ vệ sinh cơ thể, nhất là cơ quan sinh dục; ăn đủ chất; tập thể thao; ngủ đủ; tránh thuốc lá, rượu bia; trao đổi với bố mẹ, thầy cô.
+LT: 3. Ghi nhớ nhanh
+- **Tuổi dậy thì**: nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi.
+- **Vệ sinh cá nhân**: tắm gội, thay đồ lót hằng ngày.
+- **Ăn uống**: đủ chất, hạn chế đồ ngọt, nước có ga.
+- **Vận động, ngủ đủ**: giúp cao lớn.
+- **Tâm lí**: chia sẻ khi lo lắng, buồn vui thất thường.
+HINH: 5-khtn/b25-1.svg | Tóm tắt bằng hình: Tuổi dậy thì, Vệ sinh cá nhân, Ăn uống, Vận động, ngủ đủ, Tâm lí.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tuổi dậy thì”? Nêu một ví dụ.
+B: Nhớ lại: Tuổi dậy thì – nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi.
+KQ: Tuổi dậy thì: nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi.
+GN: Tuổi dậy thì: nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi.
+GN: Vệ sinh cá nhân: tắm gội, thay đồ lót hằng ngày.
+GN: Ăn uống: đủ chất, hạn chế đồ ngọt, nước có ga.
+Q: mc | Ở tuổi dậy thì, da mặt nhiều dầu, em nên:
+A) Nặn mụn bằng tay
+B) Rửa mặt sạch hằng ngày *
+C) Không rửa mặt
+D) Bôi thật nhiều phấn
+E: Giữ da sạch giúp giảm mụn.
+Q: mc | Khi lo lắng về thay đổi của cơ thể, em nên:
+A) Giấu kín
+B) Tìm thông tin không rõ nguồn
+C) Hỏi bố mẹ, thầy cô, nhân viên y tế *
+D) Nhịn ăn
+E: Người lớn tin cậy sẽ giúp em.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ăn uống | đủ chất, hạn chế đồ ngọt, nước có ga
+2) Tâm lí | chia sẻ khi lo lắng, buồn vui thất thường
+3) Vận động, ngủ đủ | giúp cao lớn
+4) Tuổi dậy thì | nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi
+5) Vệ sinh cá nhân | tắm gội, thay đồ lót hằng ngày
+E: Ăn uống – đủ chất, hạn chế đồ ngọt, nước có ga; Tâm lí – chia sẻ khi lo lắng, buồn vui thất thường; Vận động, ngủ đủ – giúp cao lớn; Tuổi dậy thì – nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi; Vệ sinh cá nhân – tắm gội, thay đồ lót hằng ngày.
+Q: tf | Đúng hay sai?
+a) Tâm lí: chia sẻ khi lo lắng, buồn vui thất thường. | Đ
+b) Vận động, ngủ đủ: giúp cao lớn. | Đ
+c) Tuổi dậy thì: giúp cao lớn. | S
+d) Vệ sinh cá nhân: nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi. | S
+E: Sửa lại – Tuổi dậy thì: nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi; Vệ sinh cá nhân: tắm gội, thay đồ lót hằng ngày.
+Q: sa | Đồ lót cần thay mấy lần mỗi ngày?
+ANS: 1 || 1 lần || ít nhất 1 lần
+E: Thay hằng ngày để giữ vệ sinh.
+
 ### Bài 26. Phòng tránh bị xâm hại
+// @soan
+> Em có quyền được an toàn. Nhận biết nguy cơ và biết cách tự bảo vệ là kĩ năng rất quan trọng.
+MT: Nắm được: nhận biết nguy cơ; cách ứng phó.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nhận biết nguy cơ
+- Ở một mình nơi vắng vẻ; nhận quà, đi nhờ xe **người lạ**; có người nhìn, chạm vào **vùng riêng tư** hoặc bảo em **giữ bí mật**.
+- Người gây hại có thể là người lạ hoặc **người quen**.
+HINH: 5-khtn/b26-1.svg | Khi có nguy cơ bị xâm hại.
+LT: 2. Cách ứng phó
+- **Nói không – rời đi – kể lại**. Em **không có lỗi**; hãy kể với người em tin tưởng, nếu chưa được giúp thì kể tiếp với người khác.
+- Không gửi ảnh, thông tin cá nhân cho người lạ trên mạng.
+LT: 3. Ghi nhớ nhanh
+- **Quyền được an toàn**: không ai được làm tổn hại cơ thể em.
+- **Nói “Không!”**: kiên quyết từ chối, hét to.
+- **Rời đi**: chạy đến nơi đông người.
+- **Kể lại**: với người lớn tin cậy cho đến khi được giúp.
+- **Tổng đài 111**: bảo vệ trẻ em, miễn phí, 24/24 giờ.
+HINH: 5-khtn/b26-2.svg | Tóm tắt bằng hình: Quyền được an toàn, Nói “Không!”, Rời đi, Kể lại, Tổng đài 111.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Quyền được an toàn”? Nêu một ví dụ.
+B: Nhớ lại: Quyền được an toàn – không ai được làm tổn hại cơ thể em.
+KQ: Quyền được an toàn: không ai được làm tổn hại cơ thể em.
+GN: Quyền được an toàn: không ai được làm tổn hại cơ thể em.
+GN: Nói “Không!”: kiên quyết từ chối, hét to.
+GN: Rời đi: chạy đến nơi đông người.
+Q: mc | Người quen trên mạng rủ em gặp riêng, em nên:
+A) Đi gặp một mình
+B) Từ chối và báo cho bố mẹ *
+C) Gửi địa chỉ nhà
+D) Giấu bố mẹ
+E: Người trên mạng có thể không như họ nói.
+Q: mc | Nếu không may bị xâm hại, điều nào đúng?
+A) Đó là lỗi của em
+B) Em không có lỗi và cần kể với người tin cậy *
+C) Phải giữ bí mật
+D) Không ai giúp được
+E: Kể ra để được bảo vệ, chăm sóc.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tổng đài 111 | bảo vệ trẻ em, miễn phí, 24/24 giờ
+2) Rời đi | chạy đến nơi đông người
+3) Nói “Không!” | kiên quyết từ chối, hét to
+4) Quyền được an toàn | không ai được làm tổn hại cơ thể em
+5) Kể lại | với người lớn tin cậy cho đến khi được giúp
+E: Tổng đài 111 – bảo vệ trẻ em, miễn phí, 24/24 giờ; Rời đi – chạy đến nơi đông người; Nói “Không!” – kiên quyết từ chối, hét to; Quyền được an toàn – không ai được làm tổn hại cơ thể em; Kể lại – với người lớn tin cậy cho đến khi được giúp.
+Q: tf | Đúng hay sai?
+a) Nói “Không!”: không ai được làm tổn hại cơ thể em. | S
+b) Rời đi: chạy đến nơi đông người. | Đ
+c) Quyền được an toàn: bảo vệ trẻ em, miễn phí, 24/24 giờ. | S
+d) Kể lại: với người lớn tin cậy cho đến khi được giúp. | Đ
+E: Sửa lại – Nói “Không!”: kiên quyết từ chối, hét to; Quyền được an toàn: không ai được làm tổn hại cơ thể em.
+Q: sa | Số điện thoại Tổng đài quốc gia bảo vệ trẻ em là số nào?
+ANS: 111
+E: Gọi miễn phí, mọi lúc.
+Q: ord | Sắp xếp theo đúng thứ tự – Khi có nguy cơ bị xâm hại:
+1) Nói to “Không!”, hét lên
+2) Rời đi ngay đến nơi đông người
+3) Kể với người lớn tin cậy hoặc gọi 111
+E: Nói không – rời đi – kể lại.
+TL: Vẽ “bàn tay tin cậy”: viết tên 5 người em có thể nhờ giúp đỡ vào 5 ngón tay.
+MAU: Ví dụ: mẹ, bố, bà, cô giáo, chị gái.
+MAU: Ghi nhớ số điện thoại của họ và số 111.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 27. Ôn tập chủ đề Con người và sức khỏe
+// @soan
+> Ôn lại sự phát triển của con người và cách chăm sóc, bảo vệ bản thân.
+MT: Hệ thống hóa kiến thức: sự hình thành cơ thể người; các giai đoạn phát triển chính của con người; nam và nữ; chăm sóc sức khỏe tuổi dậy thì; phòng tránh bị xâm hại.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Sự hình thành cơ thể người
+- **Trứng**: tế bào sinh dục của mẹ.
+- **Tinh trùng**: tế bào sinh dục của bố.
+- **Hợp tử**: trứng kết hợp với tinh trùng.
+- **Bào thai**: phát triển trong tử cung của mẹ.
+- **Khoảng 9 tháng**: thời gian mang thai.
+HINH: 5-khtn/b27-1.svg | Tóm tắt bằng hình: Trứng, Tinh trùng, Hợp tử, Bào thai, Khoảng 9 tháng.
+LT: 2. Các giai đoạn phát triển chính của con người
+- **Tuổi ấu thơ**: dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh.
+- **Tuổi vị thành niên**: 10 đến 19 tuổi, có dậy thì.
+- **Tuổi trưởng thành**: 20 đến 60 tuổi, chịu trách nhiệm.
+- **Tuổi già**: trên 60 tuổi, sức khỏe giảm dần.
+HINH: 5-khtn/b27-2.svg | Tóm tắt bằng hình: Tuổi ấu thơ, Tuổi vị thành niên, Tuổi trưởng thành, Tuổi già.
+LT: 3. Nam và nữ
+- **Đặc điểm sinh học**: có từ khi sinh ra, không thay đổi: cơ quan sinh dục.
+- **Đặc điểm xã hội**: hình thành trong cuộc sống, có thể thay đổi.
+- **Tôn trọng**: không phân biệt đối xử nam, nữ.
+- **Bình đẳng**: cùng học tập, làm việc nhà.
+HINH: 5-khtn/b27-3.svg | Tóm tắt bằng hình: Đặc điểm sinh học, Đặc điểm xã hội, Tôn trọng, Bình đẳng.
+LT: 4. Chăm sóc sức khỏe tuổi dậy thì
+- **Tuổi dậy thì**: nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi.
+- **Vệ sinh cá nhân**: tắm gội, thay đồ lót hằng ngày.
+- **Ăn uống**: đủ chất, hạn chế đồ ngọt, nước có ga.
+- **Vận động, ngủ đủ**: giúp cao lớn.
+- **Tâm lí**: chia sẻ khi lo lắng, buồn vui thất thường.
+LT: 5. Phòng tránh bị xâm hại
+- **Quyền được an toàn**: không ai được làm tổn hại cơ thể em.
+- **Nói “Không!”**: kiên quyết từ chối, hét to.
+- **Rời đi**: chạy đến nơi đông người.
+- **Kể lại**: với người lớn tin cậy cho đến khi được giúp.
+- **Tổng đài 111**: bảo vệ trẻ em, miễn phí, 24/24 giờ.
+DB: Dạng 1. Sự hình thành cơ thể người
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Các giai đoạn phát triển chính của con người
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Nam và nữ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Chăm sóc sức khỏe tuổi dậy thì
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Trứng”? Nêu một ví dụ.
+B: Nhớ lại: Trứng – tế bào sinh dục của mẹ.
+KQ: Trứng: tế bào sinh dục của mẹ.
+VD: Em hiểu thế nào về “Tuổi ấu thơ”? Nêu một ví dụ.
+B: Nhớ lại: Tuổi ấu thơ – dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh.
+KQ: Tuổi ấu thơ: dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh.
+VD: Em hiểu thế nào về “Đặc điểm sinh học”? Nêu một ví dụ.
+B: Nhớ lại: Đặc điểm sinh học – có từ khi sinh ra, không thay đổi: cơ quan sinh dục.
+KQ: Đặc điểm sinh học: có từ khi sinh ra, không thay đổi: cơ quan sinh dục.
+GN: Trứng: tế bào sinh dục của mẹ.
+GN: Tuổi ấu thơ: dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh.
+GN: Đặc điểm sinh học: có từ khi sinh ra, không thay đổi: cơ quan sinh dục.
+GN: Tuổi dậy thì: nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi.
+Q: mc | Bào thai phát triển ở đâu?
+A) Trong dạ dày
+B) Trong tử cung của mẹ *
+C) Trong phổi
+D) Trong tim
+E: Tử cung nuôi dưỡng, bảo vệ thai nhi.
+Q: tf | Đúng hay sai?
+a) Tuổi ấu thơ: 10 đến 19 tuổi, có dậy thì. | S
+b) Tuổi vị thành niên: 20 đến 60 tuổi, chịu trách nhiệm. | S
+c) Tuổi già: trên 60 tuổi, sức khỏe giảm dần. | Đ
+d) Tuổi trưởng thành: 20 đến 60 tuổi, chịu trách nhiệm. | Đ
+E: Sửa lại – Tuổi ấu thơ: dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh; Tuổi vị thành niên: 10 đến 19 tuổi, có dậy thì.
+Q: sa | Nấu ăn, rửa bát là việc của riêng phụ nữ. Đúng hay sai?
+ANS: sai
+E: Mọi thành viên đều cần chia sẻ việc nhà.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ăn uống | đủ chất, hạn chế đồ ngọt, nước có ga
+2) Tâm lí | chia sẻ khi lo lắng, buồn vui thất thường
+3) Vận động, ngủ đủ | giúp cao lớn
+4) Tuổi dậy thì | nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi
+5) Vệ sinh cá nhân | tắm gội, thay đồ lót hằng ngày
+E: Ăn uống – đủ chất, hạn chế đồ ngọt, nước có ga; Tâm lí – chia sẻ khi lo lắng, buồn vui thất thường; Vận động, ngủ đủ – giúp cao lớn; Tuổi dậy thì – nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi; Vệ sinh cá nhân – tắm gội, thay đồ lót hằng ngày.
+Q: mc | Nếu không may bị xâm hại, điều nào đúng?
+A) Đó là lỗi của em
+B) Em không có lỗi và cần kể với người tin cậy *
+C) Phải giữ bí mật
+D) Không ai giúp được
+E: Kể ra để được bảo vệ, chăm sóc.
+Q: sa | Thời gian mang thai của người mẹ khoảng mấy tháng?
+ANS: 9 || 9 tháng
+E: Khoảng 9 tháng.
+Q: ord | Sắp xếp theo đúng thứ tự – Các giai đoạn phát triển của con người:
+1) Tuổi ấu thơ
+2) Tuổi vị thành niên
+3) Tuổi trưởng thành
+4) Tuổi già
+E: Theo thứ tự tuổi.
+Q: mc | Đặc điểm nào là đặc điểm sinh học?
+A) Nữ để tóc dài
+B) Nữ có thể mang thai *
+C) Nam thích đá bóng
+D) Nữ làm y tá
+E: Mang thai là đặc điểm sinh học của nữ.
+Q: tf | Đúng hay sai?
+a) Tâm lí: chia sẻ khi lo lắng, buồn vui thất thường. | Đ
+b) Vận động, ngủ đủ: giúp cao lớn. | Đ
+c) Tuổi dậy thì: giúp cao lớn. | S
+d) Vệ sinh cá nhân: nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi. | S
+E: Sửa lại – Tuổi dậy thì: nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi; Vệ sinh cá nhân: tắm gội, thay đồ lót hằng ngày.
+TL: Vẽ “bàn tay tin cậy”: viết tên 5 người em có thể nhờ giúp đỡ vào 5 ngón tay.
+MAU: Ví dụ: mẹ, bố, bà, cô giáo, chị gái.
+MAU: Ghi nhớ số điện thoại của họ và số 111.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chủ đề 6. Sinh vật và môi trường
 ### Bài 28. Chức năng của môi trường đối với sinh vật
+// @soan
+> Môi trường cho sinh vật nơi ở, thức ăn, và cả nơi chứa chất thải.
+MT: Nắm được: chức năng của môi trường.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chức năng của môi trường
+- Cung cấp **chỗ ở, thức ăn, nước, ánh sáng, không khí, nhiệt độ** thích hợp; **chứa đựng chất thải**; **bảo vệ** sinh vật khỏi tác động từ bên ngoài.
+LT: 2. Ghi nhớ nhanh
+- **Nơi ở**: đất, nước, rừng là nhà của sinh vật.
+- **Cung cấp**: thức ăn, nước, không khí, ánh sáng.
+- **Chứa chất thải**: nhận và phân hủy chất thải.
+- **Bảo vệ**: tầng khí quyển che chắn tia có hại.
+- **Tài nguyên**: than, dầu, gỗ, khoáng sản.
+HINH: 5-khtn/b28-1.svg | Tóm tắt bằng hình: Nơi ở, Cung cấp, Chứa chất thải, Bảo vệ, Tài nguyên.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nơi ở”? Nêu một ví dụ.
+B: Nhớ lại: Nơi ở – đất, nước, rừng là nhà của sinh vật.
+KQ: Nơi ở: đất, nước, rừng là nhà của sinh vật.
+GN: Nơi ở: đất, nước, rừng là nhà của sinh vật.
+GN: Cung cấp: thức ăn, nước, không khí, ánh sáng.
+GN: Chứa chất thải: nhận và phân hủy chất thải.
+Q: mc | Rừng cung cấp cho động vật:
+A) Xăng dầu
+B) Điện
+C) Nhựa
+D) Nơi ở và thức ăn *
+E: Rừng là môi trường sống.
+Q: mc | Nếu chất thải quá nhiều, môi trường sẽ:
+A) Bị ô nhiễm vì không kịp phân hủy *
+B) Sạch hơn
+C) Không đổi
+D) Giàu dinh dưỡng hơn
+E: Khả năng tự làm sạch có giới hạn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bảo vệ | tầng khí quyển che chắn tia có hại
+2) Tài nguyên | than, dầu, gỗ, khoáng sản
+3) Cung cấp | thức ăn, nước, không khí, ánh sáng
+4) Chứa chất thải | nhận và phân hủy chất thải
+5) Nơi ở | đất, nước, rừng là nhà của sinh vật
+E: Bảo vệ – tầng khí quyển che chắn tia có hại; Tài nguyên – than, dầu, gỗ, khoáng sản; Cung cấp – thức ăn, nước, không khí, ánh sáng; Chứa chất thải – nhận và phân hủy chất thải; Nơi ở – đất, nước, rừng là nhà của sinh vật.
+Q: tf | Đúng hay sai?
+a) Tài nguyên: tầng khí quyển che chắn tia có hại. | S
+b) Nơi ở: đất, nước, rừng là nhà của sinh vật. | Đ
+c) Cung cấp: than, dầu, gỗ, khoáng sản. | S
+d) Chứa chất thải: nhận và phân hủy chất thải. | Đ
+E: Sửa lại – Tài nguyên: than, dầu, gỗ, khoáng sản; Cung cấp: thức ăn, nước, không khí, ánh sáng.
+Q: sa | Lớp nào bao quanh Trái Đất, giúp che chắn tia có hại từ Mặt Trời?
+ANS: khí quyển || tầng khí quyển || tầng ô-dôn
+E: Tầng ô-dôn trong khí quyển hấp thụ tia cực tím.
+
 ### Bài 29. Tác động của con người và một số biện pháp bảo vệ môi trường
+// @soan
+> Con người vừa có thể phá hủy, vừa có thể chữa lành thiên nhiên. Em chọn cách nào?
+MT: Nắm được: tác động của con người; biện pháp bảo vệ môi trường.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tác động của con người
+- **Tiêu cực**: ô nhiễm, cạn kiệt tài nguyên, mất cân bằng tự nhiên. **Tích cực**: trồng cây, xử lí nước thải, bảo vệ động vật.
+LT: 2. Biện pháp bảo vệ môi trường
+- Thực hiện **3T: Tiết giảm – Tái sử dụng – Tái chế**; phân loại rác; dùng năng lượng sạch; tuyên truyền mọi người cùng làm.
+LT: 3. Ghi nhớ nhanh
+- **Tác động tiêu cực**: phá rừng, xả thải, săn bắt.
+- **Tác động tích cực**: trồng rừng, lập khu bảo tồn.
+- **Giảm sử dụng**: dùng ít đồ nhựa một lần.
+- **Tái sử dụng**: dùng lại chai lọ, túi vải.
+- **Tái chế**: biến rác thành đồ mới.
+HINH: 5-khtn/b29-1.svg | Tóm tắt bằng hình: Tác động tiêu cực, Tác động tích cực, Giảm sử dụng, Tái sử dụng, Tái chế.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tác động tiêu cực”? Nêu một ví dụ.
+B: Nhớ lại: Tác động tiêu cực – phá rừng, xả thải, săn bắt.
+KQ: Tác động tiêu cực: phá rừng, xả thải, săn bắt.
+GN: Tác động tiêu cực: phá rừng, xả thải, săn bắt.
+GN: Tác động tích cực: trồng rừng, lập khu bảo tồn.
+GN: Giảm sử dụng: dùng ít đồ nhựa một lần.
+Q: mc | Việc nào là tái sử dụng?
+A) Vứt chai nhựa
+B) Đốt chai nhựa
+C) Mua chai mới
+D) Dùng chai nhựa cũ làm chậu cây *
+E: Dùng lại đồ cũ.
+Q: mc | Lập vườn quốc gia nhằm:
+A) Khai thác gỗ
+B) Săn bắn
+C) Xây nhà máy
+D) Bảo tồn động, thực vật *
+E: Bảo vệ đa dạng sinh học.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tái chế | biến rác thành đồ mới
+2) Tái sử dụng | dùng lại chai lọ, túi vải
+3) Giảm sử dụng | dùng ít đồ nhựa một lần
+4) Tác động tiêu cực | phá rừng, xả thải, săn bắt
+5) Tác động tích cực | trồng rừng, lập khu bảo tồn
+E: Tái chế – biến rác thành đồ mới; Tái sử dụng – dùng lại chai lọ, túi vải; Giảm sử dụng – dùng ít đồ nhựa một lần; Tác động tiêu cực – phá rừng, xả thải, săn bắt; Tác động tích cực – trồng rừng, lập khu bảo tồn.
+Q: tf | Đúng hay sai?
+a) Tái chế: dùng ít đồ nhựa một lần. | S
+b) Tái sử dụng: dùng ít đồ nhựa một lần. | S
+c) Tác động tích cực: trồng rừng, lập khu bảo tồn. | Đ
+d) Giảm sử dụng: dùng ít đồ nhựa một lần. | Đ
+E: Sửa lại – Tái chế: biến rác thành đồ mới; Tái sử dụng: dùng lại chai lọ, túi vải.
+Q: sa | Đi chợ nên dùng túi vải hay túi ni lông để bảo vệ môi trường?
+ANS: túi vải
+E: Túi vải dùng được nhiều lần.
+TL: Đề xuất 4 việc lớp em có thể làm để giảm rác thải nhựa.
+MAU: Mang bình nước cá nhân.
+MAU: Phân loại rác, thu gom chai nhựa.
+MAU: Không dùng ống hút, hộp xốp.
+MAU: Làm đồ dùng từ vật liệu tái chế.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 30. Ôn tập chủ đề Sinh vật và môi trường
+// @soan
+> Ôn lại chức năng của môi trường và cách bảo vệ.
+MT: Hệ thống hóa kiến thức: chức năng của môi trường đối với sinh vật; tác động của con người và một số biện pháp bảo vệ môi trường.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Chức năng của môi trường đối với sinh vật
+- **Nơi ở**: đất, nước, rừng là nhà của sinh vật.
+- **Cung cấp**: thức ăn, nước, không khí, ánh sáng.
+- **Chứa chất thải**: nhận và phân hủy chất thải.
+- **Bảo vệ**: tầng khí quyển che chắn tia có hại.
+- **Tài nguyên**: than, dầu, gỗ, khoáng sản.
+HINH: 5-khtn/b30-1.svg | Tóm tắt bằng hình: Nơi ở, Cung cấp, Chứa chất thải, Bảo vệ, Tài nguyên.
+LT: 2. Tác động của con người và một số biện pháp bảo vệ môi trường
+- **Tác động tiêu cực**: phá rừng, xả thải, săn bắt.
+- **Tác động tích cực**: trồng rừng, lập khu bảo tồn.
+- **Giảm sử dụng**: dùng ít đồ nhựa một lần.
+- **Tái sử dụng**: dùng lại chai lọ, túi vải.
+- **Tái chế**: biến rác thành đồ mới.
+HINH: 5-khtn/b30-2.svg | Tóm tắt bằng hình: Tác động tiêu cực, Tác động tích cực, Giảm sử dụng, Tái sử dụng, Tái chế.
+DB: Dạng 1. Chức năng của môi trường đối với sinh vật
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Tác động của con người và một số biện pháp bảo vệ môi trường
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Nơi ở”? Nêu một ví dụ.
+B: Nhớ lại: Nơi ở – đất, nước, rừng là nhà của sinh vật.
+KQ: Nơi ở: đất, nước, rừng là nhà của sinh vật.
+VD: Em hiểu thế nào về “Tác động tiêu cực”? Nêu một ví dụ.
+B: Nhớ lại: Tác động tiêu cực – phá rừng, xả thải, săn bắt.
+KQ: Tác động tiêu cực: phá rừng, xả thải, săn bắt.
+GN: Nơi ở: đất, nước, rừng là nhà của sinh vật.
+GN: Tác động tiêu cực: phá rừng, xả thải, săn bắt.
+Q: mc | Rừng cung cấp cho động vật:
+A) Xăng dầu
+B) Điện
+C) Nhựa
+D) Nơi ở và thức ăn *
+E: Rừng là môi trường sống.
+Q: tf | Đúng hay sai?
+a) Tái chế: dùng ít đồ nhựa một lần. | S
+b) Tái sử dụng: dùng ít đồ nhựa một lần. | S
+c) Tác động tích cực: trồng rừng, lập khu bảo tồn. | Đ
+d) Giảm sử dụng: dùng ít đồ nhựa một lần. | Đ
+E: Sửa lại – Tái chế: biến rác thành đồ mới; Tái sử dụng: dùng lại chai lọ, túi vải.
+Q: sa | Lớp nào bao quanh Trái Đất, giúp che chắn tia có hại từ Mặt Trời?
+ANS: khí quyển || tầng khí quyển || tầng ô-dôn
+E: Tầng ô-dôn trong khí quyển hấp thụ tia cực tím.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tái chế | biến rác thành đồ mới
+2) Tái sử dụng | dùng lại chai lọ, túi vải
+3) Giảm sử dụng | dùng ít đồ nhựa một lần
+4) Tác động tiêu cực | phá rừng, xả thải, săn bắt
+5) Tác động tích cực | trồng rừng, lập khu bảo tồn
+E: Tái chế – biến rác thành đồ mới; Tái sử dụng – dùng lại chai lọ, túi vải; Giảm sử dụng – dùng ít đồ nhựa một lần; Tác động tiêu cực – phá rừng, xả thải, săn bắt; Tác động tích cực – trồng rừng, lập khu bảo tồn.
+Q: mc | Nếu chất thải quá nhiều, môi trường sẽ:
+A) Bị ô nhiễm vì không kịp phân hủy *
+B) Sạch hơn
+C) Không đổi
+D) Giàu dinh dưỡng hơn
+E: Khả năng tự làm sạch có giới hạn.
+Q: sa | Đi chợ nên dùng túi vải hay túi ni lông để bảo vệ môi trường?
+ANS: túi vải
+E: Túi vải dùng được nhiều lần.
+Q: mc | Lập vườn quốc gia nhằm:
+A) Khai thác gỗ
+B) Săn bắn
+C) Xây nhà máy
+D) Bảo tồn động, thực vật *
+E: Bảo vệ đa dạng sinh học.
+Q: tf | Đúng hay sai?
+a) Tài nguyên: tầng khí quyển che chắn tia có hại. | S
+b) Nơi ở: đất, nước, rừng là nhà của sinh vật. | Đ
+c) Cung cấp: than, dầu, gỗ, khoáng sản. | S
+d) Chứa chất thải: nhận và phân hủy chất thải. | Đ
+E: Sửa lại – Tài nguyên: than, dầu, gỗ, khoáng sản; Cung cấp: thức ăn, nước, không khí, ánh sáng.
+TL: Đề xuất 4 việc lớp em có thể làm để giảm rác thải nhựa.
+MAU: Mang bình nước cá nhân.
+MAU: Phân loại rác, thu gom chai nhựa.
+MAU: Không dùng ống hút, hộp xốp.
+MAU: Làm đồ dùng từ vật liệu tái chế.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1

@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.lan1.outputs.page_url || steps.lan2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -55,5 +55,16 @@ jobs:
           path: site
 
       - name: Xuat ban
-        id: deployment
+        id: lan1
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      # GitHub doi khi chua kip thay goi tep vua tai len -> cho 20 giay roi thu lai
+      - name: Cho roi thu lai (chi khi lan 1 loi)
+        if: steps.lan1.outcome == 'failure'
+        run: sleep 20
+
+      - name: Xuat ban lan 2 (chi khi lan 1 loi)
+        id: lan2
+        if: steps.lan1.outcome == 'failure'
         uses: actions/deploy-pages@v4

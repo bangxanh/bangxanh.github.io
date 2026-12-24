@@ -2,20 +2,1095 @@
 # 2 | khtn | Tự nhiên và Xã hội 2 (phần Tự nhiên)
 ## Chủ đề 4. Thực vật và động vật
 ### Bài 16. Thực vật sống ở đâu?
+// @soan
+> Hoa sen sống dưới nước, xương rồng sống nơi khô cằn. Mỗi cây có nơi sống riêng.
+MT: Nắm được: nơi sống của thực vật.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nơi sống của thực vật
+- Thực vật sống ở **khắp nơi**: rừng, vườn, đồng ruộng, ao hồ, sa mạc.
+- Phân loại theo **môi trường sống**: thực vật sống **trên cạn** và thực vật sống **dưới nước**.
+LT: 2. Ghi nhớ nhanh
+- **Sống trên cạn**: cây bàng, cây lúa nương, cây xoài.
+- **Sống dưới nước**: cây sen, bèo, rong.
+- **Môi trường sống**: nơi thực vật tồn tại và phát triển.
+- **Xương rồng**: sống ở nơi khô hạn.
+- **Cây đước**: sống ở vùng ngập mặn ven biển.
+HINH: 2-khtn/b16-1.svg | Tóm tắt bằng hình: Sống trên cạn, Sống dưới nước, Môi trường sống, Xương rồng, Cây đước.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Sống trên cạn”? Nêu một ví dụ.
+B: Nhớ lại: Sống trên cạn – cây bàng, cây lúa nương, cây xoài.
+KQ: Sống trên cạn: cây bàng, cây lúa nương, cây xoài.
+GN: Sống trên cạn: cây bàng, cây lúa nương, cây xoài.
+GN: Sống dưới nước: cây sen, bèo, rong.
+GN: Môi trường sống: nơi thực vật tồn tại và phát triển.
+Q: mc | Cây nào sống dưới nước?
+A) Cây sen *
+B) Cây bưởi
+C) Cây mít
+D) Cây thông
+E: Cây sen sống ở ao, hồ, đầm.
+Q: mc | Đem cây xương rồng trồng trong ao thì điều gì xảy ra?
+A) Cây lớn nhanh hơn
+B) Cây ra nhiều quả
+C) Không thay đổi
+D) Cây bị thối rễ và chết *
+E: Xương rồng hợp với nơi khô ráo.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Môi trường sống | nơi thực vật tồn tại và phát triển
+2) Sống dưới nước | cây sen, bèo, rong
+3) Cây đước | sống ở vùng ngập mặn ven biển
+4) Xương rồng | sống ở nơi khô hạn
+5) Sống trên cạn | cây bàng, cây lúa nương, cây xoài
+E: Môi trường sống – nơi thực vật tồn tại và phát triển; Sống dưới nước – cây sen, bèo, rong; Cây đước – sống ở vùng ngập mặn ven biển; Xương rồng – sống ở nơi khô hạn; Sống trên cạn – cây bàng, cây lúa nương, cây xoài.
+Q: tf | Đúng hay sai?
+a) Cây đước: sống ở vùng ngập mặn ven biển. | Đ
+b) Môi trường sống: nơi thực vật tồn tại và phát triển. | Đ
+c) Sống dưới nước: sống ở nơi khô hạn. | S
+d) Sống trên cạn: nơi thực vật tồn tại và phát triển. | S
+E: Sửa lại – Sống dưới nước: cây sen, bèo, rong; Sống trên cạn: cây bàng, cây lúa nương, cây xoài.
+Q: sa | Cây lục bình (bèo tây) nổi trên mặt nước. Nó sống ở môi trường nào?
+ANS: dưới nước || nước
+E: Bèo tây thuộc nhóm thực vật sống dưới nước.
+
 ### Bài 17. Động vật sống ở đâu?
+// @soan
+> Cá sống dưới nước, hươu sống trong rừng. Vì sao cá lên bờ thì không sống được?
+MT: Nắm được: nơi sống của động vật.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nơi sống của động vật
+- Động vật sống ở rừng, đồng cỏ, sa mạc, ao hồ, biển, trong nhà…
+- Theo **môi trường sống** có: động vật sống **trên cạn**, **dưới nước**; một số sống được **cả trên cạn và dưới nước**.
+LT: 2. Ghi nhớ nhanh
+- **Động vật trên cạn**: hươu, voi, gà, mèo.
+- **Động vật dưới nước**: cá, tôm, mực.
+- **Vừa trên cạn vừa dưới nước**: ếch, cá sấu, rùa.
+- **Bay lượn trên không**: chim, bướm có cánh.
+HINH: 2-khtn/b17-1.svg | Tóm tắt bằng hình: Động vật trên cạn, Động vật dưới nước, Vừa trên cạn vừa dưới nước, Bay lượn trên không.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Động vật trên cạn”? Nêu một ví dụ.
+B: Nhớ lại: Động vật trên cạn – hươu, voi, gà, mèo.
+KQ: Động vật trên cạn: hươu, voi, gà, mèo.
+GN: Động vật trên cạn: hươu, voi, gà, mèo.
+GN: Động vật dưới nước: cá, tôm, mực.
+GN: Vừa trên cạn vừa dưới nước: ếch, cá sấu, rùa.
+Q: mc | Con vật nào sống được cả trên cạn và dưới nước?
+A) Con ếch *
+B) Con cá chép
+C) Con hươu
+D) Con gà
+E: Ếch sống được ở cả hai môi trường.
+Q: mc | Con vật nào sống ở sa mạc?
+A) Cá heo
+B) Chim cánh cụt
+C) Hải cẩu
+D) Lạc đà *
+E: Lạc đà chịu nóng, khát rất giỏi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Động vật trên cạn | hươu, voi, gà, mèo
+2) Vừa trên cạn vừa dưới nước | ếch, cá sấu, rùa
+3) Động vật dưới nước | cá, tôm, mực
+4) Bay lượn trên không | chim, bướm có cánh
+E: Động vật trên cạn – hươu, voi, gà, mèo; Vừa trên cạn vừa dưới nước – ếch, cá sấu, rùa; Động vật dưới nước – cá, tôm, mực; Bay lượn trên không – chim, bướm có cánh.
+Q: tf | Đúng hay sai?
+a) Vừa trên cạn vừa dưới nước: ếch, cá sấu, rùa. | Đ
+b) Động vật trên cạn: cá, tôm, mực. | S
+c) Bay lượn trên không: hươu, voi, gà, mèo. | S
+d) Động vật dưới nước: cá, tôm, mực. | Đ
+E: Sửa lại – Động vật trên cạn: hươu, voi, gà, mèo; Bay lượn trên không: chim, bướm có cánh.
+Q: sa | Con mực sống ở ao, sông hay biển?
+ANS: biển
+E: Mực sống ở biển.
+
 ### Bài 18. Cần làm gì để bảo vệ môi trường sống của thực vật và động vật?
+// @soan
+> Rác thải làm nước bẩn, cá không có chỗ sống. Em có thể làm gì để giúp?
+MT: Nắm được: việc làm ảnh hưởng đến nơi sống.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Việc làm ảnh hưởng đến nơi sống
+- Việc **có hại**: chặt phá rừng, xả rác, xả nước thải, dùng nhiều thuốc trừ sâu.
+- Việc **có lợi**: trồng cây, dọn rác, không săn bắt thú rừng.
+LT: 2. Ghi nhớ nhanh
+- **Vứt rác bừa bãi**: làm ô nhiễm nơi sống của sinh vật.
+- **Chặt phá rừng**: động vật mất nơi ở.
+- **Trồng cây**: tạo thêm nơi sống cho động vật.
+- **Phân loại rác**: giảm ô nhiễm môi trường.
+- **Không săn bắt**: bảo vệ động vật hoang dã.
+HINH: 2-khtn/b18-1.svg | Tóm tắt bằng hình: Vứt rác bừa bãi, Chặt phá rừng, Trồng cây, Phân loại rác, Không săn bắt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vứt rác bừa bãi”? Nêu một ví dụ.
+B: Nhớ lại: Vứt rác bừa bãi – làm ô nhiễm nơi sống của sinh vật.
+KQ: Vứt rác bừa bãi: làm ô nhiễm nơi sống của sinh vật.
+GN: Vứt rác bừa bãi: làm ô nhiễm nơi sống của sinh vật.
+GN: Chặt phá rừng: động vật mất nơi ở.
+GN: Trồng cây: tạo thêm nơi sống cho động vật.
+Q: mc | Việc nào bảo vệ môi trường sống của cá?
+A) Xả nước xà phòng xuống ao
+B) Đổ rác ra sông
+C) Không vứt rác xuống ao, hồ *
+D) Dùng điện bắt cá
+E: Nước sạch thì cá mới sống khỏe.
+Q: mc | Rừng bị chặt phá thì động vật sẽ thế nào?
+A) Có nhiều thức ăn hơn
+B) Sống khỏe hơn
+C) Mất nơi ở và thức ăn *
+D) Không ảnh hưởng
+E: Rừng là nhà của nhiều loài.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trồng cây | tạo thêm nơi sống cho động vật
+2) Phân loại rác | giảm ô nhiễm môi trường
+3) Chặt phá rừng | động vật mất nơi ở
+4) Vứt rác bừa bãi | làm ô nhiễm nơi sống của sinh vật
+5) Không săn bắt | bảo vệ động vật hoang dã
+E: Trồng cây – tạo thêm nơi sống cho động vật; Phân loại rác – giảm ô nhiễm môi trường; Chặt phá rừng – động vật mất nơi ở; Vứt rác bừa bãi – làm ô nhiễm nơi sống của sinh vật; Không săn bắt – bảo vệ động vật hoang dã.
+Q: tf | Đúng hay sai?
+a) Chặt phá rừng: động vật mất nơi ở. | Đ
+b) Không săn bắt: bảo vệ động vật hoang dã. | Đ
+c) Trồng cây: giảm ô nhiễm môi trường. | S
+d) Phân loại rác: làm ô nhiễm nơi sống của sinh vật. | S
+E: Sửa lại – Trồng cây: tạo thêm nơi sống cho động vật; Phân loại rác: giảm ô nhiễm môi trường.
+Q: sa | Thấy bạn vứt vỏ chai xuống hồ, em nhắc bạn bỏ rác vào đâu?
+ANS: thùng rác || vào thùng rác
+E: Rác phải bỏ đúng nơi quy định.
+TL: Viết 3 việc em sẽ làm để bảo vệ nơi sống của cây và con vật.
+MAU: Không vứt rác bừa bãi.
+MAU: Trồng và chăm sóc cây xanh.
+MAU: Không bắt tổ chim, không săn bắt động vật.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 19. Thực vật và động vật quanh em
+// @soan
+> Đi một vòng quanh trường, em sẽ gặp bao nhiêu loài cây, bao nhiêu con vật?
+MT: Nắm được: chuẩn bị khi đi tìm hiểu, điều tra.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chuẩn bị khi đi tìm hiểu, điều tra
+- Chuẩn bị: mũ, giày, nước uống, sổ ghi chép, bút.
+- Đi theo nhóm, nghe lời thầy cô; không chạm vào cây, con vật lạ.
+HINH: 2-khtn/b19-1.svg | Các bước tìm hiểu thực vật, động vật quanh em.
+LT: 2. Ghi nhớ nhanh
+- **Quan sát**: nhìn, nghe, ngửi (không nếm vật lạ).
+- **Ghi chép**: viết vào phiếu quan sát.
+- **Mang theo**: mũ, nước uống, bút, vở.
+- **Giữ an toàn**: không hái hoa, không trêu con vật.
+HINH: 2-khtn/b19-2.svg | Tóm tắt bằng hình: Quan sát, Ghi chép, Mang theo, Giữ an toàn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Quan sát”? Nêu một ví dụ.
+B: Nhớ lại: Quan sát – nhìn, nghe, ngửi (không nếm vật lạ).
+KQ: Quan sát: nhìn, nghe, ngửi (không nếm vật lạ).
+GN: Quan sát: nhìn, nghe, ngửi (không nếm vật lạ).
+GN: Ghi chép: viết vào phiếu quan sát.
+GN: Mang theo: mũ, nước uống, bút, vở.
+Q: mc | Khi đi quan sát cây cối, em không nên làm gì?
+A) Đội mũ
+B) Ghi chép
+C) Hái, nếm quả lạ *
+D) Đi theo nhóm
+E: Quả lạ có thể có độc.
+Q: mc | Đồ dùng nào cần khi đi điều tra?
+A) Đồ chơi điện tử
+B) Kẹo cao su
+C) Búp bê
+D) Sổ và bút *
+E: Cần sổ, bút để ghi chép.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Quan sát | nhìn, nghe, ngửi (không nếm vật lạ)
+2) Giữ an toàn | không hái hoa, không trêu con vật
+3) Ghi chép | viết vào phiếu quan sát
+4) Mang theo | mũ, nước uống, bút, vở
+E: Quan sát – nhìn, nghe, ngửi (không nếm vật lạ); Giữ an toàn – không hái hoa, không trêu con vật; Ghi chép – viết vào phiếu quan sát; Mang theo – mũ, nước uống, bút, vở.
+Q: tf | Đúng hay sai?
+a) Ghi chép: không hái hoa, không trêu con vật. | S
+b) Giữ an toàn: không hái hoa, không trêu con vật. | Đ
+c) Mang theo: nhìn, nghe, ngửi (không nếm vật lạ). | S
+d) Quan sát: nhìn, nghe, ngửi (không nếm vật lạ). | Đ
+E: Sửa lại – Ghi chép: viết vào phiếu quan sát; Mang theo: mũ, nước uống, bút, vở.
+Q: sa | Em thấy tổ chim trên cây trong sân trường. Em nên quan sát hay phá tổ?
+ANS: quan sát
+E: Không phá tổ chim.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước tìm hiểu thực vật, động vật quanh em:
+1) Chuẩn bị đồ dùng
+2) Quan sát cây và con vật
+3) Ghi vào phiếu: tên, nơi sống
+4) Báo cáo kết quả với lớp
+E: Chuẩn bị – quan sát – ghi chép – báo cáo.
+
 ### Bài 20. Ôn tập chủ đề Thực vật và động vật
+// @soan
+> Ôn lại nơi sống và cách bảo vệ thực vật, động vật.
+MT: Hệ thống hóa kiến thức: thực vật sống ở đâu?; động vật sống ở đâu?; cần làm gì để bảo vệ môi trường sống của thực vật và động vật?; thực vật và động vật quanh em.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Thực vật sống ở đâu?
+- **Sống trên cạn**: cây bàng, cây lúa nương, cây xoài.
+- **Sống dưới nước**: cây sen, bèo, rong.
+- **Môi trường sống**: nơi thực vật tồn tại và phát triển.
+- **Xương rồng**: sống ở nơi khô hạn.
+- **Cây đước**: sống ở vùng ngập mặn ven biển.
+HINH: 2-khtn/b20-1.svg | Tóm tắt bằng hình: Sống trên cạn, Sống dưới nước, Môi trường sống, Xương rồng, Cây đước.
+LT: 2. Động vật sống ở đâu?
+- **Động vật trên cạn**: hươu, voi, gà, mèo.
+- **Động vật dưới nước**: cá, tôm, mực.
+- **Vừa trên cạn vừa dưới nước**: ếch, cá sấu, rùa.
+- **Bay lượn trên không**: chim, bướm có cánh.
+HINH: 2-khtn/b20-2.svg | Tóm tắt bằng hình: Động vật trên cạn, Động vật dưới nước, Vừa trên cạn vừa dưới nước, Bay lượn trên không.
+LT: 3. Cần làm gì để bảo vệ môi trường sống của thực vật và động vật?
+- **Vứt rác bừa bãi**: làm ô nhiễm nơi sống của sinh vật.
+- **Chặt phá rừng**: động vật mất nơi ở.
+- **Trồng cây**: tạo thêm nơi sống cho động vật.
+- **Phân loại rác**: giảm ô nhiễm môi trường.
+- **Không săn bắt**: bảo vệ động vật hoang dã.
+HINH: 2-khtn/b20-3.svg | Tóm tắt bằng hình: Vứt rác bừa bãi, Chặt phá rừng, Trồng cây, Phân loại rác, Không săn bắt.
+LT: 4. Thực vật và động vật quanh em
+- **Quan sát**: nhìn, nghe, ngửi (không nếm vật lạ).
+- **Ghi chép**: viết vào phiếu quan sát.
+- **Mang theo**: mũ, nước uống, bút, vở.
+- **Giữ an toàn**: không hái hoa, không trêu con vật.
+DB: Dạng 1. Thực vật sống ở đâu?
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Động vật sống ở đâu?
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Cần làm gì để bảo vệ môi trường sống của thực vật và động vật?
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Thực vật và động vật quanh em
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Sống trên cạn”? Nêu một ví dụ.
+B: Nhớ lại: Sống trên cạn – cây bàng, cây lúa nương, cây xoài.
+KQ: Sống trên cạn: cây bàng, cây lúa nương, cây xoài.
+VD: Em hiểu thế nào về “Động vật trên cạn”? Nêu một ví dụ.
+B: Nhớ lại: Động vật trên cạn – hươu, voi, gà, mèo.
+KQ: Động vật trên cạn: hươu, voi, gà, mèo.
+VD: Em hiểu thế nào về “Vứt rác bừa bãi”? Nêu một ví dụ.
+B: Nhớ lại: Vứt rác bừa bãi – làm ô nhiễm nơi sống của sinh vật.
+KQ: Vứt rác bừa bãi: làm ô nhiễm nơi sống của sinh vật.
+GN: Sống trên cạn: cây bàng, cây lúa nương, cây xoài.
+GN: Động vật trên cạn: hươu, voi, gà, mèo.
+GN: Vứt rác bừa bãi: làm ô nhiễm nơi sống của sinh vật.
+GN: Quan sát: nhìn, nghe, ngửi (không nếm vật lạ).
+Q: mc | Đem cây xương rồng trồng trong ao thì điều gì xảy ra?
+A) Cây lớn nhanh hơn
+B) Cây ra nhiều quả
+C) Không thay đổi
+D) Cây bị thối rễ và chết *
+E: Xương rồng hợp với nơi khô ráo.
+Q: tf | Đúng hay sai?
+a) Vừa trên cạn vừa dưới nước: ếch, cá sấu, rùa. | Đ
+b) Động vật trên cạn: cá, tôm, mực. | S
+c) Bay lượn trên không: hươu, voi, gà, mèo. | S
+d) Động vật dưới nước: cá, tôm, mực. | Đ
+E: Sửa lại – Động vật trên cạn: hươu, voi, gà, mèo; Bay lượn trên không: chim, bướm có cánh.
+Q: sa | Thấy bạn vứt vỏ chai xuống hồ, em nhắc bạn bỏ rác vào đâu?
+ANS: thùng rác || vào thùng rác
+E: Rác phải bỏ đúng nơi quy định.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Quan sát | nhìn, nghe, ngửi (không nếm vật lạ)
+2) Giữ an toàn | không hái hoa, không trêu con vật
+3) Ghi chép | viết vào phiếu quan sát
+4) Mang theo | mũ, nước uống, bút, vở
+E: Quan sát – nhìn, nghe, ngửi (không nếm vật lạ); Giữ an toàn – không hái hoa, không trêu con vật; Ghi chép – viết vào phiếu quan sát; Mang theo – mũ, nước uống, bút, vở.
+Q: mc | Cây nào sống dưới nước?
+A) Cây sen *
+B) Cây bưởi
+C) Cây mít
+D) Cây thông
+E: Cây sen sống ở ao, hồ, đầm.
+Q: sa | Con mực sống ở ao, sông hay biển?
+ANS: biển
+E: Mực sống ở biển.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước tìm hiểu thực vật, động vật quanh em:
+1) Chuẩn bị đồ dùng
+2) Quan sát cây và con vật
+3) Ghi vào phiếu: tên, nơi sống
+4) Báo cáo kết quả với lớp
+E: Chuẩn bị – quan sát – ghi chép – báo cáo.
+Q: mc | Đồ dùng nào cần khi đi điều tra?
+A) Đồ chơi điện tử
+B) Kẹo cao su
+C) Búp bê
+D) Sổ và bút *
+E: Cần sổ, bút để ghi chép.
+Q: tf | Đúng hay sai?
+a) Cây đước: sống ở vùng ngập mặn ven biển. | Đ
+b) Môi trường sống: nơi thực vật tồn tại và phát triển. | Đ
+c) Sống dưới nước: sống ở nơi khô hạn. | S
+d) Sống trên cạn: nơi thực vật tồn tại và phát triển. | S
+E: Sửa lại – Sống dưới nước: cây sen, bèo, rong; Sống trên cạn: cây bàng, cây lúa nương, cây xoài.
+TL: Viết 3 việc em sẽ làm để bảo vệ nơi sống của cây và con vật.
+MAU: Không vứt rác bừa bãi.
+MAU: Trồng và chăm sóc cây xanh.
+MAU: Không bắt tổ chim, không săn bắt động vật.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chủ đề 5. Con người và sức khỏe
 ### Bài 21. Tìm hiểu cơ quan vận động
+// @soan
+> Nhờ đâu em chạy, nhảy, cúi, xoay người được? Nhờ bộ xương và hệ cơ đấy!
+MT: Nắm được: cơ quan vận động.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ quan vận động
+- **Cơ quan vận động** gồm **bộ xương** và **hệ cơ**.
+- Cơ **co và duỗi** kéo xương chuyển động ở các **khớp**: khớp khuỷu tay, khớp gối, khớp háng.
+LT: 2. Ghi nhớ nhanh
+- **Bộ xương**: nâng đỡ, tạo hình dáng cơ thể.
+- **Hệ cơ**: bao phủ xương, co duỗi giúp cử động.
+- **Khớp xương**: nơi các xương nối với nhau.
+- **Hộp sọ**: bảo vệ não.
+- **Xương sườn**: bảo vệ tim và phổi.
+HINH: 2-khtn/b21-1.svg | Tóm tắt bằng hình: Bộ xương, Hệ cơ, Khớp xương, Hộp sọ, Xương sườn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Bộ xương”? Nêu một ví dụ.
+B: Nhớ lại: Bộ xương – nâng đỡ, tạo hình dáng cơ thể.
+KQ: Bộ xương: nâng đỡ, tạo hình dáng cơ thể.
+GN: Bộ xương: nâng đỡ, tạo hình dáng cơ thể.
+GN: Hệ cơ: bao phủ xương, co duỗi giúp cử động.
+GN: Khớp xương: nơi các xương nối với nhau.
+Q: mc | Cơ quan vận động gồm:
+A) Tim và phổi
+B) Dạ dày và ruột
+C) Não và tủy sống
+D) Bộ xương và hệ cơ *
+E: Xương và cơ phối hợp giúp cơ thể cử động.
+Q: mc | Bộ phận nào bảo vệ não?
+A) Xương sườn
+B) Xương tay
+C) Xương chân
+D) Xương hộp sọ *
+E: Hộp sọ cứng bao bọc não.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bộ xương | nâng đỡ, tạo hình dáng cơ thể
+2) Hộp sọ | bảo vệ não
+3) Hệ cơ | bao phủ xương, co duỗi giúp cử động
+4) Khớp xương | nơi các xương nối với nhau
+5) Xương sườn | bảo vệ tim và phổi
+E: Bộ xương – nâng đỡ, tạo hình dáng cơ thể; Hộp sọ – bảo vệ não; Hệ cơ – bao phủ xương, co duỗi giúp cử động; Khớp xương – nơi các xương nối với nhau; Xương sườn – bảo vệ tim và phổi.
+Q: tf | Đúng hay sai?
+a) Xương sườn: bao phủ xương, co duỗi giúp cử động. | S
+b) Khớp xương: nơi các xương nối với nhau. | Đ
+c) Hộp sọ: bảo vệ não. | Đ
+d) Hệ cơ: nâng đỡ, tạo hình dáng cơ thể. | S
+E: Sửa lại – Xương sườn: bảo vệ tim và phổi; Hệ cơ: bao phủ xương, co duỗi giúp cử động.
+Q: sa | Nơi hai xương nối với nhau giúp tay, chân gập lại được gọi là gì?
+ANS: khớp || khớp xương
+E: Khớp giúp cử động linh hoạt.
+
 ### Bài 22. Chăm sóc, bảo vệ cơ quan vận động
+// @soan
+> Ngồi học cong lưng dễ bị cong vẹo cột sống. Ngồi thế nào mới đúng?
+MT: Nắm được: phòng tránh cong vẹo cột sống; phòng tránh gãy xương.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phòng tránh cong vẹo cột sống
+- Ngồi học **đúng tư thế**; bàn ghế phù hợp chiều cao; không mang vác nặng.
+- Đeo cặp **trên hai vai**.
+LT: 2. Phòng tránh gãy xương
+- Không trèo cây, không trượt cầu thang; đội mũ bảo hiểm khi đi xe máy, xe đạp điện.
+LT: 3. Ghi nhớ nhanh
+- **Ngồi học đúng**: lưng thẳng, mắt cách vở 25 – 30 cm.
+- **Đeo cặp hai vai**: không làm lệch cột sống.
+- **Ăn uống đủ chất**: có can-xi từ sữa, cá, trứng.
+- **Tập thể dục**: cho xương, cơ chắc khỏe.
+- **Tránh gãy xương**: không leo trèo, đùa nghịch nguy hiểm.
+HINH: 2-khtn/b22-1.svg | Tóm tắt bằng hình: Ngồi học đúng, Đeo cặp hai vai, Ăn uống đủ chất, Tập thể dục, Tránh gãy xương.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Ngồi học đúng”? Nêu một ví dụ.
+B: Nhớ lại: Ngồi học đúng – lưng thẳng, mắt cách vở 25 – 30 cm.
+KQ: Ngồi học đúng: lưng thẳng, mắt cách vở 25 – 30 cm.
+GN: Ngồi học đúng: lưng thẳng, mắt cách vở 25 – 30 cm.
+GN: Đeo cặp hai vai: không làm lệch cột sống.
+GN: Ăn uống đủ chất: có can-xi từ sữa, cá, trứng.
+Q: mc | Tư thế ngồi học đúng là:
+A) Lưng thẳng, hai chân chạm đất *
+B) Nằm bò ra bàn
+C) Cúi sát vở
+D) Ngồi vẹo sang một bên
+E: Lưng thẳng giúp cột sống phát triển tốt.
+Q: mc | Thực phẩm nào giàu can-xi, tốt cho xương?
+A) Kẹo
+B) Sữa *
+C) Nước ngọt
+D) Bim bim
+E: Sữa giúp xương chắc khỏe.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tránh gãy xương | không leo trèo, đùa nghịch nguy hiểm
+2) Đeo cặp hai vai | không làm lệch cột sống
+3) Ngồi học đúng | lưng thẳng, mắt cách vở 25 – 30 cm
+4) Ăn uống đủ chất | có can-xi từ sữa, cá, trứng
+5) Tập thể dục | cho xương, cơ chắc khỏe
+E: Tránh gãy xương – không leo trèo, đùa nghịch nguy hiểm; Đeo cặp hai vai – không làm lệch cột sống; Ngồi học đúng – lưng thẳng, mắt cách vở 25 – 30 cm; Ăn uống đủ chất – có can-xi từ sữa, cá, trứng; Tập thể dục – cho xương, cơ chắc khỏe.
+Q: tf | Đúng hay sai?
+a) Tập thể dục: cho xương, cơ chắc khỏe. | Đ
+b) Ăn uống đủ chất: cho xương, cơ chắc khỏe. | S
+c) Đeo cặp hai vai: không làm lệch cột sống. | Đ
+d) Ngồi học đúng: cho xương, cơ chắc khỏe. | S
+E: Sửa lại – Ăn uống đủ chất: có can-xi từ sữa, cá, trứng; Ngồi học đúng: lưng thẳng, mắt cách vở 25 – 30 cm.
+Q: sa | Nên đeo cặp bằng một vai hay hai vai?
+ANS: hai vai || 2 vai
+E: Đeo hai vai giúp cân bằng.
+
 ### Bài 23. Tìm hiểu cơ quan hô hấp
+// @soan
+> Hít vào thật sâu… rồi thở ra. Không khí đi đường nào trong cơ thể em?
+MT: Nắm được: cơ quan hô hấp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ quan hô hấp
+- Gồm **mũi, khí quản, phế quản** và **hai lá phổi**.
+- Hoạt động thở gồm hai cử động: **hít vào** và **thở ra**.
+HINH: 2-khtn/b23-1.svg | Đường đi của không khí khi hít vào.
+LT: 2. Ghi nhớ nhanh
+- **Mũi**: đường không khí đi vào.
+- **Khí quản, phế quản**: đường dẫn khí.
+- **Hai lá phổi**: nơi trao đổi khí.
+- **Hít vào**: lấy khí ô-xi, ngực phồng lên.
+- **Thở ra**: thải khí các-bô-níc, ngực xẹp xuống.
+HINH: 2-khtn/b23-2.svg | Tóm tắt bằng hình: Mũi, Khí quản, phế quản, Hai lá phổi, Hít vào, Thở ra.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Mũi”? Nêu một ví dụ.
+B: Nhớ lại: Mũi – đường không khí đi vào.
+KQ: Mũi: đường không khí đi vào.
+GN: Mũi: đường không khí đi vào.
+GN: Khí quản, phế quản: đường dẫn khí.
+GN: Hai lá phổi: nơi trao đổi khí.
+Q: mc | Khi hít vào, cơ thể lấy khí gì?
+A) Khí các-bô-níc
+B) Khí ô-xi *
+C) Khói
+D) Hơi nước
+E: Ô-xi cần cho sự sống.
+Q: mc | Cơ quan nào trao đổi khí?
+A) Dạ dày
+B) Tim
+C) Thận
+D) Phổi *
+E: Phổi là nơi trao đổi khí.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hít vào | lấy khí ô-xi, ngực phồng lên
+2) Mũi | đường không khí đi vào
+3) Khí quản, phế quản | đường dẫn khí
+4) Hai lá phổi | nơi trao đổi khí
+5) Thở ra | thải khí các-bô-níc, ngực xẹp xuống
+E: Hít vào – lấy khí ô-xi, ngực phồng lên; Mũi – đường không khí đi vào; Khí quản, phế quản – đường dẫn khí; Hai lá phổi – nơi trao đổi khí; Thở ra – thải khí các-bô-níc, ngực xẹp xuống.
+Q: tf | Đúng hay sai?
+a) Mũi: đường không khí đi vào. | Đ
+b) Hít vào: thải khí các-bô-níc, ngực xẹp xuống. | S
+c) Thở ra: đường không khí đi vào. | S
+d) Hai lá phổi: nơi trao đổi khí. | Đ
+E: Sửa lại – Hít vào: lấy khí ô-xi, ngực phồng lên; Thở ra: thải khí các-bô-níc, ngực xẹp xuống.
+Q: sa | Khi thở ra, lồng ngực phồng lên hay xẹp xuống?
+ANS: xẹp xuống || xẹp
+E: Không khí đi ra nên ngực xẹp xuống.
+Q: ord | Sắp xếp theo đúng thứ tự – Đường đi của không khí khi hít vào:
+1) Mũi
+2) Khí quản
+3) Phế quản
+4) Phổi
+E: Khi thở ra không khí đi theo chiều ngược lại.
+
 ### Bài 24. Chăm sóc, bảo vệ cơ quan hô hấp
+// @soan
+> Khói thuốc, bụi bẩn làm phổi bị ốm. Hãy bảo vệ lá phổi của em!
+MT: Nắm được: việc nên làm; việc không nên làm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Việc nên làm
+- Thở bằng **mũi**; đeo khẩu trang nơi nhiều bụi; giữ ấm cổ, ngực khi lạnh; dọn nhà sạch sẽ; tập thể dục nơi thoáng khí.
+LT: 2. Việc không nên làm
+- Không đến gần khói thuốc lá, khói bếp than; không nhét vật lạ vào mũi.
+LT: 3. Ghi nhớ nhanh
+- **Thở bằng mũi**: lông mũi cản bụi, không khí được sưởi ấm.
+- **Đeo khẩu trang**: khi ra đường nhiều bụi.
+- **Tránh khói thuốc lá**: gây hại cho phổi.
+- **Trồng cây xanh**: làm không khí trong lành.
+- **Che miệng khi ho**: không lây bệnh cho người khác.
+HINH: 2-khtn/b24-1.svg | Tóm tắt bằng hình: Thở bằng mũi, Đeo khẩu trang, Tránh khói thuốc lá, Trồng cây xanh, Che miệng khi ho.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thở bằng mũi”? Nêu một ví dụ.
+B: Nhớ lại: Thở bằng mũi – lông mũi cản bụi, không khí được sưởi ấm.
+KQ: Thở bằng mũi: lông mũi cản bụi, không khí được sưởi ấm.
+GN: Thở bằng mũi: lông mũi cản bụi, không khí được sưởi ấm.
+GN: Đeo khẩu trang: khi ra đường nhiều bụi.
+GN: Tránh khói thuốc lá: gây hại cho phổi.
+Q: mc | Vì sao nên thở bằng mũi?
+A) Vì mũi đẹp hơn
+B) Vì mũi cản bụi và sưởi ấm không khí *
+C) Vì miệng để ăn
+D) Vì thở nhanh hơn
+E: Lông mũi và chất nhầy giữ bụi lại.
+Q: mc | Khi ho, hắt hơi, em cần:
+A) Quay vào mặt bạn
+B) Hét to
+C) Không cần che
+D) Che miệng bằng khuỷu tay hoặc khăn giấy *
+E: Để giọt bắn không lây bệnh.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trồng cây xanh | làm không khí trong lành
+2) Đeo khẩu trang | khi ra đường nhiều bụi
+3) Tránh khói thuốc lá | gây hại cho phổi
+4) Che miệng khi ho | không lây bệnh cho người khác
+5) Thở bằng mũi | lông mũi cản bụi, không khí được sưởi ấm
+E: Trồng cây xanh – làm không khí trong lành; Đeo khẩu trang – khi ra đường nhiều bụi; Tránh khói thuốc lá – gây hại cho phổi; Che miệng khi ho – không lây bệnh cho người khác; Thở bằng mũi – lông mũi cản bụi, không khí được sưởi ấm.
+Q: tf | Đúng hay sai?
+a) Trồng cây xanh: lông mũi cản bụi, không khí được sưởi ấm. | S
+b) Thở bằng mũi: lông mũi cản bụi, không khí được sưởi ấm. | Đ
+c) Đeo khẩu trang: làm không khí trong lành. | S
+d) Che miệng khi ho: không lây bệnh cho người khác. | Đ
+E: Sửa lại – Trồng cây xanh: làm không khí trong lành; Đeo khẩu trang: khi ra đường nhiều bụi.
+Q: sa | Đường phố nhiều khói bụi, em nên đeo gì trên mặt?
+ANS: khẩu trang
+E: Khẩu trang cản bụi.
+
 ### Bài 25. Tìm hiểu cơ quan bài tiết nước tiểu
+// @soan
+> Uống nhiều nước rồi đi tiểu. Nước tiểu được tạo ra ở đâu?
+MT: Nắm được: cơ quan bài tiết nước tiểu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ quan bài tiết nước tiểu
+- Gồm **hai quả thận, hai ống dẫn nước tiểu, bóng đái, ống đái**.
+- Thận **lọc máu**, lấy ra chất thải độc hại tạo thành nước tiểu.
+HINH: 2-khtn/b25-1.svg | Đường đi của nước tiểu.
+LT: 2. Ghi nhớ nhanh
+- **Hai quả thận**: lọc máu, tạo nước tiểu.
+- **Ống dẫn nước tiểu**: đưa nước tiểu xuống bóng đái.
+- **Bóng đái**: chứa nước tiểu.
+- **Ống đái**: đưa nước tiểu ra ngoài.
+HINH: 2-khtn/b25-2.svg | Tóm tắt bằng hình: Hai quả thận, Ống dẫn nước tiểu, Bóng đái, Ống đái.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Hai quả thận”? Nêu một ví dụ.
+B: Nhớ lại: Hai quả thận – lọc máu, tạo nước tiểu.
+KQ: Hai quả thận: lọc máu, tạo nước tiểu.
+GN: Hai quả thận: lọc máu, tạo nước tiểu.
+GN: Ống dẫn nước tiểu: đưa nước tiểu xuống bóng đái.
+GN: Bóng đái: chứa nước tiểu.
+Q: mc | Cơ quan nào lọc máu tạo thành nước tiểu?
+A) Thận *
+B) Phổi
+C) Tim
+D) Dạ dày
+E: Thận có chức năng lọc máu.
+Q: mc | Cơ thể có mấy quả thận?
+A) 1
+B) 3
+C) 4
+D) 2 *
+E: Hai quả thận nằm hai bên cột sống.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ống đái | đưa nước tiểu ra ngoài
+2) Hai quả thận | lọc máu, tạo nước tiểu
+3) Bóng đái | chứa nước tiểu
+4) Ống dẫn nước tiểu | đưa nước tiểu xuống bóng đái
+E: Ống đái – đưa nước tiểu ra ngoài; Hai quả thận – lọc máu, tạo nước tiểu; Bóng đái – chứa nước tiểu; Ống dẫn nước tiểu – đưa nước tiểu xuống bóng đái.
+Q: tf | Đúng hay sai?
+a) Hai quả thận: lọc máu, tạo nước tiểu. | Đ
+b) Ống dẫn nước tiểu: chứa nước tiểu. | S
+c) Ống đái: chứa nước tiểu. | S
+d) Bóng đái: chứa nước tiểu. | Đ
+E: Sửa lại – Ống dẫn nước tiểu: đưa nước tiểu xuống bóng đái; Ống đái: đưa nước tiểu ra ngoài.
+Q: sa | Nước tiểu được chứa ở đâu trước khi thải ra ngoài?
+ANS: bóng đái || bàng quang
+E: Bóng đái (bàng quang) chứa nước tiểu.
+Q: ord | Sắp xếp theo đúng thứ tự – Đường đi của nước tiểu:
+1) Thận lọc máu tạo nước tiểu
+2) Ống dẫn nước tiểu
+3) Bóng đái
+4) Ống đái
+E: Từ thận ra ngoài cơ thể.
+
 ### Bài 26. Chăm sóc, bảo vệ cơ quan bài tiết nước tiểu
+// @soan
+> Nhịn tiểu có hại gì? Làm thế nào để thận luôn khỏe?
+MT: Nắm được: chăm sóc cơ quan bài tiết nước tiểu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chăm sóc cơ quan bài tiết nước tiểu
+- Uống đủ nước (khoảng 5 – 6 cốc mỗi ngày), **không nhịn tiểu**, không ăn quá mặn.
+- Tắm rửa thường xuyên, thay đồ lót hằng ngày.
+LT: 2. Ghi nhớ nhanh
+- **Uống đủ nước**: giúp thận hoạt động tốt.
+- **Không nhịn tiểu**: tránh bệnh sỏi thận, viêm.
+- **Không ăn quá mặn**: để thận không làm việc quá sức.
+- **Giữ vệ sinh**: tắm rửa, thay quần áo lót hằng ngày.
+HINH: 2-khtn/b26-1.svg | Tóm tắt bằng hình: Uống đủ nước, Không nhịn tiểu, Không ăn quá mặn, Giữ vệ sinh.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Uống đủ nước”? Nêu một ví dụ.
+B: Nhớ lại: Uống đủ nước – giúp thận hoạt động tốt.
+KQ: Uống đủ nước: giúp thận hoạt động tốt.
+GN: Uống đủ nước: giúp thận hoạt động tốt.
+GN: Không nhịn tiểu: tránh bệnh sỏi thận, viêm.
+GN: Không ăn quá mặn: để thận không làm việc quá sức.
+Q: mc | Thói quen nào có hại cho thận?
+A) Uống đủ nước
+B) Tắm rửa sạch sẽ
+C) Nhịn tiểu thường xuyên *
+D) Ăn nhạt vừa phải
+E: Nhịn tiểu lâu gây viêm, sỏi.
+Q: mc | Muốn đi vệ sinh trong giờ học, em nên:
+A) Xin phép cô giáo ra ngoài *
+B) Cố nhịn đến hết buổi
+C) Không uống nước cả ngày
+D) Tự ý chạy ra ngoài
+E: Xin phép cô là đúng nhất.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Uống đủ nước | giúp thận hoạt động tốt
+2) Không ăn quá mặn | để thận không làm việc quá sức
+3) Không nhịn tiểu | tránh bệnh sỏi thận, viêm
+4) Giữ vệ sinh | tắm rửa, thay quần áo lót hằng ngày
+E: Uống đủ nước – giúp thận hoạt động tốt; Không ăn quá mặn – để thận không làm việc quá sức; Không nhịn tiểu – tránh bệnh sỏi thận, viêm; Giữ vệ sinh – tắm rửa, thay quần áo lót hằng ngày.
+Q: tf | Đúng hay sai?
+a) Uống đủ nước: giúp thận hoạt động tốt. | Đ
+b) Không ăn quá mặn: giúp thận hoạt động tốt. | S
+c) Giữ vệ sinh: tránh bệnh sỏi thận, viêm. | S
+d) Không nhịn tiểu: tránh bệnh sỏi thận, viêm. | Đ
+E: Sửa lại – Không ăn quá mặn: để thận không làm việc quá sức; Giữ vệ sinh: tắm rửa, thay quần áo lót hằng ngày.
+Q: sa | Mỗi ngày nên thay đồ lót mấy lần?
+ANS: 1 || 1 lần || một lần
+E: Thay hằng ngày để giữ vệ sinh.
+
 ### Bài 27. Ôn tập chủ đề Con người và sức khỏe
+// @soan
+> Ôn lại ba cơ quan: vận động, hô hấp, bài tiết nước tiểu.
+MT: Hệ thống hóa kiến thức: tìm hiểu cơ quan vận động; chăm sóc, bảo vệ cơ quan vận động; tìm hiểu cơ quan hô hấp; chăm sóc, bảo vệ cơ quan hô hấp; tìm hiểu cơ quan bài tiết nước tiểu.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Tìm hiểu cơ quan vận động
+- **Bộ xương**: nâng đỡ, tạo hình dáng cơ thể.
+- **Hệ cơ**: bao phủ xương, co duỗi giúp cử động.
+- **Khớp xương**: nơi các xương nối với nhau.
+- **Hộp sọ**: bảo vệ não.
+- **Xương sườn**: bảo vệ tim và phổi.
+HINH: 2-khtn/b27-1.svg | Tóm tắt bằng hình: Bộ xương, Hệ cơ, Khớp xương, Hộp sọ, Xương sườn.
+LT: 2. Chăm sóc, bảo vệ cơ quan vận động
+- **Ngồi học đúng**: lưng thẳng, mắt cách vở 25 – 30 cm.
+- **Đeo cặp hai vai**: không làm lệch cột sống.
+- **Ăn uống đủ chất**: có can-xi từ sữa, cá, trứng.
+- **Tập thể dục**: cho xương, cơ chắc khỏe.
+- **Tránh gãy xương**: không leo trèo, đùa nghịch nguy hiểm.
+HINH: 2-khtn/b27-2.svg | Tóm tắt bằng hình: Ngồi học đúng, Đeo cặp hai vai, Ăn uống đủ chất, Tập thể dục, Tránh gãy xương.
+LT: 3. Tìm hiểu cơ quan hô hấp
+- **Mũi**: đường không khí đi vào.
+- **Khí quản, phế quản**: đường dẫn khí.
+- **Hai lá phổi**: nơi trao đổi khí.
+- **Hít vào**: lấy khí ô-xi, ngực phồng lên.
+- **Thở ra**: thải khí các-bô-níc, ngực xẹp xuống.
+HINH: 2-khtn/b27-3.svg | Tóm tắt bằng hình: Mũi, Khí quản, phế quản, Hai lá phổi, Hít vào, Thở ra.
+LT: 4. Chăm sóc, bảo vệ cơ quan hô hấp
+- **Thở bằng mũi**: lông mũi cản bụi, không khí được sưởi ấm.
+- **Đeo khẩu trang**: khi ra đường nhiều bụi.
+- **Tránh khói thuốc lá**: gây hại cho phổi.
+- **Trồng cây xanh**: làm không khí trong lành.
+- **Che miệng khi ho**: không lây bệnh cho người khác.
+LT: 5. Tìm hiểu cơ quan bài tiết nước tiểu
+- **Hai quả thận**: lọc máu, tạo nước tiểu.
+- **Ống dẫn nước tiểu**: đưa nước tiểu xuống bóng đái.
+- **Bóng đái**: chứa nước tiểu.
+- **Ống đái**: đưa nước tiểu ra ngoài.
+LT: 6. Chăm sóc, bảo vệ cơ quan bài tiết nước tiểu
+- **Uống đủ nước**: giúp thận hoạt động tốt.
+- **Không nhịn tiểu**: tránh bệnh sỏi thận, viêm.
+- **Không ăn quá mặn**: để thận không làm việc quá sức.
+- **Giữ vệ sinh**: tắm rửa, thay quần áo lót hằng ngày.
+DB: Dạng 1. Tìm hiểu cơ quan vận động
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Chăm sóc, bảo vệ cơ quan vận động
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Tìm hiểu cơ quan hô hấp
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Chăm sóc, bảo vệ cơ quan hô hấp
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Bộ xương”? Nêu một ví dụ.
+B: Nhớ lại: Bộ xương – nâng đỡ, tạo hình dáng cơ thể.
+KQ: Bộ xương: nâng đỡ, tạo hình dáng cơ thể.
+VD: Em hiểu thế nào về “Ngồi học đúng”? Nêu một ví dụ.
+B: Nhớ lại: Ngồi học đúng – lưng thẳng, mắt cách vở 25 – 30 cm.
+KQ: Ngồi học đúng: lưng thẳng, mắt cách vở 25 – 30 cm.
+VD: Em hiểu thế nào về “Mũi”? Nêu một ví dụ.
+B: Nhớ lại: Mũi – đường không khí đi vào.
+KQ: Mũi: đường không khí đi vào.
+GN: Bộ xương: nâng đỡ, tạo hình dáng cơ thể.
+GN: Ngồi học đúng: lưng thẳng, mắt cách vở 25 – 30 cm.
+GN: Mũi: đường không khí đi vào.
+GN: Thở bằng mũi: lông mũi cản bụi, không khí được sưởi ấm.
+Q: mc | Bộ phận nào bảo vệ não?
+A) Xương sườn
+B) Xương tay
+C) Xương chân
+D) Xương hộp sọ *
+E: Hộp sọ cứng bao bọc não.
+Q: tf | Đúng hay sai?
+a) Tập thể dục: cho xương, cơ chắc khỏe. | Đ
+b) Ăn uống đủ chất: cho xương, cơ chắc khỏe. | S
+c) Đeo cặp hai vai: không làm lệch cột sống. | Đ
+d) Ngồi học đúng: cho xương, cơ chắc khỏe. | S
+E: Sửa lại – Ăn uống đủ chất: có can-xi từ sữa, cá, trứng; Ngồi học đúng: lưng thẳng, mắt cách vở 25 – 30 cm.
+Q: sa | Khi thở ra, lồng ngực phồng lên hay xẹp xuống?
+ANS: xẹp xuống || xẹp
+E: Không khí đi ra nên ngực xẹp xuống.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trồng cây xanh | làm không khí trong lành
+2) Đeo khẩu trang | khi ra đường nhiều bụi
+3) Tránh khói thuốc lá | gây hại cho phổi
+4) Che miệng khi ho | không lây bệnh cho người khác
+5) Thở bằng mũi | lông mũi cản bụi, không khí được sưởi ấm
+E: Trồng cây xanh – làm không khí trong lành; Đeo khẩu trang – khi ra đường nhiều bụi; Tránh khói thuốc lá – gây hại cho phổi; Che miệng khi ho – không lây bệnh cho người khác; Thở bằng mũi – lông mũi cản bụi, không khí được sưởi ấm.
+Q: mc | Cơ quan nào lọc máu tạo thành nước tiểu?
+A) Thận *
+B) Phổi
+C) Tim
+D) Dạ dày
+E: Thận có chức năng lọc máu.
+Q: sa | Mỗi ngày nên thay đồ lót mấy lần?
+ANS: 1 || 1 lần || một lần
+E: Thay hằng ngày để giữ vệ sinh.
+Q: ord | Sắp xếp theo đúng thứ tự – Đường đi của không khí khi hít vào:
+1) Mũi
+2) Khí quản
+3) Phế quản
+4) Phổi
+E: Khi thở ra không khí đi theo chiều ngược lại.
+Q: mc | Thực phẩm nào giàu can-xi, tốt cho xương?
+A) Kẹo
+B) Sữa *
+C) Nước ngọt
+D) Bim bim
+E: Sữa giúp xương chắc khỏe.
+Q: tf | Đúng hay sai?
+a) Mũi: đường không khí đi vào. | Đ
+b) Hít vào: thải khí các-bô-níc, ngực xẹp xuống. | S
+c) Thở ra: đường không khí đi vào. | S
+d) Hai lá phổi: nơi trao đổi khí. | Đ
+E: Sửa lại – Hít vào: lấy khí ô-xi, ngực phồng lên; Thở ra: thải khí các-bô-níc, ngực xẹp xuống.
+
 ## Chủ đề 6. Trái Đất và bầu trời
 ### Bài 28. Các mùa trong năm
+// @soan
+> Xuân hoa nở, hè nắng vàng, thu lá rụng, đông lạnh giá. Nơi em ở có mấy mùa?
+MT: Nắm được: các mùa trong năm; trang phục phù hợp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các mùa trong năm
+- Nhiều nơi ở **miền Bắc** có **bốn mùa**: xuân, hạ, thu, đông.
+- Nhiều nơi ở **miền Nam** có **hai mùa**: mùa mưa và mùa khô.
+HINH: 2-khtn/b28-1.svg | Các mùa ở miền Bắc bắt đầu từ mùa xuân.
+LT: 2. Trang phục phù hợp
+- Mùa hè mặc đồ mỏng, thoáng; mùa đông mặc ấm; mùa mưa mang áo mưa, ô.
+LT: 3. Ghi nhớ nhanh
+- **Mùa xuân**: ấm áp, cây nảy lộc.
+- **Mùa hè**: nóng, có mưa rào.
+- **Mùa thu**: mát mẻ, lá vàng.
+- **Mùa đông**: lạnh, cây rụng lá.
+- **Mùa mưa**: mưa nhiều, ở miền Nam.
+- **Mùa khô**: ít mưa, ở miền Nam.
+HINH: 2-khtn/b28-2.svg | Tóm tắt bằng hình: Mùa xuân, Mùa hè, Mùa thu, Mùa đông, Mùa mưa, Mùa khô.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Mùa xuân”? Nêu một ví dụ.
+B: Nhớ lại: Mùa xuân – ấm áp, cây nảy lộc.
+KQ: Mùa xuân: ấm áp, cây nảy lộc.
+GN: Mùa xuân: ấm áp, cây nảy lộc.
+GN: Mùa hè: nóng, có mưa rào.
+GN: Mùa thu: mát mẻ, lá vàng.
+Q: mc | Tết Nguyên đán vào mùa nào?
+A) Mùa hè
+B) Mùa thu
+C) Mùa xuân *
+D) Mùa khô nóng
+E: Tết mở đầu mùa xuân.
+Q: mc | Miền Nam nước ta thường có:
+A) Mùa mưa và mùa khô *
+B) Bốn mùa rõ rệt
+C) Chỉ có mùa đông
+D) Mùa tuyết rơi
+E: Khí hậu miền Nam có hai mùa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mùa xuân | ấm áp, cây nảy lộc
+2) Mùa mưa | mưa nhiều, ở miền Nam
+3) Mùa khô | ít mưa, ở miền Nam
+4) Mùa thu | mát mẻ, lá vàng
+5) Mùa đông | lạnh, cây rụng lá
+E: Mùa xuân – ấm áp, cây nảy lộc; Mùa mưa – mưa nhiều, ở miền Nam; Mùa khô – ít mưa, ở miền Nam; Mùa thu – mát mẻ, lá vàng; Mùa đông – lạnh, cây rụng lá.
+Q: tf | Đúng hay sai?
+a) Mùa đông: ít mưa, ở miền Nam. | S
+b) Mùa mưa: ấm áp, cây nảy lộc. | S
+c) Mùa khô: ít mưa, ở miền Nam. | Đ
+d) Mùa thu: mát mẻ, lá vàng. | Đ
+E: Sửa lại – Mùa đông: lạnh, cây rụng lá; Mùa mưa: mưa nhiều, ở miền Nam.
+Q: sa | Mùa nào trong năm lạnh nhất ở miền Bắc?
+ANS: mùa đông || đông
+E: Mùa đông lạnh giá.
+Q: ord | Sắp xếp theo đúng thứ tự – Các mùa ở miền Bắc bắt đầu từ mùa xuân:
+1) Mùa xuân
+2) Mùa hè
+3) Mùa thu
+4) Mùa đông
+E: Xuân – hạ – thu – đông.
+
 ### Bài 29. Một số thiên tai thường gặp
+// @soan
+> Bão, lũ lụt, hạn hán, giông sét… Thiên tai gây ra những gì?
+MT: Nắm được: biểu hiện và thiệt hại.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Biểu hiện và thiệt hại
+- Thiên tai là hiện tượng tự nhiên **bất thường** gây hại cho người, nhà cửa, cây trồng, vật nuôi.
+- Chặt phá rừng, ô nhiễm môi trường làm thiên tai nhiều hơn.
+LT: 2. Ghi nhớ nhanh
+- **Bão**: gió rất mạnh kèm mưa lớn.
+- **Lũ lụt**: nước dâng cao, ngập nhà cửa.
+- **Hạn hán**: thiếu nước kéo dài, đất nứt nẻ.
+- **Giông sét**: có sấm, chớp, sét đánh.
+- **Sạt lở đất**: đất đá trên núi đổ xuống.
+HINH: 2-khtn/b29-1.svg | Tóm tắt bằng hình: Bão, Lũ lụt, Hạn hán, Giông sét, Sạt lở đất.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Bão”? Nêu một ví dụ.
+B: Nhớ lại: Bão – gió rất mạnh kèm mưa lớn.
+KQ: Bão: gió rất mạnh kèm mưa lớn.
+GN: Bão: gió rất mạnh kèm mưa lớn.
+GN: Lũ lụt: nước dâng cao, ngập nhà cửa.
+GN: Hạn hán: thiếu nước kéo dài, đất nứt nẻ.
+Q: mc | Hiện tượng nước dâng cao gây ngập nhà cửa là:
+A) Hạn hán
+B) Lũ lụt *
+C) Giông sét
+D) Sương mù
+E: Mưa lớn, nước sông dâng gây lũ lụt.
+Q: mc | Việc làm nào giúp giảm lũ, sạt lở?
+A) Chặt cây lấy gỗ
+B) Lấp sông, hồ
+C) Trồng và bảo vệ rừng *
+D) Đổ rác xuống cống
+E: Rễ cây giữ đất, giữ nước.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lũ lụt | nước dâng cao, ngập nhà cửa
+2) Sạt lở đất | đất đá trên núi đổ xuống
+3) Bão | gió rất mạnh kèm mưa lớn
+4) Giông sét | có sấm, chớp, sét đánh
+5) Hạn hán | thiếu nước kéo dài, đất nứt nẻ
+E: Lũ lụt – nước dâng cao, ngập nhà cửa; Sạt lở đất – đất đá trên núi đổ xuống; Bão – gió rất mạnh kèm mưa lớn; Giông sét – có sấm, chớp, sét đánh; Hạn hán – thiếu nước kéo dài, đất nứt nẻ.
+Q: tf | Đúng hay sai?
+a) Bão: nước dâng cao, ngập nhà cửa. | S
+b) Giông sét: nước dâng cao, ngập nhà cửa. | S
+c) Sạt lở đất: đất đá trên núi đổ xuống. | Đ
+d) Lũ lụt: nước dâng cao, ngập nhà cửa. | Đ
+E: Sửa lại – Bão: gió rất mạnh kèm mưa lớn; Giông sét: có sấm, chớp, sét đánh.
+Q: sa | Đất khô nứt nẻ, cây chết vì thiếu nước lâu ngày. Đó là thiên tai gì?
+ANS: hạn hán
+E: Hạn hán là thiếu nước kéo dài.
+
 ### Bài 30. Luyện tập ứng phó với thiên tai
+// @soan
+> Bão sắp đến! Gia đình em cần chuẩn bị những gì?
+MT: Nắm được: trước, trong và sau thiên tai.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Trước, trong và sau thiên tai
+- **Trước**: theo dõi dự báo, dự trữ đồ ăn, nước, đèn pin; cắt tỉa cây.
+- **Trong**: ở nơi an toàn, không ra ngoài, không lội qua suối, vùng ngập.
+- **Sau**: dọn vệ sinh, tránh xa dây điện đứt.
+HINH: 2-khtn/b30-1.svg | Việc cần làm khi có bão.
+LT: 2. Ghi nhớ nhanh
+- **Theo dõi tin tức**: nghe dự báo thời tiết.
+- **Dự trữ**: nước uống, đồ ăn, đèn pin, thuốc.
+- **Gia cố nhà cửa**: chằng buộc mái nhà, đóng cửa.
+- **Sơ tán**: đến nơi an toàn khi được yêu cầu.
+- **Tránh sét**: không trú dưới cây to, tắt đồ điện.
+HINH: 2-khtn/b30-2.svg | Tóm tắt bằng hình: Theo dõi tin tức, Dự trữ, Gia cố nhà cửa, Sơ tán, Tránh sét.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Theo dõi tin tức”? Nêu một ví dụ.
+B: Nhớ lại: Theo dõi tin tức – nghe dự báo thời tiết.
+KQ: Theo dõi tin tức: nghe dự báo thời tiết.
+GN: Theo dõi tin tức: nghe dự báo thời tiết.
+GN: Dự trữ: nước uống, đồ ăn, đèn pin, thuốc.
+GN: Gia cố nhà cửa: chằng buộc mái nhà, đóng cửa.
+Q: mc | Khi có giông sét, em không nên:
+A) Ở trong nhà
+B) Trú dưới gốc cây to *
+C) Tắt thiết bị điện
+D) Tránh xa cột điện
+E: Cây cao dễ bị sét đánh.
+Q: mc | Nước lũ đang chảy mạnh qua đường, em nên:
+A) Lội qua thật nhanh
+B) Bơi qua
+C) Không đi qua, báo người lớn *
+D) Rủ bạn cùng lội
+E: Nước lũ có thể cuốn trôi người.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Dự trữ | nước uống, đồ ăn, đèn pin, thuốc
+2) Gia cố nhà cửa | chằng buộc mái nhà, đóng cửa
+3) Theo dõi tin tức | nghe dự báo thời tiết
+4) Sơ tán | đến nơi an toàn khi được yêu cầu
+5) Tránh sét | không trú dưới cây to, tắt đồ điện
+E: Dự trữ – nước uống, đồ ăn, đèn pin, thuốc; Gia cố nhà cửa – chằng buộc mái nhà, đóng cửa; Theo dõi tin tức – nghe dự báo thời tiết; Sơ tán – đến nơi an toàn khi được yêu cầu; Tránh sét – không trú dưới cây to, tắt đồ điện.
+Q: tf | Đúng hay sai?
+a) Theo dõi tin tức: nghe dự báo thời tiết. | Đ
+b) Sơ tán: nghe dự báo thời tiết. | S
+c) Dự trữ: nước uống, đồ ăn, đèn pin, thuốc. | Đ
+d) Gia cố nhà cửa: nghe dự báo thời tiết. | S
+E: Sửa lại – Sơ tán: đến nơi an toàn khi được yêu cầu; Gia cố nhà cửa: chằng buộc mái nhà, đóng cửa.
+Q: sa | Vật nào giúp chiếu sáng khi mất điện: đèn pin hay quạt điện?
+ANS: đèn pin
+E: Đèn pin dùng pin nên vẫn sáng khi mất điện.
+Q: ord | Sắp xếp theo đúng thứ tự – Việc cần làm khi có bão:
+1) Nghe dự báo thời tiết
+2) Dự trữ thức ăn, nước uống, đèn pin
+3) Ở trong nhà an toàn khi bão đến
+4) Dọn dẹp vệ sinh sau bão
+E: Trước – trong – sau bão.
+
 ### Bài 31. Ôn tập chủ đề Trái Đất và bầu trời
+// @soan
+> Ôn lại các mùa trong năm và cách ứng phó với thiên tai.
+MT: Hệ thống hóa kiến thức: các mùa trong năm; một số thiên tai thường gặp; luyện tập ứng phó với thiên tai.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Các mùa trong năm
+- **Mùa xuân**: ấm áp, cây nảy lộc.
+- **Mùa hè**: nóng, có mưa rào.
+- **Mùa thu**: mát mẻ, lá vàng.
+- **Mùa đông**: lạnh, cây rụng lá.
+- **Mùa mưa**: mưa nhiều, ở miền Nam.
+HINH: 2-khtn/b31-1.svg | Tóm tắt bằng hình: Mùa xuân, Mùa hè, Mùa thu, Mùa đông, Mùa mưa, Mùa khô.
+LT: 2. Một số thiên tai thường gặp
+- **Bão**: gió rất mạnh kèm mưa lớn.
+- **Lũ lụt**: nước dâng cao, ngập nhà cửa.
+- **Hạn hán**: thiếu nước kéo dài, đất nứt nẻ.
+- **Giông sét**: có sấm, chớp, sét đánh.
+- **Sạt lở đất**: đất đá trên núi đổ xuống.
+HINH: 2-khtn/b31-2.svg | Tóm tắt bằng hình: Bão, Lũ lụt, Hạn hán, Giông sét, Sạt lở đất.
+LT: 3. Luyện tập ứng phó với thiên tai
+- **Theo dõi tin tức**: nghe dự báo thời tiết.
+- **Dự trữ**: nước uống, đồ ăn, đèn pin, thuốc.
+- **Gia cố nhà cửa**: chằng buộc mái nhà, đóng cửa.
+- **Sơ tán**: đến nơi an toàn khi được yêu cầu.
+- **Tránh sét**: không trú dưới cây to, tắt đồ điện.
+HINH: 2-khtn/b31-3.svg | Tóm tắt bằng hình: Theo dõi tin tức, Dự trữ, Gia cố nhà cửa, Sơ tán, Tránh sét.
+DB: Dạng 1. Các mùa trong năm
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Một số thiên tai thường gặp
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Luyện tập ứng phó với thiên tai
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Mùa xuân”? Nêu một ví dụ.
+B: Nhớ lại: Mùa xuân – ấm áp, cây nảy lộc.
+KQ: Mùa xuân: ấm áp, cây nảy lộc.
+VD: Em hiểu thế nào về “Bão”? Nêu một ví dụ.
+B: Nhớ lại: Bão – gió rất mạnh kèm mưa lớn.
+KQ: Bão: gió rất mạnh kèm mưa lớn.
+VD: Em hiểu thế nào về “Theo dõi tin tức”? Nêu một ví dụ.
+B: Nhớ lại: Theo dõi tin tức – nghe dự báo thời tiết.
+KQ: Theo dõi tin tức: nghe dự báo thời tiết.
+GN: Mùa xuân: ấm áp, cây nảy lộc.
+GN: Bão: gió rất mạnh kèm mưa lớn.
+GN: Theo dõi tin tức: nghe dự báo thời tiết.
+Q: mc | Miền Nam nước ta thường có:
+A) Mùa mưa và mùa khô *
+B) Bốn mùa rõ rệt
+C) Chỉ có mùa đông
+D) Mùa tuyết rơi
+E: Khí hậu miền Nam có hai mùa.
+Q: tf | Đúng hay sai?
+a) Bão: nước dâng cao, ngập nhà cửa. | S
+b) Giông sét: nước dâng cao, ngập nhà cửa. | S
+c) Sạt lở đất: đất đá trên núi đổ xuống. | Đ
+d) Lũ lụt: nước dâng cao, ngập nhà cửa. | Đ
+E: Sửa lại – Bão: gió rất mạnh kèm mưa lớn; Giông sét: có sấm, chớp, sét đánh.
+Q: sa | Vật nào giúp chiếu sáng khi mất điện: đèn pin hay quạt điện?
+ANS: đèn pin
+E: Đèn pin dùng pin nên vẫn sáng khi mất điện.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mùa xuân | ấm áp, cây nảy lộc
+2) Mùa mưa | mưa nhiều, ở miền Nam
+3) Mùa khô | ít mưa, ở miền Nam
+4) Mùa thu | mát mẻ, lá vàng
+5) Mùa đông | lạnh, cây rụng lá
+E: Mùa xuân – ấm áp, cây nảy lộc; Mùa mưa – mưa nhiều, ở miền Nam; Mùa khô – ít mưa, ở miền Nam; Mùa thu – mát mẻ, lá vàng; Mùa đông – lạnh, cây rụng lá.
+Q: mc | Hiện tượng nước dâng cao gây ngập nhà cửa là:
+A) Hạn hán
+B) Lũ lụt *
+C) Giông sét
+D) Sương mù
+E: Mưa lớn, nước sông dâng gây lũ lụt.
+Q: sa | Mùa nào trong năm lạnh nhất ở miền Bắc?
+ANS: mùa đông || đông
+E: Mùa đông lạnh giá.
+Q: ord | Sắp xếp theo đúng thứ tự – Các mùa ở miền Bắc bắt đầu từ mùa xuân:
+1) Mùa xuân
+2) Mùa hè
+3) Mùa thu
+4) Mùa đông
+E: Xuân – hạ – thu – đông.
+Q: mc | Việc làm nào giúp giảm lũ, sạt lở?
+A) Chặt cây lấy gỗ
+B) Lấp sông, hồ
+C) Trồng và bảo vệ rừng *
+D) Đổ rác xuống cống
+E: Rễ cây giữ đất, giữ nước.
+Q: tf | Đúng hay sai?
+a) Theo dõi tin tức: nghe dự báo thời tiết. | Đ
+b) Sơ tán: nghe dự báo thời tiết. | S
+c) Dự trữ: nước uống, đồ ăn, đèn pin, thuốc. | Đ
+d) Gia cố nhà cửa: nghe dự báo thời tiết. | S
+E: Sửa lại – Sơ tán: đến nơi an toàn khi được yêu cầu; Gia cố nhà cửa: chằng buộc mái nhà, đóng cửa.

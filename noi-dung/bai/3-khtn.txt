@@ -2,22 +2,1199 @@
 # 3 | khtn | Tự nhiên và Xã hội 3 (phần Tự nhiên)
 ## Chủ đề 4. Thực vật và động vật
 ### Bài 13. Một số bộ phận của thực vật
+// @soan
+> Rễ cây cà rốt to và ăn được, thân cây bí thì bò lan. Mỗi cây có điều đặc biệt!
+MT: Nắm được: rễ và thân cây; lá, hoa và quả.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Rễ và thân cây
+- Rễ cây có hai loại chính: **rễ cọc** và **rễ chùm**.
+- Thân cây có thể **mọc đứng, leo, bò**; có thân **gỗ** (cứng) hoặc thân **thảo** (mềm).
+LT: 2. Lá, hoa và quả
+- Lá thường có **cuống lá, phiến lá, gân lá**.
+- Hoa thường có **cuống, đài, cánh, nhị, nhụy**; quả thường có **vỏ, thịt, hạt**.
+LT: 3. Ghi nhớ nhanh
+- **Rễ cọc**: có một rễ to, nhiều rễ con (cây cải).
+- **Rễ chùm**: nhiều rễ con mọc đều nhau (cây hành, lúa).
+- **Thân đứng**: cây bàng, cây lúa.
+- **Thân leo**: cây mướp, cây bầu.
+- **Thân bò**: cây dưa hấu, rau má.
+HINH: 3-khtn/b13-1.svg | Tóm tắt bằng hình: Rễ cọc, Rễ chùm, Thân đứng, Thân leo, Thân bò.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Rễ cọc”? Nêu một ví dụ.
+B: Nhớ lại: Rễ cọc – có một rễ to, nhiều rễ con (cây cải).
+KQ: Rễ cọc: có một rễ to, nhiều rễ con (cây cải).
+GN: Rễ cọc: có một rễ to, nhiều rễ con (cây cải).
+GN: Rễ chùm: nhiều rễ con mọc đều nhau (cây hành, lúa).
+GN: Thân đứng: cây bàng, cây lúa.
+Q: mc | Cây nào có rễ chùm?
+A) Cây cải
+B) Cây nhãn
+C) Cây đậu
+D) Cây hành *
+E: Cây hành có nhiều rễ con mọc đều.
+Q: mc | Cây nào có thân leo?
+A) Cây bàng
+B) Cây lúa
+C) Cây mướp *
+D) Cây rau má
+E: Cây mướp leo lên giàn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thân leo | cây mướp, cây bầu
+2) Thân đứng | cây bàng, cây lúa
+3) Rễ cọc | có một rễ to, nhiều rễ con (cây cải)
+4) Thân bò | cây dưa hấu, rau má
+5) Rễ chùm | nhiều rễ con mọc đều nhau (cây hành, lúa)
+E: Thân leo – cây mướp, cây bầu; Thân đứng – cây bàng, cây lúa; Rễ cọc – có một rễ to, nhiều rễ con (cây cải); Thân bò – cây dưa hấu, rau má; Rễ chùm – nhiều rễ con mọc đều nhau (cây hành, lúa).
+Q: tf | Đúng hay sai?
+a) Rễ chùm: cây bàng, cây lúa. | S
+b) Thân đứng: cây bàng, cây lúa. | Đ
+c) Rễ cọc: có một rễ to, nhiều rễ con (cây cải). | Đ
+d) Thân leo: có một rễ to, nhiều rễ con (cây cải). | S
+E: Sửa lại – Rễ chùm: nhiều rễ con mọc đều nhau (cây hành, lúa); Thân leo: cây mướp, cây bầu.
+Q: sa | Phần chứa hạt bên trong, bao bọc bởi vỏ và thịt là bộ phận nào của cây?
+ANS: quả
+E: Quả gồm vỏ, thịt quả và hạt.
+
 ### Bài 14. Chức năng một số bộ phận của thực vật
+// @soan
+> Vì sao cắm bông hoa trắng vào nước màu thì cánh hoa đổi màu? Thân cây đang vận chuyển nước!
+MT: Nắm được: chức năng các bộ phận.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chức năng các bộ phận
+- **Rễ** hút nước và chất khoáng; **thân** vận chuyển đi nuôi cây.
+- **Lá**: quang hợp dưới ánh sáng (lấy khí các-bô-níc, thải khí ô-xi), hô hấp, thoát hơi nước.
+- **Hoa** tạo thành **quả**, trong quả có **hạt**, hạt mọc thành cây mới.
+HINH: 3-khtn/b14-1.svg | Quá trình từ hoa đến cây mới.
+LT: 2. Ghi nhớ nhanh
+- **Rễ**: hút nước, chất khoáng và giữ cây.
+- **Thân**: vận chuyển các chất, nâng đỡ cây.
+- **Lá**: quang hợp, hô hấp, thoát hơi nước.
+- **Hoa**: cơ quan sinh sản, tạo quả và hạt.
+- **Hạt**: mọc thành cây mới.
+HINH: 3-khtn/b14-2.svg | Tóm tắt bằng hình: Rễ, Thân, Lá, Hoa, Hạt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Rễ”? Nêu một ví dụ.
+B: Nhớ lại: Rễ – hút nước, chất khoáng và giữ cây.
+KQ: Rễ: hút nước, chất khoáng và giữ cây.
+GN: Rễ: hút nước, chất khoáng và giữ cây.
+GN: Thân: vận chuyển các chất, nâng đỡ cây.
+GN: Lá: quang hợp, hô hấp, thoát hơi nước.
+Q: mc | Bộ phận nào hút nước cho cây?
+A) Lá
+B) Hoa
+C) Quả
+D) Rễ *
+E: Rễ hút nước, chất khoáng từ đất.
+Q: mc | Quá trình lá cây dùng ánh sáng, thải khí ô-xi là:
+A) Hô hấp
+B) Thoát hơi nước
+C) Nảy mầm
+D) Quang hợp *
+E: Quang hợp diễn ra khi có ánh sáng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Rễ | hút nước, chất khoáng và giữ cây
+2) Lá | quang hợp, hô hấp, thoát hơi nước
+3) Thân | vận chuyển các chất, nâng đỡ cây
+4) Hạt | mọc thành cây mới
+5) Hoa | cơ quan sinh sản, tạo quả và hạt
+E: Rễ – hút nước, chất khoáng và giữ cây; Lá – quang hợp, hô hấp, thoát hơi nước; Thân – vận chuyển các chất, nâng đỡ cây; Hạt – mọc thành cây mới; Hoa – cơ quan sinh sản, tạo quả và hạt.
+Q: tf | Đúng hay sai?
+a) Hoa: cơ quan sinh sản, tạo quả và hạt. | Đ
+b) Hạt: mọc thành cây mới. | Đ
+c) Lá: cơ quan sinh sản, tạo quả và hạt. | S
+d) Rễ: quang hợp, hô hấp, thoát hơi nước. | S
+E: Sửa lại – Lá: quang hợp, hô hấp, thoát hơi nước; Rễ: hút nước, chất khoáng và giữ cây.
+Q: sa | Khi quang hợp, lá cây thải ra khí gì?
+ANS: ô-xi || khí ô-xi || oxi || oxygen
+E: Khí ô-xi cần cho người và động vật thở.
+Q: ord | Sắp xếp theo đúng thứ tự – Quá trình từ hoa đến cây mới:
+1) Hoa nở
+2) Hoa tạo thành quả
+3) Trong quả có hạt
+4) Hạt gieo xuống đất mọc thành cây con
+E: Hoa là cơ quan sinh sản của cây.
+
 ### Bài 15. Một số bộ phận của động vật và chức năng của chúng
+// @soan
+> Chim có lông vũ, cá có vảy, cua có vỏ cứng. Lớp che phủ giúp gì cho chúng?
+MT: Nắm được: lớp che phủ và cơ quan di chuyển.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Lớp che phủ và cơ quan di chuyển
+- Lớp che phủ (lông, vảy, vỏ cứng) **bảo vệ cơ thể**, giữ ấm.
+- Cơ quan di chuyển: **chân** để đi, chạy, nhảy; **cánh** để bay; **vây** để bơi.
+LT: 2. Ghi nhớ nhanh
+- **Lông mao**: chó, mèo, thỏ, bò.
+- **Lông vũ**: gà, vịt, chim.
+- **Vảy**: cá, rắn.
+- **Vỏ cứng**: cua, tôm, ốc.
+- **Cánh**: giúp bay.
+- **Vây**: giúp bơi.
+HINH: 3-khtn/b15-1.svg | Tóm tắt bằng hình: Lông mao, Lông vũ, Vảy, Vỏ cứng, Cánh, Vây.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Lông mao”? Nêu một ví dụ.
+B: Nhớ lại: Lông mao – chó, mèo, thỏ, bò.
+KQ: Lông mao: chó, mèo, thỏ, bò.
+GN: Lông mao: chó, mèo, thỏ, bò.
+GN: Lông vũ: gà, vịt, chim.
+GN: Vảy: cá, rắn.
+Q: mc | Con vật nào có lông vũ?
+A) Con mèo
+B) Con vịt *
+C) Con cá
+D) Con cua
+E: Vịt, gà, chim có lông vũ.
+Q: mc | Lớp vỏ cứng của con ốc có tác dụng gì?
+A) Giúp bay
+B) Giúp nghe
+C) Giúp nhìn
+D) Bảo vệ cơ thể *
+E: Vỏ cứng che chở phần thân mềm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lông vũ | gà, vịt, chim
+2) Cánh | giúp bay
+3) Lông mao | chó, mèo, thỏ, bò
+4) Vảy | cá, rắn
+5) Vây | giúp bơi
+E: Lông vũ – gà, vịt, chim; Cánh – giúp bay; Lông mao – chó, mèo, thỏ, bò; Vảy – cá, rắn; Vây – giúp bơi.
+Q: tf | Đúng hay sai?
+a) Vỏ cứng: cua, tôm, ốc. | Đ
+b) Lông mao: cá, rắn. | S
+c) Lông vũ: chó, mèo, thỏ, bò. | S
+d) Vảy: cá, rắn. | Đ
+E: Sửa lại – Lông mao: chó, mèo, thỏ, bò; Lông vũ: gà, vịt, chim.
+Q: sa | Cơ quan di chuyển của cá là gì?
+ANS: vây || vây và đuôi
+E: Cá bơi nhờ vây, đuôi.
+
 ### Bài 16. Sử dụng hợp lí thực vật và động vật
+// @soan
+> Chúng ta ăn rau, mặc áo bông, dùng bàn gỗ – đều nhờ thực vật và động vật. Sử dụng thế nào cho hợp lí?
+MT: Nắm được: sử dụng hợp lí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sử dụng hợp lí
+- Dùng **đủ**, không lãng phí thức ăn, giấy, đồ gỗ.
+- Không mua bán, sử dụng sản phẩm từ **động vật hoang dã** (ngà voi, mật gấu, sừng tê giác).
+- Trồng thêm cây, chăm sóc vật nuôi.
+LT: 2. Ghi nhớ nhanh
+- **Thức ăn**: rau, quả, thịt, trứng, sữa.
+- **Đồ dùng**: bàn ghế gỗ, áo len, túi da.
+- **Làm thuốc**: gừng, tía tô, mật ong.
+- **Tiết kiệm giấy**: giảm số cây bị chặt.
+- **Không dùng thú rừng**: bảo vệ động vật quý hiếm.
+HINH: 3-khtn/b16-1.svg | Tóm tắt bằng hình: Thức ăn, Đồ dùng, Làm thuốc, Tiết kiệm giấy, Không dùng thú rừng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thức ăn”? Nêu một ví dụ.
+B: Nhớ lại: Thức ăn – rau, quả, thịt, trứng, sữa.
+KQ: Thức ăn: rau, quả, thịt, trứng, sữa.
+GN: Thức ăn: rau, quả, thịt, trứng, sữa.
+GN: Đồ dùng: bàn ghế gỗ, áo len, túi da.
+GN: Làm thuốc: gừng, tía tô, mật ong.
+Q: mc | Việc nào là sử dụng thực vật hợp lí?
+A) Bỏ thừa cơm, rau
+B) Chặt cây non lấy củi
+C) Xé vở gấp máy bay
+D) Dùng giấy hai mặt *
+E: Dùng giấy hai mặt giúp tiết kiệm cây.
+Q: mc | Sản phẩm nào không nên mua?
+A) Áo len lông cừu
+B) Mật ong nuôi
+C) Đồ làm từ ngà voi *
+D) Trứng gà
+E: Mua ngà voi khiến voi bị săn bắt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tiết kiệm giấy | giảm số cây bị chặt
+2) Thức ăn | rau, quả, thịt, trứng, sữa
+3) Không dùng thú rừng | bảo vệ động vật quý hiếm
+4) Làm thuốc | gừng, tía tô, mật ong
+5) Đồ dùng | bàn ghế gỗ, áo len, túi da
+E: Tiết kiệm giấy – giảm số cây bị chặt; Thức ăn – rau, quả, thịt, trứng, sữa; Không dùng thú rừng – bảo vệ động vật quý hiếm; Làm thuốc – gừng, tía tô, mật ong; Đồ dùng – bàn ghế gỗ, áo len, túi da.
+Q: tf | Đúng hay sai?
+a) Tiết kiệm giấy: giảm số cây bị chặt. | Đ
+b) Làm thuốc: rau, quả, thịt, trứng, sữa. | S
+c) Thức ăn: gừng, tía tô, mật ong. | S
+d) Đồ dùng: bàn ghế gỗ, áo len, túi da. | Đ
+E: Sửa lại – Làm thuốc: gừng, tía tô, mật ong; Thức ăn: rau, quả, thịt, trứng, sữa.
+Q: sa | Giấy viết được làm từ loại nguyên liệu nào của cây: gỗ hay hoa?
+ANS: gỗ
+E: Giấy làm từ bột gỗ.
+
 ### Bài 17. Ôn tập chủ đề Thực vật và động vật
+// @soan
+> Ôn lại các bộ phận của cây, của con vật và cách sử dụng hợp lí.
+MT: Hệ thống hóa kiến thức: một số bộ phận của thực vật; chức năng một số bộ phận của thực vật; một số bộ phận của động vật và chức năng của chúng; sử dụng hợp lí thực vật và động vật.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Một số bộ phận của thực vật
+- **Rễ cọc**: có một rễ to, nhiều rễ con (cây cải).
+- **Rễ chùm**: nhiều rễ con mọc đều nhau (cây hành, lúa).
+- **Thân đứng**: cây bàng, cây lúa.
+- **Thân leo**: cây mướp, cây bầu.
+- **Thân bò**: cây dưa hấu, rau má.
+HINH: 3-khtn/b17-1.svg | Tóm tắt bằng hình: Rễ cọc, Rễ chùm, Thân đứng, Thân leo, Thân bò.
+LT: 2. Chức năng một số bộ phận của thực vật
+- **Rễ**: hút nước, chất khoáng và giữ cây.
+- **Thân**: vận chuyển các chất, nâng đỡ cây.
+- **Lá**: quang hợp, hô hấp, thoát hơi nước.
+- **Hoa**: cơ quan sinh sản, tạo quả và hạt.
+- **Hạt**: mọc thành cây mới.
+HINH: 3-khtn/b17-2.svg | Tóm tắt bằng hình: Rễ, Thân, Lá, Hoa, Hạt.
+LT: 3. Một số bộ phận của động vật và chức năng của chúng
+- **Lông mao**: chó, mèo, thỏ, bò.
+- **Lông vũ**: gà, vịt, chim.
+- **Vảy**: cá, rắn.
+- **Vỏ cứng**: cua, tôm, ốc.
+- **Cánh**: giúp bay.
+HINH: 3-khtn/b17-3.svg | Tóm tắt bằng hình: Lông mao, Lông vũ, Vảy, Vỏ cứng, Cánh, Vây.
+LT: 4. Sử dụng hợp lí thực vật và động vật
+- **Thức ăn**: rau, quả, thịt, trứng, sữa.
+- **Đồ dùng**: bàn ghế gỗ, áo len, túi da.
+- **Làm thuốc**: gừng, tía tô, mật ong.
+- **Tiết kiệm giấy**: giảm số cây bị chặt.
+- **Không dùng thú rừng**: bảo vệ động vật quý hiếm.
+DB: Dạng 1. Một số bộ phận của thực vật
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Chức năng một số bộ phận của thực vật
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Một số bộ phận của động vật và chức năng của chúng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Sử dụng hợp lí thực vật và động vật
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Rễ cọc”? Nêu một ví dụ.
+B: Nhớ lại: Rễ cọc – có một rễ to, nhiều rễ con (cây cải).
+KQ: Rễ cọc: có một rễ to, nhiều rễ con (cây cải).
+VD: Em hiểu thế nào về “Rễ”? Nêu một ví dụ.
+B: Nhớ lại: Rễ – hút nước, chất khoáng và giữ cây.
+KQ: Rễ: hút nước, chất khoáng và giữ cây.
+VD: Em hiểu thế nào về “Lông mao”? Nêu một ví dụ.
+B: Nhớ lại: Lông mao – chó, mèo, thỏ, bò.
+KQ: Lông mao: chó, mèo, thỏ, bò.
+GN: Rễ cọc: có một rễ to, nhiều rễ con (cây cải).
+GN: Rễ: hút nước, chất khoáng và giữ cây.
+GN: Lông mao: chó, mèo, thỏ, bò.
+GN: Thức ăn: rau, quả, thịt, trứng, sữa.
+Q: mc | Cây nào có thân leo?
+A) Cây bàng
+B) Cây lúa
+C) Cây mướp *
+D) Cây rau má
+E: Cây mướp leo lên giàn.
+Q: tf | Đúng hay sai?
+a) Hoa: cơ quan sinh sản, tạo quả và hạt. | Đ
+b) Hạt: mọc thành cây mới. | Đ
+c) Lá: cơ quan sinh sản, tạo quả và hạt. | S
+d) Rễ: quang hợp, hô hấp, thoát hơi nước. | S
+E: Sửa lại – Lá: quang hợp, hô hấp, thoát hơi nước; Rễ: hút nước, chất khoáng và giữ cây.
+Q: sa | Cơ quan di chuyển của cá là gì?
+ANS: vây || vây và đuôi
+E: Cá bơi nhờ vây, đuôi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tiết kiệm giấy | giảm số cây bị chặt
+2) Thức ăn | rau, quả, thịt, trứng, sữa
+3) Không dùng thú rừng | bảo vệ động vật quý hiếm
+4) Làm thuốc | gừng, tía tô, mật ong
+5) Đồ dùng | bàn ghế gỗ, áo len, túi da
+E: Tiết kiệm giấy – giảm số cây bị chặt; Thức ăn – rau, quả, thịt, trứng, sữa; Không dùng thú rừng – bảo vệ động vật quý hiếm; Làm thuốc – gừng, tía tô, mật ong; Đồ dùng – bàn ghế gỗ, áo len, túi da.
+Q: mc | Cây nào có rễ chùm?
+A) Cây cải
+B) Cây nhãn
+C) Cây đậu
+D) Cây hành *
+E: Cây hành có nhiều rễ con mọc đều.
+Q: sa | Khi quang hợp, lá cây thải ra khí gì?
+ANS: ô-xi || khí ô-xi || oxi || oxygen
+E: Khí ô-xi cần cho người và động vật thở.
+Q: ord | Sắp xếp theo đúng thứ tự – Quá trình từ hoa đến cây mới:
+1) Hoa nở
+2) Hoa tạo thành quả
+3) Trong quả có hạt
+4) Hạt gieo xuống đất mọc thành cây con
+E: Hoa là cơ quan sinh sản của cây.
+Q: mc | Sản phẩm nào không nên mua?
+A) Áo len lông cừu
+B) Mật ong nuôi
+C) Đồ làm từ ngà voi *
+D) Trứng gà
+E: Mua ngà voi khiến voi bị săn bắt.
+Q: tf | Đúng hay sai?
+a) Rễ chùm: cây bàng, cây lúa. | S
+b) Thân đứng: cây bàng, cây lúa. | Đ
+c) Rễ cọc: có một rễ to, nhiều rễ con (cây cải). | Đ
+d) Thân leo: có một rễ to, nhiều rễ con (cây cải). | S
+E: Sửa lại – Rễ chùm: nhiều rễ con mọc đều nhau (cây hành, lúa); Thân leo: cây mướp, cây bầu.
+
 ## Chủ đề 5. Con người và sức khỏe
 ### Bài 18. Cơ quan tiêu hóa
+// @soan
+> Miếng bánh mì đi đâu sau khi em nuốt? Theo dõi hành trình của thức ăn nhé!
+MT: Nắm được: cơ quan tiêu hóa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ quan tiêu hóa
+- Gồm **ống tiêu hóa** (miệng, thực quản, dạ dày, ruột non, ruột già, hậu môn) và **tuyến tiêu hóa** (tuyến nước bọt, gan, tụy).
+- Thức ăn được biến thành **chất dinh dưỡng**, thấm qua ruột non vào máu nuôi cơ thể.
+HINH: 3-khtn/b18-1.svg | Đường đi của thức ăn.
+LT: 2. Ghi nhớ nhanh
+- **Miệng**: răng nghiền nhỏ, lưỡi đảo trộn thức ăn.
+- **Thực quản**: đưa thức ăn xuống dạ dày.
+- **Dạ dày**: nhào trộn, tiêu hóa một phần.
+- **Ruột non**: tiêu hóa, hấp thụ chất dinh dưỡng.
+- **Ruột già**: chứa chất cặn bã thành phân.
+- **Hậu môn**: thải phân ra ngoài.
+HINH: 3-khtn/b18-2.svg | Tóm tắt bằng hình: Miệng, Thực quản, Dạ dày, Ruột non, Ruột già, Hậu môn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Miệng”? Nêu một ví dụ.
+B: Nhớ lại: Miệng – răng nghiền nhỏ, lưỡi đảo trộn thức ăn.
+KQ: Miệng: răng nghiền nhỏ, lưỡi đảo trộn thức ăn.
+GN: Miệng: răng nghiền nhỏ, lưỡi đảo trộn thức ăn.
+GN: Thực quản: đưa thức ăn xuống dạ dày.
+GN: Dạ dày: nhào trộn, tiêu hóa một phần.
+Q: mc | Chất dinh dưỡng được hấp thụ chủ yếu ở đâu?
+A) Miệng
+B) Ruột non *
+C) Thực quản
+D) Hậu môn
+E: Ruột non hấp thụ chất dinh dưỡng vào máu.
+Q: mc | Vì sao cần nhai kĩ?
+A) Để ăn lâu hơn
+B) Để thức ăn được nghiền nhỏ, dễ tiêu hóa *
+C) Để răng to ra
+D) Để không khát nước
+E: Nhai kĩ giúp dạ dày đỡ vất vả.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hậu môn | thải phân ra ngoài
+2) Ruột già | chứa chất cặn bã thành phân
+3) Dạ dày | nhào trộn, tiêu hóa một phần
+4) Miệng | răng nghiền nhỏ, lưỡi đảo trộn thức ăn
+5) Thực quản | đưa thức ăn xuống dạ dày
+E: Hậu môn – thải phân ra ngoài; Ruột già – chứa chất cặn bã thành phân; Dạ dày – nhào trộn, tiêu hóa một phần; Miệng – răng nghiền nhỏ, lưỡi đảo trộn thức ăn; Thực quản – đưa thức ăn xuống dạ dày.
+Q: tf | Đúng hay sai?
+a) Ruột già: chứa chất cặn bã thành phân. | Đ
+b) Dạ dày: răng nghiền nhỏ, lưỡi đảo trộn thức ăn. | S
+c) Thực quản: đưa thức ăn xuống dạ dày. | Đ
+d) Ruột non: nhào trộn, tiêu hóa một phần. | S
+E: Sửa lại – Dạ dày: nhào trộn, tiêu hóa một phần; Ruột non: tiêu hóa, hấp thụ chất dinh dưỡng.
+Q: sa | Bộ phận nào nối từ miệng xuống dạ dày?
+ANS: thực quản
+E: Thực quản đưa thức ăn xuống dạ dày.
+Q: ord | Sắp xếp theo đúng thứ tự – Đường đi của thức ăn:
+1) Miệng
+2) Thực quản
+3) Dạ dày
+4) Ruột non
+5) Ruột già
+6) Hậu môn
+E: Thức ăn đi theo ống tiêu hóa.
+
 ### Bài 19. Chăm sóc và bảo vệ cơ quan tiêu hóa
+// @soan
+> Đau bụng vì ăn quá nhanh, ăn đồ không sạch. Làm sao để bụng luôn khỏe?
+MT: Nắm được: việc cần làm; việc cần tránh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Việc cần làm
+- Ăn chậm, nhai kĩ; ăn đủ bữa, đúng giờ; ăn chín, uống sôi; rửa tay trước khi ăn; tẩy giun định kì theo hướng dẫn của người lớn, bác sĩ.
+LT: 2. Việc cần tránh
+- Ăn quá no, đồ ăn ôi thiu, quá cay, nhiều nước ngọt; vừa ăn vừa xem ti vi.
+LT: 3. Ghi nhớ nhanh
+- **Ăn chậm, nhai kĩ**: giúp dễ tiêu hóa.
+- **Ăn đủ bữa, đúng giờ**: dạ dày làm việc đều.
+- **Ăn chín, uống sôi**: tránh giun sán, vi khuẩn.
+- **Ăn nhiều rau**: tránh táo bón.
+- **Không chạy nhảy sau ăn**: tránh đau bụng.
+HINH: 3-khtn/b19-1.svg | Tóm tắt bằng hình: Ăn chậm, nhai kĩ, Ăn đủ bữa, đúng giờ, Ăn chín, uống sôi, Ăn nhiều rau, Không chạy nhảy sau ăn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Ăn chậm, nhai kĩ”? Nêu một ví dụ.
+B: Nhớ lại: Ăn chậm, nhai kĩ – giúp dễ tiêu hóa.
+KQ: Ăn chậm, nhai kĩ: giúp dễ tiêu hóa.
+GN: Ăn chậm, nhai kĩ: giúp dễ tiêu hóa.
+GN: Ăn đủ bữa, đúng giờ: dạ dày làm việc đều.
+GN: Ăn chín, uống sôi: tránh giun sán, vi khuẩn.
+Q: mc | Thói quen tốt cho cơ quan tiêu hóa là:
+A) Ăn chậm, nhai kĩ *
+B) Vừa ăn vừa chạy
+C) Ăn thật nhanh
+D) Uống nước lã
+E: Nhai kĩ giúp tiêu hóa tốt.
+Q: mc | Ăn thiếu rau dễ bị:
+A) Cận thị
+B) Gãy tay
+C) Điếc
+D) Táo bón *
+E: Rau có chất xơ giúp đi ngoài dễ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ăn nhiều rau | tránh táo bón
+2) Ăn chín, uống sôi | tránh giun sán, vi khuẩn
+3) Ăn đủ bữa, đúng giờ | dạ dày làm việc đều
+4) Ăn chậm, nhai kĩ | giúp dễ tiêu hóa
+5) Không chạy nhảy sau ăn | tránh đau bụng
+E: Ăn nhiều rau – tránh táo bón; Ăn chín, uống sôi – tránh giun sán, vi khuẩn; Ăn đủ bữa, đúng giờ – dạ dày làm việc đều; Ăn chậm, nhai kĩ – giúp dễ tiêu hóa; Không chạy nhảy sau ăn – tránh đau bụng.
+Q: tf | Đúng hay sai?
+a) Ăn nhiều rau: dạ dày làm việc đều. | S
+b) Ăn đủ bữa, đúng giờ: giúp dễ tiêu hóa. | S
+c) Không chạy nhảy sau ăn: tránh đau bụng. | Đ
+d) Ăn chậm, nhai kĩ: giúp dễ tiêu hóa. | Đ
+E: Sửa lại – Ăn nhiều rau: tránh táo bón; Ăn đủ bữa, đúng giờ: dạ dày làm việc đều.
+Q: sa | Trước khi ăn, em phải rửa tay bằng nước sạch và gì?
+ANS: xà phòng
+E: Xà phòng diệt vi khuẩn.
+
 ### Bài 20. Cơ quan tuần hoàn
+// @soan
+> Đặt tay lên ngực trái, em thấy tim đập thình thịch. Tim đang làm gì vậy?
+MT: Nắm được: cơ quan tuần hoàn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ quan tuần hoàn
+- Gồm **tim** và các **mạch máu** (động mạch, tĩnh mạch, mao mạch).
+- Tim co bóp đưa máu mang **ô-xi và chất dinh dưỡng** đi nuôi cơ thể, mang **chất thải** đến cơ quan bài tiết.
+HINH: 3-khtn/b20-1.svg | Đường đi của máu nuôi cơ thể.
+LT: 2. Ghi nhớ nhanh
+- **Tim**: co bóp đẩy máu đi khắp cơ thể.
+- **Mạch máu**: đường ống dẫn máu.
+- **Động mạch**: đưa máu từ tim đến các cơ quan.
+- **Tĩnh mạch**: đưa máu từ các cơ quan về tim.
+- **Mao mạch**: mạch rất nhỏ nối động mạch và tĩnh mạch.
+HINH: 3-khtn/b20-2.svg | Tóm tắt bằng hình: Tim, Mạch máu, Động mạch, Tĩnh mạch, Mao mạch.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tim”? Nêu một ví dụ.
+B: Nhớ lại: Tim – co bóp đẩy máu đi khắp cơ thể.
+KQ: Tim: co bóp đẩy máu đi khắp cơ thể.
+GN: Tim: co bóp đẩy máu đi khắp cơ thể.
+GN: Mạch máu: đường ống dẫn máu.
+GN: Động mạch: đưa máu từ tim đến các cơ quan.
+Q: mc | Bộ phận nào đẩy máu đi khắp cơ thể?
+A) Phổi
+B) Gan
+C) Dạ dày
+D) Tim *
+E: Tim co bóp liên tục.
+Q: mc | Mạch máu đưa máu từ tim đi là:
+A) Tĩnh mạch
+B) Khí quản
+C) Động mạch *
+D) Thực quản
+E: Động mạch dẫn máu từ tim đi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mạch máu | đường ống dẫn máu
+2) Mao mạch | mạch rất nhỏ nối động mạch và tĩnh mạch
+3) Tĩnh mạch | đưa máu từ các cơ quan về tim
+4) Tim | co bóp đẩy máu đi khắp cơ thể
+5) Động mạch | đưa máu từ tim đến các cơ quan
+E: Mạch máu – đường ống dẫn máu; Mao mạch – mạch rất nhỏ nối động mạch và tĩnh mạch; Tĩnh mạch – đưa máu từ các cơ quan về tim; Tim – co bóp đẩy máu đi khắp cơ thể; Động mạch – đưa máu từ tim đến các cơ quan.
+Q: tf | Đúng hay sai?
+a) Mao mạch: đưa máu từ tim đến các cơ quan. | S
+b) Mạch máu: đưa máu từ các cơ quan về tim. | S
+c) Tĩnh mạch: đưa máu từ các cơ quan về tim. | Đ
+d) Động mạch: đưa máu từ tim đến các cơ quan. | Đ
+E: Sửa lại – Mao mạch: mạch rất nhỏ nối động mạch và tĩnh mạch; Mạch máu: đường ống dẫn máu.
+Q: sa | Khi chạy nhanh, tim đập nhanh hơn hay chậm hơn lúc ngồi nghỉ?
+ANS: nhanh hơn || nhanh
+E: Cơ thể cần nhiều ô-xi hơn nên tim đập nhanh hơn.
+Q: ord | Sắp xếp theo đúng thứ tự – Đường đi của máu nuôi cơ thể:
+1) Tim co bóp đẩy máu
+2) Động mạch
+3) Mao mạch ở các cơ quan
+4) Tĩnh mạch đưa máu trở về tim
+E: Máu chảy theo vòng khép kín.
+
 ### Bài 21. Chăm sóc và bảo vệ cơ quan tuần hoàn
+// @soan
+> Làm thế nào để trái tim luôn khỏe mạnh?
+MT: Nắm được: chăm sóc cơ quan tuần hoàn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chăm sóc cơ quan tuần hoàn
+- Vận động vừa sức, ăn uống lành mạnh, ngủ đủ, sống vui vẻ.
+- Không mặc quần áo, đi giày dép **quá chật**; tránh vận động quá sức, giận dữ, sợ hãi.
+LT: 2. Ghi nhớ nhanh
+- **Tập thể dục vừa sức**: giúp tim khỏe.
+- **Ăn uống lành mạnh**: nhiều rau, ít mỡ, ít muối.
+- **Sống vui vẻ**: tránh lo âu, tức giận.
+- **Ngủ đủ giấc**: cho tim nghỉ ngơi.
+- **Tránh thuốc lá, rượu**: gây bệnh tim mạch.
+HINH: 3-khtn/b21-1.svg | Tóm tắt bằng hình: Tập thể dục vừa sức, Ăn uống lành mạnh, Sống vui vẻ, Ngủ đủ giấc, Tránh thuốc lá, rượu.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tập thể dục vừa sức”? Nêu một ví dụ.
+B: Nhớ lại: Tập thể dục vừa sức – giúp tim khỏe.
+KQ: Tập thể dục vừa sức: giúp tim khỏe.
+GN: Tập thể dục vừa sức: giúp tim khỏe.
+GN: Ăn uống lành mạnh: nhiều rau, ít mỡ, ít muối.
+GN: Sống vui vẻ: tránh lo âu, tức giận.
+Q: mc | Việc nào tốt cho tim?
+A) Ăn nhiều đồ chiên rán
+B) Tập thể dục đều đặn *
+C) Thức khuya
+D) Hút thuốc lá
+E: Vận động vừa sức giúp tim khỏe.
+Q: mc | Quần áo quá chật ảnh hưởng thế nào?
+A) Tim đập đẹp hơn
+B) Cao nhanh hơn
+C) Không ảnh hưởng
+D) Máu khó lưu thông *
+E: Đồ chật chèn ép mạch máu.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ăn uống lành mạnh | nhiều rau, ít mỡ, ít muối
+2) Tập thể dục vừa sức | giúp tim khỏe
+3) Ngủ đủ giấc | cho tim nghỉ ngơi
+4) Tránh thuốc lá, rượu | gây bệnh tim mạch
+5) Sống vui vẻ | tránh lo âu, tức giận
+E: Ăn uống lành mạnh – nhiều rau, ít mỡ, ít muối; Tập thể dục vừa sức – giúp tim khỏe; Ngủ đủ giấc – cho tim nghỉ ngơi; Tránh thuốc lá, rượu – gây bệnh tim mạch; Sống vui vẻ – tránh lo âu, tức giận.
+Q: tf | Đúng hay sai?
+a) Ngủ đủ giấc: cho tim nghỉ ngơi. | Đ
+b) Ăn uống lành mạnh: giúp tim khỏe. | S
+c) Tập thể dục vừa sức: nhiều rau, ít mỡ, ít muối. | S
+d) Sống vui vẻ: tránh lo âu, tức giận. | Đ
+E: Sửa lại – Ăn uống lành mạnh: nhiều rau, ít mỡ, ít muối; Tập thể dục vừa sức: giúp tim khỏe.
+Q: sa | Trạng thái nào có lợi cho tim: vui vẻ hay tức giận?
+ANS: vui vẻ
+E: Vui vẻ giúp tim khỏe mạnh.
+
 ### Bài 22. Cơ quan thần kinh
+// @soan
+> Chạm vào vật nóng, tay em rụt lại ngay. Ai đã ra lệnh vậy? Đó là cơ quan thần kinh!
+MT: Nắm được: cơ quan thần kinh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ quan thần kinh
+- Gồm **não, tủy sống** và **các dây thần kinh**.
+- Não điều khiển suy nghĩ, ghi nhớ, cảm xúc và hoạt động của cơ thể.
+LT: 2. Ghi nhớ nhanh
+- **Não**: trung ương, điều khiển mọi hoạt động.
+- **Tủy sống**: nằm trong cột sống, dẫn truyền tín hiệu.
+- **Dây thần kinh**: nối não, tủy sống với các cơ quan.
+- **Phản xạ**: phản ứng nhanh trước kích thích.
+HINH: 3-khtn/b22-1.svg | Tóm tắt bằng hình: Não, Tủy sống, Dây thần kinh, Phản xạ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Não”? Nêu một ví dụ.
+B: Nhớ lại: Não – trung ương, điều khiển mọi hoạt động.
+KQ: Não: trung ương, điều khiển mọi hoạt động.
+GN: Não: trung ương, điều khiển mọi hoạt động.
+GN: Tủy sống: nằm trong cột sống, dẫn truyền tín hiệu.
+GN: Dây thần kinh: nối não, tủy sống với các cơ quan.
+Q: mc | Bộ phận nào điều khiển suy nghĩ và ghi nhớ?
+A) Tim
+B) Phổi
+C) Dạ dày
+D) Não *
+E: Não là trung ương thần kinh.
+Q: mc | Tủy sống nằm ở đâu?
+A) Trong hộp sọ
+B) Trong tim
+C) Trong bụng
+D) Trong cột sống *
+E: Cột sống bảo vệ tủy sống.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Dây thần kinh | nối não, tủy sống với các cơ quan
+2) Phản xạ | phản ứng nhanh trước kích thích
+3) Não | trung ương, điều khiển mọi hoạt động
+4) Tủy sống | nằm trong cột sống, dẫn truyền tín hiệu
+E: Dây thần kinh – nối não, tủy sống với các cơ quan; Phản xạ – phản ứng nhanh trước kích thích; Não – trung ương, điều khiển mọi hoạt động; Tủy sống – nằm trong cột sống, dẫn truyền tín hiệu.
+Q: tf | Đúng hay sai?
+a) Phản xạ: trung ương, điều khiển mọi hoạt động. | S
+b) Dây thần kinh: nối não, tủy sống với các cơ quan. | Đ
+c) Tủy sống: nối não, tủy sống với các cơ quan. | S
+d) Não: trung ương, điều khiển mọi hoạt động. | Đ
+E: Sửa lại – Phản xạ: phản ứng nhanh trước kích thích; Tủy sống: nằm trong cột sống, dẫn truyền tín hiệu.
+Q: sa | Tay chạm vật nóng liền rụt lại. Phản ứng đó gọi là gì?
+ANS: phản xạ
+E: Phản xạ giúp cơ thể tránh nguy hiểm.
+
 ### Bài 23. Chăm sóc và bảo vệ cơ quan thần kinh
+// @soan
+> Thức khuya, lo lắng làm em mệt mỏi, khó tập trung. Hãy chăm sóc bộ não của mình!
+MT: Nắm được: chăm sóc cơ quan thần kinh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chăm sóc cơ quan thần kinh
+- Ngủ đủ, ăn đủ chất, vận động, giữ tinh thần vui vẻ.
+- Hạn chế xem ti vi, điện thoại; không dùng đồ uống có cồn, chất kích thích.
+- Khi buồn, lo lắng, hãy **chia sẻ** với người thân.
+LT: 2. Ghi nhớ nhanh
+- **Ngủ đủ giấc**: não được nghỉ ngơi.
+- **Vui vẻ, chia sẻ**: thần kinh thoải mái.
+- **Tránh chất kích thích**: rượu, cà phê, ma túy.
+- **Học và chơi hợp lí**: có thời gian biểu.
+- **Đội mũ bảo hiểm**: bảo vệ não khi đi xe.
+HINH: 3-khtn/b23-1.svg | Tóm tắt bằng hình: Ngủ đủ giấc, Vui vẻ, chia sẻ, Tránh chất kích thích, Học và chơi hợp lí, Đội mũ bảo hiểm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Ngủ đủ giấc”? Nêu một ví dụ.
+B: Nhớ lại: Ngủ đủ giấc – não được nghỉ ngơi.
+KQ: Ngủ đủ giấc: não được nghỉ ngơi.
+GN: Ngủ đủ giấc: não được nghỉ ngơi.
+GN: Vui vẻ, chia sẻ: thần kinh thoải mái.
+GN: Tránh chất kích thích: rượu, cà phê, ma túy.
+Q: mc | Việc nào có lợi cho thần kinh?
+A) Ngủ đủ giấc *
+B) Chơi điện tử cả đêm
+C) Uống cà phê
+D) Cãi nhau với bạn
+E: Ngủ đủ giúp não hồi phục.
+Q: mc | Khi buồn bã, lo lắng, em nên:
+A) Giữ trong lòng
+B) Bỏ ăn
+C) Thức khuya
+D) Tâm sự với người thân, thầy cô *
+E: Chia sẻ giúp em nhẹ lòng và được giúp đỡ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Học và chơi hợp lí | có thời gian biểu
+2) Đội mũ bảo hiểm | bảo vệ não khi đi xe
+3) Tránh chất kích thích | rượu, cà phê, ma túy
+4) Vui vẻ, chia sẻ | thần kinh thoải mái
+5) Ngủ đủ giấc | não được nghỉ ngơi
+E: Học và chơi hợp lí – có thời gian biểu; Đội mũ bảo hiểm – bảo vệ não khi đi xe; Tránh chất kích thích – rượu, cà phê, ma túy; Vui vẻ, chia sẻ – thần kinh thoải mái; Ngủ đủ giấc – não được nghỉ ngơi.
+Q: tf | Đúng hay sai?
+a) Học và chơi hợp lí: có thời gian biểu. | Đ
+b) Ngủ đủ giấc: não được nghỉ ngơi. | Đ
+c) Đội mũ bảo hiểm: có thời gian biểu. | S
+d) Vui vẻ, chia sẻ: não được nghỉ ngơi. | S
+E: Sửa lại – Đội mũ bảo hiểm: bảo vệ não khi đi xe; Vui vẻ, chia sẻ: thần kinh thoải mái.
+Q: sa | Khi ngồi trên xe máy, em phải đội gì để bảo vệ đầu?
+ANS: mũ bảo hiểm
+E: Mũ bảo hiểm bảo vệ não.
+
 ### Bài 24. Thu thập thông tin về các chất và hoạt động có hại cho sức khỏe
+// @soan
+> Thuốc lá, rượu, bia, ma túy hại sức khỏe thế nào? Cùng tìm hiểu để biết nói “Không!”.
+MT: Nắm được: tác hại.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tác hại
+- Thuốc lá, rượu, bia, ma túy gây hại cho cơ quan **tiêu hóa, tuần hoàn, thần kinh, hô hấp**.
+- Người hít phải khói thuốc lá của người khác cũng bị hại.
+HINH: 3-khtn/b24-1.svg | Các bước thu thập thông tin.
+LT: 2. Ghi nhớ nhanh
+- **Thuốc lá**: gây bệnh phổi, tim, ung thư.
+- **Rượu, bia**: hại gan, não, dễ gây tai nạn.
+- **Ma túy**: gây nghiện, hủy hoại cơ thể.
+- **Nói “Không!”**: khi bị rủ rê dùng chất có hại.
+HINH: 3-khtn/b24-2.svg | Tóm tắt bằng hình: Thuốc lá, Rượu, bia, Ma túy, Nói “Không!”.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thuốc lá”? Nêu một ví dụ.
+B: Nhớ lại: Thuốc lá – gây bệnh phổi, tim, ung thư.
+KQ: Thuốc lá: gây bệnh phổi, tim, ung thư.
+GN: Thuốc lá: gây bệnh phổi, tim, ung thư.
+GN: Rượu, bia: hại gan, não, dễ gây tai nạn.
+GN: Ma túy: gây nghiện, hủy hoại cơ thể.
+Q: mc | Khói thuốc lá gây hại cho ai?
+A) Chỉ người hút
+B) Chỉ trẻ em
+C) Không ai
+D) Cả người hút và người xung quanh *
+E: Hít khói thuốc thụ động cũng có hại.
+Q: mc | Bạn rủ em thử hút thuốc, em nên:
+A) Thử một lần
+B) Hút cùng bạn
+C) Từ chối và khuyên bạn không hút *
+D) Giấu bố mẹ
+E: Kiên quyết nói không.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Rượu, bia | hại gan, não, dễ gây tai nạn
+2) Thuốc lá | gây bệnh phổi, tim, ung thư
+3) Ma túy | gây nghiện, hủy hoại cơ thể
+4) Nói “Không!” | khi bị rủ rê dùng chất có hại
+E: Rượu, bia – hại gan, não, dễ gây tai nạn; Thuốc lá – gây bệnh phổi, tim, ung thư; Ma túy – gây nghiện, hủy hoại cơ thể; Nói “Không!” – khi bị rủ rê dùng chất có hại.
+Q: tf | Đúng hay sai?
+a) Thuốc lá: gây bệnh phổi, tim, ung thư. | Đ
+b) Rượu, bia: hại gan, não, dễ gây tai nạn. | Đ
+c) Ma túy: hại gan, não, dễ gây tai nạn. | S
+d) Nói “Không!”: gây bệnh phổi, tim, ung thư. | S
+E: Sửa lại – Ma túy: gây nghiện, hủy hoại cơ thể; Nói “Không!”: khi bị rủ rê dùng chất có hại.
+Q: sa | Uống rượu, bia rồi lái xe rất dễ gây ra điều gì?
+ANS: tai nạn || tai nạn giao thông
+E: Rượu bia làm phản ứng chậm.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước thu thập thông tin:
+1) Chọn nội dung cần tìm hiểu
+2) Tìm tranh ảnh, sách báo, hỏi người lớn
+3) Ghi chép, sắp xếp thông tin
+4) Trình bày trước lớp
+E: Chọn đề tài – tìm – ghi – trình bày.
+
 ### Bài 25. Ôn tập chủ đề Con người và sức khỏe
+// @soan
+> Ôn lại các cơ quan tiêu hóa, tuần hoàn, thần kinh và cách bảo vệ sức khỏe.
+MT: Hệ thống hóa kiến thức: cơ quan tiêu hóa; cơ quan tuần hoàn; cơ quan thần kinh; thu thập thông tin về các chất và hoạt động có hại cho sức khỏe.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Cơ quan tiêu hóa
+- **Miệng**: răng nghiền nhỏ, lưỡi đảo trộn thức ăn.
+- **Thực quản**: đưa thức ăn xuống dạ dày.
+- **Dạ dày**: nhào trộn, tiêu hóa một phần.
+- **Ruột non**: tiêu hóa, hấp thụ chất dinh dưỡng.
+- **Ruột già**: chứa chất cặn bã thành phân.
+HINH: 3-khtn/b25-1.svg | Tóm tắt bằng hình: Miệng, Thực quản, Dạ dày, Ruột non, Ruột già, Hậu môn.
+LT: 2. Cơ quan tuần hoàn
+- **Tim**: co bóp đẩy máu đi khắp cơ thể.
+- **Mạch máu**: đường ống dẫn máu.
+- **Động mạch**: đưa máu từ tim đến các cơ quan.
+- **Tĩnh mạch**: đưa máu từ các cơ quan về tim.
+- **Mao mạch**: mạch rất nhỏ nối động mạch và tĩnh mạch.
+HINH: 3-khtn/b25-2.svg | Tóm tắt bằng hình: Tim, Mạch máu, Động mạch, Tĩnh mạch, Mao mạch.
+LT: 3. Cơ quan thần kinh
+- **Não**: trung ương, điều khiển mọi hoạt động.
+- **Tủy sống**: nằm trong cột sống, dẫn truyền tín hiệu.
+- **Dây thần kinh**: nối não, tủy sống với các cơ quan.
+- **Phản xạ**: phản ứng nhanh trước kích thích.
+HINH: 3-khtn/b25-3.svg | Tóm tắt bằng hình: Não, Tủy sống, Dây thần kinh, Phản xạ.
+LT: 4. Thu thập thông tin về các chất và hoạt động có hại cho sức khỏe
+- **Thuốc lá**: gây bệnh phổi, tim, ung thư.
+- **Rượu, bia**: hại gan, não, dễ gây tai nạn.
+- **Ma túy**: gây nghiện, hủy hoại cơ thể.
+- **Nói “Không!”**: khi bị rủ rê dùng chất có hại.
+DB: Dạng 1. Cơ quan tiêu hóa
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Cơ quan tuần hoàn
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Cơ quan thần kinh
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Thu thập thông tin về các chất và hoạt động có hại cho sức khỏe
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Miệng”? Nêu một ví dụ.
+B: Nhớ lại: Miệng – răng nghiền nhỏ, lưỡi đảo trộn thức ăn.
+KQ: Miệng: răng nghiền nhỏ, lưỡi đảo trộn thức ăn.
+VD: Em hiểu thế nào về “Tim”? Nêu một ví dụ.
+B: Nhớ lại: Tim – co bóp đẩy máu đi khắp cơ thể.
+KQ: Tim: co bóp đẩy máu đi khắp cơ thể.
+VD: Em hiểu thế nào về “Não”? Nêu một ví dụ.
+B: Nhớ lại: Não – trung ương, điều khiển mọi hoạt động.
+KQ: Não: trung ương, điều khiển mọi hoạt động.
+GN: Miệng: răng nghiền nhỏ, lưỡi đảo trộn thức ăn.
+GN: Tim: co bóp đẩy máu đi khắp cơ thể.
+GN: Não: trung ương, điều khiển mọi hoạt động.
+GN: Thuốc lá: gây bệnh phổi, tim, ung thư.
+Q: mc | Vì sao cần nhai kĩ?
+A) Để ăn lâu hơn
+B) Để thức ăn được nghiền nhỏ, dễ tiêu hóa *
+C) Để răng to ra
+D) Để không khát nước
+E: Nhai kĩ giúp dạ dày đỡ vất vả.
+Q: tf | Đúng hay sai?
+a) Mao mạch: đưa máu từ tim đến các cơ quan. | S
+b) Mạch máu: đưa máu từ các cơ quan về tim. | S
+c) Tĩnh mạch: đưa máu từ các cơ quan về tim. | Đ
+d) Động mạch: đưa máu từ tim đến các cơ quan. | Đ
+E: Sửa lại – Mao mạch: mạch rất nhỏ nối động mạch và tĩnh mạch; Mạch máu: đường ống dẫn máu.
+Q: sa | Tay chạm vật nóng liền rụt lại. Phản ứng đó gọi là gì?
+ANS: phản xạ
+E: Phản xạ giúp cơ thể tránh nguy hiểm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Rượu, bia | hại gan, não, dễ gây tai nạn
+2) Thuốc lá | gây bệnh phổi, tim, ung thư
+3) Ma túy | gây nghiện, hủy hoại cơ thể
+4) Nói “Không!” | khi bị rủ rê dùng chất có hại
+E: Rượu, bia – hại gan, não, dễ gây tai nạn; Thuốc lá – gây bệnh phổi, tim, ung thư; Ma túy – gây nghiện, hủy hoại cơ thể; Nói “Không!” – khi bị rủ rê dùng chất có hại.
+Q: mc | Chất dinh dưỡng được hấp thụ chủ yếu ở đâu?
+A) Miệng
+B) Ruột non *
+C) Thực quản
+D) Hậu môn
+E: Ruột non hấp thụ chất dinh dưỡng vào máu.
+Q: sa | Khi chạy nhanh, tim đập nhanh hơn hay chậm hơn lúc ngồi nghỉ?
+ANS: nhanh hơn || nhanh
+E: Cơ thể cần nhiều ô-xi hơn nên tim đập nhanh hơn.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước thu thập thông tin:
+1) Chọn nội dung cần tìm hiểu
+2) Tìm tranh ảnh, sách báo, hỏi người lớn
+3) Ghi chép, sắp xếp thông tin
+4) Trình bày trước lớp
+E: Chọn đề tài – tìm – ghi – trình bày.
+Q: mc | Khói thuốc lá gây hại cho ai?
+A) Chỉ người hút
+B) Chỉ trẻ em
+C) Không ai
+D) Cả người hút và người xung quanh *
+E: Hít khói thuốc thụ động cũng có hại.
+Q: tf | Đúng hay sai?
+a) Ruột già: chứa chất cặn bã thành phân. | Đ
+b) Dạ dày: răng nghiền nhỏ, lưỡi đảo trộn thức ăn. | S
+c) Thực quản: đưa thức ăn xuống dạ dày. | Đ
+d) Ruột non: nhào trộn, tiêu hóa một phần. | S
+E: Sửa lại – Dạ dày: nhào trộn, tiêu hóa một phần; Ruột non: tiêu hóa, hấp thụ chất dinh dưỡng.
+
 ## Chủ đề 6. Trái Đất và bầu trời
 ### Bài 26. Xác định các phương trong không gian
+// @soan
+> Bị lạc trong rừng, làm sao tìm được đường về? Hãy nhìn Mặt Trời hoặc dùng la bàn!
+MT: Nắm được: bốn phương chính; cách xác định phương.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bốn phương chính
+- **Đông, tây, nam, bắc**. Mặt Trời mọc ở **phương đông**, lặn ở **phương tây**.
+LT: 2. Cách xác định phương
+- Đứng dang tay, **tay phải chỉ phương Mặt Trời mọc (đông)**: tay trái chỉ tây, trước mặt là **bắc**, sau lưng là **nam**.
+- Dùng **la bàn**: kim luôn chỉ hướng bắc – nam.
+HINH: 3-khtn/b26-1.svg | Bốn phương chính trên la bàn.
+LT: 3. Ghi nhớ nhanh
+- **Phương đông**: nơi Mặt Trời mọc.
+- **Phương tây**: nơi Mặt Trời lặn.
+- **Phương bắc**: la bàn chỉ chữ N.
+- **Phương nam**: đối diện phương bắc.
+HINH: 3-khtn/b26-2.svg | Tóm tắt bằng hình: Phương đông, Phương tây, Phương bắc, Phương nam.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Phương đông”? Nêu một ví dụ.
+B: Nhớ lại: Phương đông – nơi Mặt Trời mọc.
+KQ: Phương đông: nơi Mặt Trời mọc.
+GN: Phương đông: nơi Mặt Trời mọc.
+GN: Phương tây: nơi Mặt Trời lặn.
+GN: Phương bắc: la bàn chỉ chữ N.
+Q: mc | Buổi sáng, Mặt Trời mọc ở phương nào?
+A) Tây
+B) Nam
+C) Bắc
+D) Đông *
+E: Mặt Trời mọc ở phương đông.
+Q: mc | Dụng cụ dùng để xác định phương là:
+A) Nhiệt kế
+B) Đồng hồ
+C) La bàn *
+D) Cân
+E: Kim la bàn chỉ hướng bắc – nam.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phương bắc | la bàn chỉ chữ N
+2) Phương đông | nơi Mặt Trời mọc
+3) Phương nam | đối diện phương bắc
+4) Phương tây | nơi Mặt Trời lặn
+E: Phương bắc – la bàn chỉ chữ N; Phương đông – nơi Mặt Trời mọc; Phương nam – đối diện phương bắc; Phương tây – nơi Mặt Trời lặn.
+Q: tf | Đúng hay sai?
+a) Phương bắc: la bàn chỉ chữ N. | Đ
+b) Phương đông: nơi Mặt Trời mọc. | Đ
+c) Phương tây: la bàn chỉ chữ N. | S
+d) Phương nam: la bàn chỉ chữ N. | S
+E: Sửa lại – Phương tây: nơi Mặt Trời lặn; Phương nam: đối diện phương bắc.
+Q: sa | Tay phải chỉ phương đông thì sau lưng là phương nào?
+ANS: nam || phương nam
+E: Trước mặt là bắc, sau lưng là nam.
+
 ### Bài 27. Trái Đất và các đới khí hậu
+// @soan
+> Quả địa cầu là mô hình thu nhỏ của Trái Đất. Có nơi quanh năm băng tuyết, có nơi nóng quanh năm!
+MT: Nắm được: quả địa cầu; các đới khí hậu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quả địa cầu
+- Trên quả địa cầu có **cực Bắc, cực Nam, đường xích đạo, bán cầu Bắc, bán cầu Nam**.
+LT: 2. Các đới khí hậu
+- Mỗi bán cầu có ba đới: **đới nóng, đới ôn hòa, đới lạnh** (từ xích đạo về cực).
+- **Việt Nam** nằm trong **đới nóng**.
+LT: 3. Ghi nhớ nhanh
+- **Trái Đất**: có dạng hình cầu, rất lớn.
+- **Đới nóng**: nóng quanh năm, gần xích đạo.
+- **Đới ôn hòa**: có đủ bốn mùa.
+- **Đới lạnh**: rất lạnh, có băng tuyết, gần hai cực.
+- **Xích đạo**: đường tưởng tượng chia đôi Trái Đất.
+HINH: 3-khtn/b27-1.svg | Tóm tắt bằng hình: Trái Đất, Đới nóng, Đới ôn hòa, Đới lạnh, Xích đạo.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Trái Đất”? Nêu một ví dụ.
+B: Nhớ lại: Trái Đất – có dạng hình cầu, rất lớn.
+KQ: Trái Đất: có dạng hình cầu, rất lớn.
+GN: Trái Đất: có dạng hình cầu, rất lớn.
+GN: Đới nóng: nóng quanh năm, gần xích đạo.
+GN: Đới ôn hòa: có đủ bốn mùa.
+Q: mc | Việt Nam nằm ở đới khí hậu nào?
+A) Đới nóng *
+B) Đới lạnh
+C) Đới ôn hòa
+D) Không thuộc đới nào
+E: Nước ta gần xích đạo nên thuộc đới nóng.
+Q: mc | Con vật nào sống ở đới lạnh?
+A) Hươu cao cổ
+B) Gấu trắng *
+C) Lạc đà
+D) Voi
+E: Gấu trắng sống ở Bắc Cực.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đới lạnh | rất lạnh, có băng tuyết, gần hai cực
+2) Đới nóng | nóng quanh năm, gần xích đạo
+3) Đới ôn hòa | có đủ bốn mùa
+4) Trái Đất | có dạng hình cầu, rất lớn
+5) Xích đạo | đường tưởng tượng chia đôi Trái Đất
+E: Đới lạnh – rất lạnh, có băng tuyết, gần hai cực; Đới nóng – nóng quanh năm, gần xích đạo; Đới ôn hòa – có đủ bốn mùa; Trái Đất – có dạng hình cầu, rất lớn; Xích đạo – đường tưởng tượng chia đôi Trái Đất.
+Q: tf | Đúng hay sai?
+a) Trái Đất: có dạng hình cầu, rất lớn. | Đ
+b) Xích đạo: có dạng hình cầu, rất lớn. | S
+c) Đới lạnh: rất lạnh, có băng tuyết, gần hai cực. | Đ
+d) Đới ôn hòa: nóng quanh năm, gần xích đạo. | S
+E: Sửa lại – Xích đạo: đường tưởng tượng chia đôi Trái Đất; Đới ôn hòa: có đủ bốn mùa.
+Q: sa | Trái Đất có dạng hình gì?
+ANS: hình cầu || cầu || khối cầu
+E: Trái Đất có dạng hình cầu.
+
 ### Bài 28. Bề mặt Trái Đất
+// @soan
+> Trái Đất có phần đất và phần nước. Phần nào rộng hơn?
+MT: Nắm được: lục địa và đại dương; các dạng địa hình.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Lục địa và đại dương
+- Bề mặt Trái Đất phần lớn là **nước** (khoảng ba phần tư).
+- Có **6 châu lục** và các **đại dương**: Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Bắc Băng Dương…
+LT: 2. Các dạng địa hình
+- **Núi, đồi, cao nguyên, đồng bằng, sông, hồ, biển**.
+LT: 3. Ghi nhớ nhanh
+- **Lục địa**: khối đất liền rất lớn.
+- **Đại dương**: vùng nước mặn mênh mông.
+- **Núi**: cao, sườn dốc, đỉnh nhọn.
+- **Đồi**: thấp hơn núi, đỉnh tròn.
+- **Đồng bằng**: đất thấp, bằng phẳng.
+- **Cao nguyên**: đất cao, khá bằng phẳng.
+HINH: 3-khtn/b28-1.svg | Tóm tắt bằng hình: Lục địa, Đại dương, Núi, Đồi, Đồng bằng, Cao nguyên.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Lục địa”? Nêu một ví dụ.
+B: Nhớ lại: Lục địa – khối đất liền rất lớn.
+KQ: Lục địa: khối đất liền rất lớn.
+GN: Lục địa: khối đất liền rất lớn.
+GN: Đại dương: vùng nước mặn mênh mông.
+GN: Núi: cao, sườn dốc, đỉnh nhọn.
+Q: mc | Đại dương lớn nhất là:
+A) Ấn Độ Dương
+B) Đại Tây Dương
+C) Bắc Băng Dương
+D) Thái Bình Dương *
+E: Thái Bình Dương rộng nhất.
+Q: mc | Vùng đất thấp và bằng phẳng gọi là:
+A) Núi
+B) Đồi
+C) Thung lũng
+D) Đồng bằng *
+E: Đồng bằng thuận lợi trồng lúa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đại dương | vùng nước mặn mênh mông
+2) Lục địa | khối đất liền rất lớn
+3) Núi | cao, sườn dốc, đỉnh nhọn
+4) Đồi | thấp hơn núi, đỉnh tròn
+5) Cao nguyên | đất cao, khá bằng phẳng
+E: Đại dương – vùng nước mặn mênh mông; Lục địa – khối đất liền rất lớn; Núi – cao, sườn dốc, đỉnh nhọn; Đồi – thấp hơn núi, đỉnh tròn; Cao nguyên – đất cao, khá bằng phẳng.
+Q: tf | Đúng hay sai?
+a) Đồng bằng: vùng nước mặn mênh mông. | S
+b) Đồi: thấp hơn núi, đỉnh tròn. | Đ
+c) Đại dương: khối đất liền rất lớn. | S
+d) Núi: cao, sườn dốc, đỉnh nhọn. | Đ
+E: Sửa lại – Đồng bằng: đất thấp, bằng phẳng; Đại dương: vùng nước mặn mênh mông.
+Q: sa | Việt Nam thuộc châu lục nào?
+ANS: châu Á || Á
+E: Việt Nam nằm ở Đông Nam Á, châu Á.
+
 ### Bài 29. Mặt Trời, Trái Đất, Mặt Trăng
+// @soan
+> Vì sao có ngày và đêm? Vì Trái Đất luôn tự quay như một con quay khổng lồ!
+MT: Nắm được: trái Đất trong hệ Mặt Trời.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Trái Đất trong hệ Mặt Trời
+- Trái Đất vừa **tự quay quanh mình** (một vòng khoảng 24 giờ) vừa **quay quanh Mặt Trời** (một vòng khoảng 365 ngày).
+- **Mặt Trăng** quay quanh Trái Đất.
+HINH: 3-khtn/b29-1.svg | Trái Đất quay quanh Mặt Trời, Mặt Trăng quay quanh Trái Đất (không theo tỉ lệ thật).
+LT: 2. Ghi nhớ nhanh
+- **Mặt Trời**: ngôi sao tự phát sáng, sưởi ấm Trái Đất.
+- **Trái Đất**: hành tinh quay quanh Mặt Trời.
+- **Mặt Trăng**: vệ tinh quay quanh Trái Đất.
+- **Ngày và đêm**: do Trái Đất tự quay quanh mình.
+- **Một năm**: một vòng Trái Đất quanh Mặt Trời.
+HINH: 3-khtn/b29-2.svg | Tóm tắt bằng hình: Mặt Trời, Trái Đất, Mặt Trăng, Ngày và đêm, Một năm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Mặt Trời”? Nêu một ví dụ.
+B: Nhớ lại: Mặt Trời – ngôi sao tự phát sáng, sưởi ấm Trái Đất.
+KQ: Mặt Trời: ngôi sao tự phát sáng, sưởi ấm Trái Đất.
+GN: Mặt Trời: ngôi sao tự phát sáng, sưởi ấm Trái Đất.
+GN: Trái Đất: hành tinh quay quanh Mặt Trời.
+GN: Mặt Trăng: vệ tinh quay quanh Trái Đất.
+Q: mc | Hiện tượng ngày và đêm là do:
+A) Mặt Trời quay quanh Trái Đất
+B) Mặt Trăng che Mặt Trời
+C) Trái Đất tự quay quanh mình *
+D) Mây che Mặt Trời
+E: Phần được chiếu sáng là ngày, phần khuất là đêm.
+Q: mc | Trái Đất quay một vòng quanh Mặt Trời hết khoảng:
+A) 24 giờ
+B) 30 ngày
+C) 365 ngày *
+D) 7 ngày
+E: Đó là một năm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mặt Trăng | vệ tinh quay quanh Trái Đất
+2) Một năm | một vòng Trái Đất quanh Mặt Trời
+3) Trái Đất | hành tinh quay quanh Mặt Trời
+4) Mặt Trời | ngôi sao tự phát sáng, sưởi ấm Trái Đất
+5) Ngày và đêm | do Trái Đất tự quay quanh mình
+E: Mặt Trăng – vệ tinh quay quanh Trái Đất; Một năm – một vòng Trái Đất quanh Mặt Trời; Trái Đất – hành tinh quay quanh Mặt Trời; Mặt Trời – ngôi sao tự phát sáng, sưởi ấm Trái Đất; Ngày và đêm – do Trái Đất tự quay quanh mình.
+Q: tf | Đúng hay sai?
+a) Ngày và đêm: vệ tinh quay quanh Trái Đất. | S
+b) Mặt Trời: ngôi sao tự phát sáng, sưởi ấm Trái Đất. | Đ
+c) Một năm: một vòng Trái Đất quanh Mặt Trời. | Đ
+d) Trái Đất: một vòng Trái Đất quanh Mặt Trời. | S
+E: Sửa lại – Ngày và đêm: do Trái Đất tự quay quanh mình; Trái Đất: hành tinh quay quanh Mặt Trời.
+Q: sa | Thiên thể nào quay quanh Trái Đất?
+ANS: Mặt Trăng
+E: Mặt Trăng là vệ tinh của Trái Đất.
+
 ### Bài 30. Ôn tập chủ đề Trái Đất và bầu trời
+// @soan
+> Ôn lại phương hướng, bề mặt Trái Đất và chuyển động của Trái Đất.
+MT: Hệ thống hóa kiến thức: xác định các phương trong không gian; trái Đất và các đới khí hậu; bề mặt Trái Đất; mặt Trời, Trái Đất, Mặt Trăng.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Xác định các phương trong không gian
+- **Phương đông**: nơi Mặt Trời mọc.
+- **Phương tây**: nơi Mặt Trời lặn.
+- **Phương bắc**: la bàn chỉ chữ N.
+- **Phương nam**: đối diện phương bắc.
+HINH: 3-khtn/b30-1.svg | Tóm tắt bằng hình: Phương đông, Phương tây, Phương bắc, Phương nam.
+LT: 2. Trái Đất và các đới khí hậu
+- **Trái Đất**: có dạng hình cầu, rất lớn.
+- **Đới nóng**: nóng quanh năm, gần xích đạo.
+- **Đới ôn hòa**: có đủ bốn mùa.
+- **Đới lạnh**: rất lạnh, có băng tuyết, gần hai cực.
+- **Xích đạo**: đường tưởng tượng chia đôi Trái Đất.
+HINH: 3-khtn/b30-2.svg | Tóm tắt bằng hình: Trái Đất, Đới nóng, Đới ôn hòa, Đới lạnh, Xích đạo.
+LT: 3. Bề mặt Trái Đất
+- **Lục địa**: khối đất liền rất lớn.
+- **Đại dương**: vùng nước mặn mênh mông.
+- **Núi**: cao, sườn dốc, đỉnh nhọn.
+- **Đồi**: thấp hơn núi, đỉnh tròn.
+- **Đồng bằng**: đất thấp, bằng phẳng.
+HINH: 3-khtn/b30-3.svg | Tóm tắt bằng hình: Lục địa, Đại dương, Núi, Đồi, Đồng bằng, Cao nguyên.
+LT: 4. Mặt Trời, Trái Đất, Mặt Trăng
+- **Mặt Trời**: ngôi sao tự phát sáng, sưởi ấm Trái Đất.
+- **Trái Đất**: hành tinh quay quanh Mặt Trời.
+- **Mặt Trăng**: vệ tinh quay quanh Trái Đất.
+- **Ngày và đêm**: do Trái Đất tự quay quanh mình.
+- **Một năm**: một vòng Trái Đất quanh Mặt Trời.
+DB: Dạng 1. Xác định các phương trong không gian
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Trái Đất và các đới khí hậu
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Bề mặt Trái Đất
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Mặt Trời, Trái Đất, Mặt Trăng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Phương đông”? Nêu một ví dụ.
+B: Nhớ lại: Phương đông – nơi Mặt Trời mọc.
+KQ: Phương đông: nơi Mặt Trời mọc.
+VD: Em hiểu thế nào về “Trái Đất”? Nêu một ví dụ.
+B: Nhớ lại: Trái Đất – có dạng hình cầu, rất lớn.
+KQ: Trái Đất: có dạng hình cầu, rất lớn.
+VD: Em hiểu thế nào về “Lục địa”? Nêu một ví dụ.
+B: Nhớ lại: Lục địa – khối đất liền rất lớn.
+KQ: Lục địa: khối đất liền rất lớn.
+GN: Phương đông: nơi Mặt Trời mọc.
+GN: Trái Đất: có dạng hình cầu, rất lớn.
+GN: Lục địa: khối đất liền rất lớn.
+GN: Mặt Trời: ngôi sao tự phát sáng, sưởi ấm Trái Đất.
+Q: mc | Dụng cụ dùng để xác định phương là:
+A) Nhiệt kế
+B) Đồng hồ
+C) La bàn *
+D) Cân
+E: Kim la bàn chỉ hướng bắc – nam.
+Q: tf | Đúng hay sai?
+a) Trái Đất: có dạng hình cầu, rất lớn. | Đ
+b) Xích đạo: có dạng hình cầu, rất lớn. | S
+c) Đới lạnh: rất lạnh, có băng tuyết, gần hai cực. | Đ
+d) Đới ôn hòa: nóng quanh năm, gần xích đạo. | S
+E: Sửa lại – Xích đạo: đường tưởng tượng chia đôi Trái Đất; Đới ôn hòa: có đủ bốn mùa.
+Q: sa | Việt Nam thuộc châu lục nào?
+ANS: châu Á || Á
+E: Việt Nam nằm ở Đông Nam Á, châu Á.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mặt Trăng | vệ tinh quay quanh Trái Đất
+2) Một năm | một vòng Trái Đất quanh Mặt Trời
+3) Trái Đất | hành tinh quay quanh Mặt Trời
+4) Mặt Trời | ngôi sao tự phát sáng, sưởi ấm Trái Đất
+5) Ngày và đêm | do Trái Đất tự quay quanh mình
+E: Mặt Trăng – vệ tinh quay quanh Trái Đất; Một năm – một vòng Trái Đất quanh Mặt Trời; Trái Đất – hành tinh quay quanh Mặt Trời; Mặt Trời – ngôi sao tự phát sáng, sưởi ấm Trái Đất; Ngày và đêm – do Trái Đất tự quay quanh mình.
+Q: mc | Buổi sáng, Mặt Trời mọc ở phương nào?
+A) Tây
+B) Nam
+C) Bắc
+D) Đông *
+E: Mặt Trời mọc ở phương đông.
+Q: sa | Trái Đất có dạng hình gì?
+ANS: hình cầu || cầu || khối cầu
+E: Trái Đất có dạng hình cầu.
+Q: mc | Vùng đất thấp và bằng phẳng gọi là:
+A) Núi
+B) Đồi
+C) Thung lũng
+D) Đồng bằng *
+E: Đồng bằng thuận lợi trồng lúa.
+Q: tf | Đúng hay sai?
+a) Ngày và đêm: vệ tinh quay quanh Trái Đất. | S
+b) Mặt Trời: ngôi sao tự phát sáng, sưởi ấm Trái Đất. | Đ
+c) Một năm: một vòng Trái Đất quanh Mặt Trời. | Đ
+d) Trái Đất: một vòng Trái Đất quanh Mặt Trời. | S
+E: Sửa lại – Ngày và đêm: do Trái Đất tự quay quanh mình; Trái Đất: hành tinh quay quanh Mặt Trời.
+Q: sa | Tay phải chỉ phương đông thì sau lưng là phương nào?
+ANS: nam || phương nam
+E: Trước mặt là bắc, sau lưng là nam.

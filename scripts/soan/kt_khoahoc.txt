@@ -1,0 +1,656 @@
+F 1-khtn
+B 15|Cây xoài cho quả ngọt, cây rau cho lá ăn, cây hoa làm đẹp. Cây có những bộ phận nào nhỉ?
+K Rễ=giữ cây đứng vững, hút nước trong đất=🌱;Thân=nâng đỡ lá, hoa, quả=🪵;Lá=thường có màu xanh=🍃;Hoa=nhiều màu sắc, có hương thơm=🌸;Quả=bên trong thường có hạt=🍎
+L Các bộ phận của cây::Cây thường có **rễ, thân, lá**; nhiều cây còn có **hoa** và **quả**.//Cây có nhiều hình dạng, kích thước, màu sắc khác nhau: cây to như cây bàng, cây nhỏ như cây rau cải.
+L Lợi ích của cây::Cây cho **bóng mát, hoa, rau, quả, gỗ** và làm **không khí trong lành**.//Có cây rau, cây ăn quả, cây hoa, cây bóng mát.
+M Cây nào là cây ăn quả?|Cây cam;Cây rau muống;Cây hoa hồng;Cây phượng|Cây cam cho quả để ăn.
+M Bộ phận nào của cây nằm dưới đất?|Rễ;Lá;Hoa;Quả|Rễ cây mọc trong đất, hút nước nuôi cây.
+S Cây có bộ phận màu xanh, mỏng, mọc trên cành. Đó là bộ phận gì?|lá / lá cây / cái lá|Lá cây thường mỏng và có màu xanh.
+T Vẽ một cái cây em thích và viết tên các bộ phận.|Vẽ cây có rễ, thân, lá, hoa, quả.//Viết tên từng bộ phận bên cạnh.
+B 16|Cây cũng biết khát, biết đói! Em chăm sóc cây như thế nào?
+K Tưới cây=cho cây đủ nước=💧;Nhổ cỏ=để cỏ không tranh chất dinh dưỡng=🌿;Bón phân=cho cây thêm chất dinh dưỡng=🪣;Không hái hoa, bẻ cành=để bảo vệ cây=🚫;Bắt sâu=để lá không bị hỏng=🐛
+L Chăm sóc và bảo vệ cây::Hằng ngày em có thể **tưới nước, nhổ cỏ, bắt sâu, bón phân**.//**Không** bẻ cành, hái hoa, giẫm lên cỏ nơi công cộng.
+L Giữ an toàn khi tiếp xúc với cây::Một số cây có **gai** (hoa hồng, xương rồng) hoặc có **độc** (cây trúc đào).//Không ngửi, hái, ăn hoa quả lạ. Rửa tay sau khi trồng cây.
+O Các bước trồng cây trong chậu:|Cho đất vào chậu;Đặt cây vào giữa chậu;Lấp đất và ấn nhẹ quanh gốc;Tưới nước cho cây|Có đất, đặt cây, lấp đất rồi mới tưới nước.
+M Việc nào giúp cây tươi tốt?|Tưới nước cho cây;Bẻ cành cây;Ngắt lá cây;Đổ nước nóng vào gốc|Cây cần nước để sống.
+M Cây nào có gai, em cần cẩn thận khi chạm vào?|Cây xương rồng;Cây cải;Cây đu đủ;Cây chuối|Xương rồng có gai nhọn.
+S Thấy bạn bẻ cành cây trong sân trường, em nên khuyên bạn dừng lại hay bẻ cùng bạn?|dừng lại / khuyên bạn dừng lại|Cây xanh cần được bảo vệ.
+B 17|Con gà, con cá, con chim… mỗi con vật có hình dáng và cách di chuyển riêng.
+K Đầu=có mắt, miệng, tai hoặc mang=🐶;Mình=phần thân của con vật=🐄;Cơ quan di chuyển=chân, cánh hoặc vây=🦅;Con cá=bơi bằng vây và đuôi=🐟;Con chim=bay bằng cánh, đi bằng hai chân=🐦;Con mèo=đi, chạy bằng bốn chân=🐱
+L Các bộ phận bên ngoài::Con vật thường có ba phần: **đầu, mình** và **cơ quan di chuyển**.//Các con vật có hình dạng, độ lớn, màu lông khác nhau.
+L Lợi ích của con vật::Gà, vịt cho thịt và trứng; bò cho sữa; mèo bắt chuột; chó trông nhà.//Một số con vật gây hại: muỗi, ruồi, gián, chuột.
+M Con vật nào có cánh và biết bay?|Con chim bồ câu;Con mèo;Con cá;Con lợn|Chim bồ câu bay bằng cánh.
+M Con vật nào là con vật có hại?|Con muỗi;Con gà;Con bò;Con mèo|Muỗi hút máu và truyền bệnh.
+S Con cá di chuyển bằng gì?|vây / vây và đuôi / bằng vây|Cá bơi nhờ vây và đuôi.
+B 18|Chú chó nhỏ vẫy đuôi mừng em về. Em chăm sóc bạn ấy thế nào?
+K Cho ăn, uống=để vật nuôi lớn, khỏe=🥣;Chuồng sạch=để vật nuôi không bị bệnh=🏠;Tiêm phòng=phòng bệnh dại cho chó, mèo=💉;Không trêu chọc=để không bị cắn, cào=🙅;Rửa tay=sau khi chơi với con vật=🧼
+L Chăm sóc và bảo vệ vật nuôi::Cho ăn uống đủ, giữ **chuồng trại sạch sẽ**, che ấm khi trời lạnh.//Yêu thương, không đánh đập con vật.
+L Giữ an toàn::Không trêu chọc chó, mèo đang ăn, đang ngủ hoặc đang nuôi con.//Nếu bị chó, mèo cắn, phải **rửa vết thương bằng xà phòng** dưới vòi nước chảy, **báo ngay người lớn** để đi cơ sở y tế.
+M Khi chó lạ đến gần, em nên làm gì?|Đứng yên, không trêu chọc;Ném đá vào chó;Kéo đuôi chó;La hét rồi bỏ chạy|Đứng yên, không trêu chọc để chó không tấn công.
+M Bị mèo cào chảy máu, việc cần làm ngay là gì?|Rửa vết thương và báo người lớn;Giấu bố mẹ;Bôi đất lên vết thương;Không cần làm gì|Vết cào, cắn có thể truyền bệnh dại.
+S Sau khi vuốt ve chó, mèo, em cần rửa bộ phận nào của cơ thể?|tay / rửa tay / bàn tay|Rửa tay bằng xà phòng để sạch vi khuẩn.
+R 19|15,16,17,18|Cùng ôn lại những điều thú vị về cây xanh và con vật quanh em nhé!
+B 20|Đầu, mình, tay, chân… Cơ thể em thật tuyệt vời!
+K Đầu=có tóc, mắt, mũi, miệng, tai=🙂;Mình=có ngực, bụng, lưng=👕;Tay=cầm, nắm, viết, ôm=✋;Chân=đi, chạy, nhảy=🦵;Cổ=nối đầu với mình, giúp quay đầu=🧣
+L Các phần của cơ thể::Cơ thể người gồm **ba phần**: **đầu và cổ, mình, tay và chân**.//Bạn trai và bạn gái có cơ quan sinh dục khác nhau; đó là **vùng riêng tư** cần được giữ gìn.
+L Giữ vệ sinh cơ thể::Đánh răng sau khi ăn và trước khi ngủ; tắm gội, thay quần áo thường xuyên; rửa tay bằng xà phòng.
+M Bộ phận nào giúp em cầm bút viết?|Tay;Chân;Tai;Bụng|Tay giúp em cầm, nắm, viết.
+M Em nên rửa tay khi nào?|Trước khi ăn và sau khi đi vệ sinh;Chỉ khi có khách;Mỗi tuần một lần;Không cần rửa|Rửa tay giúp loại bỏ vi khuẩn.
+O Các việc giữ vệ sinh buổi sáng:|Thức dậy;Đánh răng, rửa mặt;Chải tóc, mặc quần áo sạch;Ăn sáng rồi đi học|Theo thứ tự hằng ngày.
+S Mỗi bàn tay có mấy ngón?|5 / 5 ngón / năm|Mỗi bàn tay có 5 ngón tay.
+B 21|Nhìn cầu vồng, nghe tiếng chim, ngửi hoa thơm, nếm vị ngọt, chạm vào chú mèo mềm mại – nhờ năm giác quan đấy!
+K Mắt=nhìn hình dạng, màu sắc=👁️;Tai=nghe âm thanh=👂;Mũi=ngửi mùi=👃;Lưỡi=nếm vị=👅;Da=cảm nhận nóng, lạnh, cứng, mềm=🖐️
+L Năm giác quan::**Mắt** để nhìn, **tai** để nghe, **mũi** để ngửi, **lưỡi** để nếm, **da** để cảm nhận.//Các giác quan giúp em nhận biết mọi vật xung quanh.
+L Bảo vệ các giác quan::Đọc sách nơi đủ ánh sáng; không ngoáy tai bằng vật nhọn; không nghe tiếng quá to; không ăn đồ quá nóng.
+M Em biết quả chanh có vị chua nhờ bộ phận nào?|Lưỡi;Tai;Mắt;Da|Lưỡi giúp nếm vị.
+M Việc nào có hại cho mắt?|Xem điện thoại quá lâu trong bóng tối;Đọc sách nơi đủ sáng;Đi khám mắt định kì;Đeo kính khi đi nắng|Nhìn màn hình lâu trong bóng tối làm mỏi mắt.
+S Người có đôi mắt không nhìn thấy có thể đọc sách chữ nổi bằng bộ phận nào của cơ thể?|tay / ngón tay / bàn tay / da|Người khiếm thị dùng ngón tay để sờ chữ nổi.
+B 22|Bữa sáng của em có gì? Ăn đủ, uống đủ giúp em cao lớn, học giỏi.
+K Bữa sáng=cho năng lượng học buổi sáng=🍳;Rau, quả=giúp cơ thể khỏe, dễ tiêu hóa=🥦;Thịt, cá, trứng=giúp cơ thể lớn lên=🐟;Nước=uống nhiều lần trong ngày=💧;Kẹo, nước ngọt=nên hạn chế=🍭
+L Ăn, uống đủ và đúng cách::Ăn **ba bữa chính** mỗi ngày: sáng, trưa, tối; ăn **nhiều loại thức ăn**.//Uống nước đun sôi để nguội; rửa tay trước khi ăn.//Không ăn đồ ăn ôi thiu, đồ ăn rơi xuống đất.
+M Món nào nên ăn hằng ngày?|Rau xanh;Kẹo;Nước ngọt có ga;Khoai tây chiên|Rau xanh tốt cho sức khỏe.
+M Trước khi ăn em cần làm gì?|Rửa tay sạch;Chạy nhảy;Uống nước ngọt;Đi ngủ|Rửa tay để vi khuẩn không theo thức ăn vào cơ thể.
+S Mỗi ngày em cần ăn mấy bữa chính?|3 / 3 bữa / ba|Sáng, trưa, tối.
+X Đúng hay sai?|Bỏ bữa sáng giúp em học tốt hơn. +S;Ăn nhiều loại thức ăn giúp cơ thể khỏe mạnh. +Đ;Nên uống đủ nước mỗi ngày. +Đ;Đồ ăn có mùi lạ vẫn ăn được. +S|Bữa sáng rất quan trọng; đồ ăn có mùi lạ có thể gây đau bụng.
+B 23|Chạy nhảy thật vui, nhưng cơ thể cũng cần nghỉ ngơi. Khi nào nên vận động, khi nào nên nghỉ?
+K Vận động=chạy, nhảy dây, bơi, đi xe đạp=🚴;Nghỉ ngơi=nghe nhạc, đọc sách, trò chuyện=🎧;Ngủ đủ=khoảng 9 đến 11 giờ mỗi ngày=😴;Tập thể dục=giúp cơ thể khỏe mạnh=🤸
+L Vận động hợp lí::Vận động giúp cơ thể **khỏe mạnh, nhanh nhẹn**.//Không vận động mạnh ngay sau khi ăn no; không chơi dưới trời nắng gắt.
+L Nghỉ ngơi hợp lí::Đi ngủ **trước 9 giờ rưỡi tối**; không xem ti vi, điện thoại quá lâu.
+M Hoạt động nào là nghỉ ngơi?|Nghe nhạc nhẹ;Đá bóng;Nhảy dây;Chạy thi|Nghe nhạc giúp cơ thể thư giãn.
+M Khi nào không nên chạy nhảy?|Ngay sau khi ăn no;Buổi sáng sớm;Giờ ra chơi;Chiều mát|Chạy ngay sau khi ăn dễ bị đau bụng.
+S Trẻ em lớp 1 nên đi ngủ sớm hay thức khuya?|đi ngủ sớm / ngủ sớm / sớm|Ngủ sớm, đủ giấc giúp cơ thể phát triển.
+B 24|Cơ thể em là của em. Em có quyền nói “Không!” khi ai đó làm em khó chịu.
+K Nói “Không!”=khi có người chạm vào vùng riêng tư=🙅;Bỏ đi, chạy đi=đến nơi có nhiều người=🏃;Kể lại=với bố mẹ, thầy cô, người em tin tưởng=🗣️;Số 111=tổng đài bảo vệ trẻ em=📞
+L Vùng riêng tư của cơ thể::**Vùng riêng tư** là phần được đồ bơi che kín. Không ai được chạm vào, trừ khi bố mẹ giúp em tắm rửa hoặc bác sĩ khám bệnh có bố mẹ ở cùng.
+L Tự bảo vệ mình::Không đi theo, không nhận quà của **người lạ**.//Ghi nhớ: **Nói “Không!” – Bỏ đi – Kể lại**.//Nếu ai đó bảo em giữ bí mật về việc làm em sợ, hãy **kể ngay** cho người lớn em tin tưởng.
+O Khi có người làm em sợ hoặc khó chịu:|Nói to “Không!”;Bỏ đi thật nhanh đến nơi đông người;Kể lại cho người lớn em tin tưởng|Nói không – bỏ đi – kể lại.
+M Người lạ rủ em đi chơi và cho kẹo, em làm gì?|Từ chối và đi tìm người thân;Nhận kẹo rồi đi theo;Đi theo vì họ tử tế;Rủ thêm bạn cùng đi|Không nhận quà, không đi theo người lạ.
+M Số điện thoại của Tổng đài quốc gia bảo vệ trẻ em là:|111;113;114;115|111 là tổng đài bảo vệ trẻ em, gọi miễn phí.
+S Có người bảo em giữ bí mật về một việc làm em sợ. Em nên giữ bí mật hay kể với bố mẹ?|kể với bố mẹ / kể|Luôn kể với người lớn em tin tưởng, em không có lỗi.
+T Kể tên 3 người lớn em tin tưởng và có thể nhờ giúp đỡ.|Ví dụ: mẹ, bà, cô giáo chủ nhiệm.//Em nhớ số điện thoại của bố hoặc mẹ.
+R 25|20,21,22,23,24|Ôn lại cách chăm sóc và tự bảo vệ cơ thể mình.
+B 26|Ban ngày có Mặt Trời, ban đêm có Mặt Trăng và các vì sao. Cùng ngước nhìn bầu trời nhé!
+K Mặt Trời=chiếu sáng, sưởi ấm ban ngày=☀️;Mặt Trăng=nhìn thấy rõ vào ban đêm=🌙;Các vì sao=lấp lánh trên bầu trời đêm=⭐;Đám mây=trôi trên bầu trời=☁️
+L Bầu trời ban ngày và ban đêm::Ban ngày: có **Mặt Trời**, trời sáng, có thể thấy mây.//Ban đêm: trời tối, có thể thấy **Mặt Trăng** và nhiều **sao**.
+L Mặt Trời với cuộc sống::Mặt Trời **chiếu sáng và sưởi ấm** Trái Đất, giúp cây lớn, phơi khô quần áo.//**Không nhìn trực tiếp** vào Mặt Trời vì hại mắt.
+M Ban đêm, em nhìn thấy gì trên bầu trời?|Mặt Trăng và các vì sao;Mặt Trời;Cầu vồng;Ông mặt trời và mây trắng|Ban đêm không thấy Mặt Trời.
+M Vì sao không nên nhìn trực tiếp vào Mặt Trời?|Vì ánh sáng mạnh làm hại mắt;Vì Mặt Trời ở xa;Vì Mặt Trời màu đỏ;Vì trời sẽ mưa|Ánh sáng mạnh có thể làm hỏng mắt.
+S Đêm rằm, Mặt Trăng có hình gì?|tròn / hình tròn|Đêm rằm (ngày 15 âm lịch) trăng tròn.
+B 27|Hôm nay trời nắng hay mưa? Em cần mặc gì khi ra đường?
+K Trời nắng=đội mũ, đeo kính, uống nhiều nước=☀️;Trời mưa=mặc áo mưa, che ô=🌧️;Trời lạnh=mặc áo ấm, quàng khăn=🧣;Trời nóng=mặc quần áo mỏng, thoáng=👕;Trời có gió bão=ở trong nhà an toàn=🌪️
+L Các hiện tượng thời tiết::Thời tiết có thể **nắng, mưa, nóng, lạnh, có gió, có mây** và luôn thay đổi.//Xem **dự báo thời tiết** để chuẩn bị trang phục phù hợp.
+M Trời mưa, em cần mang theo gì?|Áo mưa hoặc ô;Quạt giấy;Kính râm;Kem chống nắng|Áo mưa, ô giúp em không bị ướt.
+M Có sấm sét, em nên làm gì?|Vào trong nhà, không đứng dưới gốc cây to;Đứng dưới gốc cây cao;Ra sân chơi;Cầm vật kim loại|Cây cao dễ bị sét đánh.
+S Trời rét, em nên mặc áo len hay áo cộc tay?|áo len|Áo len giữ ấm cơ thể.
+R 28|26,27|Ôn lại những điều em biết về bầu trời và thời tiết.
+F 2-khtn
+B 16|Hoa sen sống dưới nước, xương rồng sống nơi khô cằn. Mỗi cây có nơi sống riêng.
+K Sống trên cạn=cây bàng, cây lúa nương, cây xoài=🌳;Sống dưới nước=cây sen, bèo, rong=🪷;Môi trường sống=nơi thực vật tồn tại và phát triển=🏞️;Xương rồng=sống ở nơi khô hạn=🌵;Cây đước=sống ở vùng ngập mặn ven biển=🌿
+L Nơi sống của thực vật::Thực vật sống ở **khắp nơi**: rừng, vườn, đồng ruộng, ao hồ, sa mạc.//Phân loại theo **môi trường sống**: thực vật sống **trên cạn** và thực vật sống **dưới nước**.
+M Cây nào sống dưới nước?|Cây sen;Cây bưởi;Cây mít;Cây thông|Cây sen sống ở ao, hồ, đầm.
+M Đem cây xương rồng trồng trong ao thì điều gì xảy ra?|Cây bị thối rễ và chết;Cây lớn nhanh hơn;Cây ra nhiều quả;Không thay đổi|Xương rồng hợp với nơi khô ráo.
+S Cây lục bình (bèo tây) nổi trên mặt nước. Nó sống ở môi trường nào?|dưới nước / nước|Bèo tây thuộc nhóm thực vật sống dưới nước.
+B 17|Cá sống dưới nước, hươu sống trong rừng. Vì sao cá lên bờ thì không sống được?
+K Động vật trên cạn=hươu, voi, gà, mèo=🦌;Động vật dưới nước=cá, tôm, mực=🐟;Vừa trên cạn vừa dưới nước=ếch, cá sấu, rùa=🐸;Bay lượn trên không=chim, bướm có cánh=🦋
+L Nơi sống của động vật::Động vật sống ở rừng, đồng cỏ, sa mạc, ao hồ, biển, trong nhà…//Theo **môi trường sống** có: động vật sống **trên cạn**, **dưới nước**; một số sống được **cả trên cạn và dưới nước**.
+M Con vật nào sống được cả trên cạn và dưới nước?|Con ếch;Con cá chép;Con hươu;Con gà|Ếch sống được ở cả hai môi trường.
+M Con vật nào sống ở sa mạc?|Lạc đà;Cá heo;Chim cánh cụt;Hải cẩu|Lạc đà chịu nóng, khát rất giỏi.
+S Con mực sống ở ao, sông hay biển?|biển|Mực sống ở biển.
+B 18|Rác thải làm nước bẩn, cá không có chỗ sống. Em có thể làm gì để giúp?
+K Vứt rác bừa bãi=làm ô nhiễm nơi sống của sinh vật=🗑️;Chặt phá rừng=động vật mất nơi ở=🪓;Trồng cây=tạo thêm nơi sống cho động vật=🌱;Phân loại rác=giảm ô nhiễm môi trường=♻️;Không săn bắt=bảo vệ động vật hoang dã=🦌
+L Việc làm ảnh hưởng đến nơi sống::Việc **có hại**: chặt phá rừng, xả rác, xả nước thải, dùng nhiều thuốc trừ sâu.//Việc **có lợi**: trồng cây, dọn rác, không săn bắt thú rừng.
+M Việc nào bảo vệ môi trường sống của cá?|Không vứt rác xuống ao, hồ;Xả nước xà phòng xuống ao;Đổ rác ra sông;Dùng điện bắt cá|Nước sạch thì cá mới sống khỏe.
+M Rừng bị chặt phá thì động vật sẽ thế nào?|Mất nơi ở và thức ăn;Có nhiều thức ăn hơn;Sống khỏe hơn;Không ảnh hưởng|Rừng là nhà của nhiều loài.
+S Thấy bạn vứt vỏ chai xuống hồ, em nhắc bạn bỏ rác vào đâu?|thùng rác / vào thùng rác|Rác phải bỏ đúng nơi quy định.
+T Viết 3 việc em sẽ làm để bảo vệ nơi sống của cây và con vật.|Không vứt rác bừa bãi.//Trồng và chăm sóc cây xanh.//Không bắt tổ chim, không săn bắt động vật.
+B 19|Đi một vòng quanh trường, em sẽ gặp bao nhiêu loài cây, bao nhiêu con vật?
+K Quan sát=nhìn, nghe, ngửi (không nếm vật lạ)=👀;Ghi chép=viết vào phiếu quan sát=📝;Mang theo=mũ, nước uống, bút, vở=🎒;Giữ an toàn=không hái hoa, không trêu con vật=🛡️
+L Chuẩn bị khi đi tìm hiểu, điều tra::Chuẩn bị: mũ, giày, nước uống, sổ ghi chép, bút.//Đi theo nhóm, nghe lời thầy cô; không chạm vào cây, con vật lạ.
+O Các bước tìm hiểu thực vật, động vật quanh em:|Chuẩn bị đồ dùng;Quan sát cây và con vật;Ghi vào phiếu: tên, nơi sống;Báo cáo kết quả với lớp|Chuẩn bị – quan sát – ghi chép – báo cáo.
+M Khi đi quan sát cây cối, em không nên làm gì?|Hái, nếm quả lạ;Đội mũ;Ghi chép;Đi theo nhóm|Quả lạ có thể có độc.
+M Đồ dùng nào cần khi đi điều tra?|Sổ và bút;Đồ chơi điện tử;Kẹo cao su;Búp bê|Cần sổ, bút để ghi chép.
+S Em thấy tổ chim trên cây trong sân trường. Em nên quan sát hay phá tổ?|quan sát|Không phá tổ chim.
+R 20|16,17,18,19|Ôn lại nơi sống và cách bảo vệ thực vật, động vật.
+B 21|Nhờ đâu em chạy, nhảy, cúi, xoay người được? Nhờ bộ xương và hệ cơ đấy!
+K Bộ xương=nâng đỡ, tạo hình dáng cơ thể=🦴;Hệ cơ=bao phủ xương, co duỗi giúp cử động=💪;Khớp xương=nơi các xương nối với nhau=🦵;Hộp sọ=bảo vệ não=💀;Xương sườn=bảo vệ tim và phổi=🫁
+L Cơ quan vận động::**Cơ quan vận động** gồm **bộ xương** và **hệ cơ**.//Cơ **co và duỗi** kéo xương chuyển động ở các **khớp**: khớp khuỷu tay, khớp gối, khớp háng.
+M Cơ quan vận động gồm:|Bộ xương và hệ cơ;Tim và phổi;Dạ dày và ruột;Não và tủy sống|Xương và cơ phối hợp giúp cơ thể cử động.
+M Bộ phận nào bảo vệ não?|Xương hộp sọ;Xương sườn;Xương tay;Xương chân|Hộp sọ cứng bao bọc não.
+S Nơi hai xương nối với nhau giúp tay, chân gập lại được gọi là gì?|khớp / khớp xương|Khớp giúp cử động linh hoạt.
+B 22|Ngồi học cong lưng dễ bị cong vẹo cột sống. Ngồi thế nào mới đúng?
+K Ngồi học đúng=lưng thẳng, mắt cách vở 25 – 30 cm=🪑;Đeo cặp hai vai=không làm lệch cột sống=🎒;Ăn uống đủ chất=có can-xi từ sữa, cá, trứng=🥛;Tập thể dục=cho xương, cơ chắc khỏe=🤸;Tránh gãy xương=không leo trèo, đùa nghịch nguy hiểm=🚫
+L Phòng tránh cong vẹo cột sống::Ngồi học **đúng tư thế**; bàn ghế phù hợp chiều cao; không mang vác nặng.//Đeo cặp **trên hai vai**.
+L Phòng tránh gãy xương::Không trèo cây, không trượt cầu thang; đội mũ bảo hiểm khi đi xe máy, xe đạp điện.
+M Tư thế ngồi học đúng là:|Lưng thẳng, hai chân chạm đất;Nằm bò ra bàn;Cúi sát vở;Ngồi vẹo sang một bên|Lưng thẳng giúp cột sống phát triển tốt.
+M Thực phẩm nào giàu can-xi, tốt cho xương?|Sữa;Kẹo;Nước ngọt;Bim bim|Sữa giúp xương chắc khỏe.
+S Nên đeo cặp bằng một vai hay hai vai?|hai vai / 2 vai|Đeo hai vai giúp cân bằng.
+B 23|Hít vào thật sâu… rồi thở ra. Không khí đi đường nào trong cơ thể em?
+K Mũi=đường không khí đi vào=👃;Khí quản, phế quản=đường dẫn khí=🌬️;Hai lá phổi=nơi trao đổi khí=🫁;Hít vào=lấy khí ô-xi, ngực phồng lên=⬆️;Thở ra=thải khí các-bô-níc, ngực xẹp xuống=⬇️
+L Cơ quan hô hấp::Gồm **mũi, khí quản, phế quản** và **hai lá phổi**.//Hoạt động thở gồm hai cử động: **hít vào** và **thở ra**.
+O Đường đi của không khí khi hít vào:|Mũi;Khí quản;Phế quản;Phổi|Khi thở ra không khí đi theo chiều ngược lại.
+M Khi hít vào, cơ thể lấy khí gì?|Khí ô-xi;Khí các-bô-níc;Khói;Hơi nước|Ô-xi cần cho sự sống.
+M Cơ quan nào trao đổi khí?|Phổi;Dạ dày;Tim;Thận|Phổi là nơi trao đổi khí.
+S Khi thở ra, lồng ngực phồng lên hay xẹp xuống?|xẹp xuống / xẹp|Không khí đi ra nên ngực xẹp xuống.
+B 24|Khói thuốc, bụi bẩn làm phổi bị ốm. Hãy bảo vệ lá phổi của em!
+K Thở bằng mũi=lông mũi cản bụi, không khí được sưởi ấm=👃;Đeo khẩu trang=khi ra đường nhiều bụi=😷;Tránh khói thuốc lá=gây hại cho phổi=🚭;Trồng cây xanh=làm không khí trong lành=🌳;Che miệng khi ho=không lây bệnh cho người khác=🤧
+L Việc nên làm::Thở bằng **mũi**; đeo khẩu trang nơi nhiều bụi; giữ ấm cổ, ngực khi lạnh; dọn nhà sạch sẽ; tập thể dục nơi thoáng khí.
+L Việc không nên làm::Không đến gần khói thuốc lá, khói bếp than; không nhét vật lạ vào mũi.
+M Vì sao nên thở bằng mũi?|Vì mũi cản bụi và sưởi ấm không khí;Vì mũi đẹp hơn;Vì miệng để ăn;Vì thở nhanh hơn|Lông mũi và chất nhầy giữ bụi lại.
+M Khi ho, hắt hơi, em cần:|Che miệng bằng khuỷu tay hoặc khăn giấy;Quay vào mặt bạn;Hét to;Không cần che|Để giọt bắn không lây bệnh.
+S Đường phố nhiều khói bụi, em nên đeo gì trên mặt?|khẩu trang|Khẩu trang cản bụi.
+B 25|Uống nhiều nước rồi đi tiểu. Nước tiểu được tạo ra ở đâu?
+K Hai quả thận=lọc máu, tạo nước tiểu=🫘;Ống dẫn nước tiểu=đưa nước tiểu xuống bóng đái=⬇️;Bóng đái=chứa nước tiểu=🎈;Ống đái=đưa nước tiểu ra ngoài=🚽
+L Cơ quan bài tiết nước tiểu::Gồm **hai quả thận, hai ống dẫn nước tiểu, bóng đái, ống đái**.//Thận **lọc máu**, lấy ra chất thải độc hại tạo thành nước tiểu.
+O Đường đi của nước tiểu:|Thận lọc máu tạo nước tiểu;Ống dẫn nước tiểu;Bóng đái;Ống đái|Từ thận ra ngoài cơ thể.
+M Cơ quan nào lọc máu tạo thành nước tiểu?|Thận;Phổi;Tim;Dạ dày|Thận có chức năng lọc máu.
+M Cơ thể có mấy quả thận?|2;1;3;4|Hai quả thận nằm hai bên cột sống.
+S Nước tiểu được chứa ở đâu trước khi thải ra ngoài?|bóng đái / bàng quang|Bóng đái (bàng quang) chứa nước tiểu.
+B 26|Nhịn tiểu có hại gì? Làm thế nào để thận luôn khỏe?
+K Uống đủ nước=giúp thận hoạt động tốt=💧;Không nhịn tiểu=tránh bệnh sỏi thận, viêm=🚽;Không ăn quá mặn=để thận không làm việc quá sức=🧂;Giữ vệ sinh=tắm rửa, thay quần áo lót hằng ngày=🧼
+L Chăm sóc cơ quan bài tiết nước tiểu::Uống đủ nước (khoảng 5 – 6 cốc mỗi ngày), **không nhịn tiểu**, không ăn quá mặn.//Tắm rửa thường xuyên, thay đồ lót hằng ngày.
+M Thói quen nào có hại cho thận?|Nhịn tiểu thường xuyên;Uống đủ nước;Tắm rửa sạch sẽ;Ăn nhạt vừa phải|Nhịn tiểu lâu gây viêm, sỏi.
+M Muốn đi vệ sinh trong giờ học, em nên:|Xin phép cô giáo ra ngoài;Cố nhịn đến hết buổi;Không uống nước cả ngày;Tự ý chạy ra ngoài|Xin phép cô là đúng nhất.
+S Mỗi ngày nên thay đồ lót mấy lần?|1 / 1 lần / một lần|Thay hằng ngày để giữ vệ sinh.
+R 27|21,22,23,24,25,26|Ôn lại ba cơ quan: vận động, hô hấp, bài tiết nước tiểu.
+B 28|Xuân hoa nở, hè nắng vàng, thu lá rụng, đông lạnh giá. Nơi em ở có mấy mùa?
+K Mùa xuân=ấm áp, cây nảy lộc=🌸;Mùa hè=nóng, có mưa rào=☀️;Mùa thu=mát mẻ, lá vàng=🍂;Mùa đông=lạnh, cây rụng lá=❄️;Mùa mưa=mưa nhiều, ở miền Nam=🌧️;Mùa khô=ít mưa, ở miền Nam=🌵
+L Các mùa trong năm::Nhiều nơi ở **miền Bắc** có **bốn mùa**: xuân, hạ, thu, đông.//Nhiều nơi ở **miền Nam** có **hai mùa**: mùa mưa và mùa khô.
+L Trang phục phù hợp::Mùa hè mặc đồ mỏng, thoáng; mùa đông mặc ấm; mùa mưa mang áo mưa, ô.
+O Các mùa ở miền Bắc bắt đầu từ mùa xuân:|Mùa xuân;Mùa hè;Mùa thu;Mùa đông|Xuân – hạ – thu – đông.
+M Tết Nguyên đán vào mùa nào?|Mùa xuân;Mùa hè;Mùa thu;Mùa khô nóng|Tết mở đầu mùa xuân.
+M Miền Nam nước ta thường có:|Mùa mưa và mùa khô;Bốn mùa rõ rệt;Chỉ có mùa đông;Mùa tuyết rơi|Khí hậu miền Nam có hai mùa.
+S Mùa nào trong năm lạnh nhất ở miền Bắc?|mùa đông / đông|Mùa đông lạnh giá.
+B 29|Bão, lũ lụt, hạn hán, giông sét… Thiên tai gây ra những gì?
+K Bão=gió rất mạnh kèm mưa lớn=🌀;Lũ lụt=nước dâng cao, ngập nhà cửa=🌊;Hạn hán=thiếu nước kéo dài, đất nứt nẻ=🏜️;Giông sét=có sấm, chớp, sét đánh=⚡;Sạt lở đất=đất đá trên núi đổ xuống=⛰️
+L Biểu hiện và thiệt hại::Thiên tai là hiện tượng tự nhiên **bất thường** gây hại cho người, nhà cửa, cây trồng, vật nuôi.//Chặt phá rừng, ô nhiễm môi trường làm thiên tai nhiều hơn.
+M Hiện tượng nước dâng cao gây ngập nhà cửa là:|Lũ lụt;Hạn hán;Giông sét;Sương mù|Mưa lớn, nước sông dâng gây lũ lụt.
+M Việc làm nào giúp giảm lũ, sạt lở?|Trồng và bảo vệ rừng;Chặt cây lấy gỗ;Lấp sông, hồ;Đổ rác xuống cống|Rễ cây giữ đất, giữ nước.
+S Đất khô nứt nẻ, cây chết vì thiếu nước lâu ngày. Đó là thiên tai gì?|hạn hán|Hạn hán là thiếu nước kéo dài.
+B 30|Bão sắp đến! Gia đình em cần chuẩn bị những gì?
+K Theo dõi tin tức=nghe dự báo thời tiết=📺;Dự trữ=nước uống, đồ ăn, đèn pin, thuốc=🔦;Gia cố nhà cửa=chằng buộc mái nhà, đóng cửa=🏠;Sơ tán=đến nơi an toàn khi được yêu cầu=🚶;Tránh sét=không trú dưới cây to, tắt đồ điện=⚡
+L Trước, trong và sau thiên tai::**Trước**: theo dõi dự báo, dự trữ đồ ăn, nước, đèn pin; cắt tỉa cây.//**Trong**: ở nơi an toàn, không ra ngoài, không lội qua suối, vùng ngập.//**Sau**: dọn vệ sinh, tránh xa dây điện đứt.
+O Việc cần làm khi có bão:|Nghe dự báo thời tiết;Dự trữ thức ăn, nước uống, đèn pin;Ở trong nhà an toàn khi bão đến;Dọn dẹp vệ sinh sau bão|Trước – trong – sau bão.
+M Khi có giông sét, em không nên:|Trú dưới gốc cây to;Ở trong nhà;Tắt thiết bị điện;Tránh xa cột điện|Cây cao dễ bị sét đánh.
+M Nước lũ đang chảy mạnh qua đường, em nên:|Không đi qua, báo người lớn;Lội qua thật nhanh;Bơi qua;Rủ bạn cùng lội|Nước lũ có thể cuốn trôi người.
+S Vật nào giúp chiếu sáng khi mất điện: đèn pin hay quạt điện?|đèn pin|Đèn pin dùng pin nên vẫn sáng khi mất điện.
+R 31|28,29,30|Ôn lại các mùa trong năm và cách ứng phó với thiên tai.
+F 3-khtn
+B 13|Rễ cây cà rốt to và ăn được, thân cây bí thì bò lan. Mỗi cây có điều đặc biệt!
+K Rễ cọc=có một rễ to, nhiều rễ con (cây cải)=🥕;Rễ chùm=nhiều rễ con mọc đều nhau (cây hành, lúa)=🧅;Thân đứng=cây bàng, cây lúa=🌳;Thân leo=cây mướp, cây bầu=🌿;Thân bò=cây dưa hấu, rau má=🍉
+L Rễ và thân cây::Rễ cây có hai loại chính: **rễ cọc** và **rễ chùm**.//Thân cây có thể **mọc đứng, leo, bò**; có thân **gỗ** (cứng) hoặc thân **thảo** (mềm).
+L Lá, hoa và quả::Lá thường có **cuống lá, phiến lá, gân lá**.//Hoa thường có **cuống, đài, cánh, nhị, nhụy**; quả thường có **vỏ, thịt, hạt**.
+M Cây nào có rễ chùm?|Cây hành;Cây cải;Cây nhãn;Cây đậu|Cây hành có nhiều rễ con mọc đều.
+M Cây nào có thân leo?|Cây mướp;Cây bàng;Cây lúa;Cây rau má|Cây mướp leo lên giàn.
+S Phần chứa hạt bên trong, bao bọc bởi vỏ và thịt là bộ phận nào của cây?|quả|Quả gồm vỏ, thịt quả và hạt.
+B 14|Vì sao cắm bông hoa trắng vào nước màu thì cánh hoa đổi màu? Thân cây đang vận chuyển nước!
+K Rễ=hút nước, chất khoáng và giữ cây=🌱;Thân=vận chuyển các chất, nâng đỡ cây=🪵;Lá=quang hợp, hô hấp, thoát hơi nước=🍃;Hoa=cơ quan sinh sản, tạo quả và hạt=🌸;Hạt=mọc thành cây mới=🌰
+L Chức năng các bộ phận::**Rễ** hút nước và chất khoáng; **thân** vận chuyển đi nuôi cây.//**Lá**: quang hợp dưới ánh sáng (lấy khí các-bô-níc, thải khí ô-xi), hô hấp, thoát hơi nước.//**Hoa** tạo thành **quả**, trong quả có **hạt**, hạt mọc thành cây mới.
+O Quá trình từ hoa đến cây mới:|Hoa nở;Hoa tạo thành quả;Trong quả có hạt;Hạt gieo xuống đất mọc thành cây con|Hoa là cơ quan sinh sản của cây.
+M Bộ phận nào hút nước cho cây?|Rễ;Lá;Hoa;Quả|Rễ hút nước, chất khoáng từ đất.
+M Quá trình lá cây dùng ánh sáng, thải khí ô-xi là:|Quang hợp;Hô hấp;Thoát hơi nước;Nảy mầm|Quang hợp diễn ra khi có ánh sáng.
+S Khi quang hợp, lá cây thải ra khí gì?|ô-xi / khí ô-xi / oxi / oxygen|Khí ô-xi cần cho người và động vật thở.
+B 15|Chim có lông vũ, cá có vảy, cua có vỏ cứng. Lớp che phủ giúp gì cho chúng?
+K Lông mao=chó, mèo, thỏ, bò=🐶;Lông vũ=gà, vịt, chim=🐦;Vảy=cá, rắn=🐟;Vỏ cứng=cua, tôm, ốc=🦀;Cánh=giúp bay=🦅;Vây=giúp bơi=🐠
+L Lớp che phủ và cơ quan di chuyển::Lớp che phủ (lông, vảy, vỏ cứng) **bảo vệ cơ thể**, giữ ấm.//Cơ quan di chuyển: **chân** để đi, chạy, nhảy; **cánh** để bay; **vây** để bơi.
+M Con vật nào có lông vũ?|Con vịt;Con mèo;Con cá;Con cua|Vịt, gà, chim có lông vũ.
+M Lớp vỏ cứng của con ốc có tác dụng gì?|Bảo vệ cơ thể;Giúp bay;Giúp nghe;Giúp nhìn|Vỏ cứng che chở phần thân mềm.
+S Cơ quan di chuyển của cá là gì?|vây / vây và đuôi|Cá bơi nhờ vây, đuôi.
+B 16|Chúng ta ăn rau, mặc áo bông, dùng bàn gỗ – đều nhờ thực vật và động vật. Sử dụng thế nào cho hợp lí?
+K Thức ăn=rau, quả, thịt, trứng, sữa=🥗;Đồ dùng=bàn ghế gỗ, áo len, túi da=🪑;Làm thuốc=gừng, tía tô, mật ong=🍯;Tiết kiệm giấy=giảm số cây bị chặt=📄;Không dùng thú rừng=bảo vệ động vật quý hiếm=🐅
+L Sử dụng hợp lí::Dùng **đủ**, không lãng phí thức ăn, giấy, đồ gỗ.//Không mua bán, sử dụng sản phẩm từ **động vật hoang dã** (ngà voi, mật gấu, sừng tê giác).//Trồng thêm cây, chăm sóc vật nuôi.
+M Việc nào là sử dụng thực vật hợp lí?|Dùng giấy hai mặt;Bỏ thừa cơm, rau;Chặt cây non lấy củi;Xé vở gấp máy bay|Dùng giấy hai mặt giúp tiết kiệm cây.
+M Sản phẩm nào không nên mua?|Đồ làm từ ngà voi;Áo len lông cừu;Mật ong nuôi;Trứng gà|Mua ngà voi khiến voi bị săn bắt.
+S Giấy viết được làm từ loại nguyên liệu nào của cây: gỗ hay hoa?|gỗ|Giấy làm từ bột gỗ.
+R 17|13,14,15,16|Ôn lại các bộ phận của cây, của con vật và cách sử dụng hợp lí.
+B 18|Miếng bánh mì đi đâu sau khi em nuốt? Theo dõi hành trình của thức ăn nhé!
+K Miệng=răng nghiền nhỏ, lưỡi đảo trộn thức ăn=👄;Thực quản=đưa thức ăn xuống dạ dày=⬇️;Dạ dày=nhào trộn, tiêu hóa một phần=🫃;Ruột non=tiêu hóa, hấp thụ chất dinh dưỡng=🌀;Ruột già=chứa chất cặn bã thành phân=♻️;Hậu môn=thải phân ra ngoài=🚽
+L Cơ quan tiêu hóa::Gồm **ống tiêu hóa** (miệng, thực quản, dạ dày, ruột non, ruột già, hậu môn) và **tuyến tiêu hóa** (tuyến nước bọt, gan, tụy).//Thức ăn được biến thành **chất dinh dưỡng**, thấm qua ruột non vào máu nuôi cơ thể.
+O Đường đi của thức ăn:|Miệng;Thực quản;Dạ dày;Ruột non;Ruột già;Hậu môn|Thức ăn đi theo ống tiêu hóa.
+M Chất dinh dưỡng được hấp thụ chủ yếu ở đâu?|Ruột non;Miệng;Thực quản;Hậu môn|Ruột non hấp thụ chất dinh dưỡng vào máu.
+M Vì sao cần nhai kĩ?|Để thức ăn được nghiền nhỏ, dễ tiêu hóa;Để ăn lâu hơn;Để răng to ra;Để không khát nước|Nhai kĩ giúp dạ dày đỡ vất vả.
+S Bộ phận nào nối từ miệng xuống dạ dày?|thực quản|Thực quản đưa thức ăn xuống dạ dày.
+B 19|Đau bụng vì ăn quá nhanh, ăn đồ không sạch. Làm sao để bụng luôn khỏe?
+K Ăn chậm, nhai kĩ=giúp dễ tiêu hóa=🍽️;Ăn đủ bữa, đúng giờ=dạ dày làm việc đều=⏰;Ăn chín, uống sôi=tránh giun sán, vi khuẩn=🍲;Ăn nhiều rau=tránh táo bón=🥬;Không chạy nhảy sau ăn=tránh đau bụng=🛑
+L Việc cần làm::Ăn chậm, nhai kĩ; ăn đủ bữa, đúng giờ; ăn chín, uống sôi; rửa tay trước khi ăn; tẩy giun định kì theo hướng dẫn của người lớn, bác sĩ.
+L Việc cần tránh::Ăn quá no, đồ ăn ôi thiu, quá cay, nhiều nước ngọt; vừa ăn vừa xem ti vi.
+M Thói quen tốt cho cơ quan tiêu hóa là:|Ăn chậm, nhai kĩ;Vừa ăn vừa chạy;Ăn thật nhanh;Uống nước lã|Nhai kĩ giúp tiêu hóa tốt.
+M Ăn thiếu rau dễ bị:|Táo bón;Cận thị;Gãy tay;Điếc|Rau có chất xơ giúp đi ngoài dễ.
+S Trước khi ăn, em phải rửa tay bằng nước sạch và gì?|xà phòng|Xà phòng diệt vi khuẩn.
+B 20|Đặt tay lên ngực trái, em thấy tim đập thình thịch. Tim đang làm gì vậy?
+K Tim=co bóp đẩy máu đi khắp cơ thể=❤️;Mạch máu=đường ống dẫn máu=🩸;Động mạch=đưa máu từ tim đến các cơ quan=➡️;Tĩnh mạch=đưa máu từ các cơ quan về tim=⬅️;Mao mạch=mạch rất nhỏ nối động mạch và tĩnh mạch=🕸️
+L Cơ quan tuần hoàn::Gồm **tim** và các **mạch máu** (động mạch, tĩnh mạch, mao mạch).//Tim co bóp đưa máu mang **ô-xi và chất dinh dưỡng** đi nuôi cơ thể, mang **chất thải** đến cơ quan bài tiết.
+O Đường đi của máu nuôi cơ thể:|Tim co bóp đẩy máu;Động mạch;Mao mạch ở các cơ quan;Tĩnh mạch đưa máu trở về tim|Máu chảy theo vòng khép kín.
+M Bộ phận nào đẩy máu đi khắp cơ thể?|Tim;Phổi;Gan;Dạ dày|Tim co bóp liên tục.
+M Mạch máu đưa máu từ tim đi là:|Động mạch;Tĩnh mạch;Khí quản;Thực quản|Động mạch dẫn máu từ tim đi.
+S Khi chạy nhanh, tim đập nhanh hơn hay chậm hơn lúc ngồi nghỉ?|nhanh hơn / nhanh|Cơ thể cần nhiều ô-xi hơn nên tim đập nhanh hơn.
+B 21|Làm thế nào để trái tim luôn khỏe mạnh?
+K Tập thể dục vừa sức=giúp tim khỏe=🏃;Ăn uống lành mạnh=nhiều rau, ít mỡ, ít muối=🥗;Sống vui vẻ=tránh lo âu, tức giận=😊;Ngủ đủ giấc=cho tim nghỉ ngơi=😴;Tránh thuốc lá, rượu=gây bệnh tim mạch=🚭
+L Chăm sóc cơ quan tuần hoàn::Vận động vừa sức, ăn uống lành mạnh, ngủ đủ, sống vui vẻ.//Không mặc quần áo, đi giày dép **quá chật**; tránh vận động quá sức, giận dữ, sợ hãi.
+M Việc nào tốt cho tim?|Tập thể dục đều đặn;Ăn nhiều đồ chiên rán;Thức khuya;Hút thuốc lá|Vận động vừa sức giúp tim khỏe.
+M Quần áo quá chật ảnh hưởng thế nào?|Máu khó lưu thông;Tim đập đẹp hơn;Cao nhanh hơn;Không ảnh hưởng|Đồ chật chèn ép mạch máu.
+S Trạng thái nào có lợi cho tim: vui vẻ hay tức giận?|vui vẻ|Vui vẻ giúp tim khỏe mạnh.
+B 22|Chạm vào vật nóng, tay em rụt lại ngay. Ai đã ra lệnh vậy? Đó là cơ quan thần kinh!
+K Não=trung ương, điều khiển mọi hoạt động=🧠;Tủy sống=nằm trong cột sống, dẫn truyền tín hiệu=🦴;Dây thần kinh=nối não, tủy sống với các cơ quan=🔌;Phản xạ=phản ứng nhanh trước kích thích=⚡
+L Cơ quan thần kinh::Gồm **não, tủy sống** và **các dây thần kinh**.//Não điều khiển suy nghĩ, ghi nhớ, cảm xúc và hoạt động của cơ thể.
+M Bộ phận nào điều khiển suy nghĩ và ghi nhớ?|Não;Tim;Phổi;Dạ dày|Não là trung ương thần kinh.
+M Tủy sống nằm ở đâu?|Trong cột sống;Trong hộp sọ;Trong tim;Trong bụng|Cột sống bảo vệ tủy sống.
+S Tay chạm vật nóng liền rụt lại. Phản ứng đó gọi là gì?|phản xạ|Phản xạ giúp cơ thể tránh nguy hiểm.
+B 23|Thức khuya, lo lắng làm em mệt mỏi, khó tập trung. Hãy chăm sóc bộ não của mình!
+K Ngủ đủ giấc=não được nghỉ ngơi=😴;Vui vẻ, chia sẻ=thần kinh thoải mái=😊;Tránh chất kích thích=rượu, cà phê, ma túy=🚫;Học và chơi hợp lí=có thời gian biểu=📅;Đội mũ bảo hiểm=bảo vệ não khi đi xe=⛑️
+L Chăm sóc cơ quan thần kinh::Ngủ đủ, ăn đủ chất, vận động, giữ tinh thần vui vẻ.//Hạn chế xem ti vi, điện thoại; không dùng đồ uống có cồn, chất kích thích.//Khi buồn, lo lắng, hãy **chia sẻ** với người thân.
+M Việc nào có lợi cho thần kinh?|Ngủ đủ giấc;Chơi điện tử cả đêm;Uống cà phê;Cãi nhau với bạn|Ngủ đủ giúp não hồi phục.
+M Khi buồn bã, lo lắng, em nên:|Tâm sự với người thân, thầy cô;Giữ trong lòng;Bỏ ăn;Thức khuya|Chia sẻ giúp em nhẹ lòng và được giúp đỡ.
+S Khi ngồi trên xe máy, em phải đội gì để bảo vệ đầu?|mũ bảo hiểm|Mũ bảo hiểm bảo vệ não.
+B 24|Thuốc lá, rượu, bia, ma túy hại sức khỏe thế nào? Cùng tìm hiểu để biết nói “Không!”.
+K Thuốc lá=gây bệnh phổi, tim, ung thư=🚬;Rượu, bia=hại gan, não, dễ gây tai nạn=🍺;Ma túy=gây nghiện, hủy hoại cơ thể=⛔;Nói “Không!”=khi bị rủ rê dùng chất có hại=🙅
+L Tác hại::Thuốc lá, rượu, bia, ma túy gây hại cho cơ quan **tiêu hóa, tuần hoàn, thần kinh, hô hấp**.//Người hít phải khói thuốc lá của người khác cũng bị hại.
+O Các bước thu thập thông tin:|Chọn nội dung cần tìm hiểu;Tìm tranh ảnh, sách báo, hỏi người lớn;Ghi chép, sắp xếp thông tin;Trình bày trước lớp|Chọn đề tài – tìm – ghi – trình bày.
+M Khói thuốc lá gây hại cho ai?|Cả người hút và người xung quanh;Chỉ người hút;Chỉ trẻ em;Không ai|Hít khói thuốc thụ động cũng có hại.
+M Bạn rủ em thử hút thuốc, em nên:|Từ chối và khuyên bạn không hút;Thử một lần;Hút cùng bạn;Giấu bố mẹ|Kiên quyết nói không.
+S Uống rượu, bia rồi lái xe rất dễ gây ra điều gì?|tai nạn / tai nạn giao thông|Rượu bia làm phản ứng chậm.
+R 25|18,20,22,24|Ôn lại các cơ quan tiêu hóa, tuần hoàn, thần kinh và cách bảo vệ sức khỏe.
+B 26|Bị lạc trong rừng, làm sao tìm được đường về? Hãy nhìn Mặt Trời hoặc dùng la bàn!
+K Phương đông=nơi Mặt Trời mọc=🌅;Phương tây=nơi Mặt Trời lặn=🌇;Phương bắc=la bàn chỉ chữ N=🧭;Phương nam=đối diện phương bắc=⬇️
+L Bốn phương chính::**Đông, tây, nam, bắc**. Mặt Trời mọc ở **phương đông**, lặn ở **phương tây**.
+L Cách xác định phương::Đứng dang tay, **tay phải chỉ phương Mặt Trời mọc (đông)**: tay trái chỉ tây, trước mặt là **bắc**, sau lưng là **nam**.//Dùng **la bàn**: kim luôn chỉ hướng bắc – nam.
+D hinhve([('m',320,115,320,25,'do'),('m',320,115,320,205),('m',320,115,430,115),('m',320,115,210,115),('t',320,18,'Bắc','do'),('t',320,226,'Nam'),('t',462,121,'Đông'),('t',180,121,'Tây'),('o',320,115,30)], 236)|Bốn phương chính trên la bàn.
+M Buổi sáng, Mặt Trời mọc ở phương nào?|Đông;Tây;Nam;Bắc|Mặt Trời mọc ở phương đông.
+M Dụng cụ dùng để xác định phương là:|La bàn;Nhiệt kế;Đồng hồ;Cân|Kim la bàn chỉ hướng bắc – nam.
+S Tay phải chỉ phương đông thì sau lưng là phương nào?|nam / phương nam|Trước mặt là bắc, sau lưng là nam.
+B 27|Quả địa cầu là mô hình thu nhỏ của Trái Đất. Có nơi quanh năm băng tuyết, có nơi nóng quanh năm!
+K Trái Đất=có dạng hình cầu, rất lớn=🌍;Đới nóng=nóng quanh năm, gần xích đạo=🌴;Đới ôn hòa=có đủ bốn mùa=🍁;Đới lạnh=rất lạnh, có băng tuyết, gần hai cực=❄️;Xích đạo=đường tưởng tượng chia đôi Trái Đất=➖
+L Quả địa cầu::Trên quả địa cầu có **cực Bắc, cực Nam, đường xích đạo, bán cầu Bắc, bán cầu Nam**.
+L Các đới khí hậu::Mỗi bán cầu có ba đới: **đới nóng, đới ôn hòa, đới lạnh** (từ xích đạo về cực).//**Việt Nam** nằm trong **đới nóng**.
+M Việt Nam nằm ở đới khí hậu nào?|Đới nóng;Đới lạnh;Đới ôn hòa;Không thuộc đới nào|Nước ta gần xích đạo nên thuộc đới nóng.
+M Con vật nào sống ở đới lạnh?|Gấu trắng;Hươu cao cổ;Lạc đà;Voi|Gấu trắng sống ở Bắc Cực.
+S Trái Đất có dạng hình gì?|hình cầu / cầu / khối cầu|Trái Đất có dạng hình cầu.
+B 28|Trái Đất có phần đất và phần nước. Phần nào rộng hơn?
+K Lục địa=khối đất liền rất lớn=🌍;Đại dương=vùng nước mặn mênh mông=🌊;Núi=cao, sườn dốc, đỉnh nhọn=⛰️;Đồi=thấp hơn núi, đỉnh tròn=🌄;Đồng bằng=đất thấp, bằng phẳng=🌾;Cao nguyên=đất cao, khá bằng phẳng=🏞️
+L Lục địa và đại dương::Bề mặt Trái Đất phần lớn là **nước** (khoảng ba phần tư).//Có **6 châu lục** và các **đại dương**: Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Bắc Băng Dương…
+L Các dạng địa hình::**Núi, đồi, cao nguyên, đồng bằng, sông, hồ, biển**.
+M Đại dương lớn nhất là:|Thái Bình Dương;Ấn Độ Dương;Đại Tây Dương;Bắc Băng Dương|Thái Bình Dương rộng nhất.
+M Vùng đất thấp và bằng phẳng gọi là:|Đồng bằng;Núi;Đồi;Thung lũng|Đồng bằng thuận lợi trồng lúa.
+S Việt Nam thuộc châu lục nào?|châu Á / Á|Việt Nam nằm ở Đông Nam Á, châu Á.
+B 29|Vì sao có ngày và đêm? Vì Trái Đất luôn tự quay như một con quay khổng lồ!
+K Mặt Trời=ngôi sao tự phát sáng, sưởi ấm Trái Đất=☀️;Trái Đất=hành tinh quay quanh Mặt Trời=🌍;Mặt Trăng=vệ tinh quay quanh Trái Đất=🌙;Ngày và đêm=do Trái Đất tự quay quanh mình=🌗;Một năm=một vòng Trái Đất quanh Mặt Trời=📅
+L Trái Đất trong hệ Mặt Trời::Trái Đất vừa **tự quay quanh mình** (một vòng khoảng 24 giờ) vừa **quay quanh Mặt Trời** (một vòng khoảng 365 ngày).//**Mặt Trăng** quay quanh Trái Đất.
+D hinhve([('o',150,120,46,'cam'),('t',150,126,'Mặt Trời','cam'),('e',330,120,250,95,0,'xam','6 6'),('o',520,120,26,'lam'),('t',520,170,'Trái Đất','lam'),('e',520,120,58,40,0,'xam','4 5'),('c',578,120),('t',592,100,'Mặt Trăng')], 236)|Trái Đất quay quanh Mặt Trời, Mặt Trăng quay quanh Trái Đất (không theo tỉ lệ thật).
+M Hiện tượng ngày và đêm là do:|Trái Đất tự quay quanh mình;Mặt Trời quay quanh Trái Đất;Mặt Trăng che Mặt Trời;Mây che Mặt Trời|Phần được chiếu sáng là ngày, phần khuất là đêm.
+M Trái Đất quay một vòng quanh Mặt Trời hết khoảng:|365 ngày;24 giờ;30 ngày;7 ngày|Đó là một năm.
+S Thiên thể nào quay quanh Trái Đất?|Mặt Trăng|Mặt Trăng là vệ tinh của Trái Đất.
+R 30|26,27,28,29|Ôn lại phương hướng, bề mặt Trái Đất và chuyển động của Trái Đất.
+F 4-khtn
+B 1|Nước không màu, không mùi, không vị nhưng lại hòa tan được muối, đường. Nước còn có tính chất gì?
+K Trong suốt, không màu=nhìn xuyên qua được=💧;Không có hình dạng nhất định=có hình dạng của vật chứa=🥛;Chảy từ cao xuống thấp=và chảy lan ra mọi phía=🏞️;Hòa tan một số chất=muối, đường, bột canh=🧂;Thấm qua một số vật=vải, giấy, khăn bông=🧻
+L Tính chất của nước::Nước là chất lỏng **trong suốt, không màu, không mùi, không vị, không có hình dạng nhất định**.//Nước **chảy từ cao xuống thấp**, chảy lan ra mọi phía; **thấm** qua vải, giấy; **không thấm** qua ni lông, sắt; **hòa tan** được một số chất.
+L Vai trò của nước::Nước cần cho **sự sống** của người, động vật, thực vật; dùng trong sinh hoạt, nông nghiệp, công nghiệp, giao thông, giải trí.
+M Chất nào tan trong nước?|Đường;Cát;Dầu ăn;Sỏi|Đường hòa tan trong nước tạo nước đường.
+M Người ta lợp mái nhà dốc dựa vào tính chất nào của nước?|Nước chảy từ cao xuống thấp;Nước không màu;Nước hòa tan muối;Nước không mùi|Mái dốc giúp nước mưa chảy xuống nhanh.
+S Áo mưa thường làm bằng ni lông vì nước không … qua ni lông. Điền từ còn thiếu.|thấm|Nước không thấm qua ni lông.
+T Làm thí nghiệm hòa muối, cát, dầu ăn vào ba cốc nước rồi ghi lại nhận xét.|Muối tan trong nước.//Cát không tan, lắng xuống đáy cốc.//Dầu ăn không tan, nổi lên trên mặt nước.
+B 2|Nước đá tan thành nước, nước sôi bốc hơi, hơi nước tụ lại thành mây rồi rơi xuống thành mưa.
+K Bay hơi=nước từ thể lỏng thành thể khí=♨️;Ngưng tụ=hơi nước từ thể khí thành thể lỏng=💧;Đông đặc=nước từ thể lỏng thành thể rắn=🧊;Nóng chảy=nước đá từ thể rắn thành thể lỏng=💦
+L Ba thể của nước::Nước tồn tại ở **thể rắn** (băng, tuyết), **thể lỏng** (nước uống), **thể khí** (hơi nước).//Nước đông đặc ở **0°C**, sôi ở **100°C**.
+L Vòng tuần hoàn của nước::Nước ở sông, hồ, biển **bay hơi**, lên cao **ngưng tụ** thành mây, rơi xuống thành **mưa**, chảy về sông, hồ, biển rồi lại bay hơi.
+O Vòng tuần hoàn của nước trong tự nhiên:|Nước ở sông, hồ, biển bay hơi;Hơi nước lên cao gặp lạnh ngưng tụ thành mây;Hạt nước lớn dần rơi thành mưa;Nước mưa chảy về sông, hồ, biển|Quá trình lặp đi lặp lại không ngừng.
+M Giọt nước đọng bên ngoài cốc nước đá do hiện tượng:|Ngưng tụ;Bay hơi;Đông đặc;Nóng chảy|Hơi nước trong không khí gặp lạnh ngưng tụ.
+M Phơi quần áo ướt ngoài nắng sẽ khô vì nước:|Bay hơi;Ngưng tụ;Đông đặc;Nóng chảy|Nước bay hơi vào không khí.
+S Nước đông đặc thành nước đá ở bao nhiêu độ C?|0 / 0°C|Ở 0°C nước bắt đầu đông đặc.
+B 3|Dòng sông đen ngòm, bốc mùi hôi. Vì sao nước bị ô nhiễm? Làm sạch nước bằng cách nào?
+K Nước ô nhiễm=có màu, mùi lạ, chứa chất độc, vi khuẩn=🏭;Lọc=loại bỏ chất không tan=🫙;Khử trùng=dùng clo, tia cực tím diệt vi khuẩn=🧪;Đun sôi=diệt phần lớn vi khuẩn=♨️;Tiết kiệm nước=khóa vòi khi không dùng=🚰
+L Nguyên nhân ô nhiễm::Rác thải, nước thải sinh hoạt và nhà máy chưa xử lí, thuốc trừ sâu, tràn dầu, vỡ ống nước.
+L Bảo vệ nguồn nước::Không xả rác xuống sông, hồ; xử lí nước thải; giữ vệ sinh quanh giếng, bể nước; **tiết kiệm nước**.
+O Các bước lọc nước đơn giản tại nhà:|Để nước lắng cặn;Lọc qua bông, cát, than;Đun sôi nước đã lọc;Để nguội rồi mới uống|Nước lọc xong vẫn phải đun sôi mới uống được.
+M Nước sau khi lọc bằng bông, cát đã uống được ngay chưa?|Chưa, cần đun sôi để diệt vi khuẩn;Rồi, vì nước đã trong;Rồi, vì không còn màu;Chưa, cần thêm đường|Lọc không loại hết vi khuẩn.
+M Việc nào gây ô nhiễm nguồn nước?|Xả nước thải chưa xử lí ra sông;Trồng cây ven hồ;Vớt rác trên ao;Đậy nắp bể nước|Nước thải chứa chất độc hại.
+S Muốn diệt vi khuẩn trong nước tại nhà, cách phổ biến nhất là làm gì với nước?|đun sôi|Đun sôi diệt phần lớn vi khuẩn.
+B 4|Không khí ở khắp nơi quanh ta mà không ai nhìn thấy! Làm sao biết không khí có thật?
+K Ni-tơ=chiếm khoảng 78% không khí=🔵;Ô-xi=khoảng 21%, cần cho sự sống, sự cháy=🔥;Khí khác=các-bô-níc, hơi nước, bụi…=💨;Có thể nén lại=bơm xe đạp, bơm bóng=🎈;Có thể giãn ra=lấp đầy vật chứa=🫧
+L Không khí có ở đâu?::Không khí có ở **xung quanh mọi vật** và ở **mọi chỗ rỗng** bên trong vật (chai rỗng, viên gạch, đất).
+L Tính chất của không khí::Không khí **trong suốt, không màu, không mùi, không vị, không có hình dạng nhất định**, có thể bị **nén lại** hoặc **giãn ra**.
+D bd_quat([('Ni-tơ', 78), ('Ô-xi', 21), ('Khí khác', 1)])|Thành phần không khí gồm chủ yếu ni-tơ và ô-xi.
+M Khí nào chiếm nhiều nhất trong không khí?|Ni-tơ;Ô-xi;Các-bô-níc;Hơi nước|Ni-tơ chiếm khoảng 78%.
+M Nhúng chai rỗng vào nước thấy bọt khí nổi lên, chứng tỏ:|Trong chai có không khí;Nước đang sôi;Chai bị nứt;Nước có đường|Nước vào chai đẩy không khí ra thành bọt.
+S Bơm lốp xe đạp dựa vào tính chất không khí có thể bị … lại. Điền từ.|nén|Không khí bị nén trong lốp xe.
+B 5|Không có không khí, ngọn nến sẽ tắt, con người không thở được. Hãy giữ bầu không khí trong lành!
+K Duy trì sự cháy=ô-xi giúp ngọn lửa cháy=🕯️;Cần cho sự sống=người, động vật, thực vật hô hấp=🫁;Ô nhiễm không khí=khói, bụi, khí độc=🏭;Trồng cây xanh=lọc bụi, thêm ô-xi=🌳;Đi xe đạp, xe buýt=giảm khói xe=🚲
+L Vai trò của không khí::**Ô-xi** duy trì **sự sống** và **sự cháy**. Muốn dập lửa cần ngăn không khí tiếp xúc với vật cháy.
+L Ô nhiễm và bảo vệ bầu không khí::Nguyên nhân: khói xe, nhà máy, đốt rác, cháy rừng.//Biện pháp: trồng cây, thu gom rác, dùng phương tiện công cộng, xử lí khí thải.
+M Úp cốc kín lên ngọn nến đang cháy, nến tắt vì:|Hết ô-xi trong cốc;Cốc bị lạnh;Nến hết sáp;Có gió|Khi ô-xi cạn, nến không cháy được.
+M Việc nào giúp không khí trong lành?|Trồng nhiều cây xanh;Đốt rác ngoài đồng;Dùng bếp than tổ ong;Đi xe máy quãng ngắn|Cây xanh lọc bụi, thải ô-xi.
+S Khí nào trong không khí cần cho sự thở của con người?|ô-xi / khí ô-xi / oxi / oxygen|Con người hít ô-xi vào phổi.
+B 6|Vì sao có gió? Chong chóng quay nhanh khi gió mạnh. Bão nguy hiểm thế nào?
+K Gió=không khí chuyển động từ nơi lạnh đến nơi nóng=🌬️;Gió nhẹ=lá cây lay động=🍃;Gió mạnh=cây to rung, khó đi ngược gió=🌳;Bão=gió rất mạnh kèm mưa to=🌀;Phòng chống bão=theo dõi tin, gia cố nhà, dự trữ đồ ăn=📻
+L Nguyên nhân gây ra gió::Không khí **chuyển động** từ nơi có nhiệt độ **thấp** đến nơi có nhiệt độ **cao** tạo thành gió.//Người ta chia sức gió thành các **cấp độ** (từ cấp 0 đến cấp 17 trong dự báo ở nước ta).
+L Phòng chống bão::Theo dõi bản tin; chằng chống nhà cửa; cắt tỉa cành cây; dự trữ nước, lương thực; tàu thuyền về nơi trú; không ra khỏi nhà khi có bão.
+M Gió là do:|Không khí chuyển động;Cây lay động;Quạt giấy;Mặt Trăng|Không khí chuyển động tạo thành gió.
+M Khi có bão, ngư dân cần:|Đưa tàu thuyền về nơi trú ẩn;Ra khơi đánh cá;Tắm biển;Neo tàu ngoài khơi|Tránh thiệt hại về người và tàu thuyền.
+S Không khí chuyển động từ nơi lạnh đến nơi nóng tạo thành gì?|gió|Đó là nguyên nhân có gió.
+R 7|1,2,3,4,5,6|Ôn lại kiến thức về nước và không khí.
+B 8|Trong bóng tối ta không thấy gì. Có ánh sáng, mọi vật hiện ra. Ánh sáng truyền đi như thế nào?
+K Vật phát sáng=Mặt Trời, bóng đèn đang bật, ngọn nến=💡;Vật được chiếu sáng=Mặt Trăng, bàn ghế, quyển sách=🌙;Truyền thẳng=ánh sáng truyền theo đường thẳng=➡️;Vật cản sáng=tấm bìa, bức tường=🧱;Bóng của vật=vùng tối phía sau vật cản sáng=👤
+L Sự truyền ánh sáng::Ánh sáng truyền theo **đường thẳng**; truyền qua được **kính trong, nước trong**; **không** truyền qua bìa, gỗ, tường.
+L Bóng của vật::Phía sau vật cản sáng có **bóng** của vật. Bóng thay đổi khi **vị trí** của nguồn sáng hoặc vật thay đổi: vật càng gần nguồn sáng, bóng càng to.
+M Vật nào tự phát sáng?|Mặt Trời;Mặt Trăng;Cái gương;Tờ giấy trắng|Mặt Trăng chỉ phản chiếu ánh sáng Mặt Trời.
+M Muốn bóng của vật trên tường to hơn, ta:|Đưa vật lại gần đèn;Đưa vật ra xa đèn;Tắt đèn;Thay vật khác màu|Vật gần nguồn sáng thì bóng to hơn.
+S Ánh sáng truyền theo đường gì?|đường thẳng / thẳng|Ánh sáng truyền theo đường thẳng.
+B 9|Hoa mười giờ nở khi nắng lên, thanh long được thắp đèn ban đêm để ra hoa. Ánh sáng quan trọng thế nào?
+K Với thực vật=giúp cây quang hợp, lớn lên=🌻;Với động vật=tìm thức ăn, tránh kẻ thù=🦊;Với con người=nhìn, học tập, làm việc=📖;Bảo vệ mắt=đủ sáng, không nhìn ánh sáng quá mạnh=👓
+L Vai trò của ánh sáng::Ánh sáng giúp thực vật **quang hợp**, động vật và con người **nhìn thấy**, sưởi ấm.
+L Bảo vệ mắt::Đọc, viết nơi **đủ ánh sáng**, đèn đặt phía **tay trái** (nếu viết tay phải); không nhìn trực tiếp Mặt Trời, tia hàn; 30 – 40 phút nghỉ mắt một lần.
+M Người thuận tay phải nên đặt đèn học ở phía:|Bên trái;Bên phải;Sau lưng;Dưới gầm bàn|Để bóng của tay không che chữ.
+M Cây trồng trong bóng tối lâu ngày sẽ:|Vàng lá, yếu, có thể chết;Xanh tốt hơn;Ra nhiều hoa;Không thay đổi|Thiếu ánh sáng cây không quang hợp được.
+S Khi hàn kim loại, người thợ phải đeo gì để bảo vệ mắt?|kính / kính bảo vệ / kính hàn / mặt nạ hàn|Ánh sáng hàn rất mạnh.
+B 10|Gõ trống, mặt trống rung lên và phát ra tiếng “tùng tùng”. Âm thanh truyền đến tai ta bằng cách nào?
+K Vật phát ra âm thanh=thì rung động=🥁;Truyền qua chất khí=nghe tiếng nói qua không khí=🗣️;Truyền qua chất lỏng=cá heo nghe tiếng dưới nước=🐬;Truyền qua chất rắn=áp tai xuống bàn nghe tiếng gõ=🪵;Càng xa nguồn âm=âm thanh nghe càng nhỏ=🔉
+L Nguồn âm::Các vật **phát ra âm thanh đều rung động**: mặt trống, dây đàn, dây thanh trong cổ họng.
+L Sự truyền âm thanh::Âm thanh truyền qua **chất khí, chất lỏng, chất rắn**. Càng **xa** nguồn âm, âm thanh nghe càng **nhỏ**.
+M Khi nào vật phát ra âm thanh?|Khi vật rung động;Khi vật đứng yên;Khi vật nóng lên;Khi vật phát sáng|Âm thanh do vật rung động phát ra.
+M Đứng càng xa loa, em nghe tiếng:|Càng nhỏ;Càng to;Không đổi;Cao hơn|Âm thanh yếu dần khi lan ra xa.
+S Đặt tay lên cổ khi nói, em thấy cổ họng rung hay đứng yên?|rung / rung lên|Dây thanh rung tạo ra tiếng nói.
+B 11|Tiếng chuông báo vào lớp, tiếng nhạc giúp thư giãn, tiếng ồn làm ta khó chịu.
+K Giao tiếp=nói chuyện, trao đổi=🗣️;Báo hiệu=trống trường, còi xe, chuông báo cháy=🔔;Giải trí=âm nhạc, tiếng chim hót=🎵;Tiếng ồn=gây mệt mỏi, giảm thính lực=📢;Chống ồn=trồng cây, dùng vật cách âm, giữ trật tự=🤫
+L Ích lợi của âm thanh::Giúp **giao tiếp, học tập, giải trí, báo hiệu**. Nhạc cụ phát ra âm thanh nhờ rung động của dây, cột không khí, mặt trống.
+L Chống ô nhiễm tiếng ồn::Giảm tiếng ồn từ nguồn, dùng vật **cách âm** (tường dày, kính, xốp), trồng cây, đeo nút tai, không bật loa quá to.
+M Việc nào giúp giảm tiếng ồn?|Nói khẽ trong bệnh viện;Bật nhạc to lúc nửa đêm;Bấm còi liên tục;La hét trong lớp|Giữ trật tự nơi công cộng.
+M Nhạc cụ nào phát ra âm thanh nhờ dây rung?|Đàn ghi-ta;Trống;Sáo;Chiêng|Dây đàn rung khi gảy.
+S Nghe tai nghe quá to trong thời gian dài làm giảm khả năng gì của tai?|nghe / thính lực / khả năng nghe|Âm quá to làm hại thính giác.
+B 12|Cốc nước nóng để một lúc sẽ nguội. Nhiệt đã truyền đi đâu?
+K Nhiệt độ=cho biết vật nóng hay lạnh=🌡️;Nhiệt kế=dụng cụ đo nhiệt độ=🌡;Truyền nhiệt=từ vật nóng hơn sang vật lạnh hơn=➡️;37°C=nhiệt độ cơ thể khỏe mạnh=🙂;100°C=nhiệt độ nước đang sôi=♨️
+L Nhiệt độ::Đơn vị đo thường dùng là **độ C (°C)**, dụng cụ đo là **nhiệt kế**. Nước đá đang tan 0°C, nước sôi 100°C.
+L Sự truyền nhiệt::Nhiệt truyền từ vật **nóng hơn** sang vật **lạnh hơn**: vật nóng nguội đi, vật lạnh ấm lên.
+M Thả thìa lạnh vào cốc nước nóng thì:|Thìa nóng lên, nước nguội bớt;Thìa lạnh hơn;Nước nóng thêm;Không thay đổi|Nhiệt truyền từ nước sang thìa.
+M Nhiệt độ cơ thể 39°C là dấu hiệu:|Bị sốt;Khỏe mạnh;Bị lạnh;Đói bụng|Trên 38°C là sốt.
+S Dụng cụ đo nhiệt độ là gì?|nhiệt kế|Nhiệt kế đo nhiệt độ.
+B 13|Vì sao xoong nồi làm bằng kim loại còn quai nồi bọc nhựa?
+K Dẫn nhiệt tốt=đồng, nhôm, sắt, thép=🍳;Dẫn nhiệt kém=gỗ, nhựa, len, bông, không khí=🪵;Quai nồi bằng nhựa=để tay không bị bỏng=🧤;Áo len, chăn bông=giữ ấm cơ thể=🧥;Phích nước=giữ nước nóng lâu=🫖
+L Vật dẫn nhiệt::**Kim loại** (đồng, nhôm, sắt…) dẫn nhiệt **tốt**.//**Gỗ, nhựa, len, bông, xốp, không khí** dẫn nhiệt **kém** (vật cách nhiệt).
+L Ứng dụng::Nồi làm bằng kim loại để thức ăn nhanh chín; quai nồi, cán chảo bằng gỗ, nhựa để tránh bỏng; hộp xốp giữ đồ lạnh.
+M Vật nào dẫn nhiệt tốt?|Thìa nhôm;Đũa tre;Bát gỗ;Khăn len|Nhôm là kim loại.
+M Mùa đông mặc nhiều áo mỏng ấm hơn một áo dày vì:|Có nhiều lớp không khí dẫn nhiệt kém ở giữa;Áo mỏng nặng hơn;Áo mỏng đẹp hơn;Áo mỏng dẫn nhiệt tốt|Không khí giữa các lớp áo cách nhiệt.
+S Cán chảo thường làm bằng nhựa hoặc gỗ vì chúng dẫn nhiệt tốt hay kém?|kém|Dẫn nhiệt kém nên không bỏng tay.
+R 14|8,9,10,11,12,13|Ôn lại ánh sáng, âm thanh và nhiệt.
+B 15|Hai chậu cây giống nhau, một chậu được tưới nước và đặt nơi có nắng, một chậu để trong tủ tối. Chuyện gì xảy ra?
+K Nước=thiếu nước cây héo=💧;Ánh sáng=cần cho quang hợp=☀️;Không khí=cần cho hô hấp, quang hợp=🌬️;Chất khoáng=hút từ đất nhờ rễ=🪨;Nhiệt độ thích hợp=quá nóng, quá lạnh cây chết=🌡️
+L Các yếu tố cần cho thực vật::Thực vật cần **nước, ánh sáng, không khí, chất khoáng, nhiệt độ thích hợp**.
+L Quang hợp và hô hấp::**Quang hợp** (khi có ánh sáng): lấy khí **các-bô-níc** và nước, tạo **chất dinh dưỡng** (đường, tinh bột), thải **ô-xi**. Thực vật **tự tổng hợp** chất dinh dưỡng.//**Hô hấp** (cả ngày đêm): lấy ô-xi, thải các-bô-níc.
+M Khi quang hợp, cây lấy khí gì?|Các-bô-níc;Ô-xi;Ni-tơ;Hi-đrô|Cây lấy các-bô-níc, thải ô-xi.
+M Cây hô hấp vào lúc nào?|Cả ngày và đêm;Chỉ ban ngày;Chỉ ban đêm;Chỉ khi mưa|Hô hấp diễn ra liên tục.
+S Quá trình cây tổng hợp chất dinh dưỡng nhờ ánh sáng gọi là gì?|quang hợp|Lá cây là nơi quang hợp chủ yếu.
+B 16|Cá cần nước, chim cần thức ăn, gấu trắng cần giá lạnh. Động vật cần gì để sống?
+K Thức ăn=lấy từ thực vật hoặc động vật khác=🌿;Nước uống=thiếu nước động vật chết khát=💧;Không khí=cần ô-xi để hô hấp=🌬️;Ánh sáng=để di chuyển, tìm thức ăn=☀️;Nhiệt độ thích hợp=mỗi loài hợp một khoảng nhiệt độ=🌡️
+L Các yếu tố cần cho động vật::Động vật cần **thức ăn, nước, không khí, ánh sáng, nhiệt độ thích hợp**.//Động vật **không tự tổng hợp** được chất dinh dưỡng như thực vật mà phải **ăn** thực vật, động vật khác.
+L Trao đổi chất ở động vật::Lấy vào: ô-xi, thức ăn, nước. Thải ra: khí các-bô-níc, nước tiểu, phân, mồ hôi.
+M Điểm khác nhau cơ bản giữa động vật và thực vật là động vật:|Phải ăn sinh vật khác để sống;Không cần nước;Không cần không khí;Tự tổng hợp chất dinh dưỡng|Động vật sử dụng chất dinh dưỡng có sẵn.
+M Động vật thải ra khí gì khi hô hấp?|Các-bô-níc;Ô-xi;Ni-tơ;Hơi ga|Lấy ô-xi, thải các-bô-níc.
+S Con bò ăn cỏ, con hổ ăn thịt. Con nào là động vật ăn thực vật?|con bò / bò|Bò ăn cỏ.
+B 17|Tưới cây khi nào, cho gà ăn gì, che chuồng ra sao khi trời rét?
+K Tưới nước=nhiều hay ít tùy loại cây=🚿;Bón phân=cung cấp chất khoáng=🪣;Cho ăn, uống đủ=vật nuôi lớn nhanh=🌾;Vệ sinh chuồng trại=phòng bệnh cho vật nuôi=🧹;Tiêm phòng=phòng dịch bệnh=💉;Giữ ấm mùa đông=che chắn chuồng, đốt đèn sưởi=🏠
+L Chăm sóc cây trồng::Tưới nước, bón phân, làm cỏ, bắt sâu, che nắng, chống rét phù hợp với **từng loại cây** và **từng giai đoạn**.
+L Chăm sóc vật nuôi::Cho ăn đủ chất, uống đủ nước, chuồng sạch, thoáng mùa hè, ấm mùa đông, tiêm phòng đầy đủ.
+M Mùa đông cần làm gì cho vật nuôi?|Che chắn, giữ ấm chuồng trại;Mở toang cửa chuồng;Tắm nước lạnh mỗi ngày;Giảm thức ăn|Giữ ấm giúp vật nuôi không bị rét.
+M Cây lúa thời kì mới cấy cần:|Nhiều nước;Không có nước;Rất ít ánh sáng;Đất khô nứt|Lúa mới cấy cần đủ nước.
+S Cây xương rồng cần tưới nhiều nước hay ít nước?|ít nước / ít|Xương rồng chịu hạn, tưới nhiều sẽ thối rễ.
+R 18|15,16,17|Ôn lại các yếu tố cần cho sự sống của thực vật và động vật.
+B 19|Nấm rơm, nấm hương, nấm mốc trên bánh mì… Nấm có phải là cây không?
+K Mũ nấm=phần phía trên, dạng ô=🍄;Thân nấm=nâng đỡ mũ nấm=🪵;Chân nấm=bám vào nơi sống=⬇️;Nơi sống=nơi ẩm, gỗ mục, đất, thức ăn ôi=🌧️;Hình dạng=hình mũ, hình cầu, hình tai…=🔎
+L Đặc điểm của nấm::Nấm có **hình dạng, kích thước, màu sắc rất đa dạng**: nấm men, nấm mốc rất nhỏ; nấm hương, nấm linh chi lớn hơn.//Nấm mũ thường có **mũ nấm, thân nấm, chân nấm**.
+L Nơi sống::Nấm sống ở nơi **ẩm ướt**: đất ẩm, rơm rạ mục, thân cây gỗ mục, thức ăn, hoa quả, chân tường ẩm.
+M Nấm thường mọc ở nơi:|Ẩm ướt;Khô nóng;Đóng băng;Nhiều gió|Độ ẩm cao giúp nấm phát triển.
+M Bộ phận nào của nấm rơm giống chiếc ô?|Mũ nấm;Thân nấm;Chân nấm;Rễ nấm|Mũ nấm ở phía trên.
+S Trên bánh mì để lâu xuất hiện đốm xanh, đen. Đó là loại nấm gì?|nấm mốc / mốc|Nấm mốc làm hỏng thực phẩm.
+B 20|Lẩu nấm thơm ngon, bánh mì nở xốp nhờ nấm men. Nấm thật có ích!
+K Nấm ăn=nấm hương, nấm rơm, nấm đùi gà=🍄;Giá trị=giàu chất đạm, vi-ta-min, chất khoáng=💪;Nấm men=làm bánh mì, rượu, bia=🍞;Nấm mốc có ích=làm tương=🥣
+L Nấm ăn::Nấm hương, nấm rơm, nấm kim châm, nấm sò, mộc nhĩ… cung cấp **chất đạm, vi-ta-min, chất khoáng, chất xơ**.
+L Nấm trong chế biến thực phẩm::**Nấm men** giúp bột bánh mì **nở**, dùng làm rượu, bia. Một số nấm mốc dùng làm **tương**.
+O Các bước làm bánh mì dùng nấm men:|Trộn bột mì, nước ấm và nấm men;Nhào bột;Ủ bột cho nở;Nặn bánh và nướng|Khi ủ, nấm men tạo khí làm bột nở.
+M Vì sao bột bánh mì nở xốp?|Nhờ nấm men tạo ra khí;Nhờ nước lạnh;Nhờ muối;Nhờ đường|Nấm men lên men tạo khí các-bô-níc.
+M Nấm nào ăn được?|Nấm hương;Nấm độc tán trắng;Nấm độc đỏ;Nấm mọc hoang không rõ loại|Chỉ ăn nấm biết chắc là an toàn.
+S Loại nấm dùng để làm bánh mì là nấm gì?|nấm men / men|Nấm men.
+B 21|Hoa quả bị mốc có nên cắt bỏ chỗ mốc rồi ăn tiếp? Nấm lạ trong rừng có hái được không?
+K Nấm mốc=làm thực phẩm đổi màu, mùi, sinh độc tố=🍞;Bảo quản khô, lạnh=sấy khô, để tủ lạnh=🧊;Hút chân không=ngăn nấm mốc phát triển=📦;Nấm độc=ăn phải gây ngộ độc, tử vong=☠️;Không ăn nấm lạ=không tự hái nấm rừng=🚫
+L Nấm gây hỏng thực phẩm::Thực phẩm bị mốc có **màu, mùi, vị lạ**, có thể chứa **độc tố**: phải **bỏ đi**, không cắt phần mốc để ăn tiếp.//Bảo quản: để nơi khô thoáng, sấy khô, ướp muối, để lạnh, đóng gói kín.
+L Nấm độc::Nhiều nấm độc **rất giống** nấm ăn được. **Tuyệt đối không ăn nấm lạ, nấm mọc hoang**.//Nghi ngộ độc nấm: đưa ngay đến cơ sở y tế, gọi **115**.
+M Bánh mì có đốm mốc, em nên:|Bỏ cả chiếc bánh;Cắt chỗ mốc rồi ăn;Nướng lại rồi ăn;Cho bạn ăn|Độc tố của mốc có thể lan khắp bánh.
+M Cách nào giúp hạn chế nấm mốc?|Để thực phẩm trong tủ lạnh, nơi khô ráo;Để nơi ẩm thấp;Phun nước lên thực phẩm;Để hở ngoài trời|Nấm mốc phát triển mạnh khi ẩm.
+S Có nên hái nấm lạ trong rừng về nấu ăn không? (có hoặc không)|không|Nấm lạ có thể có độc gây chết người.
+R 22|19,20,21|Ôn lại đặc điểm, ích lợi và tác hại của nấm.
+B 23|Cơm, thịt, rau, dầu ăn… mỗi loại thức ăn cho cơ thể một nhóm chất khác nhau.
+K Chất bột đường=cơm, bánh mì, khoai: cho năng lượng=🍚;Chất đạm=thịt, cá, trứng, đậu: xây dựng cơ thể=🥩;Chất béo=dầu, mỡ, lạc: dự trữ năng lượng=🥜;Vi-ta-min, chất khoáng=rau, quả, sữa: phòng bệnh=🥦
+L Bốn nhóm chất dinh dưỡng::**Bột đường**: cung cấp năng lượng. **Đạm**: giúp cơ thể lớn lên, thay tế bào già. **Béo**: giàu năng lượng, giúp hấp thu vi-ta-min A, D, E, K. **Vi-ta-min và khoáng**: tăng sức đề kháng.//**Chất xơ và nước** cũng rất cần thiết.
+M Thức ăn nào giàu chất đạm?|Trứng;Cơm;Dầu ăn;Rau muống|Trứng, thịt, cá, đậu giàu đạm.
+M Nhóm chất nào là nguồn năng lượng chủ yếu hằng ngày?|Chất bột đường;Vi-ta-min;Chất khoáng;Chất xơ|Cơm, bánh mì, khoai cho năng lượng.
+S Cà rốt, gấc giàu vi-ta-min gì, tốt cho mắt?|A / vi-ta-min A / vitamin A|Vi-ta-min A giúp mắt sáng.
+B 24|Tháp dinh dưỡng cho biết nên ăn nhiều gì, ăn ít gì. Bữa ăn của em đã cân đối chưa?
+K Ăn đủ=rau, quả, ngũ cốc=🥬;Ăn vừa phải=thịt, cá, trứng, sữa=🐟;Ăn có mức độ=dầu, mỡ=🫒;Ăn ít, hạn chế=đường, muối=🧂;Uống đủ nước=khoảng 1,3 – 1,5 lít mỗi ngày (6 – 11 tuổi)=💧
+L Vì sao phải ăn phối hợp nhiều loại thức ăn?::**Không có thức ăn nào** cung cấp đủ mọi chất dinh dưỡng, nên cần ăn **phối hợp nhiều loại** và thường xuyên **đổi món**.
+L Bữa ăn cân bằng::Có đủ **bốn nhóm chất**, tỉ lệ hợp lí; kết hợp đạm động vật và đạm thực vật; ăn ít đường, muối.
+M Theo tháp dinh dưỡng, loại nào cần ăn ít nhất?|Đường, muối;Rau;Quả;Cơm|Đường, muối ở đỉnh tháp.
+M Bữa ăn nào cân bằng hơn?|Cơm, cá kho, canh rau, quả chuối;Mì tôm và nước ngọt;Chỉ có thịt rán;Bánh kẹo|Đủ bốn nhóm chất.
+S Có nên chỉ ăn thịt mà không ăn rau không? (có hoặc không)|không|Cần ăn phối hợp nhiều loại.
+T Lập thực đơn một ngày cân bằng cho gia đình em.|Sáng: bún thịt, một cốc sữa.//Trưa: cơm, thịt kho, rau luộc, dưa hấu.//Tối: cơm, cá rán, canh bí, chuối.
+B 25|Thừa cân, còi cọc, bướu cổ, thiếu máu… có thể do ăn uống chưa đúng cách.
+K Thừa cân béo phì=ăn quá nhiều, ít vận động=⚖️;Suy dinh dưỡng thấp còi=ăn thiếu chất, thiếu đạm=📉;Thiếu máu thiếu sắt=ăn thiếu chất sắt=🩸;Phòng bệnh=ăn cân bằng, vận động, theo dõi cân nặng=✅
+L Dấu hiệu và nguyên nhân::**Béo phì**: cân nặng vượt chuẩn, mỡ nhiều ở bụng, eo. **Thấp còi**: thấp, nhẹ cân so với tuổi. **Thiếu máu**: da xanh, mệt mỏi, kém tập trung.
+L Cách phòng tránh::Ăn đủ chất, cân đối; hạn chế đồ ngọt, đồ chiên rán; vận động ít nhất 60 phút mỗi ngày; đi khám sức khỏe định kì.
+M Nguyên nhân thường gặp của béo phì là:|Ăn nhiều đồ ngọt, dầu mỡ và ít vận động;Ăn nhiều rau;Uống đủ nước;Ngủ đúng giờ|Năng lượng nạp vào nhiều hơn tiêu hao.
+M Thức ăn giàu chất sắt giúp phòng thiếu máu:|Thịt bò, gan, rau dền;Nước ngọt;Kẹo;Bánh quy|Sắt cần để tạo máu.
+S Nên vận động ít nhất bao nhiêu phút mỗi ngày?|60 / 60 phút|Trẻ em nên vận động ít nhất 60 phút mỗi ngày.
+B 26|Vì sao phải ăn chín uống sôi? Chọn thực phẩm thế nào để không bị đau bụng?
+K Thực phẩm an toàn=tươi sạch, rõ nguồn gốc, còn hạn dùng=✅;Ngộ độc thực phẩm=đau bụng, nôn, tiêu chảy=🤢;Để riêng sống – chín=không lẫn vi khuẩn=🔪;Ăn chín, uống sôi=diệt vi khuẩn=🍲;Đọc nhãn mác=xem hạn sử dụng=🏷️
+L Thực phẩm an toàn::Được nuôi trồng, chế biến, bảo quản **hợp vệ sinh**; không chứa vi khuẩn, chất độc hại; **còn hạn sử dụng**.
+L Biện pháp::Chọn thực phẩm tươi; rửa sạch; nấu chín; bảo quản đúng cách; rửa tay và dụng cụ.
+O Các bước chuẩn bị bữa ăn an toàn:|Chọn mua thực phẩm tươi, rõ nguồn gốc;Rửa sạch thực phẩm và tay;Nấu chín kĩ;Ăn ngay, đậy kín và cất tủ lạnh phần còn lại|Chọn – rửa – nấu – bảo quản.
+M Dấu hiệu của cá tươi là:|Mắt trong, mang đỏ;Mắt đục, mùi hôi;Thịt nhũn;Mang màu xám|Cá tươi mắt trong, mang đỏ hồng.
+M Đồ hộp bị phồng nắp, em nên:|Bỏ đi, không ăn;Đun lại rồi ăn;Ăn ngay cho hết;Cho vào tủ lạnh|Hộp phồng là dấu hiệu bị hỏng.
+S Trước khi mua sữa, em cần xem ngày gì trên vỏ hộp?|hạn sử dụng / hạn dùng|Không dùng thực phẩm quá hạn.
+B 27|Mùa hè đi bơi thật thích, nhưng đuối nước rất nguy hiểm. Em cần nhớ những quy tắc nào?
+K Không chơi gần nước=ao, hồ, sông, giếng không có rào=⚠️;Bơi có người lớn=ở nơi có cứu hộ=🏊;Mặc áo phao=khi đi thuyền, tập bơi=🦺;Khởi động trước khi bơi=tránh chuột rút=🤸;Gọi người giúp=ném phao, sào; không tự nhảy xuống=📣
+L Việc nên và không nên làm::**Nên**: học bơi; bơi nơi an toàn, có người lớn; mặc áo phao khi đi thuyền; đậy nắp giếng, bể nước.//**Không nên**: tự ý ra ao hồ, sông suối; bơi khi vừa ăn no, đang ra mồ hôi, trời giông bão.
+L Khi thấy người đuối nước::**Kêu cứu thật to**, gọi người lớn, **ném phao, gậy dài** cho nạn nhân bám; **không nhảy xuống** nếu không được huấn luyện cứu hộ.
+O Khi thấy bạn bị đuối nước:|Kêu cứu thật to;Ném phao, dây hoặc đưa sào dài cho bạn bám;Gọi người lớn, gọi 115;Ở lại chỉ chỗ cho người đến cứu|Không tự ý nhảy xuống nước cứu bạn.
+M Trước khi xuống bể bơi cần:|Khởi động kĩ;Ăn thật no;Chạy cho ra mồ hôi;Nhảy ngay xuống chỗ sâu|Khởi động giúp tránh chuột rút.
+M Bạn rủ ra sông tắm khi không có người lớn, em nên:|Từ chối và khuyên bạn không đi;Đi cùng cho vui;Đứng trên bờ xem;Rủ thêm bạn|Rất dễ đuối nước.
+S Khi đi thuyền, em phải mặc gì để an toàn?|áo phao|Áo phao giúp nổi trên mặt nước.
+R 28|23,24,25,26,27|Ôn lại dinh dưỡng, an toàn thực phẩm và phòng tránh đuối nước.
+B 29|Cỏ → thỏ → cáo. Trong tự nhiên, sinh vật này là thức ăn của sinh vật kia.
+K Chuỗi thức ăn=các sinh vật nối với nhau qua quan hệ thức ăn=🔗;Mũi tên=chỉ từ thức ăn đến sinh vật ăn nó=➡️;Thực vật=thường đứng đầu chuỗi=🌱;Động vật ăn cỏ=châu chấu, thỏ, bò=🐇;Động vật ăn thịt=rắn, cáo, đại bàng=🦅
+L Chuỗi thức ăn::**Chuỗi thức ăn** là mối liên hệ về thức ăn giữa các sinh vật, viết bằng **mũi tên**: cỏ → châu chấu → ếch → rắn.//Đọc: cỏ là thức ăn của châu chấu, châu chấu là thức ăn của ếch…
+O Chuỗi thức ăn trên cánh đồng:|Lúa;Chuột đồng;Rắn;Đại bàng|Lúa → chuột → rắn → đại bàng.
+M Trong chuỗi: cỏ → châu chấu → ếch → rắn, ếch ăn gì?|Châu chấu;Cỏ;Rắn;Đại bàng|Châu chấu là thức ăn của ếch.
+M Chuỗi thức ăn nào viết đúng?|Rau → sâu → chim sâu;Chim sâu → sâu → rau;Sâu → rau → chim sâu;Chim → rau → sâu|Mũi tên chỉ từ thức ăn đến loài ăn nó.
+S Trong chuỗi: rong → cá nhỏ → cá lớn, sinh vật nào đứng đầu?|rong|Thực vật thường đứng đầu chuỗi.
+B 30|Nếu không còn thực vật, chuyện gì sẽ xảy ra với các loài động vật và con người?
+K Sinh vật sản xuất=thực vật tự tổng hợp chất dinh dưỡng=🌿;Mở đầu chuỗi thức ăn=nguồn thức ăn cho động vật=1️⃣;Cung cấp ô-xi=cho người và động vật thở=🌬️;Giữ cân bằng=mất một mắt xích ảnh hưởng cả chuỗi=⚖️
+L Vai trò của thực vật::Thực vật **tự tổng hợp** chất dinh dưỡng nên là **nguồn thức ăn** trực tiếp hoặc gián tiếp của động vật và con người.
+L Giữ cân bằng chuỗi thức ăn::Khai thác hợp lí, trồng cây, bảo vệ rừng, không săn bắt động vật hoang dã, không lạm dụng thuốc trừ sâu.
+M Nếu rắn bị bắt hết, số chuột đồng sẽ:|Tăng lên, phá hoại mùa màng;Giảm đi;Không đổi;Biến mất|Rắn ăn chuột, mất rắn thì chuột tăng.
+M Con hổ ăn hươu, hươu ăn lá cây. Thực vật là thức ăn … của hổ:|Gián tiếp;Trực tiếp;Duy nhất;Không liên quan|Hổ sống nhờ hươu, hươu sống nhờ thực vật.
+S Sinh vật nào tự tổng hợp được chất dinh dưỡng: thực vật hay động vật?|thực vật|Nhờ quang hợp.
+R 31|29,30|Ôn lại chuỗi thức ăn và vai trò của thực vật.
+F 5-khtn
+B 1|Đất không chỉ là “đất”: trong đất có mùn, nước, không khí và cả những sinh vật nhỏ bé.
+K Chất khoáng=chiếm phần lớn, cây hút qua rễ=🪨;Mùn=xác sinh vật phân hủy, làm đất tơi xốp=🍂;Không khí=nằm trong khe hở, rễ cần để thở=🌬️;Nước=hòa tan chất khoáng cho rễ hút=💧;Sinh vật=giun đất, vi khuẩn, nấm=🪱
+L Thành phần của đất::Đất gồm **chất khoáng, mùn, không khí, nước** và một số thành phần khác.
+L Vai trò với cây trồng::Đất **giữ cho cây đứng vững**, cung cấp **chất dinh dưỡng, nước, không khí** cho cây.//Đất nhiều mùn thì tơi xốp, cây tốt.
+M Thành phần nào làm đất tơi xốp, giàu dinh dưỡng?|Mùn;Sỏi;Cát;Ni lông|Mùn hình thành từ xác động, thực vật phân hủy.
+M Bỏ cục đất khô vào nước thấy bọt khí, chứng tỏ trong đất có:|Không khí;Muối;Dầu;Đường|Nước chiếm chỗ đẩy không khí ra.
+S Con vật nào sống trong đất, giúp đất tơi xốp?|giun đất / giun|Giun đào hang làm đất thoáng khí.
+B 2|Mưa lớn cuốn trôi lớp đất màu mỡ trên đồi trọc. Làm sao giữ được đất?
+K Ô nhiễm đất=do rác thải, thuốc trừ sâu, nước thải=☣️;Xói mòn đất=lớp đất mặt bị nước, gió cuốn đi=🌧️;Trồng cây gây rừng=rễ giữ đất, tán cản mưa=🌳;Ruộng bậc thang=giảm tốc độ dòng chảy=🏞️;Phân bón hữu cơ=cải tạo đất=🪴
+L Nguyên nhân và tác hại::**Ô nhiễm**: chất thải, thuốc trừ sâu, phân hóa học dùng quá mức → hại cây, người.//**Xói mòn**: mưa lớn, gió, dốc, chặt phá rừng → đất bạc màu, sạt lở.
+L Biện pháp bảo vệ::Thu gom, xử lí rác; dùng phân hữu cơ; trồng rừng, làm ruộng bậc thang, trồng cây chắn gió.
+M Biện pháp chống xói mòn đất đồi là:|Trồng cây phủ xanh đồi;Đốt rừng;Cày xới quanh năm;Đổ rác lên đồi|Rễ cây giữ đất.
+M Chất nào gây ô nhiễm đất?|Pin đã qua sử dụng vứt bừa bãi;Lá cây mục;Phân chuồng ủ hoai;Nước mưa sạch|Pin chứa kim loại nặng độc hại.
+S Hiện tượng lớp đất mặt bị nước mưa cuốn trôi gọi là gì?|xói mòn / xói mòn đất|Xói mòn làm đất bạc màu.
+B 3|Trộn muối, tiêu, ớt được hỗn hợp gia vị; hòa đường vào nước được dung dịch nước đường.
+K Hỗn hợp=nhiều chất trộn lẫn, mỗi chất giữ tính chất=🥗;Dung dịch=hỗn hợp chất lỏng và chất hòa tan đều trong đó=🧂;Lọc=tách chất rắn không tan khỏi nước=🫙;Làm bay hơi=tách muối khỏi nước muối=♨️;Sàng, nhặt=tách gạo và sạn=🍚
+L Hỗn hợp::**Hỗn hợp** gồm hai hay nhiều chất trộn lẫn, mỗi chất vẫn **giữ nguyên tính chất**: gạo lẫn sạn, muối tiêu.
+L Dung dịch::**Dung dịch** là hỗn hợp trong đó chất tan **phân bố đều** trong chất lỏng: nước muối, nước đường. Cát và nước **không** phải dung dịch.
+O Cách làm muối từ nước biển:|Dẫn nước biển vào ruộng muối;Nước bay hơi dưới nắng;Muối kết tinh lại;Thu gom muối|Dựa vào sự bay hơi của nước.
+M Dung dịch là:|Nước muối;Nước lẫn cát;Gạo lẫn trấu;Dầu ăn và nước|Muối tan đều trong nước.
+M Tách muối ra khỏi nước muối bằng cách:|Đun cho nước bay hơi;Lọc qua giấy;Dùng nam châm;Nhặt bằng tay|Nước bay hơi, muối ở lại.
+S Dùng dụng cụ gì để tách vụn sắt lẫn trong cát?|nam châm|Nam châm hút sắt.
+B 4|Viên đá, cốc nước, làn hơi – ba trạng thái khác nhau. Điều gì làm chúng khác nhau?
+K Chất rắn=có hình dạng xác định, chiếm khoảng không gian xác định=🧱;Chất lỏng=không có hình dạng xác định, có hình dạng vật chứa=🥛;Chất khí=không có hình dạng, chiếm toàn bộ vật chứa=🎈;Nóng chảy=rắn thành lỏng=🕯️;Đông đặc=lỏng thành rắn=🧊
+L Ba trạng thái của chất::**Rắn** (đá, sắt), **lỏng** (nước, dầu), **khí** (ô-xi, ni-tơ).
+L Sự biến đổi trạng thái::Khi **nhiệt độ thay đổi**, chất có thể chuyển từ trạng thái này sang trạng thái khác: nến, bơ nóng chảy khi đun; nước đông đặc khi làm lạnh.
+M Chất nào ở trạng thái khí trong điều kiện thường?|Ô-xi;Muối;Dầu ăn;Sắt|Ô-xi là chất khí.
+M Rót nước từ cốc sang bát, hình dạng của nước:|Thay đổi theo vật chứa;Giữ nguyên;Biến mất;Thành chất rắn|Chất lỏng không có hình dạng xác định.
+S Nến bị đun nóng chuyển từ rắn sang lỏng gọi là hiện tượng gì?|nóng chảy|Rắn → lỏng là nóng chảy.
+B 5|Tờ giấy cháy thành tro, đinh sắt để ngoài mưa bị gỉ. Chất cũ đã biến thành chất mới!
+K Biến đổi hóa học=chất này biến thành chất khác=🔥;Biến đổi trạng thái=chỉ đổi thể, chất không đổi=🧊;Đốt giấy=giấy thành tro và khói=📄;Đinh gỉ=sắt thành gỉ sắt màu nâu=🔩;Đun đường=thành chất màu nâu đen, vị đắng=🍮
+L Sự biến đổi hóa học::Là sự biến đổi **từ chất này thành chất khác** có tính chất khác hẳn: đốt giấy, sắt gỉ, thức ăn ôi thiu, nướng bánh.
+L Phân biệt::Xé giấy, hòa đường, nước đá tan **không** phải biến đổi hóa học vì **chất không đổi**.
+M Hiện tượng nào là biến đổi hóa học?|Đinh sắt bị gỉ;Nước đá tan;Xé vụn tờ giấy;Hòa muối vào nước|Sắt biến thành gỉ sắt – chất mới.
+M Nướng bánh quy từ bột nhão là:|Biến đổi hóa học;Biến đổi trạng thái đơn thuần;Không biến đổi;Sự ngưng tụ|Bột biến thành chất khác có mùi vị mới.
+S Đốt cháy tờ giấy, chất mới màu đen, xám tạo thành là gì?|tro / than / tro than|Giấy cháy thành tro.
+R 6|1,2,3,4,5|Ôn lại về đất, hỗn hợp, dung dịch và sự biến đổi của chất.
+B 7|Ô tô cần xăng, em cần thức ăn, đèn cần điện. Mọi hoạt động đều cần năng lượng!
+K Năng lượng thức ăn=giúp người, động vật hoạt động=🍚;Năng lượng điện=thắp sáng, chạy máy=💡;Năng lượng chất đốt=xăng, dầu, ga, than=⛽;Năng lượng mặt trời=sưởi ấm, chiếu sáng, phát điện=☀️;Năng lượng gió, nước=chạy thuyền buồm, phát điện=🌬️
+L Vai trò của năng lượng::Mọi vật muốn **biến đổi, hoạt động** đều cần được cung cấp **năng lượng**.//Nguồn năng lượng: thức ăn, Mặt Trời, gió, nước chảy, chất đốt, pin, điện.
+M Nguồn năng lượng giúp em chạy nhảy là:|Thức ăn;Xăng;Pin;Gió|Cơ thể lấy năng lượng từ thức ăn.
+M Diều bay cao nhờ năng lượng:|Gió;Điện;Than;Pin|Gió nâng diều lên.
+S Đèn pin hoạt động nhờ nguồn năng lượng nào?|pin / năng lượng điện từ pin / điện|Pin cung cấp điện cho bóng đèn.
+B 8|Điện giúp cuộc sống tiện nghi, nhưng dùng sai cách rất nguy hiểm.
+K An toàn điện=không chạm ổ điện, dây hở=⚡;Tay ướt=không cầm phích cắm=💦;Cầu chì, cầu dao=ngắt điện khi có sự cố=🔌;Tiết kiệm điện=tắt thiết bị khi không dùng=💡;Cứu người bị điện giật=ngắt điện, dùng vật khô cách điện=🆘
+L Sử dụng điện an toàn::Không chạm vào ổ điện, dây điện hở; không cắm nhiều thiết bị vào một ổ; không thả diều gần đường dây; thấy dây đứt phải **tránh xa** và báo người lớn.
+L Tiết kiệm điện::Tắt đèn, quạt khi ra khỏi phòng; dùng đèn LED; đặt điều hòa 26 – 28°C; tận dụng ánh sáng tự nhiên.
+O Khi thấy người bị điện giật:|Ngắt ngay cầu dao, rút phích điện;Dùng vật khô không dẫn điện tách dây khỏi nạn nhân;Gọi người lớn, gọi 115;Sơ cứu và đưa đến cơ sở y tế|Không chạm tay trực tiếp vào nạn nhân khi chưa ngắt điện.
+M Việc nào nguy hiểm?|Cắm điện khi tay ướt;Tắt điện khi sửa đèn;Rút phích bằng cách cầm vào thân phích;Báo thợ điện khi hỏng|Nước dẫn điện, dễ bị giật.
+M Việc nào giúp tiết kiệm điện?|Tắt quạt khi ra khỏi phòng;Mở tủ lạnh thật lâu;Bật đèn ban ngày;Để điều hòa 16°C|Không dùng thì tắt.
+S Nên dùng loại bóng đèn nào để tiết kiệm điện: đèn LED hay đèn sợi đốt?|đèn LED / LED|Đèn LED tốn ít điện hơn.
+B 9|Lắp pin, dây điện, công tắc và bóng đèn: khi nào đèn sáng?
+K Nguồn điện=pin, ắc quy=🔋;Dây dẫn=nối các bộ phận=〰️;Công tắc=đóng, ngắt mạch điện=🎚️;Mạch kín=dòng điện chạy qua, đèn sáng=💡;Vật dẫn điện=đồng, nhôm, sắt, nước=🔩;Vật cách điện=nhựa, cao su, gỗ khô, sứ=🧤
+L Mạch điện đơn giản::Gồm **nguồn điện, dây dẫn, công tắc, bóng đèn**. **Mạch kín** (đóng công tắc) đèn sáng; **mạch hở** (ngắt công tắc) đèn tắt.
+D hinhve([('d',160,60,480,60),('d',480,60,480,100),('d',480,150,480,190),('d',160,190,480,190),('d',160,60,160,110),('d',160,140,160,190),('d',140,110,180,110,'do'),('d',150,140,170,140,'lam'),('t',105,130,'Pin','do'),('o',480,125,25,'cam'),('d',463,108,497,142,'cam'),('d',497,108,463,142,'cam'),('t',560,131,'Bóng đèn','cam'),('c',290,190),('c',350,190),('t',320,222,'Công tắc (đóng)')], 236)|Mạch điện kín: dòng điện đi từ cực dương của pin qua bóng đèn về cực âm.
+L Vật dẫn điện, vật cách điện::**Dẫn điện**: kim loại, nước (không tinh khiết), than chì. **Cách điện**: nhựa, cao su, thủy tinh, sứ, gỗ khô.
+M Vật nào cách điện?|Cao su;Đồng;Nhôm;Sắt|Găng tay thợ điện làm bằng cao su.
+M Mạch điện có đủ pin, dây, đèn nhưng công tắc đang mở (ngắt) thì đèn:|Không sáng;Sáng mạnh;Sáng yếu;Nhấp nháy|Mạch hở không có dòng điện.
+S Lõi dây điện thường làm bằng kim loại nào?|đồng / nhôm / đồng hoặc nhôm|Đồng dẫn điện rất tốt.
+B 10|Than, củi, xăng, ga giúp nấu ăn, chạy xe. Dùng thế nào để an toàn và không làm hại môi trường?
+K Chất đốt rắn=củi, than, rơm=🪵;Chất đốt lỏng=xăng, dầu hỏa=⛽;Chất đốt khí=khí ga, khí sinh học bi-ô-ga=🔥;Phòng cháy=khóa van ga, để xa chất dễ cháy=🧯;Tác hại=khói thải gây ô nhiễm, nóng lên toàn cầu=🏭
+L Các loại chất đốt::Ở thể **rắn, lỏng, khí**; dùng để đun nấu, sưởi ấm, chạy máy, phát điện.
+L Sử dụng an toàn, tiết kiệm::Khóa van bình ga sau khi nấu; không để xăng dầu gần lửa; đun nấu vừa đủ.//Than đá, dầu mỏ, khí đốt **không vô tận** → cần tiết kiệm.
+O Khi ngửi thấy mùi ga trong bếp:|Khóa van bình ga;Mở hết cửa cho thoáng;Không bật, tắt thiết bị điện, không châm lửa;Ra ngoài và báo người lớn|Tia lửa điện có thể gây nổ.
+M Xăng là chất đốt ở thể:|Lỏng;Rắn;Khí;Hơi nước|Xăng, dầu là chất lỏng.
+M Số điện thoại gọi khi có cháy là:|114;113;115;111|114 là cứu hỏa.
+S Khí đốt lấy từ hầm ủ phân gia súc gọi là khí gì?|bi-ô-ga / biogas / khí sinh học|Khí sinh học giúp tiết kiệm và sạch môi trường.
+B 11|Tấm pin mặt trời trên mái nhà, cánh quạt gió khổng lồ, đập thủy điện – nguồn năng lượng sạch!
+K Năng lượng mặt trời=phơi khô, đun nước, tạo điện=☀️;Năng lượng gió=chạy thuyền buồm, tua-bin gió=🌬️;Năng lượng nước chảy=cối giã gạo, thủy điện=💧;Ưu điểm=sạch, không cạn kiệt=🌱;Nhược điểm=phụ thuộc thời tiết=🌦️
+L Sử dụng trong cuộc sống::**Mặt trời**: phơi thóc, làm muối, pin mặt trời, bình nước nóng. **Gió**: rê thóc, diều, điện gió. **Nước chảy**: bè gỗ xuôi dòng, bánh xe nước, thủy điện.
+L Năng lượng sạch::Không tạo khói bụi, **tái tạo** được, nên được khuyến khích sử dụng.
+M Nhà máy thủy điện sử dụng năng lượng:|Nước chảy;Gió;Than;Mặt trời|Nước chảy làm quay tua-bin.
+M Làm muối từ nước biển dùng năng lượng:|Mặt trời;Than;Điện;Xăng|Nắng làm nước bay hơi.
+S Kể tên thiết bị biến ánh nắng thành điện trên mái nhà: tấm … mặt trời.|pin / pin mặt trời|Tấm pin mặt trời.
+R 12|7,8,9,10,11|Ôn lại các nguồn năng lượng và cách sử dụng an toàn, tiết kiệm.
+B 13|Vì sao có hoa thì mới có quả? Ong, bướm bay từ hoa này sang hoa khác để làm gì?
+K Nhị hoa=cơ quan sinh dục đực, chứa hạt phấn=🌼;Nhụy hoa=cơ quan sinh dục cái, có bầu nhụy chứa noãn=🌸;Thụ phấn=hạt phấn rơi vào đầu nhụy=🐝;Thụ tinh=tế bào sinh dục đực gặp tế bào sinh dục cái=💞;Quả và hạt=bầu nhụy thành quả, noãn thành hạt=🍎
+L Cơ quan sinh sản của thực vật có hoa::**Hoa đơn tính** chỉ có nhị hoặc nhụy (hoa mướp); **hoa lưỡng tính** có cả nhị và nhụy (hoa bưởi, hoa phượng).
+L Sự thụ phấn, thụ tinh::Hoa thụ phấn nhờ **côn trùng** (màu sặc sỡ, thơm) hoặc nhờ **gió** (nhỏ, nhẹ, không thơm: ngô, lúa).
+O Quá trình tạo quả và hạt:|Hạt phấn rơi vào đầu nhụy;Thụ tinh tạo hợp tử trong noãn;Hợp tử phát triển thành phôi;Noãn thành hạt, bầu nhụy thành quả|Thụ phấn – thụ tinh – tạo hạt, quả.
+M Bộ phận nào của hoa phát triển thành quả?|Bầu nhụy;Cánh hoa;Đài hoa;Nhị hoa|Bầu nhụy lớn lên thành quả.
+M Hoa nào thụ phấn nhờ gió?|Hoa ngô;Hoa hồng;Hoa hướng dương;Hoa bưởi|Hoa ngô nhẹ, nhiều phấn, không thơm.
+S Hoa có cả nhị và nhụy gọi là hoa gì?|lưỡng tính / hoa lưỡng tính|Ví dụ hoa bưởi.
+B 14|Hạt đậu ngâm nước nảy mầm; cành khoai lang, củ gừng cũng mọc thành cây mới!
+K Cây mọc từ hạt=đậu, lúa, ngô, cam=🌱;Mọc từ thân=mía, khoai tây, rau ngót=🎋;Mọc từ rễ=khoai lang=🍠;Mọc từ lá=cây bỏng (sống đời)=🍃;Hạt gồm=vỏ, phôi, chất dinh dưỡng dự trữ=🫘
+L Cây con mọc lên từ hạt::Hạt nảy mầm khi có **đủ độ ẩm, không khí, nhiệt độ thích hợp**.
+L Cây con mọc từ bộ phận của cây mẹ::Từ **thân** (mía, hoa hồng), **rễ** (khoai lang), **lá** (cây bỏng).
+O Sự phát triển của cây con từ hạt:|Hạt hút nước, trương lên;Rễ mầm mọc ra;Thân và lá mầm nhô lên;Cây con lớn, ra hoa, kết quả|Rễ mọc trước, sau đó đến thân, lá.
+M Trồng mía bằng:|Đoạn thân (hom mía);Lá;Hoa;Hạt|Hom mía có chồi mọc thành cây mới.
+M Điều kiện để hạt nảy mầm không gồm:|Bóng tối hoàn toàn và lạnh giá;Độ ẩm;Không khí;Nhiệt độ thích hợp|Quá lạnh hạt không nảy mầm.
+S Cây khoai lang có thể mọc cây mới từ bộ phận nào (củ)?|rễ / củ / rễ củ|Củ khoai lang là rễ phình to.
+B 15|Gà đẻ trứng, mèo đẻ con. Các loài động vật sinh sản khác nhau thế nào?
+K Đẻ trứng=gà, vịt, cá, ếch, rắn, bướm=🥚;Đẻ con=chó, mèo, bò, voi, cá heo=🐄;Con đực=có cơ quan sinh dục tạo tinh trùng=♂️;Con cái=có cơ quan sinh dục tạo trứng=♀️;Hợp tử=trứng kết hợp với tinh trùng=🔬
+L Sinh sản của động vật::Đa số động vật có **con đực** và **con cái**. Tinh trùng kết hợp với trứng tạo **hợp tử** (sự thụ tinh), hợp tử phát triển thành phôi rồi thành con non.
+L Hai hình thức::**Đẻ trứng**: phôi phát triển trong trứng. **Đẻ con**: phôi phát triển trong bụng mẹ, con non bú sữa mẹ (thú).
+M Con vật nào đẻ con?|Cá heo;Cá chép;Gà;Rắn hổ mang|Cá heo là thú, đẻ con và nuôi con bằng sữa.
+M Sự kết hợp giữa trứng và tinh trùng gọi là:|Thụ tinh;Thụ phấn;Nảy mầm;Lột xác|Thụ tinh tạo hợp tử.
+S Con vịt đẻ trứng hay đẻ con?|đẻ trứng / trứng|Vịt đẻ trứng.
+B 16|Sâu biến thành bướm, nòng nọc thành ếch. Cuộc đời của chúng trải qua những giai đoạn nào?
+K Vòng đời=các giai đoạn từ khi sinh ra đến khi sinh sản=🔄;Bướm=trứng, sâu, nhộng, bướm=🦋;Ếch=trứng, nòng nọc, ếch con, ếch=🐸;Gà=trứng, gà con, gà trưởng thành=🐔;Muỗi=trứng, bọ gậy, lăng quăng, muỗi=🦟
+L Vòng đời của động vật đẻ trứng::Có loài con non **khác hẳn** con trưởng thành (bướm, ếch, muỗi); có loài con non **giống** con trưởng thành (gà, gián).
+L Vòng đời của động vật đẻ con::Phôi phát triển trong bụng mẹ → con non → con trưởng thành (chó, mèo, bò).
+O Vòng đời của bướm cải:|Trứng;Sâu;Nhộng;Bướm|Sâu ăn lá cây, nên cần diệt sâu ở giai đoạn này.
+M Để diệt muỗi hiệu quả nên:|Diệt bọ gậy, không để nước đọng;Trồng nhiều cây;Nuôi mèo;Bật đèn sáng|Bọ gậy sống trong nước đọng.
+M Con non nào khác hẳn con trưởng thành?|Nòng nọc và ếch;Gà con và gà;Mèo con và mèo;Bê và bò|Nòng nọc có đuôi, sống dưới nước.
+S Giai đoạn nào của bướm gây hại cho lá cây?|sâu / giai đoạn sâu|Sâu ăn lá.
+R 17|13,14,15,16|Ôn lại sự sinh sản và phát triển của thực vật, động vật.
+B 18|Trên bàn tay em có hàng triệu vi khuẩn mà mắt thường không nhìn thấy!
+K Kích thước=rất nhỏ, chỉ thấy qua kính hiển vi=🔬;Nơi sống=đất, nước, không khí, cơ thể người=🌍;Vi khuẩn có ích=làm sữa chua, phân hủy rác=🥛;Vi khuẩn có hại=gây bệnh, hỏng thức ăn=🤒;Rửa tay=loại bỏ vi khuẩn=🧼
+L Đặc điểm của vi khuẩn::Vi khuẩn **rất nhỏ**, có ở **khắp nơi**: đất, nước, không khí, thức ăn, trên da và trong ruột người.
+L Ích lợi và tác hại::Có vi khuẩn **có ích** (lên men, phân hủy xác sinh vật) và vi khuẩn **có hại** (gây bệnh).
+O Các bước rửa tay đúng cách:|Làm ướt tay, lấy xà phòng;Chà lòng, mu bàn tay, kẽ ngón;Xả sạch dưới vòi nước;Lau khô tay|Rửa tay ít nhất 20 – 30 giây.
+M Muốn quan sát vi khuẩn phải dùng:|Kính hiển vi;Kính lúp thường;Kính râm;Mắt thường|Vi khuẩn vô cùng nhỏ.
+M Vi khuẩn sống ở đâu?|Khắp nơi;Chỉ trong nước;Chỉ trên rác;Chỉ trong đất|Đất, nước, không khí, cơ thể đều có vi khuẩn.
+S Rửa tay với nước sạch và gì để loại bỏ vi khuẩn?|xà phòng|Xà phòng giúp cuốn trôi vi khuẩn.
+B 19|Hộp sữa chua, đĩa dưa muối thơm ngon đều nhờ những vi khuẩn tốt bụng.
+K Vi khuẩn lac-tic=làm sữa chua, muối dưa, cà=🥛;Lên men=vi khuẩn biến đổi đường thành a-xít=🫙;Giấm=nhờ vi khuẩn a-xê-tic=🍶;Lợi ích=giúp tiêu hóa tốt, bảo quản thực phẩm=👍
+L Vi khuẩn trong chế biến thực phẩm::**Vi khuẩn lac-tic** lên men tạo vị chua cho **sữa chua, dưa muối, nem chua**; vi khuẩn a-xê-tic làm **giấm**.
+O Các bước làm sữa chua:|Pha sữa với nước ấm;Trộn thêm một hộp sữa chua cái;Rót ra hũ và ủ ấm 6 – 8 giờ;Cho vào tủ lạnh|Sữa chua cái cung cấp vi khuẩn lac-tic.
+M Khi làm sữa chua, cần ủ ấm để:|Vi khuẩn lac-tic phát triển;Diệt hết vi khuẩn;Sữa bay hơi;Sữa đông đá|Nhiệt độ khoảng 40°C thích hợp cho vi khuẩn lac-tic.
+M Món nào làm nhờ vi khuẩn lac-tic?|Dưa cải muối;Cơm trắng;Trứng luộc;Nước cam ép|Rau cải lên men chua.
+S Không pha sữa với nước đang sôi rồi cho ngay sữa chua cái vì sẽ làm chết gì?|vi khuẩn / vi khuẩn lac-tic / vi khuẩn có ích|Nhiệt độ quá cao diệt vi khuẩn.
+B 20|Bệnh tả, lao, sâu răng do vi khuẩn gây ra. Phòng bệnh thế nào?
+K Bệnh tả=tiêu chảy, mất nước, lây qua ăn uống=🚰;Bệnh lao phổi=ho kéo dài, lây qua hô hấp=🫁;Sâu răng=vi khuẩn phá men răng=🦷;Phòng bệnh tiêu hóa=ăn chín, uống sôi, rửa tay=🍲;Phòng bệnh hô hấp=đeo khẩu trang, tiêm vắc-xin=💉
+L Một số bệnh do vi khuẩn::**Tả, lao, sâu răng, uốn ván…** lây qua đường tiêu hóa, hô hấp hoặc vết thương.
+L Cách phòng tránh::Giữ vệ sinh cá nhân, môi trường; ăn chín uống sôi; **tiêm chủng** đầy đủ; đánh răng hai lần mỗi ngày; đi khám khi có dấu hiệu bệnh.
+M Bệnh tả lây chủ yếu qua đường:|Tiêu hóa;Hô hấp;Mắt;Da|Vi khuẩn tả theo thức ăn, nước uống nhiễm bẩn vào cơ thể.
+M Cách phòng sâu răng tốt nhất là:|Đánh răng sau ăn, hạn chế đồ ngọt;Ăn nhiều kẹo;Uống nước đá;Không cần đánh răng|Đường là thức ăn của vi khuẩn gây sâu răng.
+S Nên đánh răng ít nhất mấy lần mỗi ngày?|2 / 2 lần / hai lần|Buổi sáng và trước khi đi ngủ.
+R 21|18,19,20|Ôn lại vi khuẩn có ích, vi khuẩn gây bệnh và cách phòng tránh.
+B 22|Em được sinh ra như thế nào? Mỗi người đều bắt đầu từ một tế bào nhỏ xíu.
+K Trứng=tế bào sinh dục của mẹ=🥚;Tinh trùng=tế bào sinh dục của bố=🔬;Hợp tử=trứng kết hợp với tinh trùng=✨;Bào thai=phát triển trong tử cung của mẹ=🤰;Khoảng 9 tháng=thời gian mang thai=📅
+L Sự hình thành cơ thể người::Trứng của mẹ kết hợp với tinh trùng của bố (**thụ tinh**) tạo **hợp tử**, phát triển thành **phôi**, rồi **bào thai**; sau khoảng **9 tháng** em bé ra đời.
+L Ý nghĩa của sự sinh sản::Nhờ sinh sản mà các **thế hệ** trong gia đình, dòng họ được **duy trì** kế tiếp nhau.
+O Sự hình thành em bé:|Trứng gặp tinh trùng;Hợp tử;Phôi rồi bào thai trong tử cung;Em bé chào đời|Khoảng 9 tháng.
+M Bào thai phát triển ở đâu?|Trong tử cung của mẹ;Trong dạ dày;Trong phổi;Trong tim|Tử cung nuôi dưỡng, bảo vệ thai nhi.
+M Nhờ đâu các thế hệ trong gia đình nối tiếp nhau?|Sự sinh sản;Sự tiêu hóa;Sự hô hấp;Sự vận động|Sinh sản tạo ra thế hệ mới.
+S Thời gian mang thai của người mẹ khoảng mấy tháng?|9 / 9 tháng|Khoảng 9 tháng.
+T Em cần làm gì để giúp đỡ mẹ (hoặc người thân) khi đang mang thai?|Giúp làm việc nhà, xách đồ nặng.//Nói năng nhẹ nhàng, quan tâm mẹ.//Nhắc mẹ ăn uống đủ chất, đi khám thai.
+B 23|Từ em bé sơ sinh đến ông bà tóc bạc – con người trải qua những giai đoạn nào?
+K Tuổi ấu thơ=dưới 10 tuổi, phụ thuộc người lớn, lớn nhanh=👶;Tuổi vị thành niên=10 đến 19 tuổi, có dậy thì=🧑;Tuổi trưởng thành=20 đến 60 tuổi, chịu trách nhiệm=👨;Tuổi già=trên 60 tuổi, sức khỏe giảm dần=👴
+L Bốn giai đoạn::**Tuổi ấu thơ, vị thành niên, trưởng thành, tuổi già**; mỗi giai đoạn có đặc điểm riêng.
+O Các giai đoạn phát triển của con người:|Tuổi ấu thơ;Tuổi vị thành niên;Tuổi trưởng thành;Tuổi già|Theo thứ tự tuổi.
+M Em học lớp 5 (10 – 11 tuổi) đang ở giai đoạn:|Tuổi vị thành niên;Tuổi trưởng thành;Tuổi già;Sơ sinh|Vị thành niên từ 10 đến 19 tuổi.
+M Đặc điểm của tuổi già là:|Sức khỏe giảm, có nhiều kinh nghiệm sống;Lớn rất nhanh;Mới tập đi;Bắt đầu dậy thì|Cần được con cháu chăm sóc.
+S Giai đoạn nào con người lớn nhanh và phụ thuộc hoàn toàn vào bố mẹ?|ấu thơ / tuổi ấu thơ|Tuổi ấu thơ.
+B 24|Nam cũng nấu ăn giỏi, nữ cũng làm phi công. Điều gì do sinh học, điều gì do xã hội?
+K Đặc điểm sinh học=có từ khi sinh ra, không thay đổi: cơ quan sinh dục=🧬;Đặc điểm xã hội=hình thành trong cuộc sống, có thể thay đổi=👔;Tôn trọng=không phân biệt đối xử nam, nữ=🤝;Bình đẳng=cùng học tập, làm việc nhà=⚖️
+L Phân biệt::**Đặc điểm sinh học**: nam có tinh trùng, nữ mang thai, sinh con, cho con bú.//**Đặc điểm xã hội**: tính cách, sở thích, nghề nghiệp, trang phục, cách làm việc nhà – cả nam và nữ đều có thể có.
+L Tôn trọng bạn cùng giới và khác giới::Không trêu chọc, không phân biệt; giúp đỡ nhau trong học tập, sinh hoạt.
+M Đặc điểm nào là đặc điểm sinh học?|Nữ có thể mang thai;Nữ để tóc dài;Nam thích đá bóng;Nữ làm y tá|Mang thai là đặc điểm sinh học của nữ.
+M Bạn nam trong lớp thích múa. Em nên:|Tôn trọng, cổ vũ bạn;Trêu chọc bạn;Bảo bạn không được múa;Xa lánh bạn|Sở thích không phụ thuộc giới tính.
+S Nấu ăn, rửa bát là việc của riêng phụ nữ. Đúng hay sai?|sai|Mọi thành viên đều cần chia sẻ việc nhà.
+B 25|Tuổi dậy thì cơ thể thay đổi nhanh. Đó là điều bình thường – hãy biết chăm sóc bản thân!
+K Tuổi dậy thì=nữ khoảng 8 – 13 tuổi, nam khoảng 9 – 14 tuổi=📈;Vệ sinh cá nhân=tắm gội, thay đồ lót hằng ngày=🚿;Ăn uống=đủ chất, hạn chế đồ ngọt, nước có ga=🥗;Vận động, ngủ đủ=giúp cao lớn=🏃;Tâm lí=chia sẻ khi lo lắng, buồn vui thất thường=💬
+L Thay đổi ở tuổi dậy thì::Cơ thể **cao nhanh, nặng hơn**, da tiết nhiều mồ hôi, dầu; cơ quan sinh dục phát triển; tâm lí dễ vui buồn. Đây là thay đổi **bình thường**.
+L Chăm sóc sức khỏe::Giữ vệ sinh cơ thể, nhất là cơ quan sinh dục; ăn đủ chất; tập thể thao; ngủ đủ; tránh thuốc lá, rượu bia; trao đổi với bố mẹ, thầy cô.
+M Ở tuổi dậy thì, da mặt nhiều dầu, em nên:|Rửa mặt sạch hằng ngày;Nặn mụn bằng tay;Không rửa mặt;Bôi thật nhiều phấn|Giữ da sạch giúp giảm mụn.
+M Khi lo lắng về thay đổi của cơ thể, em nên:|Hỏi bố mẹ, thầy cô, nhân viên y tế;Giấu kín;Tìm thông tin không rõ nguồn;Nhịn ăn|Người lớn tin cậy sẽ giúp em.
+S Đồ lót cần thay mấy lần mỗi ngày?|1 / 1 lần / ít nhất 1 lần|Thay hằng ngày để giữ vệ sinh.
+B 26|Em có quyền được an toàn. Nhận biết nguy cơ và biết cách tự bảo vệ là kĩ năng rất quan trọng.
+K Quyền được an toàn=không ai được làm tổn hại cơ thể em=🛡️;Nói “Không!”=kiên quyết từ chối, hét to=🙅;Rời đi=chạy đến nơi đông người=🏃;Kể lại=với người lớn tin cậy cho đến khi được giúp=🗣️;Tổng đài 111=bảo vệ trẻ em, miễn phí, 24/24 giờ=📞
+L Nhận biết nguy cơ::Ở một mình nơi vắng vẻ; nhận quà, đi nhờ xe **người lạ**; có người nhìn, chạm vào **vùng riêng tư** hoặc bảo em **giữ bí mật**.//Người gây hại có thể là người lạ hoặc **người quen**.
+L Cách ứng phó::**Nói không – rời đi – kể lại**. Em **không có lỗi**; hãy kể với người em tin tưởng, nếu chưa được giúp thì kể tiếp với người khác.//Không gửi ảnh, thông tin cá nhân cho người lạ trên mạng.
+O Khi có nguy cơ bị xâm hại:|Nói to “Không!”, hét lên;Rời đi ngay đến nơi đông người;Kể với người lớn tin cậy hoặc gọi 111|Nói không – rời đi – kể lại.
+M Người quen trên mạng rủ em gặp riêng, em nên:|Từ chối và báo cho bố mẹ;Đi gặp một mình;Gửi địa chỉ nhà;Giấu bố mẹ|Người trên mạng có thể không như họ nói.
+M Nếu không may bị xâm hại, điều nào đúng?|Em không có lỗi và cần kể với người tin cậy;Đó là lỗi của em;Phải giữ bí mật;Không ai giúp được|Kể ra để được bảo vệ, chăm sóc.
+S Số điện thoại Tổng đài quốc gia bảo vệ trẻ em là số nào?|111|Gọi miễn phí, mọi lúc.
+T Vẽ “bàn tay tin cậy”: viết tên 5 người em có thể nhờ giúp đỡ vào 5 ngón tay.|Ví dụ: mẹ, bố, bà, cô giáo, chị gái.//Ghi nhớ số điện thoại của họ và số 111.
+R 27|22,23,24,25,26|Ôn lại sự phát triển của con người và cách chăm sóc, bảo vệ bản thân.
+B 28|Môi trường cho sinh vật nơi ở, thức ăn, và cả nơi chứa chất thải.
+K Nơi ở=đất, nước, rừng là nhà của sinh vật=🏞️;Cung cấp=thức ăn, nước, không khí, ánh sáng=🍃;Chứa chất thải=nhận và phân hủy chất thải=♻️;Bảo vệ=tầng khí quyển che chắn tia có hại=🛡️;Tài nguyên=than, dầu, gỗ, khoáng sản=⛏️
+L Chức năng của môi trường::Cung cấp **chỗ ở, thức ăn, nước, ánh sáng, không khí, nhiệt độ** thích hợp; **chứa đựng chất thải**; **bảo vệ** sinh vật khỏi tác động từ bên ngoài.
+M Rừng cung cấp cho động vật:|Nơi ở và thức ăn;Xăng dầu;Điện;Nhựa|Rừng là môi trường sống.
+M Nếu chất thải quá nhiều, môi trường sẽ:|Bị ô nhiễm vì không kịp phân hủy;Sạch hơn;Không đổi;Giàu dinh dưỡng hơn|Khả năng tự làm sạch có giới hạn.
+S Lớp nào bao quanh Trái Đất, giúp che chắn tia có hại từ Mặt Trời?|khí quyển / tầng khí quyển / tầng ô-dôn|Tầng ô-dôn trong khí quyển hấp thụ tia cực tím.
+B 29|Con người vừa có thể phá hủy, vừa có thể chữa lành thiên nhiên. Em chọn cách nào?
+K Tác động tiêu cực=phá rừng, xả thải, săn bắt=🪓;Tác động tích cực=trồng rừng, lập khu bảo tồn=🌳;Giảm sử dụng=dùng ít đồ nhựa một lần=🥤;Tái sử dụng=dùng lại chai lọ, túi vải=👜;Tái chế=biến rác thành đồ mới=♻️
+L Tác động của con người::**Tiêu cực**: ô nhiễm, cạn kiệt tài nguyên, mất cân bằng tự nhiên. **Tích cực**: trồng cây, xử lí nước thải, bảo vệ động vật.
+L Biện pháp bảo vệ môi trường::Thực hiện **3T: Tiết giảm – Tái sử dụng – Tái chế**; phân loại rác; dùng năng lượng sạch; tuyên truyền mọi người cùng làm.
+M Việc nào là tái sử dụng?|Dùng chai nhựa cũ làm chậu cây;Vứt chai nhựa;Đốt chai nhựa;Mua chai mới|Dùng lại đồ cũ.
+M Lập vườn quốc gia nhằm:|Bảo tồn động, thực vật;Khai thác gỗ;Săn bắn;Xây nhà máy|Bảo vệ đa dạng sinh học.
+S Đi chợ nên dùng túi vải hay túi ni lông để bảo vệ môi trường?|túi vải|Túi vải dùng được nhiều lần.
+T Đề xuất 4 việc lớp em có thể làm để giảm rác thải nhựa.|Mang bình nước cá nhân.//Phân loại rác, thu gom chai nhựa.//Không dùng ống hút, hộp xốp.//Làm đồ dùng từ vật liệu tái chế.
+R 30|28,29|Ôn lại chức năng của môi trường và cách bảo vệ.

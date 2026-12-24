@@ -2,38 +2,2112 @@
 # 4 | khtn | Khoa học 4
 ## Chủ đề 1. Chất
 ### Bài 1. Tính chất của nước và nước với cuộc sống
+// @soan
+> Nước không màu, không mùi, không vị nhưng lại hòa tan được muối, đường. Nước còn có tính chất gì?
+MT: Nắm được: tính chất của nước; vai trò của nước.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tính chất của nước
+- Nước là chất lỏng **trong suốt, không màu, không mùi, không vị, không có hình dạng nhất định**.
+- Nước **chảy từ cao xuống thấp**, chảy lan ra mọi phía; **thấm** qua vải, giấy; **không thấm** qua ni lông, sắt; **hòa tan** được một số chất.
+LT: 2. Vai trò của nước
+- Nước cần cho **sự sống** của người, động vật, thực vật; dùng trong sinh hoạt, nông nghiệp, công nghiệp, giao thông, giải trí.
+LT: 3. Ghi nhớ nhanh
+- **Trong suốt, không màu**: nhìn xuyên qua được.
+- **Không có hình dạng nhất định**: có hình dạng của vật chứa.
+- **Chảy từ cao xuống thấp**: và chảy lan ra mọi phía.
+- **Hòa tan một số chất**: muối, đường, bột canh.
+- **Thấm qua một số vật**: vải, giấy, khăn bông.
+HINH: 4-khtn/b1-1.svg | Tóm tắt bằng hình: Trong suốt, không màu, Không có hình dạng nhất định, Chảy từ cao xuống thấp, Hòa tan một số chất, Thấm qua một số vật.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Trong suốt, không màu”? Nêu một ví dụ.
+B: Nhớ lại: Trong suốt, không màu – nhìn xuyên qua được.
+KQ: Trong suốt, không màu: nhìn xuyên qua được.
+GN: Trong suốt, không màu: nhìn xuyên qua được.
+GN: Không có hình dạng nhất định: có hình dạng của vật chứa.
+GN: Chảy từ cao xuống thấp: và chảy lan ra mọi phía.
+Q: mc | Chất nào tan trong nước?
+A) Cát
+B) Dầu ăn
+C) Sỏi
+D) Đường *
+E: Đường hòa tan trong nước tạo nước đường.
+Q: mc | Người ta lợp mái nhà dốc dựa vào tính chất nào của nước?
+A) Nước chảy từ cao xuống thấp *
+B) Nước không màu
+C) Nước hòa tan muối
+D) Nước không mùi
+E: Mái dốc giúp nước mưa chảy xuống nhanh.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thấm qua một số vật | vải, giấy, khăn bông
+2) Trong suốt, không màu | nhìn xuyên qua được
+3) Hòa tan một số chất | muối, đường, bột canh
+4) Không có hình dạng nhất định | có hình dạng của vật chứa
+5) Chảy từ cao xuống thấp | và chảy lan ra mọi phía
+E: Thấm qua một số vật – vải, giấy, khăn bông; Trong suốt, không màu – nhìn xuyên qua được; Hòa tan một số chất – muối, đường, bột canh; Không có hình dạng nhất định – có hình dạng của vật chứa; Chảy từ cao xuống thấp – và chảy lan ra mọi phía.
+Q: tf | Đúng hay sai?
+a) Thấm qua một số vật: vải, giấy, khăn bông. | Đ
+b) Chảy từ cao xuống thấp: vải, giấy, khăn bông. | S
+c) Hòa tan một số chất: có hình dạng của vật chứa. | S
+d) Trong suốt, không màu: nhìn xuyên qua được. | Đ
+E: Sửa lại – Chảy từ cao xuống thấp: và chảy lan ra mọi phía; Hòa tan một số chất: muối, đường, bột canh.
+Q: sa | Áo mưa thường làm bằng ni lông vì nước không … qua ni lông. Điền từ còn thiếu.
+ANS: thấm
+E: Nước không thấm qua ni lông.
+TL: Làm thí nghiệm hòa muối, cát, dầu ăn vào ba cốc nước rồi ghi lại nhận xét.
+MAU: Muối tan trong nước.
+MAU: Cát không tan, lắng xuống đáy cốc.
+MAU: Dầu ăn không tan, nổi lên trên mặt nước.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 2. Sự chuyển thể của nước và vòng tuần hoàn của nước trong tự nhiên
+// @soan
+> Nước đá tan thành nước, nước sôi bốc hơi, hơi nước tụ lại thành mây rồi rơi xuống thành mưa.
+MT: Nắm được: ba thể của nước; vòng tuần hoàn của nước.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Ba thể của nước
+- Nước tồn tại ở **thể rắn** (băng, tuyết), **thể lỏng** (nước uống), **thể khí** (hơi nước).
+- Nước đông đặc ở **0°C**, sôi ở **100°C**.
+HINH: 4-khtn/b2-1.svg | Vòng tuần hoàn của nước trong tự nhiên.
+LT: 2. Vòng tuần hoàn của nước
+- Nước ở sông, hồ, biển **bay hơi**, lên cao **ngưng tụ** thành mây, rơi xuống thành **mưa**, chảy về sông, hồ, biển rồi lại bay hơi.
+LT: 3. Ghi nhớ nhanh
+- **Bay hơi**: nước từ thể lỏng thành thể khí.
+- **Ngưng tụ**: hơi nước từ thể khí thành thể lỏng.
+- **Đông đặc**: nước từ thể lỏng thành thể rắn.
+- **Nóng chảy**: nước đá từ thể rắn thành thể lỏng.
+HINH: 4-khtn/b2-2.svg | Tóm tắt bằng hình: Bay hơi, Ngưng tụ, Đông đặc, Nóng chảy.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Bay hơi”? Nêu một ví dụ.
+B: Nhớ lại: Bay hơi – nước từ thể lỏng thành thể khí.
+KQ: Bay hơi: nước từ thể lỏng thành thể khí.
+GN: Bay hơi: nước từ thể lỏng thành thể khí.
+GN: Ngưng tụ: hơi nước từ thể khí thành thể lỏng.
+GN: Đông đặc: nước từ thể lỏng thành thể rắn.
+Q: mc | Giọt nước đọng bên ngoài cốc nước đá do hiện tượng:
+A) Ngưng tụ *
+B) Bay hơi
+C) Đông đặc
+D) Nóng chảy
+E: Hơi nước trong không khí gặp lạnh ngưng tụ.
+Q: mc | Phơi quần áo ướt ngoài nắng sẽ khô vì nước:
+A) Ngưng tụ
+B) Đông đặc
+C) Nóng chảy
+D) Bay hơi *
+E: Nước bay hơi vào không khí.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bay hơi | nước từ thể lỏng thành thể khí
+2) Nóng chảy | nước đá từ thể rắn thành thể lỏng
+3) Đông đặc | nước từ thể lỏng thành thể rắn
+4) Ngưng tụ | hơi nước từ thể khí thành thể lỏng
+E: Bay hơi – nước từ thể lỏng thành thể khí; Nóng chảy – nước đá từ thể rắn thành thể lỏng; Đông đặc – nước từ thể lỏng thành thể rắn; Ngưng tụ – hơi nước từ thể khí thành thể lỏng.
+Q: tf | Đúng hay sai?
+a) Bay hơi: hơi nước từ thể khí thành thể lỏng. | S
+b) Nóng chảy: nước từ thể lỏng thành thể khí. | S
+c) Ngưng tụ: hơi nước từ thể khí thành thể lỏng. | Đ
+d) Đông đặc: nước từ thể lỏng thành thể rắn. | Đ
+E: Sửa lại – Bay hơi: nước từ thể lỏng thành thể khí; Nóng chảy: nước đá từ thể rắn thành thể lỏng.
+Q: sa | Nước đông đặc thành nước đá ở bao nhiêu độ C?
+ANS: 0 || 0°C
+E: Ở 0°C nước bắt đầu đông đặc.
+Q: ord | Sắp xếp theo đúng thứ tự – Vòng tuần hoàn của nước trong tự nhiên:
+1) Nước ở sông, hồ, biển bay hơi
+2) Hơi nước lên cao gặp lạnh ngưng tụ thành mây
+3) Hạt nước lớn dần rơi thành mưa
+4) Nước mưa chảy về sông, hồ, biển
+E: Quá trình lặp đi lặp lại không ngừng.
+
 ### Bài 3. Sự ô nhiễm và bảo vệ nguồn nước. Một số cách làm sạch nước
+// @soan
+> Dòng sông đen ngòm, bốc mùi hôi. Vì sao nước bị ô nhiễm? Làm sạch nước bằng cách nào?
+MT: Nắm được: nguyên nhân ô nhiễm; bảo vệ nguồn nước.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nguyên nhân ô nhiễm
+- Rác thải, nước thải sinh hoạt và nhà máy chưa xử lí, thuốc trừ sâu, tràn dầu, vỡ ống nước.
+HINH: 4-khtn/b3-1.svg | Các bước lọc nước đơn giản tại nhà.
+LT: 2. Bảo vệ nguồn nước
+- Không xả rác xuống sông, hồ; xử lí nước thải; giữ vệ sinh quanh giếng, bể nước; **tiết kiệm nước**.
+LT: 3. Ghi nhớ nhanh
+- **Nước ô nhiễm**: có màu, mùi lạ, chứa chất độc, vi khuẩn.
+- **Lọc**: loại bỏ chất không tan.
+- **Khử trùng**: dùng clo, tia cực tím diệt vi khuẩn.
+- **Đun sôi**: diệt phần lớn vi khuẩn.
+- **Tiết kiệm nước**: khóa vòi khi không dùng.
+HINH: 4-khtn/b3-2.svg | Tóm tắt bằng hình: Nước ô nhiễm, Lọc, Khử trùng, Đun sôi, Tiết kiệm nước.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nước ô nhiễm”? Nêu một ví dụ.
+B: Nhớ lại: Nước ô nhiễm – có màu, mùi lạ, chứa chất độc, vi khuẩn.
+KQ: Nước ô nhiễm: có màu, mùi lạ, chứa chất độc, vi khuẩn.
+GN: Nước ô nhiễm: có màu, mùi lạ, chứa chất độc, vi khuẩn.
+GN: Lọc: loại bỏ chất không tan.
+GN: Khử trùng: dùng clo, tia cực tím diệt vi khuẩn.
+Q: mc | Nước sau khi lọc bằng bông, cát đã uống được ngay chưa?
+A) Rồi, vì nước đã trong
+B) Rồi, vì không còn màu
+C) Chưa, cần thêm đường
+D) Chưa, cần đun sôi để diệt vi khuẩn *
+E: Lọc không loại hết vi khuẩn.
+Q: mc | Việc nào gây ô nhiễm nguồn nước?
+A) Trồng cây ven hồ
+B) Vớt rác trên ao
+C) Xả nước thải chưa xử lí ra sông *
+D) Đậy nắp bể nước
+E: Nước thải chứa chất độc hại.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Khử trùng | dùng clo, tia cực tím diệt vi khuẩn
+2) Tiết kiệm nước | khóa vòi khi không dùng
+3) Đun sôi | diệt phần lớn vi khuẩn
+4) Nước ô nhiễm | có màu, mùi lạ, chứa chất độc, vi khuẩn
+5) Lọc | loại bỏ chất không tan
+E: Khử trùng – dùng clo, tia cực tím diệt vi khuẩn; Tiết kiệm nước – khóa vòi khi không dùng; Đun sôi – diệt phần lớn vi khuẩn; Nước ô nhiễm – có màu, mùi lạ, chứa chất độc, vi khuẩn; Lọc – loại bỏ chất không tan.
+Q: tf | Đúng hay sai?
+a) Nước ô nhiễm: có màu, mùi lạ, chứa chất độc, vi khuẩn. | Đ
+b) Khử trùng: có màu, mùi lạ, chứa chất độc, vi khuẩn. | S
+c) Đun sôi: diệt phần lớn vi khuẩn. | Đ
+d) Tiết kiệm nước: diệt phần lớn vi khuẩn. | S
+E: Sửa lại – Khử trùng: dùng clo, tia cực tím diệt vi khuẩn; Tiết kiệm nước: khóa vòi khi không dùng.
+Q: sa | Muốn diệt vi khuẩn trong nước tại nhà, cách phổ biến nhất là làm gì với nước?
+ANS: đun sôi
+E: Đun sôi diệt phần lớn vi khuẩn.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước lọc nước đơn giản tại nhà:
+1) Để nước lắng cặn
+2) Lọc qua bông, cát, than
+3) Đun sôi nước đã lọc
+4) Để nguội rồi mới uống
+E: Nước lọc xong vẫn phải đun sôi mới uống được.
+
 ### Bài 4. Không khí có ở đâu? Tính chất và thành phần của không khí
+// @soan
+> Không khí ở khắp nơi quanh ta mà không ai nhìn thấy! Làm sao biết không khí có thật?
+MT: Nắm được: không khí có ở đâu?; tính chất của không khí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Không khí có ở đâu?
+- Không khí có ở **xung quanh mọi vật** và ở **mọi chỗ rỗng** bên trong vật (chai rỗng, viên gạch, đất).
+LT: 2. Tính chất của không khí
+- Không khí **trong suốt, không màu, không mùi, không vị, không có hình dạng nhất định**, có thể bị **nén lại** hoặc **giãn ra**.
+HINH: 4-khtn/b4-1.svg | Thành phần không khí gồm chủ yếu ni-tơ và ô-xi.
+LT: 3. Ghi nhớ nhanh
+- **Ni-tơ**: chiếm khoảng 78% không khí.
+- **Ô-xi**: khoảng 21%, cần cho sự sống, sự cháy.
+- **Khí khác**: các-bô-níc, hơi nước, bụi….
+- **Có thể nén lại**: bơm xe đạp, bơm bóng.
+- **Có thể giãn ra**: lấp đầy vật chứa.
+HINH: 4-khtn/b4-2.svg | Tóm tắt bằng hình: Ni-tơ, Ô-xi, Khí khác, Có thể nén lại, Có thể giãn ra.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Ni-tơ”? Nêu một ví dụ.
+B: Nhớ lại: Ni-tơ – chiếm khoảng 78% không khí.
+KQ: Ni-tơ: chiếm khoảng 78% không khí.
+GN: Ni-tơ: chiếm khoảng 78% không khí.
+GN: Ô-xi: khoảng 21%, cần cho sự sống, sự cháy.
+GN: Khí khác: các-bô-níc, hơi nước, bụi….
+Q: mc | Khí nào chiếm nhiều nhất trong không khí?
+A) Ô-xi
+B) Các-bô-níc
+C) Hơi nước
+D) Ni-tơ *
+E: Ni-tơ chiếm khoảng 78%.
+Q: mc | Nhúng chai rỗng vào nước thấy bọt khí nổi lên, chứng tỏ:
+A) Nước đang sôi
+B) Chai bị nứt
+C) Nước có đường
+D) Trong chai có không khí *
+E: Nước vào chai đẩy không khí ra thành bọt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ni-tơ | chiếm khoảng 78% không khí
+2) Khí khác | các-bô-níc, hơi nước, bụi…
+3) Ô-xi | khoảng 21%, cần cho sự sống, sự cháy
+4) Có thể nén lại | bơm xe đạp, bơm bóng
+5) Có thể giãn ra | lấp đầy vật chứa
+E: Ni-tơ – chiếm khoảng 78% không khí; Khí khác – các-bô-níc, hơi nước, bụi…; Ô-xi – khoảng 21%, cần cho sự sống, sự cháy; Có thể nén lại – bơm xe đạp, bơm bóng; Có thể giãn ra – lấp đầy vật chứa.
+Q: tf | Đúng hay sai?
+a) Ô-xi: lấp đầy vật chứa. | S
+b) Có thể nén lại: lấp đầy vật chứa. | S
+c) Khí khác: các-bô-níc, hơi nước, bụi…. | Đ
+d) Ni-tơ: chiếm khoảng 78% không khí. | Đ
+E: Sửa lại – Ô-xi: khoảng 21%, cần cho sự sống, sự cháy; Có thể nén lại: bơm xe đạp, bơm bóng.
+Q: sa | Bơm lốp xe đạp dựa vào tính chất không khí có thể bị … lại. Điền từ.
+ANS: nén
+E: Không khí bị nén trong lốp xe.
+
 ### Bài 5. Vai trò của không khí và bảo vệ bầu không khí trong lành
+// @soan
+> Không có không khí, ngọn nến sẽ tắt, con người không thở được. Hãy giữ bầu không khí trong lành!
+MT: Nắm được: vai trò của không khí; ô nhiễm và bảo vệ bầu không khí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vai trò của không khí
+- **Ô-xi** duy trì **sự sống** và **sự cháy**. Muốn dập lửa cần ngăn không khí tiếp xúc với vật cháy.
+LT: 2. Ô nhiễm và bảo vệ bầu không khí
+- Nguyên nhân: khói xe, nhà máy, đốt rác, cháy rừng.
+- Biện pháp: trồng cây, thu gom rác, dùng phương tiện công cộng, xử lí khí thải.
+LT: 3. Ghi nhớ nhanh
+- **Duy trì sự cháy**: ô-xi giúp ngọn lửa cháy.
+- **Cần cho sự sống**: người, động vật, thực vật hô hấp.
+- **Ô nhiễm không khí**: khói, bụi, khí độc.
+- **Trồng cây xanh**: lọc bụi, thêm ô-xi.
+- **Đi xe đạp, xe buýt**: giảm khói xe.
+HINH: 4-khtn/b5-1.svg | Tóm tắt bằng hình: Duy trì sự cháy, Cần cho sự sống, Ô nhiễm không khí, Trồng cây xanh, Đi xe đạp, xe buýt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Duy trì sự cháy”? Nêu một ví dụ.
+B: Nhớ lại: Duy trì sự cháy – ô-xi giúp ngọn lửa cháy.
+KQ: Duy trì sự cháy: ô-xi giúp ngọn lửa cháy.
+GN: Duy trì sự cháy: ô-xi giúp ngọn lửa cháy.
+GN: Cần cho sự sống: người, động vật, thực vật hô hấp.
+GN: Ô nhiễm không khí: khói, bụi, khí độc.
+Q: mc | Úp cốc kín lên ngọn nến đang cháy, nến tắt vì:
+A) Cốc bị lạnh
+B) Nến hết sáp
+C) Có gió
+D) Hết ô-xi trong cốc *
+E: Khi ô-xi cạn, nến không cháy được.
+Q: mc | Việc nào giúp không khí trong lành?
+A) Đốt rác ngoài đồng
+B) Dùng bếp than tổ ong
+C) Đi xe máy quãng ngắn
+D) Trồng nhiều cây xanh *
+E: Cây xanh lọc bụi, thải ô-xi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cần cho sự sống | người, động vật, thực vật hô hấp
+2) Đi xe đạp, xe buýt | giảm khói xe
+3) Trồng cây xanh | lọc bụi, thêm ô-xi
+4) Ô nhiễm không khí | khói, bụi, khí độc
+5) Duy trì sự cháy | ô-xi giúp ngọn lửa cháy
+E: Cần cho sự sống – người, động vật, thực vật hô hấp; Đi xe đạp, xe buýt – giảm khói xe; Trồng cây xanh – lọc bụi, thêm ô-xi; Ô nhiễm không khí – khói, bụi, khí độc; Duy trì sự cháy – ô-xi giúp ngọn lửa cháy.
+Q: tf | Đúng hay sai?
+a) Duy trì sự cháy: ô-xi giúp ngọn lửa cháy. | Đ
+b) Trồng cây xanh: người, động vật, thực vật hô hấp. | S
+c) Đi xe đạp, xe buýt: người, động vật, thực vật hô hấp. | S
+d) Ô nhiễm không khí: khói, bụi, khí độc. | Đ
+E: Sửa lại – Trồng cây xanh: lọc bụi, thêm ô-xi; Đi xe đạp, xe buýt: giảm khói xe.
+Q: sa | Khí nào trong không khí cần cho sự thở của con người?
+ANS: ô-xi || khí ô-xi || oxi || oxygen
+E: Con người hít ô-xi vào phổi.
+
 ### Bài 6. Gió, bão và phòng chống bão
+// @soan
+> Vì sao có gió? Chong chóng quay nhanh khi gió mạnh. Bão nguy hiểm thế nào?
+MT: Nắm được: nguyên nhân gây ra gió; phòng chống bão.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nguyên nhân gây ra gió
+- Không khí **chuyển động** từ nơi có nhiệt độ **thấp** đến nơi có nhiệt độ **cao** tạo thành gió.
+- Người ta chia sức gió thành các **cấp độ** (từ cấp 0 đến cấp 17 trong dự báo ở nước ta).
+LT: 2. Phòng chống bão
+- Theo dõi bản tin; chằng chống nhà cửa; cắt tỉa cành cây; dự trữ nước, lương thực; tàu thuyền về nơi trú; không ra khỏi nhà khi có bão.
+LT: 3. Ghi nhớ nhanh
+- **Gió**: không khí chuyển động từ nơi lạnh đến nơi nóng.
+- **Gió nhẹ**: lá cây lay động.
+- **Gió mạnh**: cây to rung, khó đi ngược gió.
+- **Bão**: gió rất mạnh kèm mưa to.
+- **Phòng chống bão**: theo dõi tin, gia cố nhà, dự trữ đồ ăn.
+HINH: 4-khtn/b6-1.svg | Tóm tắt bằng hình: Gió, Gió nhẹ, Gió mạnh, Bão, Phòng chống bão.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Gió”? Nêu một ví dụ.
+B: Nhớ lại: Gió – không khí chuyển động từ nơi lạnh đến nơi nóng.
+KQ: Gió: không khí chuyển động từ nơi lạnh đến nơi nóng.
+GN: Gió: không khí chuyển động từ nơi lạnh đến nơi nóng.
+GN: Gió nhẹ: lá cây lay động.
+GN: Gió mạnh: cây to rung, khó đi ngược gió.
+Q: mc | Gió là do:
+A) Cây lay động
+B) Quạt giấy
+C) Không khí chuyển động *
+D) Mặt Trăng
+E: Không khí chuyển động tạo thành gió.
+Q: mc | Khi có bão, ngư dân cần:
+A) Ra khơi đánh cá
+B) Tắm biển
+C) Đưa tàu thuyền về nơi trú ẩn *
+D) Neo tàu ngoài khơi
+E: Tránh thiệt hại về người và tàu thuyền.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Gió mạnh | cây to rung, khó đi ngược gió
+2) Gió | không khí chuyển động từ nơi lạnh đến nơi nóng
+3) Bão | gió rất mạnh kèm mưa to
+4) Gió nhẹ | lá cây lay động
+5) Phòng chống bão | theo dõi tin, gia cố nhà, dự trữ đồ ăn
+E: Gió mạnh – cây to rung, khó đi ngược gió; Gió – không khí chuyển động từ nơi lạnh đến nơi nóng; Bão – gió rất mạnh kèm mưa to; Gió nhẹ – lá cây lay động; Phòng chống bão – theo dõi tin, gia cố nhà, dự trữ đồ ăn.
+Q: tf | Đúng hay sai?
+a) Gió nhẹ: lá cây lay động. | Đ
+b) Phòng chống bão: cây to rung, khó đi ngược gió. | S
+c) Bão: gió rất mạnh kèm mưa to. | Đ
+d) Gió mạnh: theo dõi tin, gia cố nhà, dự trữ đồ ăn. | S
+E: Sửa lại – Phòng chống bão: theo dõi tin, gia cố nhà, dự trữ đồ ăn; Gió mạnh: cây to rung, khó đi ngược gió.
+Q: sa | Không khí chuyển động từ nơi lạnh đến nơi nóng tạo thành gì?
+ANS: gió
+E: Đó là nguyên nhân có gió.
+
 ### Bài 7. Ôn tập chủ đề Chất
+// @soan
+> Ôn lại kiến thức về nước và không khí.
+MT: Hệ thống hóa kiến thức: tính chất của nước và nước với cuộc sống; sự chuyển thể của nước và vòng tuần hoàn của nước trong tự nhiên; sự ô nhiễm và bảo vệ nguồn nước. Một số cách làm sạch nước; không khí có ở đâu? Tính chất và thành phần của không khí; vai trò của không khí và bảo vệ bầu không khí trong lành.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Tính chất của nước và nước với cuộc sống
+- **Trong suốt, không màu**: nhìn xuyên qua được.
+- **Không có hình dạng nhất định**: có hình dạng của vật chứa.
+- **Chảy từ cao xuống thấp**: và chảy lan ra mọi phía.
+- **Hòa tan một số chất**: muối, đường, bột canh.
+- **Thấm qua một số vật**: vải, giấy, khăn bông.
+HINH: 4-khtn/b7-1.svg | Tóm tắt bằng hình: Trong suốt, không màu, Không có hình dạng nhất định, Chảy từ cao xuống thấp, Hòa tan một số chất, Thấm qua một số vật.
+LT: 2. Sự chuyển thể của nước và vòng tuần hoàn của nước trong tự nhiên
+- **Bay hơi**: nước từ thể lỏng thành thể khí.
+- **Ngưng tụ**: hơi nước từ thể khí thành thể lỏng.
+- **Đông đặc**: nước từ thể lỏng thành thể rắn.
+- **Nóng chảy**: nước đá từ thể rắn thành thể lỏng.
+HINH: 4-khtn/b7-2.svg | Tóm tắt bằng hình: Bay hơi, Ngưng tụ, Đông đặc, Nóng chảy.
+LT: 3. Sự ô nhiễm và bảo vệ nguồn nước. Một số cách làm sạch nước
+- **Nước ô nhiễm**: có màu, mùi lạ, chứa chất độc, vi khuẩn.
+- **Lọc**: loại bỏ chất không tan.
+- **Khử trùng**: dùng clo, tia cực tím diệt vi khuẩn.
+- **Đun sôi**: diệt phần lớn vi khuẩn.
+- **Tiết kiệm nước**: khóa vòi khi không dùng.
+HINH: 4-khtn/b7-3.svg | Tóm tắt bằng hình: Nước ô nhiễm, Lọc, Khử trùng, Đun sôi, Tiết kiệm nước.
+LT: 4. Không khí có ở đâu? Tính chất và thành phần của không khí
+- **Ni-tơ**: chiếm khoảng 78% không khí.
+- **Ô-xi**: khoảng 21%, cần cho sự sống, sự cháy.
+- **Khí khác**: các-bô-níc, hơi nước, bụi….
+- **Có thể nén lại**: bơm xe đạp, bơm bóng.
+- **Có thể giãn ra**: lấp đầy vật chứa.
+LT: 5. Vai trò của không khí và bảo vệ bầu không khí trong lành
+- **Duy trì sự cháy**: ô-xi giúp ngọn lửa cháy.
+- **Cần cho sự sống**: người, động vật, thực vật hô hấp.
+- **Ô nhiễm không khí**: khói, bụi, khí độc.
+- **Trồng cây xanh**: lọc bụi, thêm ô-xi.
+- **Đi xe đạp, xe buýt**: giảm khói xe.
+LT: 6. Gió, bão và phòng chống bão
+- **Gió**: không khí chuyển động từ nơi lạnh đến nơi nóng.
+- **Gió nhẹ**: lá cây lay động.
+- **Gió mạnh**: cây to rung, khó đi ngược gió.
+- **Bão**: gió rất mạnh kèm mưa to.
+- **Phòng chống bão**: theo dõi tin, gia cố nhà, dự trữ đồ ăn.
+DB: Dạng 1. Tính chất của nước và nước với cuộc sống
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Sự chuyển thể của nước và vòng tuần hoàn của nước trong tự nhiên
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Sự ô nhiễm và bảo vệ nguồn nước. Một số cách làm sạch nước
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Không khí có ở đâu? Tính chất và thành phần của không khí
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Trong suốt, không màu”? Nêu một ví dụ.
+B: Nhớ lại: Trong suốt, không màu – nhìn xuyên qua được.
+KQ: Trong suốt, không màu: nhìn xuyên qua được.
+VD: Em hiểu thế nào về “Bay hơi”? Nêu một ví dụ.
+B: Nhớ lại: Bay hơi – nước từ thể lỏng thành thể khí.
+KQ: Bay hơi: nước từ thể lỏng thành thể khí.
+VD: Em hiểu thế nào về “Nước ô nhiễm”? Nêu một ví dụ.
+B: Nhớ lại: Nước ô nhiễm – có màu, mùi lạ, chứa chất độc, vi khuẩn.
+KQ: Nước ô nhiễm: có màu, mùi lạ, chứa chất độc, vi khuẩn.
+GN: Trong suốt, không màu: nhìn xuyên qua được.
+GN: Bay hơi: nước từ thể lỏng thành thể khí.
+GN: Nước ô nhiễm: có màu, mùi lạ, chứa chất độc, vi khuẩn.
+GN: Ni-tơ: chiếm khoảng 78% không khí.
+Q: mc | Người ta lợp mái nhà dốc dựa vào tính chất nào của nước?
+A) Nước chảy từ cao xuống thấp *
+B) Nước không màu
+C) Nước hòa tan muối
+D) Nước không mùi
+E: Mái dốc giúp nước mưa chảy xuống nhanh.
+Q: tf | Đúng hay sai?
+a) Bay hơi: hơi nước từ thể khí thành thể lỏng. | S
+b) Nóng chảy: nước từ thể lỏng thành thể khí. | S
+c) Ngưng tụ: hơi nước từ thể khí thành thể lỏng. | Đ
+d) Đông đặc: nước từ thể lỏng thành thể rắn. | Đ
+E: Sửa lại – Bay hơi: nước từ thể lỏng thành thể khí; Nóng chảy: nước đá từ thể rắn thành thể lỏng.
+Q: sa | Muốn diệt vi khuẩn trong nước tại nhà, cách phổ biến nhất là làm gì với nước?
+ANS: đun sôi
+E: Đun sôi diệt phần lớn vi khuẩn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ni-tơ | chiếm khoảng 78% không khí
+2) Khí khác | các-bô-níc, hơi nước, bụi…
+3) Ô-xi | khoảng 21%, cần cho sự sống, sự cháy
+4) Có thể nén lại | bơm xe đạp, bơm bóng
+5) Có thể giãn ra | lấp đầy vật chứa
+E: Ni-tơ – chiếm khoảng 78% không khí; Khí khác – các-bô-níc, hơi nước, bụi…; Ô-xi – khoảng 21%, cần cho sự sống, sự cháy; Có thể nén lại – bơm xe đạp, bơm bóng; Có thể giãn ra – lấp đầy vật chứa.
+Q: mc | Úp cốc kín lên ngọn nến đang cháy, nến tắt vì:
+A) Cốc bị lạnh
+B) Nến hết sáp
+C) Có gió
+D) Hết ô-xi trong cốc *
+E: Khi ô-xi cạn, nến không cháy được.
+Q: sa | Không khí chuyển động từ nơi lạnh đến nơi nóng tạo thành gì?
+ANS: gió
+E: Đó là nguyên nhân có gió.
+Q: ord | Sắp xếp theo đúng thứ tự – Vòng tuần hoàn của nước trong tự nhiên:
+1) Nước ở sông, hồ, biển bay hơi
+2) Hơi nước lên cao gặp lạnh ngưng tụ thành mây
+3) Hạt nước lớn dần rơi thành mưa
+4) Nước mưa chảy về sông, hồ, biển
+E: Quá trình lặp đi lặp lại không ngừng.
+Q: mc | Giọt nước đọng bên ngoài cốc nước đá do hiện tượng:
+A) Ngưng tụ *
+B) Bay hơi
+C) Đông đặc
+D) Nóng chảy
+E: Hơi nước trong không khí gặp lạnh ngưng tụ.
+Q: tf | Đúng hay sai?
+a) Nước ô nhiễm: có màu, mùi lạ, chứa chất độc, vi khuẩn. | Đ
+b) Khử trùng: có màu, mùi lạ, chứa chất độc, vi khuẩn. | S
+c) Đun sôi: diệt phần lớn vi khuẩn. | Đ
+d) Tiết kiệm nước: diệt phần lớn vi khuẩn. | S
+E: Sửa lại – Khử trùng: dùng clo, tia cực tím diệt vi khuẩn; Tiết kiệm nước: khóa vòi khi không dùng.
+TL: Làm thí nghiệm hòa muối, cát, dầu ăn vào ba cốc nước rồi ghi lại nhận xét.
+MAU: Muối tan trong nước.
+MAU: Cát không tan, lắng xuống đáy cốc.
+MAU: Dầu ăn không tan, nổi lên trên mặt nước.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chủ đề 2. Năng lượng
 ### Bài 8. Ánh sáng và sự truyền ánh sáng
+// @soan
+> Trong bóng tối ta không thấy gì. Có ánh sáng, mọi vật hiện ra. Ánh sáng truyền đi như thế nào?
+MT: Nắm được: sự truyền ánh sáng; bóng của vật.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự truyền ánh sáng
+- Ánh sáng truyền theo **đường thẳng**; truyền qua được **kính trong, nước trong**; **không** truyền qua bìa, gỗ, tường.
+LT: 2. Bóng của vật
+- Phía sau vật cản sáng có **bóng** của vật. Bóng thay đổi khi **vị trí** của nguồn sáng hoặc vật thay đổi: vật càng gần nguồn sáng, bóng càng to.
+LT: 3. Ghi nhớ nhanh
+- **Vật phát sáng**: Mặt Trời, bóng đèn đang bật, ngọn nến.
+- **Vật được chiếu sáng**: Mặt Trăng, bàn ghế, quyển sách.
+- **Truyền thẳng**: ánh sáng truyền theo đường thẳng.
+- **Vật cản sáng**: tấm bìa, bức tường.
+- **Bóng của vật**: vùng tối phía sau vật cản sáng.
+HINH: 4-khtn/b8-1.svg | Tóm tắt bằng hình: Vật phát sáng, Vật được chiếu sáng, Truyền thẳng, Vật cản sáng, Bóng của vật.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vật phát sáng”? Nêu một ví dụ.
+B: Nhớ lại: Vật phát sáng – Mặt Trời, bóng đèn đang bật, ngọn nến.
+KQ: Vật phát sáng: Mặt Trời, bóng đèn đang bật, ngọn nến.
+GN: Vật phát sáng: Mặt Trời, bóng đèn đang bật, ngọn nến.
+GN: Vật được chiếu sáng: Mặt Trăng, bàn ghế, quyển sách.
+GN: Truyền thẳng: ánh sáng truyền theo đường thẳng.
+Q: mc | Vật nào tự phát sáng?
+A) Mặt Trăng
+B) Cái gương
+C) Tờ giấy trắng
+D) Mặt Trời *
+E: Mặt Trăng chỉ phản chiếu ánh sáng Mặt Trời.
+Q: mc | Muốn bóng của vật trên tường to hơn, ta:
+A) Đưa vật lại gần đèn *
+B) Đưa vật ra xa đèn
+C) Tắt đèn
+D) Thay vật khác màu
+E: Vật gần nguồn sáng thì bóng to hơn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bóng của vật | vùng tối phía sau vật cản sáng
+2) Truyền thẳng | ánh sáng truyền theo đường thẳng
+3) Vật phát sáng | Mặt Trời, bóng đèn đang bật, ngọn nến
+4) Vật cản sáng | tấm bìa, bức tường
+5) Vật được chiếu sáng | Mặt Trăng, bàn ghế, quyển sách
+E: Bóng của vật – vùng tối phía sau vật cản sáng; Truyền thẳng – ánh sáng truyền theo đường thẳng; Vật phát sáng – Mặt Trời, bóng đèn đang bật, ngọn nến; Vật cản sáng – tấm bìa, bức tường; Vật được chiếu sáng – Mặt Trăng, bàn ghế, quyển sách.
+Q: tf | Đúng hay sai?
+a) Vật cản sáng: Mặt Trăng, bàn ghế, quyển sách. | S
+b) Truyền thẳng: vùng tối phía sau vật cản sáng. | S
+c) Vật phát sáng: Mặt Trời, bóng đèn đang bật, ngọn nến. | Đ
+d) Bóng của vật: vùng tối phía sau vật cản sáng. | Đ
+E: Sửa lại – Vật cản sáng: tấm bìa, bức tường; Truyền thẳng: ánh sáng truyền theo đường thẳng.
+Q: sa | Ánh sáng truyền theo đường gì?
+ANS: đường thẳng || thẳng
+E: Ánh sáng truyền theo đường thẳng.
+
 ### Bài 9. Vai trò của ánh sáng
+// @soan
+> Hoa mười giờ nở khi nắng lên, thanh long được thắp đèn ban đêm để ra hoa. Ánh sáng quan trọng thế nào?
+MT: Nắm được: vai trò của ánh sáng; bảo vệ mắt.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vai trò của ánh sáng
+- Ánh sáng giúp thực vật **quang hợp**, động vật và con người **nhìn thấy**, sưởi ấm.
+LT: 2. Bảo vệ mắt
+- Đọc, viết nơi **đủ ánh sáng**, đèn đặt phía **tay trái** (nếu viết tay phải); không nhìn trực tiếp Mặt Trời, tia hàn; 30 – 40 phút nghỉ mắt một lần.
+LT: 3. Ghi nhớ nhanh
+- **Với thực vật**: giúp cây quang hợp, lớn lên.
+- **Với động vật**: tìm thức ăn, tránh kẻ thù.
+- **Với con người**: nhìn, học tập, làm việc.
+- **Bảo vệ mắt**: đủ sáng, không nhìn ánh sáng quá mạnh.
+HINH: 4-khtn/b9-1.svg | Tóm tắt bằng hình: Với thực vật, Với động vật, Với con người, Bảo vệ mắt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Với thực vật”? Nêu một ví dụ.
+B: Nhớ lại: Với thực vật – giúp cây quang hợp, lớn lên.
+KQ: Với thực vật: giúp cây quang hợp, lớn lên.
+GN: Với thực vật: giúp cây quang hợp, lớn lên.
+GN: Với động vật: tìm thức ăn, tránh kẻ thù.
+GN: Với con người: nhìn, học tập, làm việc.
+Q: mc | Người thuận tay phải nên đặt đèn học ở phía:
+A) Bên trái *
+B) Bên phải
+C) Sau lưng
+D) Dưới gầm bàn
+E: Để bóng của tay không che chữ.
+Q: mc | Cây trồng trong bóng tối lâu ngày sẽ:
+A) Xanh tốt hơn
+B) Ra nhiều hoa
+C) Vàng lá, yếu, có thể chết *
+D) Không thay đổi
+E: Thiếu ánh sáng cây không quang hợp được.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Với thực vật | giúp cây quang hợp, lớn lên
+2) Bảo vệ mắt | đủ sáng, không nhìn ánh sáng quá mạnh
+3) Với động vật | tìm thức ăn, tránh kẻ thù
+4) Với con người | nhìn, học tập, làm việc
+E: Với thực vật – giúp cây quang hợp, lớn lên; Bảo vệ mắt – đủ sáng, không nhìn ánh sáng quá mạnh; Với động vật – tìm thức ăn, tránh kẻ thù; Với con người – nhìn, học tập, làm việc.
+Q: tf | Đúng hay sai?
+a) Với thực vật: giúp cây quang hợp, lớn lên. | Đ
+b) Với động vật: tìm thức ăn, tránh kẻ thù. | Đ
+c) Với con người: giúp cây quang hợp, lớn lên. | S
+d) Bảo vệ mắt: nhìn, học tập, làm việc. | S
+E: Sửa lại – Với con người: nhìn, học tập, làm việc; Bảo vệ mắt: đủ sáng, không nhìn ánh sáng quá mạnh.
+Q: sa | Khi hàn kim loại, người thợ phải đeo gì để bảo vệ mắt?
+ANS: kính || kính bảo vệ || kính hàn || mặt nạ hàn
+E: Ánh sáng hàn rất mạnh.
+
 ### Bài 10. Âm thanh và sự truyền âm thanh
+// @soan
+> Gõ trống, mặt trống rung lên và phát ra tiếng “tùng tùng”. Âm thanh truyền đến tai ta bằng cách nào?
+MT: Nắm được: nguồn âm; sự truyền âm thanh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nguồn âm
+- Các vật **phát ra âm thanh đều rung động**: mặt trống, dây đàn, dây thanh trong cổ họng.
+LT: 2. Sự truyền âm thanh
+- Âm thanh truyền qua **chất khí, chất lỏng, chất rắn**. Càng **xa** nguồn âm, âm thanh nghe càng **nhỏ**.
+LT: 3. Ghi nhớ nhanh
+- **Vật phát ra âm thanh**: thì rung động.
+- **Truyền qua chất khí**: nghe tiếng nói qua không khí.
+- **Truyền qua chất lỏng**: cá heo nghe tiếng dưới nước.
+- **Truyền qua chất rắn**: áp tai xuống bàn nghe tiếng gõ.
+- **Càng xa nguồn âm**: âm thanh nghe càng nhỏ.
+HINH: 4-khtn/b10-1.svg | Tóm tắt bằng hình: Vật phát ra âm thanh, Truyền qua chất khí, Truyền qua chất lỏng, Truyền qua chất rắn, Càng xa nguồn âm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vật phát ra âm thanh”? Nêu một ví dụ.
+B: Nhớ lại: Vật phát ra âm thanh – thì rung động.
+KQ: Vật phát ra âm thanh: thì rung động.
+GN: Vật phát ra âm thanh: thì rung động.
+GN: Truyền qua chất khí: nghe tiếng nói qua không khí.
+GN: Truyền qua chất lỏng: cá heo nghe tiếng dưới nước.
+Q: mc | Khi nào vật phát ra âm thanh?
+A) Khi vật đứng yên
+B) Khi vật nóng lên
+C) Khi vật phát sáng
+D) Khi vật rung động *
+E: Âm thanh do vật rung động phát ra.
+Q: mc | Đứng càng xa loa, em nghe tiếng:
+A) Càng nhỏ *
+B) Càng to
+C) Không đổi
+D) Cao hơn
+E: Âm thanh yếu dần khi lan ra xa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vật phát ra âm thanh | thì rung động
+2) Càng xa nguồn âm | âm thanh nghe càng nhỏ
+3) Truyền qua chất khí | nghe tiếng nói qua không khí
+4) Truyền qua chất rắn | áp tai xuống bàn nghe tiếng gõ
+5) Truyền qua chất lỏng | cá heo nghe tiếng dưới nước
+E: Vật phát ra âm thanh – thì rung động; Càng xa nguồn âm – âm thanh nghe càng nhỏ; Truyền qua chất khí – nghe tiếng nói qua không khí; Truyền qua chất rắn – áp tai xuống bàn nghe tiếng gõ; Truyền qua chất lỏng – cá heo nghe tiếng dưới nước.
+Q: tf | Đúng hay sai?
+a) Càng xa nguồn âm: âm thanh nghe càng nhỏ. | Đ
+b) Truyền qua chất lỏng: nghe tiếng nói qua không khí. | S
+c) Truyền qua chất khí: thì rung động. | S
+d) Truyền qua chất rắn: áp tai xuống bàn nghe tiếng gõ. | Đ
+E: Sửa lại – Truyền qua chất lỏng: cá heo nghe tiếng dưới nước; Truyền qua chất khí: nghe tiếng nói qua không khí.
+Q: sa | Đặt tay lên cổ khi nói, em thấy cổ họng rung hay đứng yên?
+ANS: rung || rung lên
+E: Dây thanh rung tạo ra tiếng nói.
+
 ### Bài 11. Âm thanh trong cuộc sống
+// @soan
+> Tiếng chuông báo vào lớp, tiếng nhạc giúp thư giãn, tiếng ồn làm ta khó chịu.
+MT: Nắm được: ích lợi của âm thanh; chống ô nhiễm tiếng ồn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Ích lợi của âm thanh
+- Giúp **giao tiếp, học tập, giải trí, báo hiệu**. Nhạc cụ phát ra âm thanh nhờ rung động của dây, cột không khí, mặt trống.
+LT: 2. Chống ô nhiễm tiếng ồn
+- Giảm tiếng ồn từ nguồn, dùng vật **cách âm** (tường dày, kính, xốp), trồng cây, đeo nút tai, không bật loa quá to.
+LT: 3. Ghi nhớ nhanh
+- **Giao tiếp**: nói chuyện, trao đổi.
+- **Báo hiệu**: trống trường, còi xe, chuông báo cháy.
+- **Giải trí**: âm nhạc, tiếng chim hót.
+- **Tiếng ồn**: gây mệt mỏi, giảm thính lực.
+- **Chống ồn**: trồng cây, dùng vật cách âm, giữ trật tự.
+HINH: 4-khtn/b11-1.svg | Tóm tắt bằng hình: Giao tiếp, Báo hiệu, Giải trí, Tiếng ồn, Chống ồn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Giao tiếp”? Nêu một ví dụ.
+B: Nhớ lại: Giao tiếp – nói chuyện, trao đổi.
+KQ: Giao tiếp: nói chuyện, trao đổi.
+GN: Giao tiếp: nói chuyện, trao đổi.
+GN: Báo hiệu: trống trường, còi xe, chuông báo cháy.
+GN: Giải trí: âm nhạc, tiếng chim hót.
+Q: mc | Việc nào giúp giảm tiếng ồn?
+A) Bật nhạc to lúc nửa đêm
+B) Nói khẽ trong bệnh viện *
+C) Bấm còi liên tục
+D) La hét trong lớp
+E: Giữ trật tự nơi công cộng.
+Q: mc | Nhạc cụ nào phát ra âm thanh nhờ dây rung?
+A) Trống
+B) Sáo
+C) Đàn ghi-ta *
+D) Chiêng
+E: Dây đàn rung khi gảy.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Giải trí | âm nhạc, tiếng chim hót
+2) Giao tiếp | nói chuyện, trao đổi
+3) Chống ồn | trồng cây, dùng vật cách âm, giữ trật tự
+4) Tiếng ồn | gây mệt mỏi, giảm thính lực
+5) Báo hiệu | trống trường, còi xe, chuông báo cháy
+E: Giải trí – âm nhạc, tiếng chim hót; Giao tiếp – nói chuyện, trao đổi; Chống ồn – trồng cây, dùng vật cách âm, giữ trật tự; Tiếng ồn – gây mệt mỏi, giảm thính lực; Báo hiệu – trống trường, còi xe, chuông báo cháy.
+Q: tf | Đúng hay sai?
+a) Báo hiệu: trống trường, còi xe, chuông báo cháy. | Đ
+b) Chống ồn: âm nhạc, tiếng chim hót. | S
+c) Giao tiếp: nói chuyện, trao đổi. | Đ
+d) Tiếng ồn: nói chuyện, trao đổi. | S
+E: Sửa lại – Chống ồn: trồng cây, dùng vật cách âm, giữ trật tự; Tiếng ồn: gây mệt mỏi, giảm thính lực.
+Q: sa | Nghe tai nghe quá to trong thời gian dài làm giảm khả năng gì của tai?
+ANS: nghe || thính lực || khả năng nghe
+E: Âm quá to làm hại thính giác.
+
 ### Bài 12. Nhiệt độ và sự truyền nhiệt
+// @soan
+> Cốc nước nóng để một lúc sẽ nguội. Nhiệt đã truyền đi đâu?
+MT: Nắm được: nhiệt độ; sự truyền nhiệt.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nhiệt độ
+- Đơn vị đo thường dùng là **độ C (°C)**, dụng cụ đo là **nhiệt kế**. Nước đá đang tan 0°C, nước sôi 100°C.
+LT: 2. Sự truyền nhiệt
+- Nhiệt truyền từ vật **nóng hơn** sang vật **lạnh hơn**: vật nóng nguội đi, vật lạnh ấm lên.
+LT: 3. Ghi nhớ nhanh
+- **Nhiệt độ**: cho biết vật nóng hay lạnh.
+- **Nhiệt kế**: dụng cụ đo nhiệt độ.
+- **Truyền nhiệt**: từ vật nóng hơn sang vật lạnh hơn.
+- **37°C**: nhiệt độ cơ thể khỏe mạnh.
+- **100°C**: nhiệt độ nước đang sôi.
+HINH: 4-khtn/b12-1.svg | Tóm tắt bằng hình: Nhiệt độ, Nhiệt kế, Truyền nhiệt, 37°C, 100°C.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhiệt độ”? Nêu một ví dụ.
+B: Nhớ lại: Nhiệt độ – cho biết vật nóng hay lạnh.
+KQ: Nhiệt độ: cho biết vật nóng hay lạnh.
+GN: Nhiệt độ: cho biết vật nóng hay lạnh.
+GN: Nhiệt kế: dụng cụ đo nhiệt độ.
+GN: Truyền nhiệt: từ vật nóng hơn sang vật lạnh hơn.
+Q: mc | Thả thìa lạnh vào cốc nước nóng thì:
+A) Thìa nóng lên, nước nguội bớt *
+B) Thìa lạnh hơn
+C) Nước nóng thêm
+D) Không thay đổi
+E: Nhiệt truyền từ nước sang thìa.
+Q: mc | Nhiệt độ cơ thể 39°C là dấu hiệu:
+A) Khỏe mạnh
+B) Bị sốt *
+C) Bị lạnh
+D) Đói bụng
+E: Trên 38°C là sốt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) 100°C | nhiệt độ nước đang sôi
+2) Truyền nhiệt | từ vật nóng hơn sang vật lạnh hơn
+3) Nhiệt độ | cho biết vật nóng hay lạnh
+4) Nhiệt kế | dụng cụ đo nhiệt độ
+5) 37°C | nhiệt độ cơ thể khỏe mạnh
+E: 100°C – nhiệt độ nước đang sôi; Truyền nhiệt – từ vật nóng hơn sang vật lạnh hơn; Nhiệt độ – cho biết vật nóng hay lạnh; Nhiệt kế – dụng cụ đo nhiệt độ; 37°C – nhiệt độ cơ thể khỏe mạnh.
+Q: tf | Đúng hay sai?
+a) 37°C: nhiệt độ cơ thể khỏe mạnh. | Đ
+b) Nhiệt kế: nhiệt độ nước đang sôi. | S
+c) Nhiệt độ: cho biết vật nóng hay lạnh. | Đ
+d) Truyền nhiệt: dụng cụ đo nhiệt độ. | S
+E: Sửa lại – Nhiệt kế: dụng cụ đo nhiệt độ; Truyền nhiệt: từ vật nóng hơn sang vật lạnh hơn.
+Q: sa | Dụng cụ đo nhiệt độ là gì?
+ANS: nhiệt kế
+E: Nhiệt kế đo nhiệt độ.
+
 ### Bài 13. Vật dẫn nhiệt tốt, vật dẫn nhiệt kém
+// @soan
+> Vì sao xoong nồi làm bằng kim loại còn quai nồi bọc nhựa?
+MT: Nắm được: vật dẫn nhiệt; ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vật dẫn nhiệt
+- **Kim loại** (đồng, nhôm, sắt…) dẫn nhiệt **tốt**.
+- **Gỗ, nhựa, len, bông, xốp, không khí** dẫn nhiệt **kém** (vật cách nhiệt).
+LT: 2. Ứng dụng
+- Nồi làm bằng kim loại để thức ăn nhanh chín; quai nồi, cán chảo bằng gỗ, nhựa để tránh bỏng; hộp xốp giữ đồ lạnh.
+LT: 3. Ghi nhớ nhanh
+- **Dẫn nhiệt tốt**: đồng, nhôm, sắt, thép.
+- **Dẫn nhiệt kém**: gỗ, nhựa, len, bông, không khí.
+- **Quai nồi bằng nhựa**: để tay không bị bỏng.
+- **Áo len, chăn bông**: giữ ấm cơ thể.
+- **Phích nước**: giữ nước nóng lâu.
+HINH: 4-khtn/b13-1.svg | Tóm tắt bằng hình: Dẫn nhiệt tốt, Dẫn nhiệt kém, Quai nồi bằng nhựa, Áo len, chăn bông, Phích nước.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Dẫn nhiệt tốt”? Nêu một ví dụ.
+B: Nhớ lại: Dẫn nhiệt tốt – đồng, nhôm, sắt, thép.
+KQ: Dẫn nhiệt tốt: đồng, nhôm, sắt, thép.
+GN: Dẫn nhiệt tốt: đồng, nhôm, sắt, thép.
+GN: Dẫn nhiệt kém: gỗ, nhựa, len, bông, không khí.
+GN: Quai nồi bằng nhựa: để tay không bị bỏng.
+Q: mc | Vật nào dẫn nhiệt tốt?
+A) Đũa tre
+B) Thìa nhôm *
+C) Bát gỗ
+D) Khăn len
+E: Nhôm là kim loại.
+Q: mc | Mùa đông mặc nhiều áo mỏng ấm hơn một áo dày vì:
+A) Áo mỏng nặng hơn
+B) Áo mỏng đẹp hơn
+C) Áo mỏng dẫn nhiệt tốt
+D) Có nhiều lớp không khí dẫn nhiệt kém ở giữa *
+E: Không khí giữa các lớp áo cách nhiệt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phích nước | giữ nước nóng lâu
+2) Dẫn nhiệt kém | gỗ, nhựa, len, bông, không khí
+3) Áo len, chăn bông | giữ ấm cơ thể
+4) Quai nồi bằng nhựa | để tay không bị bỏng
+5) Dẫn nhiệt tốt | đồng, nhôm, sắt, thép
+E: Phích nước – giữ nước nóng lâu; Dẫn nhiệt kém – gỗ, nhựa, len, bông, không khí; Áo len, chăn bông – giữ ấm cơ thể; Quai nồi bằng nhựa – để tay không bị bỏng; Dẫn nhiệt tốt – đồng, nhôm, sắt, thép.
+Q: tf | Đúng hay sai?
+a) Dẫn nhiệt kém: giữ nước nóng lâu. | S
+b) Dẫn nhiệt tốt: đồng, nhôm, sắt, thép. | Đ
+c) Quai nồi bằng nhựa: để tay không bị bỏng. | Đ
+d) Phích nước: để tay không bị bỏng. | S
+E: Sửa lại – Dẫn nhiệt kém: gỗ, nhựa, len, bông, không khí; Phích nước: giữ nước nóng lâu.
+Q: sa | Cán chảo thường làm bằng nhựa hoặc gỗ vì chúng dẫn nhiệt tốt hay kém?
+ANS: kém
+E: Dẫn nhiệt kém nên không bỏng tay.
+
 ### Bài 14. Ôn tập chủ đề Năng lượng
+// @soan
+> Ôn lại ánh sáng, âm thanh và nhiệt.
+MT: Hệ thống hóa kiến thức: ánh sáng và sự truyền ánh sáng; vai trò của ánh sáng; âm thanh và sự truyền âm thanh; âm thanh trong cuộc sống; nhiệt độ và sự truyền nhiệt.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Ánh sáng và sự truyền ánh sáng
+- **Vật phát sáng**: Mặt Trời, bóng đèn đang bật, ngọn nến.
+- **Vật được chiếu sáng**: Mặt Trăng, bàn ghế, quyển sách.
+- **Truyền thẳng**: ánh sáng truyền theo đường thẳng.
+- **Vật cản sáng**: tấm bìa, bức tường.
+- **Bóng của vật**: vùng tối phía sau vật cản sáng.
+HINH: 4-khtn/b14-1.svg | Tóm tắt bằng hình: Vật phát sáng, Vật được chiếu sáng, Truyền thẳng, Vật cản sáng, Bóng của vật.
+LT: 2. Vai trò của ánh sáng
+- **Với thực vật**: giúp cây quang hợp, lớn lên.
+- **Với động vật**: tìm thức ăn, tránh kẻ thù.
+- **Với con người**: nhìn, học tập, làm việc.
+- **Bảo vệ mắt**: đủ sáng, không nhìn ánh sáng quá mạnh.
+HINH: 4-khtn/b14-2.svg | Tóm tắt bằng hình: Với thực vật, Với động vật, Với con người, Bảo vệ mắt.
+LT: 3. Âm thanh và sự truyền âm thanh
+- **Vật phát ra âm thanh**: thì rung động.
+- **Truyền qua chất khí**: nghe tiếng nói qua không khí.
+- **Truyền qua chất lỏng**: cá heo nghe tiếng dưới nước.
+- **Truyền qua chất rắn**: áp tai xuống bàn nghe tiếng gõ.
+- **Càng xa nguồn âm**: âm thanh nghe càng nhỏ.
+HINH: 4-khtn/b14-3.svg | Tóm tắt bằng hình: Vật phát ra âm thanh, Truyền qua chất khí, Truyền qua chất lỏng, Truyền qua chất rắn, Càng xa nguồn âm.
+LT: 4. Âm thanh trong cuộc sống
+- **Giao tiếp**: nói chuyện, trao đổi.
+- **Báo hiệu**: trống trường, còi xe, chuông báo cháy.
+- **Giải trí**: âm nhạc, tiếng chim hót.
+- **Tiếng ồn**: gây mệt mỏi, giảm thính lực.
+- **Chống ồn**: trồng cây, dùng vật cách âm, giữ trật tự.
+LT: 5. Nhiệt độ và sự truyền nhiệt
+- **Nhiệt độ**: cho biết vật nóng hay lạnh.
+- **Nhiệt kế**: dụng cụ đo nhiệt độ.
+- **Truyền nhiệt**: từ vật nóng hơn sang vật lạnh hơn.
+- **37°C**: nhiệt độ cơ thể khỏe mạnh.
+- **100°C**: nhiệt độ nước đang sôi.
+LT: 6. Vật dẫn nhiệt tốt, vật dẫn nhiệt kém
+- **Dẫn nhiệt tốt**: đồng, nhôm, sắt, thép.
+- **Dẫn nhiệt kém**: gỗ, nhựa, len, bông, không khí.
+- **Quai nồi bằng nhựa**: để tay không bị bỏng.
+- **Áo len, chăn bông**: giữ ấm cơ thể.
+- **Phích nước**: giữ nước nóng lâu.
+DB: Dạng 1. Ánh sáng và sự truyền ánh sáng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vai trò của ánh sáng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Âm thanh và sự truyền âm thanh
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Âm thanh trong cuộc sống
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Vật phát sáng”? Nêu một ví dụ.
+B: Nhớ lại: Vật phát sáng – Mặt Trời, bóng đèn đang bật, ngọn nến.
+KQ: Vật phát sáng: Mặt Trời, bóng đèn đang bật, ngọn nến.
+VD: Em hiểu thế nào về “Với thực vật”? Nêu một ví dụ.
+B: Nhớ lại: Với thực vật – giúp cây quang hợp, lớn lên.
+KQ: Với thực vật: giúp cây quang hợp, lớn lên.
+VD: Em hiểu thế nào về “Vật phát ra âm thanh”? Nêu một ví dụ.
+B: Nhớ lại: Vật phát ra âm thanh – thì rung động.
+KQ: Vật phát ra âm thanh: thì rung động.
+GN: Vật phát sáng: Mặt Trời, bóng đèn đang bật, ngọn nến.
+GN: Với thực vật: giúp cây quang hợp, lớn lên.
+GN: Vật phát ra âm thanh: thì rung động.
+GN: Giao tiếp: nói chuyện, trao đổi.
+Q: mc | Vật nào tự phát sáng?
+A) Mặt Trăng
+B) Cái gương
+C) Tờ giấy trắng
+D) Mặt Trời *
+E: Mặt Trăng chỉ phản chiếu ánh sáng Mặt Trời.
+Q: tf | Đúng hay sai?
+a) Với thực vật: giúp cây quang hợp, lớn lên. | Đ
+b) Với động vật: tìm thức ăn, tránh kẻ thù. | Đ
+c) Với con người: giúp cây quang hợp, lớn lên. | S
+d) Bảo vệ mắt: nhìn, học tập, làm việc. | S
+E: Sửa lại – Với con người: nhìn, học tập, làm việc; Bảo vệ mắt: đủ sáng, không nhìn ánh sáng quá mạnh.
+Q: sa | Đặt tay lên cổ khi nói, em thấy cổ họng rung hay đứng yên?
+ANS: rung || rung lên
+E: Dây thanh rung tạo ra tiếng nói.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Giải trí | âm nhạc, tiếng chim hót
+2) Giao tiếp | nói chuyện, trao đổi
+3) Chống ồn | trồng cây, dùng vật cách âm, giữ trật tự
+4) Tiếng ồn | gây mệt mỏi, giảm thính lực
+5) Báo hiệu | trống trường, còi xe, chuông báo cháy
+E: Giải trí – âm nhạc, tiếng chim hót; Giao tiếp – nói chuyện, trao đổi; Chống ồn – trồng cây, dùng vật cách âm, giữ trật tự; Tiếng ồn – gây mệt mỏi, giảm thính lực; Báo hiệu – trống trường, còi xe, chuông báo cháy.
+Q: mc | Thả thìa lạnh vào cốc nước nóng thì:
+A) Thìa nóng lên, nước nguội bớt *
+B) Thìa lạnh hơn
+C) Nước nóng thêm
+D) Không thay đổi
+E: Nhiệt truyền từ nước sang thìa.
+Q: sa | Cán chảo thường làm bằng nhựa hoặc gỗ vì chúng dẫn nhiệt tốt hay kém?
+ANS: kém
+E: Dẫn nhiệt kém nên không bỏng tay.
+Q: mc | Muốn bóng của vật trên tường to hơn, ta:
+A) Đưa vật lại gần đèn *
+B) Đưa vật ra xa đèn
+C) Tắt đèn
+D) Thay vật khác màu
+E: Vật gần nguồn sáng thì bóng to hơn.
+Q: tf | Đúng hay sai?
+a) Càng xa nguồn âm: âm thanh nghe càng nhỏ. | Đ
+b) Truyền qua chất lỏng: nghe tiếng nói qua không khí. | S
+c) Truyền qua chất khí: thì rung động. | S
+d) Truyền qua chất rắn: áp tai xuống bàn nghe tiếng gõ. | Đ
+E: Sửa lại – Truyền qua chất lỏng: cá heo nghe tiếng dưới nước; Truyền qua chất khí: nghe tiếng nói qua không khí.
+Q: sa | Nghe tai nghe quá to trong thời gian dài làm giảm khả năng gì của tai?
+ANS: nghe || thính lực || khả năng nghe
+E: Âm quá to làm hại thính giác.
+
 ## Chủ đề 3. Thực vật và động vật
 ### Bài 15. Thực vật cần gì để sống?
+// @soan
+> Hai chậu cây giống nhau, một chậu được tưới nước và đặt nơi có nắng, một chậu để trong tủ tối. Chuyện gì xảy ra?
+MT: Nắm được: các yếu tố cần cho thực vật; quang hợp và hô hấp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các yếu tố cần cho thực vật
+- Thực vật cần **nước, ánh sáng, không khí, chất khoáng, nhiệt độ thích hợp**.
+LT: 2. Quang hợp và hô hấp
+- **Quang hợp** (khi có ánh sáng): lấy khí **các-bô-níc** và nước, tạo **chất dinh dưỡng** (đường, tinh bột), thải **ô-xi**. Thực vật **tự tổng hợp** chất dinh dưỡng.
+- **Hô hấp** (cả ngày đêm): lấy ô-xi, thải các-bô-níc.
+LT: 3. Ghi nhớ nhanh
+- **Nước**: thiếu nước cây héo.
+- **Ánh sáng**: cần cho quang hợp.
+- **Không khí**: cần cho hô hấp, quang hợp.
+- **Chất khoáng**: hút từ đất nhờ rễ.
+- **Nhiệt độ thích hợp**: quá nóng, quá lạnh cây chết.
+HINH: 4-khtn/b15-1.svg | Tóm tắt bằng hình: Nước, Ánh sáng, Không khí, Chất khoáng, Nhiệt độ thích hợp.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nước”? Nêu một ví dụ.
+B: Nhớ lại: Nước – thiếu nước cây héo.
+KQ: Nước: thiếu nước cây héo.
+GN: Nước: thiếu nước cây héo.
+GN: Ánh sáng: cần cho quang hợp.
+GN: Không khí: cần cho hô hấp, quang hợp.
+Q: mc | Khi quang hợp, cây lấy khí gì?
+A) Ô-xi
+B) Ni-tơ
+C) Các-bô-níc *
+D) Hi-đrô
+E: Cây lấy các-bô-níc, thải ô-xi.
+Q: mc | Cây hô hấp vào lúc nào?
+A) Chỉ ban ngày
+B) Chỉ ban đêm
+C) Cả ngày và đêm *
+D) Chỉ khi mưa
+E: Hô hấp diễn ra liên tục.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nước | thiếu nước cây héo
+2) Chất khoáng | hút từ đất nhờ rễ
+3) Không khí | cần cho hô hấp, quang hợp
+4) Ánh sáng | cần cho quang hợp
+5) Nhiệt độ thích hợp | quá nóng, quá lạnh cây chết
+E: Nước – thiếu nước cây héo; Chất khoáng – hút từ đất nhờ rễ; Không khí – cần cho hô hấp, quang hợp; Ánh sáng – cần cho quang hợp; Nhiệt độ thích hợp – quá nóng, quá lạnh cây chết.
+Q: tf | Đúng hay sai?
+a) Ánh sáng: cần cho quang hợp. | Đ
+b) Nhiệt độ thích hợp: cần cho hô hấp, quang hợp. | S
+c) Chất khoáng: hút từ đất nhờ rễ. | Đ
+d) Nước: quá nóng, quá lạnh cây chết. | S
+E: Sửa lại – Nhiệt độ thích hợp: quá nóng, quá lạnh cây chết; Nước: thiếu nước cây héo.
+Q: sa | Quá trình cây tổng hợp chất dinh dưỡng nhờ ánh sáng gọi là gì?
+ANS: quang hợp
+E: Lá cây là nơi quang hợp chủ yếu.
+
 ### Bài 16. Động vật cần gì để sống?
+// @soan
+> Cá cần nước, chim cần thức ăn, gấu trắng cần giá lạnh. Động vật cần gì để sống?
+MT: Nắm được: các yếu tố cần cho động vật; trao đổi chất ở động vật.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các yếu tố cần cho động vật
+- Động vật cần **thức ăn, nước, không khí, ánh sáng, nhiệt độ thích hợp**.
+- Động vật **không tự tổng hợp** được chất dinh dưỡng như thực vật mà phải **ăn** thực vật, động vật khác.
+LT: 2. Trao đổi chất ở động vật
+- Lấy vào: ô-xi, thức ăn, nước. Thải ra: khí các-bô-níc, nước tiểu, phân, mồ hôi.
+LT: 3. Ghi nhớ nhanh
+- **Thức ăn**: lấy từ thực vật hoặc động vật khác.
+- **Nước uống**: thiếu nước động vật chết khát.
+- **Không khí**: cần ô-xi để hô hấp.
+- **Ánh sáng**: để di chuyển, tìm thức ăn.
+- **Nhiệt độ thích hợp**: mỗi loài hợp một khoảng nhiệt độ.
+HINH: 4-khtn/b16-1.svg | Tóm tắt bằng hình: Thức ăn, Nước uống, Không khí, Ánh sáng, Nhiệt độ thích hợp.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thức ăn”? Nêu một ví dụ.
+B: Nhớ lại: Thức ăn – lấy từ thực vật hoặc động vật khác.
+KQ: Thức ăn: lấy từ thực vật hoặc động vật khác.
+GN: Thức ăn: lấy từ thực vật hoặc động vật khác.
+GN: Nước uống: thiếu nước động vật chết khát.
+GN: Không khí: cần ô-xi để hô hấp.
+Q: mc | Điểm khác nhau cơ bản giữa động vật và thực vật là động vật:
+A) Phải ăn sinh vật khác để sống *
+B) Không cần nước
+C) Không cần không khí
+D) Tự tổng hợp chất dinh dưỡng
+E: Động vật sử dụng chất dinh dưỡng có sẵn.
+Q: mc | Động vật thải ra khí gì khi hô hấp?
+A) Ô-xi
+B) Các-bô-níc *
+C) Ni-tơ
+D) Hơi ga
+E: Lấy ô-xi, thải các-bô-níc.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhiệt độ thích hợp | mỗi loài hợp một khoảng nhiệt độ
+2) Ánh sáng | để di chuyển, tìm thức ăn
+3) Thức ăn | lấy từ thực vật hoặc động vật khác
+4) Không khí | cần ô-xi để hô hấp
+5) Nước uống | thiếu nước động vật chết khát
+E: Nhiệt độ thích hợp – mỗi loài hợp một khoảng nhiệt độ; Ánh sáng – để di chuyển, tìm thức ăn; Thức ăn – lấy từ thực vật hoặc động vật khác; Không khí – cần ô-xi để hô hấp; Nước uống – thiếu nước động vật chết khát.
+Q: tf | Đúng hay sai?
+a) Không khí: cần ô-xi để hô hấp. | Đ
+b) Nhiệt độ thích hợp: mỗi loài hợp một khoảng nhiệt độ. | Đ
+c) Thức ăn: để di chuyển, tìm thức ăn. | S
+d) Ánh sáng: thiếu nước động vật chết khát. | S
+E: Sửa lại – Thức ăn: lấy từ thực vật hoặc động vật khác; Ánh sáng: để di chuyển, tìm thức ăn.
+Q: sa | Con bò ăn cỏ, con hổ ăn thịt. Con nào là động vật ăn thực vật?
+ANS: con bò || bò
+E: Bò ăn cỏ.
+
 ### Bài 17. Chăm sóc cây trồng, vật nuôi
+// @soan
+> Tưới cây khi nào, cho gà ăn gì, che chuồng ra sao khi trời rét?
+MT: Nắm được: chăm sóc cây trồng; chăm sóc vật nuôi.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chăm sóc cây trồng
+- Tưới nước, bón phân, làm cỏ, bắt sâu, che nắng, chống rét phù hợp với **từng loại cây** và **từng giai đoạn**.
+LT: 2. Chăm sóc vật nuôi
+- Cho ăn đủ chất, uống đủ nước, chuồng sạch, thoáng mùa hè, ấm mùa đông, tiêm phòng đầy đủ.
+LT: 3. Ghi nhớ nhanh
+- **Tưới nước**: nhiều hay ít tùy loại cây.
+- **Bón phân**: cung cấp chất khoáng.
+- **Cho ăn, uống đủ**: vật nuôi lớn nhanh.
+- **Vệ sinh chuồng trại**: phòng bệnh cho vật nuôi.
+- **Tiêm phòng**: phòng dịch bệnh.
+- **Giữ ấm mùa đông**: che chắn chuồng, đốt đèn sưởi.
+HINH: 4-khtn/b17-1.svg | Tóm tắt bằng hình: Tưới nước, Bón phân, Cho ăn, uống đủ, Vệ sinh chuồng trại, Tiêm phòng, Giữ ấm mùa đông.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tưới nước”? Nêu một ví dụ.
+B: Nhớ lại: Tưới nước – nhiều hay ít tùy loại cây.
+KQ: Tưới nước: nhiều hay ít tùy loại cây.
+GN: Tưới nước: nhiều hay ít tùy loại cây.
+GN: Bón phân: cung cấp chất khoáng.
+GN: Cho ăn, uống đủ: vật nuôi lớn nhanh.
+Q: mc | Mùa đông cần làm gì cho vật nuôi?
+A) Mở toang cửa chuồng
+B) Tắm nước lạnh mỗi ngày
+C) Giảm thức ăn
+D) Che chắn, giữ ấm chuồng trại *
+E: Giữ ấm giúp vật nuôi không bị rét.
+Q: mc | Cây lúa thời kì mới cấy cần:
+A) Không có nước
+B) Rất ít ánh sáng
+C) Nhiều nước *
+D) Đất khô nứt
+E: Lúa mới cấy cần đủ nước.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cho ăn, uống đủ | vật nuôi lớn nhanh
+2) Bón phân | cung cấp chất khoáng
+3) Vệ sinh chuồng trại | phòng bệnh cho vật nuôi
+4) Tiêm phòng | phòng dịch bệnh
+5) Tưới nước | nhiều hay ít tùy loại cây
+E: Cho ăn, uống đủ – vật nuôi lớn nhanh; Bón phân – cung cấp chất khoáng; Vệ sinh chuồng trại – phòng bệnh cho vật nuôi; Tiêm phòng – phòng dịch bệnh; Tưới nước – nhiều hay ít tùy loại cây.
+Q: tf | Đúng hay sai?
+a) Giữ ấm mùa đông: che chắn chuồng, đốt đèn sưởi. | Đ
+b) Vệ sinh chuồng trại: vật nuôi lớn nhanh. | S
+c) Tưới nước: vật nuôi lớn nhanh. | S
+d) Tiêm phòng: phòng dịch bệnh. | Đ
+E: Sửa lại – Vệ sinh chuồng trại: phòng bệnh cho vật nuôi; Tưới nước: nhiều hay ít tùy loại cây.
+Q: sa | Cây xương rồng cần tưới nhiều nước hay ít nước?
+ANS: ít nước || ít
+E: Xương rồng chịu hạn, tưới nhiều sẽ thối rễ.
+
 ### Bài 18. Ôn tập chủ đề Thực vật và động vật
+// @soan
+> Ôn lại các yếu tố cần cho sự sống của thực vật và động vật.
+MT: Hệ thống hóa kiến thức: thực vật cần gì để sống?; động vật cần gì để sống?; chăm sóc cây trồng, vật nuôi.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Thực vật cần gì để sống?
+- **Nước**: thiếu nước cây héo.
+- **Ánh sáng**: cần cho quang hợp.
+- **Không khí**: cần cho hô hấp, quang hợp.
+- **Chất khoáng**: hút từ đất nhờ rễ.
+- **Nhiệt độ thích hợp**: quá nóng, quá lạnh cây chết.
+HINH: 4-khtn/b18-1.svg | Tóm tắt bằng hình: Nước, Ánh sáng, Không khí, Chất khoáng, Nhiệt độ thích hợp.
+LT: 2. Động vật cần gì để sống?
+- **Thức ăn**: lấy từ thực vật hoặc động vật khác.
+- **Nước uống**: thiếu nước động vật chết khát.
+- **Không khí**: cần ô-xi để hô hấp.
+- **Ánh sáng**: để di chuyển, tìm thức ăn.
+- **Nhiệt độ thích hợp**: mỗi loài hợp một khoảng nhiệt độ.
+HINH: 4-khtn/b18-2.svg | Tóm tắt bằng hình: Thức ăn, Nước uống, Không khí, Ánh sáng, Nhiệt độ thích hợp.
+LT: 3. Chăm sóc cây trồng, vật nuôi
+- **Tưới nước**: nhiều hay ít tùy loại cây.
+- **Bón phân**: cung cấp chất khoáng.
+- **Cho ăn, uống đủ**: vật nuôi lớn nhanh.
+- **Vệ sinh chuồng trại**: phòng bệnh cho vật nuôi.
+- **Tiêm phòng**: phòng dịch bệnh.
+HINH: 4-khtn/b18-3.svg | Tóm tắt bằng hình: Tưới nước, Bón phân, Cho ăn, uống đủ, Vệ sinh chuồng trại, Tiêm phòng, Giữ ấm mùa đông.
+DB: Dạng 1. Thực vật cần gì để sống?
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Động vật cần gì để sống?
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Chăm sóc cây trồng, vật nuôi
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Nước”? Nêu một ví dụ.
+B: Nhớ lại: Nước – thiếu nước cây héo.
+KQ: Nước: thiếu nước cây héo.
+VD: Em hiểu thế nào về “Thức ăn”? Nêu một ví dụ.
+B: Nhớ lại: Thức ăn – lấy từ thực vật hoặc động vật khác.
+KQ: Thức ăn: lấy từ thực vật hoặc động vật khác.
+VD: Em hiểu thế nào về “Tưới nước”? Nêu một ví dụ.
+B: Nhớ lại: Tưới nước – nhiều hay ít tùy loại cây.
+KQ: Tưới nước: nhiều hay ít tùy loại cây.
+GN: Nước: thiếu nước cây héo.
+GN: Thức ăn: lấy từ thực vật hoặc động vật khác.
+GN: Tưới nước: nhiều hay ít tùy loại cây.
+Q: mc | Cây hô hấp vào lúc nào?
+A) Chỉ ban ngày
+B) Chỉ ban đêm
+C) Cả ngày và đêm *
+D) Chỉ khi mưa
+E: Hô hấp diễn ra liên tục.
+Q: tf | Đúng hay sai?
+a) Không khí: cần ô-xi để hô hấp. | Đ
+b) Nhiệt độ thích hợp: mỗi loài hợp một khoảng nhiệt độ. | Đ
+c) Thức ăn: để di chuyển, tìm thức ăn. | S
+d) Ánh sáng: thiếu nước động vật chết khát. | S
+E: Sửa lại – Thức ăn: lấy từ thực vật hoặc động vật khác; Ánh sáng: để di chuyển, tìm thức ăn.
+Q: sa | Cây xương rồng cần tưới nhiều nước hay ít nước?
+ANS: ít nước || ít
+E: Xương rồng chịu hạn, tưới nhiều sẽ thối rễ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nước | thiếu nước cây héo
+2) Chất khoáng | hút từ đất nhờ rễ
+3) Không khí | cần cho hô hấp, quang hợp
+4) Ánh sáng | cần cho quang hợp
+5) Nhiệt độ thích hợp | quá nóng, quá lạnh cây chết
+E: Nước – thiếu nước cây héo; Chất khoáng – hút từ đất nhờ rễ; Không khí – cần cho hô hấp, quang hợp; Ánh sáng – cần cho quang hợp; Nhiệt độ thích hợp – quá nóng, quá lạnh cây chết.
+Q: mc | Động vật thải ra khí gì khi hô hấp?
+A) Ô-xi
+B) Các-bô-níc *
+C) Ni-tơ
+D) Hơi ga
+E: Lấy ô-xi, thải các-bô-níc.
+Q: sa | Quá trình cây tổng hợp chất dinh dưỡng nhờ ánh sáng gọi là gì?
+ANS: quang hợp
+E: Lá cây là nơi quang hợp chủ yếu.
+Q: mc | Khi quang hợp, cây lấy khí gì?
+A) Ô-xi
+B) Ni-tơ
+C) Các-bô-níc *
+D) Hi-đrô
+E: Cây lấy các-bô-níc, thải ô-xi.
+Q: tf | Đúng hay sai?
+a) Giữ ấm mùa đông: che chắn chuồng, đốt đèn sưởi. | Đ
+b) Vệ sinh chuồng trại: vật nuôi lớn nhanh. | S
+c) Tưới nước: vật nuôi lớn nhanh. | S
+d) Tiêm phòng: phòng dịch bệnh. | Đ
+E: Sửa lại – Vệ sinh chuồng trại: phòng bệnh cho vật nuôi; Tưới nước: nhiều hay ít tùy loại cây.
+Q: sa | Con bò ăn cỏ, con hổ ăn thịt. Con nào là động vật ăn thực vật?
+ANS: con bò || bò
+E: Bò ăn cỏ.
+
 ## Chủ đề 4. Nấm
 ### Bài 19. Đặc điểm chung của nấm
+// @soan
+> Nấm rơm, nấm hương, nấm mốc trên bánh mì… Nấm có phải là cây không?
+MT: Nắm được: đặc điểm của nấm; nơi sống.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đặc điểm của nấm
+- Nấm có **hình dạng, kích thước, màu sắc rất đa dạng**: nấm men, nấm mốc rất nhỏ; nấm hương, nấm linh chi lớn hơn.
+- Nấm mũ thường có **mũ nấm, thân nấm, chân nấm**.
+LT: 2. Nơi sống
+- Nấm sống ở nơi **ẩm ướt**: đất ẩm, rơm rạ mục, thân cây gỗ mục, thức ăn, hoa quả, chân tường ẩm.
+LT: 3. Ghi nhớ nhanh
+- **Mũ nấm**: phần phía trên, dạng ô.
+- **Thân nấm**: nâng đỡ mũ nấm.
+- **Chân nấm**: bám vào nơi sống.
+- **Nơi sống**: nơi ẩm, gỗ mục, đất, thức ăn ôi.
+- **Hình dạng**: hình mũ, hình cầu, hình tai….
+HINH: 4-khtn/b19-1.svg | Tóm tắt bằng hình: Mũ nấm, Thân nấm, Chân nấm, Nơi sống, Hình dạng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Mũ nấm”? Nêu một ví dụ.
+B: Nhớ lại: Mũ nấm – phần phía trên, dạng ô.
+KQ: Mũ nấm: phần phía trên, dạng ô.
+GN: Mũ nấm: phần phía trên, dạng ô.
+GN: Thân nấm: nâng đỡ mũ nấm.
+GN: Chân nấm: bám vào nơi sống.
+Q: mc | Nấm thường mọc ở nơi:
+A) Khô nóng
+B) Ẩm ướt *
+C) Đóng băng
+D) Nhiều gió
+E: Độ ẩm cao giúp nấm phát triển.
+Q: mc | Bộ phận nào của nấm rơm giống chiếc ô?
+A) Mũ nấm *
+B) Thân nấm
+C) Chân nấm
+D) Rễ nấm
+E: Mũ nấm ở phía trên.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hình dạng | hình mũ, hình cầu, hình tai…
+2) Thân nấm | nâng đỡ mũ nấm
+3) Mũ nấm | phần phía trên, dạng ô
+4) Nơi sống | nơi ẩm, gỗ mục, đất, thức ăn ôi
+5) Chân nấm | bám vào nơi sống
+E: Hình dạng – hình mũ, hình cầu, hình tai…; Thân nấm – nâng đỡ mũ nấm; Mũ nấm – phần phía trên, dạng ô; Nơi sống – nơi ẩm, gỗ mục, đất, thức ăn ôi; Chân nấm – bám vào nơi sống.
+Q: tf | Đúng hay sai?
+a) Mũ nấm: phần phía trên, dạng ô. | Đ
+b) Thân nấm: nơi ẩm, gỗ mục, đất, thức ăn ôi. | S
+c) Nơi sống: nơi ẩm, gỗ mục, đất, thức ăn ôi. | Đ
+d) Hình dạng: phần phía trên, dạng ô. | S
+E: Sửa lại – Thân nấm: nâng đỡ mũ nấm; Hình dạng: hình mũ, hình cầu, hình tai….
+Q: sa | Trên bánh mì để lâu xuất hiện đốm xanh, đen. Đó là loại nấm gì?
+ANS: nấm mốc || mốc
+E: Nấm mốc làm hỏng thực phẩm.
+
 ### Bài 20. Nấm ăn và nấm trong chế biến thực phẩm
+// @soan
+> Lẩu nấm thơm ngon, bánh mì nở xốp nhờ nấm men. Nấm thật có ích!
+MT: Nắm được: nấm ăn; nấm trong chế biến thực phẩm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nấm ăn
+- Nấm hương, nấm rơm, nấm kim châm, nấm sò, mộc nhĩ… cung cấp **chất đạm, vi-ta-min, chất khoáng, chất xơ**.
+HINH: 4-khtn/b20-1.svg | Các bước làm bánh mì dùng nấm men.
+LT: 2. Nấm trong chế biến thực phẩm
+- **Nấm men** giúp bột bánh mì **nở**, dùng làm rượu, bia. Một số nấm mốc dùng làm **tương**.
+LT: 3. Ghi nhớ nhanh
+- **Nấm ăn**: nấm hương, nấm rơm, nấm đùi gà.
+- **Giá trị**: giàu chất đạm, vi-ta-min, chất khoáng.
+- **Nấm men**: làm bánh mì, rượu, bia.
+- **Nấm mốc có ích**: làm tương.
+HINH: 4-khtn/b20-2.svg | Tóm tắt bằng hình: Nấm ăn, Giá trị, Nấm men, Nấm mốc có ích.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nấm ăn”? Nêu một ví dụ.
+B: Nhớ lại: Nấm ăn – nấm hương, nấm rơm, nấm đùi gà.
+KQ: Nấm ăn: nấm hương, nấm rơm, nấm đùi gà.
+GN: Nấm ăn: nấm hương, nấm rơm, nấm đùi gà.
+GN: Giá trị: giàu chất đạm, vi-ta-min, chất khoáng.
+GN: Nấm men: làm bánh mì, rượu, bia.
+Q: mc | Vì sao bột bánh mì nở xốp?
+A) Nhờ nấm men tạo ra khí *
+B) Nhờ nước lạnh
+C) Nhờ muối
+D) Nhờ đường
+E: Nấm men lên men tạo khí các-bô-níc.
+Q: mc | Nấm nào ăn được?
+A) Nấm độc tán trắng
+B) Nấm độc đỏ
+C) Nấm mọc hoang không rõ loại
+D) Nấm hương *
+E: Chỉ ăn nấm biết chắc là an toàn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nấm ăn | nấm hương, nấm rơm, nấm đùi gà
+2) Nấm mốc có ích | làm tương
+3) Nấm men | làm bánh mì, rượu, bia
+4) Giá trị | giàu chất đạm, vi-ta-min, chất khoáng
+E: Nấm ăn – nấm hương, nấm rơm, nấm đùi gà; Nấm mốc có ích – làm tương; Nấm men – làm bánh mì, rượu, bia; Giá trị – giàu chất đạm, vi-ta-min, chất khoáng.
+Q: tf | Đúng hay sai?
+a) Giá trị: nấm hương, nấm rơm, nấm đùi gà. | S
+b) Nấm mốc có ích: làm tương. | Đ
+c) Nấm men: làm bánh mì, rượu, bia. | Đ
+d) Nấm ăn: làm tương. | S
+E: Sửa lại – Giá trị: giàu chất đạm, vi-ta-min, chất khoáng; Nấm ăn: nấm hương, nấm rơm, nấm đùi gà.
+Q: sa | Loại nấm dùng để làm bánh mì là nấm gì?
+ANS: nấm men || men
+E: Nấm men.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước làm bánh mì dùng nấm men:
+1) Trộn bột mì, nước ấm và nấm men
+2) Nhào bột
+3) Ủ bột cho nở
+4) Nặn bánh và nướng
+E: Khi ủ, nấm men tạo khí làm bột nở.
+
 ### Bài 21. Nấm gây hỏng thực phẩm và nấm độc
+// @soan
+> Hoa quả bị mốc có nên cắt bỏ chỗ mốc rồi ăn tiếp? Nấm lạ trong rừng có hái được không?
+MT: Nắm được: nấm gây hỏng thực phẩm; nấm độc.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nấm gây hỏng thực phẩm
+- Thực phẩm bị mốc có **màu, mùi, vị lạ**, có thể chứa **độc tố**: phải **bỏ đi**, không cắt phần mốc để ăn tiếp.
+- Bảo quản: để nơi khô thoáng, sấy khô, ướp muối, để lạnh, đóng gói kín.
+LT: 2. Nấm độc
+- Nhiều nấm độc **rất giống** nấm ăn được. **Tuyệt đối không ăn nấm lạ, nấm mọc hoang**.
+- Nghi ngộ độc nấm: đưa ngay đến cơ sở y tế, gọi **115**.
+LT: 3. Ghi nhớ nhanh
+- **Nấm mốc**: làm thực phẩm đổi màu, mùi, sinh độc tố.
+- **Bảo quản khô, lạnh**: sấy khô, để tủ lạnh.
+- **Hút chân không**: ngăn nấm mốc phát triển.
+- **Nấm độc**: ăn phải gây ngộ độc, tử vong.
+- **Không ăn nấm lạ**: không tự hái nấm rừng.
+HINH: 4-khtn/b21-1.svg | Tóm tắt bằng hình: Nấm mốc, Bảo quản khô, lạnh, Hút chân không, Nấm độc, Không ăn nấm lạ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nấm mốc”? Nêu một ví dụ.
+B: Nhớ lại: Nấm mốc – làm thực phẩm đổi màu, mùi, sinh độc tố.
+KQ: Nấm mốc: làm thực phẩm đổi màu, mùi, sinh độc tố.
+GN: Nấm mốc: làm thực phẩm đổi màu, mùi, sinh độc tố.
+GN: Bảo quản khô, lạnh: sấy khô, để tủ lạnh.
+GN: Hút chân không: ngăn nấm mốc phát triển.
+Q: mc | Bánh mì có đốm mốc, em nên:
+A) Cắt chỗ mốc rồi ăn
+B) Nướng lại rồi ăn
+C) Bỏ cả chiếc bánh *
+D) Cho bạn ăn
+E: Độc tố của mốc có thể lan khắp bánh.
+Q: mc | Cách nào giúp hạn chế nấm mốc?
+A) Để nơi ẩm thấp
+B) Phun nước lên thực phẩm
+C) Để thực phẩm trong tủ lạnh, nơi khô ráo *
+D) Để hở ngoài trời
+E: Nấm mốc phát triển mạnh khi ẩm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Không ăn nấm lạ | không tự hái nấm rừng
+2) Nấm độc | ăn phải gây ngộ độc, tử vong
+3) Bảo quản khô, lạnh | sấy khô, để tủ lạnh
+4) Nấm mốc | làm thực phẩm đổi màu, mùi, sinh độc tố
+5) Hút chân không | ngăn nấm mốc phát triển
+E: Không ăn nấm lạ – không tự hái nấm rừng; Nấm độc – ăn phải gây ngộ độc, tử vong; Bảo quản khô, lạnh – sấy khô, để tủ lạnh; Nấm mốc – làm thực phẩm đổi màu, mùi, sinh độc tố; Hút chân không – ngăn nấm mốc phát triển.
+Q: tf | Đúng hay sai?
+a) Hút chân không: ngăn nấm mốc phát triển. | Đ
+b) Nấm độc: làm thực phẩm đổi màu, mùi, sinh độc tố. | S
+c) Không ăn nấm lạ: không tự hái nấm rừng. | Đ
+d) Bảo quản khô, lạnh: không tự hái nấm rừng. | S
+E: Sửa lại – Nấm độc: ăn phải gây ngộ độc, tử vong; Bảo quản khô, lạnh: sấy khô, để tủ lạnh.
+Q: sa | Có nên hái nấm lạ trong rừng về nấu ăn không? (có hoặc không)
+ANS: không
+E: Nấm lạ có thể có độc gây chết người.
+
 ### Bài 22. Ôn tập chủ đề Nấm
+// @soan
+> Ôn lại đặc điểm, ích lợi và tác hại của nấm.
+MT: Hệ thống hóa kiến thức: đặc điểm chung của nấm; nấm ăn và nấm trong chế biến thực phẩm; nấm gây hỏng thực phẩm và nấm độc.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Đặc điểm chung của nấm
+- **Mũ nấm**: phần phía trên, dạng ô.
+- **Thân nấm**: nâng đỡ mũ nấm.
+- **Chân nấm**: bám vào nơi sống.
+- **Nơi sống**: nơi ẩm, gỗ mục, đất, thức ăn ôi.
+- **Hình dạng**: hình mũ, hình cầu, hình tai….
+HINH: 4-khtn/b22-1.svg | Tóm tắt bằng hình: Mũ nấm, Thân nấm, Chân nấm, Nơi sống, Hình dạng.
+LT: 2. Nấm ăn và nấm trong chế biến thực phẩm
+- **Nấm ăn**: nấm hương, nấm rơm, nấm đùi gà.
+- **Giá trị**: giàu chất đạm, vi-ta-min, chất khoáng.
+- **Nấm men**: làm bánh mì, rượu, bia.
+- **Nấm mốc có ích**: làm tương.
+HINH: 4-khtn/b22-2.svg | Tóm tắt bằng hình: Nấm ăn, Giá trị, Nấm men, Nấm mốc có ích.
+LT: 3. Nấm gây hỏng thực phẩm và nấm độc
+- **Nấm mốc**: làm thực phẩm đổi màu, mùi, sinh độc tố.
+- **Bảo quản khô, lạnh**: sấy khô, để tủ lạnh.
+- **Hút chân không**: ngăn nấm mốc phát triển.
+- **Nấm độc**: ăn phải gây ngộ độc, tử vong.
+- **Không ăn nấm lạ**: không tự hái nấm rừng.
+HINH: 4-khtn/b22-3.svg | Tóm tắt bằng hình: Nấm mốc, Bảo quản khô, lạnh, Hút chân không, Nấm độc, Không ăn nấm lạ.
+DB: Dạng 1. Đặc điểm chung của nấm
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Nấm ăn và nấm trong chế biến thực phẩm
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Nấm gây hỏng thực phẩm và nấm độc
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Mũ nấm”? Nêu một ví dụ.
+B: Nhớ lại: Mũ nấm – phần phía trên, dạng ô.
+KQ: Mũ nấm: phần phía trên, dạng ô.
+VD: Em hiểu thế nào về “Nấm ăn”? Nêu một ví dụ.
+B: Nhớ lại: Nấm ăn – nấm hương, nấm rơm, nấm đùi gà.
+KQ: Nấm ăn: nấm hương, nấm rơm, nấm đùi gà.
+VD: Em hiểu thế nào về “Nấm mốc”? Nêu một ví dụ.
+B: Nhớ lại: Nấm mốc – làm thực phẩm đổi màu, mùi, sinh độc tố.
+KQ: Nấm mốc: làm thực phẩm đổi màu, mùi, sinh độc tố.
+GN: Mũ nấm: phần phía trên, dạng ô.
+GN: Nấm ăn: nấm hương, nấm rơm, nấm đùi gà.
+GN: Nấm mốc: làm thực phẩm đổi màu, mùi, sinh độc tố.
+Q: mc | Nấm thường mọc ở nơi:
+A) Khô nóng
+B) Ẩm ướt *
+C) Đóng băng
+D) Nhiều gió
+E: Độ ẩm cao giúp nấm phát triển.
+Q: tf | Đúng hay sai?
+a) Giá trị: nấm hương, nấm rơm, nấm đùi gà. | S
+b) Nấm mốc có ích: làm tương. | Đ
+c) Nấm men: làm bánh mì, rượu, bia. | Đ
+d) Nấm ăn: làm tương. | S
+E: Sửa lại – Giá trị: giàu chất đạm, vi-ta-min, chất khoáng; Nấm ăn: nấm hương, nấm rơm, nấm đùi gà.
+Q: sa | Có nên hái nấm lạ trong rừng về nấu ăn không? (có hoặc không)
+ANS: không
+E: Nấm lạ có thể có độc gây chết người.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hình dạng | hình mũ, hình cầu, hình tai…
+2) Thân nấm | nâng đỡ mũ nấm
+3) Mũ nấm | phần phía trên, dạng ô
+4) Nơi sống | nơi ẩm, gỗ mục, đất, thức ăn ôi
+5) Chân nấm | bám vào nơi sống
+E: Hình dạng – hình mũ, hình cầu, hình tai…; Thân nấm – nâng đỡ mũ nấm; Mũ nấm – phần phía trên, dạng ô; Nơi sống – nơi ẩm, gỗ mục, đất, thức ăn ôi; Chân nấm – bám vào nơi sống.
+Q: mc | Vì sao bột bánh mì nở xốp?
+A) Nhờ nấm men tạo ra khí *
+B) Nhờ nước lạnh
+C) Nhờ muối
+D) Nhờ đường
+E: Nấm men lên men tạo khí các-bô-níc.
+Q: sa | Trên bánh mì để lâu xuất hiện đốm xanh, đen. Đó là loại nấm gì?
+ANS: nấm mốc || mốc
+E: Nấm mốc làm hỏng thực phẩm.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước làm bánh mì dùng nấm men:
+1) Trộn bột mì, nước ấm và nấm men
+2) Nhào bột
+3) Ủ bột cho nở
+4) Nặn bánh và nướng
+E: Khi ủ, nấm men tạo khí làm bột nở.
+Q: mc | Nấm nào ăn được?
+A) Nấm độc tán trắng
+B) Nấm độc đỏ
+C) Nấm mọc hoang không rõ loại
+D) Nấm hương *
+E: Chỉ ăn nấm biết chắc là an toàn.
+Q: tf | Đúng hay sai?
+a) Hút chân không: ngăn nấm mốc phát triển. | Đ
+b) Nấm độc: làm thực phẩm đổi màu, mùi, sinh độc tố. | S
+c) Không ăn nấm lạ: không tự hái nấm rừng. | Đ
+d) Bảo quản khô, lạnh: không tự hái nấm rừng. | S
+E: Sửa lại – Nấm độc: ăn phải gây ngộ độc, tử vong; Bảo quản khô, lạnh: sấy khô, để tủ lạnh.
+
 ## Chủ đề 5. Con người và sức khỏe
 ### Bài 23. Vai trò của chất dinh dưỡng với cơ thể
+// @soan
+> Cơm, thịt, rau, dầu ăn… mỗi loại thức ăn cho cơ thể một nhóm chất khác nhau.
+MT: Nắm được: bốn nhóm chất dinh dưỡng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bốn nhóm chất dinh dưỡng
+- **Bột đường**: cung cấp năng lượng. **Đạm**: giúp cơ thể lớn lên, thay tế bào già. **Béo**: giàu năng lượng, giúp hấp thu vi-ta-min A, D, E, K. **Vi-ta-min và khoáng**: tăng sức đề kháng.
+- **Chất xơ và nước** cũng rất cần thiết.
+LT: 2. Ghi nhớ nhanh
+- **Chất bột đường**: cơm, bánh mì, khoai: cho năng lượng.
+- **Chất đạm**: thịt, cá, trứng, đậu: xây dựng cơ thể.
+- **Chất béo**: dầu, mỡ, lạc: dự trữ năng lượng.
+- **Vi-ta-min, chất khoáng**: rau, quả, sữa: phòng bệnh.
+HINH: 4-khtn/b23-1.svg | Tóm tắt bằng hình: Chất bột đường, Chất đạm, Chất béo, Vi-ta-min, chất khoáng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chất bột đường”? Nêu một ví dụ.
+B: Nhớ lại: Chất bột đường – cơm, bánh mì, khoai: cho năng lượng.
+KQ: Chất bột đường: cơm, bánh mì, khoai: cho năng lượng.
+GN: Chất bột đường: cơm, bánh mì, khoai: cho năng lượng.
+GN: Chất đạm: thịt, cá, trứng, đậu: xây dựng cơ thể.
+GN: Chất béo: dầu, mỡ, lạc: dự trữ năng lượng.
+Q: mc | Thức ăn nào giàu chất đạm?
+A) Cơm
+B) Trứng *
+C) Dầu ăn
+D) Rau muống
+E: Trứng, thịt, cá, đậu giàu đạm.
+Q: mc | Nhóm chất nào là nguồn năng lượng chủ yếu hằng ngày?
+A) Chất bột đường *
+B) Vi-ta-min
+C) Chất khoáng
+D) Chất xơ
+E: Cơm, bánh mì, khoai cho năng lượng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chất bột đường | cơm, bánh mì, khoai: cho năng lượng
+2) Vi-ta-min, chất khoáng | rau, quả, sữa: phòng bệnh
+3) Chất đạm | thịt, cá, trứng, đậu: xây dựng cơ thể
+4) Chất béo | dầu, mỡ, lạc: dự trữ năng lượng
+E: Chất bột đường – cơm, bánh mì, khoai: cho năng lượng; Vi-ta-min, chất khoáng – rau, quả, sữa: phòng bệnh; Chất đạm – thịt, cá, trứng, đậu: xây dựng cơ thể; Chất béo – dầu, mỡ, lạc: dự trữ năng lượng.
+Q: tf | Đúng hay sai?
+a) Vi-ta-min, chất khoáng: rau, quả, sữa: phòng bệnh. | Đ
+b) Chất béo: thịt, cá, trứng, đậu: xây dựng cơ thể. | S
+c) Chất bột đường: cơm, bánh mì, khoai: cho năng lượng. | Đ
+d) Chất đạm: rau, quả, sữa: phòng bệnh. | S
+E: Sửa lại – Chất béo: dầu, mỡ, lạc: dự trữ năng lượng; Chất đạm: thịt, cá, trứng, đậu: xây dựng cơ thể.
+Q: sa | Cà rốt, gấc giàu vi-ta-min gì, tốt cho mắt?
+ANS: A || vi-ta-min A || vitamin A
+E: Vi-ta-min A giúp mắt sáng.
+
 ### Bài 24. Chế độ ăn uống cân bằng
+// @soan
+> Tháp dinh dưỡng cho biết nên ăn nhiều gì, ăn ít gì. Bữa ăn của em đã cân đối chưa?
+MT: Nắm được: vì sao phải ăn phối hợp nhiều loại thức ăn?; bữa ăn cân bằng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao phải ăn phối hợp nhiều loại thức ăn?
+- **Không có thức ăn nào** cung cấp đủ mọi chất dinh dưỡng, nên cần ăn **phối hợp nhiều loại** và thường xuyên **đổi món**.
+LT: 2. Bữa ăn cân bằng
+- Có đủ **bốn nhóm chất**, tỉ lệ hợp lí; kết hợp đạm động vật và đạm thực vật; ăn ít đường, muối.
+LT: 3. Ghi nhớ nhanh
+- **Ăn đủ**: rau, quả, ngũ cốc.
+- **Ăn vừa phải**: thịt, cá, trứng, sữa.
+- **Ăn có mức độ**: dầu, mỡ.
+- **Ăn ít, hạn chế**: đường, muối.
+- **Uống đủ nước**: khoảng 1,3 – 1,5 lít mỗi ngày (6 – 11 tuổi).
+HINH: 4-khtn/b24-1.svg | Tóm tắt bằng hình: Ăn đủ, Ăn vừa phải, Ăn có mức độ, Ăn ít, hạn chế, Uống đủ nước.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Ăn đủ”? Nêu một ví dụ.
+B: Nhớ lại: Ăn đủ – rau, quả, ngũ cốc.
+KQ: Ăn đủ: rau, quả, ngũ cốc.
+GN: Ăn đủ: rau, quả, ngũ cốc.
+GN: Ăn vừa phải: thịt, cá, trứng, sữa.
+GN: Ăn có mức độ: dầu, mỡ.
+Q: mc | Theo tháp dinh dưỡng, loại nào cần ăn ít nhất?
+A) Đường, muối *
+B) Rau
+C) Quả
+D) Cơm
+E: Đường, muối ở đỉnh tháp.
+Q: mc | Bữa ăn nào cân bằng hơn?
+A) Mì tôm và nước ngọt
+B) Chỉ có thịt rán
+C) Bánh kẹo
+D) Cơm, cá kho, canh rau, quả chuối *
+E: Đủ bốn nhóm chất.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Uống đủ nước | khoảng 1,3 – 1,5 lít mỗi ngày (6 – 11 tuổi)
+2) Ăn vừa phải | thịt, cá, trứng, sữa
+3) Ăn đủ | rau, quả, ngũ cốc
+4) Ăn có mức độ | dầu, mỡ
+5) Ăn ít, hạn chế | đường, muối
+E: Uống đủ nước – khoảng 1,3 – 1,5 lít mỗi ngày (6 – 11 tuổi); Ăn vừa phải – thịt, cá, trứng, sữa; Ăn đủ – rau, quả, ngũ cốc; Ăn có mức độ – dầu, mỡ; Ăn ít, hạn chế – đường, muối.
+Q: tf | Đúng hay sai?
+a) Ăn vừa phải: khoảng 1,3 – 1,5 lít mỗi ngày (6 – 11 tuổi). | S
+b) Uống đủ nước: dầu, mỡ. | S
+c) Ăn có mức độ: dầu, mỡ. | Đ
+d) Ăn đủ: rau, quả, ngũ cốc. | Đ
+E: Sửa lại – Ăn vừa phải: thịt, cá, trứng, sữa; Uống đủ nước: khoảng 1,3 – 1,5 lít mỗi ngày (6 – 11 tuổi).
+Q: sa | Có nên chỉ ăn thịt mà không ăn rau không? (có hoặc không)
+ANS: không
+E: Cần ăn phối hợp nhiều loại.
+TL: Lập thực đơn một ngày cân bằng cho gia đình em.
+MAU: Sáng: bún thịt, một cốc sữa.
+MAU: Trưa: cơm, thịt kho, rau luộc, dưa hấu.
+MAU: Tối: cơm, cá rán, canh bí, chuối.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 25. Một số bệnh liên quan đến dinh dưỡng
+// @soan
+> Thừa cân, còi cọc, bướu cổ, thiếu máu… có thể do ăn uống chưa đúng cách.
+MT: Nắm được: dấu hiệu và nguyên nhân; cách phòng tránh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dấu hiệu và nguyên nhân
+- **Béo phì**: cân nặng vượt chuẩn, mỡ nhiều ở bụng, eo. **Thấp còi**: thấp, nhẹ cân so với tuổi. **Thiếu máu**: da xanh, mệt mỏi, kém tập trung.
+LT: 2. Cách phòng tránh
+- Ăn đủ chất, cân đối; hạn chế đồ ngọt, đồ chiên rán; vận động ít nhất 60 phút mỗi ngày; đi khám sức khỏe định kì.
+LT: 3. Ghi nhớ nhanh
+- **Thừa cân béo phì**: ăn quá nhiều, ít vận động.
+- **Suy dinh dưỡng thấp còi**: ăn thiếu chất, thiếu đạm.
+- **Thiếu máu thiếu sắt**: ăn thiếu chất sắt.
+- **Phòng bệnh**: ăn cân bằng, vận động, theo dõi cân nặng.
+HINH: 4-khtn/b25-1.svg | Tóm tắt bằng hình: Thừa cân béo phì, Suy dinh dưỡng thấp còi, Thiếu máu thiếu sắt, Phòng bệnh.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thừa cân béo phì”? Nêu một ví dụ.
+B: Nhớ lại: Thừa cân béo phì – ăn quá nhiều, ít vận động.
+KQ: Thừa cân béo phì: ăn quá nhiều, ít vận động.
+GN: Thừa cân béo phì: ăn quá nhiều, ít vận động.
+GN: Suy dinh dưỡng thấp còi: ăn thiếu chất, thiếu đạm.
+GN: Thiếu máu thiếu sắt: ăn thiếu chất sắt.
+Q: mc | Nguyên nhân thường gặp của béo phì là:
+A) Ăn nhiều đồ ngọt, dầu mỡ và ít vận động *
+B) Ăn nhiều rau
+C) Uống đủ nước
+D) Ngủ đúng giờ
+E: Năng lượng nạp vào nhiều hơn tiêu hao.
+Q: mc | Thức ăn giàu chất sắt giúp phòng thiếu máu:
+A) Nước ngọt
+B) Kẹo
+C) Thịt bò, gan, rau dền *
+D) Bánh quy
+E: Sắt cần để tạo máu.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thừa cân béo phì | ăn quá nhiều, ít vận động
+2) Suy dinh dưỡng thấp còi | ăn thiếu chất, thiếu đạm
+3) Phòng bệnh | ăn cân bằng, vận động, theo dõi cân nặng
+4) Thiếu máu thiếu sắt | ăn thiếu chất sắt
+E: Thừa cân béo phì – ăn quá nhiều, ít vận động; Suy dinh dưỡng thấp còi – ăn thiếu chất, thiếu đạm; Phòng bệnh – ăn cân bằng, vận động, theo dõi cân nặng; Thiếu máu thiếu sắt – ăn thiếu chất sắt.
+Q: tf | Đúng hay sai?
+a) Phòng bệnh: ăn cân bằng, vận động, theo dõi cân nặng. | Đ
+b) Suy dinh dưỡng thấp còi: ăn quá nhiều, ít vận động. | S
+c) Thiếu máu thiếu sắt: ăn quá nhiều, ít vận động. | S
+d) Thừa cân béo phì: ăn quá nhiều, ít vận động. | Đ
+E: Sửa lại – Suy dinh dưỡng thấp còi: ăn thiếu chất, thiếu đạm; Thiếu máu thiếu sắt: ăn thiếu chất sắt.
+Q: sa | Nên vận động ít nhất bao nhiêu phút mỗi ngày?
+ANS: 60 || 60 phút
+E: Trẻ em nên vận động ít nhất 60 phút mỗi ngày.
+
 ### Bài 26. Thực phẩm an toàn
+// @soan
+> Vì sao phải ăn chín uống sôi? Chọn thực phẩm thế nào để không bị đau bụng?
+MT: Nắm được: thực phẩm an toàn; biện pháp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Thực phẩm an toàn
+- Được nuôi trồng, chế biến, bảo quản **hợp vệ sinh**; không chứa vi khuẩn, chất độc hại; **còn hạn sử dụng**.
+HINH: 4-khtn/b26-1.svg | Các bước chuẩn bị bữa ăn an toàn.
+LT: 2. Biện pháp
+- Chọn thực phẩm tươi; rửa sạch; nấu chín; bảo quản đúng cách; rửa tay và dụng cụ.
+LT: 3. Ghi nhớ nhanh
+- **Thực phẩm an toàn**: tươi sạch, rõ nguồn gốc, còn hạn dùng.
+- **Ngộ độc thực phẩm**: đau bụng, nôn, tiêu chảy.
+- **Để riêng sống – chín**: không lẫn vi khuẩn.
+- **Ăn chín, uống sôi**: diệt vi khuẩn.
+- **Đọc nhãn mác**: xem hạn sử dụng.
+HINH: 4-khtn/b26-2.svg | Tóm tắt bằng hình: Thực phẩm an toàn, Ngộ độc thực phẩm, Để riêng sống – chín, Ăn chín, uống sôi, Đọc nhãn mác.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thực phẩm an toàn”? Nêu một ví dụ.
+B: Nhớ lại: Thực phẩm an toàn – tươi sạch, rõ nguồn gốc, còn hạn dùng.
+KQ: Thực phẩm an toàn: tươi sạch, rõ nguồn gốc, còn hạn dùng.
+GN: Thực phẩm an toàn: tươi sạch, rõ nguồn gốc, còn hạn dùng.
+GN: Ngộ độc thực phẩm: đau bụng, nôn, tiêu chảy.
+GN: Để riêng sống – chín: không lẫn vi khuẩn.
+Q: mc | Dấu hiệu của cá tươi là:
+A) Mắt đục, mùi hôi
+B) Mắt trong, mang đỏ *
+C) Thịt nhũn
+D) Mang màu xám
+E: Cá tươi mắt trong, mang đỏ hồng.
+Q: mc | Đồ hộp bị phồng nắp, em nên:
+A) Đun lại rồi ăn
+B) Bỏ đi, không ăn *
+C) Ăn ngay cho hết
+D) Cho vào tủ lạnh
+E: Hộp phồng là dấu hiệu bị hỏng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thực phẩm an toàn | tươi sạch, rõ nguồn gốc, còn hạn dùng
+2) Ăn chín, uống sôi | diệt vi khuẩn
+3) Đọc nhãn mác | xem hạn sử dụng
+4) Ngộ độc thực phẩm | đau bụng, nôn, tiêu chảy
+5) Để riêng sống – chín | không lẫn vi khuẩn
+E: Thực phẩm an toàn – tươi sạch, rõ nguồn gốc, còn hạn dùng; Ăn chín, uống sôi – diệt vi khuẩn; Đọc nhãn mác – xem hạn sử dụng; Ngộ độc thực phẩm – đau bụng, nôn, tiêu chảy; Để riêng sống – chín – không lẫn vi khuẩn.
+Q: tf | Đúng hay sai?
+a) Đọc nhãn mác: đau bụng, nôn, tiêu chảy. | S
+b) Để riêng sống – chín: không lẫn vi khuẩn. | Đ
+c) Ăn chín, uống sôi: diệt vi khuẩn. | Đ
+d) Thực phẩm an toàn: không lẫn vi khuẩn. | S
+E: Sửa lại – Đọc nhãn mác: xem hạn sử dụng; Thực phẩm an toàn: tươi sạch, rõ nguồn gốc, còn hạn dùng.
+Q: sa | Trước khi mua sữa, em cần xem ngày gì trên vỏ hộp?
+ANS: hạn sử dụng || hạn dùng
+E: Không dùng thực phẩm quá hạn.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước chuẩn bị bữa ăn an toàn:
+1) Chọn mua thực phẩm tươi, rõ nguồn gốc
+2) Rửa sạch thực phẩm và tay
+3) Nấu chín kĩ
+4) Ăn ngay, đậy kín và cất tủ lạnh phần còn lại
+E: Chọn – rửa – nấu – bảo quản.
+
 ### Bài 27. Phòng tránh đuối nước
+// @soan
+> Mùa hè đi bơi thật thích, nhưng đuối nước rất nguy hiểm. Em cần nhớ những quy tắc nào?
+MT: Nắm được: việc nên và không nên làm; khi thấy người đuối nước.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Việc nên và không nên làm
+- **Nên**: học bơi; bơi nơi an toàn, có người lớn; mặc áo phao khi đi thuyền; đậy nắp giếng, bể nước.
+- **Không nên**: tự ý ra ao hồ, sông suối; bơi khi vừa ăn no, đang ra mồ hôi, trời giông bão.
+HINH: 4-khtn/b27-1.svg | Khi thấy bạn bị đuối nước.
+LT: 2. Khi thấy người đuối nước
+- **Kêu cứu thật to**, gọi người lớn, **ném phao, gậy dài** cho nạn nhân bám; **không nhảy xuống** nếu không được huấn luyện cứu hộ.
+LT: 3. Ghi nhớ nhanh
+- **Không chơi gần nước**: ao, hồ, sông, giếng không có rào.
+- **Bơi có người lớn**: ở nơi có cứu hộ.
+- **Mặc áo phao**: khi đi thuyền, tập bơi.
+- **Khởi động trước khi bơi**: tránh chuột rút.
+- **Gọi người giúp**: ném phao, sào.
+- ** không tự nhảy xuống**: 📣.
+HINH: 4-khtn/b27-2.svg | Tóm tắt bằng hình: Không chơi gần nước, Bơi có người lớn, Mặc áo phao, Khởi động trước khi bơi, Gọi người giúp,  không tự nhảy xuống.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Không chơi gần nước”? Nêu một ví dụ.
+B: Nhớ lại: Không chơi gần nước – ao, hồ, sông, giếng không có rào.
+KQ: Không chơi gần nước: ao, hồ, sông, giếng không có rào.
+GN: Không chơi gần nước: ao, hồ, sông, giếng không có rào.
+GN: Bơi có người lớn: ở nơi có cứu hộ.
+GN: Mặc áo phao: khi đi thuyền, tập bơi.
+Q: mc | Trước khi xuống bể bơi cần:
+A) Ăn thật no
+B) Chạy cho ra mồ hôi
+C) Nhảy ngay xuống chỗ sâu
+D) Khởi động kĩ *
+E: Khởi động giúp tránh chuột rút.
+Q: mc | Bạn rủ ra sông tắm khi không có người lớn, em nên:
+A) Đi cùng cho vui
+B) Từ chối và khuyên bạn không đi *
+C) Đứng trên bờ xem
+D) Rủ thêm bạn
+E: Rất dễ đuối nước.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mặc áo phao | khi đi thuyền, tập bơi
+2)  không tự nhảy xuống | 📣
+3) Khởi động trước khi bơi | tránh chuột rút
+4) Gọi người giúp | ném phao, sào
+5) Không chơi gần nước | ao, hồ, sông, giếng không có rào
+E: Mặc áo phao – khi đi thuyền, tập bơi;  không tự nhảy xuống – 📣; Khởi động trước khi bơi – tránh chuột rút; Gọi người giúp – ném phao, sào; Không chơi gần nước – ao, hồ, sông, giếng không có rào.
+Q: tf | Đúng hay sai?
+a) Không chơi gần nước: 📣. | S
+b) Mặc áo phao: tránh chuột rút. | S
+c) Bơi có người lớn: ở nơi có cứu hộ. | Đ
+d)  không tự nhảy xuống: 📣. | Đ
+E: Sửa lại – Không chơi gần nước: ao, hồ, sông, giếng không có rào; Mặc áo phao: khi đi thuyền, tập bơi.
+Q: sa | Khi đi thuyền, em phải mặc gì để an toàn?
+ANS: áo phao
+E: Áo phao giúp nổi trên mặt nước.
+Q: ord | Sắp xếp theo đúng thứ tự – Khi thấy bạn bị đuối nước:
+1) Kêu cứu thật to
+2) Ném phao, dây hoặc đưa sào dài cho bạn bám
+3) Gọi người lớn, gọi 115
+4) Ở lại chỉ chỗ cho người đến cứu
+E: Không tự ý nhảy xuống nước cứu bạn.
+
 ### Bài 28. Ôn tập chủ đề Con người và sức khỏe
+// @soan
+> Ôn lại dinh dưỡng, an toàn thực phẩm và phòng tránh đuối nước.
+MT: Hệ thống hóa kiến thức: vai trò của chất dinh dưỡng với cơ thể; chế độ ăn uống cân bằng; một số bệnh liên quan đến dinh dưỡng; thực phẩm an toàn; phòng tránh đuối nước.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Vai trò của chất dinh dưỡng với cơ thể
+- **Chất bột đường**: cơm, bánh mì, khoai: cho năng lượng.
+- **Chất đạm**: thịt, cá, trứng, đậu: xây dựng cơ thể.
+- **Chất béo**: dầu, mỡ, lạc: dự trữ năng lượng.
+- **Vi-ta-min, chất khoáng**: rau, quả, sữa: phòng bệnh.
+HINH: 4-khtn/b28-1.svg | Tóm tắt bằng hình: Chất bột đường, Chất đạm, Chất béo, Vi-ta-min, chất khoáng.
+LT: 2. Chế độ ăn uống cân bằng
+- **Ăn đủ**: rau, quả, ngũ cốc.
+- **Ăn vừa phải**: thịt, cá, trứng, sữa.
+- **Ăn có mức độ**: dầu, mỡ.
+- **Ăn ít, hạn chế**: đường, muối.
+- **Uống đủ nước**: khoảng 1,3 – 1,5 lít mỗi ngày (6 – 11 tuổi).
+HINH: 4-khtn/b28-2.svg | Tóm tắt bằng hình: Ăn đủ, Ăn vừa phải, Ăn có mức độ, Ăn ít, hạn chế, Uống đủ nước.
+LT: 3. Một số bệnh liên quan đến dinh dưỡng
+- **Thừa cân béo phì**: ăn quá nhiều, ít vận động.
+- **Suy dinh dưỡng thấp còi**: ăn thiếu chất, thiếu đạm.
+- **Thiếu máu thiếu sắt**: ăn thiếu chất sắt.
+- **Phòng bệnh**: ăn cân bằng, vận động, theo dõi cân nặng.
+HINH: 4-khtn/b28-3.svg | Tóm tắt bằng hình: Thừa cân béo phì, Suy dinh dưỡng thấp còi, Thiếu máu thiếu sắt, Phòng bệnh.
+LT: 4. Thực phẩm an toàn
+- **Thực phẩm an toàn**: tươi sạch, rõ nguồn gốc, còn hạn dùng.
+- **Ngộ độc thực phẩm**: đau bụng, nôn, tiêu chảy.
+- **Để riêng sống – chín**: không lẫn vi khuẩn.
+- **Ăn chín, uống sôi**: diệt vi khuẩn.
+- **Đọc nhãn mác**: xem hạn sử dụng.
+LT: 5. Phòng tránh đuối nước
+- **Không chơi gần nước**: ao, hồ, sông, giếng không có rào.
+- **Bơi có người lớn**: ở nơi có cứu hộ.
+- **Mặc áo phao**: khi đi thuyền, tập bơi.
+- **Khởi động trước khi bơi**: tránh chuột rút.
+- **Gọi người giúp**: ném phao, sào.
+DB: Dạng 1. Vai trò của chất dinh dưỡng với cơ thể
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Chế độ ăn uống cân bằng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Một số bệnh liên quan đến dinh dưỡng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Thực phẩm an toàn
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Chất bột đường”? Nêu một ví dụ.
+B: Nhớ lại: Chất bột đường – cơm, bánh mì, khoai: cho năng lượng.
+KQ: Chất bột đường: cơm, bánh mì, khoai: cho năng lượng.
+VD: Em hiểu thế nào về “Ăn đủ”? Nêu một ví dụ.
+B: Nhớ lại: Ăn đủ – rau, quả, ngũ cốc.
+KQ: Ăn đủ: rau, quả, ngũ cốc.
+VD: Em hiểu thế nào về “Thừa cân béo phì”? Nêu một ví dụ.
+B: Nhớ lại: Thừa cân béo phì – ăn quá nhiều, ít vận động.
+KQ: Thừa cân béo phì: ăn quá nhiều, ít vận động.
+GN: Chất bột đường: cơm, bánh mì, khoai: cho năng lượng.
+GN: Ăn đủ: rau, quả, ngũ cốc.
+GN: Thừa cân béo phì: ăn quá nhiều, ít vận động.
+GN: Thực phẩm an toàn: tươi sạch, rõ nguồn gốc, còn hạn dùng.
+Q: mc | Thức ăn nào giàu chất đạm?
+A) Cơm
+B) Trứng *
+C) Dầu ăn
+D) Rau muống
+E: Trứng, thịt, cá, đậu giàu đạm.
+Q: tf | Đúng hay sai?
+a) Ăn vừa phải: khoảng 1,3 – 1,5 lít mỗi ngày (6 – 11 tuổi). | S
+b) Uống đủ nước: dầu, mỡ. | S
+c) Ăn có mức độ: dầu, mỡ. | Đ
+d) Ăn đủ: rau, quả, ngũ cốc. | Đ
+E: Sửa lại – Ăn vừa phải: thịt, cá, trứng, sữa; Uống đủ nước: khoảng 1,3 – 1,5 lít mỗi ngày (6 – 11 tuổi).
+Q: sa | Nên vận động ít nhất bao nhiêu phút mỗi ngày?
+ANS: 60 || 60 phút
+E: Trẻ em nên vận động ít nhất 60 phút mỗi ngày.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thực phẩm an toàn | tươi sạch, rõ nguồn gốc, còn hạn dùng
+2) Ăn chín, uống sôi | diệt vi khuẩn
+3) Đọc nhãn mác | xem hạn sử dụng
+4) Ngộ độc thực phẩm | đau bụng, nôn, tiêu chảy
+5) Để riêng sống – chín | không lẫn vi khuẩn
+E: Thực phẩm an toàn – tươi sạch, rõ nguồn gốc, còn hạn dùng; Ăn chín, uống sôi – diệt vi khuẩn; Đọc nhãn mác – xem hạn sử dụng; Ngộ độc thực phẩm – đau bụng, nôn, tiêu chảy; Để riêng sống – chín – không lẫn vi khuẩn.
+Q: mc | Trước khi xuống bể bơi cần:
+A) Ăn thật no
+B) Chạy cho ra mồ hôi
+C) Nhảy ngay xuống chỗ sâu
+D) Khởi động kĩ *
+E: Khởi động giúp tránh chuột rút.
+Q: sa | Cà rốt, gấc giàu vi-ta-min gì, tốt cho mắt?
+ANS: A || vi-ta-min A || vitamin A
+E: Vi-ta-min A giúp mắt sáng.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước chuẩn bị bữa ăn an toàn:
+1) Chọn mua thực phẩm tươi, rõ nguồn gốc
+2) Rửa sạch thực phẩm và tay
+3) Nấu chín kĩ
+4) Ăn ngay, đậy kín và cất tủ lạnh phần còn lại
+E: Chọn – rửa – nấu – bảo quản.
+Q: mc | Nguyên nhân thường gặp của béo phì là:
+A) Ăn nhiều đồ ngọt, dầu mỡ và ít vận động *
+B) Ăn nhiều rau
+C) Uống đủ nước
+D) Ngủ đúng giờ
+E: Năng lượng nạp vào nhiều hơn tiêu hao.
+Q: tf | Đúng hay sai?
+a) Đọc nhãn mác: đau bụng, nôn, tiêu chảy. | S
+b) Để riêng sống – chín: không lẫn vi khuẩn. | Đ
+c) Ăn chín, uống sôi: diệt vi khuẩn. | Đ
+d) Thực phẩm an toàn: không lẫn vi khuẩn. | S
+E: Sửa lại – Đọc nhãn mác: xem hạn sử dụng; Thực phẩm an toàn: tươi sạch, rõ nguồn gốc, còn hạn dùng.
+TL: Lập thực đơn một ngày cân bằng cho gia đình em.
+MAU: Sáng: bún thịt, một cốc sữa.
+MAU: Trưa: cơm, thịt kho, rau luộc, dưa hấu.
+MAU: Tối: cơm, cá rán, canh bí, chuối.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chủ đề 6. Sinh vật và môi trường
 ### Bài 29. Chuỗi thức ăn trong tự nhiên
+// @soan
+> Cỏ → thỏ → cáo. Trong tự nhiên, sinh vật này là thức ăn của sinh vật kia.
+MT: Nắm được: chuỗi thức ăn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chuỗi thức ăn
+- **Chuỗi thức ăn** là mối liên hệ về thức ăn giữa các sinh vật, viết bằng **mũi tên**: cỏ → châu chấu → ếch → rắn.
+- Đọc: cỏ là thức ăn của châu chấu, châu chấu là thức ăn của ếch…
+HINH: 4-khtn/b29-1.svg | Chuỗi thức ăn trên cánh đồng.
+LT: 2. Ghi nhớ nhanh
+- **Chuỗi thức ăn**: các sinh vật nối với nhau qua quan hệ thức ăn.
+- **Mũi tên**: chỉ từ thức ăn đến sinh vật ăn nó.
+- **Thực vật**: thường đứng đầu chuỗi.
+- **Động vật ăn cỏ**: châu chấu, thỏ, bò.
+- **Động vật ăn thịt**: rắn, cáo, đại bàng.
+HINH: 4-khtn/b29-2.svg | Tóm tắt bằng hình: Chuỗi thức ăn, Mũi tên, Thực vật, Động vật ăn cỏ, Động vật ăn thịt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chuỗi thức ăn”? Nêu một ví dụ.
+B: Nhớ lại: Chuỗi thức ăn – các sinh vật nối với nhau qua quan hệ thức ăn.
+KQ: Chuỗi thức ăn: các sinh vật nối với nhau qua quan hệ thức ăn.
+GN: Chuỗi thức ăn: các sinh vật nối với nhau qua quan hệ thức ăn.
+GN: Mũi tên: chỉ từ thức ăn đến sinh vật ăn nó.
+GN: Thực vật: thường đứng đầu chuỗi.
+Q: mc | Trong chuỗi: cỏ → châu chấu → ếch → rắn, ếch ăn gì?
+A) Cỏ
+B) Châu chấu *
+C) Rắn
+D) Đại bàng
+E: Châu chấu là thức ăn của ếch.
+Q: mc | Chuỗi thức ăn nào viết đúng?
+A) Rau → sâu → chim sâu *
+B) Chim sâu → sâu → rau
+C) Sâu → rau → chim sâu
+D) Chim → rau → sâu
+E: Mũi tên chỉ từ thức ăn đến loài ăn nó.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chuỗi thức ăn | các sinh vật nối với nhau qua quan hệ thức ăn
+2) Động vật ăn cỏ | châu chấu, thỏ, bò
+3) Mũi tên | chỉ từ thức ăn đến sinh vật ăn nó
+4) Thực vật | thường đứng đầu chuỗi
+5) Động vật ăn thịt | rắn, cáo, đại bàng
+E: Chuỗi thức ăn – các sinh vật nối với nhau qua quan hệ thức ăn; Động vật ăn cỏ – châu chấu, thỏ, bò; Mũi tên – chỉ từ thức ăn đến sinh vật ăn nó; Thực vật – thường đứng đầu chuỗi; Động vật ăn thịt – rắn, cáo, đại bàng.
+Q: tf | Đúng hay sai?
+a) Động vật ăn thịt: châu chấu, thỏ, bò. | S
+b) Thực vật: thường đứng đầu chuỗi. | Đ
+c) Động vật ăn cỏ: chỉ từ thức ăn đến sinh vật ăn nó. | S
+d) Chuỗi thức ăn: các sinh vật nối với nhau qua quan hệ thức ăn. | Đ
+E: Sửa lại – Động vật ăn thịt: rắn, cáo, đại bàng; Động vật ăn cỏ: châu chấu, thỏ, bò.
+Q: sa | Trong chuỗi: rong → cá nhỏ → cá lớn, sinh vật nào đứng đầu?
+ANS: rong
+E: Thực vật thường đứng đầu chuỗi.
+Q: ord | Sắp xếp theo đúng thứ tự – Chuỗi thức ăn trên cánh đồng:
+1) Lúa
+2) Chuột đồng
+3) Rắn
+4) Đại bàng
+E: Lúa → chuột → rắn → đại bàng.
+
 ### Bài 30. Vai trò của thực vật trong chuỗi thức ăn
+// @soan
+> Nếu không còn thực vật, chuyện gì sẽ xảy ra với các loài động vật và con người?
+MT: Nắm được: vai trò của thực vật; giữ cân bằng chuỗi thức ăn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vai trò của thực vật
+- Thực vật **tự tổng hợp** chất dinh dưỡng nên là **nguồn thức ăn** trực tiếp hoặc gián tiếp của động vật và con người.
+LT: 2. Giữ cân bằng chuỗi thức ăn
+- Khai thác hợp lí, trồng cây, bảo vệ rừng, không săn bắt động vật hoang dã, không lạm dụng thuốc trừ sâu.
+LT: 3. Ghi nhớ nhanh
+- **Sinh vật sản xuất**: thực vật tự tổng hợp chất dinh dưỡng.
+- **Mở đầu chuỗi thức ăn**: nguồn thức ăn cho động vật.
+- **Cung cấp ô-xi**: cho người và động vật thở.
+- **Giữ cân bằng**: mất một mắt xích ảnh hưởng cả chuỗi.
+HINH: 4-khtn/b30-1.svg | Tóm tắt bằng hình: Sinh vật sản xuất, Mở đầu chuỗi thức ăn, Cung cấp ô-xi, Giữ cân bằng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Sinh vật sản xuất”? Nêu một ví dụ.
+B: Nhớ lại: Sinh vật sản xuất – thực vật tự tổng hợp chất dinh dưỡng.
+KQ: Sinh vật sản xuất: thực vật tự tổng hợp chất dinh dưỡng.
+GN: Sinh vật sản xuất: thực vật tự tổng hợp chất dinh dưỡng.
+GN: Mở đầu chuỗi thức ăn: nguồn thức ăn cho động vật.
+GN: Cung cấp ô-xi: cho người và động vật thở.
+Q: mc | Nếu rắn bị bắt hết, số chuột đồng sẽ:
+A) Tăng lên, phá hoại mùa màng *
+B) Giảm đi
+C) Không đổi
+D) Biến mất
+E: Rắn ăn chuột, mất rắn thì chuột tăng.
+Q: mc | Con hổ ăn hươu, hươu ăn lá cây. Thực vật là thức ăn … của hổ:
+A) Trực tiếp
+B) Gián tiếp *
+C) Duy nhất
+D) Không liên quan
+E: Hổ sống nhờ hươu, hươu sống nhờ thực vật.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cung cấp ô-xi | cho người và động vật thở
+2) Mở đầu chuỗi thức ăn | nguồn thức ăn cho động vật
+3) Sinh vật sản xuất | thực vật tự tổng hợp chất dinh dưỡng
+4) Giữ cân bằng | mất một mắt xích ảnh hưởng cả chuỗi
+E: Cung cấp ô-xi – cho người và động vật thở; Mở đầu chuỗi thức ăn – nguồn thức ăn cho động vật; Sinh vật sản xuất – thực vật tự tổng hợp chất dinh dưỡng; Giữ cân bằng – mất một mắt xích ảnh hưởng cả chuỗi.
+Q: tf | Đúng hay sai?
+a) Mở đầu chuỗi thức ăn: nguồn thức ăn cho động vật. | Đ
+b) Giữ cân bằng: mất một mắt xích ảnh hưởng cả chuỗi. | Đ
+c) Cung cấp ô-xi: mất một mắt xích ảnh hưởng cả chuỗi. | S
+d) Sinh vật sản xuất: cho người và động vật thở. | S
+E: Sửa lại – Cung cấp ô-xi: cho người và động vật thở; Sinh vật sản xuất: thực vật tự tổng hợp chất dinh dưỡng.
+Q: sa | Sinh vật nào tự tổng hợp được chất dinh dưỡng: thực vật hay động vật?
+ANS: thực vật
+E: Nhờ quang hợp.
+
 ### Bài 31. Ôn tập chủ đề Sinh vật và môi trường
+// @soan
+> Ôn lại chuỗi thức ăn và vai trò của thực vật.
+MT: Hệ thống hóa kiến thức: chuỗi thức ăn trong tự nhiên; vai trò của thực vật trong chuỗi thức ăn.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Chuỗi thức ăn trong tự nhiên
+- **Chuỗi thức ăn**: các sinh vật nối với nhau qua quan hệ thức ăn.
+- **Mũi tên**: chỉ từ thức ăn đến sinh vật ăn nó.
+- **Thực vật**: thường đứng đầu chuỗi.
+- **Động vật ăn cỏ**: châu chấu, thỏ, bò.
+- **Động vật ăn thịt**: rắn, cáo, đại bàng.
+HINH: 4-khtn/b31-1.svg | Tóm tắt bằng hình: Chuỗi thức ăn, Mũi tên, Thực vật, Động vật ăn cỏ, Động vật ăn thịt.
+LT: 2. Vai trò của thực vật trong chuỗi thức ăn
+- **Sinh vật sản xuất**: thực vật tự tổng hợp chất dinh dưỡng.
+- **Mở đầu chuỗi thức ăn**: nguồn thức ăn cho động vật.
+- **Cung cấp ô-xi**: cho người và động vật thở.
+- **Giữ cân bằng**: mất một mắt xích ảnh hưởng cả chuỗi.
+HINH: 4-khtn/b31-2.svg | Tóm tắt bằng hình: Sinh vật sản xuất, Mở đầu chuỗi thức ăn, Cung cấp ô-xi, Giữ cân bằng.
+DB: Dạng 1. Chuỗi thức ăn trong tự nhiên
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vai trò của thực vật trong chuỗi thức ăn
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Chuỗi thức ăn”? Nêu một ví dụ.
+B: Nhớ lại: Chuỗi thức ăn – các sinh vật nối với nhau qua quan hệ thức ăn.
+KQ: Chuỗi thức ăn: các sinh vật nối với nhau qua quan hệ thức ăn.
+VD: Em hiểu thế nào về “Sinh vật sản xuất”? Nêu một ví dụ.
+B: Nhớ lại: Sinh vật sản xuất – thực vật tự tổng hợp chất dinh dưỡng.
+KQ: Sinh vật sản xuất: thực vật tự tổng hợp chất dinh dưỡng.
+GN: Chuỗi thức ăn: các sinh vật nối với nhau qua quan hệ thức ăn.
+GN: Sinh vật sản xuất: thực vật tự tổng hợp chất dinh dưỡng.
+Q: mc | Chuỗi thức ăn nào viết đúng?
+A) Rau → sâu → chim sâu *
+B) Chim sâu → sâu → rau
+C) Sâu → rau → chim sâu
+D) Chim → rau → sâu
+E: Mũi tên chỉ từ thức ăn đến loài ăn nó.
+Q: tf | Đúng hay sai?
+a) Mở đầu chuỗi thức ăn: nguồn thức ăn cho động vật. | Đ
+b) Giữ cân bằng: mất một mắt xích ảnh hưởng cả chuỗi. | Đ
+c) Cung cấp ô-xi: mất một mắt xích ảnh hưởng cả chuỗi. | S
+d) Sinh vật sản xuất: cho người và động vật thở. | S
+E: Sửa lại – Cung cấp ô-xi: cho người và động vật thở; Sinh vật sản xuất: thực vật tự tổng hợp chất dinh dưỡng.
+Q: sa | Trong chuỗi: rong → cá nhỏ → cá lớn, sinh vật nào đứng đầu?
+ANS: rong
+E: Thực vật thường đứng đầu chuỗi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cung cấp ô-xi | cho người và động vật thở
+2) Mở đầu chuỗi thức ăn | nguồn thức ăn cho động vật
+3) Sinh vật sản xuất | thực vật tự tổng hợp chất dinh dưỡng
+4) Giữ cân bằng | mất một mắt xích ảnh hưởng cả chuỗi
+E: Cung cấp ô-xi – cho người và động vật thở; Mở đầu chuỗi thức ăn – nguồn thức ăn cho động vật; Sinh vật sản xuất – thực vật tự tổng hợp chất dinh dưỡng; Giữ cân bằng – mất một mắt xích ảnh hưởng cả chuỗi.
+Q: mc | Trong chuỗi: cỏ → châu chấu → ếch → rắn, ếch ăn gì?
+A) Cỏ
+B) Châu chấu *
+C) Rắn
+D) Đại bàng
+E: Châu chấu là thức ăn của ếch.
+Q: sa | Sinh vật nào tự tổng hợp được chất dinh dưỡng: thực vật hay động vật?
+ANS: thực vật
+E: Nhờ quang hợp.
+Q: ord | Sắp xếp theo đúng thứ tự – Chuỗi thức ăn trên cánh đồng:
+1) Lúa
+2) Chuột đồng
+3) Rắn
+4) Đại bàng
+E: Lúa → chuột → rắn → đại bàng.
+Q: mc | Nếu rắn bị bắt hết, số chuột đồng sẽ:
+A) Tăng lên, phá hoại mùa màng *
+B) Giảm đi
+C) Không đổi
+D) Biến mất
+E: Rắn ăn chuột, mất rắn thì chuột tăng.
+Q: tf | Đúng hay sai?
+a) Động vật ăn thịt: châu chấu, thỏ, bò. | S
+b) Thực vật: thường đứng đầu chuỗi. | Đ
+c) Động vật ăn cỏ: chỉ từ thức ăn đến sinh vật ăn nó. | S
+d) Chuỗi thức ăn: các sinh vật nối với nhau qua quan hệ thức ăn. | Đ
+E: Sửa lại – Động vật ăn thịt: rắn, cáo, đại bàng; Động vật ăn cỏ: châu chấu, thỏ, bò.

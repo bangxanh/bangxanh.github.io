@@ -2,18 +2,971 @@
 # 1 | khtn | Tự nhiên và Xã hội 1 (phần Tự nhiên)
 ## Chủ đề 4. Thực vật và động vật
 ### Bài 15. Cây xung quanh em
+// @soan
+> Cây xoài cho quả ngọt, cây rau cho lá ăn, cây hoa làm đẹp. Cây có những bộ phận nào nhỉ?
+MT: Nắm được: các bộ phận của cây; lợi ích của cây.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các bộ phận của cây
+- Cây thường có **rễ, thân, lá**; nhiều cây còn có **hoa** và **quả**.
+- Cây có nhiều hình dạng, kích thước, màu sắc khác nhau: cây to như cây bàng, cây nhỏ như cây rau cải.
+LT: 2. Lợi ích của cây
+- Cây cho **bóng mát, hoa, rau, quả, gỗ** và làm **không khí trong lành**.
+- Có cây rau, cây ăn quả, cây hoa, cây bóng mát.
+LT: 3. Ghi nhớ nhanh
+- **Rễ**: giữ cây đứng vững, hút nước trong đất.
+- **Thân**: nâng đỡ lá, hoa, quả.
+- **Lá**: thường có màu xanh.
+- **Hoa**: nhiều màu sắc, có hương thơm.
+- **Quả**: bên trong thường có hạt.
+HINH: 1-khtn/b15-1.svg | Tóm tắt bằng hình: Rễ, Thân, Lá, Hoa, Quả.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Rễ”? Nêu một ví dụ.
+B: Nhớ lại: Rễ – giữ cây đứng vững, hút nước trong đất.
+KQ: Rễ: giữ cây đứng vững, hút nước trong đất.
+GN: Rễ: giữ cây đứng vững, hút nước trong đất.
+GN: Thân: nâng đỡ lá, hoa, quả.
+GN: Lá: thường có màu xanh.
+Q: mc | Cây nào là cây ăn quả?
+A) Cây cam *
+B) Cây rau muống
+C) Cây hoa hồng
+D) Cây phượng
+E: Cây cam cho quả để ăn.
+Q: mc | Bộ phận nào của cây nằm dưới đất?
+A) Lá
+B) Hoa
+C) Quả
+D) Rễ *
+E: Rễ cây mọc trong đất, hút nước nuôi cây.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Quả | bên trong thường có hạt
+2) Lá | thường có màu xanh
+3) Rễ | giữ cây đứng vững, hút nước trong đất
+4) Thân | nâng đỡ lá, hoa, quả
+5) Hoa | nhiều màu sắc, có hương thơm
+E: Quả – bên trong thường có hạt; Lá – thường có màu xanh; Rễ – giữ cây đứng vững, hút nước trong đất; Thân – nâng đỡ lá, hoa, quả; Hoa – nhiều màu sắc, có hương thơm.
+Q: tf | Đúng hay sai?
+a) Hoa: giữ cây đứng vững, hút nước trong đất. | S
+b) Lá: thường có màu xanh. | Đ
+c) Quả: bên trong thường có hạt. | Đ
+d) Rễ: nhiều màu sắc, có hương thơm. | S
+E: Sửa lại – Hoa: nhiều màu sắc, có hương thơm; Rễ: giữ cây đứng vững, hút nước trong đất.
+Q: sa | Cây có bộ phận màu xanh, mỏng, mọc trên cành. Đó là bộ phận gì?
+ANS: lá || lá cây || cái lá
+E: Lá cây thường mỏng và có màu xanh.
+TL: Vẽ một cái cây em thích và viết tên các bộ phận.
+MAU: Vẽ cây có rễ, thân, lá, hoa, quả.
+MAU: Viết tên từng bộ phận bên cạnh.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 16. Chăm sóc và bảo vệ cây trồng
+// @soan
+> Cây cũng biết khát, biết đói! Em chăm sóc cây như thế nào?
+MT: Nắm được: chăm sóc và bảo vệ cây; giữ an toàn khi tiếp xúc với cây.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chăm sóc và bảo vệ cây
+- Hằng ngày em có thể **tưới nước, nhổ cỏ, bắt sâu, bón phân**.
+- **Không** bẻ cành, hái hoa, giẫm lên cỏ nơi công cộng.
+HINH: 1-khtn/b16-1.svg | Các bước trồng cây trong chậu.
+LT: 2. Giữ an toàn khi tiếp xúc với cây
+- Một số cây có **gai** (hoa hồng, xương rồng) hoặc có **độc** (cây trúc đào).
+- Không ngửi, hái, ăn hoa quả lạ. Rửa tay sau khi trồng cây.
+LT: 3. Ghi nhớ nhanh
+- **Tưới cây**: cho cây đủ nước.
+- **Nhổ cỏ**: để cỏ không tranh chất dinh dưỡng.
+- **Bón phân**: cho cây thêm chất dinh dưỡng.
+- **Không hái hoa, bẻ cành**: để bảo vệ cây.
+- **Bắt sâu**: để lá không bị hỏng.
+HINH: 1-khtn/b16-2.svg | Tóm tắt bằng hình: Tưới cây, Nhổ cỏ, Bón phân, Không hái hoa, bẻ cành, Bắt sâu.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tưới cây”? Nêu một ví dụ.
+B: Nhớ lại: Tưới cây – cho cây đủ nước.
+KQ: Tưới cây: cho cây đủ nước.
+GN: Tưới cây: cho cây đủ nước.
+GN: Nhổ cỏ: để cỏ không tranh chất dinh dưỡng.
+GN: Bón phân: cho cây thêm chất dinh dưỡng.
+Q: mc | Việc nào giúp cây tươi tốt?
+A) Bẻ cành cây
+B) Ngắt lá cây
+C) Tưới nước cho cây *
+D) Đổ nước nóng vào gốc
+E: Cây cần nước để sống.
+Q: mc | Cây nào có gai, em cần cẩn thận khi chạm vào?
+A) Cây cải
+B) Cây xương rồng *
+C) Cây đu đủ
+D) Cây chuối
+E: Xương rồng có gai nhọn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bắt sâu | để lá không bị hỏng
+2) Bón phân | cho cây thêm chất dinh dưỡng
+3) Tưới cây | cho cây đủ nước
+4) Nhổ cỏ | để cỏ không tranh chất dinh dưỡng
+5) Không hái hoa, bẻ cành | để bảo vệ cây
+E: Bắt sâu – để lá không bị hỏng; Bón phân – cho cây thêm chất dinh dưỡng; Tưới cây – cho cây đủ nước; Nhổ cỏ – để cỏ không tranh chất dinh dưỡng; Không hái hoa, bẻ cành – để bảo vệ cây.
+Q: tf | Đúng hay sai?
+a) Nhổ cỏ: để cỏ không tranh chất dinh dưỡng. | Đ
+b) Không hái hoa, bẻ cành: để cỏ không tranh chất dinh dưỡng. | S
+c) Tưới cây: cho cây đủ nước. | Đ
+d) Bắt sâu: cho cây thêm chất dinh dưỡng. | S
+E: Sửa lại – Không hái hoa, bẻ cành: để bảo vệ cây; Bắt sâu: để lá không bị hỏng.
+Q: sa | Thấy bạn bẻ cành cây trong sân trường, em nên khuyên bạn dừng lại hay bẻ cùng bạn?
+ANS: dừng lại || khuyên bạn dừng lại
+E: Cây xanh cần được bảo vệ.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước trồng cây trong chậu:
+1) Cho đất vào chậu
+2) Đặt cây vào giữa chậu
+3) Lấp đất và ấn nhẹ quanh gốc
+4) Tưới nước cho cây
+E: Có đất, đặt cây, lấp đất rồi mới tưới nước.
+
 ### Bài 17. Con vật quanh em
+// @soan
+> Con gà, con cá, con chim… mỗi con vật có hình dáng và cách di chuyển riêng.
+MT: Nắm được: các bộ phận bên ngoài; lợi ích của con vật.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các bộ phận bên ngoài
+- Con vật thường có ba phần: **đầu, mình** và **cơ quan di chuyển**.
+- Các con vật có hình dạng, độ lớn, màu lông khác nhau.
+LT: 2. Lợi ích của con vật
+- Gà, vịt cho thịt và trứng; bò cho sữa; mèo bắt chuột; chó trông nhà.
+- Một số con vật gây hại: muỗi, ruồi, gián, chuột.
+LT: 3. Ghi nhớ nhanh
+- **Đầu**: có mắt, miệng, tai hoặc mang.
+- **Mình**: phần thân của con vật.
+- **Cơ quan di chuyển**: chân, cánh hoặc vây.
+- **Con cá**: bơi bằng vây và đuôi.
+- **Con chim**: bay bằng cánh, đi bằng hai chân.
+- **Con mèo**: đi, chạy bằng bốn chân.
+HINH: 1-khtn/b17-1.svg | Tóm tắt bằng hình: Đầu, Mình, Cơ quan di chuyển, Con cá, Con chim, Con mèo.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Đầu”? Nêu một ví dụ.
+B: Nhớ lại: Đầu – có mắt, miệng, tai hoặc mang.
+KQ: Đầu: có mắt, miệng, tai hoặc mang.
+GN: Đầu: có mắt, miệng, tai hoặc mang.
+GN: Mình: phần thân của con vật.
+GN: Cơ quan di chuyển: chân, cánh hoặc vây.
+Q: mc | Con vật nào có cánh và biết bay?
+A) Con mèo
+B) Con cá
+C) Con lợn
+D) Con chim bồ câu *
+E: Chim bồ câu bay bằng cánh.
+Q: mc | Con vật nào là con vật có hại?
+A) Con gà
+B) Con muỗi *
+C) Con bò
+D) Con mèo
+E: Muỗi hút máu và truyền bệnh.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cơ quan di chuyển | chân, cánh hoặc vây
+2) Con chim | bay bằng cánh, đi bằng hai chân
+3) Đầu | có mắt, miệng, tai hoặc mang
+4) Mình | phần thân của con vật
+5) Con mèo | đi, chạy bằng bốn chân
+E: Cơ quan di chuyển – chân, cánh hoặc vây; Con chim – bay bằng cánh, đi bằng hai chân; Đầu – có mắt, miệng, tai hoặc mang; Mình – phần thân của con vật; Con mèo – đi, chạy bằng bốn chân.
+Q: tf | Đúng hay sai?
+a) Con cá: bay bằng cánh, đi bằng hai chân. | S
+b) Đầu: chân, cánh hoặc vây. | S
+c) Con mèo: đi, chạy bằng bốn chân. | Đ
+d) Cơ quan di chuyển: chân, cánh hoặc vây. | Đ
+E: Sửa lại – Con cá: bơi bằng vây và đuôi; Đầu: có mắt, miệng, tai hoặc mang.
+Q: sa | Con cá di chuyển bằng gì?
+ANS: vây || vây và đuôi || bằng vây
+E: Cá bơi nhờ vây và đuôi.
+
 ### Bài 18. Chăm sóc và bảo vệ vật nuôi
+// @soan
+> Chú chó nhỏ vẫy đuôi mừng em về. Em chăm sóc bạn ấy thế nào?
+MT: Nắm được: chăm sóc và bảo vệ vật nuôi; giữ an toàn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chăm sóc và bảo vệ vật nuôi
+- Cho ăn uống đủ, giữ **chuồng trại sạch sẽ**, che ấm khi trời lạnh.
+- Yêu thương, không đánh đập con vật.
+LT: 2. Giữ an toàn
+- Không trêu chọc chó, mèo đang ăn, đang ngủ hoặc đang nuôi con.
+- Nếu bị chó, mèo cắn, phải **rửa vết thương bằng xà phòng** dưới vòi nước chảy, **báo ngay người lớn** để đi cơ sở y tế.
+LT: 3. Ghi nhớ nhanh
+- **Cho ăn, uống**: để vật nuôi lớn, khỏe.
+- **Chuồng sạch**: để vật nuôi không bị bệnh.
+- **Tiêm phòng**: phòng bệnh dại cho chó, mèo.
+- **Không trêu chọc**: để không bị cắn, cào.
+- **Rửa tay**: sau khi chơi với con vật.
+HINH: 1-khtn/b18-1.svg | Tóm tắt bằng hình: Cho ăn, uống, Chuồng sạch, Tiêm phòng, Không trêu chọc, Rửa tay.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Cho ăn, uống”? Nêu một ví dụ.
+B: Nhớ lại: Cho ăn, uống – để vật nuôi lớn, khỏe.
+KQ: Cho ăn, uống: để vật nuôi lớn, khỏe.
+GN: Cho ăn, uống: để vật nuôi lớn, khỏe.
+GN: Chuồng sạch: để vật nuôi không bị bệnh.
+GN: Tiêm phòng: phòng bệnh dại cho chó, mèo.
+Q: mc | Khi chó lạ đến gần, em nên làm gì?
+A) Đứng yên, không trêu chọc *
+B) Ném đá vào chó
+C) Kéo đuôi chó
+D) La hét rồi bỏ chạy
+E: Đứng yên, không trêu chọc để chó không tấn công.
+Q: mc | Bị mèo cào chảy máu, việc cần làm ngay là gì?
+A) Giấu bố mẹ
+B) Bôi đất lên vết thương
+C) Rửa vết thương và báo người lớn *
+D) Không cần làm gì
+E: Vết cào, cắn có thể truyền bệnh dại.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cho ăn, uống | để vật nuôi lớn, khỏe
+2) Chuồng sạch | để vật nuôi không bị bệnh
+3) Không trêu chọc | để không bị cắn, cào
+4) Tiêm phòng | phòng bệnh dại cho chó, mèo
+5) Rửa tay | sau khi chơi với con vật
+E: Cho ăn, uống – để vật nuôi lớn, khỏe; Chuồng sạch – để vật nuôi không bị bệnh; Không trêu chọc – để không bị cắn, cào; Tiêm phòng – phòng bệnh dại cho chó, mèo; Rửa tay – sau khi chơi với con vật.
+Q: tf | Đúng hay sai?
+a) Không trêu chọc: để vật nuôi lớn, khỏe. | S
+b) Chuồng sạch: để vật nuôi không bị bệnh. | Đ
+c) Rửa tay: sau khi chơi với con vật. | Đ
+d) Tiêm phòng: để không bị cắn, cào. | S
+E: Sửa lại – Không trêu chọc: để không bị cắn, cào; Tiêm phòng: phòng bệnh dại cho chó, mèo.
+Q: sa | Sau khi vuốt ve chó, mèo, em cần rửa bộ phận nào của cơ thể?
+ANS: tay || rửa tay || bàn tay
+E: Rửa tay bằng xà phòng để sạch vi khuẩn.
+
 ### Bài 19. Ôn tập chủ đề Thực vật và động vật
+// @soan
+> Cùng ôn lại những điều thú vị về cây xanh và con vật quanh em nhé!
+MT: Hệ thống hóa kiến thức: cây xung quanh em; chăm sóc và bảo vệ cây trồng; con vật quanh em; chăm sóc và bảo vệ vật nuôi.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Cây xung quanh em
+- **Rễ**: giữ cây đứng vững, hút nước trong đất.
+- **Thân**: nâng đỡ lá, hoa, quả.
+- **Lá**: thường có màu xanh.
+- **Hoa**: nhiều màu sắc, có hương thơm.
+- **Quả**: bên trong thường có hạt.
+HINH: 1-khtn/b19-1.svg | Tóm tắt bằng hình: Rễ, Thân, Lá, Hoa, Quả.
+LT: 2. Chăm sóc và bảo vệ cây trồng
+- **Tưới cây**: cho cây đủ nước.
+- **Nhổ cỏ**: để cỏ không tranh chất dinh dưỡng.
+- **Bón phân**: cho cây thêm chất dinh dưỡng.
+- **Không hái hoa, bẻ cành**: để bảo vệ cây.
+- **Bắt sâu**: để lá không bị hỏng.
+HINH: 1-khtn/b19-2.svg | Tóm tắt bằng hình: Tưới cây, Nhổ cỏ, Bón phân, Không hái hoa, bẻ cành, Bắt sâu.
+LT: 3. Con vật quanh em
+- **Đầu**: có mắt, miệng, tai hoặc mang.
+- **Mình**: phần thân của con vật.
+- **Cơ quan di chuyển**: chân, cánh hoặc vây.
+- **Con cá**: bơi bằng vây và đuôi.
+- **Con chim**: bay bằng cánh, đi bằng hai chân.
+HINH: 1-khtn/b19-3.svg | Tóm tắt bằng hình: Đầu, Mình, Cơ quan di chuyển, Con cá, Con chim, Con mèo.
+LT: 4. Chăm sóc và bảo vệ vật nuôi
+- **Cho ăn, uống**: để vật nuôi lớn, khỏe.
+- **Chuồng sạch**: để vật nuôi không bị bệnh.
+- **Tiêm phòng**: phòng bệnh dại cho chó, mèo.
+- **Không trêu chọc**: để không bị cắn, cào.
+- **Rửa tay**: sau khi chơi với con vật.
+DB: Dạng 1. Cây xung quanh em
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Chăm sóc và bảo vệ cây trồng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Con vật quanh em
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Chăm sóc và bảo vệ vật nuôi
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Rễ”? Nêu một ví dụ.
+B: Nhớ lại: Rễ – giữ cây đứng vững, hút nước trong đất.
+KQ: Rễ: giữ cây đứng vững, hút nước trong đất.
+VD: Em hiểu thế nào về “Tưới cây”? Nêu một ví dụ.
+B: Nhớ lại: Tưới cây – cho cây đủ nước.
+KQ: Tưới cây: cho cây đủ nước.
+VD: Em hiểu thế nào về “Đầu”? Nêu một ví dụ.
+B: Nhớ lại: Đầu – có mắt, miệng, tai hoặc mang.
+KQ: Đầu: có mắt, miệng, tai hoặc mang.
+GN: Rễ: giữ cây đứng vững, hút nước trong đất.
+GN: Tưới cây: cho cây đủ nước.
+GN: Đầu: có mắt, miệng, tai hoặc mang.
+GN: Cho ăn, uống: để vật nuôi lớn, khỏe.
+Q: mc | Cây nào là cây ăn quả?
+A) Cây cam *
+B) Cây rau muống
+C) Cây hoa hồng
+D) Cây phượng
+E: Cây cam cho quả để ăn.
+Q: tf | Đúng hay sai?
+a) Nhổ cỏ: để cỏ không tranh chất dinh dưỡng. | Đ
+b) Không hái hoa, bẻ cành: để cỏ không tranh chất dinh dưỡng. | S
+c) Tưới cây: cho cây đủ nước. | Đ
+d) Bắt sâu: cho cây thêm chất dinh dưỡng. | S
+E: Sửa lại – Không hái hoa, bẻ cành: để bảo vệ cây; Bắt sâu: để lá không bị hỏng.
+Q: sa | Con cá di chuyển bằng gì?
+ANS: vây || vây và đuôi || bằng vây
+E: Cá bơi nhờ vây và đuôi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cho ăn, uống | để vật nuôi lớn, khỏe
+2) Chuồng sạch | để vật nuôi không bị bệnh
+3) Không trêu chọc | để không bị cắn, cào
+4) Tiêm phòng | phòng bệnh dại cho chó, mèo
+5) Rửa tay | sau khi chơi với con vật
+E: Cho ăn, uống – để vật nuôi lớn, khỏe; Chuồng sạch – để vật nuôi không bị bệnh; Không trêu chọc – để không bị cắn, cào; Tiêm phòng – phòng bệnh dại cho chó, mèo; Rửa tay – sau khi chơi với con vật.
+Q: mc | Bộ phận nào của cây nằm dưới đất?
+A) Lá
+B) Hoa
+C) Quả
+D) Rễ *
+E: Rễ cây mọc trong đất, hút nước nuôi cây.
+Q: sa | Thấy bạn bẻ cành cây trong sân trường, em nên khuyên bạn dừng lại hay bẻ cùng bạn?
+ANS: dừng lại || khuyên bạn dừng lại
+E: Cây xanh cần được bảo vệ.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước trồng cây trong chậu:
+1) Cho đất vào chậu
+2) Đặt cây vào giữa chậu
+3) Lấp đất và ấn nhẹ quanh gốc
+4) Tưới nước cho cây
+E: Có đất, đặt cây, lấp đất rồi mới tưới nước.
+Q: mc | Khi chó lạ đến gần, em nên làm gì?
+A) Đứng yên, không trêu chọc *
+B) Ném đá vào chó
+C) Kéo đuôi chó
+D) La hét rồi bỏ chạy
+E: Đứng yên, không trêu chọc để chó không tấn công.
+Q: tf | Đúng hay sai?
+a) Hoa: giữ cây đứng vững, hút nước trong đất. | S
+b) Lá: thường có màu xanh. | Đ
+c) Quả: bên trong thường có hạt. | Đ
+d) Rễ: nhiều màu sắc, có hương thơm. | S
+E: Sửa lại – Hoa: nhiều màu sắc, có hương thơm; Rễ: giữ cây đứng vững, hút nước trong đất.
+TL: Vẽ một cái cây em thích và viết tên các bộ phận.
+MAU: Vẽ cây có rễ, thân, lá, hoa, quả.
+MAU: Viết tên từng bộ phận bên cạnh.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chủ đề 5. Con người và sức khỏe
 ### Bài 20. Cơ thể em
+// @soan
+> Đầu, mình, tay, chân… Cơ thể em thật tuyệt vời!
+MT: Nắm được: các phần của cơ thể; giữ vệ sinh cơ thể.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các phần của cơ thể
+- Cơ thể người gồm **ba phần**: **đầu và cổ, mình, tay và chân**.
+- Bạn trai và bạn gái có cơ quan sinh dục khác nhau; đó là **vùng riêng tư** cần được giữ gìn.
+HINH: 1-khtn/b20-1.svg | Các việc giữ vệ sinh buổi sáng.
+LT: 2. Giữ vệ sinh cơ thể
+- Đánh răng sau khi ăn và trước khi ngủ; tắm gội, thay quần áo thường xuyên; rửa tay bằng xà phòng.
+LT: 3. Ghi nhớ nhanh
+- **Đầu**: có tóc, mắt, mũi, miệng, tai.
+- **Mình**: có ngực, bụng, lưng.
+- **Tay**: cầm, nắm, viết, ôm.
+- **Chân**: đi, chạy, nhảy.
+- **Cổ**: nối đầu với mình, giúp quay đầu.
+HINH: 1-khtn/b20-2.svg | Tóm tắt bằng hình: Đầu, Mình, Tay, Chân, Cổ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Đầu”? Nêu một ví dụ.
+B: Nhớ lại: Đầu – có tóc, mắt, mũi, miệng, tai.
+KQ: Đầu: có tóc, mắt, mũi, miệng, tai.
+GN: Đầu: có tóc, mắt, mũi, miệng, tai.
+GN: Mình: có ngực, bụng, lưng.
+GN: Tay: cầm, nắm, viết, ôm.
+Q: mc | Bộ phận nào giúp em cầm bút viết?
+A) Tay *
+B) Chân
+C) Tai
+D) Bụng
+E: Tay giúp em cầm, nắm, viết.
+Q: mc | Em nên rửa tay khi nào?
+A) Chỉ khi có khách
+B) Trước khi ăn và sau khi đi vệ sinh *
+C) Mỗi tuần một lần
+D) Không cần rửa
+E: Rửa tay giúp loại bỏ vi khuẩn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tay | cầm, nắm, viết, ôm
+2) Mình | có ngực, bụng, lưng
+3) Đầu | có tóc, mắt, mũi, miệng, tai
+4) Cổ | nối đầu với mình, giúp quay đầu
+5) Chân | đi, chạy, nhảy
+E: Tay – cầm, nắm, viết, ôm; Mình – có ngực, bụng, lưng; Đầu – có tóc, mắt, mũi, miệng, tai; Cổ – nối đầu với mình, giúp quay đầu; Chân – đi, chạy, nhảy.
+Q: tf | Đúng hay sai?
+a) Tay: có tóc, mắt, mũi, miệng, tai. | S
+b) Chân: đi, chạy, nhảy. | Đ
+c) Đầu: có tóc, mắt, mũi, miệng, tai. | Đ
+d) Mình: đi, chạy, nhảy. | S
+E: Sửa lại – Tay: cầm, nắm, viết, ôm; Mình: có ngực, bụng, lưng.
+Q: sa | Mỗi bàn tay có mấy ngón?
+ANS: 5 || 5 ngón || năm
+E: Mỗi bàn tay có 5 ngón tay.
+Q: ord | Sắp xếp theo đúng thứ tự – Các việc giữ vệ sinh buổi sáng:
+1) Thức dậy
+2) Đánh răng, rửa mặt
+3) Chải tóc, mặc quần áo sạch
+4) Ăn sáng rồi đi học
+E: Theo thứ tự hằng ngày.
+
 ### Bài 21. Các giác quan của cơ thể
+// @soan
+> Nhìn cầu vồng, nghe tiếng chim, ngửi hoa thơm, nếm vị ngọt, chạm vào chú mèo mềm mại – nhờ năm giác quan đấy!
+MT: Nắm được: năm giác quan; bảo vệ các giác quan.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Năm giác quan
+- **Mắt** để nhìn, **tai** để nghe, **mũi** để ngửi, **lưỡi** để nếm, **da** để cảm nhận.
+- Các giác quan giúp em nhận biết mọi vật xung quanh.
+LT: 2. Bảo vệ các giác quan
+- Đọc sách nơi đủ ánh sáng; không ngoáy tai bằng vật nhọn; không nghe tiếng quá to; không ăn đồ quá nóng.
+LT: 3. Ghi nhớ nhanh
+- **Mắt**: nhìn hình dạng, màu sắc.
+- **Tai**: nghe âm thanh.
+- **Mũi**: ngửi mùi.
+- **Lưỡi**: nếm vị.
+- **Da**: cảm nhận nóng, lạnh, cứng, mềm.
+HINH: 1-khtn/b21-1.svg | Tóm tắt bằng hình: Mắt, Tai, Mũi, Lưỡi, Da.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Mắt”? Nêu một ví dụ.
+B: Nhớ lại: Mắt – nhìn hình dạng, màu sắc.
+KQ: Mắt: nhìn hình dạng, màu sắc.
+GN: Mắt: nhìn hình dạng, màu sắc.
+GN: Tai: nghe âm thanh.
+GN: Mũi: ngửi mùi.
+Q: mc | Em biết quả chanh có vị chua nhờ bộ phận nào?
+A) Lưỡi *
+B) Tai
+C) Mắt
+D) Da
+E: Lưỡi giúp nếm vị.
+Q: mc | Việc nào có hại cho mắt?
+A) Đọc sách nơi đủ sáng
+B) Xem điện thoại quá lâu trong bóng tối *
+C) Đi khám mắt định kì
+D) Đeo kính khi đi nắng
+E: Nhìn màn hình lâu trong bóng tối làm mỏi mắt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tai | nghe âm thanh
+2) Lưỡi | nếm vị
+3) Da | cảm nhận nóng, lạnh, cứng, mềm
+4) Mũi | ngửi mùi
+5) Mắt | nhìn hình dạng, màu sắc
+E: Tai – nghe âm thanh; Lưỡi – nếm vị; Da – cảm nhận nóng, lạnh, cứng, mềm; Mũi – ngửi mùi; Mắt – nhìn hình dạng, màu sắc.
+Q: tf | Đúng hay sai?
+a) Mắt: cảm nhận nóng, lạnh, cứng, mềm. | S
+b) Mũi: ngửi mùi. | Đ
+c) Tai: ngửi mùi. | S
+d) Da: cảm nhận nóng, lạnh, cứng, mềm. | Đ
+E: Sửa lại – Mắt: nhìn hình dạng, màu sắc; Tai: nghe âm thanh.
+Q: sa | Người có đôi mắt không nhìn thấy có thể đọc sách chữ nổi bằng bộ phận nào của cơ thể?
+ANS: tay || ngón tay || bàn tay || da
+E: Người khiếm thị dùng ngón tay để sờ chữ nổi.
+
 ### Bài 22. Ăn, uống hằng ngày
+// @soan
+> Bữa sáng của em có gì? Ăn đủ, uống đủ giúp em cao lớn, học giỏi.
+MT: Nắm được: ăn, uống đủ và đúng cách.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Ăn, uống đủ và đúng cách
+- Ăn **ba bữa chính** mỗi ngày: sáng, trưa, tối; ăn **nhiều loại thức ăn**.
+- Uống nước đun sôi để nguội; rửa tay trước khi ăn.
+- Không ăn đồ ăn ôi thiu, đồ ăn rơi xuống đất.
+LT: 2. Ghi nhớ nhanh
+- **Bữa sáng**: cho năng lượng học buổi sáng.
+- **Rau, quả**: giúp cơ thể khỏe, dễ tiêu hóa.
+- **Thịt, cá, trứng**: giúp cơ thể lớn lên.
+- **Nước**: uống nhiều lần trong ngày.
+- **Kẹo, nước ngọt**: nên hạn chế.
+HINH: 1-khtn/b22-1.svg | Tóm tắt bằng hình: Bữa sáng, Rau, quả, Thịt, cá, trứng, Nước, Kẹo, nước ngọt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Bữa sáng”? Nêu một ví dụ.
+B: Nhớ lại: Bữa sáng – cho năng lượng học buổi sáng.
+KQ: Bữa sáng: cho năng lượng học buổi sáng.
+GN: Bữa sáng: cho năng lượng học buổi sáng.
+GN: Rau, quả: giúp cơ thể khỏe, dễ tiêu hóa.
+GN: Thịt, cá, trứng: giúp cơ thể lớn lên.
+Q: mc | Món nào nên ăn hằng ngày?
+A) Kẹo
+B) Rau xanh *
+C) Nước ngọt có ga
+D) Khoai tây chiên
+E: Rau xanh tốt cho sức khỏe.
+Q: mc | Trước khi ăn em cần làm gì?
+A) Chạy nhảy
+B) Uống nước ngọt
+C) Rửa tay sạch *
+D) Đi ngủ
+E: Rửa tay để vi khuẩn không theo thức ăn vào cơ thể.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Kẹo, nước ngọt | nên hạn chế
+2) Rau, quả | giúp cơ thể khỏe, dễ tiêu hóa
+3) Nước | uống nhiều lần trong ngày
+4) Bữa sáng | cho năng lượng học buổi sáng
+5) Thịt, cá, trứng | giúp cơ thể lớn lên
+E: Kẹo, nước ngọt – nên hạn chế; Rau, quả – giúp cơ thể khỏe, dễ tiêu hóa; Nước – uống nhiều lần trong ngày; Bữa sáng – cho năng lượng học buổi sáng; Thịt, cá, trứng – giúp cơ thể lớn lên.
+Q: tf | Đúng hay sai?
+a) Bỏ bữa sáng giúp em học tốt hơn. | S
+b) Ăn nhiều loại thức ăn giúp cơ thể khỏe mạnh. | Đ
+c) Nên uống đủ nước mỗi ngày. | Đ
+d) Đồ ăn có mùi lạ vẫn ăn được. | S
+E: Bữa sáng rất quan trọng; đồ ăn có mùi lạ có thể gây đau bụng.
+Q: sa | Mỗi ngày em cần ăn mấy bữa chính?
+ANS: 3 || 3 bữa || ba
+E: Sáng, trưa, tối.
+
 ### Bài 23. Vận động và nghỉ ngơi
+// @soan
+> Chạy nhảy thật vui, nhưng cơ thể cũng cần nghỉ ngơi. Khi nào nên vận động, khi nào nên nghỉ?
+MT: Nắm được: vận động hợp lí; nghỉ ngơi hợp lí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vận động hợp lí
+- Vận động giúp cơ thể **khỏe mạnh, nhanh nhẹn**.
+- Không vận động mạnh ngay sau khi ăn no; không chơi dưới trời nắng gắt.
+LT: 2. Nghỉ ngơi hợp lí
+- Đi ngủ **trước 9 giờ rưỡi tối**; không xem ti vi, điện thoại quá lâu.
+LT: 3. Ghi nhớ nhanh
+- **Vận động**: chạy, nhảy dây, bơi, đi xe đạp.
+- **Nghỉ ngơi**: nghe nhạc, đọc sách, trò chuyện.
+- **Ngủ đủ**: khoảng 9 đến 11 giờ mỗi ngày.
+- **Tập thể dục**: giúp cơ thể khỏe mạnh.
+HINH: 1-khtn/b23-1.svg | Tóm tắt bằng hình: Vận động, Nghỉ ngơi, Ngủ đủ, Tập thể dục.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vận động”? Nêu một ví dụ.
+B: Nhớ lại: Vận động – chạy, nhảy dây, bơi, đi xe đạp.
+KQ: Vận động: chạy, nhảy dây, bơi, đi xe đạp.
+GN: Vận động: chạy, nhảy dây, bơi, đi xe đạp.
+GN: Nghỉ ngơi: nghe nhạc, đọc sách, trò chuyện.
+GN: Ngủ đủ: khoảng 9 đến 11 giờ mỗi ngày.
+Q: mc | Hoạt động nào là nghỉ ngơi?
+A) Đá bóng
+B) Nhảy dây
+C) Nghe nhạc nhẹ *
+D) Chạy thi
+E: Nghe nhạc giúp cơ thể thư giãn.
+Q: mc | Khi nào không nên chạy nhảy?
+A) Ngay sau khi ăn no *
+B) Buổi sáng sớm
+C) Giờ ra chơi
+D) Chiều mát
+E: Chạy ngay sau khi ăn dễ bị đau bụng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vận động | chạy, nhảy dây, bơi, đi xe đạp
+2) Tập thể dục | giúp cơ thể khỏe mạnh
+3) Ngủ đủ | khoảng 9 đến 11 giờ mỗi ngày
+4) Nghỉ ngơi | nghe nhạc, đọc sách, trò chuyện
+E: Vận động – chạy, nhảy dây, bơi, đi xe đạp; Tập thể dục – giúp cơ thể khỏe mạnh; Ngủ đủ – khoảng 9 đến 11 giờ mỗi ngày; Nghỉ ngơi – nghe nhạc, đọc sách, trò chuyện.
+Q: tf | Đúng hay sai?
+a) Tập thể dục: khoảng 9 đến 11 giờ mỗi ngày. | S
+b) Vận động: chạy, nhảy dây, bơi, đi xe đạp. | Đ
+c) Ngủ đủ: khoảng 9 đến 11 giờ mỗi ngày. | Đ
+d) Nghỉ ngơi: chạy, nhảy dây, bơi, đi xe đạp. | S
+E: Sửa lại – Tập thể dục: giúp cơ thể khỏe mạnh; Nghỉ ngơi: nghe nhạc, đọc sách, trò chuyện.
+Q: sa | Trẻ em lớp 1 nên đi ngủ sớm hay thức khuya?
+ANS: đi ngủ sớm || ngủ sớm || sớm
+E: Ngủ sớm, đủ giấc giúp cơ thể phát triển.
+
 ### Bài 24. Tự bảo vệ mình
+// @soan
+> Cơ thể em là của em. Em có quyền nói “Không!” khi ai đó làm em khó chịu.
+MT: Nắm được: vùng riêng tư của cơ thể; tự bảo vệ mình.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vùng riêng tư của cơ thể
+- **Vùng riêng tư** là phần được đồ bơi che kín. Không ai được chạm vào, trừ khi bố mẹ giúp em tắm rửa hoặc bác sĩ khám bệnh có bố mẹ ở cùng.
+HINH: 1-khtn/b24-1.svg | Khi có người làm em sợ hoặc khó chịu.
+LT: 2. Tự bảo vệ mình
+- Không đi theo, không nhận quà của **người lạ**.
+- Ghi nhớ: **Nói “Không!” – Bỏ đi – Kể lại**.
+- Nếu ai đó bảo em giữ bí mật về việc làm em sợ, hãy **kể ngay** cho người lớn em tin tưởng.
+LT: 3. Ghi nhớ nhanh
+- **Nói “Không!”**: khi có người chạm vào vùng riêng tư.
+- **Bỏ đi, chạy đi**: đến nơi có nhiều người.
+- **Kể lại**: với bố mẹ, thầy cô, người em tin tưởng.
+- **Số 111**: tổng đài bảo vệ trẻ em.
+HINH: 1-khtn/b24-2.svg | Tóm tắt bằng hình: Nói “Không!”, Bỏ đi, chạy đi, Kể lại, Số 111.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nói “Không!””? Nêu một ví dụ.
+B: Nhớ lại: Nói “Không!” – khi có người chạm vào vùng riêng tư.
+KQ: Nói “Không!”: khi có người chạm vào vùng riêng tư.
+GN: Nói “Không!”: khi có người chạm vào vùng riêng tư.
+GN: Bỏ đi, chạy đi: đến nơi có nhiều người.
+GN: Kể lại: với bố mẹ, thầy cô, người em tin tưởng.
+Q: mc | Người lạ rủ em đi chơi và cho kẹo, em làm gì?
+A) Nhận kẹo rồi đi theo
+B) Từ chối và đi tìm người thân *
+C) Đi theo vì họ tử tế
+D) Rủ thêm bạn cùng đi
+E: Không nhận quà, không đi theo người lạ.
+Q: mc | Số điện thoại của Tổng đài quốc gia bảo vệ trẻ em là:
+A) 113
+B) 114
+C) 115
+D) 111 *
+E: 111 là tổng đài bảo vệ trẻ em, gọi miễn phí.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Số 111 | tổng đài bảo vệ trẻ em
+2) Kể lại | với bố mẹ, thầy cô, người em tin tưởng
+3) Bỏ đi, chạy đi | đến nơi có nhiều người
+4) Nói “Không!” | khi có người chạm vào vùng riêng tư
+E: Số 111 – tổng đài bảo vệ trẻ em; Kể lại – với bố mẹ, thầy cô, người em tin tưởng; Bỏ đi, chạy đi – đến nơi có nhiều người; Nói “Không!” – khi có người chạm vào vùng riêng tư.
+Q: tf | Đúng hay sai?
+a) Nói “Không!”: với bố mẹ, thầy cô, người em tin tưởng. | S
+b) Số 111: tổng đài bảo vệ trẻ em. | Đ
+c) Kể lại: với bố mẹ, thầy cô, người em tin tưởng. | Đ
+d) Bỏ đi, chạy đi: khi có người chạm vào vùng riêng tư. | S
+E: Sửa lại – Nói “Không!”: khi có người chạm vào vùng riêng tư; Bỏ đi, chạy đi: đến nơi có nhiều người.
+Q: sa | Có người bảo em giữ bí mật về một việc làm em sợ. Em nên giữ bí mật hay kể với bố mẹ?
+ANS: kể với bố mẹ || kể
+E: Luôn kể với người lớn em tin tưởng, em không có lỗi.
+Q: ord | Sắp xếp theo đúng thứ tự – Khi có người làm em sợ hoặc khó chịu:
+1) Nói to “Không!”
+2) Bỏ đi thật nhanh đến nơi đông người
+3) Kể lại cho người lớn em tin tưởng
+E: Nói không – bỏ đi – kể lại.
+TL: Kể tên 3 người lớn em tin tưởng và có thể nhờ giúp đỡ.
+MAU: Ví dụ: mẹ, bà, cô giáo chủ nhiệm.
+MAU: Em nhớ số điện thoại của bố hoặc mẹ.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 25. Ôn tập chủ đề Con người và sức khỏe
+// @soan
+> Ôn lại cách chăm sóc và tự bảo vệ cơ thể mình.
+MT: Hệ thống hóa kiến thức: cơ thể em; các giác quan của cơ thể; ăn, uống hằng ngày; vận động và nghỉ ngơi; tự bảo vệ mình.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Cơ thể em
+- **Đầu**: có tóc, mắt, mũi, miệng, tai.
+- **Mình**: có ngực, bụng, lưng.
+- **Tay**: cầm, nắm, viết, ôm.
+- **Chân**: đi, chạy, nhảy.
+- **Cổ**: nối đầu với mình, giúp quay đầu.
+HINH: 1-khtn/b25-1.svg | Tóm tắt bằng hình: Đầu, Mình, Tay, Chân, Cổ.
+LT: 2. Các giác quan của cơ thể
+- **Mắt**: nhìn hình dạng, màu sắc.
+- **Tai**: nghe âm thanh.
+- **Mũi**: ngửi mùi.
+- **Lưỡi**: nếm vị.
+- **Da**: cảm nhận nóng, lạnh, cứng, mềm.
+HINH: 1-khtn/b25-2.svg | Tóm tắt bằng hình: Mắt, Tai, Mũi, Lưỡi, Da.
+LT: 3. Ăn, uống hằng ngày
+- **Bữa sáng**: cho năng lượng học buổi sáng.
+- **Rau, quả**: giúp cơ thể khỏe, dễ tiêu hóa.
+- **Thịt, cá, trứng**: giúp cơ thể lớn lên.
+- **Nước**: uống nhiều lần trong ngày.
+- **Kẹo, nước ngọt**: nên hạn chế.
+HINH: 1-khtn/b25-3.svg | Tóm tắt bằng hình: Bữa sáng, Rau, quả, Thịt, cá, trứng, Nước, Kẹo, nước ngọt.
+LT: 4. Vận động và nghỉ ngơi
+- **Vận động**: chạy, nhảy dây, bơi, đi xe đạp.
+- **Nghỉ ngơi**: nghe nhạc, đọc sách, trò chuyện.
+- **Ngủ đủ**: khoảng 9 đến 11 giờ mỗi ngày.
+- **Tập thể dục**: giúp cơ thể khỏe mạnh.
+LT: 5. Tự bảo vệ mình
+- **Nói “Không!”**: khi có người chạm vào vùng riêng tư.
+- **Bỏ đi, chạy đi**: đến nơi có nhiều người.
+- **Kể lại**: với bố mẹ, thầy cô, người em tin tưởng.
+- **Số 111**: tổng đài bảo vệ trẻ em.
+DB: Dạng 1. Cơ thể em
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Các giác quan của cơ thể
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Ăn, uống hằng ngày
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Vận động và nghỉ ngơi
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Đầu”? Nêu một ví dụ.
+B: Nhớ lại: Đầu – có tóc, mắt, mũi, miệng, tai.
+KQ: Đầu: có tóc, mắt, mũi, miệng, tai.
+VD: Em hiểu thế nào về “Mắt”? Nêu một ví dụ.
+B: Nhớ lại: Mắt – nhìn hình dạng, màu sắc.
+KQ: Mắt: nhìn hình dạng, màu sắc.
+VD: Em hiểu thế nào về “Bữa sáng”? Nêu một ví dụ.
+B: Nhớ lại: Bữa sáng – cho năng lượng học buổi sáng.
+KQ: Bữa sáng: cho năng lượng học buổi sáng.
+GN: Đầu: có tóc, mắt, mũi, miệng, tai.
+GN: Mắt: nhìn hình dạng, màu sắc.
+GN: Bữa sáng: cho năng lượng học buổi sáng.
+GN: Vận động: chạy, nhảy dây, bơi, đi xe đạp.
+Q: mc | Bộ phận nào giúp em cầm bút viết?
+A) Tay *
+B) Chân
+C) Tai
+D) Bụng
+E: Tay giúp em cầm, nắm, viết.
+Q: tf | Đúng hay sai?
+a) Mắt: cảm nhận nóng, lạnh, cứng, mềm. | S
+b) Mũi: ngửi mùi. | Đ
+c) Tai: ngửi mùi. | S
+d) Da: cảm nhận nóng, lạnh, cứng, mềm. | Đ
+E: Sửa lại – Mắt: nhìn hình dạng, màu sắc; Tai: nghe âm thanh.
+Q: sa | Mỗi ngày em cần ăn mấy bữa chính?
+ANS: 3 || 3 bữa || ba
+E: Sáng, trưa, tối.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vận động | chạy, nhảy dây, bơi, đi xe đạp
+2) Tập thể dục | giúp cơ thể khỏe mạnh
+3) Ngủ đủ | khoảng 9 đến 11 giờ mỗi ngày
+4) Nghỉ ngơi | nghe nhạc, đọc sách, trò chuyện
+E: Vận động – chạy, nhảy dây, bơi, đi xe đạp; Tập thể dục – giúp cơ thể khỏe mạnh; Ngủ đủ – khoảng 9 đến 11 giờ mỗi ngày; Nghỉ ngơi – nghe nhạc, đọc sách, trò chuyện.
+Q: mc | Số điện thoại của Tổng đài quốc gia bảo vệ trẻ em là:
+A) 113
+B) 114
+C) 115
+D) 111 *
+E: 111 là tổng đài bảo vệ trẻ em, gọi miễn phí.
+Q: sa | Mỗi bàn tay có mấy ngón?
+ANS: 5 || 5 ngón || năm
+E: Mỗi bàn tay có 5 ngón tay.
+Q: ord | Sắp xếp theo đúng thứ tự – Khi có người làm em sợ hoặc khó chịu:
+1) Nói to “Không!”
+2) Bỏ đi thật nhanh đến nơi đông người
+3) Kể lại cho người lớn em tin tưởng
+E: Nói không – bỏ đi – kể lại.
+Q: mc | Trước khi ăn em cần làm gì?
+A) Chạy nhảy
+B) Uống nước ngọt
+C) Rửa tay sạch *
+D) Đi ngủ
+E: Rửa tay để vi khuẩn không theo thức ăn vào cơ thể.
+Q: tf | Đúng hay sai?
+a) Tập thể dục: khoảng 9 đến 11 giờ mỗi ngày. | S
+b) Vận động: chạy, nhảy dây, bơi, đi xe đạp. | Đ
+c) Ngủ đủ: khoảng 9 đến 11 giờ mỗi ngày. | Đ
+d) Nghỉ ngơi: chạy, nhảy dây, bơi, đi xe đạp. | S
+E: Sửa lại – Tập thể dục: giúp cơ thể khỏe mạnh; Nghỉ ngơi: nghe nhạc, đọc sách, trò chuyện.
+TL: Kể tên 3 người lớn em tin tưởng và có thể nhờ giúp đỡ.
+MAU: Ví dụ: mẹ, bà, cô giáo chủ nhiệm.
+MAU: Em nhớ số điện thoại của bố hoặc mẹ.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chủ đề 6. Trái Đất và bầu trời
 ### Bài 26. Cùng khám phá bầu trời
+// @soan
+> Ban ngày có Mặt Trời, ban đêm có Mặt Trăng và các vì sao. Cùng ngước nhìn bầu trời nhé!
+MT: Nắm được: bầu trời ban ngày và ban đêm; mặt Trời với cuộc sống.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bầu trời ban ngày và ban đêm
+- Ban ngày: có **Mặt Trời**, trời sáng, có thể thấy mây.
+- Ban đêm: trời tối, có thể thấy **Mặt Trăng** và nhiều **sao**.
+LT: 2. Mặt Trời với cuộc sống
+- Mặt Trời **chiếu sáng và sưởi ấm** Trái Đất, giúp cây lớn, phơi khô quần áo.
+- **Không nhìn trực tiếp** vào Mặt Trời vì hại mắt.
+LT: 3. Ghi nhớ nhanh
+- **Mặt Trời**: chiếu sáng, sưởi ấm ban ngày.
+- **Mặt Trăng**: nhìn thấy rõ vào ban đêm.
+- **Các vì sao**: lấp lánh trên bầu trời đêm.
+- **Đám mây**: trôi trên bầu trời.
+HINH: 1-khtn/b26-1.svg | Tóm tắt bằng hình: Mặt Trời, Mặt Trăng, Các vì sao, Đám mây.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Mặt Trời”? Nêu một ví dụ.
+B: Nhớ lại: Mặt Trời – chiếu sáng, sưởi ấm ban ngày.
+KQ: Mặt Trời: chiếu sáng, sưởi ấm ban ngày.
+GN: Mặt Trời: chiếu sáng, sưởi ấm ban ngày.
+GN: Mặt Trăng: nhìn thấy rõ vào ban đêm.
+GN: Các vì sao: lấp lánh trên bầu trời đêm.
+Q: mc | Ban đêm, em nhìn thấy gì trên bầu trời?
+A) Mặt Trời
+B) Mặt Trăng và các vì sao *
+C) Cầu vồng
+D) Ông mặt trời và mây trắng
+E: Ban đêm không thấy Mặt Trời.
+Q: mc | Vì sao không nên nhìn trực tiếp vào Mặt Trời?
+A) Vì Mặt Trời ở xa
+B) Vì Mặt Trời màu đỏ
+C) Vì trời sẽ mưa
+D) Vì ánh sáng mạnh làm hại mắt *
+E: Ánh sáng mạnh có thể làm hỏng mắt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mặt Trăng | nhìn thấy rõ vào ban đêm
+2) Các vì sao | lấp lánh trên bầu trời đêm
+3) Đám mây | trôi trên bầu trời
+4) Mặt Trời | chiếu sáng, sưởi ấm ban ngày
+E: Mặt Trăng – nhìn thấy rõ vào ban đêm; Các vì sao – lấp lánh trên bầu trời đêm; Đám mây – trôi trên bầu trời; Mặt Trời – chiếu sáng, sưởi ấm ban ngày.
+Q: tf | Đúng hay sai?
+a) Mặt Trời: trôi trên bầu trời. | S
+b) Đám mây: nhìn thấy rõ vào ban đêm. | S
+c) Mặt Trăng: nhìn thấy rõ vào ban đêm. | Đ
+d) Các vì sao: lấp lánh trên bầu trời đêm. | Đ
+E: Sửa lại – Mặt Trời: chiếu sáng, sưởi ấm ban ngày; Đám mây: trôi trên bầu trời.
+Q: sa | Đêm rằm, Mặt Trăng có hình gì?
+ANS: tròn || hình tròn
+E: Đêm rằm (ngày 15 âm lịch) trăng tròn.
+
 ### Bài 27. Thời tiết luôn thay đổi
+// @soan
+> Hôm nay trời nắng hay mưa? Em cần mặc gì khi ra đường?
+MT: Nắm được: các hiện tượng thời tiết.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các hiện tượng thời tiết
+- Thời tiết có thể **nắng, mưa, nóng, lạnh, có gió, có mây** và luôn thay đổi.
+- Xem **dự báo thời tiết** để chuẩn bị trang phục phù hợp.
+LT: 2. Ghi nhớ nhanh
+- **Trời nắng**: đội mũ, đeo kính, uống nhiều nước.
+- **Trời mưa**: mặc áo mưa, che ô.
+- **Trời lạnh**: mặc áo ấm, quàng khăn.
+- **Trời nóng**: mặc quần áo mỏng, thoáng.
+- **Trời có gió bão**: ở trong nhà an toàn.
+HINH: 1-khtn/b27-1.svg | Tóm tắt bằng hình: Trời nắng, Trời mưa, Trời lạnh, Trời nóng, Trời có gió bão.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Trời nắng”? Nêu một ví dụ.
+B: Nhớ lại: Trời nắng – đội mũ, đeo kính, uống nhiều nước.
+KQ: Trời nắng: đội mũ, đeo kính, uống nhiều nước.
+GN: Trời nắng: đội mũ, đeo kính, uống nhiều nước.
+GN: Trời mưa: mặc áo mưa, che ô.
+GN: Trời lạnh: mặc áo ấm, quàng khăn.
+Q: mc | Trời mưa, em cần mang theo gì?
+A) Áo mưa hoặc ô *
+B) Quạt giấy
+C) Kính râm
+D) Kem chống nắng
+E: Áo mưa, ô giúp em không bị ướt.
+Q: mc | Có sấm sét, em nên làm gì?
+A) Đứng dưới gốc cây cao
+B) Vào trong nhà, không đứng dưới gốc cây to *
+C) Ra sân chơi
+D) Cầm vật kim loại
+E: Cây cao dễ bị sét đánh.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trời mưa | mặc áo mưa, che ô
+2) Trời lạnh | mặc áo ấm, quàng khăn
+3) Trời nắng | đội mũ, đeo kính, uống nhiều nước
+4) Trời nóng | mặc quần áo mỏng, thoáng
+5) Trời có gió bão | ở trong nhà an toàn
+E: Trời mưa – mặc áo mưa, che ô; Trời lạnh – mặc áo ấm, quàng khăn; Trời nắng – đội mũ, đeo kính, uống nhiều nước; Trời nóng – mặc quần áo mỏng, thoáng; Trời có gió bão – ở trong nhà an toàn.
+Q: tf | Đúng hay sai?
+a) Trời nắng: đội mũ, đeo kính, uống nhiều nước. | Đ
+b) Trời nóng: mặc quần áo mỏng, thoáng. | Đ
+c) Trời lạnh: mặc áo mưa, che ô. | S
+d) Trời mưa: đội mũ, đeo kính, uống nhiều nước. | S
+E: Sửa lại – Trời lạnh: mặc áo ấm, quàng khăn; Trời mưa: mặc áo mưa, che ô.
+Q: sa | Trời rét, em nên mặc áo len hay áo cộc tay?
+ANS: áo len
+E: Áo len giữ ấm cơ thể.
+
 ### Bài 28. Ôn tập chủ đề Trái Đất và bầu trời
+// @soan
+> Ôn lại những điều em biết về bầu trời và thời tiết.
+MT: Hệ thống hóa kiến thức: cùng khám phá bầu trời; thời tiết luôn thay đổi.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Cùng khám phá bầu trời
+- **Mặt Trời**: chiếu sáng, sưởi ấm ban ngày.
+- **Mặt Trăng**: nhìn thấy rõ vào ban đêm.
+- **Các vì sao**: lấp lánh trên bầu trời đêm.
+- **Đám mây**: trôi trên bầu trời.
+HINH: 1-khtn/b28-1.svg | Tóm tắt bằng hình: Mặt Trời, Mặt Trăng, Các vì sao, Đám mây.
+LT: 2. Thời tiết luôn thay đổi
+- **Trời nắng**: đội mũ, đeo kính, uống nhiều nước.
+- **Trời mưa**: mặc áo mưa, che ô.
+- **Trời lạnh**: mặc áo ấm, quàng khăn.
+- **Trời nóng**: mặc quần áo mỏng, thoáng.
+- **Trời có gió bão**: ở trong nhà an toàn.
+HINH: 1-khtn/b28-2.svg | Tóm tắt bằng hình: Trời nắng, Trời mưa, Trời lạnh, Trời nóng, Trời có gió bão.
+DB: Dạng 1. Cùng khám phá bầu trời
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Thời tiết luôn thay đổi
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Mặt Trời”? Nêu một ví dụ.
+B: Nhớ lại: Mặt Trời – chiếu sáng, sưởi ấm ban ngày.
+KQ: Mặt Trời: chiếu sáng, sưởi ấm ban ngày.
+VD: Em hiểu thế nào về “Trời nắng”? Nêu một ví dụ.
+B: Nhớ lại: Trời nắng – đội mũ, đeo kính, uống nhiều nước.
+KQ: Trời nắng: đội mũ, đeo kính, uống nhiều nước.
+GN: Mặt Trời: chiếu sáng, sưởi ấm ban ngày.
+GN: Trời nắng: đội mũ, đeo kính, uống nhiều nước.
+Q: mc | Vì sao không nên nhìn trực tiếp vào Mặt Trời?
+A) Vì Mặt Trời ở xa
+B) Vì Mặt Trời màu đỏ
+C) Vì trời sẽ mưa
+D) Vì ánh sáng mạnh làm hại mắt *
+E: Ánh sáng mạnh có thể làm hỏng mắt.
+Q: tf | Đúng hay sai?
+a) Trời nắng: đội mũ, đeo kính, uống nhiều nước. | Đ
+b) Trời nóng: mặc quần áo mỏng, thoáng. | Đ
+c) Trời lạnh: mặc áo mưa, che ô. | S
+d) Trời mưa: đội mũ, đeo kính, uống nhiều nước. | S
+E: Sửa lại – Trời lạnh: mặc áo ấm, quàng khăn; Trời mưa: mặc áo mưa, che ô.
+Q: sa | Đêm rằm, Mặt Trăng có hình gì?
+ANS: tròn || hình tròn
+E: Đêm rằm (ngày 15 âm lịch) trăng tròn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trời mưa | mặc áo mưa, che ô
+2) Trời lạnh | mặc áo ấm, quàng khăn
+3) Trời nắng | đội mũ, đeo kính, uống nhiều nước
+4) Trời nóng | mặc quần áo mỏng, thoáng
+5) Trời có gió bão | ở trong nhà an toàn
+E: Trời mưa – mặc áo mưa, che ô; Trời lạnh – mặc áo ấm, quàng khăn; Trời nắng – đội mũ, đeo kính, uống nhiều nước; Trời nóng – mặc quần áo mỏng, thoáng; Trời có gió bão – ở trong nhà an toàn.
+Q: mc | Ban đêm, em nhìn thấy gì trên bầu trời?
+A) Mặt Trời
+B) Mặt Trăng và các vì sao *
+C) Cầu vồng
+D) Ông mặt trời và mây trắng
+E: Ban đêm không thấy Mặt Trời.
+Q: sa | Trời rét, em nên mặc áo len hay áo cộc tay?
+ANS: áo len
+E: Áo len giữ ấm cơ thể.
+Q: mc | Trời mưa, em cần mang theo gì?
+A) Áo mưa hoặc ô *
+B) Quạt giấy
+C) Kính râm
+D) Kem chống nắng
+E: Áo mưa, ô giúp em không bị ướt.
+Q: tf | Đúng hay sai?
+a) Mặt Trời: trôi trên bầu trời. | S
+b) Đám mây: nhìn thấy rõ vào ban đêm. | S
+c) Mặt Trăng: nhìn thấy rõ vào ban đêm. | Đ
+d) Các vì sao: lấp lánh trên bầu trời đêm. | Đ
+E: Sửa lại – Mặt Trời: chiếu sáng, sưởi ấm ban ngày; Đám mây: trôi trên bầu trời.
