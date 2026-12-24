@@ -218,7 +218,7 @@
     var path = points.map(function (p, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(p.v).toFixed(1); }).join(' ');
     var area = path + ' L' + x(n - 1).toFixed(1) + ' ' + y(0) + ' L' + x(0).toFixed(1) + ' ' + y(0) + ' Z';
     var dots = points.map(function (p, i) { return '<circle cx="' + x(i).toFixed(1) + '" cy="' + y(p.v).toFixed(1) + '" r="' + (i === n - 1 ? 5 : 3) + '" class="ch-dot ' + (i === n - 1 ? 'last' : '') + '"><title>' + esc(p.label || '') + ': ' + num(p.v, 2) + '</title></circle>'; }).join('');
-    var lastLab = '<text x="' + Math.min(x(n - 1), W - P.r - 4) + '" y="' + (y(points[n - 1].v) - 10) + '" class="ch-val" text-anchor="end">' + num(points[n - 1].v, 2) + '</text>';
+    var lastLab = '<text x="' + Math.min(x(n - 1), W - P.r - 4) + '" y="' + (y(points[n - 1].v) < P.t + 14 ? y(points[n - 1].v) + 22 : y(points[n - 1].v) - 10) + '" class="ch-val" text-anchor="end">' + num(points[n - 1].v, 2) + '</text>';
     var xl = n > 1 ? '<text x="' + x(0) + '" y="' + (H - 6) + '" class="ch-lab">' + esc(points[0].label || '') + '</text><text x="' + x(n - 1) + '" y="' + (H - 6) + '" class="ch-lab" text-anchor="end">' + esc(points[n - 1].label || '') + '</text>' : '';
     return '<svg class="chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(opt.title || 'Biểu đồ điểm') + '">' + grid + '<path d="' + area + '" class="ch-area"/><path d="' + path + '" class="ch-line"/>' + dots + lastLab + xl + '</svg>';
   }

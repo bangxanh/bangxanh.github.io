@@ -76,6 +76,7 @@ jobs:
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - name: Mo thu ung dung tren may ao Android va chup man hinh
         continue-on-error: true
+        timeout-minutes: 12
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
@@ -99,6 +100,27 @@ jobs:
           gh release view "$V" >/dev/null 2>&1 || gh release create "$V" --title "Bảng Xanh cho Android ${V#ung-dung-v}" --notes "$GHI"
           gh release edit "$V" --notes "$GHI"
           gh release upload "$V" app/ra/* --clobber
+
+  # Giu anh chup man hinh moi nhat o nhanh anh-ung-dung (dung kiem tra va lam anh gioi thieu tren cua hang)
+  anh:
+    needs: [android, ios]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: anh-man-hinh-*
+          path: /tmp/anh
+          merge-multiple: true
+      - run: |
+          git config user.name "bang-xanh-bot"
+          git config user.email "bang-xanh-bot@users.noreply.github.com"
+          git checkout --orphan anh-ung-dung
+          git rm -rfq .
+          cp -r /tmp/anh/. .
+          ls -la
+          git add -A && git commit -qm "Anh chup man hinh ung dung" && git push -f origin anh-ung-dung
 
   ios:
     runs-on: macos-latest
@@ -129,6 +151,7 @@ jobs:
           ls build/Build/Products/Release-iphonesimulator
       - name: Mo thu tren may ao iPhone va chup man hinh
         continue-on-error: true
+        timeout-minutes: 12
         working-directory: app
         run: |
           mkdir -p anh

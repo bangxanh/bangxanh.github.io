@@ -1,5 +1,5 @@
 /* Bộ nhớ đệm để mở nhanh và học được cả khi mất mạng */
-const CACHE = 'bangxanh-v2.0.2';
+const CACHE = 'bangxanh-v2.0.3';
 const SHELL = ['./', 'index.html', 'config.js', 'js/grade.js', 'js/ui.js', 'js/store.js', 'js/app.js', 'js/quiz.js', 'js/tools.js', 'js/admin.js', 'js/lessons.js', 'js/thanh-tich.js', 'js/trang-chu.js', 'js/tai-khoan.js', 'js/ai.js', 'css/app.css', 'fonts/be-vietnam-pro-vietnamese-400-normal.woff2', 'fonts/be-vietnam-pro-latin-400-normal.woff2', 'fonts/be-vietnam-pro-vietnamese-600-normal.woff2', 'fonts/be-vietnam-pro-latin-600-normal.woff2', 'fonts/be-vietnam-pro-vietnamese-700-normal.woff2', 'fonts/be-vietnam-pro-latin-700-normal.woff2', 'fonts/patrick-hand-vietnamese-400-normal.woff2', 'fonts/patrick-hand-latin-400-normal.woff2', 'chinh-sach.html', 'data/bai/index.json', 'data/content.js', 'data/site-data.json', 'data/news.json', 'manifest.webmanifest', 'icon-192.png', 'icon.svg'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(SHELL.map((u) => c.add(u).catch(() => null)))).then(() => self.skipWaiting()));
