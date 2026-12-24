@@ -170,6 +170,7 @@
     chu(App.diaChiTrang().replace(/^https?:\/\/|\/$/g, ''), 956, '500 34px "Be Vietnam Pro"', '#f2cf63');
     var blob = await new Promise(function (r) { c.toBlob(r, 'image/png'); });
     var url = URL.createObjectURL(blob), tep = null; try { tep = new File([blob], 'thanh-tich-bang-xanh.png', { type: 'image/png' }); } catch (e) { /* trình duyệt cũ */ }
+    if (window.BXApp && window.BXApp.guiAnh) { U.openModal({ title: 'Ảnh thành tích', body: '<img class="anh-tt" src="' + url + '" alt="Ảnh thành tích học tập">', actions: [{ label: 'Lưu hoặc gửi ảnh', kind: 'primary', keepOpen: true, onClick: function () { return window.BXApp.guiAnh('thanh-tich-bang-xanh.png', c.toDataURL('image/png')); } }] }); return; }
     var chiaDuoc = tep && navigator.canShare && navigator.canShare({ files: [tep] });
     U.openModal({ title: 'Ảnh thành tích', body: '<img class="anh-tt" src="' + url + '" alt="Ảnh thành tích học tập"><p class="muted small">Ảnh chỉ có biệt danh và số liệu học tập ở trên.</p>', onClose: function () { URL.revokeObjectURL(url); },
       actions: [{ label: 'Tải ảnh về', kind: chiaDuoc ? 'ghost' : 'primary', keepOpen: true, onClick: function () { var a = document.createElement('a'); a.href = url; a.download = 'thanh-tich-bang-xanh.png'; a.click(); } }].concat(chiaDuoc ? [{ label: 'Chia sẻ', kind: 'primary', keepOpen: true, onClick: function () { return navigator.share({ files: [tep], text: 'Thành tích học tập trên Bảng Xanh ' + App.diaChiTrang() }).catch(function () { /* người dùng hủy */ }); } }] : []) });

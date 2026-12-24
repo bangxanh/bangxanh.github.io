@@ -6,5 +6,5 @@ compatibility_date = "2026-11-01"
 binding = "AI"
 
 [vars]
-ALLOWED_ORIGINS = "https://bangxanh.github.io"
+ALLOWED_ORIGINS = "https://bangxanh.github.io,https://bangxanh.net,https://www.bangxanh.net,https://bangxanh.io,https://www.bangxanh.io,https://localhost,capacitor://localhost"
 RATE_PER_HOUR = "30"

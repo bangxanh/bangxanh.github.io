@@ -14,3 +14,7 @@ site/cai-dat.html
 site/to-roi.html
 site/qr.svg
 site/sitemap.txt
+app/www/
+app/android/
+app/ios/
+app/node_modules/

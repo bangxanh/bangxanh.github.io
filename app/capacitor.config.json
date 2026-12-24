@@ -1,0 +1,8 @@
+{
+  "appId": "net.bangxanh.app",
+  "appName": "Bảng Xanh",
+  "webDir": "www",
+  "backgroundColor": "#1b4a37",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never", "limitsNavigationsToAppBoundDomains": false }
+}

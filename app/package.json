@@ -1,0 +1,23 @@
+{
+  "name": "bangxanh-app",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Ứng dụng Bảng Xanh cho Android và iOS (Capacitor)",
+  "scripts": {
+    "goi": "node dong-goi.js",
+    "android": "node dong-goi.js && npx cap add android && npx capacitor-assets generate --android && node chinh-native.js && npx cap sync android",
+    "ios": "node dong-goi.js && npx cap add ios && npx capacitor-assets generate --ios && node chinh-native.js && npx cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/ios": "^9.2.1",
+    "@capacitor/share": "^9.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.1"
+  }
+}
