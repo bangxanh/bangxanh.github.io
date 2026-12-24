@@ -76,42 +76,2111 @@ TC: Chọn đúng dấu, tính đúng sin α, cos α | 1
 TC: Tính đúng P = 3 | 1
 
 ### Bài 2. Công thức lượng giác
+// @soan
+> Tính chính xác sin 75°, cos 15° mà không cần máy tính? Công thức cộng làm được!
+MT: Nắm được: công thức cộng, nhân đôi; công thức biến đổi.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Công thức cộng, nhân đôi
+- cos(a − b) = cos a cos b + sin a sin b; sin(a + b) = sin a cos b + cos a sin b.
+- sin 2a = 2 sin a cos a; cos 2a = cos²a − sin²a; tan 2a = 2tan a/(1 − tan²a).
+- **Hạ bậc**: cos²a = (1 + cos 2a)/2; sin²a = (1 − cos 2a)/2.
+LT: 2. Công thức biến đổi
+- **Tích → tổng**: sin a cos b = ½[sin(a − b) + sin(a + b)]; sin a sin b = ½[cos(a − b) − cos(a + b)].
+- **Tổng → tích**: cos u + cos v = 2cos((u + v)/2)cos((u − v)/2); cos u − cos v = −2sin((u + v)/2)sin((u − v)/2).
+LT: 3. Ghi nhớ nhanh
+- **Công thức cộng**: sin(a ± b) = sin a cos b ± cos a sin b; cos(a ± b) = cos a cos b ∓ sin a sin b.
+- **Công thức nhân đôi**: sin 2a = 2 sin a cos a; cos 2a = 2cos²a − 1 = 1 − 2sin²a.
+- **Tích thành tổng**: cos a cos b = ½[cos(a − b) + cos(a + b)].
+- **Tổng thành tích**: sin u + sin v = 2 sin((u + v)/2) cos((u − v)/2).
+- **Công thức tan**: tan(a + b) = (tan a + tan b)/(1 − tan a tan b).
+HINH: 11-toan/b2-1.svg | Tóm tắt bằng hình: Công thức cộng, Công thức nhân đôi, Tích thành tổng, Tổng thành tích, Công thức tan.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính sin 75°.
+B: = sin(45° + 30°) = sin 45° cos 30° + cos 45° sin 30°.
+B: = (√2/2)(√3/2) + (√2/2)(1/2).
+KQ: (√6 + √2)/4.
+VD: Cho cos a = 3/5, 0 < a < π/2. Tính sin 2a, cos 2a.
+B: sin a = 4/5.
+B: sin 2a = 2·(4/5)(3/5); cos 2a = 2·9/25 − 1.
+KQ: 24/25; −7/25.
+GN: Công thức cộng: sin(a ± b) = sin a cos b ± cos a sin b; cos(a ± b) = cos a cos b ∓ sin a sin b.
+GN: Công thức nhân đôi: sin 2a = 2 sin a cos a; cos 2a = 2cos²a − 1 = 1 − 2sin²a.
+GN: Tích thành tổng: cos a cos b = ½[cos(a − b) + cos(a + b)].
+Q: mc | cos 2a bằng
+A) 2sin²a − 1
+B) 1 − 2cos²a
+C) 1 − 2sin²a *
+D) cos²a + sin²a
+E: Công thức nhân đôi.
+Q: mc | sin a cos b − cos a sin b bằng
+A) sin(a + b)
+B) cos(a − b)
+C) cos(a + b)
+D) sin(a − b) *
+E: Công thức cộng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Công thức tan | tan(a + b) = (tan a + tan b)/(1 − tan a tan b)
+2) Tổng thành tích | sin u + sin v = 2 sin((u + v)/2) cos((u − v)/2)
+3) Công thức cộng | sin(a ± b) = sin a cos b ± cos a sin b; cos(a ± b) = cos a cos b ∓ sin a sin b
+4) Tích thành tổng | cos a cos b = ½[cos(a − b) + cos(a + b)]
+5) Công thức nhân đôi | sin 2a = 2 sin a cos a; cos 2a = 2cos²a − 1 = 1 − 2sin²a
+E: Công thức tan – tan(a + b) = (tan a + tan b)/(1 − tan a tan b); Tổng thành tích – sin u + sin v = 2 sin((u + v)/2) cos((u − v)/2); Công thức cộng – sin(a ± b) = sin a cos b ± cos a sin b; cos(a ± b) = cos a cos b ∓ sin a sin b; Tích thành tổng – cos a cos b = ½[cos(a − b) + cos(a + b)]; Công thức nhân đôi – sin 2a = 2 sin a cos a; cos 2a = 2cos²a − 1 = 1 − 2sin²a.
+Q: tf | Đúng hay sai?
+a) Công thức cộng: tan(a + b) = (tan a + tan b)/(1 − tan a tan b). | S
+b) Công thức tan: tan(a + b) = (tan a + tan b)/(1 − tan a tan b). | Đ
+c) Tổng thành tích: sin u + sin v = 2 sin((u + v)/2) cos((u − v)/2). | Đ
+d) Tích thành tổng: tan(a + b) = (tan a + tan b)/(1 − tan a tan b). | S
+E: Sửa lại – Công thức cộng: sin(a ± b) = sin a cos b ± cos a sin b; cos(a ± b) = cos a cos b ∓ sin a sin b; Tích thành tổng: cos a cos b = ½[cos(a − b) + cos(a + b)].
+Q: sa | Cho sin α = 3/5. Tính cos 2α.
+ANS: 7/25 || 0,28
+E: 1 − 2 · 9/25 = 7/25.
+Q: sa | Tính cos 40° cos 20° − sin 40° sin 20°.
+ANS: 1/2 || 0,5
+E: = cos 60° = 1/2.
+Q: sa | Tính sin 15° cos 15° (viết dạng phân số).
+ANS: 1/4 || 0,25
+E: = ½ sin 30° = 1/4.
+
 ### Bài 3. Hàm số lượng giác
+// @soan
+> Thủy triều, nhịp tim, sóng âm lặp đi lặp lại: hàm số lượng giác mô tả sự tuần hoàn.
+MT: Nắm được: hàm số chẵn, lẻ, tuần hoàn; đồ thị và tính chất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hàm số chẵn, lẻ, tuần hoàn
+- **Chẵn**: f(−x) = f(x), đồ thị đối xứng qua **Oy**. **Lẻ**: f(−x) = −f(x), đồ thị đối xứng qua **O**.
+- y = A sin(ωx + φ) có chu kì **T = 2π/ω** (ω > 0).
+HINH: 11-toan/b3-1.svg | Đồ thị y = sin x (xanh) và y = cos x (đỏ).
+LT: 2. Đồ thị và tính chất
+- y = sin x đồng biến trên (−π/2 + k2π; π/2 + k2π); y = cos x đồng biến trên (−π + k2π; k2π); y = tan x đồng biến trên mỗi khoảng (−π/2 + kπ; π/2 + kπ).
+HINH: 11-toan/b3-2.svg | Đồ thị y = tan x không cắt các đường x = π/2 + kπ.
+LT: 3. Ghi nhớ nhanh
+- **y = sin x**: D = ℝ, tập giá trị [−1; 1], hàm số lẻ, chu kì 2π.
+- **y = cos x**: D = ℝ, tập giá trị [−1; 1], hàm số chẵn, chu kì 2π.
+- **y = tan x**: x ≠ π/2 + kπ, tập giá trị ℝ, hàm số lẻ, chu kì π.
+- **y = cot x**: x ≠ kπ, tập giá trị ℝ, hàm số lẻ, chu kì π, nghịch biến trên (0; π).
+- **Hàm số tuần hoàn**: f(x + T) = f(x), T > 0 nhỏ nhất gọi là chu kì.
+HINH: 11-toan/b3-3.svg | Tóm tắt bằng hình: y = sin x, y = cos x, y = tan x, y = cot x, Hàm số tuần hoàn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tìm tập xác định của y = 1/(sin x).
+B: sin x ≠ 0 ⇔ x ≠ kπ.
+KQ: D = ℝ \ {kπ, k ∈ ℤ}.
+VD: Tìm giá trị lớn nhất, nhỏ nhất của y = 3 − 2sin x.
+B: −1 ≤ sin x ≤ 1 ⇒ −2 ≤ −2sin x ≤ 2.
+KQ: GTLN 5, GTNN 1.
+GN: y = sin x: D = ℝ, tập giá trị [−1; 1], hàm số lẻ, chu kì 2π.
+GN: y = cos x: D = ℝ, tập giá trị [−1; 1], hàm số chẵn, chu kì 2π.
+GN: y = tan x: x ≠ π/2 + kπ, tập giá trị ℝ, hàm số lẻ, chu kì π.
+Q: mc | Hàm số nào là hàm số chẵn?
+A) y = sin x
+B) y = cos x *
+C) y = tan x
+D) y = cot x
+E: cos(−x) = cos x.
+Q: mc | Chu kì của hàm số y = sin 2x là
+A) 2π
+B) 4π
+C) π/2
+D) π *
+E: 2π/2.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hàm số tuần hoàn | f(x + T) = f(x), T > 0 nhỏ nhất gọi là chu kì
+2) y = sin x | D = ℝ, tập giá trị [−1; 1], hàm số lẻ, chu kì 2π
+3) y = cos x | D = ℝ, tập giá trị [−1; 1], hàm số chẵn, chu kì 2π
+4) y = tan x | x ≠ π/2 + kπ, tập giá trị ℝ, hàm số lẻ, chu kì π
+5) y = cot x | x ≠ kπ, tập giá trị ℝ, hàm số lẻ, chu kì π, nghịch biến trên (0; π)
+E: Hàm số tuần hoàn – f(x + T) = f(x), T > 0 nhỏ nhất gọi là chu kì; y = sin x – D = ℝ, tập giá trị [−1; 1], hàm số lẻ, chu kì 2π; y = cos x – D = ℝ, tập giá trị [−1; 1], hàm số chẵn, chu kì 2π; y = tan x – x ≠ π/2 + kπ, tập giá trị ℝ, hàm số lẻ, chu kì π; y = cot x – x ≠ kπ, tập giá trị ℝ, hàm số lẻ, chu kì π, nghịch biến trên (0; π).
+Q: tf | Đúng hay sai?
+a) Hàm số tuần hoàn: x ≠ kπ, tập giá trị ℝ, hàm số lẻ, chu kì π, nghịch biến trên (0; π). | S
+b) y = cos x: f(x + T) = f(x), T > 0 nhỏ nhất gọi là chu kì. | S
+c) y = sin x: D = ℝ, tập giá trị [−1; 1], hàm số lẻ, chu kì 2π. | Đ
+d) y = cot x: x ≠ kπ, tập giá trị ℝ, hàm số lẻ, chu kì π, nghịch biến trên (0; π). | Đ
+E: Sửa lại – Hàm số tuần hoàn: f(x + T) = f(x), T > 0 nhỏ nhất gọi là chu kì; y = cos x: D = ℝ, tập giá trị [−1; 1], hàm số chẵn, chu kì 2π.
+Q: sa | Tìm giá trị lớn nhất của hàm số y = 6cos x + 1.
+ANS: 7
+E: cos x ≤ 1 nên y ≤ 6 + 1 = 7.
+Q: sa | Tìm giá trị lớn nhất của hàm số y = 3cos x + 3.
+ANS: 6
+E: cos x ≤ 1 nên y ≤ 3 + 3 = 6.
+Q: sa | Độ sâu mực nước h = 3cos(πt/6) + 12 (m). Mực nước thấp nhất là bao nhiêu mét?
+ANS: 9
+E: cos ≥ −1 ⇒ h ≥ 9.
+
 ### Bài 4. Phương trình lượng giác cơ bản
+// @soan
+> sin x = 1/2 có bao nhiêu nghiệm? Vô số – nhưng viết gọn được trong hai họ.
+MT: Nắm được: phương trình sin x = m và cos x = m; phương trình tan x = m và cot x = m.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phương trình sin x = m và cos x = m
+- Vô nghiệm nếu **∣m∣ > 1**. Trường hợp đặc biệt: sin x = 0 ⇔ x = kπ; sin x = 1 ⇔ x = π/2 + k2π; cos x = 0 ⇔ x = π/2 + kπ; cos x = 1 ⇔ x = k2π.
+HINH: 11-toan/b4-1.svg | Các hoành độ giao điểm là nghiệm của phương trình sin x = 1/2.
+LT: 2. Phương trình tan x = m và cot x = m
+- Luôn có nghiệm với mọi m; họ nghiệm cách nhau **kπ**.
+LT: 3. Ghi nhớ nhanh
+- **sin x = m, ∣m∣ ≤ 1**: x = α + k2π hoặc x = π − α + k2π (sin α = m).
+- **cos x = m, ∣m∣ ≤ 1**: x = α + k2π hoặc x = −α + k2π (cos α = m).
+- **tan x = m**: x = α + kπ (tan α = m).
+- **cot x = m**: x = α + kπ (cot α = m).
+- **∣m∣ > 1**: phương trình sin x = m, cos x = m vô nghiệm.
+HINH: 11-toan/b4-2.svg | Tóm tắt bằng hình: sin x = m, ∣m∣ ≤ 1, cos x = m, ∣m∣ ≤ 1, tan x = m, cot x = m, ∣m∣ > 1.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Giải phương trình sin x = √3/2.
+B: sin(π/3) = √3/2.
+KQ: x = π/3 + k2π hoặc x = 2π/3 + k2π (k ∈ ℤ).
+VD: Giải phương trình 2cos x + 1 = 0.
+B: cos x = −1/2 = cos(2π/3).
+KQ: x = ±2π/3 + k2π (k ∈ ℤ).
+GN: sin x = m, ∣m∣ ≤ 1: x = α + k2π hoặc x = π − α + k2π (sin α = m).
+GN: cos x = m, ∣m∣ ≤ 1: x = α + k2π hoặc x = −α + k2π (cos α = m).
+GN: tan x = m: x = α + kπ (tan α = m).
+Q: mc | Phương trình nào vô nghiệm?
+A) cos x = 2 *
+B) sin x = 0,3
+C) tan x = 100
+D) cot x = −5
+E: 2 > 1.
+Q: mc | Nghiệm của tan x = 1 là
+A) x = π/4 + k2π
+B) x = ±π/4 + k2π
+C) x = π/2 + kπ
+D) x = π/4 + kπ *
+E: tan(π/4) = 1, chu kì π.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) sin x = m, ∣m∣ ≤ 1 | x = α + k2π hoặc x = π − α + k2π (sin α = m)
+2) cos x = m, ∣m∣ ≤ 1 | x = α + k2π hoặc x = −α + k2π (cos α = m)
+3) cot x = m | x = α + kπ (cot α = m)
+4) tan x = m | x = α + kπ (tan α = m)
+5) ∣m∣ > 1 | phương trình sin x = m, cos x = m vô nghiệm
+E: sin x = m, ∣m∣ ≤ 1 – x = α + k2π hoặc x = π − α + k2π (sin α = m); cos x = m, ∣m∣ ≤ 1 – x = α + k2π hoặc x = −α + k2π (cos α = m); cot x = m – x = α + kπ (cot α = m); tan x = m – x = α + kπ (tan α = m); ∣m∣ > 1 – phương trình sin x = m, cos x = m vô nghiệm.
+Q: tf | Đúng hay sai?
+a) ∣m∣ > 1: x = α + k2π hoặc x = π − α + k2π (sin α = m). | S
+b) tan x = m: x = α + kπ (tan α = m). | Đ
+c) sin x = m, ∣m∣ ≤ 1: x = α + k2π hoặc x = π − α + k2π (sin α = m). | Đ
+d) cot x = m: phương trình sin x = m, cos x = m vô nghiệm. | S
+E: Sửa lại – ∣m∣ > 1: phương trình sin x = m, cos x = m vô nghiệm; cot x = m: x = α + kπ (cot α = m).
+Q: sa | Phương trình sin x = 1/2 có bao nhiêu nghiệm trên đoạn [0; 2π]?
+ANS: 2
+E: x = π/6 và x = 5π/6.
+Q: sa | Phương trình cos x = 0 có bao nhiêu nghiệm trên [0; 3π]?
+ANS: 3
+E: π/2; 3π/2; 5π/2.
+Q: sa | Tìm nghiệm dương nhỏ nhất (tính bằng độ) của phương trình tan x = √3.
+ANS: 60
+E: tan 60° = √3.
+
 ## Chương II. Dãy số. Cấp số cộng và cấp số nhân
 ### Bài 5. Dãy số
+// @soan
+> 1, 1, 2, 3, 5, 8, 13… Dãy Fibonacci xuất hiện trong cánh hoa, vỏ ốc. Dãy số là gì?
+MT: Nắm được: định nghĩa và cách cho dãy số; dãy số tăng, giảm, bị chặn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Định nghĩa và cách cho dãy số
+- Cho bằng **công thức số hạng tổng quát** (uₙ = 2n + 1) hoặc **hệ thức truy hồi** (u₁ = 1, uₙ₊₁ = uₙ + 3).
+LT: 2. Dãy số tăng, giảm, bị chặn
+- Xét **hiệu uₙ₊₁ − uₙ**: dương → tăng; âm → giảm. Bị chặn trên: uₙ ≤ M; bị chặn dưới: uₙ ≥ m.
+HINH: 11-toan/b5-1.svg | Các số hạng của dãy uₙ = 1 + 1/n giảm dần và tiến gần 1.
+LT: 3. Ghi nhớ nhanh
+- **Dãy số**: hàm số xác định trên tập các số nguyên dương: u₁, u₂, u₃, ….
+- **Số hạng tổng quát**: uₙ, số hạng thứ n.
+- **Cách cho dãy số**: liệt kê, công thức số hạng tổng quát, truy hồi, mô tả.
+- **Dãy số tăng (giảm)**: uₙ₊₁ > uₙ (uₙ₊₁ < uₙ) với mọi n.
+- **Dãy số bị chặn**: vừa bị chặn trên vừa bị chặn dưới: m ≤ uₙ ≤ M.
+HINH: 11-toan/b5-2.svg | Tóm tắt bằng hình: Dãy số, Số hạng tổng quát, Cách cho dãy số, Dãy số tăng (giảm), Dãy số bị chặn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Xét tính tăng, giảm của uₙ = n/(n + 1).
+B: uₙ₊₁ − uₙ = (n + 1)/(n + 2) − n/(n + 1) = 1/[(n + 1)(n + 2)] > 0.
+KQ: Dãy số tăng.
+VD: Dãy u₁ = 2, uₙ₊₁ = 3uₙ − 1. Tính u₄.
+B: u₂ = 5; u₃ = 14; u₄ = 41.
+KQ: 41.
+GN: Dãy số: hàm số xác định trên tập các số nguyên dương: u₁, u₂, u₃, ….
+GN: Số hạng tổng quát: uₙ, số hạng thứ n.
+GN: Cách cho dãy số: liệt kê, công thức số hạng tổng quát, truy hồi, mô tả.
+Q: mc | Dãy số nào là dãy số giảm?
+A) uₙ = 3n
+B) uₙ = n²
+C) uₙ = (−1)ⁿ
+D) uₙ = 5 − 2n *
+E: Hiệu uₙ₊₁ − uₙ = −2 < 0.
+Q: mc | Dãy uₙ = 1/n
+A) chỉ bị chặn dưới
+B) bị chặn *
+C) không bị chặn
+D) là dãy tăng
+E: 0 < 1/n ≤ 1.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cách cho dãy số | liệt kê, công thức số hạng tổng quát, truy hồi, mô tả
+2) Số hạng tổng quát | uₙ, số hạng thứ n
+3) Dãy số | hàm số xác định trên tập các số nguyên dương: u₁, u₂, u₃, …
+4) Dãy số bị chặn | vừa bị chặn trên vừa bị chặn dưới: m ≤ uₙ ≤ M
+5) Dãy số tăng (giảm) | uₙ₊₁ > uₙ (uₙ₊₁ < uₙ) với mọi n
+E: Cách cho dãy số – liệt kê, công thức số hạng tổng quát, truy hồi, mô tả; Số hạng tổng quát – uₙ, số hạng thứ n; Dãy số – hàm số xác định trên tập các số nguyên dương: u₁, u₂, u₃, …; Dãy số bị chặn – vừa bị chặn trên vừa bị chặn dưới: m ≤ uₙ ≤ M; Dãy số tăng (giảm) – uₙ₊₁ > uₙ (uₙ₊₁ < uₙ) với mọi n.
+Q: tf | Đúng hay sai?
+a) Số hạng tổng quát: liệt kê, công thức số hạng tổng quát, truy hồi, mô tả. | S
+b) Cách cho dãy số: liệt kê, công thức số hạng tổng quát, truy hồi, mô tả. | Đ
+c) Dãy số: hàm số xác định trên tập các số nguyên dương: u₁, u₂, u₃, …. | Đ
+d) Dãy số tăng (giảm): liệt kê, công thức số hạng tổng quát, truy hồi, mô tả. | S
+E: Sửa lại – Số hạng tổng quát: uₙ, số hạng thứ n; Dãy số tăng (giảm): uₙ₊₁ > uₙ (uₙ₊₁ < uₙ) với mọi n.
+Q: sa | Cho dãy số uₙ = 2n² − 6. Tính số hạng thứ 8.
+ANS: 122
+E: 2 · 64 − 6 = 122.
+Q: sa | Cho dãy số uₙ = 2n² − 4. Tính số hạng thứ 10.
+ANS: 196
+E: 2 · 100 − 4 = 196.
+Q: sa | Dãy Fibonacci: 1; 1; 2; 3; 5; 8; … Số hạng thứ 10 là bao nhiêu?
+ANS: 55
+E: …; 13; 21; 34; 55.
+
 ### Bài 6. Cấp số cộng
+// @soan
+> Hàng ghế sau hơn hàng trước 2 ghế: tổng số ghế của rạp hát tính thế nào thật nhanh?
+MT: Nắm được: định nghĩa, số hạng tổng quát; tổng n số hạng đầu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Định nghĩa, số hạng tổng quát
+- Từ số hạng thứ hai, mỗi số hạng bằng số hạng đứng ngay trước **cộng với d không đổi**. **uₙ = u₁ + (n − 1)d**.
+LT: 2. Tổng n số hạng đầu
+- **Sₙ = n(u₁ + uₙ)/2 = (n/2)[2u₁ + (n − 1)d]**.
+LT: 3. Ghi nhớ nhanh
+- **Cấp số cộng**: uₙ₊₁ = uₙ + d, d là công sai.
+- **Số hạng tổng quát**: uₙ = u₁ + (n − 1)d.
+- **Tính chất**: uₖ = (uₖ₋₁ + uₖ₊₁)/2 (k ≥ 2).
+- **Tổng n số hạng đầu**: Sₙ = n(u₁ + uₙ)/2 = n[2u₁ + (n − 1)d]/2.
+HINH: 11-toan/b6-1.svg | Tóm tắt bằng hình: Cấp số cộng, Số hạng tổng quát, Tính chất, Tổng n số hạng đầu.
+DB: Dạng 1. Tìm u₁ và d
+- Biểu diễn các dữ kiện theo u₁, d.
+- Giải hệ hai phương trình.
+VD: CSC có u₁ = 5, d = 3. Tính u₁₀ và S₁₀.
+B: u₁₀ = 5 + 9·3 = 32.
+B: S₁₀ = 10(5 + 32)/2 = 185.
+KQ: 32; 185.
+VD: CSC có u₃ = 7, u₇ = 19. Tìm u₁, d.
+B: u₁ + 2d = 7; u₁ + 6d = 19 ⇒ 4d = 12.
+KQ: d = 3, u₁ = 1.
+GN: Cấp số cộng: uₙ₊₁ = uₙ + d, d là công sai.
+GN: Số hạng tổng quát: uₙ = u₁ + (n − 1)d.
+GN: Tính chất: uₖ = (uₖ₋₁ + uₖ₊₁)/2 (k ≥ 2).
+Q: mc | Dãy nào là cấp số cộng?
+A) 1; 2; 4; 8
+B) 1; 4; 9; 16
+C) 2; −2; 2; −2
+D) 1; 4; 7; 10 *
+E: Công sai 3.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tổng n số hạng đầu | Sₙ = n(u₁ + uₙ)/2 = n[2u₁ + (n − 1)d]/2
+2) Tính chất | uₖ = (uₖ₋₁ + uₖ₊₁)/2 (k ≥ 2)
+3) Cấp số cộng | uₙ₊₁ = uₙ + d, d là công sai
+4) Số hạng tổng quát | uₙ = u₁ + (n − 1)d
+E: Tổng n số hạng đầu – Sₙ = n(u₁ + uₙ)/2 = n[2u₁ + (n − 1)d]/2; Tính chất – uₖ = (uₖ₋₁ + uₖ₊₁)/2 (k ≥ 2); Cấp số cộng – uₙ₊₁ = uₙ + d, d là công sai; Số hạng tổng quát – uₙ = u₁ + (n − 1)d.
+Q: tf | Đúng hay sai?
+a) Cấp số cộng: uₖ = (uₖ₋₁ + uₖ₊₁)/2 (k ≥ 2). | S
+b) Số hạng tổng quát: uₙ₊₁ = uₙ + d, d là công sai. | S
+c) Tính chất: uₖ = (uₖ₋₁ + uₖ₊₁)/2 (k ≥ 2). | Đ
+d) Tổng n số hạng đầu: Sₙ = n(u₁ + uₙ)/2 = n[2u₁ + (n − 1)d]/2. | Đ
+E: Sửa lại – Cấp số cộng: uₙ₊₁ = uₙ + d, d là công sai; Số hạng tổng quát: uₙ = u₁ + (n − 1)d.
+Q: sa | Cấp số cộng có u₁ = 7, d = −4. Tính số hạng thứ 15.
+ANS: −49
+E: 7 + 14 · (−4) = −49.
+Q: sa | Cấp số cộng có u₁ = 10, d = 4. Tính số hạng thứ 22.
+ANS: 94
+E: 10 + 21 · 4 = 94.
+Q: sa | Cấp số cộng có u₁ = 4, d = 6. Tính tổng 10 số hạng đầu.
+ANS: 310
+E: 10/2 · (2 · 4 + 9 · 6) = 310.
+Q: sa | Rạp hát có 20 hàng ghế, hàng đầu 15 ghế, mỗi hàng sau hơn hàng trước 2 ghế. Có tất cả bao nhiêu ghế?
+ANS: 680
+E: 20(30 + 38)/2 = 680.
+
 ### Bài 7. Cấp số nhân
+// @soan
+> Gấp đôi tờ giấy 42 lần sẽ dày tới Mặt Trăng! Đó là sức mạnh của cấp số nhân.
+MT: Nắm được: định nghĩa, số hạng tổng quát; tổng n số hạng đầu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Định nghĩa, số hạng tổng quát
+- Từ số hạng thứ hai, mỗi số hạng bằng số hạng đứng ngay trước **nhân với q không đổi**. **uₙ = u₁·qⁿ⁻¹**.
+LT: 2. Tổng n số hạng đầu
+- q ≠ 1: **Sₙ = u₁(1 − qⁿ)/(1 − q)**.
+LT: 3. Ghi nhớ nhanh
+- **Cấp số nhân**: uₙ₊₁ = uₙ·q, q là công bội.
+- **Số hạng tổng quát**: uₙ = u₁·qⁿ⁻¹.
+- **Tính chất**: uₖ² = uₖ₋₁·uₖ₊₁ (k ≥ 2).
+- **Tổng n số hạng đầu**: Sₙ = u₁(1 − qⁿ)/(1 − q), q ≠ 1.
+- **q = 1**: Sₙ = n·u₁.
+HINH: 11-toan/b7-1.svg | Tóm tắt bằng hình: Cấp số nhân, Số hạng tổng quát, Tính chất, Tổng n số hạng đầu, q = 1.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: CSN có u₁ = 3, q = 2. Tính u₆ và S₆.
+B: u₆ = 3·2⁵ = 96.
+B: S₆ = 3(2⁶ − 1)/(2 − 1) = 189.
+KQ: 96; 189.
+VD: Dân số 2 triệu người, tăng 1% mỗi năm. Viết công thức dân số sau n năm.
+B: Mỗi năm nhân với 1,01.
+KQ: 2·(1,01)ⁿ (triệu người).
+GN: Cấp số nhân: uₙ₊₁ = uₙ·q, q là công bội.
+GN: Số hạng tổng quát: uₙ = u₁·qⁿ⁻¹.
+GN: Tính chất: uₖ² = uₖ₋₁·uₖ₊₁ (k ≥ 2).
+Q: mc | Cấp số nhân 2; −6; 18; … có công bội
+A) 3
+B) −8
+C) 1/3
+D) −3 *
+E: −6/2 = −3.
+Q: mc | Dãy nào là cấp số nhân?
+A) 5; 10; 20; 40 *
+B) 5; 10; 15; 20
+C) 1; 4; 9; 16
+D) 3; 6; 9; 12
+E: q = 2.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tính chất | uₖ² = uₖ₋₁·uₖ₊₁ (k ≥ 2)
+2) Cấp số nhân | uₙ₊₁ = uₙ·q, q là công bội
+3) Tổng n số hạng đầu | Sₙ = u₁(1 − qⁿ)/(1 − q), q ≠ 1
+4) Số hạng tổng quát | uₙ = u₁·qⁿ⁻¹
+5) q = 1 | Sₙ = n·u₁
+E: Tính chất – uₖ² = uₖ₋₁·uₖ₊₁ (k ≥ 2); Cấp số nhân – uₙ₊₁ = uₙ·q, q là công bội; Tổng n số hạng đầu – Sₙ = u₁(1 − qⁿ)/(1 − q), q ≠ 1; Số hạng tổng quát – uₙ = u₁·qⁿ⁻¹; q = 1 – Sₙ = n·u₁.
+Q: tf | Đúng hay sai?
+a) Tính chất: uₖ² = uₖ₋₁·uₖ₊₁ (k ≥ 2). | Đ
+b) q = 1: uₙ₊₁ = uₙ·q, q là công bội. | S
+c) Cấp số nhân: uₙ₊₁ = uₙ·q, q là công bội. | Đ
+d) Số hạng tổng quát: Sₙ = n·u₁. | S
+E: Sửa lại – q = 1: Sₙ = n·u₁; Số hạng tổng quát: uₙ = u₁·qⁿ⁻¹.
+Q: sa | Cấp số nhân có u₁ = 4, q = −3. Tính số hạng thứ 5.
+ANS: 324
+E: 4 · (−3) mũ 4 = 324.
+Q: sa | Cấp số nhân có u₁ = 3, q = 2. Tính số hạng thứ 4.
+ANS: 24
+E: 3 · 2 mũ 3 = 24.
+Q: sa | Cấp số nhân có u₁ = 2, q = 3. Tính tổng 4 số hạng đầu.
+ANS: 80
+E: 2 · (3 mũ 4 − 1)/(3 − 1) = 80.
+Q: sa | Tìm x > 0 để 4; x; 9 theo thứ tự lập thành cấp số nhân.
+ANS: 6
+E: x² = 36.
+
 ## Chương III. Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm
 ### Bài 8. Mẫu số liệu ghép nhóm
+// @soan
+> Có 500 số đo chiều cao: hãy ghép chúng thành nhóm để dễ xử lí.
+MT: Nắm được: mẫu số liệu ghép nhóm; ghép nhóm mẫu số liệu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Mẫu số liệu ghép nhóm
+- Mỗi nhóm có dạng **[a; b)**, a là đầu mút trái, b là đầu mút phải.
+HINH: 11-toan/b8-1.svg | Mẫu số liệu ghép nhóm về thời gian tự học.
+LT: 2. Ghép nhóm mẫu số liệu
+- **Bước 1**: chia miền giá trị thành các nhóm không giao nhau, độ dài thường bằng nhau. **Bước 2**: đếm số giá trị của mỗi nhóm và lập bảng.
+LT: 3. Ghi nhớ nhanh
+- **Mẫu số liệu ghép nhóm**: cho dưới dạng bảng tần số của các nhóm số liệu.
+- **Nhóm [a; b)**: gồm các giá trị x với a ≤ x < b.
+- **Độ dài nhóm**: b − a.
+- **Giá trị đại diện**: x = (a + b)/2.
+- **Khi nào dùng**: khi không thể thu thập số liệu chính xác hoặc có nhiều giá trị khác nhau.
+HINH: 11-toan/b8-2.svg | Tóm tắt bằng hình: Mẫu số liệu ghép nhóm, Nhóm [a; b), Độ dài nhóm, Giá trị đại diện, Khi nào dùng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Theo bảng (6; 14; 18; 7): cỡ mẫu bằng bao nhiêu? Bao nhiêu học sinh tự học từ 30 phút trở lên?
+B: n = 6 + 14 + 18 + 7 = 45.
+B: 18 + 7 = 25.
+KQ: 45; 25 học sinh.
+GN: Mẫu số liệu ghép nhóm: cho dưới dạng bảng tần số của các nhóm số liệu.
+GN: Nhóm [a; b): gồm các giá trị x với a ≤ x < b.
+GN: Độ dài nhóm: b − a.
+Q: mc | Giá trị đại diện của nhóm [160; 170) là
+A) 160
+B) 170
+C) 165 *
+D) 10
+E: (160 + 170)/2.
+Q: mc | Số liệu 30 thuộc nhóm nào?
+A) [30; 45) *
+B) [15; 30)
+C) cả hai
+D) không nhóm nào
+E: Nhóm [15; 30) không chứa 30.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Khi nào dùng | khi không thể thu thập số liệu chính xác hoặc có nhiều giá trị khác nhau
+2) Mẫu số liệu ghép nhóm | cho dưới dạng bảng tần số của các nhóm số liệu
+3) Độ dài nhóm | b − a
+4) Giá trị đại diện | x = (a + b)/2
+5) Nhóm [a; b) | gồm các giá trị x với a ≤ x < b
+E: Khi nào dùng – khi không thể thu thập số liệu chính xác hoặc có nhiều giá trị khác nhau; Mẫu số liệu ghép nhóm – cho dưới dạng bảng tần số của các nhóm số liệu; Độ dài nhóm – b − a; Giá trị đại diện – x = (a + b)/2; Nhóm [a; b) – gồm các giá trị x với a ≤ x < b.
+Q: tf | Đúng hay sai?
+a) Độ dài nhóm: b − a. | Đ
+b) Nhóm [a; b): cho dưới dạng bảng tần số của các nhóm số liệu. | S
+c) Mẫu số liệu ghép nhóm: gồm các giá trị x với a ≤ x < b. | S
+d) Khi nào dùng: khi không thể thu thập số liệu chính xác hoặc có nhiều giá trị khác nhau. | Đ
+E: Sửa lại – Nhóm [a; b): gồm các giá trị x với a ≤ x < b; Mẫu số liệu ghép nhóm: cho dưới dạng bảng tần số của các nhóm số liệu.
+Q: sa | Tính giá trị đại diện của nhóm [24; 28).
+ANS: 26
+E: (24 + 28)/2 = 26.
+Q: sa | Mẫu có 4 nhóm độ dài 5, nhóm đầu là [40; 45). Đầu mút phải của nhóm cuối là bao nhiêu?
+ANS: 60
+E: 40 + 4·5 = 60.
+
 ### Bài 9. Các số đặc trưng đo xu thế trung tâm
+// @soan
+> Từ bảng ghép nhóm vẫn ước lượng được số trung bình, trung vị và mốt.
+MT: Nắm được: số trung bình; trung vị, tứ phân vị, mốt.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Số trung bình
+- Thay mỗi nhóm bằng **giá trị đại diện** rồi tính như mẫu không ghép nhóm.
+LT: 2. Trung vị, tứ phân vị, mốt
+- Xác định **nhóm chứa trung vị** (nhóm đầu tiên có tần số tích lũy ≥ n/2) rồi áp dụng công thức. **Nhóm chứa mốt** là nhóm có tần số lớn nhất.
+HINH: 11-toan/b9-1.svg | Bảng chuẩn bị để tính các số đặc trưng.
+LT: 3. Ghi nhớ nhanh
+- **Số trung bình**: x̄ = (m₁x₁ + … + mₖxₖ)/n, xᵢ là giá trị đại diện.
+- **Trung vị**: Mₑ = aₚ + [(n/2 − (m₁ + … + mₚ₋₁))/mₚ]·(aₚ₊₁ − aₚ).
+- **Tứ phân vị Q₁, Q₃**: thay n/2 bằng n/4 và 3n/4.
+- **Mốt**: Mₒ = aⱼ + [(mⱼ − mⱼ₋₁)/((mⱼ − mⱼ₋₁) + (mⱼ − mⱼ₊₁))]·h.
+HINH: 11-toan/b9-2.svg | Tóm tắt bằng hình: Số trung bình, Trung vị, Tứ phân vị Q₁, Q₃, Mốt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính số trung bình của mẫu trên.
+B: x̄ = (6·7,5 + 14·22,5 + 18·37,5 + 7·52,5)/45 = 1402,5/45.
+KQ: ≈ 31,17 phút.
+VD: Tính trung vị và mốt của mẫu trên.
+B: n/2 = 22,5 thuộc nhóm [30; 45): Mₑ = 30 + (22,5 − 20)/18·15 ≈ 32,08.
+B: Mốt thuộc [30; 45): Mₒ = 30 + (18 − 14)/[(18 − 14) + (18 − 7)]·15 = 34.
+KQ: Mₑ ≈ 32,08; Mₒ = 34.
+GN: Số trung bình: x̄ = (m₁x₁ + … + mₖxₖ)/n, xᵢ là giá trị đại diện.
+GN: Trung vị: Mₑ = aₚ + [(n/2 − (m₁ + … + mₚ₋₁))/mₚ]·(aₚ₊₁ − aₚ).
+GN: Tứ phân vị Q₁, Q₃: thay n/2 bằng n/4 và 3n/4.
+Q: mc | Nhóm chứa mốt là nhóm có
+A) tần số nhỏ nhất
+B) giá trị đại diện lớn nhất
+C) tần số lớn nhất *
+D) độ dài lớn nhất
+E: Theo định nghĩa.
+Q: mc | Trong công thức số trung bình của mẫu ghép nhóm, xᵢ là
+A) đầu mút trái
+B) tần số
+C) giá trị đại diện của nhóm thứ i *
+D) độ dài nhóm
+E: xᵢ = (aᵢ + aᵢ₊₁)/2.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mốt | Mₒ = aⱼ + [(mⱼ − mⱼ₋₁)/((mⱼ − mⱼ₋₁) + (mⱼ − mⱼ₊₁))]·h
+2) Trung vị | Mₑ = aₚ + [(n/2 − (m₁ + … + mₚ₋₁))/mₚ]·(aₚ₊₁ − aₚ)
+3) Số trung bình | x̄ = (m₁x₁ + … + mₖxₖ)/n, xᵢ là giá trị đại diện
+4) Tứ phân vị Q₁, Q₃ | thay n/2 bằng n/4 và 3n/4
+E: Mốt – Mₒ = aⱼ + [(mⱼ − mⱼ₋₁)/((mⱼ − mⱼ₋₁) + (mⱼ − mⱼ₊₁))]·h; Trung vị – Mₑ = aₚ + [(n/2 − (m₁ + … + mₚ₋₁))/mₚ]·(aₚ₊₁ − aₚ); Số trung bình – x̄ = (m₁x₁ + … + mₖxₖ)/n, xᵢ là giá trị đại diện; Tứ phân vị Q₁, Q₃ – thay n/2 bằng n/4 và 3n/4.
+Q: tf | Đúng hay sai?
+a) Số trung bình: x̄ = (m₁x₁ + … + mₖxₖ)/n, xᵢ là giá trị đại diện. | Đ
+b) Tứ phân vị Q₁, Q₃: Mₒ = aⱼ + [(mⱼ − mⱼ₋₁)/((mⱼ − mⱼ₋₁) + (mⱼ − mⱼ₊₁))]·h. | S
+c) Trung vị: Mₑ = aₚ + [(n/2 − (m₁ + … + mₚ₋₁))/mₚ]·(aₚ₊₁ − aₚ). | Đ
+d) Mốt: thay n/2 bằng n/4 và 3n/4. | S
+E: Sửa lại – Tứ phân vị Q₁, Q₃: thay n/2 bằng n/4 và 3n/4; Mốt: Mₒ = aⱼ + [(mⱼ − mⱼ₋₁)/((mⱼ − mⱼ₋₁) + (mⱼ − mⱼ₊₁))]·h.
+Q: sa | Mẫu ghép nhóm: [0; 10): 2; [10; 20): 5; [20; 30): 3. Tính số trung bình.
+ANS: 16
+E: (2·5 + 5·15 + 3·25)/10 = 160/10.
+Q: sa | Với mẫu ở câu trên ([0; 10): 2; [10; 20): 5; [20; 30): 3), tính mốt.
+ANS: 16
+E: 10 + 3/(3 + 2)·10 = 16.
+
 ## Chương IV. Quan hệ song song trong không gian
 ### Bài 10. Đường thẳng và mặt phẳng trong không gian
+// @soan
+> Chiếc ghế ba chân không bao giờ cập kênh: ba điểm không thẳng hàng xác định một mặt phẳng.
+MT: Nắm được: các tính chất thừa nhận; hình chóp và hình tứ diện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các tính chất thừa nhận
+- Có một và chỉ một đường thẳng qua hai điểm phân biệt; có một và chỉ một mặt phẳng qua ba điểm không thẳng hàng.
+- Đường thẳng có hai điểm phân biệt thuộc mặt phẳng thì **nằm trong** mặt phẳng. Hai mặt phẳng phân biệt có điểm chung thì có **giao tuyến** qua điểm đó.
+HINH: 11-toan/b10-1.svg | Hình chóp S.ABCD: cạnh nhìn thấy vẽ nét liền, cạnh khuất vẽ nét đứt.
+LT: 2. Hình chóp và hình tứ diện
+- Tìm **giao tuyến** của hai mặt phẳng: tìm hai điểm chung phân biệt.
+- Tìm **giao điểm** của d và (P): tìm giao của d với một đường thẳng nằm trong (P).
+LT: 3. Ghi nhớ nhanh
+- **Ba điểm không thẳng hàng**: có một và chỉ một mặt phẳng đi qua.
+- **Bốn cách xác định mặt phẳng**: ba điểm không thẳng hàng; một đường và một điểm ngoài nó; hai đường cắt nhau; hai đường song song.
+- **Giao tuyến**: đường thẳng chung của hai mặt phẳng phân biệt.
+- **Hình chóp S.A₁A₂…Aₙ**: đỉnh S, đáy là đa giác, các mặt bên là tam giác.
+- **Tứ diện ABCD**: 4 đỉnh, 6 cạnh, 4 mặt tam giác.
+HINH: 11-toan/b10-2.svg | Tóm tắt bằng hình: Ba điểm không thẳng hàng, Bốn cách xác định mặt phẳng, Giao tuyến, Hình chóp S.A₁A₂…Aₙ, Tứ diện ABCD.
+DB: Dạng 1. Tìm giao tuyến của hai mặt phẳng
+- Tìm điểm chung thứ nhất (thường có sẵn).
+- Tìm điểm chung thứ hai: giao của hai đường thẳng lần lượt nằm trong hai mặt phẳng.
+VD: Hình chóp S.ABCD, O = AC ∩ BD. Tìm giao tuyến của (SAC) và (SBD).
+B: S là điểm chung thứ nhất.
+B: O ∈ AC ⊂ (SAC), O ∈ BD ⊂ (SBD).
+KQ: Giao tuyến là SO.
+GN: Ba điểm không thẳng hàng: có một và chỉ một mặt phẳng đi qua.
+GN: Bốn cách xác định mặt phẳng: ba điểm không thẳng hàng; một đường và một điểm ngoài nó; hai đường cắt nhau; hai đường song song.
+GN: Giao tuyến: đường thẳng chung của hai mặt phẳng phân biệt.
+Q: mc | Yếu tố nào xác định duy nhất một mặt phẳng?
+A) Hai điểm phân biệt
+B) Hai đường thẳng cắt nhau *
+C) Ba điểm bất kì
+D) Một đường thẳng
+E: Một trong bốn cách xác định.
+Q: mc | Hình tứ diện có bao nhiêu cạnh?
+A) 4
+B) 8
+C) 6 *
+D) 12
+E: C(4, 2) = 6.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hình chóp S.A₁A₂…Aₙ | đỉnh S, đáy là đa giác, các mặt bên là tam giác
+2) Bốn cách xác định mặt phẳng | ba điểm không thẳng hàng; một đường và một điểm ngoài nó; hai đường cắt nhau; hai đường song song
+3) Tứ diện ABCD | 4 đỉnh, 6 cạnh, 4 mặt tam giác
+4) Giao tuyến | đường thẳng chung của hai mặt phẳng phân biệt
+5) Ba điểm không thẳng hàng | có một và chỉ một mặt phẳng đi qua
+E: Hình chóp S.A₁A₂…Aₙ – đỉnh S, đáy là đa giác, các mặt bên là tam giác; Bốn cách xác định mặt phẳng – ba điểm không thẳng hàng; một đường và một điểm ngoài nó; hai đường cắt nhau; hai đường song song; Tứ diện ABCD – 4 đỉnh, 6 cạnh, 4 mặt tam giác; Giao tuyến – đường thẳng chung của hai mặt phẳng phân biệt; Ba điểm không thẳng hàng – có một và chỉ một mặt phẳng đi qua.
+Q: tf | Đúng hay sai?
+a) Qua ba điểm không thẳng hàng có đúng một mặt phẳng. | Đ
+b) Hai mặt phẳng phân biệt có thể có đúng một điểm chung. | S
+c) Hai đường thẳng song song xác định một mặt phẳng. | Đ
+d) Hình chóp tam giác cũng là hình tứ diện. | Đ
+E: Hai mặt phẳng phân biệt có một điểm chung thì có cả một giao tuyến.
+Q: sa | Hình chóp tứ giác có bao nhiêu mặt (kể cả đáy)?
+ANS: 5
+E: 4 mặt bên và 1 đáy.
+
 ### Bài 11. Hai đường thẳng song song
+// @soan
+> Hai đường không cắt nhau trong không gian: song song hay chéo nhau?
+MT: Nắm được: vị trí tương đối của hai đường thẳng; tính chất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vị trí tương đối của hai đường thẳng
+- **Đồng phẳng**: cắt nhau, song song, trùng nhau. **Không đồng phẳng**: chéo nhau.
+HINH: 11-toan/b11-1.svg | Trong hình hộp: AB // EF; AB và CG chéo nhau.
+LT: 2. Tính chất
+- Qua điểm ngoài đường thẳng có **đúng một** đường thẳng song song.
+- **Hệ quả**: hai mặt phẳng chứa hai đường thẳng song song thì giao tuyến (nếu có) **song song** với hai đường đó hoặc trùng một trong hai.
+LT: 3. Ghi nhớ nhanh
+- **Song song**: đồng phẳng và không có điểm chung.
+- **Chéo nhau**: không cùng nằm trong bất kì mặt phẳng nào.
+- **Cắt nhau**: có đúng một điểm chung.
+- **Bắc cầu**: hai đường phân biệt cùng song song với đường thứ ba thì song song với nhau.
+- **Định lí ba giao tuyến**: ba mặt phẳng đôi một cắt nhau theo ba giao tuyến: đồng quy hoặc đôi một song song.
+HINH: 11-toan/b11-2.svg | Tóm tắt bằng hình: Song song, Chéo nhau, Cắt nhau, Bắc cầu, Định lí ba giao tuyến.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hình chóp S.ABCD có đáy là hình bình hành. Tìm giao tuyến của (SAB) và (SCD).
+B: S là điểm chung; AB 
+B:  CD.
+B: Giao tuyến qua S và song song với AB, CD.
+KQ: Đường thẳng qua S, song song với AB.
+VD: Tứ diện ABCD, M, N là trung điểm AB, AC. Chứng minh MN song song với giao tuyến của (DMN) và (DBC).
+B: MN là đường trung bình của △ABC ⇒ MN 
+B:  BC.
+B: (DMN) ⊃ MN, (DBC) ⊃ BC, có điểm chung D.
+KQ: Giao tuyến qua D song song với MN và BC.
+GN: Song song: đồng phẳng và không có điểm chung.
+GN: Chéo nhau: không cùng nằm trong bất kì mặt phẳng nào.
+GN: Cắt nhau: có đúng một điểm chung.
+Q: mc | Hai đường thẳng không có điểm chung thì
+A) song song
+B) chéo nhau
+C) song song hoặc chéo nhau *
+D) trùng nhau
+E: Còn tùy chúng có đồng phẳng hay không.
+Q: mc | Tứ diện ABCD, hai đường thẳng AB và CD
+A) song song
+B) cắt nhau
+C) trùng nhau
+D) chéo nhau *
+E: Nếu đồng phẳng thì A, B, C, D đồng phẳng, vô lí.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bắc cầu | hai đường phân biệt cùng song song với đường thứ ba thì song song với nhau
+2) Chéo nhau | không cùng nằm trong bất kì mặt phẳng nào
+3) Định lí ba giao tuyến | ba mặt phẳng đôi một cắt nhau theo ba giao tuyến: đồng quy hoặc đôi một song song
+4) Cắt nhau | có đúng một điểm chung
+5) Song song | đồng phẳng và không có điểm chung
+E: Bắc cầu – hai đường phân biệt cùng song song với đường thứ ba thì song song với nhau; Chéo nhau – không cùng nằm trong bất kì mặt phẳng nào; Định lí ba giao tuyến – ba mặt phẳng đôi một cắt nhau theo ba giao tuyến: đồng quy hoặc đôi một song song; Cắt nhau – có đúng một điểm chung; Song song – đồng phẳng và không có điểm chung.
+Q: tf | Đúng hay sai?
+a) Hai đường thẳng chéo nhau thì không có điểm chung. | Đ
+b) Hai đường thẳng cùng song song với đường thứ ba thì có thể chéo nhau. | S
+c) Hai đường thẳng song song thì đồng phẳng. | Đ
+d) Hai đường thẳng nằm trên hai mặt phẳng khác nhau thì chéo nhau. | S
+E: Chúng vẫn có thể song song hoặc cắt nhau.
+Q: sa | Tứ diện ABCD có bao nhiêu cặp cạnh chéo nhau?
+ANS: 3
+E: AB và CD, AC và BD, AD và BC.
+
 ### Bài 12. Đường thẳng và mặt phẳng song song
+// @soan
+> Bóng đèn tuýp song song với trần nhà: làm sao chứng minh?
+MT: Nắm được: điều kiện để đường thẳng song song với mặt phẳng; tính chất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Điều kiện để đường thẳng song song với mặt phẳng
+- Nếu **a không nằm trong (P)** và **a song song với một đường thẳng b nằm trong (P)** thì **a 
+-  (P)**.
+HINH: 11-toan/b12-1.svg | M, N là trung điểm SA, SB: MN // AB nên MN // (ABCD).
+LT: 2. Tính chất
+- Nếu a 
+-  (P) và mặt phẳng (Q) chứa a, cắt (P) theo giao tuyến b thì **a 
+-  b**.
+LT: 3. Ghi nhớ nhanh
+- **Đường thẳng song song mặt phẳng**: không có điểm chung với mặt phẳng.
+- **Dấu hiệu nhận biết**: a ⊄ (P), a // b, b ⊂ (P) thì a // (P).
+- **Tính chất 1**: a // (P), (Q) ⊃ a cắt (P) theo giao tuyến b thì a // b.
+- **Tính chất 2**: hai mặt phẳng cắt nhau cùng song song với a thì giao tuyến song song với a.
+HINH: 11-toan/b12-2.svg | Tóm tắt bằng hình: Đường thẳng song song mặt phẳng, Dấu hiệu nhận biết, Tính chất 1, Tính chất 2.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hình chóp S.ABCD đáy là hình bình hành, M, N là trung điểm SA, SB. Chứng minh MN // (SCD).
+B: MN là đường trung bình △SAB ⇒ MN 
+B:  AB.
+B: AB 
+B:  CD ⇒ MN 
+B:  CD, CD ⊂ (SCD), MN ⊄ (SCD).
+KQ: MN // (SCD).
+VD: Tứ diện ABCD, G là trọng tâm △ABD, M trên BC với BM = 2MC. Chứng minh MG // (ACD).
+B: Gọi N là trung điểm AD: BG = ⅔BN ⇒ BG/BN = 2/3 = BM/BC.
+B: Trong △BCN: MG 
+B:  CN ⊂ (ACD).
+KQ: MG // (ACD).
+GN: Đường thẳng song song mặt phẳng: không có điểm chung với mặt phẳng.
+GN: Dấu hiệu nhận biết: a ⊄ (P), a // b, b ⊂ (P) thì a // (P).
+GN: Tính chất 1: a // (P), (Q) ⊃ a cắt (P) theo giao tuyến b thì a // b.
+Q: mc | Để chứng minh a // (P) (a ⊄ (P)) ta chỉ cần chứng minh
+A) a vuông góc với (P)
+B) a cắt (P)
+C) a chéo với mọi đường trong (P)
+D) a song song với một đường thẳng nằm trong (P) *
+E: Dấu hiệu nhận biết.
+Q: mc | Đường thẳng song song với mặt phẳng có số điểm chung với mặt phẳng là
+A) 1
+B) 2
+C) vô số
+D) 0 *
+E: Theo định nghĩa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tính chất 1 | a // (P), (Q) ⊃ a cắt (P) theo giao tuyến b thì a // b
+2) Đường thẳng song song mặt phẳng | không có điểm chung với mặt phẳng
+3) Tính chất 2 | hai mặt phẳng cắt nhau cùng song song với a thì giao tuyến song song với a
+4) Dấu hiệu nhận biết | a ⊄ (P), a // b, b ⊂ (P) thì a // (P)
+E: Tính chất 1 – a // (P), (Q) ⊃ a cắt (P) theo giao tuyến b thì a // b; Đường thẳng song song mặt phẳng – không có điểm chung với mặt phẳng; Tính chất 2 – hai mặt phẳng cắt nhau cùng song song với a thì giao tuyến song song với a; Dấu hiệu nhận biết – a ⊄ (P), a // b, b ⊂ (P) thì a // (P).
+Q: tf | Hình chóp S.ABCD đáy là hình bình hành tâm O, M là trung điểm SC. Đúng hay sai?
+a) OM // SA. | Đ
+b) OM // (SAB). | Đ
+c) SA // (MBD). | Đ
+d) OM // (SBC). | S
+E: OM có điểm M thuộc (SBC).
+Q: sa | Tứ diện ABCD, M, N là trung điểm AB, AC, BC = 10. Tính MN.
+ANS: 5
+E: Đường trung bình.
+
 ### Bài 13. Hai mặt phẳng song song
+// @soan
+> Các tầng của tòa nhà, các ngăn kệ sách là những mặt phẳng song song.
+MT: Nắm được: điều kiện để hai mặt phẳng song song; định lí Thalès và hình lăng trụ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Điều kiện để hai mặt phẳng song song
+- Nếu (P) chứa **hai đường thẳng cắt nhau** và chúng cùng **song song với (Q)** thì **(P) 
+-  (Q)**.
+HINH: 11-toan/b13-1.svg | Hình lăng trụ tam giác ABC.DEF: (ABC) // (DEF).
+LT: 2. Định lí Thalès và hình lăng trụ
+- Hình lăng trụ: các cạnh bên **song song và bằng nhau**, các mặt bên là **hình bình hành**. Hình hộp có 6 mặt là hình bình hành, 4 đường chéo đồng quy tại trung điểm mỗi đường.
+LT: 3. Ghi nhớ nhanh
+- **Hai mặt phẳng song song**: không có điểm chung.
+- **Dấu hiệu nhận biết**: (P) chứa hai đường cắt nhau cùng song song với (Q) thì (P) // (Q).
+- **Tính chất**: một mặt phẳng cắt hai mặt phẳng song song theo hai giao tuyến song song.
+- **Định lí Thalès**: ba mặt phẳng đôi một song song chắn trên hai cát tuyến các đoạn tương ứng tỉ lệ.
+- **Hình lăng trụ, hình hộp**: hai đáy nằm trên hai mặt phẳng song song; hình hộp có đáy là hình bình hành.
+HINH: 11-toan/b13-2.svg | Tóm tắt bằng hình: Hai mặt phẳng song song, Dấu hiệu nhận biết, Tính chất, Định lí Thalès, Hình lăng trụ, hình hộp.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hình chóp S.ABC, M, N, P là trung điểm SA, SB, SC. Chứng minh (MNP) // (ABC).
+B: MN 
+B:  AB, NP 
+B:  BC ⇒ MN, NP cùng song song với (ABC).
+B: MN và NP cắt nhau tại N.
+KQ: (MNP) // (ABC).
+GN: Hai mặt phẳng song song: không có điểm chung.
+GN: Dấu hiệu nhận biết: (P) chứa hai đường cắt nhau cùng song song với (Q) thì (P) // (Q).
+GN: Tính chất: một mặt phẳng cắt hai mặt phẳng song song theo hai giao tuyến song song.
+Q: mc | Cho (P) // (Q), (R) cắt (P), (Q) theo hai giao tuyến a, b. Khi đó
+A) a // b *
+B) a cắt b
+C) a chéo b
+D) a ⊥ b
+E: Tính chất.
+Q: mc | Hình hộp có bao nhiêu mặt?
+A) 6 *
+B) 4
+C) 8
+D) 12
+E: 2 đáy và 4 mặt bên.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Dấu hiệu nhận biết | (P) chứa hai đường cắt nhau cùng song song với (Q) thì (P) // (Q)
+2) Định lí Thalès | ba mặt phẳng đôi một song song chắn trên hai cát tuyến các đoạn tương ứng tỉ lệ
+3) Tính chất | một mặt phẳng cắt hai mặt phẳng song song theo hai giao tuyến song song
+4) Hình lăng trụ, hình hộp | hai đáy nằm trên hai mặt phẳng song song; hình hộp có đáy là hình bình hành
+5) Hai mặt phẳng song song | không có điểm chung
+E: Dấu hiệu nhận biết – (P) chứa hai đường cắt nhau cùng song song với (Q) thì (P) // (Q); Định lí Thalès – ba mặt phẳng đôi một song song chắn trên hai cát tuyến các đoạn tương ứng tỉ lệ; Tính chất – một mặt phẳng cắt hai mặt phẳng song song theo hai giao tuyến song song; Hình lăng trụ, hình hộp – hai đáy nằm trên hai mặt phẳng song song; hình hộp có đáy là hình bình hành; Hai mặt phẳng song song – không có điểm chung.
+Q: tf | Đúng hay sai?
+a) Hai mặt phẳng phân biệt cùng song song với mặt phẳng thứ ba thì song song với nhau. | Đ
+b) Nếu (P) chứa một đường thẳng song song với (Q) thì (P) // (Q). | S
+c) Các mặt bên của hình lăng trụ là hình bình hành. | Đ
+d) Mọi đường thẳng nằm trong (P) đều song song với (Q) nếu (P) // (Q). | Đ
+E: Cần hai đường thẳng cắt nhau.
+Q: sa | Ba mặt phẳng đôi một song song cắt hai đường thẳng d, d' lần lượt tại A, B, C và A', B', C'. Biết AB = 2, BC = 3, A'B' = 4. Tính B'C'.
+ANS: 6
+E: AB/BC = A'B'/B'C' ⇒ B'C' = 4 · 3/2 = 6.
+
 ### Bài 14. Phép chiếu song song
+// @soan
+> Bóng của khung cửa sổ in trên nền nhà dưới nắng: phép chiếu song song.
+MT: Nắm được: phép chiếu song song và tính chất; hình biểu diễn của hình không gian.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phép chiếu song song và tính chất
+- Phép chiếu **không** nhất thiết giữ nguyên **độ dài, số đo góc**.
+HINH: 11-toan/b14-1.svg | Tam giác DEF là hình chiếu song song của tam giác ABC lên mặt phẳng.
+LT: 2. Hình biểu diễn của hình không gian
+- Hình vuông, chữ nhật, thoi, bình hành biểu diễn bởi **hình bình hành** tùy ý; tam giác bất kì, vuông, đều biểu diễn bởi **tam giác** tùy ý; hình tròn biểu diễn bởi hình **elip**.
+LT: 3. Ghi nhớ nhanh
+- **Phép chiếu song song**: M ↦ M' là giao của (P) với đường thẳng qua M song song với phương chiếu l.
+- **Tính chất**: biến ba điểm thẳng hàng thành ba điểm thẳng hàng, giữ thứ tự.
+- **Hai đường song song**: thành hai đường song song hoặc trùng nhau.
+- **Tỉ số**: giữ nguyên tỉ số hai đoạn thẳng cùng nằm trên một đường hoặc trên hai đường song song.
+- **Hình biểu diễn**: hình vẽ (hình chiếu song song) của một hình không gian lên mặt phẳng.
+HINH: 11-toan/b14-2.svg | Tóm tắt bằng hình: Phép chiếu song song, Tính chất, Hai đường song song, Tỉ số, Hình biểu diễn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hình chiếu song song của trung điểm M của AB là điểm nào trên A'B'?
+B: Phép chiếu giữ nguyên tỉ số trên cùng một đường thẳng: M'A'/M'B' = MA/MB = 1.
+KQ: Trung điểm của A'B'.
+GN: Phép chiếu song song: M ↦ M' là giao của (P) với đường thẳng qua M song song với phương chiếu l.
+GN: Tính chất: biến ba điểm thẳng hàng thành ba điểm thẳng hàng, giữ thứ tự.
+GN: Hai đường song song: thành hai đường song song hoặc trùng nhau.
+Q: mc | Hình biểu diễn của hình vuông qua phép chiếu song song thường là
+A) hình thang không là hình bình hành
+B) hình tròn
+C) tam giác
+D) hình bình hành *
+E: Các cạnh song song vẫn song song.
+Q: mc | Tính chất nào không được bảo toàn qua phép chiếu song song?
+A) Tính thẳng hàng
+B) Số đo góc *
+C) Tính song song (hoặc trùng)
+D) Tỉ số hai đoạn trên cùng đường thẳng
+E: Góc có thể thay đổi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tỉ số | giữ nguyên tỉ số hai đoạn thẳng cùng nằm trên một đường hoặc trên hai đường song song
+2) Hình biểu diễn | hình vẽ (hình chiếu song song) của một hình không gian lên mặt phẳng
+3) Hai đường song song | thành hai đường song song hoặc trùng nhau
+4) Tính chất | biến ba điểm thẳng hàng thành ba điểm thẳng hàng, giữ thứ tự
+5) Phép chiếu song song | M ↦ M' là giao của (P) với đường thẳng qua M song song với phương chiếu l
+E: Tỉ số – giữ nguyên tỉ số hai đoạn thẳng cùng nằm trên một đường hoặc trên hai đường song song; Hình biểu diễn – hình vẽ (hình chiếu song song) của một hình không gian lên mặt phẳng; Hai đường song song – thành hai đường song song hoặc trùng nhau; Tính chất – biến ba điểm thẳng hàng thành ba điểm thẳng hàng, giữ thứ tự; Phép chiếu song song – M ↦ M' là giao của (P) với đường thẳng qua M song song với phương chiếu l.
+Q: tf | Đúng hay sai?
+a) Hình chiếu của đường thẳng (không cùng phương chiếu) là đường thẳng. | Đ
+b) Hình chiếu của hai đường thẳng cắt nhau có thể song song. | S
+c) Hình chiếu của tam giác đều có thể là tam giác thường. | Đ
+d) Hình biểu diễn của hình tròn là hình elip (hoặc hình tròn). | Đ
+E: Điểm chung có hình chiếu cũng là điểm chung.
+Q: sa | C nằm trên đoạn AB với AC = 2, CB = 3. Hình chiếu song song A'C' = 4. Tính C'B'.
+ANS: 6
+E: A'C'/C'B' = 2/3.
+
 ## Chương V. Giới hạn. Hàm số liên tục
 ### Bài 15. Giới hạn của dãy số
+// @soan
+> 1/2 + 1/4 + 1/8 + … cộng mãi mãi mà chỉ bằng 1. Vì sao?
+MT: Nắm được: giới hạn hữu hạn của dãy số; tổng của cấp số nhân lùi vô hạn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Giới hạn hữu hạn của dãy số
+- Các quy tắc: lim(uₙ ± vₙ) = a ± b; lim(uₙvₙ) = ab; lim(uₙ/vₙ) = a/b (b ≠ 0).
+LT: 2. Tổng của cấp số nhân lùi vô hạn
+- **S = u₁ + u₁q + u₁q² + … = u₁/(1 − q)** với ∣q∣ < 1.
+HINH: 11-toan/b15-1.svg | Tổng 1/2 + 1/4 + 1/8 + … tiến dần đến 1.
+LT: 3. Ghi nhớ nhanh
+- **lim uₙ = 0**: ∣uₙ∣ nhỏ hơn số dương bé tùy ý, kể từ một số hạng nào đó.
+- **lim uₙ = a**: nếu lim (uₙ − a) = 0.
+- **Giới hạn cơ bản**: lim 1/nᵏ = 0 (k nguyên dương); lim qⁿ = 0 nếu ∣q∣ < 1.
+- **Tổng CSN lùi vô hạn**: S = u₁/(1 − q), ∣q∣ < 1.
+- **Giới hạn vô cực**: lim nᵏ = +∞; lim qⁿ = +∞ nếu q > 1.
+HINH: 11-toan/b15-2.svg | Tóm tắt bằng hình: lim uₙ = 0, lim uₙ = a, Giới hạn cơ bản, Tổng CSN lùi vô hạn, Giới hạn vô cực.
+DB: Dạng 1. Tính lim của phân thức theo n
+- Chia cả tử và mẫu cho lũy thừa cao nhất của n.
+- Dùng lim 1/nᵏ = 0.
+VD: Tính lim (3n² + 2n − 1)/(2n² + 5).
+B: Chia tử và mẫu cho n²: (3 + 2/n − 1/n²)/(2 + 5/n²).
+KQ: 3/2.
+VD: Viết 0,(6) dưới dạng phân số.
+B: 0,666… = 6/10 + 6/100 + … = (6/10)/(1 − 1/10).
+KQ: 2/3.
+GN: lim uₙ = 0: ∣uₙ∣ nhỏ hơn số dương bé tùy ý, kể từ một số hạng nào đó.
+GN: lim uₙ = a: nếu lim (uₙ − a) = 0.
+GN: Giới hạn cơ bản: lim 1/nᵏ = 0 (k nguyên dương); lim qⁿ = 0 nếu ∣q∣ < 1.
+Q: mc | lim (1/3)ⁿ bằng
+A) 1
+B) +∞
+C) 0 *
+D) 1/3
+E: ∣1/3∣ < 1.
+Q: mc | lim (n² − n) bằng
+A) −∞
+B) +∞ *
+C) 0
+D) 1
+E: = lim n²(1 − 1/n).
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) lim uₙ = 0 | ∣uₙ∣ nhỏ hơn số dương bé tùy ý, kể từ một số hạng nào đó
+2) lim uₙ = a | nếu lim (uₙ − a) = 0
+3) Giới hạn cơ bản | lim 1/nᵏ = 0 (k nguyên dương); lim qⁿ = 0 nếu ∣q∣ < 1
+4) Tổng CSN lùi vô hạn | S = u₁/(1 − q), ∣q∣ < 1
+5) Giới hạn vô cực | lim nᵏ = +∞; lim qⁿ = +∞ nếu q > 1
+E: lim uₙ = 0 – ∣uₙ∣ nhỏ hơn số dương bé tùy ý, kể từ một số hạng nào đó; lim uₙ = a – nếu lim (uₙ − a) = 0; Giới hạn cơ bản – lim 1/nᵏ = 0 (k nguyên dương); lim qⁿ = 0 nếu ∣q∣ < 1; Tổng CSN lùi vô hạn – S = u₁/(1 − q), ∣q∣ < 1; Giới hạn vô cực – lim nᵏ = +∞; lim qⁿ = +∞ nếu q > 1.
+Q: tf | Đúng hay sai?
+a) Giới hạn cơ bản: nếu lim (uₙ − a) = 0. | S
+b) Giới hạn vô cực: lim nᵏ = +∞; lim qⁿ = +∞ nếu q > 1. | Đ
+c) lim uₙ = a: S = u₁/(1 − q), ∣q∣ < 1. | S
+d) Tổng CSN lùi vô hạn: S = u₁/(1 − q), ∣q∣ < 1. | Đ
+E: Sửa lại – Giới hạn cơ bản: lim 1/nᵏ = 0 (k nguyên dương); lim qⁿ = 0 nếu ∣q∣ < 1; lim uₙ = a: nếu lim (uₙ − a) = 0.
+Q: sa | Tính lim (3n + 3)/(6n + 9) khi n → +∞.
+ANS: 1/2 || 0,5
+E: Chia tử và mẫu cho n: giới hạn bằng 3/6 = 1/2.
+Q: sa | Tính lim (4n + 7)/(2n + 4) khi n → +∞.
+ANS: 2
+E: Chia tử và mẫu cho n: giới hạn bằng 4/2 = 2.
+Q: sa | Tính tổng của cấp số nhân lùi vô hạn có u₁ = 5, công bội 1/4.
+ANS: 20/3
+E: S = 5/(1 − 1/4) = 20/3.
+
 ### Bài 16. Giới hạn của hàm số
+// @soan
+> x tiến dần đến 2 nhưng không bao giờ bằng 2: f(x) sẽ tiến về đâu?
+MT: Nắm được: giới hạn hữu hạn của hàm số tại một điểm; giới hạn tại vô cực, giới hạn vô cực.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Giới hạn hữu hạn của hàm số tại một điểm
+- lim (x → x₀) f(x) = L ⇔ giới hạn **trái** = giới hạn **phải** = L.
+- Với đa thức, phân thức xác định tại x₀: giới hạn bằng **f(x₀)**.
+HINH: 11-toan/b16-1.svg | Hàm số không xác định tại x = 1 nhưng có giới hạn bằng 2 khi x → 1.
+LT: 2. Giới hạn tại vô cực, giới hạn vô cực
+- Dạng ∞/∞: chia cả tử và mẫu cho **lũy thừa cao nhất** của x.
+- lim 1/(x − a) = +∞ khi x → a⁺; = −∞ khi x → a⁻.
+LT: 3. Ghi nhớ nhanh
+- **Giới hạn tại x₀**: lim f(x) = L khi x → x₀.
+- **Giới hạn một bên**: x → x₀⁺ (bên phải), x → x₀⁻ (bên trái).
+- **Tồn tại giới hạn**: khi hai giới hạn một bên bằng nhau.
+- **Giới hạn tại vô cực**: lim c/xᵏ = 0 khi x → ±∞.
+- **Dạng 0/0**: phân tích thành nhân tử hoặc nhân liên hợp để khử.
+HINH: 11-toan/b16-2.svg | Tóm tắt bằng hình: Giới hạn tại x₀, Giới hạn một bên, Tồn tại giới hạn, Giới hạn tại vô cực, Dạng 0/0.
+DB: Dạng 1. Khử dạng vô định 0/0
+- Phân tích tử và mẫu, rút gọn nhân tử (x − x₀).
+- Có căn: nhân với biểu thức liên hợp.
+VD: Tính lim (x² − 5x + 6)/(x − 2) khi x → 2.
+B: = lim (x − 2)(x − 3)/(x − 2) = lim (x − 3).
+KQ: −1.
+VD: Tính lim (√(x + 3) − 2)/(x − 1) khi x → 1.
+B: Nhân liên hợp: = lim (x − 1)/[(x − 1)(√(x + 3) + 2)].
+B: = 1/(√4 + 2).
+KQ: 1/4.
+GN: Giới hạn tại x₀: lim f(x) = L khi x → x₀.
+GN: Giới hạn một bên: x → x₀⁺ (bên phải), x → x₀⁻ (bên trái).
+GN: Tồn tại giới hạn: khi hai giới hạn một bên bằng nhau.
+Q: mc | lim (2x² + 1)/(x² − 3) khi x → +∞ bằng
+A) 2 *
+B) +∞
+C) −1/3
+D) 0
+E: Chia cho x².
+Q: mc | lim 1/(x − 3) khi x → 3⁻ bằng
+A) +∞
+B) −∞ *
+C) 0
+D) 3
+E: x − 3 < 0 và dần tới 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Dạng 0/0 | phân tích thành nhân tử hoặc nhân liên hợp để khử
+2) Tồn tại giới hạn | khi hai giới hạn một bên bằng nhau
+3) Giới hạn tại x₀ | lim f(x) = L khi x → x₀
+4) Giới hạn một bên | x → x₀⁺ (bên phải), x → x₀⁻ (bên trái)
+5) Giới hạn tại vô cực | lim c/xᵏ = 0 khi x → ±∞
+E: Dạng 0/0 – phân tích thành nhân tử hoặc nhân liên hợp để khử; Tồn tại giới hạn – khi hai giới hạn một bên bằng nhau; Giới hạn tại x₀ – lim f(x) = L khi x → x₀; Giới hạn một bên – x → x₀⁺ (bên phải), x → x₀⁻ (bên trái); Giới hạn tại vô cực – lim c/xᵏ = 0 khi x → ±∞.
+Q: tf | Đúng hay sai?
+a) Dạng 0/0: x → x₀⁺ (bên phải), x → x₀⁻ (bên trái). | S
+b) Giới hạn một bên: x → x₀⁺ (bên phải), x → x₀⁻ (bên trái). | Đ
+c) Tồn tại giới hạn: khi hai giới hạn một bên bằng nhau. | Đ
+d) Giới hạn tại vô cực: khi hai giới hạn một bên bằng nhau. | S
+E: Sửa lại – Dạng 0/0: phân tích thành nhân tử hoặc nhân liên hợp để khử; Giới hạn tại vô cực: lim c/xᵏ = 0 khi x → ±∞.
+Q: sa | Tính giới hạn của (x² − 5x + 6)/(x − 3) khi x → 3.
+ANS: 1
+E: = lim (x − 2) = 3 − 2 = 1.
+Q: sa | Tính giới hạn của (x² − 10x + 21)/(x − 3) khi x → 3.
+ANS: −4
+E: = lim (x − 7) = 3 − 7 = −4.
+Q: sa | Tính lim (x² + 3x) khi x → 2.
+ANS: 10
+E: 4 + 6 = 10.
+
 ### Bài 17. Hàm số liên tục
+// @soan
+> Vẽ một đường mà không nhấc bút: hình ảnh của hàm số liên tục.
+MT: Nắm được: hàm số liên tục tại một điểm, trên một khoảng; một số tính chất cơ bản.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hàm số liên tục tại một điểm, trên một khoảng
+- Kiểm tra: f(x₀) xác định; tính lim f(x); so sánh **lim f(x) = f(x₀)**.
+HINH: 11-toan/b17-1.svg | Đồ thị bị đứt tại x = 1: hàm số gián đoạn tại x = 1.
+HINH: 11-toan/b17-2.svg | Các bước xét tính liên tục của f(x) tại x₀.
+LT: 2. Một số tính chất cơ bản
+- Tổng, hiệu, tích, thương (mẫu khác 0) của các hàm liên tục là **hàm liên tục**.
+LT: 3. Ghi nhớ nhanh
+- **Liên tục tại x₀**: lim f(x) = f(x₀) khi x → x₀.
+- **Gián đoạn tại x₀**: không liên tục tại x₀.
+- **Hàm liên tục trên ℝ**: đa thức, sin x, cos x.
+- **Hàm liên tục trên từng khoảng xác định**: phân thức, tan x, cot x, căn thức.
+- **Tồn tại nghiệm**: f liên tục trên [a; b], f(a)·f(b) < 0 thì có c ∈ (a; b) để f(c) = 0.
+HINH: 11-toan/b17-3.svg | Tóm tắt bằng hình: Liên tục tại x₀, Gián đoạn tại x₀, Hàm liên tục trên ℝ, Hàm liên tục trên từng khoảng xác định, Tồn tại nghiệm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tìm m để f(x) = (x² − 4)/(x − 2) khi x ≠ 2, f(2) = m liên tục tại x = 2.
+B: lim f(x) = lim (x + 2) = 4.
+KQ: m = 4.
+VD: Chứng minh x³ − 3x + 1 = 0 có nghiệm trong (0; 1).
+B: f liên tục trên [0; 1]; f(0) = 1, f(1) = −1.
+B: f(0)·f(1) < 0.
+KQ: Có ít nhất một nghiệm trong (0; 1).
+GN: Liên tục tại x₀: lim f(x) = f(x₀) khi x → x₀.
+GN: Gián đoạn tại x₀: không liên tục tại x₀.
+GN: Hàm liên tục trên ℝ: đa thức, sin x, cos x.
+Q: mc | Hàm số nào liên tục trên ℝ?
+A) y = 1/x
+B) y = x³ − 2x + 1 *
+C) y = tan x
+D) y = √x
+E: Đa thức liên tục trên ℝ.
+Q: mc | Hàm số y = (x + 1)/(x − 3) gián đoạn tại
+A) x = −1
+B) x = 0
+C) x = −3
+D) x = 3 *
+E: Không xác định tại x = 3.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Liên tục tại x₀ | lim f(x) = f(x₀) khi x → x₀
+2) Hàm liên tục trên từng khoảng xác định | phân thức, tan x, cot x, căn thức
+3) Hàm liên tục trên ℝ | đa thức, sin x, cos x
+4) Tồn tại nghiệm | f liên tục trên [a; b], f(a)·f(b) < 0 thì có c ∈ (a; b) để f(c) = 0
+5) Gián đoạn tại x₀ | không liên tục tại x₀
+E: Liên tục tại x₀ – lim f(x) = f(x₀) khi x → x₀; Hàm liên tục trên từng khoảng xác định – phân thức, tan x, cot x, căn thức; Hàm liên tục trên ℝ – đa thức, sin x, cos x; Tồn tại nghiệm – f liên tục trên [a; b], f(a)·f(b) < 0 thì có c ∈ (a; b) để f(c) = 0; Gián đoạn tại x₀ – không liên tục tại x₀.
+Q: tf | Đúng hay sai?
+a) Gián đoạn tại x₀: không liên tục tại x₀. | Đ
+b) Hàm liên tục trên từng khoảng xác định: f liên tục trên [a; b], f(a)·f(b) < 0 thì có c ∈ (a; b) để f(c) = 0. | S
+c) Tồn tại nghiệm: f liên tục trên [a; b], f(a)·f(b) < 0 thì có c ∈ (a; b) để f(c) = 0. | Đ
+d) Hàm liên tục trên ℝ: f liên tục trên [a; b], f(a)·f(b) < 0 thì có c ∈ (a; b) để f(c) = 0. | S
+E: Sửa lại – Hàm liên tục trên từng khoảng xác định: phân thức, tan x, cot x, căn thức; Hàm liên tục trên ℝ: đa thức, sin x, cos x.
+Q: sa | Tìm m để hàm số f(x) = (x² − 16)/(x − 4) khi x ≠ 4, f(4) = m liên tục tại x = 4.
+ANS: 8
+E: lim (x + 4) = 8.
+Q: sa | Tìm m để hàm số f(x) = (x² − 81)/(x − 9) khi x ≠ 9, f(9) = m liên tục tại x = 9.
+ANS: 18
+E: lim (x + 9) = 18.
+Q: sa | Tìm a để f(x) = 2x + a (x ≤ 1), f(x) = x² + 5 (x > 1) liên tục tại x = 1.
+ANS: 4
+E: 2 + a = 6 ⇒ a = 4.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước xét tính liên tục của f(x) tại x₀:
+1) Tính f(x₀)
+2) Tính giới hạn của f(x) khi x → x₀ (hai bên nếu cần)
+3) So sánh giới hạn với f(x₀)
+4) Kết luận
+E: f(x₀) – giới hạn – so sánh – kết luận.
+
 ## Chương VI. Hàm số mũ và hàm số lôgarit
 ### Bài 18. Lũy thừa với số mũ thực
+// @soan
+> 2 mũ 3 thì dễ, còn 2 mũ √3 là gì? Mở rộng lũy thừa đến số mũ thực.
+MT: Nắm được: lũy thừa với số mũ nguyên, hữu tỉ; lũy thừa với số mũ thực.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Lũy thừa với số mũ nguyên, hữu tỉ
+- a⁰ = 1; a⁻ⁿ = 1/aⁿ; **a^(m/n) = ⁿ√(aᵐ)** với a > 0.
+LT: 2. Lũy thừa với số mũ thực
+- Có đầy đủ tính chất như số mũ nguyên. Nếu **a > 1**: aᵅ > aᵝ ⇔ α > β. Nếu **0 < a < 1**: aᵅ > aᵝ ⇔ α < β.
+LT: 3. Ghi nhớ nhanh
+- **Số mũ nguyên âm**: a⁻ⁿ = 1/aⁿ (a ≠ 0).
+- **Căn bậc n**: ⁿ√a = b ⇔ bⁿ = a (n lẻ hoặc a ≥ 0).
+- **Số mũ hữu tỉ**: a^(m/n) = ⁿ√(aᵐ), a > 0.
+- **Nhân, chia cùng cơ số**: aᵅ·aᵝ = aᵅ⁺ᵝ; aᵅ : aᵝ = aᵅ⁻ᵝ.
+- **Lũy thừa của lũy thừa**: (aᵅ)ᵝ = aᵅᵝ.
+HINH: 11-toan/b18-1.svg | Tóm tắt bằng hình: Số mũ nguyên âm, Căn bậc n, Số mũ hữu tỉ, Nhân, chia cùng cơ số, Lũy thừa của lũy thừa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính 8^(2/3) + 16^(−1/4).
+B: 8^(2/3) = (2³)^(2/3) = 2² = 4.
+B: 16^(−1/4) = 2⁻¹ = 1/2.
+KQ: 9/2.
+VD: Rút gọn a^(1/3)·√a (a > 0).
+B: = a^(1/3)·a^(1/2) = a^(1/3 + 1/2).
+KQ: a^(5/6).
+GN: Số mũ nguyên âm: a⁻ⁿ = 1/aⁿ (a ≠ 0).
+GN: Căn bậc n: ⁿ√a = b ⇔ bⁿ = a (n lẻ hoặc a ≥ 0).
+GN: Số mũ hữu tỉ: a^(m/n) = ⁿ√(aᵐ), a > 0.
+Q: mc | 27^(1/3) bằng
+A) 9
+B) 81
+C) 1/3
+D) 3 *
+E: ³√27 = 3.
+Q: mc | So sánh 0,7^(√2) và 0,7^(1,5):
+A) 0,7^(√2) < 0,7^(1,5)
+B) bằng nhau
+C) không so sánh được
+D) 0,7^(√2) > 0,7^(1,5) *
+E: 0 < 0,7 < 1 và √2 < 1,5.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Căn bậc n | ⁿ√a = b ⇔ bⁿ = a (n lẻ hoặc a ≥ 0)
+2) Lũy thừa của lũy thừa | (aᵅ)ᵝ = aᵅᵝ
+3) Số mũ hữu tỉ | a^(m/n) = ⁿ√(aᵐ), a > 0
+4) Nhân, chia cùng cơ số | aᵅ·aᵝ = aᵅ⁺ᵝ; aᵅ : aᵝ = aᵅ⁻ᵝ
+5) Số mũ nguyên âm | a⁻ⁿ = 1/aⁿ (a ≠ 0)
+E: Căn bậc n – ⁿ√a = b ⇔ bⁿ = a (n lẻ hoặc a ≥ 0); Lũy thừa của lũy thừa – (aᵅ)ᵝ = aᵅᵝ; Số mũ hữu tỉ – a^(m/n) = ⁿ√(aᵐ), a > 0; Nhân, chia cùng cơ số – aᵅ·aᵝ = aᵅ⁺ᵝ; aᵅ : aᵝ = aᵅ⁻ᵝ; Số mũ nguyên âm – a⁻ⁿ = 1/aⁿ (a ≠ 0).
+Q: tf | Đúng hay sai?
+a) Số mũ nguyên âm: a^(m/n) = ⁿ√(aᵐ), a > 0. | S
+b) Lũy thừa của lũy thừa: (aᵅ)ᵝ = aᵅᵝ. | Đ
+c) Số mũ hữu tỉ: a^(m/n) = ⁿ√(aᵐ), a > 0. | Đ
+d) Nhân, chia cùng cơ số: a^(m/n) = ⁿ√(aᵐ), a > 0. | S
+E: Sửa lại – Số mũ nguyên âm: a⁻ⁿ = 1/aⁿ (a ≠ 0); Nhân, chia cùng cơ số: aᵅ·aᵝ = aᵅ⁺ᵝ; aᵅ : aᵝ = aᵅ⁻ᵝ.
+Q: sa | Tính 4^(2/2).
+ANS: 4
+E: 4 = 2 mũ 2 nên kết quả 2 mũ 2 = 4.
+Q: sa | Tính 64^(2/3).
+ANS: 16
+E: 64 = 4 mũ 3 nên kết quả 4 mũ 2 = 16.
+Q: sa | Tính (1/2)⁻³.
+ANS: 8
+E: 2³ = 8.
+Q: sa | Tính ³√(−64).
+ANS: −4
+E: (−4)³ = −64.
+
 ### Bài 19. Lôgarit
+// @soan
+> Độ pH, độ Richter, đề-xi-ben đều dùng lôgarit để “nén” những con số quá lớn hoặc quá nhỏ.
+MT: Nắm được: khái niệm lôgarit; tính chất của lôgarit.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm lôgarit
+- log_a 1 = 0; log_a a = 1; **a^(log_a M) = M**; log_a aᵅ = α.
+LT: 2. Tính chất của lôgarit
+- Tích thành **tổng**, thương thành **hiệu**, lũy thừa thành **tích**. log_a b = 1/log_b a.
+LT: 3. Ghi nhớ nhanh
+- **Định nghĩa**: log_a M = α ⇔ aᵅ = M (a > 0, a ≠ 1, M > 0).
+- **Lôgarit của tích**: log_a(MN) = log_a M + log_a N.
+- **Lôgarit của thương**: log_a(M/N) = log_a M − log_a N.
+- **Lôgarit của lũy thừa**: log_a Mᵅ = α·log_a M.
+- **Đổi cơ số**: log_a M = log_b M/log_b a.
+- **Lôgarit thập phân, tự nhiên**: log M (cơ số 10); ln M (cơ số e ≈ 2,718).
+HINH: 11-toan/b19-1.svg | Tóm tắt bằng hình: Định nghĩa, Lôgarit của tích, Lôgarit của thương, Lôgarit của lũy thừa, Đổi cơ số, Lôgarit thập phân, tự nhiên.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính log₂ 32; log₃ (1/9); log 1000.
+B: 2⁵ = 32; 3⁻² = 1/9; 10³ = 1000.
+KQ: 5; −2; 3.
+VD: Tính log₆ 4 + log₆ 9.
+B: = log₆ (4·9) = log₆ 36.
+KQ: 2.
+GN: Định nghĩa: log_a M = α ⇔ aᵅ = M (a > 0, a ≠ 1, M > 0).
+GN: Lôgarit của tích: log_a(MN) = log_a M + log_a N.
+GN: Lôgarit của thương: log_a(M/N) = log_a M − log_a N.
+Q: mc | log₅ 125 bằng
+A) 25
+B) 5
+C) 3 *
+D) 2
+E: 5³ = 125.
+Q: mc | Với a, b > 0, log(a²b) bằng
+A) 2log a·log b
+B) 2log a + log b *
+C) (log a + log b)²
+D) 2(log a + log b)
+E: Lôgarit của tích và lũy thừa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lôgarit của tích | log_a(MN) = log_a M + log_a N
+2) Lôgarit của lũy thừa | log_a Mᵅ = α·log_a M
+3) Lôgarit của thương | log_a(M/N) = log_a M − log_a N
+4) Đổi cơ số | log_a M = log_b M/log_b a
+5) Lôgarit thập phân, tự nhiên | log M (cơ số 10); ln M (cơ số e ≈ 2,718)
+E: Lôgarit của tích – log_a(MN) = log_a M + log_a N; Lôgarit của lũy thừa – log_a Mᵅ = α·log_a M; Lôgarit của thương – log_a(M/N) = log_a M − log_a N; Đổi cơ số – log_a M = log_b M/log_b a; Lôgarit thập phân, tự nhiên – log M (cơ số 10); ln M (cơ số e ≈ 2,718).
+Q: tf | Đúng hay sai?
+a) Lôgarit của thương: log M (cơ số 10); ln M (cơ số e ≈ 2,718). | S
+b) Định nghĩa: log_a M = α ⇔ aᵅ = M (a > 0, a ≠ 1, M > 0). | Đ
+c) Lôgarit thập phân, tự nhiên: log_a M = log_b M/log_b a. | S
+d) Lôgarit của tích: log_a(MN) = log_a M + log_a N. | Đ
+E: Sửa lại – Lôgarit của thương: log_a(M/N) = log_a M − log_a N; Lôgarit thập phân, tự nhiên: log M (cơ số 10); ln M (cơ số e ≈ 2,718).
+Q: sa | Tính lôgarit cơ số 7 của 2 401.
+ANS: 4
+E: 7 mũ 4 = 2 401.
+Q: sa | Tính lôgarit cơ số 2 của 8.
+ANS: 3
+E: 2 mũ 3 = 8.
+Q: sa | Cho log₂ 3 = a. Biểu diễn log₂ 24 = m + a. Tìm m.
+ANS: 3
+E: log₂ (8·3) = 3 + log₂ 3.
+Q: sa | Nồng độ H⁺ của dung dịch là 10⁻³ mol/L. Tính pH = −log[H⁺].
+ANS: 3
+E: −log 10⁻³ = 3.
+
 ### Bài 20. Hàm số mũ và hàm số lôgarit
+// @soan
+> Lãi kép tăng theo hàm số mũ, đồ thị vọt lên như tên lửa.
+MT: Nắm được: hàm số mũ; hàm số lôgarit.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hàm số mũ
+- Đồ thị nằm **phía trên trục hoành**, luôn đi qua **(0; 1)** và (1; a).
+HINH: 11-toan/b20-1.svg | Đồ thị y = 2ˣ và y = log₂ x đối xứng nhau qua đường thẳng y = x.
+LT: 2. Hàm số lôgarit
+- Đồ thị nằm **bên phải trục tung**, luôn đi qua **(1; 0)** và (a; 1). log_a f(x) xác định khi **f(x) > 0**.
+LT: 3. Ghi nhớ nhanh
+- **y = aˣ (0 < a ≠ 1)**: D = ℝ, tập giá trị (0; +∞), qua (0; 1).
+- **y = log_a x**: D = (0; +∞), tập giá trị ℝ, qua (1; 0).
+- **a > 1**: cả hai hàm số đồng biến.
+- **0 < a < 1**: cả hai hàm số nghịch biến.
+- **Quan hệ**: đồ thị y = aˣ và y = log_a x đối xứng qua đường thẳng y = x.
+HINH: 11-toan/b20-2.svg | Tóm tắt bằng hình: y = aˣ (0 < a ≠ 1), y = log_a x, a > 1, 0 < a < 1, Quan hệ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tìm tập xác định của y = log₃ (2x − 6).
+B: 2x − 6 > 0 ⇔ x > 3.
+KQ: D = (3; +∞).
+VD: Gửi 100 triệu đồng, lãi kép 6%/năm. Tính số tiền sau 5 năm.
+B: 100·(1,06)⁵ ≈ 133,82.
+KQ: Khoảng 133,82 triệu đồng.
+GN: y = aˣ (0 < a ≠ 1): D = ℝ, tập giá trị (0; +∞), qua (0; 1).
+GN: y = log_a x: D = (0; +∞), tập giá trị ℝ, qua (1; 0).
+GN: a > 1: cả hai hàm số đồng biến.
+Q: mc | Hàm số nào nghịch biến trên ℝ?
+A) y = 3ˣ
+B) y = (1/3)ˣ *
+C) y = eˣ
+D) y = (√2)ˣ
+E: 0 < 1/3 < 1.
+Q: mc | Đồ thị y = aˣ luôn đi qua điểm
+A) (1; 0)
+B) (0; 1) *
+C) (0; 0)
+D) (1; 1)
+E: a⁰ = 1.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) 0 < a < 1 | cả hai hàm số nghịch biến
+2) y = log_a x | D = (0; +∞), tập giá trị ℝ, qua (1; 0)
+3) y = aˣ (0 < a ≠ 1) | D = ℝ, tập giá trị (0; +∞), qua (0; 1)
+4) a > 1 | cả hai hàm số đồng biến
+5) Quan hệ | đồ thị y = aˣ và y = log_a x đối xứng qua đường thẳng y = x
+E: 0 < a < 1 – cả hai hàm số nghịch biến; y = log_a x – D = (0; +∞), tập giá trị ℝ, qua (1; 0); y = aˣ (0 < a ≠ 1) – D = ℝ, tập giá trị (0; +∞), qua (0; 1); a > 1 – cả hai hàm số đồng biến; Quan hệ – đồ thị y = aˣ và y = log_a x đối xứng qua đường thẳng y = x.
+Q: tf | Đúng hay sai?
+a) y = log_a x: cả hai hàm số đồng biến. | S
+b) y = aˣ (0 < a ≠ 1): D = ℝ, tập giá trị (0; +∞), qua (0; 1). | Đ
+c) 0 < a < 1: D = (0; +∞), tập giá trị ℝ, qua (1; 0). | S
+d) Quan hệ: đồ thị y = aˣ và y = log_a x đối xứng qua đường thẳng y = x. | Đ
+E: Sửa lại – y = log_a x: D = (0; +∞), tập giá trị ℝ, qua (1; 0); 0 < a < 1: cả hai hàm số nghịch biến.
+Q: sa | Cho f(x) = 5ˣ. Tính f(2).
+ANS: 25
+E: 5 mũ 2 = 25.
+Q: sa | Hàm số y = log(5 − x) xác định với bao nhiêu số nguyên dương x?
+ANS: 4
+E: x < 5: x = 1; 2; 3; 4.
+
 ### Bài 21. Phương trình, bất phương trình mũ và lôgarit
+// @soan
+> Bao nhiêu năm thì tiền gửi tăng gấp đôi? Hãy giải một phương trình mũ.
+MT: Nắm được: phương trình mũ, lôgarit cơ bản; bất phương trình mũ, lôgarit cơ bản.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phương trình mũ, lôgarit cơ bản
+- aˣ = b ⇔ x = log_a b (b > 0). log_a x = b ⇔ x = aᵇ. **log_a f(x) = log_a g(x)** ⇔ f(x) = g(x) với f(x) > 0 (hoặc g(x) > 0).
+LT: 2. Bất phương trình mũ, lôgarit cơ bản
+- a > 1: aˣ > b ⇔ x > log_a b; log_a x > b ⇔ x > aᵇ. **0 < a < 1: đổi chiều** và nhớ điều kiện x > 0 với lôgarit.
+LT: 3. Ghi nhớ nhanh
+- **aˣ = b (b > 0)**: x = log_a b; nếu b ≤ 0 thì vô nghiệm.
+- **log_a x = b**: x = aᵇ.
+- **Đưa về cùng cơ số**: a^f(x) = a^g(x) ⇔ f(x) = g(x).
+- **Bất phương trình, a > 1**: giữ nguyên chiều.
+- **Bất phương trình, 0 < a < 1**: đổi chiều.
+- **Điều kiện**: biểu thức trong lôgarit phải dương.
+HINH: 11-toan/b21-1.svg | Tóm tắt bằng hình: aˣ = b (b > 0), log_a x = b, Đưa về cùng cơ số, Bất phương trình, a > 1, Bất phương trình, 0 < a < 1, Điều kiện.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Giải phương trình 3^(2x − 1) = 27.
+B: 3^(2x − 1) = 3³ ⇒ 2x − 1 = 3.
+KQ: x = 2.
+VD: Giải phương trình log₂ (x − 1) + log₂ (x + 1) = 3.
+B: Điều kiện x > 1: log₂ (x² − 1) = 3 ⇒ x² = 9.
+B: x = 3 (nhận), x = −3 (loại).
+KQ: x = 3.
+VD: Giải bất phương trình (1/2)ˣ > 8.
+B: (1/2)ˣ > (1/2)⁻³, cơ số nhỏ hơn 1 nên đổi chiều.
+KQ: x < −3.
+GN: aˣ = b (b > 0): x = log_a b; nếu b ≤ 0 thì vô nghiệm.
+GN: log_a x = b: x = aᵇ.
+GN: Đưa về cùng cơ số: a^f(x) = a^g(x) ⇔ f(x) = g(x).
+Q: mc | Nghiệm của log₅ x = 2 là
+A) x = 10
+B) x = 32
+C) x = 25 *
+D) x = 7
+E: 5² = 25.
+Q: mc | Tập nghiệm của log₂ x < 3 là
+A) (−∞; 8)
+B) (0; 8) *
+C) (0; 6)
+D) (8; +∞)
+E: Điều kiện x > 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) aˣ = b (b > 0) | x = log_a b; nếu b ≤ 0 thì vô nghiệm
+2) log_a x = b | x = aᵇ
+3) Điều kiện | biểu thức trong lôgarit phải dương
+4) Bất phương trình, 0 < a < 1 | đổi chiều
+5) Đưa về cùng cơ số | a^f(x) = a^g(x) ⇔ f(x) = g(x)
+E: aˣ = b (b > 0) – x = log_a b; nếu b ≤ 0 thì vô nghiệm; log_a x = b – x = aᵇ; Điều kiện – biểu thức trong lôgarit phải dương; Bất phương trình, 0 < a < 1 – đổi chiều; Đưa về cùng cơ số – a^f(x) = a^g(x) ⇔ f(x) = g(x).
+Q: tf | Đúng hay sai?
+a) Điều kiện: biểu thức trong lôgarit phải dương. | Đ
+b) log_a x = b: x = aᵇ. | Đ
+c) Đưa về cùng cơ số: giữ nguyên chiều. | S
+d) Bất phương trình, 0 < a < 1: giữ nguyên chiều. | S
+E: Sửa lại – Đưa về cùng cơ số: a^f(x) = a^g(x) ⇔ f(x) = g(x); Bất phương trình, 0 < a < 1: đổi chiều.
+Q: sa | Giải phương trình 2^(x − 3) = 8.
+ANS: 6
+E: x − 3 = 3 ⇒ x = 6.
+Q: sa | Giải phương trình log cơ số 5 của (x − 2) bằng 1.
+ANS: 7
+E: x − 2 = 5 mũ 1 = 5 ⇒ x = 7.
+Q: sa | Gửi tiền lãi kép 7%/năm. Sau ít nhất bao nhiêu năm (số nguyên) số tiền tăng hơn gấp đôi?
+ANS: 11
+E: 1,07ⁿ > 2 ⇒ n > log₁,₀₇ 2 ≈ 10,24.
+
 ## Chương VII. Quan hệ vuông góc trong không gian
 ### Bài 22. Hai đường thẳng vuông góc
+// @soan
+> Hai đường thẳng chéo nhau vẫn có thể vuông góc. Đo góc giữa chúng thế nào?
+MT: Nắm được: góc giữa hai đường thẳng; hai đường thẳng vuông góc.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Góc giữa hai đường thẳng
+- Chọn điểm O thích hợp (có thể thuộc m), kẻ đường song song với n, rồi tính góc trong **tam giác**.
+HINH: 11-toan/b22-1.svg | Hình lập phương ABCD.EFGH: FH // BD nên góc giữa AC và FH bằng góc giữa AC và BD, bằng 90°.
+LT: 2. Hai đường thẳng vuông góc
+- Hai đường thẳng vuông góc có thể **cắt nhau hoặc chéo nhau**.
+LT: 3. Ghi nhớ nhanh
+- **Góc giữa hai đường thẳng m, n**: góc giữa a, b cùng đi qua O với a // m, b // n.
+- **Khoảng giá trị**: từ 0° đến 90°.
+- **Hai đường thẳng vuông góc**: góc giữa chúng bằng 90°.
+- **Tính chất**: a // b và c ⊥ a thì c ⊥ b.
+HINH: 11-toan/b22-2.svg | Tóm tắt bằng hình: Góc giữa hai đường thẳng m, n, Khoảng giá trị, Hai đường thẳng vuông góc, Tính chất.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hình lập phương ABCD.A'B'C'D'. Tính góc giữa AB và B'C'.
+B: B'C' 
+B:  BC, AB ⊥ BC.
+KQ: 90°.
+VD: Hình lập phương ABCD.A'B'C'D'. Tính góc giữa AC và A'B.
+B: A'B 
+B:  D'C ⇒ góc cần tìm là góc ACD'.
+B: △ACD' đều (ba cạnh là ba đường chéo của ba mặt).
+KQ: 60°.
+GN: Góc giữa hai đường thẳng m, n: góc giữa a, b cùng đi qua O với a // m, b // n.
+GN: Khoảng giá trị: từ 0° đến 90°.
+GN: Hai đường thẳng vuông góc: góc giữa chúng bằng 90°.
+Q: mc | Hình lập phương ABCD.A'B'C'D', góc giữa AB và A'C' là
+A) 90°
+B) 60°
+C) 30°
+D) 45° *
+E: A'C' // AC, góc BAC = 45°.
+Q: mc | Trong không gian, a ⊥ c và b ⊥ c thì
+A) a // b
+B) chưa kết luận được vị trí của a và b *
+C) a ⊥ b
+D) a cắt b
+E: a, b có thể song song, cắt nhau hoặc chéo nhau.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tính chất | a // b và c ⊥ a thì c ⊥ b
+2) Hai đường thẳng vuông góc | góc giữa chúng bằng 90°
+3) Khoảng giá trị | từ 0° đến 90°
+4) Góc giữa hai đường thẳng m, n | góc giữa a, b cùng đi qua O với a // m, b // n
+E: Tính chất – a // b và c ⊥ a thì c ⊥ b; Hai đường thẳng vuông góc – góc giữa chúng bằng 90°; Khoảng giá trị – từ 0° đến 90°; Góc giữa hai đường thẳng m, n – góc giữa a, b cùng đi qua O với a // m, b // n.
+Q: tf | Đúng hay sai?
+a) Góc giữa hai đường thẳng m, n: a // b và c ⊥ a thì c ⊥ b. | S
+b) Hai đường thẳng vuông góc: a // b và c ⊥ a thì c ⊥ b. | S
+c) Khoảng giá trị: từ 0° đến 90°. | Đ
+d) Tính chất: a // b và c ⊥ a thì c ⊥ b. | Đ
+E: Sửa lại – Góc giữa hai đường thẳng m, n: góc giữa a, b cùng đi qua O với a // m, b // n; Hai đường thẳng vuông góc: góc giữa chúng bằng 90°.
+Q: sa | Tứ diện đều ABCD, góc giữa AB và CD bằng bao nhiêu độ?
+ANS: 90
+E: Hai cạnh đối của tứ diện đều vuông góc với nhau.
+Q: sa | Hình chóp S.ABCD đáy là hình vuông, SA = SB = AB. Góc giữa SA và CD bằng bao nhiêu độ?
+ANS: 60
+E: CD // AB, △SAB đều.
+
 ### Bài 23. Đường thẳng vuông góc với mặt phẳng
+// @soan
+> Cột cờ dựng đứng vuông góc với sân: vuông góc với mọi đường thẳng trên sân đi qua chân cột.
+MT: Nắm được: đường thẳng vuông góc với mặt phẳng; liên hệ giữa song song và vuông góc.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đường thẳng vuông góc với mặt phẳng
+- Nếu d vuông góc với **hai đường thẳng cắt nhau** thuộc (P) thì **d ⊥ (P)**.
+HINH: 11-toan/b23-1.svg | SA ⊥ (ABC) nên SA ⊥ AB, SA ⊥ AC, SA ⊥ BC.
+LT: 2. Liên hệ giữa song song và vuông góc
+- a ⊥ (P), (P) 
+-  (Q) ⇒ a ⊥ (Q). a ⊥ (P), a ⊥ (Q), (P) ≠ (Q) ⇒ (P) 
+-  (Q).
+LT: 3. Ghi nhớ nhanh
+- **Định nghĩa**: d ⊥ (P) khi d vuông góc với mọi đường thẳng nằm trong (P).
+- **Dấu hiệu nhận biết**: d vuông góc với hai đường thẳng cắt nhau trong (P) thì d ⊥ (P).
+- **a // b, a ⊥ (P)**: thì b ⊥ (P).
+- **Cùng vuông góc với một mặt phẳng**: hai đường thẳng phân biệt cùng vuông góc với (P) thì song song.
+- **Mặt phẳng trung trực**: vuông góc với đoạn thẳng tại trung điểm.
+HINH: 11-toan/b23-2.svg | Tóm tắt bằng hình: Định nghĩa, Dấu hiệu nhận biết, a // b, a ⊥ (P), Cùng vuông góc với một mặt phẳng, Mặt phẳng trung trực.
+DB: Dạng 1. Chứng minh hai đường thẳng vuông góc
+- Chứng minh đường này vuông góc với mặt phẳng chứa đường kia.
+VD: Hình chóp S.ABC có SA ⊥ (ABC), △ABC vuông tại B. Chứng minh BC ⊥ (SAB).
+B: BC ⊥ AB (△ABC vuông tại B).
+B: BC ⊥ SA (SA ⊥ (ABC)).
+B: AB và SA cắt nhau trong (SAB).
+KQ: BC ⊥ (SAB).
+VD: Hình chóp S.ABCD có đáy là hình vuông, SA ⊥ (ABCD). Chứng minh BD ⊥ (SAC).
+B: BD ⊥ AC (hai đường chéo hình vuông); BD ⊥ SA.
+KQ: BD ⊥ (SAC).
+GN: Định nghĩa: d ⊥ (P) khi d vuông góc với mọi đường thẳng nằm trong (P).
+GN: Dấu hiệu nhận biết: d vuông góc với hai đường thẳng cắt nhau trong (P) thì d ⊥ (P).
+GN: a // b, a ⊥ (P): thì b ⊥ (P).
+Q: mc | Để d ⊥ (P), cần d vuông góc với
+A) hai đường thẳng cắt nhau trong (P) *
+B) hai đường thẳng song song trong (P)
+C) một đường thẳng trong (P)
+D) hai đường thẳng bất kì trong (P)
+E: Dấu hiệu nhận biết.
+Q: mc | SA ⊥ (ABCD), ABCD là hình chữ nhật. Khẳng định nào sai?
+A) SA ⊥ BC
+B) SA ⊥ SC *
+C) CD ⊥ (SAD)
+D) BC ⊥ (SAB)
+E: △SAC vuông tại A nên góc ASC nhọn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mặt phẳng trung trực | vuông góc với đoạn thẳng tại trung điểm
+2) Cùng vuông góc với một mặt phẳng | hai đường thẳng phân biệt cùng vuông góc với (P) thì song song
+3) a // b, a ⊥ (P) | thì b ⊥ (P)
+4) Dấu hiệu nhận biết | d vuông góc với hai đường thẳng cắt nhau trong (P) thì d ⊥ (P)
+5) Định nghĩa | d ⊥ (P) khi d vuông góc với mọi đường thẳng nằm trong (P)
+E: Mặt phẳng trung trực – vuông góc với đoạn thẳng tại trung điểm; Cùng vuông góc với một mặt phẳng – hai đường thẳng phân biệt cùng vuông góc với (P) thì song song; a // b, a ⊥ (P) – thì b ⊥ (P); Dấu hiệu nhận biết – d vuông góc với hai đường thẳng cắt nhau trong (P) thì d ⊥ (P); Định nghĩa – d ⊥ (P) khi d vuông góc với mọi đường thẳng nằm trong (P).
+Q: tf | Đúng hay sai?
+a) Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song. | Đ
+b) Hai mặt phẳng phân biệt cùng vuông góc với một đường thẳng thì song song. | Đ
+c) Đường thẳng vuông góc với một đường trong (P) thì vuông góc với (P). | S
+d) Có đúng một mặt phẳng qua một điểm và vuông góc với một đường thẳng cho trước. | Đ
+E: Cần hai đường thẳng cắt nhau.
+Q: sa | SA ⊥ (ABC), SA = 3, AB = 4. Tính SB.
+ANS: 5
+E: △SAB vuông tại A.
+
 ### Bài 24. Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng
+// @soan
+> Giữa trưa, bóng của cây trên mặt đất chính là hình chiếu vuông góc.
+MT: Nắm được: phép chiếu vuông góc; góc giữa đường thẳng và mặt phẳng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phép chiếu vuông góc
+- Hình chiếu của S trên (ABC) là **chân đường vuông góc** kẻ từ S.
+HINH: 11-toan/b24-1.svg | SA ⊥ (P) tại A: hình chiếu của SB trên (P) là AB, góc giữa SB và (P) là góc SBA.
+HINH: 11-toan/b24-2.svg | Các bước xác định góc giữa SB và (P).
+LT: 2. Góc giữa đường thẳng và mặt phẳng
+- Từ **0° đến 90°**. Các bước: tìm hình chiếu của đường thẳng → xác định góc → tính trong tam giác vuông.
+LT: 3. Ghi nhớ nhanh
+- **Phép chiếu vuông góc**: phép chiếu song song với phương chiếu vuông góc với mặt phẳng chiếu.
+- **Định lí ba đường vuông góc**: a ⊂ (P), b không vuông góc với (P), b' là hình chiếu của b: a ⊥ b ⇔ a ⊥ b'.
+- **Góc giữa đường thẳng và mặt phẳng**: góc giữa đường thẳng và hình chiếu của nó trên mặt phẳng.
+- **d ⊥ (P)**: góc bằng 90°.
+HINH: 11-toan/b24-3.svg | Tóm tắt bằng hình: Phép chiếu vuông góc, Định lí ba đường vuông góc, Góc giữa đường thẳng và mặt phẳng, d ⊥ (P).
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hình chóp S.ABCD đáy là hình vuông cạnh a, SA ⊥ (ABCD), SA = a√2. Tính góc giữa SC và (ABCD).
+B: Hình chiếu của SC là AC = a√2.
+B: tan SCA = SA/AC = 1.
+KQ: 45°.
+GN: Phép chiếu vuông góc: phép chiếu song song với phương chiếu vuông góc với mặt phẳng chiếu.
+GN: Định lí ba đường vuông góc: a ⊂ (P), b không vuông góc với (P), b' là hình chiếu của b: a ⊥ b ⇔ a ⊥ b'.
+GN: Góc giữa đường thẳng và mặt phẳng: góc giữa đường thẳng và hình chiếu của nó trên mặt phẳng.
+Q: mc | SA ⊥ (ABC). Góc giữa SC và (ABC) là góc
+A) SAC
+B) ASC
+C) SCA *
+D) SCB
+E: Hình chiếu của SC là AC.
+Q: mc | SA ⊥ (ABC), SA = AB√3. Góc giữa SB và (ABC) bằng
+A) 30°
+B) 45°
+C) 90°
+D) 60° *
+E: tan SBA = √3.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Góc giữa đường thẳng và mặt phẳng | góc giữa đường thẳng và hình chiếu của nó trên mặt phẳng
+2) d ⊥ (P) | góc bằng 90°
+3) Phép chiếu vuông góc | phép chiếu song song với phương chiếu vuông góc với mặt phẳng chiếu
+4) Định lí ba đường vuông góc | a ⊂ (P), b không vuông góc với (P), b' là hình chiếu của b: a ⊥ b ⇔ a ⊥ b'
+E: Góc giữa đường thẳng và mặt phẳng – góc giữa đường thẳng và hình chiếu của nó trên mặt phẳng; d ⊥ (P) – góc bằng 90°; Phép chiếu vuông góc – phép chiếu song song với phương chiếu vuông góc với mặt phẳng chiếu; Định lí ba đường vuông góc – a ⊂ (P), b không vuông góc với (P), b' là hình chiếu của b: a ⊥ b ⇔ a ⊥ b'.
+Q: tf | Đúng hay sai?
+a) d ⊥ (P): góc giữa đường thẳng và hình chiếu của nó trên mặt phẳng. | S
+b) Phép chiếu vuông góc: phép chiếu song song với phương chiếu vuông góc với mặt phẳng chiếu. | Đ
+c) Góc giữa đường thẳng và mặt phẳng: phép chiếu song song với phương chiếu vuông góc với mặt phẳng chiếu. | S
+d) Định lí ba đường vuông góc: a ⊂ (P), b không vuông góc với (P), b' là hình chiếu của b: a ⊥ b ⇔ a ⊥ b'. | Đ
+E: Sửa lại – d ⊥ (P): góc bằng 90°; Góc giữa đường thẳng và mặt phẳng: góc giữa đường thẳng và hình chiếu của nó trên mặt phẳng.
+Q: sa | Đường thẳng d song song với (P). Góc giữa d và (P) bằng bao nhiêu độ?
+ANS: 0
+E: Quy ước.
+Q: sa | SO ⊥ (ABCD) tại O, SO = 4, OA = 4. Góc giữa SA và (ABCD) bằng bao nhiêu độ?
+ANS: 45
+E: tan = 1.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước xác định góc giữa SB và (P):
+1) Tìm hình chiếu vuông góc H của S trên (P)
+2) Kết luận HB là hình chiếu của SB trên (P)
+3) Góc cần tìm là góc SBH
+4) Tính góc trong tam giác vuông SHB
+E: Hình chiếu – góc – tính.
+
 ### Bài 25. Hai mặt phẳng vuông góc
+// @soan
+> Bức tường vuông góc với sàn nhà. Góc giữa hai mặt phẳng được định nghĩa ra sao?
+MT: Nắm được: góc giữa hai mặt phẳng, hai mặt phẳng vuông góc; hình lăng trụ đứng, hình chóp đều.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Góc giữa hai mặt phẳng, hai mặt phẳng vuông góc
+- **(P) ⊥ (Q)** nếu (P) chứa một đường thẳng vuông góc với (Q).
+- Hai mặt phẳng cắt nhau cùng vuông góc với (R) thì giao tuyến **vuông góc với (R)**.
+HINH: 11-toan/b25-1.svg | SA ⊥ (ABCD) nên (SAB) ⊥ (ABCD), (SAD) ⊥ (ABCD).
+LT: 2. Hình lăng trụ đứng, hình chóp đều
+- Lăng trụ **đứng**: cạnh bên vuông góc với đáy. Lăng trụ **đều**: đứng và đáy là đa giác đều. Hình hộp chữ nhật kích thước a, b, c: đường chéo **√(a² + b² + c²)**.
+LT: 3. Ghi nhớ nhanh
+- **Góc giữa hai mặt phẳng**: góc giữa hai đường thẳng lần lượt vuông góc với hai mặt phẳng đó.
+- **Cách xác định**: trong mỗi mặt phẳng kẻ đường vuông góc với giao tuyến tại cùng một điểm.
+- **Dấu hiệu vuông góc**: (P) chứa một đường thẳng vuông góc với (Q) thì (P) ⊥ (Q).
+- **Tính chất**: (P) ⊥ (Q), a ⊂ (P), a ⊥ giao tuyến thì a ⊥ (Q).
+- **Hình chóp đều**: đáy là đa giác đều, các cạnh bên bằng nhau.
+HINH: 11-toan/b25-2.svg | Tóm tắt bằng hình: Góc giữa hai mặt phẳng, Cách xác định, Dấu hiệu vuông góc, Tính chất, Hình chóp đều.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hình chóp S.ABCD đáy hình vuông, SA ⊥ (ABCD). Chứng minh (SBC) ⊥ (SAB).
+B: BC ⊥ AB, BC ⊥ SA ⇒ BC ⊥ (SAB).
+B: BC ⊂ (SBC).
+KQ: (SBC) ⊥ (SAB).
+VD: Hình chóp S.ABCD đáy hình vuông cạnh a, SA ⊥ (ABCD), SA = a. Tính góc giữa (SBC) và (ABCD).
+B: Giao tuyến BC; AB ⊥ BC, SB ⊥ BC ⇒ góc là SBA.
+B: tan SBA = SA/AB = 1.
+KQ: 45°.
+GN: Góc giữa hai mặt phẳng: góc giữa hai đường thẳng lần lượt vuông góc với hai mặt phẳng đó.
+GN: Cách xác định: trong mỗi mặt phẳng kẻ đường vuông góc với giao tuyến tại cùng một điểm.
+GN: Dấu hiệu vuông góc: (P) chứa một đường thẳng vuông góc với (Q) thì (P) ⊥ (Q).
+Q: mc | Nếu (P) chứa đường thẳng a và a ⊥ (Q) thì
+A) (P) // (Q)
+B) (P) trùng (Q)
+C) (P) ⊥ (Q) *
+D) a // (P)
+E: Dấu hiệu nhận biết.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Góc giữa hai mặt phẳng | góc giữa hai đường thẳng lần lượt vuông góc với hai mặt phẳng đó
+2) Hình chóp đều | đáy là đa giác đều, các cạnh bên bằng nhau
+3) Tính chất | (P) ⊥ (Q), a ⊂ (P), a ⊥ giao tuyến thì a ⊥ (Q)
+4) Dấu hiệu vuông góc | (P) chứa một đường thẳng vuông góc với (Q) thì (P) ⊥ (Q)
+5) Cách xác định | trong mỗi mặt phẳng kẻ đường vuông góc với giao tuyến tại cùng một điểm
+E: Góc giữa hai mặt phẳng – góc giữa hai đường thẳng lần lượt vuông góc với hai mặt phẳng đó; Hình chóp đều – đáy là đa giác đều, các cạnh bên bằng nhau; Tính chất – (P) ⊥ (Q), a ⊂ (P), a ⊥ giao tuyến thì a ⊥ (Q); Dấu hiệu vuông góc – (P) chứa một đường thẳng vuông góc với (Q) thì (P) ⊥ (Q); Cách xác định – trong mỗi mặt phẳng kẻ đường vuông góc với giao tuyến tại cùng một điểm.
+Q: tf | Đúng hay sai?
+a) Hai mặt phẳng cùng vuông góc với mặt phẳng thứ ba thì song song. | S
+b) Hình lập phương là hình lăng trụ đều. | Đ
+c) Trong hình chóp đều, chân đường cao là tâm của đáy. | Đ
+d) Góc giữa hai mặt phẳng có thể bằng 120°. | S
+E: Chúng có thể cắt nhau; góc giữa hai mặt phẳng không vượt quá 90°.
+Q: sa | Hình hộp chữ nhật có ba kích thước 2; 6; 9. Tính độ dài đường chéo.
+ANS: 11
+E: √(4 + 36 + 81) = √121 = 11.
+Q: sa | Hình hộp chữ nhật có ba kích thước 2; 3; 6. Tính độ dài đường chéo.
+ANS: 7
+E: √(4 + 9 + 36) = √49 = 7.
+
 ### Bài 26. Khoảng cách
+// @soan
+> Khoảng cách ngắn nhất từ đèn đến sàn, giữa hai đường dây điện chéo nhau.
+MT: Nắm được: khoảng cách từ một điểm; khoảng cách giữa hai đường thẳng chéo nhau.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khoảng cách từ một điểm
+- Đến đường thẳng a: **d(M, a) = MH**, H là hình chiếu. Đến (P): **d(M, (P)) = MH**.
+- Tính bằng công thức đường cao tam giác vuông: 1/h² = 1/a² + 1/b².
+HINH: 11-toan/b26-1.svg | AH ⊥ SB: nếu BC ⊥ (SAB) thì AH = d(A, (SBC)).
+LT: 2. Khoảng cách giữa hai đường thẳng chéo nhau
+- Bằng độ dài **đoạn vuông góc chung**; hoặc khoảng cách từ đường này đến mặt phẳng chứa đường kia và song song với nó.
+LT: 3. Ghi nhớ nhanh
+- **Từ điểm đến mặt phẳng**: độ dài đoạn vuông góc kẻ từ điểm đến mặt phẳng.
+- **Từ đường thẳng song song đến mặt phẳng**: khoảng cách từ một điểm bất kì của đường thẳng đến mặt phẳng.
+- **Hai mặt phẳng song song**: khoảng cách từ một điểm của mặt này đến mặt kia.
+- **Hai đường thẳng chéo nhau**: độ dài đoạn vuông góc chung.
+HINH: 11-toan/b26-2.svg | Tóm tắt bằng hình: Từ điểm đến mặt phẳng, Từ đường thẳng song song đến mặt phẳng, Hai mặt phẳng song song, Hai đường thẳng chéo nhau.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: S.ABCD đáy hình vuông cạnh a, SA ⊥ (ABCD), SA = a. Tính d(A, (SBC)).
+B: BC ⊥ (SAB). Kẻ AH ⊥ SB thì AH ⊥ (SBC).
+B: 1/AH² = 1/a² + 1/a² ⇒ AH = a√2/2.
+KQ: a√2/2.
+VD: Hình lập phương cạnh a. Tính khoảng cách giữa hai đường thẳng AB và C'D'.
+B: C'D' 
+B:  CD 
+B:  AB nên hai đường song song.
+B: Khoảng cách là đường chéo mặt bên: a√2.
+KQ: a√2.
+GN: Từ điểm đến mặt phẳng: độ dài đoạn vuông góc kẻ từ điểm đến mặt phẳng.
+GN: Từ đường thẳng song song đến mặt phẳng: khoảng cách từ một điểm bất kì của đường thẳng đến mặt phẳng.
+GN: Hai mặt phẳng song song: khoảng cách từ một điểm của mặt này đến mặt kia.
+Q: mc | Hình lập phương ABCD.A'B'C'D' cạnh a, d(A, (A'B'C'D')) bằng
+A) a√2
+B) a *
+C) a√3
+D) a/2
+E: AA' ⊥ (A'B'C'D').
+Q: mc | Hình lập phương cạnh a, khoảng cách giữa hai đường thẳng chéo nhau AA' và BC là
+A) a√2
+B) a *
+C) a√3
+D) a/2
+E: AB là đoạn vuông góc chung.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Từ điểm đến mặt phẳng | độ dài đoạn vuông góc kẻ từ điểm đến mặt phẳng
+2) Hai mặt phẳng song song | khoảng cách từ một điểm của mặt này đến mặt kia
+3) Hai đường thẳng chéo nhau | độ dài đoạn vuông góc chung
+4) Từ đường thẳng song song đến mặt phẳng | khoảng cách từ một điểm bất kì của đường thẳng đến mặt phẳng
+E: Từ điểm đến mặt phẳng – độ dài đoạn vuông góc kẻ từ điểm đến mặt phẳng; Hai mặt phẳng song song – khoảng cách từ một điểm của mặt này đến mặt kia; Hai đường thẳng chéo nhau – độ dài đoạn vuông góc chung; Từ đường thẳng song song đến mặt phẳng – khoảng cách từ một điểm bất kì của đường thẳng đến mặt phẳng.
+Q: tf | Đúng hay sai?
+a) Từ điểm đến mặt phẳng: độ dài đoạn vuông góc kẻ từ điểm đến mặt phẳng. | Đ
+b) Hai mặt phẳng song song: khoảng cách từ một điểm bất kì của đường thẳng đến mặt phẳng. | S
+c) Hai đường thẳng chéo nhau: khoảng cách từ một điểm bất kì của đường thẳng đến mặt phẳng. | S
+d) Từ đường thẳng song song đến mặt phẳng: khoảng cách từ một điểm bất kì của đường thẳng đến mặt phẳng. | Đ
+E: Sửa lại – Hai mặt phẳng song song: khoảng cách từ một điểm của mặt này đến mặt kia; Hai đường thẳng chéo nhau: độ dài đoạn vuông góc chung.
+Q: sa | Tam giác SAB vuông tại A, SA = 408, AB = 765. Tính khoảng cách từ A đến SB.
+ANS: 360
+E: SB = 867; h = 408 · 765/867 = 360.
+Q: sa | Tam giác SAB vuông tại A, SA = 272, AB = 510. Tính khoảng cách từ A đến SB.
+ANS: 240
+E: SB = 578; h = 272 · 510/578 = 240.
+Q: sa | SA ⊥ (ABC), SA = 7. Khoảng cách từ S đến (ABC) bằng bao nhiêu?
+ANS: 7
+E: Đoạn SA vuông góc với (ABC).
+
 ### Bài 27. Thể tích
+// @soan
+> Bể nước, hộp quà, kim tự tháp: tính thể tích để biết sức chứa.
+MT: Nắm được: công thức thể tích; diện tích đáy thường gặp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Công thức thể tích
+- **Chóp: V = ⅓Sh**; **lăng trụ: V = Sh** (h là chiều cao, S là diện tích đáy).
+HINH: 11-toan/b27-1.svg | Hình chóp đều S.ABCD: chiều cao là SO, O là tâm của đáy.
+LT: 2. Diện tích đáy thường gặp
+- Tam giác đều cạnh a: **a²√3/4**; hình vuông: **a²**; tam giác vuông: **½·tích hai cạnh góc vuông**.
+LT: 3. Ghi nhớ nhanh
+- **Khối chóp**: V = ⅓·S·h.
+- **Khối lăng trụ**: V = S·h.
+- **Khối hộp chữ nhật**: V = a·b·c.
+- **Khối lập phương**: V = a³.
+- **Khối chóp cụt đều**: V = ⅓·h·(S + S' + √(S·S')).
+HINH: 11-toan/b27-2.svg | Tóm tắt bằng hình: Khối chóp, Khối lăng trụ, Khối hộp chữ nhật, Khối lập phương, Khối chóp cụt đều.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hình chóp S.ABCD đáy hình vuông cạnh a, SA ⊥ (ABCD), SA = 2a. Tính V.
+B: V = ⅓·a²·2a.
+KQ: 2a³/3.
+VD: Lăng trụ đứng ABC.A'B'C' đáy là tam giác đều cạnh 4, AA' = 5. Tính V.
+B: S = 16√3/4 = 4√3.
+B: V = 4√3·5.
+KQ: 20√3.
+GN: Khối chóp: V = ⅓·S·h.
+GN: Khối lăng trụ: V = S·h.
+GN: Khối hộp chữ nhật: V = a·b·c.
+Q: mc | Khối chóp có diện tích đáy 12, chiều cao 5 có thể tích
+A) 20 *
+B) 60
+C) 30
+D) 17
+E: 12·5/3 = 20.
+Q: mc | Nếu tăng chiều cao khối chóp lên 3 lần (giữ nguyên đáy) thì thể tích tăng
+A) 3 lần *
+B) 9 lần
+C) 27 lần
+D) 1 lần
+E: V tỉ lệ với h.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Khối lập phương | V = a³
+2) Khối hộp chữ nhật | V = a·b·c
+3) Khối lăng trụ | V = S·h
+4) Khối chóp cụt đều | V = ⅓·h·(S + S' + √(S·S'))
+5) Khối chóp | V = ⅓·S·h
+E: Khối lập phương – V = a³; Khối hộp chữ nhật – V = a·b·c; Khối lăng trụ – V = S·h; Khối chóp cụt đều – V = ⅓·h·(S + S' + √(S·S')); Khối chóp – V = ⅓·S·h.
+Q: tf | Đúng hay sai?
+a) Khối hộp chữ nhật: V = ⅓·S·h. | S
+b) Khối lăng trụ: V = ⅓·h·(S + S' + √(S·S')). | S
+c) Khối chóp cụt đều: V = ⅓·h·(S + S' + √(S·S')). | Đ
+d) Khối lập phương: V = a³. | Đ
+E: Sửa lại – Khối hộp chữ nhật: V = a·b·c; Khối lăng trụ: V = S·h.
+Q: sa | Hình chóp có đáy là hình vuông cạnh 8, chiều cao 12. Tính thể tích.
+ANS: 256
+E: 1/3 · 64 · 12 = 256.
+Q: sa | Lăng trụ đứng có đáy là tam giác vuông với hai cạnh góc vuông 8; 7, chiều cao 3. Tính thể tích.
+ANS: 84
+E: S = 28; V = 28 · 3 = 84.
+Q: sa | Khối lập phương có thể tích 64. Tính độ dài cạnh.
+ANS: 4
+E: a³ = 64.
+
 ## Chương VIII. Các quy tắc tính xác suất
 ### Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập
+// @soan
+> “Trời mưa hoặc kẹt xe”, “trời mưa và kẹt xe”: hợp và giao của các biến cố.
+MT: Nắm được: biến cố hợp và biến cố giao; biến cố độc lập.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Biến cố hợp và biến cố giao
+- A ∪ B là tập con gồm các kết quả thuộc **A hoặc B**; A ∩ B gồm các kết quả thuộc **cả A và B**.
+LT: 2. Biến cố độc lập
+- Ví dụ: gieo hai xúc xắc, “xúc xắc I ra 6 chấm” và “xúc xắc II ra 6 chấm” là hai biến cố độc lập.
+LT: 3. Ghi nhớ nhanh
+- **Biến cố hợp A ∪ B**: “A hoặc B xảy ra” (ít nhất một biến cố xảy ra).
+- **Biến cố giao A ∩ B (AB)**: “cả A và B đều xảy ra”.
+- **Biến cố độc lập**: việc xảy ra hay không của biến cố này không ảnh hưởng đến xác suất của biến cố kia.
+- **Tính chất**: A, B độc lập thì A và B̄, Ā và B, Ā và B̄ cũng độc lập.
+HINH: 11-toan/b28-1.svg | Tóm tắt bằng hình: Biến cố hợp A ∪ B, Biến cố giao A ∩ B (AB), Biến cố độc lập, Tính chất.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Gieo một xúc xắc. A: “số chấm chẵn”; B: “số chấm chia hết cho 3”. Mô tả A ∪ B và A ∩ B.
+B: A = {2; 4; 6}, B = {3; 6}.
+KQ: A ∪ B = {2; 3; 4; 6}; A ∩ B = {6}.
+GN: Biến cố hợp A ∪ B: “A hoặc B xảy ra” (ít nhất một biến cố xảy ra).
+GN: Biến cố giao A ∩ B (AB): “cả A và B đều xảy ra”.
+GN: Biến cố độc lập: việc xảy ra hay không của biến cố này không ảnh hưởng đến xác suất của biến cố kia.
+Q: mc | Biến cố “có ít nhất một trong hai người bắn trúng” là
+A) A ∩ B
+B) A ∪ B *
+C) Ā ∩ B̄
+D) Ā ∪ B̄
+E: Hợp của hai biến cố.
+Q: mc | Rút lần lượt 2 bi không hoàn lại. Biến cố “bi 1 đỏ” và “bi 2 đỏ”
+A) độc lập
+B) không độc lập *
+C) đối nhau
+D) luôn xảy ra
+E: Kết quả lần 1 làm thay đổi xác suất lần 2.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Biến cố giao A ∩ B (AB) | “cả A và B đều xảy ra”
+2) Biến cố hợp A ∪ B | “A hoặc B xảy ra” (ít nhất một biến cố xảy ra)
+3) Tính chất | A, B độc lập thì A và B̄, Ā và B, Ā và B̄ cũng độc lập
+4) Biến cố độc lập | việc xảy ra hay không của biến cố này không ảnh hưởng đến xác suất của biến cố kia
+E: Biến cố giao A ∩ B (AB) – “cả A và B đều xảy ra”; Biến cố hợp A ∪ B – “A hoặc B xảy ra” (ít nhất một biến cố xảy ra); Tính chất – A, B độc lập thì A và B̄, Ā và B, Ā và B̄ cũng độc lập; Biến cố độc lập – việc xảy ra hay không của biến cố này không ảnh hưởng đến xác suất của biến cố kia.
+Q: tf | Tung hai đồng xu. A: “đồng xu I sấp”, B: “đồng xu II sấp”. Đúng hay sai?
+a) A và B độc lập. | Đ
+b) A ∩ B = {SS}. | Đ
+c) A ∪ B có 3 kết quả. | Đ
+d) Ā và B không độc lập. | S
+E: A, B độc lập thì Ā và B cũng độc lập.
+Q: sa | Chọn ngẫu nhiên số từ 1 đến 20. A: “chia hết cho 4”, B: “chia hết cho 6”. A ∪ B có bao nhiêu kết quả?
+ANS: 7
+E: A: 4; 8; 12; 16; 20. B: 6; 12; 18. Hợp có 7 phần tử.
+
 ### Bài 29. Công thức cộng xác suất
+// @soan
+> Xác suất học sinh thích Toán hoặc thích Văn: cộng lại rồi nhớ trừ phần trùng.
+MT: Nắm được: công thức cộng cho hai biến cố xung khắc; công thức cộng xác suất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Công thức cộng cho hai biến cố xung khắc
+- Nếu **A ∩ B = ∅** thì **P(A ∪ B) = P(A) + P(B)**.
+LT: 2. Công thức cộng xác suất
+- Với hai biến cố bất kì: **P(A ∪ B) = P(A) + P(B) − P(AB)**.
+LT: 3. Ghi nhớ nhanh
+- **Biến cố xung khắc**: A và B không đồng thời xảy ra: A ∩ B = ∅.
+- **Cộng cho hai biến cố xung khắc**: P(A ∪ B) = P(A) + P(B).
+- **Công thức cộng xác suất**: P(A ∪ B) = P(A) + P(B) − P(AB).
+- **Biến cố đối**: A và Ā xung khắc, P(Ā) = 1 − P(A).
+HINH: 11-toan/b29-1.svg | Tóm tắt bằng hình: Biến cố xung khắc, Cộng cho hai biến cố xung khắc, Công thức cộng xác suất, Biến cố đối.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Lớp 40 học sinh: 20 bạn thích bóng đá, 15 bạn thích cầu lông, 8 bạn thích cả hai. Chọn ngẫu nhiên một bạn, tính xác suất bạn thích ít nhất một môn.
+B: 20/40 + 15/40 − 8/40.
+KQ: 27/40.
+GN: Biến cố xung khắc: A và B không đồng thời xảy ra: A ∩ B = ∅.
+GN: Cộng cho hai biến cố xung khắc: P(A ∪ B) = P(A) + P(B).
+GN: Công thức cộng xác suất: P(A ∪ B) = P(A) + P(B) − P(AB).
+Q: mc | A, B xung khắc, P(A) = 0,3, P(B) = 0,4. P(A ∪ B) bằng
+A) 0,12
+B) 0,58
+C) 0,7 *
+D) 0,1
+E: 0,3 + 0,4.
+Q: mc | Gieo một xúc xắc. Hai biến cố nào xung khắc?
+A) “ra mặt 1 chấm” và “ra số chẵn” *
+B) “ra số lẻ” và “ra số lớn hơn 2”
+C) “ra 6 chấm” và “ra số chẵn”
+D) “ra số nhỏ hơn 5” và “ra 3 chấm”
+E: 1 không phải số chẵn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Biến cố xung khắc | A và B không đồng thời xảy ra: A ∩ B = ∅
+2) Biến cố đối | A và Ā xung khắc, P(Ā) = 1 − P(A)
+3) Công thức cộng xác suất | P(A ∪ B) = P(A) + P(B) − P(AB)
+4) Cộng cho hai biến cố xung khắc | P(A ∪ B) = P(A) + P(B)
+E: Biến cố xung khắc – A và B không đồng thời xảy ra: A ∩ B = ∅; Biến cố đối – A và Ā xung khắc, P(Ā) = 1 − P(A); Công thức cộng xác suất – P(A ∪ B) = P(A) + P(B) − P(AB); Cộng cho hai biến cố xung khắc – P(A ∪ B) = P(A) + P(B).
+Q: tf | Đúng hay sai?
+a) Biến cố đối: P(A ∪ B) = P(A) + P(B) − P(AB). | S
+b) Biến cố xung khắc: A và B không đồng thời xảy ra: A ∩ B = ∅. | Đ
+c) Công thức cộng xác suất: P(A ∪ B) = P(A) + P(B) − P(AB). | Đ
+d) Cộng cho hai biến cố xung khắc: A và Ā xung khắc, P(Ā) = 1 − P(A). | S
+E: Sửa lại – Biến cố đối: A và Ā xung khắc, P(Ā) = 1 − P(A); Cộng cho hai biến cố xung khắc: P(A ∪ B) = P(A) + P(B).
+Q: sa | P(A) = 0,57, P(B) = 0,41, P(AB) = 0,06. Tính P(A ∪ B).
+ANS: 0,92
+E: 0,57 + 0,41 − 0,06 = 0,92.
+Q: sa | P(A) = 0,56, P(B) = 0,34, P(AB) = 0,13. Tính P(A ∪ B).
+ANS: 0,77
+E: 0,56 + 0,34 − 0,13 = 0,77.
+Q: sa | P(A) = 0,5, P(B) = 0,6, P(A ∪ B) = 0,8. Tính P(AB).
+ANS: 0,3
+E: 0,5 + 0,6 − 0,8.
+Q: sa | Rút một lá bài từ bộ 52 lá. Tính xác suất rút được lá Át hoặc lá Cơ (dạng phân số tối giản).
+ANS: 4/13
+E: 4/52 + 13/52 − 1/52 = 16/52.
+
 ### Bài 30. Công thức nhân xác suất cho hai biến cố độc lập
+// @soan
+> Hai người bắn độc lập, xác suất cả hai cùng trúng là tích hai xác suất.
+MT: Nắm được: công thức nhân xác suất; vận dụng, sơ đồ hình cây.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Công thức nhân xác suất
+- Nếu A và B **độc lập** thì **P(AB) = P(A)·P(B)**.
+LT: 2. Vận dụng, sơ đồ hình cây
+- Xác suất theo mỗi nhánh bằng **tích** các xác suất trên nhánh; cộng các nhánh thuận lợi.
+LT: 3. Ghi nhớ nhanh
+- **Công thức nhân**: A, B độc lập thì P(AB) = P(A)·P(B).
+- **Kiểm tra độc lập**: nếu P(AB) ≠ P(A)·P(B) thì A, B không độc lập.
+- **Ít nhất một**: 1 − P(Ā)·P(B̄).
+- **Đúng một biến cố xảy ra**: P(A)·P(B̄) + P(Ā)·P(B).
+HINH: 11-toan/b30-1.svg | Tóm tắt bằng hình: Công thức nhân, Kiểm tra độc lập, Ít nhất một, Đúng một biến cố xảy ra.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hai xạ thủ bắn độc lập, xác suất trúng 0,8 và 0,7. Tính xác suất: a) cả hai trúng; b) ít nhất một người trúng; c) đúng một người trúng.
+B: a) 0,8·0,7 = 0,56.
+B: b) 1 − 0,2·0,3 = 0,94.
+B: c) 0,8·0,3 + 0,2·0,7 = 0,38.
+KQ: 0,56; 0,94; 0,38.
+GN: Công thức nhân: A, B độc lập thì P(AB) = P(A)·P(B).
+GN: Kiểm tra độc lập: nếu P(AB) ≠ P(A)·P(B) thì A, B không độc lập.
+GN: Ít nhất một: 1 − P(Ā)·P(B̄).
+Q: mc | A, B độc lập, P(A) = 0,5, P(B) = 0,4. P(AB) bằng
+A) 0,9
+B) 0,1
+C) 0,7
+D) 0,2 *
+E: 0,5·0,4.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Kiểm tra độc lập | nếu P(AB) ≠ P(A)·P(B) thì A, B không độc lập
+2) Công thức nhân | A, B độc lập thì P(AB) = P(A)·P(B)
+3) Đúng một biến cố xảy ra | P(A)·P(B̄) + P(Ā)·P(B)
+4) Ít nhất một | 1 − P(Ā)·P(B̄)
+E: Kiểm tra độc lập – nếu P(AB) ≠ P(A)·P(B) thì A, B không độc lập; Công thức nhân – A, B độc lập thì P(AB) = P(A)·P(B); Đúng một biến cố xảy ra – P(A)·P(B̄) + P(Ā)·P(B); Ít nhất một – 1 − P(Ā)·P(B̄).
+Q: tf | Đúng hay sai?
+a) Ít nhất một: nếu P(AB) ≠ P(A)·P(B) thì A, B không độc lập. | S
+b) Đúng một biến cố xảy ra: A, B độc lập thì P(AB) = P(A)·P(B). | S
+c) Kiểm tra độc lập: nếu P(AB) ≠ P(A)·P(B) thì A, B không độc lập. | Đ
+d) Công thức nhân: A, B độc lập thì P(AB) = P(A)·P(B). | Đ
+E: Sửa lại – Ít nhất một: 1 − P(Ā)·P(B̄); Đúng một biến cố xảy ra: P(A)·P(B̄) + P(Ā)·P(B).
+Q: sa | A và B độc lập, P(A) = 0,4, P(B) = 0,2. Tính xác suất có ít nhất một trong hai biến cố xảy ra.
+ANS: 0,52
+E: 1 − 0,6 · 0,8 = 0,52.
+Q: sa | A và B độc lập, P(A) = 0,3, P(B) = 0,3. Tính xác suất có ít nhất một trong hai biến cố xảy ra.
+ANS: 0,51
+E: 1 − 0,7 · 0,7 = 0,51.
+Q: sa | A và B độc lập, P(A) = 0,6, P(B) = 0,6. Tính P(AB).
+ANS: 0,36
+E: 0,6 · 0,6 = 0,36.
+Q: sa | Tung một đồng xu cân đối 3 lần. Tính xác suất cả ba lần đều ngửa.
+ANS: 1/8 || 0,125
+E: (1/2)³.
+
 ## Chương IX. Đạo hàm
 ### Bài 31. Định nghĩa và ý nghĩa của đạo hàm
+// @soan
+> Tốc độ tức thời trên đồng hồ xe máy chính là đạo hàm của quãng đường theo thời gian.
+MT: Nắm được: định nghĩa đạo hàm; ý nghĩa hình học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Định nghĩa đạo hàm
+- **f'(x₀) = lim (x → x₀) [f(x) − f(x₀)]/(x − x₀)** (nếu giới hạn tồn tại, hữu hạn).
+HINH: 11-toan/b31-1.svg | Các bước tính đạo hàm của f(x) tại x₀ bằng định nghĩa.
+LT: 2. Ý nghĩa hình học
+- Tiếp tuyến của đồ thị tại M(x₀; y₀): **y = f'(x₀)(x − x₀) + y₀**.
+HINH: 11-toan/b31-2.svg | Tiếp tuyến tại M(2; 2) có hệ số góc f'(2) = 2.
+LT: 3. Ghi nhớ nhanh
+- **Đạo hàm tại x₀**: f'(x₀) = lim [f(x) − f(x₀)]/(x − x₀) khi x → x₀.
+- **Ý nghĩa hình học**: f'(x₀) là hệ số góc của tiếp tuyến tại M(x₀; f(x₀)).
+- **Phương trình tiếp tuyến**: y = f'(x₀)(x − x₀) + f(x₀).
+- **Ý nghĩa vật lí**: vận tốc tức thời v(t₀) = s'(t₀).
+- **Hai kết quả đầu tiên**: (c)' = 0; (x)' = 1; (x²)' = 2x.
+HINH: 11-toan/b31-3.svg | Tóm tắt bằng hình: Đạo hàm tại x₀, Ý nghĩa hình học, Phương trình tiếp tuyến, Ý nghĩa vật lí, Hai kết quả đầu tiên.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính đạo hàm của f(x) = x² tại x₀ = 3 bằng định nghĩa.
+B: (x² − 9)/(x − 3) = x + 3.
+B: lim (x + 3) = 6 khi x → 3.
+KQ: f'(3) = 6.
+VD: Viết phương trình tiếp tuyến của y = x² tại điểm có hoành độ 1.
+B: y(1) = 1; y'(1) = 2.
+B: y = 2(x − 1) + 1.
+KQ: y = 2x − 1.
+GN: Đạo hàm tại x₀: f'(x₀) = lim [f(x) − f(x₀)]/(x − x₀) khi x → x₀.
+GN: Ý nghĩa hình học: f'(x₀) là hệ số góc của tiếp tuyến tại M(x₀; f(x₀)).
+GN: Phương trình tiếp tuyến: y = f'(x₀)(x − x₀) + f(x₀).
+Q: mc | Hệ số góc của tiếp tuyến của y = x² tại x₀ = −2 là
+A) 4
+B) −4 *
+C) −2
+D) 2
+E: y' = 2x.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hai kết quả đầu tiên | (c)' = 0; (x)' = 1; (x²)' = 2x
+2) Đạo hàm tại x₀ | f'(x₀) = lim [f(x) − f(x₀)]/(x − x₀) khi x → x₀
+3) Ý nghĩa hình học | f'(x₀) là hệ số góc của tiếp tuyến tại M(x₀; f(x₀))
+4) Ý nghĩa vật lí | vận tốc tức thời v(t₀) = s'(t₀)
+5) Phương trình tiếp tuyến | y = f'(x₀)(x − x₀) + f(x₀)
+E: Hai kết quả đầu tiên – (c)' = 0; (x)' = 1; (x²)' = 2x; Đạo hàm tại x₀ – f'(x₀) = lim [f(x) − f(x₀)]/(x − x₀) khi x → x₀; Ý nghĩa hình học – f'(x₀) là hệ số góc của tiếp tuyến tại M(x₀; f(x₀)); Ý nghĩa vật lí – vận tốc tức thời v(t₀) = s'(t₀); Phương trình tiếp tuyến – y = f'(x₀)(x − x₀) + f(x₀).
+Q: tf | Đúng hay sai?
+a) Đạo hàm tại x₀: y = f'(x₀)(x − x₀) + f(x₀). | S
+b) Phương trình tiếp tuyến: y = f'(x₀)(x − x₀) + f(x₀). | Đ
+c) Ý nghĩa vật lí: (c)' = 0; (x)' = 1; (x²)' = 2x. | S
+d) Ý nghĩa hình học: f'(x₀) là hệ số góc của tiếp tuyến tại M(x₀; f(x₀)). | Đ
+E: Sửa lại – Đạo hàm tại x₀: f'(x₀) = lim [f(x) − f(x₀)]/(x − x₀) khi x → x₀; Ý nghĩa vật lí: vận tốc tức thời v(t₀) = s'(t₀).
+Q: sa | Một vật chuyển động theo phương trình s = 1t² (m). Tính vận tốc tức thời (m/s) tại t = 4 giây.
+ANS: 8
+E: v = s' = 2t = 8.
+Q: sa | Một vật chuyển động theo phương trình s = 7t² (m). Tính vận tốc tức thời (m/s) tại t = 7 giây.
+ANS: 98
+E: v = s' = 14t = 98.
+Q: sa | Đạo hàm của hàm hằng y = 7 bằng bao nhiêu?
+ANS: 0
+E: (c)' = 0.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước tính đạo hàm của f(x) tại x₀ bằng định nghĩa:
+1) Tính f(x) − f(x₀)
+2) Lập và rút gọn tỉ số [f(x) − f(x₀)]/(x − x₀)
+3) Tìm giới hạn của tỉ số khi x → x₀
+E: Hiệu – tỉ số – giới hạn.
+
 ### Bài 32. Các quy tắc tính đạo hàm
+// @soan
+> Không cần tính giới hạn mỗi lần: bảng đạo hàm và các quy tắc giúp giải trong vài dòng.
+MT: Nắm được: đạo hàm của các hàm số thường gặp; các quy tắc.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đạo hàm của các hàm số thường gặp
+- (xⁿ)' = nxⁿ⁻¹; (sin x)' = cos x; (cos x)' = −sin x; (cot x)' = −1/sin²x; (log_a x)' = 1/(x ln a).
+LT: 2. Các quy tắc
+- (u ± v)' = u' ± v'; **(uv)' = u'v + uv'**; **(u/v)' = (u'v − uv')/v²**; (ku)' = ku'.
+- Hàm hợp: **(uⁿ)' = nuⁿ⁻¹·u'; (sin u)' = u'cos u; (eᵘ)' = u'eᵘ; (ln u)' = u'/u**.
+LT: 3. Ghi nhớ nhanh
+- **Hàm lũy thừa**: (xⁿ)' = n·xⁿ⁻¹; (1/x)' = −1/x²; (√x)' = 1/(2√x).
+- **Lượng giác**: (sin x)' = cos x; (cos x)' = −sin x; (tan x)' = 1/cos²x.
+- **Mũ, lôgarit**: (eˣ)' = eˣ; (aˣ)' = aˣ ln a; (ln x)' = 1/x.
+- **Tích và thương**: (uv)' = u'v + uv'; (u/v)' = (u'v − uv')/v².
+- **Hàm hợp**: y'ₓ = y'ᵤ·u'ₓ.
+HINH: 11-toan/b32-1.svg | Tóm tắt bằng hình: Hàm lũy thừa, Lượng giác, Mũ, lôgarit, Tích và thương, Hàm hợp.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính đạo hàm của y = 2x³ − 5x² + 4x − 7.
+B: (2x³)' = 6x²; (5x²)' = 10x.
+KQ: y' = 6x² − 10x + 4.
+VD: Tính đạo hàm của y = (2x + 1)/(x − 3).
+B: y' = [2(x − 3) − (2x + 1)]/(x − 3)².
+KQ: y' = −7/(x − 3)².
+VD: Tính đạo hàm của y = sin(3x + 1).
+B: u = 3x + 1, u' = 3.
+KQ: y' = 3cos(3x + 1).
+GN: Hàm lũy thừa: (xⁿ)' = n·xⁿ⁻¹; (1/x)' = −1/x²; (√x)' = 1/(2√x).
+GN: Lượng giác: (sin x)' = cos x; (cos x)' = −sin x; (tan x)' = 1/cos²x.
+GN: Mũ, lôgarit: (eˣ)' = eˣ; (aˣ)' = aˣ ln a; (ln x)' = 1/x.
+Q: mc | Đạo hàm của y = x·eˣ là
+A) eˣ
+B) x·eˣ
+C) eˣ(x + 1) *
+D) eˣ + x
+E: u'v + uv' = eˣ + x·eˣ.
+Q: mc | Đạo hàm của y = ln(x² + 1) là
+A) 1/(x² + 1)
+B) 2x/(x² + 1) *
+C) 2x
+D) x/(x² + 1)
+E: u'/u.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hàm hợp | y'ₓ = y'ᵤ·u'ₓ
+2) Lượng giác | (sin x)' = cos x; (cos x)' = −sin x; (tan x)' = 1/cos²x
+3) Tích và thương | (uv)' = u'v + uv'; (u/v)' = (u'v − uv')/v²
+4) Mũ, lôgarit | (eˣ)' = eˣ; (aˣ)' = aˣ ln a; (ln x)' = 1/x
+5) Hàm lũy thừa | (xⁿ)' = n·xⁿ⁻¹; (1/x)' = −1/x²; (√x)' = 1/(2√x)
+E: Hàm hợp – y'ₓ = y'ᵤ·u'ₓ; Lượng giác – (sin x)' = cos x; (cos x)' = −sin x; (tan x)' = 1/cos²x; Tích và thương – (uv)' = u'v + uv'; (u/v)' = (u'v − uv')/v²; Mũ, lôgarit – (eˣ)' = eˣ; (aˣ)' = aˣ ln a; (ln x)' = 1/x; Hàm lũy thừa – (xⁿ)' = n·xⁿ⁻¹; (1/x)' = −1/x²; (√x)' = 1/(2√x).
+Q: tf | Đúng hay sai?
+a) Hàm hợp: (eˣ)' = eˣ; (aˣ)' = aˣ ln a; (ln x)' = 1/x. | S
+b) Mũ, lôgarit: (uv)' = u'v + uv'; (u/v)' = (u'v − uv')/v². | S
+c) Hàm lũy thừa: (xⁿ)' = n·xⁿ⁻¹; (1/x)' = −1/x²; (√x)' = 1/(2√x). | Đ
+d) Tích và thương: (uv)' = u'v + uv'; (u/v)' = (u'v − uv')/v². | Đ
+E: Sửa lại – Hàm hợp: y'ₓ = y'ᵤ·u'ₓ; Mũ, lôgarit: (eˣ)' = eˣ; (aˣ)' = aˣ ln a; (ln x)' = 1/x.
+Q: sa | Cho f(x) = 3x³ − 2x. Tính f'(1).
+ANS: 7
+E: f'(x) = 9x² − 2; f'(1) = 7.
+Q: sa | Cho f(x) = 5x³ − 8x. Tính f'(4).
+ANS: 232
+E: f'(x) = 15x² − 8; f'(4) = 232.
+Q: sa | Cho f(x) = √x. Tính f'(4).
+ANS: 1/4 || 0,25
+E: 1/(2√4) = 1/4.
+Q: sa | Cho f(x) = (x² − 1)⁵. Tính f'(0).
+ANS: 0
+E: f'(x) = 5(x² − 1)⁴·2x.
+
 ### Bài 33. Đạo hàm cấp hai
+// @soan
+> Đạo hàm của vận tốc là gia tốc – đạo hàm cấp hai của quãng đường.
+MT: Nắm được: khái niệm đạo hàm cấp hai; ý nghĩa cơ học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm đạo hàm cấp hai
+- Nếu hàm số y' có đạo hàm thì đạo hàm của y' là **đạo hàm cấp hai**, kí hiệu **y''** hoặc f''(x).
+LT: 2. Ý nghĩa cơ học
+- Vật chuyển động s = s(t): vận tốc **v = s'(t)**, gia tốc **a = s''(t)**.
+LT: 3. Ghi nhớ nhanh
+- **Đạo hàm cấp hai**: f''(x) = [f'(x)]'.
+- **Ý nghĩa cơ học**: gia tốc tức thời a(t) = v'(t) = s''(t).
+- **Cách tính**: lấy đạo hàm hai lần liên tiếp.
+- **Ví dụ**: (sin x)'' = −sin x; (eˣ)'' = eˣ.
+HINH: 11-toan/b33-1.svg | Tóm tắt bằng hình: Đạo hàm cấp hai, Ý nghĩa cơ học, Cách tính, Ví dụ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính y'' với y = x⁴ − 3x² + 2x.
+B: y' = 4x³ − 6x + 2.
+B: y'' = 12x² − 6.
+KQ: y'' = 12x² − 6.
+VD: Vật chuyển động s = t³ − 6t² + 9t (m). Tính gia tốc tại t = 3 giây.
+B: v = 3t² − 12t + 9; a = 6t − 12.
+KQ: a(3) = 6 m/s².
+GN: Đạo hàm cấp hai: f''(x) = [f'(x)]'.
+GN: Ý nghĩa cơ học: gia tốc tức thời a(t) = v'(t) = s''(t).
+GN: Cách tính: lấy đạo hàm hai lần liên tiếp.
+Q: mc | Đạo hàm cấp hai của y = sin 2x là
+A) 4sin 2x
+B) −2sin 2x
+C) −4sin 2x *
+D) 2cos 2x
+E: y' = 2cos 2x; y'' = −4sin 2x.
+Q: mc | Nếu s = 5t² + 2t (m) thì gia tốc bằng
+A) 5 m/s²
+B) 2 m/s²
+C) 10 m/s² *
+D) 10t m/s²
+E: s'' = 10.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cách tính | lấy đạo hàm hai lần liên tiếp
+2) Ví dụ | (sin x)'' = −sin x; (eˣ)'' = eˣ
+3) Ý nghĩa cơ học | gia tốc tức thời a(t) = v'(t) = s''(t)
+4) Đạo hàm cấp hai | f''(x) = [f'(x)]'
+E: Cách tính – lấy đạo hàm hai lần liên tiếp; Ví dụ – (sin x)'' = −sin x; (eˣ)'' = eˣ; Ý nghĩa cơ học – gia tốc tức thời a(t) = v'(t) = s''(t); Đạo hàm cấp hai – f''(x) = [f'(x)]'.
+Q: tf | Đúng hay sai?
+a) Ví dụ: (sin x)'' = −sin x; (eˣ)'' = eˣ. | Đ
+b) Cách tính: lấy đạo hàm hai lần liên tiếp. | Đ
+c) Đạo hàm cấp hai: gia tốc tức thời a(t) = v'(t) = s''(t). | S
+d) Ý nghĩa cơ học: f''(x) = [f'(x)]'. | S
+E: Sửa lại – Đạo hàm cấp hai: f''(x) = [f'(x)]'; Ý nghĩa cơ học: gia tốc tức thời a(t) = v'(t) = s''(t).
+Q: sa | Cho f(x) = 3x³ + 6x². Tính f''(4).
+ANS: 84
+E: f''(x) = 18x + 12; f''(4) = 84.
+Q: sa | Cho f(x) = 3x³ + 4x². Tính f''(2).
+ANS: 44
+E: f''(x) = 18x + 8; f''(2) = 44.
+Q: sa | Cho f(x) = eˣ + x². Tính f''(0).
+ANS: 3
+E: f''(x) = eˣ + 2.
+Q: sa | Vật chuyển động s = t³ − 3t² + 5 (m). Tại thời điểm nào (giây) gia tốc bằng 0?
+ANS: 1
+E: a = 6t − 6 = 0.

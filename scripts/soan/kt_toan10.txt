@@ -1,0 +1,296 @@
+F 10-toan
+B 2|Danh sách học sinh giỏi Toán, danh sách giỏi Văn: ai giỏi cả hai? Ngôn ngữ tập hợp trả lời gọn gàng.
+K Tập con~A ⊂ B khi mọi phần tử của A đều thuộc B~📦;Giao A ∩ B~các phần tử thuộc cả A và B~🔗;Hợp A ∪ B~các phần tử thuộc A hoặc B~➕;Hiệu A \ B~các phần tử thuộc A nhưng không thuộc B~➖;Phần bù~nếu A ⊂ E thì phần bù của A trong E là E \ A~🔄;Số phần tử~n(A ∪ B) = n(A) + n(B) − n(A ∩ B)~🔢
+L Các khái niệm cơ bản về tập hợp::Mô tả bằng **liệt kê** hoặc **chỉ ra tính chất đặc trưng**. Tập rỗng ∅ không chứa phần tử nào và là tập con của mọi tập hợp.//Tập có n phần tử có **2ⁿ** tập con.
+L Các tập hợp số, khoảng – đoạn::ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ. **(a; b)** = {x ∣ a < x < b}; **[a; b]** = {x ∣ a ≤ x ≤ b}; [a; b), (a; b], (a; +∞), (−∞; b]…
+D tia(-5,5,1,(-2,3),[(-2,3,'[−2; 3)')])|Đoạn trên trục số biểu diễn nửa khoảng [−2; 3): lấy −2, không lấy 3.
+W Tìm giao, hợp, hiệu của các khoảng, đoạn|Biểu diễn hai tập trên cùng một trục số.//Giao: phần chung; hợp: phần thuộc ít nhất một tập; hiệu: phần của A bỏ phần của B.
+V Cho A = [−3; 2), B = (0; 5]. Tìm A ∩ B, A ∪ B, A \ B.|Biểu diễn trên trục số.//Phần chung: 0 < x < 2.|A ∩ B = (0; 2); A ∪ B = [−3; 5]; A \ B = [−3; 0].
+V Lớp có 25 bạn thích Toán, 20 bạn thích Văn, 8 bạn thích cả hai, mỗi bạn thích ít nhất một môn. Lớp có bao nhiêu bạn?|n(A ∪ B) = 25 + 20 − 8.|37 bạn.|25+20-8==37
+M Cho A = {1; 2; 3; 4}, B = {3; 4; 5}. Tập A \ B là|{1; 2};{3; 4};{5};{1; 2; 5}|Thuộc A nhưng không thuộc B.
+M (−∞; 4) ∩ [1; +∞) bằng|[1; 4);(1; 4);[1; 4];ℝ|1 ≤ x < 4.
+Y 1|n:3..7|Tập hợp có {n} phần tử có bao nhiêu tập con?|2**n|2 mũ {n} = {2**n}.
+Y 1|a:12..30 ; b:10..25 ; c:3..9|n(A) = {a}, n(B) = {b}, n(A ∩ B) = {c}. Tính n(A ∪ B).|a+b-c|{a} + {b} − {c} = {a+b-c}.
+X Cho A = (−2; 3], B = [1; 6). Đúng hay sai?|A ∩ B = [1; 3]. +Đ;A ∪ B = (−2; 6). +Đ;A \ B = (−2; 1]. +S;B \ A = (3; 6). +Đ|A \ B = (−2; 1) vì 1 ∈ B.
+B 3|Mua x kg cam và y kg xoài với số tiền không quá 200 nghìn đồng – một bất phương trình hai ẩn.
+K Bất phương trình bậc nhất hai ẩn~ax + by ≤ c (hoặc <, ≥, >), a, b không đồng thời bằng 0~✍️;Nghiệm~cặp số (x₀; y₀) thỏa mãn bất phương trình~✅;Miền nghiệm~một nửa mặt phẳng bờ là đường thẳng ax + by = c~🗺️;Điểm thử~thường chọn O(0; 0) nếu O không nằm trên bờ~🎯
+L Khái niệm::Bất phương trình bậc nhất hai ẩn luôn có **vô số nghiệm**.
+L Biểu diễn miền nghiệm::Vẽ đường thẳng **d: ax + by = c**; lấy điểm **M₀ ∉ d**, thay tọa độ vào; nếu đúng thì miền nghiệm là nửa mặt phẳng chứa M₀.//Dấu ≤, ≥: **kể cả bờ**; dấu <, >: **không kể bờ**.
+D dothi([('4-2*x','2x + y = 4','lam')],-3,5,-3,6,[(2,0,''),(0,4,'')],mien=((-3,-3),(3.5,-3),(-1,6),(-3,6)))|Miền nghiệm của 2x + y ≤ 4 là nửa mặt phẳng bờ d chứa gốc O (kể cả bờ).
+O Các bước biểu diễn miền nghiệm của ax + by ≤ c:|Vẽ đường thẳng ax + by = c;Lấy một điểm không thuộc đường thẳng, thường là O;Thay tọa độ điểm đó vào bất phương trình;Kết luận miền nghiệm và gạch bỏ phần còn lại|Vẽ bờ – thử điểm – kết luận.
+V Cặp (1; 2) có là nghiệm của 3x − y < 2 không?|3·1 − 2 = 1 < 2.|Có.
+M Bất phương trình nào là bậc nhất hai ẩn?|2x − 3y ≥ 1;x² + y < 3;xy > 2;x + y² ≤ 0|Dạng ax + by ≥ c.
+M Điểm nào thuộc miền nghiệm của x − 2y ≥ 4?|(5; 0);(0; 0);(2; 1);(0; 2)|5 − 0 = 5 ≥ 4.
+Y 1|a:1..5 ; b:1..5 ; x:1..6 ; y:1..6|Tính giá trị {a}x + {b}y tại điểm ({x}; {y}) để kiểm tra điểm có thuộc miền nghiệm hay không.|a*x+b*y|{a} · {x} + {b} · {y} = {a*x+b*y}.
+S Tìm số nguyên y lớn nhất để (2; y) là nghiệm của 3x + 2y ≤ 13.|3|6 + 2y ≤ 13 ⇒ y ≤ 3,5.
+B 4|Phân xưởng có hạn về nguyên liệu và giờ công. Sản xuất bao nhiêu để lãi nhiều nhất?
+K Hệ bất phương trình bậc nhất hai ẩn~gồm hai hay nhiều bất phương trình bậc nhất hai ẩn~📚;Nghiệm của hệ~nghiệm chung của tất cả các bất phương trình~✅;Miền nghiệm~giao các miền nghiệm của từng bất phương trình~🗺️;Bài toán tối ưu~F = ax + by đạt giá trị lớn nhất, nhỏ nhất tại một đỉnh của miền đa giác~🏆
+L Miền nghiệm của hệ::Trên cùng mặt phẳng tọa độ, **gạch bỏ** các miền không là nghiệm; phần còn lại là miền nghiệm.
+D dothi([('6-x','x + y = 6','lam'),('8-2*x','2x + y = 8','do')],-1,7,-1,9,[(4,0,'(4; 0)'),(2,4,'(2; 4)'),(0,6,'(0; 6)')],mien=((0,0),(4,0),(2,4),(0,6)))|Miền nghiệm (tô màu) của hệ x + y ≤ 6, 2x + y ≤ 8, x ≥ 0, y ≥ 0 là một tứ giác.
+L Ứng dụng::Biểu thức F(x; y) = ax + by trên **miền đa giác** đạt GTLN, GTNN tại **các đỉnh**. Chỉ cần tính F tại các đỉnh rồi so sánh.
+O Các bước giải bài toán tối ưu:|Lập hệ bất phương trình từ các điều kiện;Biểu diễn miền nghiệm, xác định các đỉnh;Tính F tại từng đỉnh;So sánh và kết luận|Lập hệ – miền nghiệm – đỉnh – so sánh.
+V Tìm giá trị lớn nhất của F = 3x + 2y trên miền tam giác có đỉnh O(0; 0), A(4; 0), B(0; 5).|F(O) = 0; F(A) = 12; F(B) = 10.|GTLN bằng 12 tại (4; 0).|max(0,12,10)==12
+V Xưởng làm x sản phẩm I, y sản phẩm II với x + y ≤ 6, 2x + y ≤ 8, x ≥ 0, y ≥ 0. Lãi F = 5x + 4y (triệu đồng). Tìm lãi lớn nhất.|Các đỉnh: (0; 0), (4; 0), (2; 4), (0; 6).//F: 0; 20; 26; 24.|26 triệu đồng khi x = 2, y = 4.|max(5*x+4*y for x in range(7) for y in range(7) if x+y<=6 and 2*x+y<=8)==26
+M Điểm nào thuộc miền nghiệm của hệ { x + y ≤ 4 ; x − y ≥ 0 ; y ≥ 0 }?|(2; 1);(1; 2);(4; 1);(1; −1)|2 + 1 ≤ 4; 2 − 1 ≥ 0; 1 ≥ 0.
+M Trong bài toán tối ưu với miền đa giác, F(x; y) = ax + by đạt giá trị lớn nhất tại|một đỉnh của đa giác;tâm của đa giác;gốc tọa độ;điểm bất kì bên trong|Tính chất đã thừa nhận trong SGK.
+Y 1|a:2..6 ; b:2..6 ; p:2..6 ; q:2..6|Cho miền tam giác có các đỉnh (0; 0), ({p}; 0), (0; {q}). Giá trị lớn nhất của F = {a}x + {b}y trên miền đó là bao nhiêu?|max(a*p,b*q)|F tại các đỉnh: 0; {a*p}; {b*q}. Lớn nhất là {max(a*p,b*q)}.
+S Hệ { x ≥ 0 ; y ≥ 0 ; x + y ≤ 3 } có bao nhiêu nghiệm (x; y) với x, y đều là số nguyên?|10|1 + 2 + 3 + 4 = 10.|len([1 for x in range(4) for y in range(4) if x+y<=3])==10
+B 5|sin, cos không chỉ dành cho góc nhọn. Nửa đường tròn đơn vị mở rộng chúng đến 180°.
+K Nửa đường tròn đơn vị~điểm M(x₀; y₀) với góc xOM = α thì cos α = x₀, sin α = y₀~🌓;tan α~= sin α/cos α (α ≠ 90°)~📈;cot α~= cos α/sin α (α ≠ 0°, 180°)~🔄;Hai góc bù nhau~sin(180° − α) = sin α, cos(180° − α) = −cos α~↔️;Hai góc phụ nhau~sin(90° − α) = cos α~🤝
+L Giá trị lượng giác::Với 0° ≤ α ≤ 180°: **sin α ≥ 0**; cos α < 0 khi α **tù**.
+D hh('O320,200 x560,200 t80,200 y320,20 M217,87 H217,200','tx Oy OM MH- ',o='O153',v='xOM1',t='α@350,180;cos α@268,222;sin α@188,150')|Góc α tù: M có hoành độ âm (cos α < 0), tung độ dương (sin α > 0).
+L Quan hệ giữa các giá trị lượng giác::**Bù nhau**: sin bằng nhau; cos, tan, cot **đối nhau**.//**sin²α + cos²α = 1**.
+V Tính sin 120°, cos 120°, tan 120°.|120° bù với 60°: sin 120° = sin 60° = √3/2.//cos 120° = −cos 60° = −1/2; tan 120° = −√3.|√3/2; −1/2; −√3.|abs(sin(radians(120))-sqrt(3)/2)<1e-9 and abs(cos(radians(120))+.5)<1e-9
+V Biết cos α = −3/5, tính sin α (0° ≤ α ≤ 180°).|sin²α = 1 − 9/25 = 16/25, sin α ≥ 0.|sin α = 4/5.
+M cos 150° bằng|−√3/2;√3/2;−1/2;1/2|cos 150° = −cos 30°.
+M sin 135° bằng|√2/2;−√2/2;1/2;−1|sin 135° = sin 45°.
+S Tính giá trị sin 30° + cos 120° + tan 45°.|1|1/2 − 1/2 + 1 = 1.
+S Tính sin²35° + cos²35°.|1|Hệ thức cơ bản.
+Y 1|t:0,1,2 ; a:=[3,5,8][t] ; b:=[4,12,15][t] ; c:=[5,13,17][t]|Cho góc tù α có sin α = {a}/{c}. Tính cos α.|PS(-b,c)|cos²α = 1 − sin²α = {b*b}/{c*c}; α tù nên cos α = −{b}/{c}.
+B 6|Đo khoảng cách hai bờ sông, chiều cao ngọn núi mà không cần đến tận nơi.
+K Định lí côsin~a² = b² + c² − 2bc·cos A~📐;Định lí sin~a/sin A = b/sin B = c/sin C = 2R~⭕;Diện tích theo góc~S = ½bc·sin A~🔺;Diện tích theo R, r~S = abc/(4R) = pr~🎯;Công thức Heron~S = √(p(p − a)(p − b)(p − c)), p là nửa chu vi~🧮
+L Định lí côsin và định lí sin::**a² = b² + c² − 2bc·cos A** ⇒ cos A = (b² + c² − a²)/(2bc).//**a/sin A = b/sin B = c/sin C = 2R**.
+D hh('A250,30 B130,205 C510,205','AB BC CA',v='BAC1',t='a@320,228;b@395,105;c@170,110')|Kí hiệu: BC = a, CA = b, AB = c.
+L Các công thức tính diện tích::S = ½ah = ½bc·sin A = abc/(4R) = pr = √(p(p − a)(p − b)(p − c)).
+W Giải tam giác|Biết hai cạnh và góc xen giữa hoặc ba cạnh: dùng định lí côsin.//Biết một cạnh, hai góc: dùng định lí sin.
+V △ABC có b = 8, c = 5, góc A = 60°. Tính a và S.|a² = 64 + 25 − 2·8·5·½ = 49 ⇒ a = 7.//S = ½·8·5·√3/2 = 10√3.|a = 7; S = 10√3.|64+25-40==49
+V △ABC có a = 13, b = 14, c = 15. Tính S, R, r.|p = 21; S = √(21·8·7·6) = 84.//R = abc/(4S) = 2730/336 = 65/8; r = S/p = 4.|S = 84; R = 8,125; r = 4.|21*8*7*6==84**2 and PS(13*14*15,336)==PS(65,8)
+M △ABC có a = 7, b = 5, c = 3. Góc A bằng|120°;60°;90°;150°|cos A = (25 + 9 − 49)/30 = −1/2.|(25+9-49)/30==-.5
+M Công thức nào sai?|S = ½bc·cos A;S = ½ab·sin C;S = pr;S = abc/(4R)|Phải là sin A.
+Y 1|b:3..12 ; c:4..12 ; ?b*c%2==0|△ABC có AC = {b}, AB = {c}, góc A = 30°. Tính diện tích tam giác.|PS(b*c,4)|S = 1/2 · {b} · {c} · 1/2 = {PS(b*c,4)}.
+S △ABC có a = 10, góc A = 30°. Tính bán kính đường tròn ngoại tiếp R.|10|2R = 10/(1/2) = 20 ⇒ R = 10.
+S △ABC có AB = 3, AC = 8, góc A = 60°. Tính BC.|7|9 + 64 − 24 = 49.|9+64-24==49
+B 7|Lực, vận tốc, độ dịch chuyển: không chỉ có độ lớn mà còn có hướng. Đó là vectơ!
+K Vectơ AB~đoạn thẳng có hướng, điểm đầu A, điểm cuối B~➡️;Độ dài vectơ~khoảng cách giữa điểm đầu và điểm cuối~📏;Hai vectơ cùng phương~có giá song song hoặc trùng nhau~⏸️;Hai vectơ bằng nhau~cùng hướng và cùng độ dài~🟰;Vectơ-không~điểm đầu trùng điểm cuối, độ dài bằng 0~0️⃣
+L Khái niệm vectơ::Vectơ có điểm đầu A, điểm cuối B kí hiệu **AB⃗**; độ dài ∣AB⃗∣ = AB.
+D hh('A150,170 B330,60 C330,190 D510,80','AB CD',t='a@220,95;b@440,155',dam='AB CD')|Hai vectơ AB và CD cùng hướng, cùng độ dài nên bằng nhau.
+L Hai vectơ cùng phương, cùng hướng, bằng nhau::Cùng phương thì **cùng hướng hoặc ngược hướng**. AB⃗ = CD⃗ khi **cùng hướng và cùng độ dài**.//A, B, C thẳng hàng ⇔ AB⃗ và AC⃗ cùng phương.
+V Cho hình bình hành ABCD. Chỉ ra vectơ bằng AB⃗ và vectơ bằng AD⃗.|AB // CD và AB = CD, cùng hướng với DC⃗.|AB⃗ = DC⃗; AD⃗ = BC⃗.
+M Cho hình vuông ABCD. Khẳng định nào đúng?|AB⃗ = DC⃗;AB⃗ = CD⃗;AC⃗ = BD⃗;AB⃗ = BC⃗|Cùng hướng và cùng độ dài.
+M Có bao nhiêu vectơ khác vectơ-không có điểm đầu, điểm cuối là hai trong ba đỉnh của △ABC?|6;3;9;12|3·2 = 6.
+Y 1|a:2..12|Tam giác đều ABC cạnh {a}. Độ dài vectơ BC bằng bao nhiêu?|a|∣BC⃗∣ = BC = {a}.
+S Hình chữ nhật ABCD có AB = 3, BC = 4. Tính độ dài vectơ AC.|5|√(9 + 16) = 5.
+X Đúng hay sai?|Vectơ-không cùng phương với mọi vectơ. +Đ;Hai vectơ cùng phương thì cùng hướng. +S;Hai vectơ bằng nhau thì có cùng độ dài. +Đ;Hai vectơ có cùng độ dài thì bằng nhau. +S|Cùng phương có thể ngược hướng; bằng nhau cần cả cùng hướng.
+B 8|Hai người cùng kéo một con thuyền: hợp lực được xác định bằng quy tắc hình bình hành.
+K Quy tắc ba điểm~AB⃗ + BC⃗ = AC⃗~🔗;Quy tắc hình bình hành~ABCD là hình bình hành thì AB⃗ + AD⃗ = AC⃗~▱;Vectơ đối~−AB⃗ = BA⃗~🔁;Quy tắc hiệu~AB⃗ − AC⃗ = CB⃗~➖;Trung điểm~I là trung điểm AB ⇔ IA⃗ + IB⃗ = 0⃗~⚖️;Trọng tâm~G là trọng tâm △ABC ⇔ GA⃗ + GB⃗ + GC⃗ = 0⃗~🔺
+L Tổng của hai vectơ::**Quy tắc ba điểm**: AB⃗ + BC⃗ = AC⃗. Phép cộng có tính giao hoán, kết hợp.
+D hh('A150,190 B400,190 D230,60 C480,60','AB AD AC BC- DC-',dam='AC')|Quy tắc hình bình hành: AB⃗ + AD⃗ = AC⃗.
+L Hiệu của hai vectơ::a⃗ − b⃗ = a⃗ + (−b⃗). **Quy tắc hiệu**: OB⃗ − OA⃗ = AB⃗.
+V Rút gọn AB⃗ + CD⃗ + BC⃗ + DA⃗.|= (AB⃗ + BC⃗) + (CD⃗ + DA⃗) = AC⃗ + CA⃗.|0⃗.
+V Hình vuông ABCD cạnh 4. Tính ∣AB⃗ + AD⃗∣.|= ∣AC⃗∣ = AC = 4√2.|4√2.
+M MN⃗ + NP⃗ bằng|MP⃗;PM⃗;NP⃗;MN⃗|Quy tắc ba điểm.
+M AB⃗ − AC⃗ bằng|CB⃗;BC⃗;AC⃗;CA⃗|Quy tắc hiệu.
+S Hai lực cùng tác dụng vào một vật, vuông góc với nhau, độ lớn 6 N và 8 N. Hợp lực có độ lớn bao nhiêu niutơn?|10|√(36 + 64) = 10.|36+64==100
+S Tam giác đều ABC cạnh 6, tính ∣AB⃗ − AC⃗∣.|6|= ∣CB⃗∣ = 6.
+X Cho hình bình hành ABCD tâm O. Đúng hay sai?|OA⃗ + OC⃗ = 0⃗. +Đ;AB⃗ + AD⃗ = AC⃗. +Đ;AB⃗ + CD⃗ = 0⃗. +Đ;OA⃗ − OB⃗ = AB⃗. +S|OA⃗ − OB⃗ = BA⃗.
+B 9|Phóng đại một lực lên 3 lần hay đảo chiều nó: chỉ cần nhân vectơ với một số.
+K k > 0~k·a⃗ cùng hướng với a⃗, độ dài k∣a⃗∣~➡️;k < 0~k·a⃗ ngược hướng với a⃗, độ dài ∣k∣·∣a⃗∣~⬅️;Cùng phương~b⃗ = k·a⃗ (a⃗ ≠ 0⃗)~⏸️;Trung điểm I của AB~OA⃗ + OB⃗ = 2·OI⃗ với mọi O~⚖️;Trọng tâm G~OA⃗ + OB⃗ + OC⃗ = 3·OG⃗ với mọi O~🔺
+L Tích của một vectơ với một số::k·a⃗ có độ dài **∣k∣·∣a⃗∣**. A, B, C thẳng hàng ⇔ **AB⃗ = k·AC⃗**.
+L Phân tích vectơ::Cho a⃗, b⃗ không cùng phương. Mọi vectơ c⃗ đều viết được **duy nhất** dạng c⃗ = x·a⃗ + y·b⃗.
+D hh('A300,30 B140,200 C500,200 M320,200 G313,143','AB BC CA AM',k='BM1 MC1',dam='AM')|G là trọng tâm: AG⃗ = ⅔AM⃗, AB⃗ + AC⃗ = 2AM⃗ = 3AG⃗.
+V Cho △ABC, M là trung điểm BC. Phân tích AM⃗ theo AB⃗ và AC⃗.|AB⃗ + AC⃗ = 2AM⃗.|AM⃗ = ½AB⃗ + ½AC⃗.
+V Điểm N trên đoạn BC sao cho BN = 2NC. Phân tích AN⃗ theo AB⃗, AC⃗.|AN⃗ = AB⃗ + BN⃗ = AB⃗ + ⅔BC⃗ = AB⃗ + ⅔(AC⃗ − AB⃗).|AN⃗ = ⅓AB⃗ + ⅔AC⃗.
+M Vectơ −2a⃗ so với a⃗ thì|ngược hướng, độ dài gấp 2;cùng hướng, độ dài gấp 2;ngược hướng, độ dài bằng nửa;cùng độ dài|k = −2 < 0.
+M I là trung điểm của AB. Khẳng định đúng là|AB⃗ = 2·AI⃗;AI⃗ = 2·AB⃗;IA⃗ = IB⃗;AB⃗ = −2·AI⃗|I nằm giữa A, B.
+Y 1|k:2..9 ; a:2..9|Biết ∣a⃗∣ = {a}. Tính độ dài của vectơ −{k}a⃗.|k*a|{k} · {a} = {k*a}.
+S G là trọng tâm △ABC, AB⃗ + AC⃗ = k·AG⃗. Tìm k.|3|AB⃗ + AC⃗ = 2AM⃗ = 2·(3/2)AG⃗ = 3AG⃗.
+B 10|Đưa vectơ vào hệ trục tọa độ, hình học biến thành phép tính với các con số.
+K Tọa độ vectơ~u⃗ = x·i⃗ + y·j⃗ ⇔ u⃗ = (x; y)~📍;Vectơ AB~AB⃗ = (x_B − x_A; y_B − y_A)~➡️;Độ dài~∣u⃗∣ = √(x² + y²)~📏;Trung điểm~M((x_A + x_B)/2; (y_A + y_B)/2)~⚖️;Trọng tâm~G((x_A + x_B + x_C)/3; (y_A + y_B + y_C)/3)~🔺;Cùng phương~x·y' = x'·y~⏸️
+L Tọa độ của vectơ::u⃗ = (x; y), v⃗ = (x'; y'): **u⃗ ± v⃗ = (x ± x'; y ± y')**; **k·u⃗ = (kx; ky)**.
+L Biểu thức tọa độ và ứng dụng::AB = √((x_B − x_A)² + (y_B − y_A)²). A, B, C thẳng hàng ⇔ AB⃗, AC⃗ cùng phương.
+D dothi([],-3,6,-2,6,[(1,2,'A(1; 2)'),(4,6,''),(4,2,''),(-1,4,'B(−1; 4)')])|Mỗi điểm trong mặt phẳng ứng với một cặp số (x; y).
+V Cho A(1; 2), B(4; 6). Tính AB⃗, AB và trung điểm M.|AB⃗ = (3; 4); AB = √(9 + 16) = 5.//M(5/2; 4).|AB⃗ = (3; 4); AB = 5; M(2,5; 4).
+V A(1; 1), B(3; 5), C(4; 7) có thẳng hàng không?|AB⃗ = (2; 4), AC⃗ = (3; 6); 2·6 = 3·4.|Có, ba điểm thẳng hàng.|2*6==3*4
+M Cho a⃗ = (2; −3), b⃗ = (−1; 4). Tọa độ 2a⃗ + b⃗ là|(3; −2);(1; 1);(3; 2);(5; −10)|(4 − 1; −6 + 4).
+Y 1|a:-5..5 ; b:-5..5 ; t:0,1,2 ; p:=[3,6,5][t] ; q:=[4,8,12][t]|Cho A({a}; {b}), B({a+p}; {b+q}). Tính độ dài đoạn AB.|[5,10,13][t]|AB⃗ = ({p}; {q}), AB = √({p*p} + {q*q}) = {[5,10,13][t]}.
+Y 1|a:-6..6 ; b:-6..6 ; c:-6..6 ; ?(a+b+c)%3==0|△ABC có hoành độ các đỉnh lần lượt là {a}; {b}; {c}. Tính hoành độ trọng tâm G.|(a+b+c)//3|({a} + {(b)} + {(c)})/3 = {(a+b+c)//3}.
+S Tìm m để a⃗ = (2; m) và b⃗ = (4; 6) cùng phương.|3|2·6 = 4m ⇒ m = 3.
+M Cho A(2; 5), B(−4; 1). Trung điểm của AB là|(−1; 3);(−2; 6);(3; 2);(−3; −2)|((2 − 4)/2; (5 + 1)/2).
+B 11|Kéo xe bằng dây nghiêng: công của lực phụ thuộc vào góc – đó là tích vô hướng.
+K Góc giữa hai vectơ~từ 0° đến 180°~📐;Tích vô hướng~u⃗·v⃗ = ∣u⃗∣·∣v⃗∣·cos(u⃗, v⃗)~✖️;Biểu thức tọa độ~u⃗·v⃗ = x·x' + y·y'~🔢;Vuông góc~u⃗ ⊥ v⃗ ⇔ u⃗·v⃗ = 0~⊥;Bình phương vô hướng~u⃗² = ∣u⃗∣²~²️⃣;Tính góc~cos(u⃗, v⃗) = (xx' + yy')/(∣u⃗∣·∣v⃗∣)~🎯
+L Tích vô hướng::**u⃗·v⃗ = ∣u⃗∣∣v⃗∣cos(u⃗, v⃗)** là một **số**. Công của lực: A = F⃗·s⃗.
+L Biểu thức tọa độ và tính chất::u⃗·v⃗ = **xx' + yy'**. Có tính giao hoán, phân phối: (a⃗ + b⃗)² = a⃗² + 2a⃗·b⃗ + b⃗².
+V Cho a⃗ = (3; 4), b⃗ = (−8; 6). Tính a⃗·b⃗ và góc giữa hai vectơ.|3·(−8) + 4·6 = 0.|a⃗·b⃗ = 0; góc 90°.|3*-8+4*6==0
+V Tam giác đều ABC cạnh 4. Tính AB⃗·AC⃗.|4·4·cos 60°.|8.
+M Lực 50 N kéo vật đi 10 m, góc giữa lực và hướng chuyển động là 60°. Công của lực là|250 J;500 J;433 J;0 J|50·10·cos 60° = 250.
+M u⃗·v⃗ = 0 (u⃗, v⃗ khác 0⃗) khi|u⃗ ⊥ v⃗;u⃗ cùng hướng v⃗;u⃗ = v⃗;u⃗ ngược hướng v⃗|cos 90° = 0.
+Y 2|a:-6..6 ; b:-6..6 ; c:-6..6 ; d:-6..6 ; ?a*b*c*d!=0|Cho a⃗ = ({a}; {b}), b⃗ = ({c}; {d}). Tính a⃗·b⃗.|a*c+b*d|{a} · {(c)} + {(b)} · {(d)} = {a*c+b*d}.
+S Tìm m để a⃗ = (m; 2) vuông góc với b⃗ = (3; −6).|4|3m − 12 = 0 ⇒ m = 4.
+X Hình vuông ABCD cạnh 2. Đúng hay sai?|AB⃗·AD⃗ = 0. +Đ;AB⃗·AC⃗ = 4. +Đ;AB⃗·DC⃗ = 4. +Đ;AB⃗·CD⃗ = 4. +S|AB⃗·CD⃗ = 2·2·cos 180° = −4.
+B 12|Mọi phép đo đều có sai số. Điều quan trọng là biết sai số lớn đến mức nào.
+K Sai số tuyệt đối~Δₐ = ∣a − ā∣ (ā là số đúng)~📏;Độ chính xác d~Δₐ ≤ d, viết ā = a ± d~🎯;Sai số tương đối~δₐ = Δₐ/∣a∣, càng nhỏ phép đo càng tốt~💯;Quy tròn theo độ chính xác d~quy tròn a đến hàng gấp 10 lần hàng của d~✂️
+L Số gần đúng, sai số tuyệt đối::Nếu a gần đúng với ā thì **Δₐ = ∣a − ā∣** là sai số tuyệt đối. Thường chỉ biết **độ chính xác d**.
+L Sai số tương đối, quy tròn::δₐ ≤ d/∣a∣. Cho ā = a ± d: quy tròn a đến **hàng cao hơn liền kề** hàng của d.//Sai số tuyệt đối của số quy tròn không vượt quá **nửa đơn vị** của hàng quy tròn.
+V Chiều dài cây cầu: 152 m ± 0,2 m. Ước lượng sai số tương đối.|δ ≤ 0,2/152 ≈ 0,0013.|Không quá khoảng 0,13%.|abs(.2/152-.0013158)<1e-5
+V Cho ā = 2 841 275 ± 300. Quy tròn số a = 2 841 275.|d = 300 ở hàng trăm nên quy tròn đến hàng nghìn.|2 841 000.
+M Quy tròn 3,1463 ± 0,001 được|3,15;3,146;3,1;3,14|d ở hàng phần nghìn → quy tròn đến hàng phần trăm.
+M Phép đo nào chính xác hơn: A: 100 m ± 0,5 m; B: 10 m ± 0,1 m?|A;B;như nhau;không so sánh được|δ_A ≤ 0,5%; δ_B ≤ 1%.|.5/100<.1/10
+Y 1|a:101..999 ; ?a%10!=0 and a%10!=5|Sai số tuyệt đối khi quy tròn {a/100} đến hàng phần mười là bao nhiêu?|min(a%10,10-a%10)/100|Số quy tròn là {int(a/10+.5)/10}; sai số {min(a%10,10-a%10)/100}.
+S Dùng 3,14 thay cho 3,1416. Sai số tuyệt đối là bao nhiêu?|0,0016|3,1416 − 3,14 = 0,0016.|abs(3.1416-3.14-.0016)<1e-9
+B 13|Lương trung bình công ty là 20 triệu nhưng đa số chỉ nhận 9 triệu? Hãy nhìn thêm trung vị và mốt.
+K Số trung bình~tổng các giá trị chia cỡ mẫu~➗;Trung vị~giá trị ở chính giữa của mẫu đã sắp xếp~🎯;Tứ phân vị~Q₁, Q₂, Q₃ chia mẫu đã sắp xếp thành 4 phần~4️⃣;Mốt~giá trị xuất hiện nhiều nhất~👑;Giá trị bất thường~ảnh hưởng mạnh đến số trung bình, ít ảnh hưởng trung vị~⚠️
+L Số trung bình và trung vị::x̄ = (x₁ + … + xₙ)/n = (m₁x₁ + … + mₖxₖ)/n.//Trung vị: n lẻ → số **chính giữa**; n chẵn → **trung bình cộng hai số chính giữa**.
+L Tứ phân vị và mốt::Q₂ là trung vị; Q₁ là trung vị của **nửa dưới**, Q₃ là trung vị của **nửa trên** (không gồm Q₂ nếu n lẻ).//Mốt có thể không duy nhất.
+O Các bước tìm tứ phân vị:|Sắp xếp mẫu số liệu theo thứ tự không giảm;Tìm trung vị Q₂;Tìm trung vị nửa số liệu bên trái Q₂, đó là Q₁;Tìm trung vị nửa số liệu bên phải Q₂, đó là Q₃|Nếu n lẻ thì không tính Q₂ vào hai nửa.
+V Mẫu: 5; 7; 8; 9; 10; 12; 15. Tìm trung vị và tứ phân vị.|n = 7: Q₂ = 9.//Nửa dưới 5; 7; 8 → Q₁ = 7. Nửa trên 10; 12; 15 → Q₃ = 12.|Q₁ = 7, Q₂ = 9, Q₃ = 12.
+V Điểm: 6; 7; 7; 8; 9; 9; 9; 10. Tính số trung bình, trung vị, mốt.|Tổng 65, x̄ = 65/8 = 8,125.//Trung vị (8 + 9)/2 = 8,5; mốt 9.|8,125; 8,5; 9.|sum([6,7,7,8,9,9,9,10])/8==8.125
+M Trung vị của mẫu 3; 1; 7; 5; 9 là|5;7;3;6|Sắp xếp 1; 3; 5; 7; 9, số chính giữa là 5.
+M Đại lượng nào ít bị ảnh hưởng bởi giá trị bất thường?|Trung vị;Số trung bình;Tổng;Giá trị lớn nhất|Trung vị phụ thuộc vị trí.
+Y 2|a:2..9 ; b:2..9 ; c:2..9 ; d:2..9 ; e:2..9 ; ?(a+b+c+d+e)%5==0|Tính số trung bình của mẫu số liệu: {a}; {b}; {c}; {d}; {e}.|(a+b+c+d+e)//5|Tổng {a+b+c+d+e}, chia 5 được {(a+b+c+d+e)//5}.
+S Tìm Q₁ của mẫu 2; 4; 5; 8; 11; 13; 17; 20.|4,5|Nửa dưới 2; 4; 5; 8: (4 + 5)/2 = 4,5.
+B 14|Hai lớp cùng điểm trung bình 7 nhưng một lớp rất đều, một lớp chênh lệch lớn. Đo bằng gì?
+K Khoảng biến thiên~R = giá trị lớn nhất − giá trị nhỏ nhất~↔️;Khoảng tứ phân vị~Δ_Q = Q₃ − Q₁~📦;Phương sai~s² = trung bình các bình phương độ lệch so với số trung bình~²️⃣;Độ lệch chuẩn~s = √s², cùng đơn vị với số liệu~√;Giá trị bất thường~nhỏ hơn Q₁ − 1,5Δ_Q hoặc lớn hơn Q₃ + 1,5Δ_Q~⚠️
+L Khoảng biến thiên và khoảng tứ phân vị::R phụ thuộc giá trị lớn nhất, nhỏ nhất; Δ_Q đo độ phân tán của **50% số liệu ở giữa**.
+L Phương sai và độ lệch chuẩn::**s² = [(x₁ − x̄)² + … + (xₙ − x̄)²]/n**; **s = √s²**. Càng lớn thì số liệu càng phân tán.
+V Mẫu 2; 4; 6; 8; 10. Tính R, s², s.|x̄ = 6; R = 8.//s² = (16 + 4 + 0 + 4 + 16)/5 = 8; s = 2√2.|R = 8; s² = 8; s ≈ 2,83.|(16+4+0+4+16)/5==8
+V Mẫu có Q₁ = 10, Q₃ = 18. Giá trị 32 có là giá trị bất thường không?|Δ_Q = 8; Q₃ + 1,5·8 = 30.//32 > 30.|Có.
+M Độ lệch chuẩn cho biết|mức độ phân tán quanh số trung bình;giá trị lớn nhất;giá trị xuất hiện nhiều nhất;cỡ mẫu|Càng lớn càng phân tán.
+M Hai xạ thủ có cùng điểm trung bình, xạ thủ A có s = 0,5, xạ thủ B có s = 1,2. Ai ổn định hơn?|A;B;như nhau;không xác định được|Độ lệch chuẩn nhỏ hơn.
+Y 1|m:3..12 ; d:1..5|Tính phương sai của mẫu số liệu {m-d}; {m}; {m+d}; {m}.|PS(d*d,2)|x̄ = {m}; s² = ({d*d} + 0 + {d*d} + 0)/4 = {PS(d*d,2)}.
+Y 1|a:1..20 ; b:30..60|Mẫu số liệu có giá trị nhỏ nhất {a}, lớn nhất {b}. Tính khoảng biến thiên.|b-a|{b} − {a} = {b-a}.
+S Mẫu 5; 5; 5; 5 có độ lệch chuẩn bằng bao nhiêu?|0|Các giá trị bằng nhau.
+B 15|Tiền điện theo số kWh, nhiệt độ theo giờ: mỗi giá trị vào cho đúng một giá trị ra.
+K Hàm số~với mỗi x thuộc tập D có duy nhất một giá trị y ∈ ℝ~➡️;Tập xác định D~các giá trị x làm biểu thức f(x) có nghĩa~📥;Tập giá trị~các giá trị y nhận được~📤;Đồng biến~x₁ < x₂ ⇒ f(x₁) < f(x₂): đồ thị đi lên~↗️;Nghịch biến~x₁ < x₂ ⇒ f(x₁) > f(x₂): đồ thị đi xuống~↘️
+L Khái niệm hàm số::Hàm số cho bằng **bảng, biểu đồ, công thức**. Tập xác định: mẫu khác 0, biểu thức dưới căn bậc hai không âm.
+L Đồ thị, sự đồng biến, nghịch biến::Đồ thị là tập hợp các điểm **M(x; f(x))**, x ∈ D.//Đồng biến trên K: đồ thị **đi lên** từ trái sang phải; nghịch biến: **đi xuống**.
+D dothi([('x**2/2-1','y = ½x² − 1','lam')],-4,4,-2,6,[(0,-1,'')])|Hàm số nghịch biến trên (−∞; 0) và đồng biến trên (0; +∞).
+V Tìm tập xác định của y = √(x − 2) + 1/(x − 5).|x − 2 ≥ 0 và x − 5 ≠ 0.|D = [2; +∞) \ {5}.
+V Xét sự biến thiên của f(x) = −2x + 3 trên ℝ.|x₁ < x₂ ⇒ −2x₁ > −2x₂ ⇒ f(x₁) > f(x₂).|Hàm số nghịch biến trên ℝ.
+M Tập xác định của y = 3/(x + 4) là|ℝ \ {−4};ℝ \ {4};(−4; +∞);ℝ|x + 4 ≠ 0.
+M Hàm số nào đồng biến trên ℝ?|y = 3x − 5;y = −x + 2;y = x²;y = 1/x|Hệ số a = 3 > 0.
+Y 1|a:2..6 ; x:-5..5 ; b:1..9 ; ?x!=0|Cho f(x) = {a}x² − {b}. Tính f({x}).|a*x*x-b|{a} · {x*x} − {b} = {a*x*x-b}.
+S Hàm số f(x) = 2x + 1 nếu x < 1, f(x) = x² nếu x ≥ 1. Tính f(0) + f(3).|10|f(0) = 1; f(3) = 9.
+X Đúng hay sai?|Điểm (1; 2) thuộc đồ thị y = x² + 1. +Đ;Hàm số y = −x² nghịch biến trên ℝ. +S;Tập xác định của y = √x là [0; +∞). +Đ;Đồ thị hàm số cắt trục tung tại nhiều nhất một điểm. +Đ|y = −x² đồng biến trên (−∞; 0).
+B 16|Cổng Arch, dây cáp cầu treo, đường bay của quả bóng rổ – hình ảnh của parabol.
+K Hàm số bậc hai~y = ax² + bx + c, a ≠ 0~✍️;Đỉnh~I(−b/(2a); −Δ/(4a))~📍;Trục đối xứng~x = −b/(2a)~🪞;a > 0~bề lõm quay lên, có giá trị nhỏ nhất −Δ/(4a)~⬆️;a < 0~bề lõm quay xuống, có giá trị lớn nhất −Δ/(4a)~⬇️
+L Khái niệm và đồ thị::Đồ thị là **parabol** đỉnh I, trục đối xứng x = −b/(2a).
+D dothi([('x**2-4*x+3','y = x² − 4x + 3','lam')],-2,6,-2,6,[(2,-1,'I(2; −1)'),(1,0,''),(3,0,''),(0,3,'')],doc=(2,))|Parabol y = x² − 4x + 3 có đỉnh I(2; −1), trục đối xứng x = 2.
+L Sự biến thiên::a > 0: nghịch biến trên **(−∞; −b/(2a))**, đồng biến trên **(−b/(2a); +∞)**. a < 0: ngược lại.
+O Các bước vẽ parabol y = ax² + bx + c:|Xác định tọa độ đỉnh I;Vẽ trục đối xứng x = −b/(2a);Xác định giao điểm với trục tung, trục hoành (nếu có) và vài điểm khác;Vẽ parabol qua các điểm đó|Đỉnh – trục – điểm – đường cong.
+V Tìm đỉnh, trục đối xứng và giá trị lớn nhất của y = −x² + 6x − 5.|x = −6/(−2) = 3; y = −9 + 18 − 5 = 4.|I(3; 4), trục x = 3, giá trị lớn nhất 4.|-9+18-5==4
+V Quả bóng được ném lên có độ cao h = −5t² + 20t + 2 (m). Tính độ cao lớn nhất.|t = 2 (giây); h = −20 + 40 + 2.|22 m.|-20+40+2==22
+M Trục đối xứng của y = 2x² − 8x + 1 là|x = 2;x = −2;x = 4;x = 8|−b/(2a) = 8/4.
+M Hàm số y = x² − 2x đồng biến trên khoảng|(1; +∞);(−∞; 1);(0; 2);(−1; +∞)|a > 0, −b/(2a) = 1.
+Y 2|p:-5..6 ; q:-9..9 ; ?p*q!=0 and p>0|Parabol y = x² − {2*p}x + {(p*p+q)} có đỉnh I. Tính tung độ của I.|q|x = {p}; y = {p*p} − {2*p*p} + {(p*p+q)} = {q}.
+S Tìm m để parabol y = x² + mx + 1 có trục đối xứng x = 3.|−6|−m/2 = 3 ⇒ m = −6.
+B 17|Khi nào lợi nhuận dương? Khi nào tên lửa ở trên cao 100 m? Xét dấu tam thức bậc hai là biết.
+K Tam thức bậc hai~f(x) = ax² + bx + c, a ≠ 0~✍️;Δ < 0~f(x) luôn cùng dấu với a~➕;Δ = 0~f(x) cùng dấu với a với mọi x ≠ −b/(2a)~0️⃣;Δ > 0~trong khoảng hai nghiệm trái dấu a, ngoài hai nghiệm cùng dấu a~🔀;Quy tắc nhớ~“trong trái, ngoài cùng”~💡
+L Dấu của tam thức bậc hai::Tính Δ rồi áp dụng quy tắc **trong trái – ngoài cùng**.
+D dothi([('x**2-3*x+2','f(x) = x² − 3x + 2','lam')],-2,5,-2,6,[(1,0,''),(2,0,'')])|f(x) < 0 khi 1 < x < 2; f(x) > 0 khi x < 1 hoặc x > 2.
+L Bất phương trình bậc hai::ax² + bx + c > 0 (<, ≥, ≤): xét dấu tam thức rồi chọn **khoảng nghiệm** phù hợp.//ax² + bx + c > 0 với mọi x ⇔ **a > 0 và Δ < 0**.
+O Các bước giải bất phương trình bậc hai:|Xét dấu hệ số a;Tính Δ và tìm nghiệm của tam thức (nếu có);Lập bảng xét dấu;Chọn các khoảng thỏa mãn và kết luận|a – Δ – bảng xét dấu – kết luận.
+V Giải bất phương trình x² − 5x + 6 ≤ 0.|Hai nghiệm 2 và 3, a = 1 > 0.//Trong khoảng hai nghiệm trái dấu với a (âm).|S = [2; 3].
+V Tìm m để x² − 2mx + 4 > 0 với mọi x.|Δ' = m² − 4 < 0.|−2 < m < 2.
+M Tập nghiệm của −x² + 4x − 3 > 0 là|(1; 3);(−∞; 1) ∪ (3; +∞);[1; 3];(−3; −1)|a < 0: trong khoảng hai nghiệm trái dấu a, tức dương.
+M Tam thức nào luôn dương với mọi x?|x² + x + 1;x² − 4;−x² + 1;x² − 2x + 1|Δ = −3 < 0, a > 0.|1-4<0
+Y 2|m:-6..4 ; n:0..9 ; ?n-m>2 and m+n!=0 and m*n!=0 and m+n>0|Bất phương trình x² − {m+n}x + {(m*n)} < 0 có bao nhiêu nghiệm nguyên?|n-m-1|Hai nghiệm {m} và {n}: {m} < x < {n}, có {n-m-1} số nguyên.
+S Tìm số nguyên m lớn nhất để x² − 4x + m > 0 không đúng với mọi x (tức là Δ' ≥ 0).|4|Δ' = 4 − m ≥ 0 ⇒ m ≤ 4.
+B 18|Có căn trong phương trình? Bình phương hai vế – nhưng nhớ thử lại nghiệm!
+K Dạng √f(x) = √g(x)~bình phương hai vế: f(x) = g(x), rồi thử lại~√;Dạng √f(x) = g(x)~bình phương hai vế: f(x) = [g(x)]², rồi thử lại~✖️;Vì sao thử lại~phép bình phương có thể sinh nghiệm ngoại lai~⚠️;Nghiệm ngoại lai~nghiệm của phương trình sau nhưng không thỏa mãn phương trình đầu~❌
+L Phương trình √(ax² + bx + c) = √(dx² + ex + f)::Bình phương hai vế, giải phương trình bậc hai, **thay lại** vào phương trình đầu để kiểm tra.
+L Phương trình √(ax² + bx + c) = dx + e::Bình phương được ax² + bx + c = (dx + e)²; sau khi giải phải **thử lại** (vế phải phải không âm).
+O Các bước giải phương trình √f(x) = g(x):|Bình phương hai vế;Giải phương trình nhận được;Thay từng giá trị vào phương trình ban đầu;Loại nghiệm ngoại lai và kết luận|Không quên bước thử lại.
+V Giải √(2x² − 4x − 2) = √(x² − x − 2).|2x² − 4x − 2 = x² − x − 2 ⇒ x² − 3x = 0 ⇒ x = 0; x = 3.//x = 0: vế trái √(−2) không tồn tại (loại); x = 3: √4 = √4 (đúng).|x = 3.|18-12-2==9-3-2==4
+V Giải √(x + 3) = x − 3.|x + 3 = x² − 6x + 9 ⇒ x² − 7x + 6 = 0 ⇒ x = 1; x = 6.//x = 1: 2 ≠ −2 (loại); x = 6: 3 = 3.|x = 6.
+M Phương trình √(x − 1) = −2|vô nghiệm;có nghiệm x = 5;có nghiệm x = −3;có hai nghiệm|Căn bậc hai không âm.
+Y 2|x:3..12 ; a:1..5 ; c:=(x-a)**2-x ; ?x-a>1 and c>0|Giải phương trình √(x + {c}) = x − {a}.|x|Bình phương: x + {c} = (x − {a})² ⇒ x = {x} hoặc x = {2*a+1-x}. Thử lại chỉ có x = {x} thỏa mãn: √{(x-a)**2} = {x-a}.
+S Giải phương trình √(x² − 3x + 6) = x.|2|x² − 3x + 6 = x² ⇒ x = 2; thử lại √4 = 2.|4-6+6==4
+S Phương trình √(3x + 4) = x có nghiệm là bao nhiêu?|4|x² − 3x − 4 = 0 ⇒ x = −1 (loại), x = 4.|12+4==16
+B 19|Một điểm và một vectơ là đủ để xác định một đường thẳng.
+K Vectơ pháp tuyến n⃗ = (a; b)~vuông góc với đường thẳng~⊥;Phương trình tổng quát~a(x − x₀) + b(y − y₀) = 0 hay ax + by + c = 0~✍️;Vectơ chỉ phương u⃗ = (p; q)~có giá song song hoặc trùng với đường thẳng~➡️;Phương trình tham số~x = x₀ + pt, y = y₀ + qt~🕒;Chuyển đổi~n⃗ = (a; b) thì u⃗ = (b; −a) hoặc (−b; a)~🔁
+L Phương trình tổng quát::Qua A(x₀; y₀), nhận **n⃗ = (a; b)** làm vectơ pháp tuyến: **a(x − x₀) + b(y − y₀) = 0**.
+L Phương trình tham số::Qua A(x₀; y₀), nhận **u⃗ = (p; q)** làm vectơ chỉ phương: **{ x = x₀ + pt ; y = y₀ + qt }**.
+D dothi([('(6-2*x)/3','2x + 3y − 6 = 0','lam')],-3,6,-3,5,[(3,0,''),(0,2,'')])|Đường thẳng 2x + 3y − 6 = 0 có vectơ pháp tuyến (2; 3).
+V Viết phương trình tổng quát của đường thẳng qua A(1; 2) và B(3; −1).|AB⃗ = (2; −3) là vectơ chỉ phương ⇒ n⃗ = (3; 2).//3(x − 1) + 2(y − 2) = 0.|3x + 2y − 7 = 0.|3*1+2*2-7==0 and 9-2-7==0
+V Viết phương trình tham số của đường thẳng qua M(2; −5), vectơ chỉ phương (1; 3).|Thay vào công thức.|x = 2 + t, y = −5 + 3t.
+M Vectơ pháp tuyến của đường thẳng 4x − 3y + 1 = 0 là|(4; −3);(3; 4);(4; 3);(−3; 4)|n⃗ = (a; b).
+M Đường thẳng { x = 1 + 2t ; y = 3 − t } đi qua điểm|(3; 2);(1; −3);(2; −1);(0; 0)|t = 1.
+Y 2|a:1..6 ; b:-6..6 ; x:-5..5 ; y:-5..5 ; ?b>0 and x*y!=0|Đường thẳng {a}x + {b}y + c = 0 đi qua điểm ({x}; {y}). Tìm c.|-a*x-b*y|c = −({a} · {(x)} + {b} · {(y)}) = {-a*x-b*y}.
+S Đường thẳng x/3 + y/4 = 1 cắt trục tung tại điểm có tung độ bao nhiêu?|4|x = 0 ⇒ y = 4.
+B 20|Hai con đường song song, cắt nhau hay vuông góc? Từ nhà ra đường cái bao xa?
+K Song song~n⃗₁ và n⃗₂ cùng phương, hai đường không có điểm chung~⏸️;Cắt nhau~n⃗₁ và n⃗₂ không cùng phương~✖️;Vuông góc~a₁a₂ + b₁b₂ = 0~⊥;Góc giữa hai đường thẳng~cos φ = ∣a₁a₂ + b₁b₂∣/(√(a₁² + b₁²)·√(a₂² + b₂²))~📐;Khoảng cách từ M đến Δ~d = ∣ax₀ + by₀ + c∣/√(a² + b²)~📏
+L Vị trí tương đối::Xét hệ phương trình hoặc so sánh các vectơ pháp tuyến: **cắt nhau** (một nghiệm), **song song** (vô nghiệm), **trùng nhau** (vô số nghiệm).
+L Góc và khoảng cách::Góc giữa hai đường thẳng từ **0° đến 90°**.//**d(M, Δ) = ∣ax₀ + by₀ + c∣/√(a² + b²)**.
+V Tính khoảng cách từ M(2; 1) đến Δ: 3x + 4y + 5 = 0.|∣6 + 4 + 5∣/√(9 + 16) = 15/5.|3.|15/5==3
+V Tính góc giữa d₁: x + 2y − 1 = 0 và d₂: 3x + y + 2 = 0.|cos φ = ∣3 + 2∣/(√5·√10) = 5/(5√2) = 1/√2.|45°.|abs(5/(sqrt(5)*sqrt(10))-1/sqrt(2))<1e-9
+M Hai đường thẳng 2x − y + 3 = 0 và 4x − 2y + 1 = 0|song song;cắt nhau;trùng nhau;vuông góc|2/4 = −1/(−2) ≠ 3/1.
+M Đường thẳng vuông góc với x − 2y + 5 = 0 là|2x + y − 1 = 0;x + 2y = 0;x − 2y = 0;2x − y = 0|1·2 + (−2)·1 = 0.
+Y 2|x:-6..6 ; y:-6..6 ; c:-10..20 ; ?(3*x+4*y+c)%5==0 and 3*x+4*y+c!=0 and c>0|Tính khoảng cách từ M({x}; {y}) đến đường thẳng 3x + 4y + {c} = 0.|abs(3*x+4*y+c)//5|∣3 · {(x)} + 4 · {(y)} + {c}∣/5 = {abs(3*x+4*y+c)}/5 = {abs(3*x+4*y+c)//5}.
+S Tìm m để hai đường thẳng mx + 2y − 1 = 0 và 3x − 6y + 5 = 0 vuông góc.|4|3m − 12 = 0.
+B 21|Phủ sóng của trạm phát, vùng tưới của vòi phun: những đường tròn trên mặt phẳng tọa độ.
+K Phương trình đường tròn~(x − a)² + (y − b)² = R², tâm I(a; b)~⭕;Dạng khai triển~x² + y² − 2ax − 2by + c = 0 với a² + b² − c > 0~✍️;Bán kính~R = √(a² + b² − c)~📏;Tiếp tuyến tại M(x₀; y₀)~(a − x₀)(x − x₀) + (b − y₀)(y − y₀) = 0~👆
+L Phương trình đường tròn::Tâm I(a; b), bán kính R: **(x − a)² + (y − b)² = R²**.
+L Phương trình tiếp tuyến::Tiếp tuyến tại M vuông góc với IM: nhận **MI⃗** làm vectơ pháp tuyến.
+D hh('I300,125 M364,48 O120,225 x560,225 y120,15 A322,13 B456,125','Ox Oy IM MB MA',o='I100',g='IMB',dam='IM',h=250)|Tiếp tuyến của đường tròn tâm I tại M vuông góc với bán kính IM.
+V Tìm tâm và bán kính của x² + y² − 4x + 6y − 12 = 0.|a = 2, b = −3, c = −12.//R = √(4 + 9 + 12) = 5.|I(2; −3), R = 5.|4+9+12==25
+V Viết phương trình tiếp tuyến của (x − 1)² + (y − 2)² = 25 tại M(4; 6).|IM⃗ = (3; 4).//3(x − 4) + 4(y − 6) = 0.|3x + 4y − 36 = 0.|9+16==25 and 12+24==36
+M Phương trình đường tròn tâm I(−1; 3), bán kính 4 là|(x + 1)² + (y − 3)² = 16;(x − 1)² + (y + 3)² = 16;(x + 1)² + (y − 3)² = 4;(x − 1)² + (y − 3)² = 16|R² = 16.
+M Phương trình nào là phương trình đường tròn?|x² + y² − 2x = 0;x² + y² + 2x + 5 = 0;x² − y² = 4;2x² + y² = 1|a² + b² − c = 1 > 0.
+Y 2|a:1..6 ; b:1..6 ; r:2..9 ; ?a*a+b*b!=r*r|Tính bán kính đường tròn x² + y² − {2*a}x − {2*b}y + {(a*a+b*b-r*r)} = 0.|r|R² = {a*a} + {b*b} − {(a*a+b*b-r*r)} = {r*r} ⇒ R = {r}.
+S Đường tròn tâm I(1; 1) tiếp xúc với đường thẳng 3x + 4y + 3 = 0 có bán kính bằng bao nhiêu?|2|∣3 + 4 + 3∣/5 = 2.|10/5==2
+B 22|Quỹ đạo hành tinh là elip, ăng-ten chảo là parabol, tháp làm mát có dạng hypebol.
+K Elip~x²/a² + y²/b² = 1 (a > b > 0): MF₁ + MF₂ = 2a, c² = a² − b²~🪐;Hypebol~x²/a² − y²/b² = 1: ∣MF₁ − MF₂∣ = 2a, c² = a² + b²~🏭;Parabol~y² = 2px (p > 0): MF = d(M, Δ)~📡;Tiêu điểm của elip, hypebol~F₁(−c; 0), F₂(c; 0), tiêu cự 2c~🎯;Parabol: tiêu điểm, đường chuẩn~F(p/2; 0), Δ: x = −p/2~📏
+L Elip và hypebol::**Elip**: tập hợp điểm có tổng khoảng cách đến hai tiêu điểm bằng 2a. **Hypebol**: giá trị tuyệt đối của hiệu bằng 2a.
+D hinhve([('e',320,120,230,90,0,'lam'),('m',50,120,600,120),('m',320,225,320,12),('c',110,120),('c',530,120),('t',110,148,'F₁','do'),('t',530,148,'F₂','do'),('c',430,41),('t',448,34,'M'),('d',110,120,430,41,'cam','6 5'),('d',530,120,430,41,'cam','6 5')],240)|Elip: MF₁ + MF₂ = 2a không đổi.
+L Parabol::Tập hợp điểm **cách đều** tiêu điểm F và đường chuẩn Δ. Phương trình chính tắc **y² = 2px**.
+V Tìm tiêu điểm, tiêu cự của elip x²/25 + y²/9 = 1.|c² = 25 − 9 = 16 ⇒ c = 4.|F₁(−4; 0), F₂(4; 0), tiêu cự 8.|25-9==16
+V Tìm tiêu điểm và đường chuẩn của y² = 8x.|2p = 8 ⇒ p = 4.|F(2; 0), Δ: x = −2.
+M Tiêu cự của hypebol x²/16 − y²/9 = 1 là|10;5;2√7;8|c² = 25 ⇒ 2c = 10.
+M Phương trình nào là phương trình chính tắc của elip?|x²/9 + y²/4 = 1;x²/4 + y²/9 = 1;x²/9 − y²/4 = 1;y² = 4x|a > b > 0.
+Y 1|t:0,1,2,3 ; a:=[5,13,10,17][t] ; b:=[3,5,6,8][t] ; c:=[4,12,8,15][t]|Tính tiêu cự của elip x²/{a*a} + y²/{b*b} = 1.|2*c|c² = {a*a} − {b*b} = {c*c} ⇒ 2c = {2*c}.
+Y 1|p:1..9|Khoảng cách từ tiêu điểm đến đường chuẩn của parabol y² = {2*p}x bằng bao nhiêu?|p|Khoảng cách đó bằng p = {p}.
+S M thuộc elip x²/100 + y²/36 = 1, MF₁ = 7. Tính MF₂.|13|MF₁ + MF₂ = 20.
+B 23|3 áo, 4 quần: phối được bao nhiêu bộ? Đếm có quy tắc thì không bao giờ sót.
+K Quy tắc cộng~công việc có hai phương án: m + n cách~➕;Quy tắc nhân~công việc gồm hai công đoạn liên tiếp: m·n cách~✖️;Dấu hiệu quy tắc cộng~“hoặc phương án này, hoặc phương án kia”~🔀;Dấu hiệu quy tắc nhân~“làm công đoạn này rồi đến công đoạn kia”~🔗;Sơ đồ hình cây~giúp liệt kê, đếm số khả năng~🌳
+L Quy tắc cộng::Công việc thực hiện theo **một trong hai phương án** (không trùng nhau): m + n cách.
+L Quy tắc nhân::Công việc phải hoàn thành qua **hai công đoạn liên tiếp**: m·n cách.
+W Đếm số tự nhiên thỏa mãn điều kiện|Chọn lần lượt từng chữ số, chữ số có điều kiện chọn trước.//Chữ số đầu khác 0.
+V Từ các chữ số 1, 2, 3, 4, 5 lập được bao nhiêu số có 3 chữ số khác nhau?|Hàng trăm: 5 cách; hàng chục: 4 cách; hàng đơn vị: 3 cách.//5·4·3.|60 số.|5*4*3==60
+V Từ 0; 1; 2; 3; 4 lập được bao nhiêu số chẵn có 3 chữ số khác nhau?|Tận cùng 0: 4·3 = 12. Tận cùng 2 hoặc 4: 2·3·3 = 18.//12 + 18.|30 số.|len([1 for a in range(1,5) for b in range(5) for c in (0,2,4) if len({a,b,c})==3])==30
+M Có 3 áo và 4 quần, số cách chọn một bộ quần áo là|12;7;81;64|3·4 = 12.
+M Có 5 quyển sách Toán, 6 quyển sách Văn khác nhau. Số cách chọn một quyển sách là|11;30;5;6|Quy tắc cộng.
+Y 2|a:2..9 ; b:2..9 ; c:2..6|Từ A đến B có {a} con đường, từ B đến C có {b} con đường, từ C đến D có {c} con đường. Có bao nhiêu cách đi từ A đến D qua B và C?|a*b*c|{a} · {b} · {c} = {a*b*c}.
+S Biển số gồm 1 chữ cái (26 chữ) và 2 chữ số (từ 0 đến 9). Có bao nhiêu biển số?|2600|26·10·10 = 2 600.
+B 24|Xếp hàng, bầu ban cán sự, chọn đội bóng: thứ tự có quan trọng không?
+K Hoán vị~sắp xếp thứ tự n phần tử: Pₙ = n!~🔀;Chỉnh hợp chập k của n~chọn k phần tử và sắp thứ tự: A = n!/(n − k)!~🥇;Tổ hợp chập k của n~chọn k phần tử không kể thứ tự: C = n!/[k!(n − k)!]~👥;Tính chất~C(n, k) = C(n, n − k)~🔁;Phân biệt~có thứ tự dùng chỉnh hợp, không thứ tự dùng tổ hợp~💡
+L Hoán vị và chỉnh hợp::**Pₙ = n!**; **A(n, k) = n(n − 1)…(n − k + 1) = n!/(n − k)!**.
+L Tổ hợp::**C(n, k) = n!/[k!(n − k)!] = A(n, k)/k!**.
+D bang(['Tình huống','Thứ tự','Công thức'],[['Xếp 5 bạn thành hàng','Có','P = 5! = 120'],['Chọn lớp trưởng, lớp phó từ 5 bạn','Có','A(5, 2) = 20'],['Chọn 2 bạn trực nhật từ 5 bạn','Không','C(5, 2) = 10']],[290,90,220],16)|Phân biệt hoán vị, chỉnh hợp, tổ hợp.
+V Một tổ 10 bạn, chọn 3 bạn đi trực nhật. Có bao nhiêu cách?|Không kể thứ tự: C(10, 3) = 10·9·8/6.|120 cách.|comb(10,3)==120
+V Chọn 1 tổ trưởng, 1 tổ phó từ 10 bạn. Có bao nhiêu cách?|Có thứ tự: A(10, 2) = 10·9.|90 cách.
+M 6! bằng|720;120;36;5040|6·5·4·3·2·1.|factorial(6)==720
+M Số đoạn thẳng nối hai trong 8 điểm (không có ba điểm thẳng hàng) là|28;56;16;64|C(8, 2) = 28.|comb(8,2)==28
+Y 1|n:5..10 ; k:2,3 |Tính số tổ hợp chập {k} của {n} phần tử.|comb(n,k)|C({n}, {k}) = {comb(n,k)}.
+Y 1|n:4..9 ; k:2,3|Tính số chỉnh hợp chập {k} của {n} phần tử.|perm(n,k)|A({n}, {k}) = {perm(n,k)}.
+S Một lớp có 6 nam, 5 nữ. Chọn 2 nam và 1 nữ, có bao nhiêu cách?|75|C(6, 2)·5 = 15·5 = 75.|comb(6,2)*5==75
+B 25|(a + b)⁴ có 5 số hạng với hệ số 1 – 4 – 6 – 4 – 1. Chúng từ đâu ra?
+K Công thức bậc 4~(a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴~4️⃣;Công thức bậc 5~(a + b)⁵ = a⁵ + 5a⁴b + 10a³b² + 10a²b³ + 5ab⁴ + b⁵~5️⃣;Hệ số~là các tổ hợp C(n, k)~🔢;Tam giác Pascal~mỗi số bằng tổng hai số ngay phía trên~🔺;Số hạng tổng quát~C(n, k)·aⁿ⁻ᵏ·bᵏ~✨
+L Khai triển (a + b)⁴ và (a + b)⁵::Số mũ của a **giảm dần**, của b **tăng dần**, tổng số mũ bằng **n**.
+D bang(['n','Các hệ số của (a + b) mũ n'],[['2','1    2    1'],['3','1    3    3    1'],['4','1    4    6    4    1'],['5','1    5    10    10    5    1']],[90,430])|Tam giác Pascal.
+L Áp dụng::(a − b)ⁿ = [a + (−b)]ⁿ: các số hạng **đan dấu**.
+V Khai triển (x + 2)⁴.|= x⁴ + 4x³·2 + 6x²·4 + 4x·8 + 16.|x⁴ + 8x³ + 24x² + 32x + 16.|all((x+2)**4==x**4+8*x**3+24*x*x+32*x+16 for x in range(-4,5))
+V Tìm hệ số của x³ trong khai triển (2x − 1)⁵.|C(5, 2)·(2x)³·(−1)² = 10·8x³.|80.|10*8==80
+M Khai triển (a + b)⁵ có bao nhiêu số hạng?|6;5;4;10|n + 1 = 6.
+M Hệ số của a²b² trong (a + b)⁴ là|6;4;10;1|C(4, 2) = 6.
+Y 2|n:4,5 ; m:2..4 ; k:1..3|Tìm hệ số của x mũ {n-k} trong khai triển (x + {m}) mũ {n}.|comb(n,k)*m**k|C({n}, {k}) · {m} mũ {k} = {comb(n,k)} · {m**k} = {comb(n,k)*m**k}.
+S Tính tổng các hệ số trong khai triển (2x + 1)⁴.|81|Thay x = 1: 3⁴ = 81.
+B 26|Từ trò chơi may rủi đến bảo hiểm, xác suất cổ điển là nền móng để tính cơ hội.
+K Không gian mẫu Ω~tập hợp tất cả các kết quả có thể của phép thử~📦;Biến cố~một tập con của không gian mẫu~🎯;Định nghĩa cổ điển~P(E) = n(E)/n(Ω) (các kết quả đồng khả năng)~➗;Biến cố đối~P(Ē) = 1 − P(E)~🔄;Nguyên lí xác suất bé~biến cố có xác suất rất bé thì coi như không xảy ra trong một phép thử~🔍
+L Biến cố::Biến cố E là tập con của Ω; **biến cố chắc chắn** là Ω, **biến cố không thể** là ∅. Biến cố đối Ē xảy ra khi E không xảy ra.
+L Định nghĩa cổ điển::**P(E) = n(E)/n(Ω)**, 0 ≤ P(E) ≤ 1.
+V Gieo đồng thời hai xúc xắc cân đối. Tính xác suất tổng số chấm không nhỏ hơn 10.|(4;6), (5;5), (6;4), (5;6), (6;5), (6;6): 6 kết quả.|6/36 = 1/6.|len([1 for a in range(1,7) for b in range(1,7) if a+b>=10])==6
+V Tung 3 đồng xu cân đối. Tính xác suất có ít nhất một mặt ngửa.|Biến cố đối: cả ba mặt sấp, xác suất 1/8.|7/8.
+M Tung ba đồng xu, n(Ω) bằng|8;6;3;9|2³ = 8.
+Y 2|s:2..12|Gieo hai con xúc xắc cân đối. Tính xác suất “tổng số chấm bằng {s}”.|PS(6-abs(s-7),36)|Có {6-abs(s-7)} kết quả thuận lợi trong 36.
+M Nếu P(E) = 0,35 thì P(Ē) bằng|0,65;0,35;1,35;−0,35|1 − 0,35.
+S Chọn ngẫu nhiên một số nguyên từ 1 đến 30. Tính xác suất chọn được số chia hết cho 5.|1/5 / 0,2|6/30 = 1/5.|PS(len([i for i in range(1,31) if i%5==0]),30)==PS(1,5)
+B 27|Dùng tổ hợp để đếm, dùng tỉ số để kết luận – công thức cho mọi bài toán xác suất cổ điển.
+K Dùng tổ hợp~chọn k vật từ n vật: n(Ω) = C(n, k)~👥;Dùng sơ đồ hình cây~khi phép thử gồm nhiều bước~🌳;Dùng biến cố đối~khi đếm trực tiếp phức tạp: “ít nhất một”~🔄;Các bước~tính n(Ω) → tính n(E) → lập tỉ số~🪜
+L Sử dụng phương pháp tổ hợp::Tính **n(Ω)** và **n(E)** bằng hoán vị, chỉnh hợp, tổ hợp.
+L Biến cố đối, sơ đồ cây::“Có ít nhất một…” ↔ đối là “không có…”: **P(E) = 1 − P(Ē)**.
+V Hộp có 5 bi xanh, 4 bi đỏ. Lấy ngẫu nhiên 3 viên. Tính xác suất có đúng 2 bi xanh.|n(Ω) = C(9, 3) = 84.//n(E) = C(5, 2)·4 = 40.|40/84 = 10/21.|PS(comb(5,2)*4,comb(9,3))==PS(10,21)
+V Với hộp trên, tính xác suất có ít nhất một bi đỏ.|Biến cố đối: cả 3 bi xanh, C(5, 3) = 10.//1 − 10/84.|37/42.|1-PS(10,84)==PS(37,42)
+M Chọn ngẫu nhiên 2 học sinh từ 3 nam và 2 nữ. Xác suất chọn được 2 nữ là|1/10;1/5;2/5;3/10|C(2, 2)/C(5, 2) = 1/10.
+Y 2|a:3..7 ; b:2..6|Hộp có {a} bi xanh và {b} bi đỏ. Lấy ngẫu nhiên 2 viên. Tính xác suất lấy được 2 viên khác màu.|PS(a*b,comb(a+b,2))|{a} · {b}/C({a+b}, 2) = {a*b}/{comb(a+b,2)} = {PS(a*b,comb(a+b,2))}.
+S Xếp ngẫu nhiên 4 bạn A, B, C, D thành hàng ngang. Tính xác suất A đứng đầu hàng.|1/4 / 0,25|3!/4! = 1/4.
+S Mật khẩu gồm 3 chữ số (0 đến 9). Nhập ngẫu nhiên một lần, xác suất đúng là bao nhiêu? (viết dạng phân số)|1/1000 / 0,001|10³ = 1 000 khả năng.

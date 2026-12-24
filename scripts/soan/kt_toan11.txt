@@ -1,0 +1,353 @@
+F 11-toan
+B 2|Tính chính xác sin 75°, cos 15° mà không cần máy tính? Công thức cộng làm được!
+K Công thức cộng~sin(a ± b) = sin a cos b ± cos a sin b；cos(a ± b) = cos a cos b ∓ sin a sin b~➕;Công thức nhân đôi~sin 2a = 2 sin a cos a；cos 2a = 2cos²a − 1 = 1 − 2sin²a~2️⃣;Tích thành tổng~cos a cos b = ½[cos(a − b) + cos(a + b)]~✖️;Tổng thành tích~sin u + sin v = 2 sin((u + v)/2) cos((u − v)/2)~🔗;Công thức tan~tan(a + b) = (tan a + tan b)/(1 − tan a tan b)~📐
+L Công thức cộng, nhân đôi::cos(a − b) = cos a cos b + sin a sin b; sin(a + b) = sin a cos b + cos a sin b.//sin 2a = 2 sin a cos a; cos 2a = cos²a − sin²a; tan 2a = 2tan a/(1 − tan²a).//**Hạ bậc**: cos²a = (1 + cos 2a)/2; sin²a = (1 − cos 2a)/2.
+L Công thức biến đổi::**Tích → tổng**: sin a cos b = ½[sin(a − b) + sin(a + b)]; sin a sin b = ½[cos(a − b) − cos(a + b)].//**Tổng → tích**: cos u + cos v = 2cos((u + v)/2)cos((u − v)/2); cos u − cos v = −2sin((u + v)/2)sin((u − v)/2).
+V Tính sin 75°.|= sin(45° + 30°) = sin 45° cos 30° + cos 45° sin 30°.//= (√2/2)(√3/2) + (√2/2)(1/2).|(√6 + √2)/4.|abs(sin(radians(75))-(sqrt(6)+sqrt(2))/4)<1e-9
+V Cho cos a = 3/5, 0 < a < π/2. Tính sin 2a, cos 2a.|sin a = 4/5.//sin 2a = 2·(4/5)(3/5); cos 2a = 2·9/25 − 1.|24/25; −7/25.|2*PS(9,25)-1==PS(-7,25)
+M cos 2a bằng|1 − 2sin²a;2sin²a − 1;1 − 2cos²a;cos²a + sin²a|Công thức nhân đôi.
+M sin a cos b − cos a sin b bằng|sin(a − b);sin(a + b);cos(a − b);cos(a + b)|Công thức cộng.
+Y 1|t:0,1,2,3 ; a:=[3,4,5,8][t] ; c:=[5,5,13,17][t]|Cho sin α = {a}/{c}. Tính cos 2α.|1-2*PS(a*a,c*c)|1 − 2 · {a*a}/{c*c} = {1-2*PS(a*a,c*c)}.
+S Tính cos 40° cos 20° − sin 40° sin 20°.|1/2 / 0,5|= cos 60° = 1/2.
+S Tính sin 15° cos 15° (viết dạng phân số).|1/4 / 0,25|= ½ sin 30° = 1/4.
+B 3|Thủy triều, nhịp tim, sóng âm lặp đi lặp lại: hàm số lượng giác mô tả sự tuần hoàn.
+K y = sin x~D = ℝ, tập giá trị [−1; 1], hàm số lẻ, chu kì 2π~🌊;y = cos x~D = ℝ, tập giá trị [−1; 1], hàm số chẵn, chu kì 2π~〰️;y = tan x~x ≠ π/2 + kπ, tập giá trị ℝ, hàm số lẻ, chu kì π~📈;y = cot x~x ≠ kπ, tập giá trị ℝ, hàm số lẻ, chu kì π, nghịch biến trên (0; π)~📉;Hàm số tuần hoàn~f(x + T) = f(x), T > 0 nhỏ nhất gọi là chu kì~🔁
+L Hàm số chẵn, lẻ, tuần hoàn::**Chẵn**: f(−x) = f(x), đồ thị đối xứng qua **Oy**. **Lẻ**: f(−x) = −f(x), đồ thị đối xứng qua **O**.//y = A sin(ωx + φ) có chu kì **T = 2π/ω** (ω > 0).
+D dothi([('sin(x)','y = sin x','lam'),('cos(x)','y = cos x','do')],-4,7,-2,2)|Đồ thị y = sin x (xanh) và y = cos x (đỏ).
+L Đồ thị và tính chất::y = sin x đồng biến trên (−π/2 + k2π; π/2 + k2π); y = cos x đồng biến trên (−π + k2π; k2π); y = tan x đồng biến trên mỗi khoảng (−π/2 + kπ; π/2 + kπ).
+D dothi([('tan(x)','y = tan x','la')],-4.6,4.6,-4,4,doc=(-1.5708,1.5708,4.712,-4.712))|Đồ thị y = tan x không cắt các đường x = π/2 + kπ.
+V Tìm tập xác định của y = 1/(sin x).|sin x ≠ 0 ⇔ x ≠ kπ.|D = ℝ \ {kπ, k ∈ ℤ}.
+V Tìm giá trị lớn nhất, nhỏ nhất của y = 3 − 2sin x.|−1 ≤ sin x ≤ 1 ⇒ −2 ≤ −2sin x ≤ 2.|GTLN 5, GTNN 1.
+M Hàm số nào là hàm số chẵn?|y = cos x;y = sin x;y = tan x;y = cot x|cos(−x) = cos x.
+M Chu kì của hàm số y = sin 2x là|π;2π;4π;π/2|2π/2.
+Y 2|a:2..6 ; b:1..9|Tìm giá trị lớn nhất của hàm số y = {a}cos x + {b}.|a+b|cos x ≤ 1 nên y ≤ {a} + {b} = {a+b}.
+S Độ sâu mực nước h = 3cos(πt/6) + 12 (m). Mực nước thấp nhất là bao nhiêu mét?|9|cos ≥ −1 ⇒ h ≥ 9.
+B 4|sin x = 1/2 có bao nhiêu nghiệm? Vô số – nhưng viết gọn được trong hai họ.
+K sin x = m, ∣m∣ ≤ 1~x = α + k2π hoặc x = π − α + k2π (sin α = m)~🌊;cos x = m, ∣m∣ ≤ 1~x = α + k2π hoặc x = −α + k2π (cos α = m)~〰️;tan x = m~x = α + kπ (tan α = m)~📈;cot x = m~x = α + kπ (cot α = m)~📉;∣m∣ > 1~phương trình sin x = m, cos x = m vô nghiệm~❌
+L Phương trình sin x = m và cos x = m::Vô nghiệm nếu **∣m∣ > 1**. Trường hợp đặc biệt: sin x = 0 ⇔ x = kπ; sin x = 1 ⇔ x = π/2 + k2π; cos x = 0 ⇔ x = π/2 + kπ; cos x = 1 ⇔ x = k2π.
+D dothi([('sin(x)','y = sin x','lam'),('0.5','y = ½','do')],-1,8,-2,2,[(0.5236,.5,''),(2.618,.5,''),(6.807,.5,'')])|Các hoành độ giao điểm là nghiệm của phương trình sin x = 1/2.
+L Phương trình tan x = m và cot x = m::Luôn có nghiệm với mọi m; họ nghiệm cách nhau **kπ**.
+V Giải phương trình sin x = √3/2.|sin(π/3) = √3/2.|x = π/3 + k2π hoặc x = 2π/3 + k2π (k ∈ ℤ).
+V Giải phương trình 2cos x + 1 = 0.|cos x = −1/2 = cos(2π/3).|x = ±2π/3 + k2π (k ∈ ℤ).
+M Phương trình nào vô nghiệm?|cos x = 2;sin x = 0,3;tan x = 100;cot x = −5|2 > 1.
+M Nghiệm của tan x = 1 là|x = π/4 + kπ;x = π/4 + k2π;x = ±π/4 + k2π;x = π/2 + kπ|tan(π/4) = 1, chu kì π.
+S Phương trình sin x = 1/2 có bao nhiêu nghiệm trên đoạn [0; 2π]?|2|x = π/6 và x = 5π/6.
+S Phương trình cos x = 0 có bao nhiêu nghiệm trên [0; 3π]?|3|π/2; 3π/2; 5π/2.
+S Tìm nghiệm dương nhỏ nhất (tính bằng độ) của phương trình tan x = √3.|60|tan 60° = √3.
+B 5|1, 1, 2, 3, 5, 8, 13… Dãy Fibonacci xuất hiện trong cánh hoa, vỏ ốc. Dãy số là gì?
+K Dãy số~hàm số xác định trên tập các số nguyên dương: u₁, u₂, u₃, …~🔢;Số hạng tổng quát~uₙ, số hạng thứ n~✍️;Cách cho dãy số~liệt kê, công thức số hạng tổng quát, truy hồi, mô tả~📋;Dãy số tăng (giảm)~uₙ₊₁ > uₙ (uₙ₊₁ < uₙ) với mọi n~📈;Dãy số bị chặn~vừa bị chặn trên vừa bị chặn dưới: m ≤ uₙ ≤ M~📏
+L Định nghĩa và cách cho dãy số::Cho bằng **công thức số hạng tổng quát** (uₙ = 2n + 1) hoặc **hệ thức truy hồi** (u₁ = 1, uₙ₊₁ = uₙ + 3).
+L Dãy số tăng, giảm, bị chặn::Xét **hiệu uₙ₊₁ − uₙ**: dương → tăng; âm → giảm. Bị chặn trên: uₙ ≤ M; bị chặn dưới: uₙ ≥ m.
+D dothi([],0,9,-0.3,2.2,[(n,round(1+1/n,3),'') for n in range(1,9)])|Các số hạng của dãy uₙ = 1 + 1/n giảm dần và tiến gần 1.
+V Xét tính tăng, giảm của uₙ = n/(n + 1).|uₙ₊₁ − uₙ = (n + 1)/(n + 2) − n/(n + 1) = 1/[(n + 1)(n + 2)] > 0.|Dãy số tăng.|all(PS(n+1,n+2)-PS(n,n+1)==PS(1,(n+1)*(n+2)) for n in range(1,9))
+V Dãy u₁ = 2, uₙ₊₁ = 3uₙ − 1. Tính u₄.|u₂ = 5; u₃ = 14; u₄ = 41.|41.
+M Dãy số nào là dãy số giảm?|uₙ = 5 − 2n;uₙ = 3n;uₙ = n²;uₙ = (−1)ⁿ|Hiệu uₙ₊₁ − uₙ = −2 < 0.
+M Dãy uₙ = 1/n|bị chặn;chỉ bị chặn dưới;không bị chặn;là dãy tăng|0 < 1/n ≤ 1.
+Y 2|a:2..5 ; b:1..9 ; n:4..12|Cho dãy số uₙ = {a}n² − {b}. Tính số hạng thứ {n}.|a*n*n-b|{a} · {n*n} − {b} = {a*n*n-b}.
+S Dãy Fibonacci: 1; 1; 2; 3; 5; 8; … Số hạng thứ 10 là bao nhiêu?|55|…; 13; 21; 34; 55.
+B 6|Hàng ghế sau hơn hàng trước 2 ghế: tổng số ghế của rạp hát tính thế nào thật nhanh?
+K Cấp số cộng~uₙ₊₁ = uₙ + d, d là công sai~➕;Số hạng tổng quát~uₙ = u₁ + (n − 1)d~✍️;Tính chất~uₖ = (uₖ₋₁ + uₖ₊₁)/2 (k ≥ 2)~⚖️;Tổng n số hạng đầu~Sₙ = n(u₁ + uₙ)/2 = n[2u₁ + (n − 1)d]/2~Σ
+L Định nghĩa, số hạng tổng quát::Từ số hạng thứ hai, mỗi số hạng bằng số hạng đứng ngay trước **cộng với d không đổi**. **uₙ = u₁ + (n − 1)d**.
+L Tổng n số hạng đầu::**Sₙ = n(u₁ + uₙ)/2 = (n/2)[2u₁ + (n − 1)d]**.
+W Tìm u₁ và d|Biểu diễn các dữ kiện theo u₁, d.//Giải hệ hai phương trình.
+V CSC có u₁ = 5, d = 3. Tính u₁₀ và S₁₀.|u₁₀ = 5 + 9·3 = 32.//S₁₀ = 10(5 + 32)/2 = 185.|32; 185.|sum(5+3*i for i in range(10))==185
+V CSC có u₃ = 7, u₇ = 19. Tìm u₁, d.|u₁ + 2d = 7; u₁ + 6d = 19 ⇒ 4d = 12.|d = 3, u₁ = 1.
+M Dãy nào là cấp số cộng?|1; 4; 7; 10;1; 2; 4; 8;1; 4; 9; 16;2; −2; 2; −2|Công sai 3.
+Y 2|a:-9..12 ; d:-5..7 ; n:8..25 ; ?a*d!=0 and a>0|Cấp số cộng có u₁ = {a}, d = {d}. Tính số hạng thứ {n}.|a+(n-1)*d|{a} + {n-1} · {(d)} = {a+(n-1)*d}.
+Y 1|a:1..9 ; d:2..6 ; n:10,20,30|Cấp số cộng có u₁ = {a}, d = {d}. Tính tổng {n} số hạng đầu.|n*(2*a+(n-1)*d)//2|{n}/2 · (2 · {a} + {n-1} · {d}) = {n*(2*a+(n-1)*d)//2}.
+S Rạp hát có 20 hàng ghế, hàng đầu 15 ghế, mỗi hàng sau hơn hàng trước 2 ghế. Có tất cả bao nhiêu ghế?|680|20(30 + 38)/2 = 680.|sum(15+2*i for i in range(20))==680
+B 7|Gấp đôi tờ giấy 42 lần sẽ dày tới Mặt Trăng! Đó là sức mạnh của cấp số nhân.
+K Cấp số nhân~uₙ₊₁ = uₙ·q, q là công bội~✖️;Số hạng tổng quát~uₙ = u₁·qⁿ⁻¹~✍️;Tính chất~uₖ² = uₖ₋₁·uₖ₊₁ (k ≥ 2)~⚖️;Tổng n số hạng đầu~Sₙ = u₁(1 − qⁿ)/(1 − q), q ≠ 1~Σ;q = 1~Sₙ = n·u₁~1️⃣
+L Định nghĩa, số hạng tổng quát::Từ số hạng thứ hai, mỗi số hạng bằng số hạng đứng ngay trước **nhân với q không đổi**. **uₙ = u₁·qⁿ⁻¹**.
+L Tổng n số hạng đầu::q ≠ 1: **Sₙ = u₁(1 − qⁿ)/(1 − q)**.
+V CSN có u₁ = 3, q = 2. Tính u₆ và S₆.|u₆ = 3·2⁵ = 96.//S₆ = 3(2⁶ − 1)/(2 − 1) = 189.|96; 189.|sum(3*2**i for i in range(6))==189
+V Dân số 2 triệu người, tăng 1% mỗi năm. Viết công thức dân số sau n năm.|Mỗi năm nhân với 1,01.|2·(1,01)ⁿ (triệu người).
+M Cấp số nhân 2; −6; 18; … có công bội|−3;3;−8;1/3|−6/2 = −3.
+M Dãy nào là cấp số nhân?|5; 10; 20; 40;5; 10; 15; 20;1; 4; 9; 16;3; 6; 9; 12|q = 2.
+Y 2|a:1..6 ; q:-3..3 ; n:4..7 ; ?q not in(0,1,-1)|Cấp số nhân có u₁ = {a}, q = {q}. Tính số hạng thứ {n}.|a*q**(n-1)|{a} · {(q)} mũ {n-1} = {a*q**(n-1)}.
+Y 1|a:1..5 ; q:2,3 ; n:4,5,6|Cấp số nhân có u₁ = {a}, q = {q}. Tính tổng {n} số hạng đầu.|a*(q**n-1)//(q-1)|{a} · ({q} mũ {n} − 1)/({q} − 1) = {a*(q**n-1)//(q-1)}.
+S Tìm x > 0 để 4; x; 9 theo thứ tự lập thành cấp số nhân.|6|x² = 36.
+B 8|Có 500 số đo chiều cao: hãy ghép chúng thành nhóm để dễ xử lí.
+K Mẫu số liệu ghép nhóm~cho dưới dạng bảng tần số của các nhóm số liệu~📋;Nhóm [a; b)~gồm các giá trị x với a ≤ x < b~📦;Độ dài nhóm~b − a~📏;Giá trị đại diện~x = (a + b)/2~🎯;Khi nào dùng~khi không thể thu thập số liệu chính xác hoặc có nhiều giá trị khác nhau~💡
+L Mẫu số liệu ghép nhóm::Mỗi nhóm có dạng **[a; b)**, a là đầu mút trái, b là đầu mút phải.
+D bang(['Thời gian (phút)','[0; 15)','[15; 30)','[30; 45)','[45; 60)'],[['Số học sinh','6','14','18','7']],[180,105,105,105,105],16)|Mẫu số liệu ghép nhóm về thời gian tự học.
+L Ghép nhóm mẫu số liệu::**Bước 1**: chia miền giá trị thành các nhóm không giao nhau, độ dài thường bằng nhau. **Bước 2**: đếm số giá trị của mỗi nhóm và lập bảng.
+V Theo bảng (6; 14; 18; 7): cỡ mẫu bằng bao nhiêu? Bao nhiêu học sinh tự học từ 30 phút trở lên?|n = 6 + 14 + 18 + 7 = 45.//18 + 7 = 25.|45; 25 học sinh.|6+14+18+7==45
+M Giá trị đại diện của nhóm [160; 170) là|165;160;170;10|(160 + 170)/2.
+M Số liệu 30 thuộc nhóm nào?|[30; 45);[15; 30);cả hai;không nhóm nào|Nhóm [15; 30) không chứa 30.
+Y 1|a:10..90 ; d:4,6,8,10|Tính giá trị đại diện của nhóm [{a}; {a+d}).|a+d//2|({a} + {a+d})/2 = {a+d//2}.
+S Mẫu có 4 nhóm độ dài 5, nhóm đầu là [40; 45). Đầu mút phải của nhóm cuối là bao nhiêu?|60|40 + 4·5 = 60.
+B 9|Từ bảng ghép nhóm vẫn ước lượng được số trung bình, trung vị và mốt.
+K Số trung bình~x̄ = (m₁x₁ + … + mₖxₖ)/n, xᵢ là giá trị đại diện~➗;Trung vị~Mₑ = aₚ + [(n/2 − (m₁ + … + mₚ₋₁))/mₚ]·(aₚ₊₁ − aₚ)~🎯;Tứ phân vị Q₁, Q₃~thay n/2 bằng n/4 và 3n/4~4️⃣;Mốt~Mₒ = aⱼ + [(mⱼ − mⱼ₋₁)/((mⱼ − mⱼ₋₁) + (mⱼ − mⱼ₊₁))]·h~👑
+L Số trung bình::Thay mỗi nhóm bằng **giá trị đại diện** rồi tính như mẫu không ghép nhóm.
+L Trung vị, tứ phân vị, mốt::Xác định **nhóm chứa trung vị** (nhóm đầu tiên có tần số tích lũy ≥ n/2) rồi áp dụng công thức. **Nhóm chứa mốt** là nhóm có tần số lớn nhất.
+D bang(['Nhóm','[0; 15)','[15; 30)','[30; 45)','[45; 60)'],[['Tần số','6','14','18','7'],['Giá trị đại diện','7,5','22,5','37,5','52,5'],['Tần số tích lũy','6','20','38','45']],[180,105,105,105,105],16)|Bảng chuẩn bị để tính các số đặc trưng.
+V Tính số trung bình của mẫu trên.|x̄ = (6·7,5 + 14·22,5 + 18·37,5 + 7·52,5)/45 = 1402,5/45.|≈ 31,17 phút.|abs((6*7.5+14*22.5+18*37.5+7*52.5)/45-31.1667)<1e-3
+V Tính trung vị và mốt của mẫu trên.|n/2 = 22,5 thuộc nhóm [30; 45): Mₑ = 30 + (22,5 − 20)/18·15 ≈ 32,08.//Mốt thuộc [30; 45): Mₒ = 30 + (18 − 14)/[(18 − 14) + (18 − 7)]·15 = 34.|Mₑ ≈ 32,08; Mₒ = 34.|abs(30+2.5/18*15-32.083)<1e-2 and 30+4/15*15==34
+M Nhóm chứa mốt là nhóm có|tần số lớn nhất;tần số nhỏ nhất;giá trị đại diện lớn nhất;độ dài lớn nhất|Theo định nghĩa.
+M Trong công thức số trung bình của mẫu ghép nhóm, xᵢ là|giá trị đại diện của nhóm thứ i;đầu mút trái;tần số;độ dài nhóm|xᵢ = (aᵢ + aᵢ₊₁)/2.
+S Mẫu ghép nhóm: [0; 10): 2; [10; 20): 5; [20; 30): 3. Tính số trung bình.|16|(2·5 + 5·15 + 3·25)/10 = 160/10.|(10+75+75)/10==16
+S Với mẫu ở câu trên ([0; 10): 2; [10; 20): 5; [20; 30): 3), tính mốt.|16|10 + 3/(3 + 2)·10 = 16.|10+3/5*10==16
+B 10|Chiếc ghế ba chân không bao giờ cập kênh: ba điểm không thẳng hàng xác định một mặt phẳng.
+K Ba điểm không thẳng hàng~có một và chỉ một mặt phẳng đi qua~🪑;Bốn cách xác định mặt phẳng~ba điểm không thẳng hàng; một đường và một điểm ngoài nó; hai đường cắt nhau; hai đường song song~4️⃣;Giao tuyến~đường thẳng chung của hai mặt phẳng phân biệt~✂️;Hình chóp S.A₁A₂…Aₙ~đỉnh S, đáy là đa giác, các mặt bên là tam giác~⛺;Tứ diện ABCD~4 đỉnh, 6 cạnh, 4 mặt tam giác~🔺
+L Các tính chất thừa nhận::Có một và chỉ một đường thẳng qua hai điểm phân biệt; có một và chỉ một mặt phẳng qua ba điểm không thẳng hàng.//Đường thẳng có hai điểm phân biệt thuộc mặt phẳng thì **nằm trong** mặt phẳng. Hai mặt phẳng phân biệt có điểm chung thì có **giao tuyến** qua điểm đó.
+D hh('S300,15 A130,195 B260,225 C510,185 D330,150','SA SB SC SD- AB BC CD- DA-')|Hình chóp S.ABCD: cạnh nhìn thấy vẽ nét liền, cạnh khuất vẽ nét đứt.
+L Hình chóp và hình tứ diện::Tìm **giao tuyến** của hai mặt phẳng: tìm hai điểm chung phân biệt.//Tìm **giao điểm** của d và (P): tìm giao của d với một đường thẳng nằm trong (P).
+W Tìm giao tuyến của hai mặt phẳng|Tìm điểm chung thứ nhất (thường có sẵn).//Tìm điểm chung thứ hai: giao của hai đường thẳng lần lượt nằm trong hai mặt phẳng.
+V Hình chóp S.ABCD, O = AC ∩ BD. Tìm giao tuyến của (SAC) và (SBD).|S là điểm chung thứ nhất.//O ∈ AC ⊂ (SAC), O ∈ BD ⊂ (SBD).|Giao tuyến là SO.
+M Yếu tố nào xác định duy nhất một mặt phẳng?|Hai đường thẳng cắt nhau;Hai điểm phân biệt;Ba điểm bất kì;Một đường thẳng|Một trong bốn cách xác định.
+M Hình tứ diện có bao nhiêu cạnh?|6;4;8;12|C(4, 2) = 6.
+S Hình chóp tứ giác có bao nhiêu mặt (kể cả đáy)?|5|4 mặt bên và 1 đáy.
+X Đúng hay sai?|Qua ba điểm không thẳng hàng có đúng một mặt phẳng. +Đ;Hai mặt phẳng phân biệt có thể có đúng một điểm chung. +S;Hai đường thẳng song song xác định một mặt phẳng. +Đ;Hình chóp tam giác cũng là hình tứ diện. +Đ|Hai mặt phẳng phân biệt có một điểm chung thì có cả một giao tuyến.
+B 11|Hai đường không cắt nhau trong không gian: song song hay chéo nhau?
+K Song song~đồng phẳng và không có điểm chung~⏸️;Chéo nhau~không cùng nằm trong bất kì mặt phẳng nào~✖️;Cắt nhau~có đúng một điểm chung~➕;Bắc cầu~hai đường phân biệt cùng song song với đường thứ ba thì song song với nhau~🔗;Định lí ba giao tuyến~ba mặt phẳng đôi một cắt nhau theo ba giao tuyến: đồng quy hoặc đôi một song song~3️⃣
+L Vị trí tương đối của hai đường thẳng::**Đồng phẳng**: cắt nhau, song song, trùng nhau. **Không đồng phẳng**: chéo nhau.
+D hh("A150,200 B390,200 C500,140 D260,140 E150,80 F390,80 G500,20 H260,20",'AB BC CD- DA- EF FG GH HE AE BF CG DH-')|Trong hình hộp: AB // EF; AB và CG chéo nhau.
+L Tính chất::Qua điểm ngoài đường thẳng có **đúng một** đường thẳng song song.//**Hệ quả**: hai mặt phẳng chứa hai đường thẳng song song thì giao tuyến (nếu có) **song song** với hai đường đó hoặc trùng một trong hai.
+V Hình chóp S.ABCD có đáy là hình bình hành. Tìm giao tuyến của (SAB) và (SCD).|S là điểm chung; AB // CD.//Giao tuyến qua S và song song với AB, CD.|Đường thẳng qua S, song song với AB.
+V Tứ diện ABCD, M, N là trung điểm AB, AC. Chứng minh MN song song với giao tuyến của (DMN) và (DBC).|MN là đường trung bình của △ABC ⇒ MN // BC.//(DMN) ⊃ MN, (DBC) ⊃ BC, có điểm chung D.|Giao tuyến qua D song song với MN và BC.
+M Hai đường thẳng không có điểm chung thì|song song hoặc chéo nhau;song song;chéo nhau;trùng nhau|Còn tùy chúng có đồng phẳng hay không.
+M Tứ diện ABCD, hai đường thẳng AB và CD|chéo nhau;song song;cắt nhau;trùng nhau|Nếu đồng phẳng thì A, B, C, D đồng phẳng, vô lí.
+S Tứ diện ABCD có bao nhiêu cặp cạnh chéo nhau?|3|AB và CD, AC và BD, AD và BC.
+X Đúng hay sai?|Hai đường thẳng chéo nhau thì không có điểm chung. +Đ;Hai đường thẳng cùng song song với đường thứ ba thì có thể chéo nhau. +S;Hai đường thẳng song song thì đồng phẳng. +Đ;Hai đường thẳng nằm trên hai mặt phẳng khác nhau thì chéo nhau. +S|Chúng vẫn có thể song song hoặc cắt nhau.
+B 12|Bóng đèn tuýp song song với trần nhà: làm sao chứng minh?
+K Đường thẳng song song mặt phẳng~không có điểm chung với mặt phẳng~⏸️;Dấu hiệu nhận biết~a ⊄ (P), a // b, b ⊂ (P) thì a // (P)~✅;Tính chất 1~a // (P), (Q) ⊃ a cắt (P) theo giao tuyến b thì a // b~🔗;Tính chất 2~hai mặt phẳng cắt nhau cùng song song với a thì giao tuyến song song với a~✂️
+L Điều kiện để đường thẳng song song với mặt phẳng::Nếu **a không nằm trong (P)** và **a song song với một đường thẳng b nằm trong (P)** thì **a // (P)**.
+D hh('S300,15 A130,200 B400,200 C500,150 D230,150 M215,108 N350,108','SA SB SC SD- AB BC CD- DA- MN',dam='MN',k='SM1 MA1 SN2 NB2')|M, N là trung điểm SA, SB: MN // AB nên MN // (ABCD).
+L Tính chất::Nếu a // (P) và mặt phẳng (Q) chứa a, cắt (P) theo giao tuyến b thì **a // b**.
+V Hình chóp S.ABCD đáy là hình bình hành, M, N là trung điểm SA, SB. Chứng minh MN // (SCD).|MN là đường trung bình △SAB ⇒ MN // AB.//AB // CD ⇒ MN // CD, CD ⊂ (SCD), MN ⊄ (SCD).|MN // (SCD).
+V Tứ diện ABCD, G là trọng tâm △ABD, M trên BC với BM = 2MC. Chứng minh MG // (ACD).|Gọi N là trung điểm AD: BG = ⅔BN ⇒ BG/BN = 2/3 = BM/BC.//Trong △BCN: MG // CN ⊂ (ACD).|MG // (ACD).
+M Để chứng minh a // (P) (a ⊄ (P)) ta chỉ cần chứng minh|a song song với một đường thẳng nằm trong (P);a vuông góc với (P);a cắt (P);a chéo với mọi đường trong (P)|Dấu hiệu nhận biết.
+M Đường thẳng song song với mặt phẳng có số điểm chung với mặt phẳng là|0;1;2;vô số|Theo định nghĩa.
+X Hình chóp S.ABCD đáy là hình bình hành tâm O, M là trung điểm SC. Đúng hay sai?|OM // SA. +Đ;OM // (SAB). +Đ;SA // (MBD). +Đ;OM // (SBC). +S|OM có điểm M thuộc (SBC).
+S Tứ diện ABCD, M, N là trung điểm AB, AC, BC = 10. Tính MN.|5|Đường trung bình.
+B 13|Các tầng của tòa nhà, các ngăn kệ sách là những mặt phẳng song song.
+K Hai mặt phẳng song song~không có điểm chung~⏸️;Dấu hiệu nhận biết~(P) chứa hai đường cắt nhau cùng song song với (Q) thì (P) // (Q)~✅;Tính chất~một mặt phẳng cắt hai mặt phẳng song song theo hai giao tuyến song song~✂️;Định lí Thalès~ba mặt phẳng đôi một song song chắn trên hai cát tuyến các đoạn tương ứng tỉ lệ~📏;Hình lăng trụ, hình hộp~hai đáy nằm trên hai mặt phẳng song song; hình hộp có đáy là hình bình hành~📦
+L Điều kiện để hai mặt phẳng song song::Nếu (P) chứa **hai đường thẳng cắt nhau** và chúng cùng **song song với (Q)** thì **(P) // (Q)**.
+D hh("A180,215 B330,235 C470,190 D180,95 E330,115 F470,70",'AB BC CA- DE EF FD AD BE CF')|Hình lăng trụ tam giác ABC.DEF: (ABC) // (DEF).
+L Định lí Thalès và hình lăng trụ::Hình lăng trụ: các cạnh bên **song song và bằng nhau**, các mặt bên là **hình bình hành**. Hình hộp có 6 mặt là hình bình hành, 4 đường chéo đồng quy tại trung điểm mỗi đường.
+V Hình chóp S.ABC, M, N, P là trung điểm SA, SB, SC. Chứng minh (MNP) // (ABC).|MN // AB, NP // BC ⇒ MN, NP cùng song song với (ABC).//MN và NP cắt nhau tại N.|(MNP) // (ABC).
+M Cho (P) // (Q), (R) cắt (P), (Q) theo hai giao tuyến a, b. Khi đó|a // b;a cắt b;a chéo b;a ⊥ b|Tính chất.
+M Hình hộp có bao nhiêu mặt?|6;4;8;12|2 đáy và 4 mặt bên.
+Y 1|a:2..6 ; b:3..9 ; k:2..4 ; ?a!=b|Ba mặt phẳng đôi một song song cắt hai đường thẳng d, d' lần lượt tại A, B, C và A', B', C'. Biết AB = {a}, BC = {b}, A'B' = {a*k}. Tính B'C'.|b*k|AB/BC = A'B'/B'C' ⇒ B'C' = {a*k} · {b}/{a} = {b*k}.
+X Đúng hay sai?|Hai mặt phẳng phân biệt cùng song song với mặt phẳng thứ ba thì song song với nhau. +Đ;Nếu (P) chứa một đường thẳng song song với (Q) thì (P) // (Q). +S;Các mặt bên của hình lăng trụ là hình bình hành. +Đ;Mọi đường thẳng nằm trong (P) đều song song với (Q) nếu (P) // (Q). +Đ|Cần hai đường thẳng cắt nhau.
+B 14|Bóng của khung cửa sổ in trên nền nhà dưới nắng: phép chiếu song song.
+K Phép chiếu song song~M ↦ M' là giao của (P) với đường thẳng qua M song song với phương chiếu l~☀️;Tính chất~biến ba điểm thẳng hàng thành ba điểm thẳng hàng, giữ thứ tự~📏;Hai đường song song~thành hai đường song song hoặc trùng nhau~⏸️;Tỉ số~giữ nguyên tỉ số hai đoạn thẳng cùng nằm trên một đường hoặc trên hai đường song song~⚖️;Hình biểu diễn~hình vẽ (hình chiếu song song) của một hình không gian lên mặt phẳng~🖼️
+L Phép chiếu song song và tính chất::Phép chiếu **không** nhất thiết giữ nguyên **độ dài, số đo góc**.
+D hh("A170,30 B330,50 C420,20 D230,160 E390,180 F480,150 p100,130 q560,130 r600,220 s60,220",'AB BC CA DE EF FD AD- BE- CF- pq qr rs sp')|Tam giác DEF là hình chiếu song song của tam giác ABC lên mặt phẳng.
+L Hình biểu diễn của hình không gian::Hình vuông, chữ nhật, thoi, bình hành biểu diễn bởi **hình bình hành** tùy ý; tam giác bất kì, vuông, đều biểu diễn bởi **tam giác** tùy ý; hình tròn biểu diễn bởi hình **elip**.
+V Hình chiếu song song của trung điểm M của AB là điểm nào trên A'B'?|Phép chiếu giữ nguyên tỉ số trên cùng một đường thẳng: M'A'/M'B' = MA/MB = 1.|Trung điểm của A'B'.
+M Hình biểu diễn của hình vuông qua phép chiếu song song thường là|hình bình hành;hình thang không là hình bình hành;hình tròn;tam giác|Các cạnh song song vẫn song song.
+M Tính chất nào không được bảo toàn qua phép chiếu song song?|Số đo góc;Tính thẳng hàng;Tính song song (hoặc trùng);Tỉ số hai đoạn trên cùng đường thẳng|Góc có thể thay đổi.
+S C nằm trên đoạn AB với AC = 2, CB = 3. Hình chiếu song song A'C' = 4. Tính C'B'.|6|A'C'/C'B' = 2/3.
+X Đúng hay sai?|Hình chiếu của đường thẳng (không cùng phương chiếu) là đường thẳng. +Đ;Hình chiếu của hai đường thẳng cắt nhau có thể song song. +S;Hình chiếu của tam giác đều có thể là tam giác thường. +Đ;Hình biểu diễn của hình tròn là hình elip (hoặc hình tròn). +Đ|Điểm chung có hình chiếu cũng là điểm chung.
+B 15|1/2 + 1/4 + 1/8 + … cộng mãi mãi mà chỉ bằng 1. Vì sao?
+K lim uₙ = 0~∣uₙ∣ nhỏ hơn số dương bé tùy ý, kể từ một số hạng nào đó~0️⃣;lim uₙ = a~nếu lim (uₙ − a) = 0~🎯;Giới hạn cơ bản~lim 1/nᵏ = 0 (k nguyên dương)；lim qⁿ = 0 nếu ∣q∣ < 1~✅;Tổng CSN lùi vô hạn~S = u₁/(1 − q), ∣q∣ < 1~♾️;Giới hạn vô cực~lim nᵏ = +∞；lim qⁿ = +∞ nếu q > 1~🚀
+L Giới hạn hữu hạn của dãy số::Các quy tắc: lim(uₙ ± vₙ) = a ± b; lim(uₙvₙ) = ab; lim(uₙ/vₙ) = a/b (b ≠ 0).
+L Tổng của cấp số nhân lùi vô hạn::**S = u₁ + u₁q + u₁q² + … = u₁/(1 − q)** với ∣q∣ < 1.
+D thanh_ps([(1,2,'1/2'),(3,4,'1/2 + 1/4'),(7,8,'1/2 + 1/4 + 1/8')])|Tổng 1/2 + 1/4 + 1/8 + … tiến dần đến 1.
+W Tính lim của phân thức theo n|Chia cả tử và mẫu cho lũy thừa cao nhất của n.//Dùng lim 1/nᵏ = 0.
+V Tính lim (3n² + 2n − 1)/(2n² + 5).|Chia tử và mẫu cho n²: (3 + 2/n − 1/n²)/(2 + 5/n²).|3/2.|abs((3e12+2e6-1)/(2e12+5)-1.5)<1e-5
+V Viết 0,(6) dưới dạng phân số.|0,666… = 6/10 + 6/100 + … = (6/10)/(1 − 1/10).|2/3.|PS(6,10)/(1-PS(1,10))==PS(2,3)
+M lim (1/3)ⁿ bằng|0;1;+∞;1/3|∣1/3∣ < 1.
+M lim (n² − n) bằng|+∞;−∞;0;1|= lim n²(1 − 1/n).
+Y 2|a:1..9 ; b:1..9 ; c:1..9 ; d:2..7 ; ?a!=d|Tính lim ({a}n + {b})/({d}n + {c}) khi n → +∞.|PS(a,d)|Chia tử và mẫu cho n: giới hạn bằng {a}/{d} = {PS(a,d)}.
+Y 1|a:1..9 ; q:2..6|Tính tổng của cấp số nhân lùi vô hạn có u₁ = {a}, công bội 1/{q}.|PS(a*q,q-1)|S = {a}/(1 − 1/{q}) = {PS(a*q,q-1)}.
+B 16|x tiến dần đến 2 nhưng không bao giờ bằng 2: f(x) sẽ tiến về đâu?
+K Giới hạn tại x₀~lim f(x) = L khi x → x₀~🎯;Giới hạn một bên~x → x₀⁺ (bên phải), x → x₀⁻ (bên trái)~↔️;Tồn tại giới hạn~khi hai giới hạn một bên bằng nhau~✅;Giới hạn tại vô cực~lim c/xᵏ = 0 khi x → ±∞~♾️;Dạng 0/0~phân tích thành nhân tử hoặc nhân liên hợp để khử~🧹
+L Giới hạn hữu hạn của hàm số tại một điểm::lim (x → x₀) f(x) = L ⇔ giới hạn **trái** = giới hạn **phải** = L.//Với đa thức, phân thức xác định tại x₀: giới hạn bằng **f(x₀)**.
+D dothi([('x+1 if abs(x-1)>0.06 else None','y = (x² − 1)/(x − 1)','lam')],-2,4,-1,5,[(1,2,'(1; 2)')])|Hàm số không xác định tại x = 1 nhưng có giới hạn bằng 2 khi x → 1.
+L Giới hạn tại vô cực, giới hạn vô cực::Dạng ∞/∞: chia cả tử và mẫu cho **lũy thừa cao nhất** của x.//lim 1/(x − a) = +∞ khi x → a⁺; = −∞ khi x → a⁻.
+W Khử dạng vô định 0/0|Phân tích tử và mẫu, rút gọn nhân tử (x − x₀).//Có căn: nhân với biểu thức liên hợp.
+V Tính lim (x² − 5x + 6)/(x − 2) khi x → 2.|= lim (x − 2)(x − 3)/(x − 2) = lim (x − 3).|−1.
+V Tính lim (√(x + 3) − 2)/(x − 1) khi x → 1.|Nhân liên hợp: = lim (x − 1)/[(x − 1)(√(x + 3) + 2)].//= 1/(√4 + 2).|1/4.|abs((sqrt(4.000001)-2)/.000001-.25)<1e-3
+M lim (2x² + 1)/(x² − 3) khi x → +∞ bằng|2;+∞;−1/3;0|Chia cho x².
+M lim 1/(x − 3) khi x → 3⁻ bằng|−∞;+∞;0;3|x − 3 < 0 và dần tới 0.
+Y 2|a:-6..7 ; b:-6..7 ; ?a!=b and a*b!=0 and a>0 and b>0|Tính giới hạn của (x² − {a+b}x + {a*b})/(x − {a}) khi x → {a}.|a-b|= lim (x − {b}) = {a} − {b} = {a-b}.
+S Tính lim (x² + 3x) khi x → 2.|10|4 + 6 = 10.
+B 17|Vẽ một đường mà không nhấc bút: hình ảnh của hàm số liên tục.
+K Liên tục tại x₀~lim f(x) = f(x₀) khi x → x₀~✅;Gián đoạn tại x₀~không liên tục tại x₀~❌;Hàm liên tục trên ℝ~đa thức, sin x, cos x~〰️;Hàm liên tục trên từng khoảng xác định~phân thức, tan x, cot x, căn thức~📈;Tồn tại nghiệm~f liên tục trên [a; b], f(a)·f(b) < 0 thì có c ∈ (a; b) để f(c) = 0~🎯
+L Hàm số liên tục tại một điểm, trên một khoảng::Kiểm tra: f(x₀) xác định; tính lim f(x); so sánh **lim f(x) = f(x₀)**.
+D dothi([('x/2+1 if x<1 else None','','lam'),('x/2+2.5 if x>=1 else None','','lam')],-3,5,-1,6,[(1,3,'')])|Đồ thị bị đứt tại x = 1: hàm số gián đoạn tại x = 1.
+L Một số tính chất cơ bản::Tổng, hiệu, tích, thương (mẫu khác 0) của các hàm liên tục là **hàm liên tục**.
+O Các bước xét tính liên tục của f(x) tại x₀:|Tính f(x₀);Tính giới hạn của f(x) khi x → x₀ (hai bên nếu cần);So sánh giới hạn với f(x₀);Kết luận|f(x₀) – giới hạn – so sánh – kết luận.
+V Tìm m để f(x) = (x² − 4)/(x − 2) khi x ≠ 2, f(2) = m liên tục tại x = 2.|lim f(x) = lim (x + 2) = 4.|m = 4.
+V Chứng minh x³ − 3x + 1 = 0 có nghiệm trong (0; 1).|f liên tục trên [0; 1]; f(0) = 1, f(1) = −1.//f(0)·f(1) < 0.|Có ít nhất một nghiệm trong (0; 1).|1*(1-3+1)<0
+M Hàm số nào liên tục trên ℝ?|y = x³ − 2x + 1;y = 1/x;y = tan x;y = √x|Đa thức liên tục trên ℝ.
+M Hàm số y = (x + 1)/(x − 3) gián đoạn tại|x = 3;x = −1;x = 0;x = −3|Không xác định tại x = 3.
+Y 2|a:2..9|Tìm m để hàm số f(x) = (x² − {a*a})/(x − {a}) khi x ≠ {a}, f({a}) = m liên tục tại x = {a}.|2*a|lim (x + {a}) = {2*a}.
+S Tìm a để f(x) = 2x + a (x ≤ 1), f(x) = x² + 5 (x > 1) liên tục tại x = 1.|4|2 + a = 6 ⇒ a = 4.
+B 18|2 mũ 3 thì dễ, còn 2 mũ √3 là gì? Mở rộng lũy thừa đến số mũ thực.
+K Số mũ nguyên âm~a⁻ⁿ = 1/aⁿ (a ≠ 0)~➖;Căn bậc n~ⁿ√a = b ⇔ bⁿ = a (n lẻ hoặc a ≥ 0)~√;Số mũ hữu tỉ~a^(m/n) = ⁿ√(aᵐ), a > 0~➗;Nhân, chia cùng cơ số~aᵅ·aᵝ = aᵅ⁺ᵝ；aᵅ : aᵝ = aᵅ⁻ᵝ~✖️;Lũy thừa của lũy thừa~(aᵅ)ᵝ = aᵅᵝ~🔝
+L Lũy thừa với số mũ nguyên, hữu tỉ::a⁰ = 1; a⁻ⁿ = 1/aⁿ; **a^(m/n) = ⁿ√(aᵐ)** với a > 0.
+L Lũy thừa với số mũ thực::Có đầy đủ tính chất như số mũ nguyên. Nếu **a > 1**: aᵅ > aᵝ ⇔ α > β. Nếu **0 < a < 1**: aᵅ > aᵝ ⇔ α < β.
+V Tính 8^(2/3) + 16^(−1/4).|8^(2/3) = (2³)^(2/3) = 2² = 4.//16^(−1/4) = 2⁻¹ = 1/2.|9/2.|abs(8**(2/3)+16**(-1/4)-4.5)<1e-9
+V Rút gọn a^(1/3)·√a (a > 0).|= a^(1/3)·a^(1/2) = a^(1/3 + 1/2).|a^(5/6).|PS(1,3)+PS(1,2)==PS(5,6)
+M 27^(1/3) bằng|3;9;81;1/3|³√27 = 3.
+M So sánh 0,7^(√2) và 0,7^(1,5):|0,7^(√2) > 0,7^(1,5);0,7^(√2) < 0,7^(1,5);bằng nhau;không so sánh được|0 < 0,7 < 1 và √2 < 1,5.|.7**sqrt(2)>.7**1.5
+Y 2|a:2,3,4,5 ; n:2,3 ; m:1,2,3|Tính {a**n}^({m}/{n}).|a**m|{a**n} = {a} mũ {n} nên kết quả {a} mũ {m} = {a**m}.
+S Tính (1/2)⁻³.|8|2³ = 8.
+S Tính ³√(−64).|−4|(−4)³ = −64.
+B 19|Độ pH, độ Richter, đề-xi-ben đều dùng lôgarit để “nén” những con số quá lớn hoặc quá nhỏ.
+K Định nghĩa~log_a M = α ⇔ aᵅ = M (a > 0, a ≠ 1, M > 0)~🔑;Lôgarit của tích~log_a(MN) = log_a M + log_a N~➕;Lôgarit của thương~log_a(M/N) = log_a M − log_a N~➖;Lôgarit của lũy thừa~log_a Mᵅ = α·log_a M~✖️;Đổi cơ số~log_a M = log_b M/log_b a~🔄;Lôgarit thập phân, tự nhiên~log M (cơ số 10)；ln M (cơ số e ≈ 2,718)~🌱
+L Khái niệm lôgarit::log_a 1 = 0; log_a a = 1; **a^(log_a M) = M**; log_a aᵅ = α.
+L Tính chất của lôgarit::Tích thành **tổng**, thương thành **hiệu**, lũy thừa thành **tích**. log_a b = 1/log_b a.
+V Tính log₂ 32; log₃ (1/9); log 1000.|2⁵ = 32; 3⁻² = 1/9; 10³ = 1000.|5; −2; 3.
+V Tính log₆ 4 + log₆ 9.|= log₆ (4·9) = log₆ 36.|2.
+M log₅ 125 bằng|3;25;5;2|5³ = 125.
+M Với a, b > 0, log(a²b) bằng|2log a + log b;2log a·log b;(log a + log b)²;2(log a + log b)|Lôgarit của tích và lũy thừa.
+Y 2|a:2,3,4,5,7 ; n:2..4|Tính lôgarit cơ số {a} của {a**n}.|n|{a} mũ {n} = {a**n}.
+S Cho log₂ 3 = a. Biểu diễn log₂ 24 = m + a. Tìm m.|3|log₂ (8·3) = 3 + log₂ 3.
+S Nồng độ H⁺ của dung dịch là 10⁻³ mol/L. Tính pH = −log[H⁺].|3|−log 10⁻³ = 3.
+B 20|Lãi kép tăng theo hàm số mũ, đồ thị vọt lên như tên lửa.
+K y = aˣ (0 < a ≠ 1)~D = ℝ, tập giá trị (0; +∞), qua (0; 1)~🚀;y = log_a x~D = (0; +∞), tập giá trị ℝ, qua (1; 0)~🌱;a > 1~cả hai hàm số đồng biến~📈;0 < a < 1~cả hai hàm số nghịch biến~📉;Quan hệ~đồ thị y = aˣ và y = log_a x đối xứng qua đường thẳng y = x~🪞
+L Hàm số mũ::Đồ thị nằm **phía trên trục hoành**, luôn đi qua **(0; 1)** và (1; a).
+D dothi([('2**x','y = 2ˣ','lam'),('log(x)/log(2) if x>0 else None','y = log₂ x','do')],-4,6,-4,6,[(0,1,''),(1,0,'')])|Đồ thị y = 2ˣ và y = log₂ x đối xứng nhau qua đường thẳng y = x.
+L Hàm số lôgarit::Đồ thị nằm **bên phải trục tung**, luôn đi qua **(1; 0)** và (a; 1). log_a f(x) xác định khi **f(x) > 0**.
+V Tìm tập xác định của y = log₃ (2x − 6).|2x − 6 > 0 ⇔ x > 3.|D = (3; +∞).
+V Gửi 100 triệu đồng, lãi kép 6%/năm. Tính số tiền sau 5 năm.|100·(1,06)⁵ ≈ 133,82.|Khoảng 133,82 triệu đồng.|abs(100*1.06**5-133.82)<.01
+M Hàm số nào nghịch biến trên ℝ?|y = (1/3)ˣ;y = 3ˣ;y = eˣ;y = (√2)ˣ|0 < 1/3 < 1.
+M Đồ thị y = aˣ luôn đi qua điểm|(0; 1);(1; 0);(0; 0);(1; 1)|a⁰ = 1.
+Y 1|a:2,3,5 ; x:-3..4 ; ?x!=0|Cho f(x) = {a}ˣ. Tính f({x}).|PS(a)**x|{a} mũ {x} = {PS(a)**x}.
+S Hàm số y = log(5 − x) xác định với bao nhiêu số nguyên dương x?|4|x < 5: x = 1; 2; 3; 4.
+B 21|Bao nhiêu năm thì tiền gửi tăng gấp đôi? Hãy giải một phương trình mũ.
+K aˣ = b (b > 0)~x = log_a b；nếu b ≤ 0 thì vô nghiệm~🔑;log_a x = b~x = aᵇ~🌱;Đưa về cùng cơ số~a^f(x) = a^g(x) ⇔ f(x) = g(x)~🟰;Bất phương trình, a > 1~giữ nguyên chiều~✅;Bất phương trình, 0 < a < 1~đổi chiều~🔄;Điều kiện~biểu thức trong lôgarit phải dương~⚠️
+L Phương trình mũ, lôgarit cơ bản::aˣ = b ⇔ x = log_a b (b > 0). log_a x = b ⇔ x = aᵇ. **log_a f(x) = log_a g(x)** ⇔ f(x) = g(x) với f(x) > 0 (hoặc g(x) > 0).
+L Bất phương trình mũ, lôgarit cơ bản::a > 1: aˣ > b ⇔ x > log_a b; log_a x > b ⇔ x > aᵇ. **0 < a < 1: đổi chiều** và nhớ điều kiện x > 0 với lôgarit.
+V Giải phương trình 3^(2x − 1) = 27.|3^(2x − 1) = 3³ ⇒ 2x − 1 = 3.|x = 2.
+V Giải phương trình log₂ (x − 1) + log₂ (x + 1) = 3.|Điều kiện x > 1: log₂ (x² − 1) = 3 ⇒ x² = 9.//x = 3 (nhận), x = −3 (loại).|x = 3.|(3-1)*(3+1)==8
+V Giải bất phương trình (1/2)ˣ > 8.|(1/2)ˣ > (1/2)⁻³, cơ số nhỏ hơn 1 nên đổi chiều.|x < −3.
+M Nghiệm của log₅ x = 2 là|x = 25;x = 10;x = 32;x = 7|5² = 25.
+M Tập nghiệm của log₂ x < 3 là|(0; 8);(−∞; 8);(0; 6);(8; +∞)|Điều kiện x > 0.
+Y 1|a:2,3,5 ; n:2..4 ; b:1..5|Giải phương trình {a}^(x − {b}) = {a**n}.|n+b|x − {b} = {n} ⇒ x = {n+b}.
+Y 1|a:2,3,4,5 ; n:1,2,3 ; b:1..9|Giải phương trình log cơ số {a} của (x − {b}) bằng {n}.|a**n+b|x − {b} = {a} mũ {n} = {a**n} ⇒ x = {a**n+b}.
+S Gửi tiền lãi kép 7%/năm. Sau ít nhất bao nhiêu năm (số nguyên) số tiền tăng hơn gấp đôi?|11|1,07ⁿ > 2 ⇒ n > log₁,₀₇ 2 ≈ 10,24.|1.07**10<2<1.07**11
+B 22|Hai đường thẳng chéo nhau vẫn có thể vuông góc. Đo góc giữa chúng thế nào?
+K Góc giữa hai đường thẳng m, n~góc giữa a, b cùng đi qua O với a // m, b // n~📐;Khoảng giá trị~từ 0° đến 90°~📏;Hai đường thẳng vuông góc~góc giữa chúng bằng 90°~⊥;Tính chất~a // b và c ⊥ a thì c ⊥ b~🔗
+L Góc giữa hai đường thẳng::Chọn điểm O thích hợp (có thể thuộc m), kẻ đường song song với n, rồi tính góc trong **tam giác**.
+D hh("A150,200 B390,200 C500,140 D260,140 E150,80 F390,80 G500,20 H260,20",'AB BC CD- DA- EF FG GH HE AE BF CG DH- FH AC-',dam='FH AC')|Hình lập phương ABCD.EFGH: FH // BD nên góc giữa AC và FH bằng góc giữa AC và BD, bằng 90°.
+L Hai đường thẳng vuông góc::Hai đường thẳng vuông góc có thể **cắt nhau hoặc chéo nhau**.
+V Hình lập phương ABCD.A'B'C'D'. Tính góc giữa AB và B'C'.|B'C' // BC, AB ⊥ BC.|90°.
+V Hình lập phương ABCD.A'B'C'D'. Tính góc giữa AC và A'B.|A'B // D'C ⇒ góc cần tìm là góc ACD'.//△ACD' đều (ba cạnh là ba đường chéo của ba mặt).|60°.
+M Hình lập phương ABCD.A'B'C'D', góc giữa AB và A'C' là|45°;90°;60°;30°|A'C' // AC, góc BAC = 45°.
+M Trong không gian, a ⊥ c và b ⊥ c thì|chưa kết luận được vị trí của a và b;a // b;a ⊥ b;a cắt b|a, b có thể song song, cắt nhau hoặc chéo nhau.
+S Tứ diện đều ABCD, góc giữa AB và CD bằng bao nhiêu độ?|90|Hai cạnh đối của tứ diện đều vuông góc với nhau.
+S Hình chóp S.ABCD đáy là hình vuông, SA = SB = AB. Góc giữa SA và CD bằng bao nhiêu độ?|60|CD // AB, △SAB đều.
+B 23|Cột cờ dựng đứng vuông góc với sân: vuông góc với mọi đường thẳng trên sân đi qua chân cột.
+K Định nghĩa~d ⊥ (P) khi d vuông góc với mọi đường thẳng nằm trong (P)~🏳️;Dấu hiệu nhận biết~d vuông góc với hai đường thẳng cắt nhau trong (P) thì d ⊥ (P)~✅;a // b, a ⊥ (P)~thì b ⊥ (P)~🔗;Cùng vuông góc với một mặt phẳng~hai đường thẳng phân biệt cùng vuông góc với (P) thì song song~⏸️;Mặt phẳng trung trực~vuông góc với đoạn thẳng tại trung điểm~⚖️
+L Đường thẳng vuông góc với mặt phẳng::Nếu d vuông góc với **hai đường thẳng cắt nhau** thuộc (P) thì **d ⊥ (P)**.
+D hh('S170,20 A170,170 B300,225 C470,170','SA SB SC AB BC AC-',g='SAC SAB',dam='SA')|SA ⊥ (ABC) nên SA ⊥ AB, SA ⊥ AC, SA ⊥ BC.
+L Liên hệ giữa song song và vuông góc::a ⊥ (P), (P) // (Q) ⇒ a ⊥ (Q). a ⊥ (P), a ⊥ (Q), (P) ≠ (Q) ⇒ (P) // (Q).
+W Chứng minh hai đường thẳng vuông góc|Chứng minh đường này vuông góc với mặt phẳng chứa đường kia.
+V Hình chóp S.ABC có SA ⊥ (ABC), △ABC vuông tại B. Chứng minh BC ⊥ (SAB).|BC ⊥ AB (△ABC vuông tại B).//BC ⊥ SA (SA ⊥ (ABC)).//AB và SA cắt nhau trong (SAB).|BC ⊥ (SAB).
+V Hình chóp S.ABCD có đáy là hình vuông, SA ⊥ (ABCD). Chứng minh BD ⊥ (SAC).|BD ⊥ AC (hai đường chéo hình vuông); BD ⊥ SA.|BD ⊥ (SAC).
+M Để d ⊥ (P), cần d vuông góc với|hai đường thẳng cắt nhau trong (P);hai đường thẳng song song trong (P);một đường thẳng trong (P);hai đường thẳng bất kì trong (P)|Dấu hiệu nhận biết.
+M SA ⊥ (ABCD), ABCD là hình chữ nhật. Khẳng định nào sai?|SA ⊥ SC;SA ⊥ BC;CD ⊥ (SAD);BC ⊥ (SAB)|△SAC vuông tại A nên góc ASC nhọn.
+X Đúng hay sai?|Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song. +Đ;Hai mặt phẳng phân biệt cùng vuông góc với một đường thẳng thì song song. +Đ;Đường thẳng vuông góc với một đường trong (P) thì vuông góc với (P). +S;Có đúng một mặt phẳng qua một điểm và vuông góc với một đường thẳng cho trước. +Đ|Cần hai đường thẳng cắt nhau.
+S SA ⊥ (ABC), SA = 3, AB = 4. Tính SB.|5|△SAB vuông tại A.
+B 24|Giữa trưa, bóng của cây trên mặt đất chính là hình chiếu vuông góc.
+K Phép chiếu vuông góc~phép chiếu song song với phương chiếu vuông góc với mặt phẳng chiếu~☀️;Định lí ba đường vuông góc~a ⊂ (P), b không vuông góc với (P), b' là hình chiếu của b: a ⊥ b ⇔ a ⊥ b'~3️⃣;Góc giữa đường thẳng và mặt phẳng~góc giữa đường thẳng và hình chiếu của nó trên mặt phẳng~📐;d ⊥ (P)~góc bằng 90°~⊥
+L Phép chiếu vuông góc::Hình chiếu của S trên (ABC) là **chân đường vuông góc** kẻ từ S.
+D hh('S200,20 A200,190 B460,190','SA AB SB',g='SAB',v='SBA1',dam='AB')|SA ⊥ (P) tại A: hình chiếu của SB trên (P) là AB, góc giữa SB và (P) là góc SBA.
+L Góc giữa đường thẳng và mặt phẳng::Từ **0° đến 90°**. Các bước: tìm hình chiếu của đường thẳng → xác định góc → tính trong tam giác vuông.
+O Các bước xác định góc giữa SB và (P):|Tìm hình chiếu vuông góc H của S trên (P);Kết luận HB là hình chiếu của SB trên (P);Góc cần tìm là góc SBH;Tính góc trong tam giác vuông SHB|Hình chiếu – góc – tính.
+V Hình chóp S.ABCD đáy là hình vuông cạnh a, SA ⊥ (ABCD), SA = a√2. Tính góc giữa SC và (ABCD).|Hình chiếu của SC là AC = a√2.//tan SCA = SA/AC = 1.|45°.
+M SA ⊥ (ABC). Góc giữa SC và (ABC) là góc|SCA;SAC;ASC;SCB|Hình chiếu của SC là AC.
+M SA ⊥ (ABC), SA = AB√3. Góc giữa SB và (ABC) bằng|60°;30°;45°;90°|tan SBA = √3.
+S Đường thẳng d song song với (P). Góc giữa d và (P) bằng bao nhiêu độ?|0|Quy ước.
+S SO ⊥ (ABCD) tại O, SO = 4, OA = 4. Góc giữa SA và (ABCD) bằng bao nhiêu độ?|45|tan = 1.
+B 25|Bức tường vuông góc với sàn nhà. Góc giữa hai mặt phẳng được định nghĩa ra sao?
+K Góc giữa hai mặt phẳng~góc giữa hai đường thẳng lần lượt vuông góc với hai mặt phẳng đó~📐;Cách xác định~trong mỗi mặt phẳng kẻ đường vuông góc với giao tuyến tại cùng một điểm~✏️;Dấu hiệu vuông góc~(P) chứa một đường thẳng vuông góc với (Q) thì (P) ⊥ (Q)~✅;Tính chất~(P) ⊥ (Q), a ⊂ (P), a ⊥ giao tuyến thì a ⊥ (Q)~🔗;Hình chóp đều~đáy là đa giác đều, các cạnh bên bằng nhau~⛺
+L Góc giữa hai mặt phẳng, hai mặt phẳng vuông góc::**(P) ⊥ (Q)** nếu (P) chứa một đường thẳng vuông góc với (Q).//Hai mặt phẳng cắt nhau cùng vuông góc với (R) thì giao tuyến **vuông góc với (R)**.
+D hh('S200,15 A200,150 B110,215 C400,215 D490,150','SA- SB SC SD AB- BC CD AD-',g='SAD',dam='SA')|SA ⊥ (ABCD) nên (SAB) ⊥ (ABCD), (SAD) ⊥ (ABCD).
+L Hình lăng trụ đứng, hình chóp đều::Lăng trụ **đứng**: cạnh bên vuông góc với đáy. Lăng trụ **đều**: đứng và đáy là đa giác đều. Hình hộp chữ nhật kích thước a, b, c: đường chéo **√(a² + b² + c²)**.
+V Hình chóp S.ABCD đáy hình vuông, SA ⊥ (ABCD). Chứng minh (SBC) ⊥ (SAB).|BC ⊥ AB, BC ⊥ SA ⇒ BC ⊥ (SAB).//BC ⊂ (SBC).|(SBC) ⊥ (SAB).
+V Hình chóp S.ABCD đáy hình vuông cạnh a, SA ⊥ (ABCD), SA = a. Tính góc giữa (SBC) và (ABCD).|Giao tuyến BC; AB ⊥ BC, SB ⊥ BC ⇒ góc là SBA.//tan SBA = SA/AB = 1.|45°.
+M Nếu (P) chứa đường thẳng a và a ⊥ (Q) thì|(P) ⊥ (Q);(P) // (Q);(P) trùng (Q);a // (P)|Dấu hiệu nhận biết.
+Y 2|t:0,1,2,3 ; k:1..3 ; a:=[1,2,1,2][t]*k ; b:=[2,3,4,6][t]*k ; c:=[2,6,8,9][t]*k ; d:=[3,7,9,11][t]*k|Hình hộp chữ nhật có ba kích thước {a}; {b}; {c}. Tính độ dài đường chéo.|d|√({a*a} + {b*b} + {c*c}) = √{d*d} = {d}.
+X Đúng hay sai?|Hai mặt phẳng cùng vuông góc với mặt phẳng thứ ba thì song song. +S;Hình lập phương là hình lăng trụ đều. +Đ;Trong hình chóp đều, chân đường cao là tâm của đáy. +Đ;Góc giữa hai mặt phẳng có thể bằng 120°. +S|Chúng có thể cắt nhau; góc giữa hai mặt phẳng không vượt quá 90°.
+B 26|Khoảng cách ngắn nhất từ đèn đến sàn, giữa hai đường dây điện chéo nhau.
+K Từ điểm đến mặt phẳng~độ dài đoạn vuông góc kẻ từ điểm đến mặt phẳng~📏;Từ đường thẳng song song đến mặt phẳng~khoảng cách từ một điểm bất kì của đường thẳng đến mặt phẳng~⏸️;Hai mặt phẳng song song~khoảng cách từ một điểm của mặt này đến mặt kia~📚;Hai đường thẳng chéo nhau~độ dài đoạn vuông góc chung~✖️
+L Khoảng cách từ một điểm::Đến đường thẳng a: **d(M, a) = MH**, H là hình chiếu. Đến (P): **d(M, (P)) = MH**.//Tính bằng công thức đường cao tam giác vuông: 1/h² = 1/a² + 1/b².
+D hh('S200,20 A200,190 B460,190 H277,70','SA AB SB AH',g='SAB AHB',dam='AH')|AH ⊥ SB: nếu BC ⊥ (SAB) thì AH = d(A, (SBC)).
+L Khoảng cách giữa hai đường thẳng chéo nhau::Bằng độ dài **đoạn vuông góc chung**; hoặc khoảng cách từ đường này đến mặt phẳng chứa đường kia và song song với nó.
+V S.ABCD đáy hình vuông cạnh a, SA ⊥ (ABCD), SA = a. Tính d(A, (SBC)).|BC ⊥ (SAB). Kẻ AH ⊥ SB thì AH ⊥ (SBC).//1/AH² = 1/a² + 1/a² ⇒ AH = a√2/2.|a√2/2.
+V Hình lập phương cạnh a. Tính khoảng cách giữa hai đường thẳng AB và C'D'.|C'D' // CD // AB nên hai đường song song.//Khoảng cách là đường chéo mặt bên: a√2.|a√2.
+M Hình lập phương ABCD.A'B'C'D' cạnh a, d(A, (A'B'C'D')) bằng|a;a√2;a√3;a/2|AA' ⊥ (A'B'C'D').
+M Hình lập phương cạnh a, khoảng cách giữa hai đường thẳng chéo nhau AA' và BC là|a;a√2;a√3;a/2|AB là đoạn vuông góc chung.
+Y 2|t:0,1,2 ; k:1..4 ; a:=[3,5,8][t]*[5,13,17][t]*k ; b:=[4,12,15][t]*[5,13,17][t]*k|Tam giác SAB vuông tại A, SA = {a}, AB = {b}. Tính khoảng cách từ A đến SB.|[12,60,120][t]*k|SB = {[25,169,289][t]*k}; h = {a} · {b}/{[25,169,289][t]*k} = {[12,60,120][t]*k}.
+S SA ⊥ (ABC), SA = 7. Khoảng cách từ S đến (ABC) bằng bao nhiêu?|7|Đoạn SA vuông góc với (ABC).
+B 27|Bể nước, hộp quà, kim tự tháp: tính thể tích để biết sức chứa.
+K Khối chóp~V = ⅓·S·h~⛺;Khối lăng trụ~V = S·h~🧱;Khối hộp chữ nhật~V = a·b·c~📦;Khối lập phương~V = a³~🎲;Khối chóp cụt đều~V = ⅓·h·(S + S' + √(S·S'))~🪣
+L Công thức thể tích::**Chóp: V = ⅓Sh**; **lăng trụ: V = Sh** (h là chiều cao, S là diện tích đáy).
+D hh('S320,15 A130,215 B380,215 C510,150 D260,150 O320,182','SA SB SC SD- AB BC CD- DA- AC- BD- SO-',dam='SO')|Hình chóp đều S.ABCD: chiều cao là SO, O là tâm của đáy.
+L Diện tích đáy thường gặp::Tam giác đều cạnh a: **a²√3/4**; hình vuông: **a²**; tam giác vuông: **½·tích hai cạnh góc vuông**.
+V Hình chóp S.ABCD đáy hình vuông cạnh a, SA ⊥ (ABCD), SA = 2a. Tính V.|V = ⅓·a²·2a.|2a³/3.
+V Lăng trụ đứng ABC.A'B'C' đáy là tam giác đều cạnh 4, AA' = 5. Tính V.|S = 16√3/4 = 4√3.//V = 4√3·5.|20√3.
+M Khối chóp có diện tích đáy 12, chiều cao 5 có thể tích|20;60;30;17|12·5/3 = 20.|12*5/3==20
+M Nếu tăng chiều cao khối chóp lên 3 lần (giữ nguyên đáy) thì thể tích tăng|3 lần;9 lần;27 lần;1 lần|V tỉ lệ với h.
+Y 1|a:2..9 ; h:1..6|Hình chóp có đáy là hình vuông cạnh {a}, chiều cao {3*h}. Tính thể tích.|a*a*h|1/3 · {a*a} · {3*h} = {a*a*h}.
+Y 1|a:2..9 ; b:2..9 ; h:2..10 ; ?a*b%2==0|Lăng trụ đứng có đáy là tam giác vuông với hai cạnh góc vuông {a}; {b}, chiều cao {h}. Tính thể tích.|a*b*h//2|S = {a*b//2}; V = {a*b//2} · {h} = {a*b*h//2}.
+S Khối lập phương có thể tích 64. Tính độ dài cạnh.|4|a³ = 64.
+B 28|“Trời mưa hoặc kẹt xe”, “trời mưa và kẹt xe”: hợp và giao của các biến cố.
+K Biến cố hợp A ∪ B~“A hoặc B xảy ra” (ít nhất một biến cố xảy ra)~➕;Biến cố giao A ∩ B (AB)~“cả A và B đều xảy ra”~✖️;Biến cố độc lập~việc xảy ra hay không của biến cố này không ảnh hưởng đến xác suất của biến cố kia~🔓;Tính chất~A, B độc lập thì A và B̄, Ā và B, Ā và B̄ cũng độc lập~🔁
+L Biến cố hợp và biến cố giao::A ∪ B là tập con gồm các kết quả thuộc **A hoặc B**; A ∩ B gồm các kết quả thuộc **cả A và B**.
+L Biến cố độc lập::Ví dụ: gieo hai xúc xắc, “xúc xắc I ra 6 chấm” và “xúc xắc II ra 6 chấm” là hai biến cố độc lập.
+V Gieo một xúc xắc. A: “số chấm chẵn”; B: “số chấm chia hết cho 3”. Mô tả A ∪ B và A ∩ B.|A = {2; 4; 6}, B = {3; 6}.|A ∪ B = {2; 3; 4; 6}; A ∩ B = {6}.
+M Biến cố “có ít nhất một trong hai người bắn trúng” là|A ∪ B;A ∩ B;Ā ∩ B̄;Ā ∪ B̄|Hợp của hai biến cố.
+M Rút lần lượt 2 bi không hoàn lại. Biến cố “bi 1 đỏ” và “bi 2 đỏ”|không độc lập;độc lập;đối nhau;luôn xảy ra|Kết quả lần 1 làm thay đổi xác suất lần 2.
+S Chọn ngẫu nhiên số từ 1 đến 20. A: “chia hết cho 4”, B: “chia hết cho 6”. A ∪ B có bao nhiêu kết quả?|7|A: 4; 8; 12; 16; 20. B: 6; 12; 18. Hợp có 7 phần tử.|len([i for i in range(1,21) if i%4==0 or i%6==0])==7
+X Tung hai đồng xu. A: “đồng xu I sấp”, B: “đồng xu II sấp”. Đúng hay sai?|A và B độc lập. +Đ;A ∩ B = {SS}. +Đ;A ∪ B có 3 kết quả. +Đ;Ā và B không độc lập. +S|A, B độc lập thì Ā và B cũng độc lập.
+B 29|Xác suất học sinh thích Toán hoặc thích Văn: cộng lại rồi nhớ trừ phần trùng.
+K Biến cố xung khắc~A và B không đồng thời xảy ra: A ∩ B = ∅~🚫;Cộng cho hai biến cố xung khắc~P(A ∪ B) = P(A) + P(B)~➕;Công thức cộng xác suất~P(A ∪ B) = P(A) + P(B) − P(AB)~🔗;Biến cố đối~A và Ā xung khắc, P(Ā) = 1 − P(A)~🔄
+L Công thức cộng cho hai biến cố xung khắc::Nếu **A ∩ B = ∅** thì **P(A ∪ B) = P(A) + P(B)**.
+L Công thức cộng xác suất::Với hai biến cố bất kì: **P(A ∪ B) = P(A) + P(B) − P(AB)**.
+V Lớp 40 học sinh: 20 bạn thích bóng đá, 15 bạn thích cầu lông, 8 bạn thích cả hai. Chọn ngẫu nhiên một bạn, tính xác suất bạn thích ít nhất một môn.|20/40 + 15/40 − 8/40.|27/40.|20+15-8==27
+M A, B xung khắc, P(A) = 0,3, P(B) = 0,4. P(A ∪ B) bằng|0,7;0,12;0,58;0,1|0,3 + 0,4.
+Y 2|a:30..60 ; b:20..50 ; c:5..19 ; ?a+b-c<100|P(A) = {a/100}, P(B) = {b/100}, P(AB) = {c/100}. Tính P(A ∪ B).|(a+b-c)/100|{a/100} + {b/100} − {c/100} = {(a+b-c)/100}.
+S P(A) = 0,5, P(B) = 0,6, P(A ∪ B) = 0,8. Tính P(AB).|0,3|0,5 + 0,6 − 0,8.|abs(.5+.6-.8-.3)<1e-9
+S Rút một lá bài từ bộ 52 lá. Tính xác suất rút được lá Át hoặc lá Cơ (dạng phân số tối giản).|4/13|4/52 + 13/52 − 1/52 = 16/52.|PS(16,52)==PS(4,13)
+M Gieo một xúc xắc. Hai biến cố nào xung khắc?|“ra mặt 1 chấm” và “ra số chẵn”;“ra số lẻ” và “ra số lớn hơn 2”;“ra 6 chấm” và “ra số chẵn”;“ra số nhỏ hơn 5” và “ra 3 chấm”|1 không phải số chẵn.
+B 30|Hai người bắn độc lập, xác suất cả hai cùng trúng là tích hai xác suất.
+K Công thức nhân~A, B độc lập thì P(AB) = P(A)·P(B)~✖️;Kiểm tra độc lập~nếu P(AB) ≠ P(A)·P(B) thì A, B không độc lập~🔍;Ít nhất một~1 − P(Ā)·P(B̄)~🔄;Đúng một biến cố xảy ra~P(A)·P(B̄) + P(Ā)·P(B)~1️⃣
+L Công thức nhân xác suất::Nếu A và B **độc lập** thì **P(AB) = P(A)·P(B)**.
+L Vận dụng, sơ đồ hình cây::Xác suất theo mỗi nhánh bằng **tích** các xác suất trên nhánh; cộng các nhánh thuận lợi.
+V Hai xạ thủ bắn độc lập, xác suất trúng 0,8 và 0,7. Tính xác suất: a) cả hai trúng; b) ít nhất một người trúng; c) đúng một người trúng.|a) 0,8·0,7 = 0,56.//b) 1 − 0,2·0,3 = 0,94.//c) 0,8·0,3 + 0,2·0,7 = 0,38.|0,56; 0,94; 0,38.|abs(.8*.3+.2*.7-.38)<1e-9
+M A, B độc lập, P(A) = 0,5, P(B) = 0,4. P(AB) bằng|0,2;0,9;0,1;0,7|0,5·0,4.
+Y 2|a:2..9 ; b:2..9|A và B độc lập, P(A) = {a/10}, P(B) = {b/10}. Tính xác suất có ít nhất một trong hai biến cố xảy ra.|1-(10-a)*(10-b)/100|1 − {1-a/10} · {1-b/10} = {1-(10-a)*(10-b)/100}.
+Y 1|a:2..9 ; b:2..9|A và B độc lập, P(A) = {a/10}, P(B) = {b/10}. Tính P(AB).|a*b/100|{a/10} · {b/10} = {a*b/100}.
+S Tung một đồng xu cân đối 3 lần. Tính xác suất cả ba lần đều ngửa.|1/8 / 0,125|(1/2)³.
+B 31|Tốc độ tức thời trên đồng hồ xe máy chính là đạo hàm của quãng đường theo thời gian.
+K Đạo hàm tại x₀~f'(x₀) = lim [f(x) − f(x₀)]/(x − x₀) khi x → x₀~✍️;Ý nghĩa hình học~f'(x₀) là hệ số góc của tiếp tuyến tại M(x₀; f(x₀))~📐;Phương trình tiếp tuyến~y = f'(x₀)(x − x₀) + f(x₀)~📈;Ý nghĩa vật lí~vận tốc tức thời v(t₀) = s'(t₀)~🏍️;Hai kết quả đầu tiên~(c)' = 0；(x)' = 1；(x²)' = 2x~1️⃣
+L Định nghĩa đạo hàm::**f'(x₀) = lim (x → x₀) [f(x) − f(x₀)]/(x − x₀)** (nếu giới hạn tồn tại, hữu hạn).
+L Ý nghĩa hình học::Tiếp tuyến của đồ thị tại M(x₀; y₀): **y = f'(x₀)(x − x₀) + y₀**.
+D dothi([('x**2/2','y = ½x²','lam'),('2*x-2','tiếp tuyến y = 2x − 2','do')],-3,5,-3,8,[(2,2,'M(2; 2)')])|Tiếp tuyến tại M(2; 2) có hệ số góc f'(2) = 2.
+O Các bước tính đạo hàm của f(x) tại x₀ bằng định nghĩa:|Tính f(x) − f(x₀);Lập và rút gọn tỉ số [f(x) − f(x₀)]/(x − x₀);Tìm giới hạn của tỉ số khi x → x₀|Hiệu – tỉ số – giới hạn.
+V Tính đạo hàm của f(x) = x² tại x₀ = 3 bằng định nghĩa.|(x² − 9)/(x − 3) = x + 3.//lim (x + 3) = 6 khi x → 3.|f'(3) = 6.
+V Viết phương trình tiếp tuyến của y = x² tại điểm có hoành độ 1.|y(1) = 1; y'(1) = 2.//y = 2(x − 1) + 1.|y = 2x − 1.
+M Hệ số góc của tiếp tuyến của y = x² tại x₀ = −2 là|−4;4;−2;2|y' = 2x.
+Y 2|a:1..9 ; t:2..9|Một vật chuyển động theo phương trình s = {a}t² (m). Tính vận tốc tức thời (m/s) tại t = {t} giây.|2*a*t|v = s' = {2*a}t = {2*a*t}.
+S Đạo hàm của hàm hằng y = 7 bằng bao nhiêu?|0|(c)' = 0.
+B 32|Không cần tính giới hạn mỗi lần: bảng đạo hàm và các quy tắc giúp giải trong vài dòng.
+K Hàm lũy thừa~(xⁿ)' = n·xⁿ⁻¹；(1/x)' = −1/x²；(√x)' = 1/(2√x)~🔢;Lượng giác~(sin x)' = cos x；(cos x)' = −sin x；(tan x)' = 1/cos²x~🌊;Mũ, lôgarit~(eˣ)' = eˣ；(aˣ)' = aˣ ln a；(ln x)' = 1/x~🌱;Tích và thương~(uv)' = u'v + uv'；(u/v)' = (u'v − uv')/v²~✖️;Hàm hợp~y'ₓ = y'ᵤ·u'ₓ~🔗
+L Đạo hàm của các hàm số thường gặp::(xⁿ)' = nxⁿ⁻¹; (sin x)' = cos x; (cos x)' = −sin x; (cot x)' = −1/sin²x; (log_a x)' = 1/(x ln a).
+L Các quy tắc::(u ± v)' = u' ± v'; **(uv)' = u'v + uv'**; **(u/v)' = (u'v − uv')/v²**; (ku)' = ku'.//Hàm hợp: **(uⁿ)' = nuⁿ⁻¹·u'; (sin u)' = u'cos u; (eᵘ)' = u'eᵘ; (ln u)' = u'/u**.
+V Tính đạo hàm của y = 2x³ − 5x² + 4x − 7.|(2x³)' = 6x²; (5x²)' = 10x.|y' = 6x² − 10x + 4.
+V Tính đạo hàm của y = (2x + 1)/(x − 3).|y' = [2(x − 3) − (2x + 1)]/(x − 3)².|y' = −7/(x − 3)².
+V Tính đạo hàm của y = sin(3x + 1).|u = 3x + 1, u' = 3.|y' = 3cos(3x + 1).
+M Đạo hàm của y = x·eˣ là|eˣ(x + 1);eˣ;x·eˣ;eˣ + x|u'v + uv' = eˣ + x·eˣ.
+M Đạo hàm của y = ln(x² + 1) là|2x/(x² + 1);1/(x² + 1);2x;x/(x² + 1)|u'/u.
+Y 2|a:2..6 ; b:1..9 ; x:1..4|Cho f(x) = {a}x³ − {b}x. Tính f'({x}).|3*a*x*x-b|f'(x) = {3*a}x² − {b}; f'({x}) = {3*a*x*x-b}.
+S Cho f(x) = √x. Tính f'(4).|1/4 / 0,25|1/(2√4) = 1/4.
+S Cho f(x) = (x² − 1)⁵. Tính f'(0).|0|f'(x) = 5(x² − 1)⁴·2x.
+B 33|Đạo hàm của vận tốc là gia tốc – đạo hàm cấp hai của quãng đường.
+K Đạo hàm cấp hai~f''(x) = [f'(x)]'~2️⃣;Ý nghĩa cơ học~gia tốc tức thời a(t) = v'(t) = s''(t)~🚀;Cách tính~lấy đạo hàm hai lần liên tiếp~🔁;Ví dụ~(sin x)'' = −sin x；(eˣ)'' = eˣ~🌊
+L Khái niệm đạo hàm cấp hai::Nếu hàm số y' có đạo hàm thì đạo hàm của y' là **đạo hàm cấp hai**, kí hiệu **y''** hoặc f''(x).
+L Ý nghĩa cơ học::Vật chuyển động s = s(t): vận tốc **v = s'(t)**, gia tốc **a = s''(t)**.
+V Tính y'' với y = x⁴ − 3x² + 2x.|y' = 4x³ − 6x + 2.//y'' = 12x² − 6.|y'' = 12x² − 6.
+V Vật chuyển động s = t³ − 6t² + 9t (m). Tính gia tốc tại t = 3 giây.|v = 3t² − 12t + 9; a = 6t − 12.|a(3) = 6 m/s².
+M Đạo hàm cấp hai của y = sin 2x là|−4sin 2x;4sin 2x;−2sin 2x;2cos 2x|y' = 2cos 2x; y'' = −4sin 2x.
+M Nếu s = 5t² + 2t (m) thì gia tốc bằng|10 m/s²;5 m/s²;2 m/s²;10t m/s²|s'' = 10.
+Y 2|a:1..5 ; b:1..9 ; x:-3..4 ; ?x!=0 and a>1|Cho f(x) = {a}x³ + {b}x². Tính f''({x}).|6*a*x+2*b|f''(x) = {6*a}x + {2*b}; f''({x}) = {6*a*x+2*b}.
+S Cho f(x) = eˣ + x². Tính f''(0).|3|f''(x) = eˣ + 2.
+S Vật chuyển động s = t³ − 3t² + 5 (m). Tại thời điểm nào (giây) gia tốc bằng 0?|1|a = 6t − 6 = 0.

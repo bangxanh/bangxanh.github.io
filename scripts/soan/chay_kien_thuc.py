@@ -34,7 +34,7 @@ def qtrinh(b, vong=False):
         for j, t in enumerate(l): s.chu(x + (w - 22) / 2, y + 52 + 19 * j, t, 14.5, b=False)
         if i < n - 1 and (i + 1) % c: s.mui(x + w - 25, y + h / 2, x + w + 2, y + h / 2, X['den'], 2.5)
     return s
-def dothi(fs, x0, x1, y0, y1, diem=(), chu=None, doc=()):
+def dothi(fs, x0, x1, y0, y1, diem=(), chu=None, doc=(), mien=()):
     """đồ thị: fs = [(biểu thức theo x, nhãn, màu)]"""
     W, H = 420, 300; s = S(640, H + 24); px = lambda x: 110 + (x - x0) * W / (x1 - x0); py = lambda y: 12 + (y1 - y) * H / (y1 - y0); M = {k: getattr(math, k) for k in ('sin', 'cos', 'tan', 'sqrt', 'exp', 'log', 'pi', 'e')}
     bx = max(1, round((x1 - x0) / 10)); by = max(1, round((y1 - y0) / 8))
@@ -44,6 +44,7 @@ def dothi(fs, x0, x1, y0, y1, diem=(), chu=None, doc=()):
     for i in range(math.ceil(y0), math.floor(y1) + 1):
         if i % by == 0: s.duong(110, py(i), 110 + W, py(i), '#e6ece8', 1)
         if i and i % by == 0: s.chu(px(0) - 7, py(i) + 5, str(i).replace('-', '−'), 13, a='end')
+    if mien: s.da([(px(a), py(b)) for a, b in mien], NEN[3], X['la'], 1.5)
     s.mui(100, py(0), 118 + W + 6, py(0)); s.mui(px(0), 18 + H, px(0), 4); s.chu(114 + W + 14, py(0) + 18, 'x', 16, i=True); s.chu(px(0) + 14, 16, 'y', 16, i=True); s.chu(px(0) - 9, py(0) + 17, 'O', 14)
     for d in doc: s.duong(px(d), 12, px(d), 12 + H, X['xam'], 1.8, '6 5')
     for k, (f, nh, mau) in enumerate(fs):
