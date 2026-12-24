@@ -44,10 +44,10 @@
     document.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
       var h = a.getAttribute('href');
-      if (h === 'chinh-sach.html') {
+      if (/^chinh-sach(\.html)?$/.test(h)) {
         e.preventDefault();
-        fetch(h).then(function (r) { return r.text(); }).then(function (t) { var m = new DOMParser().parseFromString(t, 'text/html').querySelector('main'); U.openModal({ title: 'Chính sách dữ liệu', wide: true, body: '<div class="bai-viet">' + m.innerHTML.replace(/<h1>.*?<\/h1>/, '') + '</div>' }); });
-      } else if (/^(hoc\/|[a-z-]+\.html)/.test(h) && !e.defaultPrevented) { e.preventDefault(); window.open(SITE + h, '_blank'); }
+        fetch('chinh-sach.html').then(function (r) { return r.text(); }).then(function (t) { var m = new DOMParser().parseFromString(t, 'text/html').querySelector('main'); U.openModal({ title: 'Chính sách dữ liệu', wide: true, body: '<div class="bai-viet">' + m.innerHTML.replace(/<h1>.*?<\/h1>/, '') + '</div>' }); });
+      } else if (/^(hoc\/|gioi-thieu|cai-dat|to-roi|chinh-sach)/.test(h) && !e.defaultPrevented) { e.preventDefault(); window.open(SITE + h, '_blank'); }
     });
     /* Chia sẻ, lưu tệp, in: dùng chức năng của máy */
     var S = function () { return cap().Share; }, F = function () { return cap().Filesystem; };

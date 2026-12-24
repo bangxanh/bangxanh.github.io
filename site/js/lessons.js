@@ -476,7 +476,7 @@
       try { await setDone(App.lessonKey(l.id), !App.isLessonDone(l.id)); var d = App.isLessonDone(l.id); btn.className = 'btn ' + (d ? 'good-btn' : 'primary'); btn.innerHTML = icon('check') + (d ? 'Đã học xong' : 'Đánh dấu đã học'); if (d) U.toast('Tuyệt! Đã ghi nhận em học xong bài này.', 'ok'); } catch (e) { App.fail(e); }
       btn.disabled = false;
     };
-    U.$('#ls-chia', main).onclick = function () { App.chiaSe({ title: l.t, text: (l.n ? l.n + '. ' : '') + l.t + ' (' + b.title + ')', url: App.diaChiTrang() + 'hoc/bai/' + l.id + '.html' }); };
+    U.$('#ls-chia', main).onclick = function () { App.chiaSe({ title: l.t, text: (l.n ? l.n + '. ' : '') + l.t + ' (' + b.title + ')', url: App.diaChiTrang() + 'hoc/bai/' + l.id }); };
     var nd = U.$('#ls-doc', main);
     if (nd) nd.onclick = function () { ngheBai(nd, l); };
     U.$('#ls-ai', main).onclick = function () { if (App.AI) App.AI.open({ mode: 'lesson', context: ctx, prefill: 'Em chưa hiểu phần … trong bài ' + (l.n ? l.n + ' ' : '') + l.t + '. Giải thích giúp em với ví dụ đơn giản.' }); };

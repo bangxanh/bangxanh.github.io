@@ -3,14 +3,14 @@
 'use strict';
 const fs = require('fs'), path = require('path');
 const SITE = path.join(__dirname, '..', 'site'), WWW = path.join(__dirname, 'www');
-const BO = new Set(['hoc', 'sw.js', 'sitemap.xml', 'sitemap.txt', 'robots.txt', '404.html', 'to-roi.html', 'gioi-thieu.html', 'cai-dat.html', 'anh-chia-se.png', 'CNAME']);
+const BO = new Set(['hoc', 'sw.js', 'sitemap.xml', 'sitemap.txt', 'robots.txt', '404.html', 'to-roi.html', 'gioi-thieu.html', 'cai-dat.html', 'anh-chia-se.png', 'CNAME', '_headers']);
 fs.rmSync(WWW, { recursive: true, force: true });
 fs.cpSync(SITE, WWW, { recursive: true, filter: (f) => { const r = path.relative(SITE, f); return !r || !(BO.has(r) || /^google[0-9a-f]+\.html$/.test(r)); } });
 fs.mkdirSync(path.join(WWW, 'hoc')); fs.copyFileSync(path.join(SITE, 'hoc', 'style.css'), path.join(WWW, 'hoc', 'style.css'));
 fs.copyFileSync(path.join(__dirname, 'web', 'ung-dung.js'), path.join(WWW, 'js', 'ung-dung.js'));
-const DIA_CHI = (process.argv[2] || 'https://bangxanh.github.io/').replace(/\/?$/, '/');
+const DIA_CHI = (process.argv[2] || fs.readFileSync(path.join(__dirname, '..', 'dia-chi.txt'), 'utf8').trim()).replace(/\/?$/, '/');
 let h = fs.readFileSync(path.join(WWW, 'index.html'), 'utf8');
-const nguon = Array.from(new Set([DIA_CHI, 'https://bangxanh.github.io/', 'https://bangxanh.net/'].map((x) => new URL(x).origin))).join(' ');
+const nguon = Array.from(new Set([DIA_CHI, 'https://bangxanh.github.io/', 'https://bangxanh.pages.dev/', 'https://bangxanh.net/', 'https://bangxanh.io.vn/'].map((x) => new URL(x).origin))).join(' ');
 h = h.replace("connect-src 'self'", "connect-src 'self' " + nguon).replace("img-src 'self'", "img-src 'self' " + nguon)
   .replace(/<link rel="canonical"[^>]*>\n/, '').replace(/<link rel="manifest"[^>]*>\n/, '').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\n/, '')
   .replace(/(<script src="config\.js[^>]*><\/script>)/, '$1\n<script src="js/ung-dung.js"></script>');

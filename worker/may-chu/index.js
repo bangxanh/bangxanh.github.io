@@ -14,7 +14,7 @@ const MAX_ITEMS = 6000;          // số bản ghi tối đa mỗi tài khoản
 const MAX_ITEM = 24 * 1024;      // dung lượng tối đa mỗi bản ghi
 const MAX_PUSH = 100;            // số bản ghi tối đa mỗi lần gửi
 const TRANG = 100;               // số bản ghi trả về mỗi lần
-const NGUON = ['https://bangxanh.github.io', 'https://bangxanh.net', 'https://www.bangxanh.net', 'https://bangxanh.io', 'https://www.bangxanh.io', 'https://localhost', 'capacitor://localhost'];
+const NGUON = ['https://bangxanh.github.io', 'https://bangxanh.pages.dev', 'https://bangxanh.io.vn', 'https://www.bangxanh.io.vn', 'https://bangxanh.net', 'https://www.bangxanh.net', 'https://bangxanh.io', 'https://www.bangxanh.io', 'https://localhost', 'capacitor://localhost'];
 
 const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS users (id TEXT PRIMARY KEY, username TEXT NOT NULL UNIQUE, nick TEXT NOT NULL, grade INTEGER NOT NULL DEFAULT 0, role TEXT NOT NULL DEFAULT 'student', salt TEXT NOT NULL, pw TEXT NOT NULL, rec TEXT NOT NULL, show_rank INTEGER NOT NULL DEFAULT 0, locked INTEGER NOT NULL DEFAULT 0, created_at INTEGER NOT NULL, last_login INTEGER NOT NULL DEFAULT 0, items_n INTEGER NOT NULL DEFAULT 0, consent TEXT NOT NULL)`,

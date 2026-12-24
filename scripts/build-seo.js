@@ -7,7 +7,9 @@ const fs = require('fs');
 const path = require('path');
 
 const DIR = path.resolve(process.argv[2] || path.join(__dirname, '..', 'public'));
-let SITE = process.argv[3] || process.env.SITE_URL || '';
+/* Địa chỉ chính thức của trang nằm ở tệp dia-chi.txt; đổi tên miền thì chỉ sửa tệp đó */
+let SITE = process.argv[3] && !process.argv[3].startsWith('--') ? process.argv[3] : process.env.SITE_URL || '';
+if (!SITE) try { SITE = fs.readFileSync(path.join(__dirname, '..', 'dia-chi.txt'), 'utf8').trim(); } catch (e) { /* chưa đặt */ }
 if (SITE && !SITE.endsWith('/')) SITE += '/';
 const src = fs.readFileSync(path.join(DIR, 'data', 'content.js'), 'utf8');
 const D = JSON.parse(src.slice(src.indexOf('=') + 1).trim().replace(/;\s*$/, ''));
@@ -41,6 +43,9 @@ const lessonPages = [];
 function lessonData(g, s) {
   try { return JSON.parse(fs.readFileSync(path.join(DIR, 'data', 'bai', g + '-' + s + '.json'), 'utf8')); } catch (e) { return null; }
 }
+/* Đường dẫn không có đuôi .html: cả GitHub Pages lẫn Cloudflare Pages đều mở được, và khớp với địa chỉ mà Google ghi nhận */
+const gon = (h) => h.replace(/((?:href|content)="|"(?:item|url)":")([^"<>]*?)\.html(?=")/g, (m, a, b) => (/^https?:/.test(b) && !(SITE && b.startsWith(SITE)) ? m : a + b));
+const ghi = (f, h) => fs.writeFileSync(f, gon(h));
 const out = path.join(DIR, 'hoc');
 fs.mkdirSync(out, { recursive: true });
 const pages = [];
@@ -69,7 +74,7 @@ for (let g = 1; g <= 12; g++) {
     }
     const others = SUBJ.filter((x) => x !== s && ((D.curriculum[String(g)] || {})[x] || []).length).map((x) => '<a href="lop-' + g + '-' + x + '.html">' + esc(short(x, g)) + ' ' + g + '</a>').join(' · ');
     body += '<p class="more">Các môn khác lớp ' + g + ': ' + others + '</p>';
-    fs.writeFileSync(path.join(out, file), page(title, desc, body, file, [crumbs([[siteName, ''], ['Lớp ' + g, 'hoc/lop-' + g + '.html'], [short(s, g) + ' ' + g, 'hoc/' + file]])]));
+    ghi(path.join(out, file), page(title, desc, body, file, [crumbs([[siteName, ''], ['Lớp ' + g, 'hoc/lop-' + g + '.html'], [short(s, g) + ' ' + g, 'hoc/' + file]])]));
     pages.push({ g, s, file, chapters, nq, lessons: lessonList.length, ready: lessonList.filter((x) => x.l.ready).length });
   }
 }
@@ -86,14 +91,14 @@ for (let g = 1; g <= 12; g++) {
       if (rd.length) body += (LD.books.length > 1 ? '<h3>' + esc(b.title) + '</h3>' : '') + '<ul class="cot">' + rd.map((l) => '<li><a href="bai/' + l.id + '.html">' + esc((l.n ? l.n + '. ' : '') + l.t) + '</a></li>').join('') + '</ul>'; });
     body += '</section>\n';
   }
-  fs.writeFileSync(path.join(out, file), page('Học lớp ' + g + ' online: ' + mon + ' (Kết nối tri thức) | ' + siteName, 'Bài giảng, bài tập lớp ' + g + ' miễn phí theo SGK Kết nối tri thức: ' + mon + '. Có hình minh họa, ví dụ giải mẫu, câu luyện tập kèm đáp án và lời giải.', body, file, [crumbs([[siteName, ''], ['Lớp ' + g, 'hoc/' + file]])]));
+  ghi(path.join(out, file), page('Học lớp ' + g + ' online: ' + mon + ' (Kết nối tri thức) | ' + siteName, 'Bài giảng, bài tập lớp ' + g + ' miễn phí theo SGK Kết nối tri thức: ' + mon + '. Có hình minh họa, ví dụ giải mẫu, câu luyện tập kèm đáp án và lời giải.', body, file, [crumbs([[siteName, ''], ['Lớp ' + g, 'hoc/' + file]])]));
   hubs.push(file);
 }
 let idx = '<h1>Học liệu lớp 1 – 12 theo chương trình mới</h1>\n<p class="lead">Tóm tắt kiến thức trọng tâm từng chương của 5 nhóm môn, kèm câu hỏi trắc nghiệm online miễn phí. Chọn lớp và môn để xem.</p>\n';
 for (const lv of [['Tiểu học', [1, 2, 3, 4, 5]], ['Trung học cơ sở', [6, 7, 8, 9]], ['Trung học phổ thông', [10, 11, 12]]]) {
   idx += '<section><h2>' + lv[0] + '</h2><div class="grid">' + lv[1].map((g) => '<div class="grade"><h3><a href="lop-' + g + '.html">Lớp ' + g + '</a></h3><ul>' + pages.filter((p) => p.g === g).map((p) => '<li><a href="' + p.file + '">' + esc(short(p.s, g)) + '</a> <small>' + p.chapters + ' chủ đề</small></li>').join('') + '</ul></div>').join('') + '</div></section>\n';
 }
-fs.writeFileSync(path.join(out, 'index.html'), page('Học liệu lớp 1 – 12: tóm tắt kiến thức, trắc nghiệm online | ' + siteName, 'Mục lục học liệu miễn phí lớp 1 – 12: Toán, Ngữ văn, Tiếng Anh, Khoa học tự nhiên, Khoa học xã hội theo SGK Kết nối tri thức; trắc nghiệm online và đề luyện thi tốt nghiệp THPT 2027.', idx, 'index.html'));
+ghi(path.join(out, 'index.html'), page('Học liệu lớp 1 – 12: tóm tắt kiến thức, trắc nghiệm online | ' + siteName, 'Mục lục học liệu miễn phí lớp 1 – 12: Toán, Ngữ văn, Tiếng Anh, Khoa học tự nhiên, Khoa học xã hội theo SGK Kết nối tri thức; trắc nghiệm online và đề luyện thi tốt nghiệp THPT 2027.', idx, 'index.html'));
 fs.writeFileSync(path.join(out, 'style.css'), `@font-face{font-family:'Be Vietnam Pro';font-weight:400;font-display:swap;src:url(../fonts/be-vietnam-pro-vietnamese-400-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
 @font-face{font-family:'Be Vietnam Pro';font-weight:400;font-display:swap;src:url(../fonts/be-vietnam-pro-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:'Be Vietnam Pro';font-weight:700;font-display:swap;src:url(../fonts/be-vietnam-pro-vietnamese-700-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
@@ -142,7 +147,7 @@ for (const lp of lessonPages) {
   const ld = [crumbs([[siteName, ''], [short(s, g) + ' ' + g, 'hoc/lop-' + g + '-' + s + '.html'], [cat(name, 90), 'hoc/' + file]]),
     { '@type': 'LearningResource', name: cat(name + ' – ' + b.title, 110), description: cat(desc, 280), url: SITE + 'hoc/' + file, inLanguage: 'vi', learningResourceType: ['Bài giảng', 'Bài tập'], educationalLevel: 'Lớp ' + g, about: short(s, g), isAccessibleForFree: true, provider: { '@id': SITE + '#org' }, teaches: l.goals.slice(0, 3).map((x) => cat(x, 160)) }];
   const html = page(title, desc, body, file, ld).replace('href="../icon.svg"', 'href="../../icon.svg"').replace('href="style.css"', 'href="../style.css"').replace('class="brand" href="../"', 'class="brand" href="../../"').replace('class="cta" href="../"', 'class="cta" href="../../#bai/' + l.id + '"');
-  fs.writeFileSync(path.join(out, file), html);
+  ghi(path.join(out, file), html);
 }
 /* Ngày sửa của từng trang: chỉ đổi khi nội dung bài đổi (scripts/ngay-sua.json, ghi lại bằng tham số --luu) */
 const LM = path.join(__dirname, 'ngay-sua.json');
@@ -156,7 +161,7 @@ const tinh = require('./trang-tinh.js')(DIR, SITE, { bai: lessonPages.length, ca
 if (SITE) {
   const doc = (f) => fs.readFileSync(path.join(out, f), 'utf8');
   const urls = [];
-  const them = (u, m, imgs) => urls.push('  <url><loc>' + SITE + u + '</loc><lastmod>' + m + '</lastmod>' + (imgs || []).map((x) => '<image:image><image:loc>' + SITE + x + '</image:loc></image:image>').join('') + '</url>');
+  const them = (u, m, imgs) => urls.push('  <url><loc>' + SITE + u.replace(/\.html$/, '') + '</loc><lastmod>' + m + '</lastmod>' + (imgs || []).map((x) => '<image:image><image:loc>' + SITE + x + '</image:loc></image:image>').join('') + '</url>');
   them('', day); tinh.forEach((f) => them(f, ngay(f, fs.readFileSync(path.join(DIR, f), 'utf8')))); them('hoc/', ngay('hoc/', doc('index.html')));
   hubs.forEach((f) => them('hoc/' + f, ngay('hoc/' + f, doc(f))));
   pages.forEach((p) => them('hoc/' + p.file, ngay('hoc/' + p.file, doc(p.file))));
@@ -175,8 +180,8 @@ if (SITE) {
 const HOME = path.join(DIR, 'index.html');
 let home = fs.readFileSync(HOME, 'utf8');
 const ml = '<!--MUC-LUC-->' + pages.reduce((a, p) => { (a[p.g] = a[p.g] || []).push('<a href="hoc/' + p.file + '">' + esc(short(p.s, p.g)) + ' ' + p.g + '</a>'); return a; }, []).map((x, g) => '<p><a href="hoc/lop-' + g + '.html"><b>Lớp ' + g + '</b></a>: ' + x.join(' · ') + '</p>').join('') + '<!--/MUC-LUC-->';
-home = home.replace(/<!--MUC-LUC-->([\s\S]*?<!--\/MUC-LUC-->)?/, ml);
-if (process.env.GITHUB_ACTIONS || process.argv.includes('--trang-chu')) {
+home = gon(home.replace(/<!--MUC-LUC-->([\s\S]*?<!--\/MUC-LUC-->)?/, ml));
+if (process.env.GITHUB_ACTIONS || process.env.CF_PAGES || process.argv.includes('--trang-chu')) {
   /* Đổi địa chỉ mặc định trong trang chủ và config.js sang tên miền đang cài ở GitHub Pages */
   const CU = 'https://bangxanh.github.io/', mien = (x) => x.replace(/^https?:\/\/|\/$/g, '');
   const doi = (t) => (SITE && SITE !== CU ? t.split(CU).join(SITE).split('(' + mien(CU) + ')').join('(' + mien(SITE) + ')') : t);

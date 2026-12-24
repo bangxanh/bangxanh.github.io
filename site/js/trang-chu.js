@@ -6,7 +6,7 @@
   var MAU = { toan: '#2f6fde', van: '#c93a58', anh: '#0b879a', khtn: '#55891b', khxh: '#bd7a12' };
   var THU = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
 
-  App.diaChiTrang = function () { var h = location.hostname; return /(^|\.)bangxanh\.|github\.io$/.test(h) && location.protocol === 'https:' ? location.origin + '/' : (CFG.siteUrl || 'https://bangxanh.github.io/'); };
+  App.diaChiTrang = function () { return CFG.siteUrl || 'https://bangxanh.github.io/'; };
 
   /* ---------- Bài mở gần đây (chỉ lưu trên máy) ---------- */
   function ganKey() { return (App.store && App.store.pk || 'bangxanh_') + 'gan'; }
@@ -48,6 +48,8 @@
     var r = await Promise.all([App.layThanhTich().catch(function () { return null; }), App.store.list('news').catch(function () { return []; }), App.store.list('exams').catch(function () { return []; }), App.Lessons.index().catch(function () { return { list: [], search: [] }; })]);
     if (!alive()) return;
     var tt = r[0], news = r[1], exams = r[2], idx = r[3], T = tt ? tt.T : null, h = '<div class="page trang-chu">';
+    var moiDc = App.diaChiTrang(), mien = moiDc.replace(/^https?:\/\/|\/$/g, '');
+    if (/\.github\.io$/.test(location.hostname) && mien !== location.hostname) h += '<div class="callout luu-y"><span>Bảng Xanh có địa chỉ mới dễ nhớ hơn: <b>' + esc(mien) + '</b>.' + (khach && T && (T.bai || T.hoc) ? ' Muốn mang thành tích ở đây theo, em tạo tài khoản trước rồi đăng nhập ở địa chỉ mới.' : '') + '</span><a class="btn sm primary" href="' + esc(moiDc) + '">Mở địa chỉ mới</a></div>';
     if (!g) {
       h += '<section class="bang"><div class="bang-mat"><p class="bang-ngay">' + ngayBang() + '</p><h1 class="bang-bai">Bảng Xanh, lớp học miễn phí từ lớp 1 đến lớp 12</h1><p class="bang-loi">Em học lớp mấy?</p>' +
         '<div class="bang-lop">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) { return '<button data-lop="' + x + '" aria-label="Lớp ' + x + '">' + x + '</button>'; }).join('') + '</div></div>' + vienPhan() + '</section>' +
@@ -82,7 +84,7 @@
     h += '<div class="cols tin">' + (news.length ? '<section class="card"><h2>Thông báo</h2>' + news.slice(0, 1).map(function (n) { return '<article class="news"><h3>' + esc(n.title) + '</h3><p class="muted small">' + esc(U.dt(n.at)) + '</p><div class="prose">' + fmt(n.body) + '</div></article>'; }).join('') + '</section>' : '') +
       '<section class="card"><div class="card-head"><h2>Tin giáo dục</h2><a class="linkish" href="#docs" data-doctab="news">Xem thêm</a></div><div id="feed-home"><div class="loading small">Đang tải tin…</div></div></section></div>' +
       '<section class="card" id="muc-luc"><div class="card-head"><h2>Mục lục tất cả các lớp</h2>' + (App.native ? '' : '<a class="linkish" href="hoc/">Bản đầy đủ</a>') + '</div><div class="ml-grid">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) {
-        return '<div class="ml-lop"><a class="ml-ten" href="hoc/lop-' + x + '.html" data-ml="' + x + '-toan">Lớp ' + x + '</a>' + App.SUBJ_KEYS.filter(function (s) { return ((D.curriculum[String(x)] || {})[s] || []).length; }).map(function (s) { return '<a href="hoc/lop-' + x + '-' + s + '.html" data-ml="' + x + '-' + s + '">' + esc(App.subjShort(s, x)) + ' ' + x + '</a>'; }).join('') + '</div>';
+        return '<div class="ml-lop"><a class="ml-ten" href="hoc/lop-' + x + '" data-ml="' + x + '-toan">Lớp ' + x + '</a>' + App.SUBJ_KEYS.filter(function (s) { return ((D.curriculum[String(x)] || {})[s] || []).length; }).map(function (s) { return '<a href="hoc/lop-' + x + '-' + s + '" data-ml="' + x + '-' + s + '">' + esc(App.subjShort(s, x)) + ' ' + x + '</a>'; }).join('') + '</div>';
       }).join('') + '</div></section>' + chanTrang() + '</div>';
     main.innerHTML = h;
     U.$$('[data-lop]', main).forEach(function (b) { b.onclick = async function () { try { App.user = await App.store.updateMe({ grade: Number(b.getAttribute('data-lop')) }); } catch (e) { App.fail(e); return; } App.S.learn = {}; App.refreshShell(); }; });
@@ -98,7 +100,7 @@
     return o.length ? '<ul class="plain-list">' + o.map(function (e) { return '<li><a href="#exams" class="pl-row"><span class="dot" style="background:' + (App.SUBJ_COLOR[e.s] || 'var(--board)') + '"></span><span><b>' + esc(e.title) + '</b><small>' + esc(App.gradeLabel(e.g)) + ', ' + e.minutes + ' phút</small></span></a></li>'; }).join('') + '</ul>' : '<div class="empty small">Mở một môn trong Học liệu để làm bài kiểm tra chương và kiểm tra định kì.</div>';
   }
   function chanTrang() {
-    return '<footer class="chan"><p><b>Bảng Xanh</b> là trang học miễn phí cho học sinh lớp 1 đến lớp 12, biên soạn theo Chương trình GDPT 2018 và SGK Kết nối tri thức với cuộc sống.</p><p><a href="gioi-thieu.html">Giới thiệu</a><a href="#chinhsach">Chính sách dữ liệu</a><a href="#chiase">Giới thiệu với bạn bè</a><a href="cai-dat.html">Cài lên điện thoại</a></p></footer>';
+    return '<footer class="chan"><p><b>Bảng Xanh</b> là trang học miễn phí cho học sinh lớp 1 đến lớp 12, biên soạn theo Chương trình GDPT 2018 và SGK Kết nối tri thức với cuộc sống.</p><p><a href="gioi-thieu">Giới thiệu</a><a href="#chinhsach">Chính sách dữ liệu</a><a href="#chiase">Giới thiệu với bạn bè</a><a href="cai-dat">Cài lên điện thoại</a></p></footer>';
   }
 
   /* ---------- Tìm kiếm nhanh: nút trên đầu trang, phím / hoặc Ctrl+K ---------- */
@@ -160,7 +162,7 @@
     var e = encodeURIComponent;
     main.innerHTML = '<div class="page narrow"><header class="page-head"><div><h1>Giới thiệu với bạn bè</h1><p class="muted">Gửi trang cho bạn cùng lớp, phụ huynh hoặc thầy cô. Ai mở cũng học được ngay.</p></div></header>' +
       '<section class="card chia"><div class="qr"><img src="qr.svg" width="220" height="220" alt="Mã QR mở trang Bảng Xanh"><b>' + esc(url.replace(/^https?:\/\/|\/$/g, '')) + '</b></div><div class="chia-nut"><button class="btn primary lg" id="cs-gui">' + icon('share') + 'Gửi cho bạn</button><button class="btn ghost" id="cs-chep">' + icon('copy') + 'Chép địa chỉ trang</button>' +
-      '<a class="btn ghost" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + e(url) + '">Đăng lên Facebook</a><a class="btn ghost" href="to-roi.html" target="_blank" rel="noopener">' + icon('file') + 'Tờ rơi A4 để in</a></div></section>' +
+      '<a class="btn ghost" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + e(url) + '">Đăng lên Facebook</a><a class="btn ghost" href="to-roi" target="_blank" rel="noopener">' + icon('file') + 'Tờ rơi A4 để in</a></div></section>' +
       '<section class="card"><h2>Lời giới thiệu soạn sẵn</h2><p class="muted">Dán vào nhóm Zalo của lớp, nhóm phụ huynh hoặc trang cá nhân.</p>' + [
         ['Gửi nhóm lớp', 'Cả lớp ơi, mình đang học ở trang Bảng Xanh: có bài giảng theo đúng từng bài trong SGK Kết nối tri thức, làm bài tập xong là chấm và chữa luôn. Miễn phí, không cần đăng ký.\n' + url],
         ['Gửi nhóm phụ huynh', 'Kính gửi các bác phụ huynh, trang Bảng Xanh có bài giảng và bài tập từ lớp 1 đến lớp 12 theo SGK Kết nối tri thức, làm xong có lời giải để các con tự xem lại. Trang miễn phí, không quảng cáo, không yêu cầu số điện thoại hay tên thật của các con.\n' + url]

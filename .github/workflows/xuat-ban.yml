@@ -48,7 +48,7 @@ jobs:
         run: node scripts/build-lessons.js noi-dung/bai site
 
       - name: Tao trang hoc lieu cho Google va sitemap
-        run: node scripts/build-seo.js site "${{ steps.pages.outputs.base_url }}"
+        run: node scripts/build-seo.js site
 
       - uses: actions/upload-pages-artifact@v3
         with:
