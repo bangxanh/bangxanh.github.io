@@ -1,0 +1,476 @@
+F 10-khxh|Lịch sử 10
+B 1|Quá khứ chỉ xảy ra một lần, nhưng hiểu biết của ta về quá khứ thì luôn thay đổi.
+K Hiện thực lịch sử=toàn bộ những gì đã diễn ra, tồn tại khách quan, duy nhất=⏳;Nhận thức lịch sử=hiểu biết, trình bày của con người về quá khứ, có thể thay đổi=🧠;Sử học=khoa học nghiên cứu quá khứ của loài người=📚;Đối tượng của Sử học=hoạt động của cá nhân, cộng đồng, quốc gia, nhân loại=🌍;Nguyên tắc=khách quan, trung thực, tiến bộ=⚖️;Chức năng=khoa học, xã hội, giáo dục=🎓
+L Hiện thực và nhận thức lịch sử::Hiện thực **có trước, khách quan**; nhận thức **có sau, mang tính chủ quan**, phụ thuộc nguồn sử liệu, phương pháp, mục đích
+D bang(['','Hiện thực lịch sử','Nhận thức lịch sử'],[['Tính chất','khách quan','vừa khách quan vừa chủ quan'],['Số lượng','duy nhất','đa dạng, có thể thay đổi'],['Thời điểm','có trước','có sau']],rong=[130,210,240],co=16)|So sánh hiện thực và nhận thức lịch sử
+L Phương pháp của Sử học::**Lịch sử** (theo trình tự thời gian) và **lô-gíc** (tìm bản chất, quy luật); ngoài ra: đồng đại, lịch đại, liên ngành
+L Các nguồn sử liệu::Theo hình thức: **thành văn, hiện vật, hình ảnh, truyền miệng**; theo giá trị: **sơ cấp, thứ cấp**
+M Đặc điểm của hiện thực lịch sử là|tồn tại khách quan, không thể thay đổi;phụ thuộc ý muốn người viết;luôn thay đổi theo thời đại;chỉ có trong sách|Không phụ thuộc nhận thức của con người.
+M Phục dựng quá trình ra đời, phát triển của sự vật theo trình tự thời gian là phương pháp|lịch sử;lô-gíc;đồng đại;điều tra xã hội học|Phương pháp cơ bản của Sử học.
+X Cho các phát biểu về hiện thực lịch sử và nhận thức lịch sử. Mỗi ý sau đúng hay sai?|Hiện thực lịch sử chỉ có một +Đ;Nhận thức lịch sử có thể khác nhau giữa các nhà sử học +Đ;Hiện thực lịch sử có thể thay đổi khi tìm thấy tư liệu mới +S;Tư liệu mới giúp nhận thức lịch sử đầy đủ hơn +Đ|Tư liệu mới chỉ làm thay đổi nhận thức, không thay đổi hiện thực.
+S Nguyên tắc yêu cầu nhà sử học phản ánh đúng sự thật là nguyên tắc nào? (khách quan hay sáng tạo)|khách quan|Cùng với trung thực, tiến bộ.
+B 2|Học lịch sử suốt đời để không đi lại những sai lầm cũ.
+K Tri thức lịch sử=hiểu biết có hệ thống về quá khứ=📚;Vai trò=nền tảng để hiểu cội nguồn, bản sắc=🌳;Bài học kinh nghiệm=ứng dụng cho hiện tại, dự báo tương lai=🔮;Học tập suốt đời=vì tri thức lịch sử rộng lớn, luôn được bổ sung=♾️;Thu thập, xử lí sử liệu=lập thư mục – sưu tầm – chọn lọc, phân loại – xác minh, đánh giá=🔎
+L Vai trò, ý nghĩa::Trang bị hiểu biết về quá khứ; giáo dục **lòng yêu nước, trách nhiệm**; hội nhập
+L Kết nối quá khứ với hiện tại::Vận dụng tri thức để **giải thích vấn đề hiện nay**, giữ gìn di sản
+O Sắp xếp quy trình thu thập và xử lí sử liệu:|Lập thư mục;Sưu tầm, đọc và ghi chép sử liệu;Chọn lọc, phân loại sử liệu;Xác minh, đánh giá sử liệu|Quy trình làm việc của người học sử.
+M Vì sao phải học tập lịch sử suốt đời?|Tri thức lịch sử rất phong phú, không ngừng được bổ sung;Để thuộc lòng mọi sự kiện;Để thay đổi quá khứ;Vì lịch sử không bao giờ thay đổi nhận thức|Nhà trường chỉ cung cấp một phần.
+S Bước đầu tiên khi thu thập sử liệu cho một đề tài là lập gì?|thư mục / lập thư mục|Danh mục các nguồn cần tìm.
+T Chọn một di tích ở quê em, nêu cách em vận dụng kiến thức lịch sử để giới thiệu với du khách.|Giới thiệu tên, vị trí, niên đại.//Kể sự kiện, nhân vật gắn với di tích.//Nêu giá trị, ý nghĩa hiện nay.//Đề xuất cách bảo tồn.
+B 3|Sử học không đi một mình: khảo cổ, địa lí, toán, tin học đều giúp một tay.
+K Tính liên ngành=dùng tri thức nhiều ngành để nghiên cứu lịch sử=🔗;Khoa học xã hội và nhân văn=văn học, địa lí, khảo cổ, dân tộc học=📖;Khoa học tự nhiên, công nghệ=xác định niên đại bằng các-bon phóng xạ, ảnh vệ tinh, dữ liệu số=🔬;Tác động ngược lại=Sử học cung cấp bối cảnh, lịch sử ngành=↔️
+L Sử học là môn khoa học liên ngành::Đối tượng nghiên cứu **toàn diện** nên cần nhiều ngành
+L Mối quan hệ hai chiều::Các ngành khoa học **hỗ trợ** Sử học; Sử học **cung cấp tri thức** về sự hình thành các ngành
+M Phương pháp các-bon phóng xạ giúp các nhà sử học|xác định niên đại hiện vật;dịch chữ cổ;vẽ bản đồ;dự báo thời tiết|Đo lượng ¹⁴C còn lại.
+S Ngành khoa học nghiên cứu quá khứ qua di vật, di chỉ khai quật được gọi là gì?|khảo cổ học / khảo cổ|Cung cấp sử liệu hiện vật.
+B 4|Lịch sử “kiếm ra tiền”: du lịch, phim ảnh, bảo tàng, trò chơi đều cần đến Sử học.
+K Bảo tồn di sản=Sử học cung cấp căn cứ, giá trị của di sản=🏛️;Công nghiệp văn hóa=phim, thời trang, trò chơi, xuất bản khai thác chất liệu lịch sử=🎬;Du lịch=di tích, lễ hội là tài nguyên quan trọng=🧳;Tác động trở lại=quảng bá lịch sử, tạo nguồn lực bảo tồn=🔄
+L Bảo tồn và phát huy giá trị di sản::Phải bảo đảm **tính nguyên trạng, yếu tố gốc**; gắn phát huy với bảo tồn, phát triển bền vững
+L Công nghiệp văn hóa, du lịch::Lịch sử là **nguồn cảm hứng, chất liệu**; ngành phát triển giúp lan tỏa tri thức sử
+M Yêu cầu quan trọng nhất trong bảo tồn di sản là|giữ tính nguyên trạng, xác thực;làm mới hoàn toàn;xây to hơn;đóng cửa di tích|Giữ yếu tố gốc.
+X Về mối quan hệ giữa Sử học và du lịch, mỗi ý sau đúng hay sai?|Di tích lịch sử là tài nguyên du lịch +Đ;Du lịch góp phần quảng bá lịch sử +Đ;Phát triển du lịch không cần quan tâm bảo tồn +S;Hướng dẫn viên cần hiểu biết lịch sử +Đ|Du lịch phải gắn với bảo tồn.
+S Công trình nào ở Hà Nội được coi là trường đại học đầu tiên của Việt Nam?|Quốc Tử Giám / Văn Miếu – Quốc Tử Giám / Văn Miếu|Điểm du lịch lịch sử nổi tiếng.
+B 5|Bên những dòng sông lớn, chữ viết, nhà nước và thành thị đầu tiên của nhân loại ra đời.
+K Văn hóa=toàn bộ giá trị vật chất, tinh thần từ khi có loài người=🎨;Văn minh=trạng thái phát triển cao của văn hóa: có nhà nước, chữ viết, đô thị=🏛️;Văn minh Ai Cập=chữ tượng hình, kim tự tháp, ướp xác=🔺;Văn minh Trung Hoa=Nho giáo, bốn phát minh lớn, Vạn Lí Trường Thành=🧧;Văn minh Ấn Độ=chữ Phạn, Phật giáo, Hin-đu giáo, số 0=🪷
+L Phân biệt văn hóa và văn minh::Văn hóa có **trước**, bề dày lịch sử, tính dân tộc; văn minh ra đời khi xã hội phát triển **cao**
+L Cơ sở hình thành văn minh phương Đông::Lưu vực **sông lớn**, kinh tế **nông nghiệp**, nhà nước **quân chủ chuyên chế**
+D bang(['Nền văn minh','Chữ viết','Tôn giáo, tư tưởng'],[['Ai Cập','chữ tượng hình','thờ đa thần'],['Trung Hoa','chữ Hán (giáp cốt, kim văn)','Nho, Đạo, Pháp gia'],['Ấn Độ','chữ Bra-mi, chữ Phạn','Hin-đu giáo, Phật giáo']],rong=[150,240,210],co=16)|Ba nền văn minh phương Đông
+M Dấu hiệu quan trọng nhất cho thấy con người bước vào thời đại văn minh là|xuất hiện nhà nước và chữ viết;biết dùng lửa;biết hái lượm;sống thành bầy|Thường gắn với kim loại, đô thị.
+M Bốn phát minh kĩ thuật lớn của Trung Hoa là|giấy, in ấn, la bàn, thuốc súng;giấy, đồng hồ, la bàn, kính viễn vọng;lụa, trà, gốm, sứ;tàu thủy, xe lửa, máy in, điện|Có ảnh hưởng lớn đến thế giới.
+X Đọc phát biểu về các nền văn minh phương Đông thời cổ – trung đại:|Hình thành ở lưu vực các con sông lớn +Đ;Kinh tế chủ đạo là thương mại đường biển +S;Nhà nước theo chế độ quân chủ chuyên chế +Đ;Người Ấn Độ sáng tạo ra hệ chữ số có số 0 +Đ|Kinh tế chủ đạo là nông nghiệp.
+S Bảo vật ướp xác, kim tự tháp gắn với nền văn minh nào?|Ai Cập|Bên sông Nin.
+B 6|Từ quảng trường A-ten đến xưởng vẽ Phlo-ren-xơ: cội nguồn của văn minh phương Tây.
+K Văn minh Hy Lạp – La Mã=kinh tế công thương, dân chủ, chữ cái La-tinh=🏛️;Thành tựu=lịch, toán học (Pi-ta-go, Ơ-clít), sử học, luật La Mã, đấu trường=📐;Thiên Chúa giáo=ra đời ở vùng Pa-le-xtin thuộc La Mã=✝️;Văn minh thời Phục hưng=thế kỉ XV – XVII, đề cao con người=🎨;Cô-péc-ních, Ga-li-lê=thuyết nhật tâm=🔭
+L Văn minh Hy Lạp – La Mã::Cơ sở: **biển**, thương nghiệp, thủ công; nền **dân chủ cổ đại**
+L Văn minh Tây Âu thời Phục hưng::Cơ sở: kinh tế **tư bản** nảy sinh, tầng lớp tư sản; thành tựu: văn học (Đan-tê, Sếch-xpia), hội họa, khoa học
+M Nội dung cơ bản của văn hóa Phục hưng là|đề cao con người, tự do cá nhân, khoa học;đề cao Giáo hội;khôi phục chế độ chiếm nô;phủ nhận văn hóa cổ đại|Chủ nghĩa nhân văn.
+M Hệ thống chữ cái A, B, C… do người nào hoàn thiện?|La Mã;Ai Cập;Ấn Độ;Trung Hoa|Hệ chữ La-tinh.
+X Về văn minh phương Tây:|Kinh tế Hy Lạp – La Mã thiên về công thương nghiệp +Đ;A-ten có nền dân chủ cho mọi cư dân kể cả nô lệ +S;Phục hưng khởi đầu ở I-ta-li-a +Đ;Ga-li-lê ủng hộ thuyết nhật tâm +Đ|Nô lệ, phụ nữ, kiều dân không có quyền công dân.
+S Ai là tác giả vở kịch “Rô-mê-ô và Giu-li-ét”?|Sếch-xpia / Shakespeare / Uy-li-am Sếch-xpia|Nhà viết kịch người Anh thời Phục hưng.
+B 7|Hơi nước rồi đến điện: hai lần sức mạnh con người được nhân lên gấp bội.
+K Cách mạng công nghiệp lần thứ nhất=từ những năm 60 thế kỉ XVIII ở Anh, máy hơi nước, cơ khí hóa=♨️;Thành tựu lần 1=máy Gien-ni, máy hơi nước Giêm Oát, đầu máy xe lửa=🚂;Cách mạng công nghiệp lần thứ hai=nửa sau thế kỉ XIX – đầu XX ở Mỹ, Đức…, điện khí hóa=💡;Thành tựu lần 2=điện, động cơ đốt trong, ô tô, máy bay, điện thoại=✈️;Tác động=sản xuất hàng loạt, đô thị hóa, hai giai cấp cơ bản=🏭
+L Lần thứ nhất::Từ lao động thủ công sang **cơ khí hóa**
+L Lần thứ hai::**Điện khí hóa**, sản xuất dây chuyền; xuất hiện công ty độc quyền
+D truc([('1764','Máy kéo sợi Gien-ni'),('1784','Máy hơi nước'),('1825','Đường sắt đầu tiên'),('1879','Đèn sợi đốt của Ê-đi-xơn'),('1885','Ô tô của Các Ben'),('1903','Máy bay của anh em nhà Rai')])|Các phát minh tiêu biểu thời cận đại
+M Đặc trưng của Cách mạng công nghiệp lần thứ hai là|sử dụng năng lượng điện, sản xuất hàng loạt;dùng máy hơi nước;tự động hóa nhờ máy tính;trí tuệ nhân tạo|Dây chuyền lắp ráp.
+O Sắp xếp các phát minh theo thời gian:|Máy hơi nước của Giêm Oát;Bóng đèn sợi đốt của Ê-đi-xơn;Ô tô chạy bằng động cơ đốt trong;Máy bay của anh em nhà Rai|1784 – 1879 – 1885 – 1903.
+S Ai phát minh ra bóng đèn sợi đốt thương mại năm 1879?|Ê-đi-xơn / Edison / Thô-mát Ê-đi-xơn|Nhà phát minh người Mỹ.
+B 8|Máy tính, Internet và trí tuệ nhân tạo: chúng ta đang sống trong cuộc cách mạng thứ tư.
+K Lần thứ ba=từ nửa sau thế kỉ XX, máy tính, tự động hóa, Internet=💻;Lần thứ tư=từ đầu thế kỉ XXI: AI, Internet vạn vật, dữ liệu lớn, in 3D=🤖;Tác động kinh tế=tăng năng suất, kinh tế tri thức, toàn cầu hóa=📈;Tác động xã hội, văn hóa=lối sống số, thay đổi việc làm, nguy cơ mất việc=👥;Mặt trái=lệ thuộc thiết bị, ô nhiễm, vũ khí hủy diệt, lừa đảo mạng=⚠️
+L Lần thứ ba::Còn gọi là **cách mạng số**; khoa học là lực lượng sản xuất trực tiếp
+L Lần thứ tư::Kết hợp công nghệ **vật lí – số – sinh học**; quyết định dựa trên dữ liệu
+D bang(['Lần','Thời gian','Đặc trưng'],[['1','cuối TK XVIII – giữa XIX','cơ khí hóa, hơi nước'],['2','nửa sau XIX – đầu XX','điện khí hóa'],['3','nửa sau XX','tự động hóa, máy tính'],['4','đầu XXI đến nay','AI, Internet vạn vật']],rong=[70,260,250],co=16)|Bốn cuộc cách mạng công nghiệp
+M Thành tựu nào thuộc Cách mạng công nghiệp lần thứ tư?|Trí tuệ nhân tạo, Internet vạn vật;Máy hơi nước;Đèn điện;Đầu máy xe lửa|Công nghệ số thông minh.
+X Tác động của cách mạng công nghiệp hiện đại:|Làm xuất hiện nhiều ngành nghề mới +Đ;Có thể làm mất một số việc làm giản đơn +Đ;Chỉ mang lại lợi ích +S;Thúc đẩy toàn cầu hóa +Đ|Có cả mặt tích cực và tiêu cực.
+S Tên viết tắt tiếng Anh của trí tuệ nhân tạo là gì?|AI|Artificial Intelligence.
+B 9|Gió mùa, lúa nước và ngã tư đường biển tạo nên một Đông Nam Á rất riêng.
+K Điều kiện tự nhiên=gió mùa, sông lớn, vị trí giao lưu quốc tế=🌏;Cư dân bản địa=nhóm Nam Á, Nam Đảo, Mông – Dao, Thái, Hán – Tạng=👥;Nông nghiệp lúa nước=cơ sở kinh tế=🌾;Ảnh hưởng Ấn Độ=tôn giáo, chữ viết, kiến trúc=🪷;Ảnh hưởng Trung Hoa=chữ Hán, Nho giáo, kĩ thuật=📜
+L Cơ sở hình thành::**Tự nhiên – dân cư – văn hóa bản địa – giao lưu** với bên ngoài
+L Nét chung::Tín ngưỡng thờ **tổ tiên, phồn thực, tự nhiên**; làng xã, nhà sàn, lễ hội nông nghiệp
+M Cơ sở kinh tế chủ yếu của văn minh Đông Nam Á là|nông nghiệp trồng lúa nước;chăn nuôi du mục;công nghiệp khai mỏ;trồng nho|Gắn với gió mùa.
+S Hai nền văn minh lớn có ảnh hưởng mạnh đến Đông Nam Á là Trung Hoa và … ?|Ấn Độ|Qua con đường buôn bán, truyền giáo.
+B 10|Từ đầu Công nguyên đến giữa thế kỉ XIX: ba chặng đường của văn minh Đông Nam Á.
+K Đầu CN – thế kỉ X=các nhà nước đầu tiên hình thành=🌱;Thế kỉ X – XV=thời kì phát triển rực rỡ=🌟;Thế kỉ XVI – giữa XIX=giao lưu phương Tây, suy yếu, bị xâm lược=⛵;Tín ngưỡng, tôn giáo=Phật giáo, Hin-đu giáo, Hồi giáo, Công giáo=🕌;Chữ viết=Chăm cổ, Khơ-me cổ, Mã Lai cổ, chữ Nôm=📜;Kiến trúc=Ăng-co, Bô-rô-bu-đua, chùa Vàng, Thạt Luổng=🛕
+L Hành trình phát triển::Hình thành → **rực rỡ (X – XV)** → khủng hoảng, tiếp xúc phương Tây
+L Thành tựu tiêu biểu::Đa dạng tôn giáo, sáng tạo chữ viết riêng, văn học dân gian và viết phong phú
+M Thời kì phát triển rực rỡ của văn minh Đông Nam Á là|thế kỉ X – XV;đầu Công nguyên;thế kỉ XVI – XIX;thiên niên kỉ II TCN|Các quốc gia phong kiến thịnh đạt.
+X Về thành tựu văn minh Đông Nam Á:|Hồi giáo du nhập trên cơ sở giao thương +Đ;Chữ Nôm của người Việt dựa trên chữ Hán +Đ;Ăng-co Vát ở Thái Lan +S;Cư dân bản địa không có tín ngưỡng riêng +S|Ăng-co Vát ở Cam-pu-chia; cư dân bản địa có nhiều tín ngưỡng.
+S Quần thể Ăng-co thuộc quốc gia nào ngày nay?|Cam-pu-chia / Campuchia|Di sản thế giới.
+B 11|Trống đồng, tháp Chăm, phố cảng Óc Eo: ba dòng chảy hòa vào một Việt Nam.
+K Văn Lang – Âu Lạc=lưu vực sông Hồng, sông Mã, sông Cả; văn hóa Đông Sơn=🥁;Chăm-pa=duyên hải miền Trung; văn hóa Sa Huỳnh=🛕;Phù Nam=Nam Bộ; văn hóa Óc Eo=🏺;Đời sống=nông nghiệp lúa nước, thủ công, thương mại=🌾;Di sản=trống đồng Đông Sơn, thánh địa Mỹ Sơn, di tích Óc Eo=🏛️
+L Ba nền văn minh cổ::Đều trên cơ sở **lúa nước**, có nhà nước sớm, giao lưu với Ấn Độ hoặc Trung Hoa
+D bang(['','Văn Lang – Âu Lạc','Chăm-pa','Phù Nam'],[['Văn hóa','Đông Sơn','Sa Huỳnh','Óc Eo'],['Địa bàn','Bắc Bộ','Trung Bộ','Nam Bộ'],['Nổi bật','trống đồng','đền tháp gạch','hải cảng']],rong=[90,180,160,160],co=16)|Ba nền văn minh cổ trên đất nước ta
+L Ý nghĩa::Góp phần tạo nên nền văn hóa Việt Nam **thống nhất trong đa dạng**
+M Nền văn minh Phù Nam hình thành trên cơ sở nền văn hóa|Óc Eo;Đông Sơn;Sa Huỳnh;Phùng Nguyên|Ở Nam Bộ.
+M Hiện vật tiêu biểu nhất của văn minh Văn Lang – Âu Lạc là|trống đồng Đông Sơn;tháp Chăm;tượng thần Vi-snu;tiền vàng La Mã|Đỉnh cao kĩ thuật đúc đồng.
+S Văn hóa Sa Huỳnh là cơ sở hình thành nền văn minh nào?|Chăm-pa / Chăm Pa / Champa|Ở miền Trung.
+B 12|Mười thế kỉ độc lập, Đại Việt tạo nên nền văn minh rực rỡ mang dấu ấn Thăng Long.
+K Cơ sở=kế thừa văn minh cổ, độc lập tự chủ, tiếp thu có chọn lọc=🌱;Chính trị=thiết chế quân chủ trung ương tập quyền, luật thành văn=👑;Kinh tế=nông nghiệp, làng nghề, đô thị, thương cảng=🌾;Tư tưởng, tôn giáo=Tam giáo đồng nguyên thời Lý – Trần; Nho giáo độc tôn thời Lê sơ=🪷;Giáo dục=khoa thi đầu tiên 1075, Quốc Tử Giám 1076=🎓;Văn học, khoa học=chữ Hán, chữ Nôm; Đại Việt sử kí toàn thư=📚
+L Quá trình phát triển::Thế kỉ X (sơ kì) → XI – XVI (**phát triển toàn diện**) → XVI – XVII (chuyển biến) → XVIII – giữa XIX (bộc lộ lạc hậu, vẫn có thành tựu)
+D truc([('1010','Dời đô ra Thăng Long'),('1042','Bộ Hình thư'),('1075','Khoa thi đầu tiên'),('1483','Luật Hồng Đức'),('1802','Triều Nguyễn')])|Một số dấu mốc của văn minh Đại Việt
+L Ý nghĩa::Thể hiện sức **sáng tạo, tinh thần dân tộc**; là nền tảng bảo vệ độc lập
+M Khoa thi Nho học đầu tiên của nước ta được tổ chức năm|1075;1010;1076;1442|Thời Lý Nhân Tông.
+M Kinh đô Thăng Long được chọn từ triều đại nào?|Lý;Trần;Lê sơ;Đinh|Năm 1010.
+X Về văn minh Đại Việt:|Phát triển rực rỡ trong thời kì độc lập +Đ;Chỉ sao chép văn minh Trung Hoa +S;Chữ Nôm là sáng tạo của người Việt +Đ;Nho giáo giữ địa vị độc tôn từ thời Lý +S|Nho giáo độc tôn từ thời Lê sơ.
+S Bộ “Đại Việt sử kí toàn thư” do ai biên soạn chính thời Lê sơ?|Ngô Sĩ Liên|Nửa sau thế kỉ XV.
+B 13|54 dân tộc, 54 sắc màu trong một bức tranh chung.
+K Thành phần dân tộc=54 dân tộc; Kinh khoảng 85%=👥;Ngữ hệ=Nam Á, Mông – Dao, Thái – Ka-đai, Nam Đảo, Hán – Tạng=🗣️;Đời sống vật chất=ruộng nước, nương rẫy, nhà sàn, nhà đất, trang phục riêng=🏠;Đời sống tinh thần=thờ tổ tiên, lễ hội, cồng chiêng, then, xoè=🎶
+L Thành phần dân tộc theo ngữ hệ::5 ngữ hệ, 8 nhóm ngôn ngữ; Việt – Mường thuộc ngữ hệ **Nam Á**
+L Đời sống::Người Kinh: lúa nước, làng nghề; các dân tộc thiểu số: ruộng bậc thang, nương rẫy, dệt thổ cẩm
+M Tiếng Việt thuộc ngữ hệ|Nam Á;Nam Đảo;Hán – Tạng;Thái – Ka-đai|Nhóm Việt – Mường.
+S Nước ta có bao nhiêu ngữ hệ?|5 / năm|Nam Á, Mông – Dao, Thái – Ka-đai, Nam Đảo, Hán – Tạng.
+B 14|Một cây làm chẳng nên non: đoàn kết là sức mạnh lớn nhất của dân tộc Việt Nam.
+K Cơ sở hình thành=trị thủy, chống ngoại xâm, tình cảm cộng đồng=🤝;Vai trò=quyết định thắng lợi trong dựng nước, giữ nước=🛡️;Mặt trận Dân tộc thống nhất=từ 1930 đến nay (Mặt trận Tổ quốc Việt Nam)=🚩;Chính sách dân tộc=bình đẳng, đoàn kết, tôn trọng, giúp nhau cùng phát triển=⚖️
+L Trong lịch sử::Thời kì dựng nước, chống Bắc thuộc, chống Mông – Nguyên, kháng chiến chống Pháp, Mỹ
+L Chính sách hiện nay::**Kinh tế – văn hóa – quốc phòng, an ninh** ở vùng dân tộc thiểu số
+M Nguyên tắc nhất quán trong chính sách dân tộc của Nhà nước ta là|bình đẳng, đoàn kết, tôn trọng, giúp đỡ nhau cùng phát triển;ưu tiên dân tộc đông người;đồng hóa;mỗi dân tộc tự lo|Theo Hiến pháp 2013.
+S Tổ chức tập hợp khối đại đoàn kết toàn dân tộc hiện nay là Mặt trận gì?|Tổ quốc / Tổ quốc Việt Nam / Mặt trận Tổ quốc Việt Nam|Kế tục Việt Minh, Liên Việt.
+T Từ một sự kiện lịch sử, chứng minh sức mạnh của khối đại đoàn kết dân tộc.|Chọn sự kiện: ví dụ kháng chiến chống Mông – Nguyên hoặc Cách mạng tháng Tám.//Nêu biểu hiện đoàn kết.//Phân tích tác động đến thắng lợi.//Liên hệ hiện nay.
+F 10-khxh|Địa lí 10
+B 1|Địa lí mở ra nhiều cánh cửa nghề: từ quy hoạch, môi trường đến du lịch, hậu cần.
+K Địa lí tự nhiên=khí hậu, đất, nước, sinh vật…=🌳;Địa lí kinh tế – xã hội=dân cư, các ngành, tổ chức lãnh thổ=🏙️;Vai trò=hiểu môi trường sống, phát triển năng lực, định hướng nghề=🧭;Nghề nghiệp=giáo viên, quy hoạch, khí tượng, GIS, du lịch, thương mại=👩‍💼
+L Đặc điểm môn Địa lí::Mang tính **tổng hợp**, liên quan cả khoa học tự nhiên và xã hội
+L Định hướng nghề nghiệp::Nhóm **tự nhiên** (khí tượng, môi trường), nhóm **kinh tế – xã hội** (dân số, thương mại, du lịch), nhóm **kĩ thuật** (GIS, viễn thám)
+M Nghề nào cần nhiều kiến thức địa lí tự nhiên?|Dự báo khí tượng thủy văn;Kế toán;Lập trình trò chơi;Thiết kế thời trang|Phân tích khí quyển, thủy văn.
+S Hệ thống thông tin địa lí có tên viết tắt tiếng Anh là gì?|GIS|Geographic Information System.
+B 2|Mỗi loại đối tượng cần một “ngôn ngữ” riêng trên bản đồ.
+K Phương pháp kí hiệu=đối tượng phân bố theo điểm: mỏ, thành phố, nhà máy=📍;Kí hiệu đường chuyển động=gió, dòng biển, luồng hàng, di dân=➡️;Bản đồ – biểu đồ=giá trị tổng cộng theo đơn vị lãnh thổ=📊;Chấm điểm=phân bố phân tán: dân cư, gia súc=⚫;Khoanh vùng=phân bố theo vùng nhất định: rừng, dân tộc=🟩
+L Năm phương pháp chính::Chọn theo **đặc điểm phân bố** của đối tượng
+D bang(['Đối tượng','Phương pháp'],[['Các nhà máy điện','kí hiệu'],['Hướng gió, dòng biển','kí hiệu đường chuyển động'],['Phân bố dân cư nông thôn','chấm điểm'],['Vùng trồng cà phê','khoanh vùng'],['Diện tích, sản lượng lúa theo tỉnh','bản đồ – biểu đồ']],rong=[330,250],co=17)|Chọn phương pháp biểu hiện
+M Để thể hiện hướng di cư của dân cư, dùng phương pháp|kí hiệu đường chuyển động;chấm điểm;khoanh vùng;bản đồ – biểu đồ|Đối tượng di chuyển.
+M Phương pháp chấm điểm thích hợp với đối tượng|phân bố phân tán, lẻ tẻ;phân bố theo điểm cụ thể;di chuyển;tập trung thành vùng|Mỗi điểm chấm có một giá trị.
+S Các mỏ khoáng sản thường được thể hiện bằng phương pháp nào?|kí hiệu / phương pháp kí hiệu|Đặt đúng vị trí mỏ.
+B 3|Từ bản đồ giấy đến chiếc điện thoại biết nói “rẽ trái sau 200 mét”.
+K Sử dụng bản đồ=đọc tên, chú giải, tỉ lệ, phương hướng, mối liên hệ=🗺️;GPS=hệ thống định vị toàn cầu, dựa vào vệ tinh=🛰️;Bản đồ số=tập hợp dữ liệu bản đồ được số hóa, dễ cập nhật=📱;Ứng dụng=dẫn đường, giao hàng, cứu hộ, quản lí=🚚
+L Sử dụng bản đồ trong học tập và đời sống::Xác định **mục đích** → chọn bản đồ → đọc các yếu tố → rút ra mối quan hệ
+L GPS và bản đồ số::GPS cần ít nhất **4 vệ tinh** để xác định vị trí chính xác
+W Tính khoảng cách thực tế|Khoảng cách thực tế = khoảng cách trên bản đồ × mẫu số tỉ lệ//Đổi cm ra km: chia 100 000
+M Ứng dụng nổi bật nhất của GPS là|định vị, dẫn đường;dự báo thời tiết;đo nhiệt độ;vẽ biểu đồ|Trên ô tô, điện thoại.
+Y 1|c:2..12 ; k:3,6,9,15,30,60|Trên bản đồ tỉ lệ 1 : {k}00 000, hai địa điểm cách nhau {c} cm. Khoảng cách thực tế là bao nhiêu ki-lô-mét?|c*k|{c} · {k}00 000 : 100 000 = {c*k} (km).
+S Hệ thống định vị toàn cầu có tên viết tắt tiếng Anh là gì?|GPS|Global Positioning System.
+B 4|4,6 tỉ năm trước, từ một đám mây bụi khí, Trái Đất ra đời.
+K Nguồn gốc=từ tinh vân bụi và khí quay quanh Mặt Trời, khoảng 4,6 tỉ năm trước=🌌;Vỏ lục địa=dày trung bình 35 – 40 km, tầng trầm tích, granit, badan=🏔️;Vỏ đại dương=dày 5 – 10 km, không có tầng granit=🌊;Đá mác-ma=nguội từ mác-ma: granit, badan=🌋;Đá trầm tích=lắng đọng, nén chặt: đá vôi, cát kết=🪨;Đá biến chất=biến đổi do nhiệt, áp suất: gơ-nai, đá hoa=💎
+L Nguồn gốc Trái Đất::Các hạt bụi **kết tụ** thành hành tinh dưới tác dụng của lực hấp dẫn
+L Vỏ Trái Đất, vật liệu cấu tạo::**Khoáng vật và đá**; đá mác-ma, biến chất chiếm khoảng 95%, trầm tích 5% khối lượng
+M Đá vôi thuộc nhóm đá|trầm tích;mác-ma;biến chất;khoáng vật|Hình thành do lắng đọng.
+M Điểm khác nhau cơ bản giữa vỏ lục địa và vỏ đại dương là|vỏ đại dương mỏng và không có tầng granit;vỏ đại dương dày hơn;vỏ lục địa không có trầm tích;vỏ lục địa không có badan|Vỏ lục địa dày hơn nhiều.
+S Đá hoa (cẩm thạch) là đá biến chất từ loại đá nào?|đá vôi|Do nhiệt độ, áp suất cao.
+B 5|Ngày đêm, giờ giấc, bốn mùa: tất cả bắt nguồn từ hai chuyển động của Trái Đất.
+K Tự quay=luân phiên ngày đêm, giờ trên Trái Đất=🔄;Giờ quốc tế=múi giờ 0 (GMT), kinh tuyến gốc=🕛;Đường chuyển ngày=kinh tuyến 180°=📅;Quay quanh Mặt Trời=các mùa, ngày đêm dài ngắn theo mùa, vĩ độ=🌗;Vòng cực đến cực=có ngày hoặc đêm dài 24 giờ=🧊
+L Hệ quả chuyển động tự quay::Từ tây sang đông qua kinh tuyến 180° thì **lùi một ngày**; từ đông sang tây thì **tăng một ngày**
+L Hệ quả chuyển động quanh Mặt Trời::**Các mùa** trái ngược giữa hai bán cầu; ngày đêm **dài ngắn** khác nhau theo mùa, theo vĩ độ
+D bonmua()|Các mùa ở bán cầu Bắc
+W Tính giờ các múi|Giờ cần tìm = giờ gốc + (múi giờ cần tìm − múi giờ gốc)//Múi giờ Tây mang dấu âm//Kết quả ≥ 24: trừ 24, sang ngày sau; < 0: cộng 24, lùi một ngày
+V Khi Hà Nội (múi +7) là 6 giờ ngày 1/1, ở Niu Oóc (múi −5) là mấy giờ?|6 + (−5 − 7) = −6.//−6 + 24 = 18, lùi một ngày.|18 giờ ngày 31/12.|(6-12)%24==18
+M Nơi nào trên Trái Đất quanh năm có ngày đêm dài bằng nhau?|Xích đạo;Chí tuyến Bắc;Vòng cực;Cực Bắc|Đường phân chia sáng tối luôn chia đôi xích đạo.
+Y 1|h:13..23 ; m:-3,-5,-6,-4|Khi ở Việt Nam (múi giờ +7) là {h} giờ thì ở địa điểm thuộc múi giờ {m} là mấy giờ?|(h+m-7)%24|{h} + ({m} − 7) = {h+m-7}; nếu âm thì cộng 24, được {(h+m-7)%24} giờ.
+Y 1|h:2..14 ; m:8,9,10,11,3,1|Khi ở Việt Nam (múi giờ +7) là {h} giờ thì ở địa điểm thuộc múi giờ +{m} là mấy giờ?|(h+m-7)%24|{h} + ({m} − 7) = {h+m-7}; quy về 0 – 23 được {(h+m-7)%24} giờ.
+B 6|Lục địa trôi như những chiếc bè khổng lồ, mỗi năm vài xăng-ti-mét.
+K Thạch quyển=vỏ Trái Đất và phần trên của man-ti, dày khoảng 100 km=🪨;Mảng kiến tạo=7 mảng lớn và các mảng nhỏ, trôi trên lớp quánh dẻo=🧩;Tách rời=sống núi ngầm, núi lửa, động đất=↔️;Xô vào nhau=núi uốn nếp, vực sâu, đảo núi lửa=⬅️;Trượt bằng=đứt gãy: Xan An-đrê-át=↕️
+L Nội dung thuyết::Các mảng **dịch chuyển** do dòng đối lưu vật chất ở man-ti
+L Giải thích::Hi-ma-lay-a (Ấn Độ – Ô-xtrây-li-a xô Âu – Á), **vành đai lửa Thái Bình Dương**
+M Hai mảng tách rời nhau tạo nên|sống núi ngầm giữa đại dương;dãy núi uốn nếp cao;vực biển sâu;đồng bằng|Mác-ma trào lên theo khe nứt.
+M Nơi tiếp giáp giữa các mảng kiến tạo thường|có nhiều động đất, núi lửa;yên tĩnh;là đồng bằng;không có người ở|Vùng bất ổn của vỏ Trái Đất.
+S Thạch quyển gồm vỏ Trái Đất và phần trên cùng của lớp nào?|man-ti / lớp man-ti / manti|Dày khoảng 100 km.
+B 7|Nội lực nâng lên, ngoại lực bào mòn: cuộc đối thoại tạo nên bề mặt Trái Đất.
+K Nội lực=sinh ra bên trong Trái Đất: phân hủy phóng xạ, dòng vật chất=🌋;Vận động=theo phương thẳng đứng, nằm ngang: uốn nếp, đứt gãy=⛰️;Ngoại lực=sinh ra bên ngoài, năng lượng Mặt Trời=☀️;Phong hóa=lí học, hóa học, sinh học=🧪;Bóc mòn – vận chuyển – bồi tụ=xâm thực, thổi mòn, mài mòn=🌊
+L Tác động của nội lực::Uốn nếp ở đá **dẻo**, đứt gãy ở đá **cứng** (địa hào, địa lũy)
+L Tác động của ngoại lực::**Phong hóa → bóc mòn → vận chuyển → bồi tụ**; dạng địa hình: nấm đá, khe rãnh, hang các-xtơ, đồng bằng
+O Sắp xếp quá trình ngoại lực:|Phong hóa;Bóc mòn;Vận chuyển;Bồi tụ|Nối tiếp nhau.
+M Hang động các-xtơ hình thành chủ yếu do|phong hóa hóa học (hòa tan đá vôi);phong hóa lí học;thổi mòn;bồi tụ|Nước chứa CO₂ hòa tan đá vôi.
+M Phong hóa lí học diễn ra mạnh ở|hoang mạc;vùng xích đạo ẩm;đại dương;đồng bằng|Chênh lệch nhiệt độ ngày đêm lớn.
+S Thung lũng sông Hồng là dạng địa hình do đứt gãy tạo ra, gọi là địa … ?|hào / địa hào|Bộ phận sụt xuống.
+B 8|Càng xa xích đạo càng lạnh, càng xa biển biên độ nhiệt càng lớn.
+K Khí quyển=lớp không khí bao quanh Trái Đất=💨;Bức xạ Mặt Trời=nguồn nhiệt chủ yếu cung cấp cho mặt đất=☀️;Theo vĩ độ=nhiệt độ trung bình giảm, biên độ nhiệt tăng về phía cực=🌍;Theo lục địa, đại dương=lục địa có biên độ nhiệt lớn hơn=🏜️;Theo địa hình=lên cao 100 m giảm 0,6 °C=🏔️
+L Nhiệt độ không khí::Không khí nóng lên chủ yếu nhờ **nhiệt từ mặt đất** (bức xạ sóng dài)
+L Sự phân bố::Theo **vĩ độ – lục địa, đại dương – địa hình** (cả hướng phơi, độ dốc)
+W Tính nhiệt độ theo độ cao và gió phơn|Sườn đón gió (không khí ẩm): giảm 0,6 °C mỗi 100 m//Sườn khuất gió (không khí khô): tăng 1 °C mỗi 100 m
+V Chân sườn đón gió có nhiệt độ 24 °C, núi cao 2 000 m. Tính nhiệt độ ở đỉnh và ở chân sườn khuất gió.|Đỉnh núi: 24 − 2 000 : 100 · 0,6 = 12 (°C).//Chân sườn khuất gió: 12 + 2 000 : 100 · 1 = 32 (°C).|12 °C và 32 °C.|24-20*0.6==12 and 12+20==32
+M Biên độ nhiệt năm lớn nhất thường ở|sâu trong lục địa vĩ độ cao;xích đạo;đại dương;ven biển nhiệt đới|Lục địa hấp thụ, tỏa nhiệt nhanh.
+Y 1|t:20,22,24,25,26,28 ; h:1000,1500,2000,2500,3000|Chân sườn đón gió có nhiệt độ {t} °C, đỉnh núi cao {h} m so với chân núi. Tính nhiệt độ ở chân sườn khuất gió (°C) (đón gió giảm 0,6 °C/100 m, khuất gió tăng 1 °C/100 m).|round(t+h/100*0.4,1)|{t} − {h} : 100 · 0,6 + {h} : 100 · 1 = {round(t+h/100*0.4,1)} (°C).
+S Trung bình cứ lên cao 100 m, nhiệt độ không khí giảm bao nhiêu độ C?|0,6 / 0.6|Trong tầng đối lưu.
+B 9|Gió là hành trình của không khí đi từ nơi áp cao về nơi áp thấp.
+K Khí áp=sức nén của không khí lên bề mặt Trái Đất=⚖️;Thay đổi khí áp=giảm khi lên cao, khi nhiệt độ tăng, khi độ ẩm tăng=📉;Gió Mậu dịch=từ 30° về xích đạo, khô, đều=🍃;Gió Tây ôn đới=từ 30° về 60°, ẩm, mưa nhiều=🌧️;Gió mùa=đổi hướng theo mùa=🔄;Gió địa phương=gió biển – đất, gió núi – thung lũng, gió phơn=🏖️
+L Sự hình thành đai áp::Áp thấp xích đạo, áp cao cận chí tuyến, áp thấp ôn đới, áp cao cực: xen kẽ, **đối xứng** qua áp thấp xích đạo
+D bang(['Loại gió','Phạm vi','Tính chất'],[['Mậu dịch','30° → xích đạo','khô, đều đặn'],['Tây ôn đới','30° → 60°','ẩm, mang mưa'],['Đông cực','90° → 60°','rất lạnh, khô'],['Gió mùa','Nam Á, Đông Nam Á, Đông Á…','đổi hướng theo mùa']],rong=[130,250,200],co=16)|Các loại gió chính
+L Gió địa phương::Gió biển thổi **ban ngày**, gió đất thổi **ban đêm**
+M Ban ngày gió thổi từ biển vào đất liền vì|đất liền nóng nhanh hơn, hình thành áp thấp;biển nóng hơn;đất liền có áp cao;do thủy triều|Không khí từ áp cao (biển) vào áp thấp (đất).
+M Khí áp giảm khi|nhiệt độ tăng;nhiệt độ giảm;xuống thấp;không khí khô hơn|Không khí nở ra, nhẹ đi.
+S Gió vượt qua núi, trở nên khô và nóng gọi là gió gì?|phơn / gió phơn / fơn|Ở nước ta có gió Lào.
+B 10|Vì sao có nơi mưa quanh năm, có nơi vài năm không một giọt?
+K Nhân tố ảnh hưởng=khí áp, gió, frông, dòng biển, địa hình=🌧️;Mưa nhiều nhất=xích đạo, tiếp đến ôn đới=☔;Mưa ít=chí tuyến, cực=🏜️;Dòng biển nóng=ven bờ mưa nhiều=🌊;Dòng biển lạnh=ven bờ khô hạn: hoang mạc A-ta-ca-ma=🌵;Đới khí hậu=7 đới ở mỗi bán cầu, từ xích đạo đến cực=🌍
+L Phân bố mưa::Theo **vĩ độ**, theo **gần hay xa đại dương**, dòng biển, địa hình (sườn đón gió mưa nhiều)
+D doikh()|Các đới khí hậu chính
+L Các đới khí hậu::Xích đạo, cận xích đạo, nhiệt đới, cận nhiệt, ôn đới, cận cực, cực
+M Khu vực có lượng mưa lớn nhất trên Trái Đất là|xích đạo;chí tuyến;ôn đới;cực|Áp thấp, nhiều đại dương, bốc hơi mạnh.
+M Vùng ven biển có dòng biển lạnh chảy qua thường|mưa ít, khô hạn;mưa nhiều;có bão lớn;rất ẩm|Không khí khó bốc lên, ít hơi nước.
+S Việt Nam nằm trong đới khí hậu nào? (đới khí hậu nhiệt … )|đới / nhiệt đới|Kiểu nhiệt đới gió mùa.
+B 11|Nước sông đầy hay vơi phụ thuộc mưa, băng tuyết, hồ đầm và cả rừng.
+K Thủy quyển=nước ở biển, đại dương, lục địa, khí quyển=💧;Nguồn cấp nước=mưa, băng tuyết, nước ngầm=🌧️;Nhân tố ảnh hưởng chế độ nước=địa thế, thực vật, hồ đầm, con người=🌳;Hồ=nguồn gốc kiến tạo, núi lửa, băng hà, móng ngựa, nhân tạo=🏞️;Nước ngầm, băng tuyết=nguồn nước ngọt quan trọng=🧊
+L Chế độ nước sông::Sông nhiệt đới theo **mùa mưa**; sông ôn đới lạnh lũ **mùa xuân** khi băng tan
+L Bảo vệ nguồn nước ngọt::Tiết kiệm, chống ô nhiễm, phân bố lại, bảo vệ **rừng đầu nguồn**
+M Sông ở miền Trung nước ta lũ lên nhanh vì|sông ngắn, dốc, mưa tập trung;sông dài;nhiều hồ;đất thấm nước tốt|Địa thế dốc.
+M Biển Hồ (Cam-pu-chia) có vai trò với sông Mê Công là|điều hòa dòng chảy;làm tăng lũ;gây hạn hán;không có tác dụng|Trữ nước mùa lũ, cấp nước mùa cạn.
+S Hồ có nguồn gốc kiến tạo, sâu nhất thế giới ở Nga tên là gì?|Bai-can / Baikal / hồ Bai-can|Sâu khoảng 1 642 m.
+B 12|Sóng do gió, triều do Mặt Trăng, dòng biển chạy vòng quanh các đại dương.
+K Độ muối trung bình=35‰, cao nhất ở chí tuyến=🧂;Nhiệt độ nước biển=giảm theo vĩ độ và độ sâu=🌡️;Triều cường=Mặt Trời, Mặt Trăng, Trái Đất thẳng hàng (trăng tròn, không trăng)=🌕;Triều kém=ba thiên thể vuông góc (trăng khuyết)=🌓;Dòng biển=nóng chảy từ xích đạo về cực, lạnh ngược lại=🔄
+L Sóng biển, thủy triều::Sóng: dao động **theo chiều thẳng đứng**; sóng thần do động đất; thủy triều do **lực hấp dẫn**
+L Dòng biển, vai trò của biển::Biển cung cấp **tài nguyên**, điều hòa khí hậu, giao thông, du lịch
+M Triều cường xảy ra khi|Mặt Trăng, Mặt Trời, Trái Đất thẳng hàng;ba thiên thể vuông góc;có bão;trăng khuyết|Lực hút cộng hưởng.
+M Độ muối cao nhất ở vùng|chí tuyến;xích đạo;ôn đới;cực|Bốc hơi mạnh, mưa ít.
+Y 1|v:200,400,600,800,1000,2000|Nước biển có độ muối 35‰. Muốn có {35*v//1000} kg muối thì cần bay hơi bao nhiêu ki-lô-gam nước biển?|v|{35*v//1000} : 35 · 1 000 = {v} (kg).
+S Trong một tháng âm lịch thường có mấy lần triều cường?|2 / hai|Vào ngày không trăng và trăng tròn.
+B 13|Đất không phải là đá vụn: đó là đá đã được sự sống “thổi hồn”.
+K Đất=lớp vật chất tơi xốp trên bề mặt lục địa, có độ phì=🟫;Lớp vỏ phong hóa=sản phẩm phong hóa của đá gốc, nằm dưới đất=🪨;Đá mẹ=quyết định thành phần khoáng, cơ giới=💎;Khí hậu=nhiệt, ẩm ảnh hưởng trực tiếp=🌦️;Sinh vật=vai trò chủ đạo: cung cấp chất hữu cơ=🌱;Địa hình, thời gian, con người=ảnh hưởng độ dày, tuổi, độ phì=⛰️
+L Đất và lớp vỏ phong hóa::Đặc trưng của đất là **độ phì**
+L Các nhân tố hình thành đất::Sáu nhân tố: **đá mẹ, khí hậu, sinh vật, địa hình, thời gian, con người**
+M Nhân tố đóng vai trò chủ đạo trong hình thành đất là|sinh vật;đá mẹ;địa hình;thời gian|Tạo mùn, phân hủy, tổng hợp.
+M Đặc trưng cơ bản để phân biệt đất với các vật thể tự nhiên khác là|độ phì;màu sắc;độ dày;độ ẩm|Khả năng cung cấp nước, dinh dưỡng cho cây.
+S Nhân tố quyết định thành phần khoáng vật của đất là gì?|đá mẹ|Ví dụ badan tạo đất đỏ.
+B 14|Sinh quyển: nơi tất cả sự sống cư trú.
+K Sinh quyển=quyển chứa toàn bộ sinh vật sinh sống=🌍;Giới hạn=từ dưới lớp ô-dôn đến đáy đại dương, đáy lớp vỏ phong hóa=↕️;Khí hậu=nhiệt độ, nước, ánh sáng quyết định phân bố=☀️;Đất, địa hình=tạo vành đai thực vật theo độ cao=⛰️;Sinh vật và con người=thức ăn, mở rộng hoặc thu hẹp khu vực sống=🚜
+L Đặc điểm, vai trò::Sinh vật tập trung nơi có **thực vật mọc**; tạo ô-xi, than, dầu, đất
+L Nhân tố ảnh hưởng::Khí hậu ảnh hưởng **trực tiếp**; con người có tác động ngày càng lớn
+M Nhân tố ảnh hưởng quyết định đến sự phân bố của sinh vật là|khí hậu;địa hình;đất;con người|Nhiệt, ẩm, ánh sáng.
+S Giới hạn trên của sinh quyển tiếp giáp với lớp nào trong khí quyển?|ô-dôn / ozon / lớp ô-dôn|Khoảng 22 km.
+B 15|Chặt một cánh rừng, thay đổi cả dòng sông, lớp đất và khí hậu địa phương.
+K Vỏ địa lí=nơi các quyển xâm nhập, tác động lẫn nhau, dày khoảng 30 – 35 km=🌐;Giới hạn=từ dưới lớp ô-dôn đến đáy vực đại dương, đáy lớp vỏ phong hóa ở lục địa=📏;Quy luật thống nhất và hoàn chỉnh=các thành phần gắn bó, quy định lẫn nhau=🔗;Biểu hiện=một thành phần thay đổi kéo theo các thành phần khác=🧩;Ý nghĩa=phải nghiên cứu toàn diện trước khi tác động=🔎
+L Vỏ địa lí::Chiều dày nhỏ hơn thạch quyển; thành phần: **khí, nước, đá, đất, sinh vật**
+L Quy luật thống nhất, hoàn chỉnh::Ví dụ: phá rừng → **xói mòn, lũ lụt, khí hậu thay đổi**
+M Ví dụ nào thể hiện quy luật thống nhất và hoàn chỉnh?|Phá rừng đầu nguồn làm tăng lũ quét, xói mòn đất;Nhiệt độ giảm từ xích đạo về cực;Các mùa trong năm;Núi cao có băng tuyết|Các thành phần tác động lẫn nhau.
+S Trước khi xây đập thủy điện cần nghiên cứu môi trường thật kĩ vì quy luật nào? (quy luật thống nhất và …)|hoàn chỉnh|Thay đổi dòng chảy sẽ kéo theo thay đổi khác.
+B 16|Từ xích đạo về cực thay đổi theo “vòng”, từ chân núi lên đỉnh thay đổi theo “tầng”.
+K Quy luật địa đới=thay đổi có quy luật theo vĩ độ=🌍;Nguyên nhân địa đới=Trái Đất hình cầu, bức xạ Mặt Trời giảm về cực=☀️;Quy luật phi địa đới=không phụ thuộc vĩ độ, do nguồn năng lượng bên trong=🌋;Quy luật đai cao=thay đổi theo độ cao=🏔️;Quy luật địa ô=thay đổi theo kinh độ=↔️
+L Biểu hiện địa đới::Vòng đai **nhiệt, khí áp, gió, khí hậu, đất, thực vật**
+L Biểu hiện phi địa đới::**Đai cao**: do giảm nhiệt, thay đổi ẩm, mưa; **địa ô**: do phân bố đất liền – biển, dãy núi kinh tuyến
+M Sự thay đổi rừng lá rộng → rừng lá kim → đồng cỏ → băng tuyết từ chân lên đỉnh núi là biểu hiện của quy luật|đai cao;địa đới;địa ô;thống nhất và hoàn chỉnh|Theo độ cao.
+M Nguyên nhân chính của quy luật địa đới là|dạng hình cầu của Trái Đất và bức xạ Mặt Trời;vận động kiến tạo;độ cao địa hình;gió mùa|Góc nhập xạ giảm dần về cực.
+S Sự thay đổi thảm thực vật từ ven biển vào sâu trong lục địa là biểu hiện của quy luật nào?|địa ô|Theo kinh độ.
+B 17|Dân số thế giới vượt 8 tỉ: nơi thì quá trẻ, nơi thì đang già đi.
+K Quy mô=khoảng 8,2 tỉ người (2025)=👥;Gia tăng tự nhiên=tỉ suất sinh thô trừ tỉ suất tử thô=➕;Gia tăng cơ học=nhập cư trừ xuất cư=✈️;Gia tăng thực tế=tổng gia tăng tự nhiên và cơ học=📊;Cơ cấu sinh học=theo giới, theo tuổi=👶;Cơ cấu xã hội=lao động, trình độ văn hóa=🎓
+L Gia tăng dân số::Gia tăng tự nhiên là **động lực** phát triển dân số thế giới
+L Cơ cấu dân số theo tuổi::Trẻ: nhóm 0 – 14 trên **35%**, nhóm 60+ dưới **10%**; già: nhóm 0 – 14 dưới 25%, nhóm 60+ trên 15%
+D thap([('Mở rộng (dân số trẻ)',[95,78,60,42,25,12]),('Thu hẹp (dân số già)',[48,58,72,68,54,38]),('Ổn định',[60,60,58,55,48,32])])|Ba kiểu tháp dân số cơ bản
+W Tính tỉ suất gia tăng|Tg (%) = (S − T) : 10 với S, T tính theo phần nghìn//Tỉ số giới tính = số nam : số nữ · 100
+V Một nước có 48 triệu nam và 50 triệu nữ. Tính tỉ số giới tính.|48 : 50 · 100 = 96.|96 nam/100 nữ.|48/50*100==96
+M Tỉ suất gia tăng dân số thực tế là|tổng tỉ suất gia tăng tự nhiên và gia tăng cơ học;hiệu tỉ suất sinh và tử;số người nhập cư;tỉ suất sinh thô|Đơn vị: %.
+Y 2|s:14..30 ; t:5..12 ; n:1..6 ; x:1..5|Một quốc gia có tỉ suất sinh thô {s}‰, tử thô {t}‰, nhập cư {n}‰, xuất cư {x}‰. Tỉ suất gia tăng dân số thực tế là bao nhiêu phần trăm?|round((s-t+n-x)/10,1)|(({s} − {t}) + ({n} − {x})) : 10 = {round((s-t+n-x)/10,1)} (%).
+S Kiểu tháp dân số có đáy rộng, đỉnh nhọn là kiểu tháp gì?|mở rộng / kiểu mở rộng|Dân số trẻ, tăng nhanh.
+B 18|Hơn một nửa nhân loại đang sống trong các đô thị.
+K Phân bố dân cư=sắp xếp dân số trên một lãnh thổ, thước đo là mật độ=🗺️;Nhân tố quyết định=trình độ phát triển kinh tế, tính chất nền kinh tế=🏭;Đô thị hóa=tăng tỉ lệ dân thành thị, phổ biến lối sống thành thị=🏙️;Tích cực=chuyển dịch kinh tế, việc làm, năng suất=📈;Tiêu cực=nếu không gắn công nghiệp hóa: thất nghiệp, ô nhiễm, tệ nạn=⚠️
+L Phân bố dân cư::**Không đều** theo không gian, biến động theo thời gian
+L Đô thị hóa::Từ năm **2007**, dân thành thị thế giới vượt dân nông thôn
+W Tính tỉ lệ dân thành thị|Tỉ lệ dân thành thị = số dân thành thị : tổng số dân · 100%
+M Nhân tố quyết định sự phân bố dân cư là|phương thức sản xuất, trình độ phát triển kinh tế;khí hậu;địa hình;lịch sử khai thác|Tự nhiên là tiền đề.
+Y 1|d:40,50,80,100,120 ; p:25,30,40,60,75|Một nước có {d} triệu dân, trong đó {d*p/100} triệu người sống ở thành thị. Tỉ lệ dân thành thị là bao nhiêu phần trăm?|p|{d*p/100} : {d} · 100 = {p} (%).
+S Đô thị hóa không gắn với quá trình nào thì gây nhiều hậu quả tiêu cực? (công nghiệp …)|hóa / công nghiệp hóa / hoá|Thiếu việc làm, hạ tầng.
+B 19|Tài nguyên là vốn trời cho, con người mới là nguồn lực quyết định.
+K Nguồn lực=vị trí địa lí, tự nhiên, kinh tế – xã hội có thể khai thác để phát triển=💎;Theo nguồn gốc=vị trí địa lí, tự nhiên, kinh tế – xã hội=📋;Theo phạm vi=trong nước và nước ngoài=🌐;Trong nước=vai trò quyết định=🏠;Nước ngoài=vai trò quan trọng=✈️
+L Vai trò::**Vị trí địa lí**: thuận lợi giao lưu; **tự nhiên**: cơ sở sản xuất; **kinh tế – xã hội**: quyết định
+L Ví dụ::Nhật Bản ít tài nguyên nhưng phát triển nhờ **con người, khoa học – công nghệ**
+M Nguồn lực có vai trò quyết định sự phát triển kinh tế của một quốc gia là|kinh tế – xã hội;khoáng sản;khí hậu;vị trí địa lí|Dân cư, vốn, khoa học, chính sách.
+S Vốn đầu tư từ nước ngoài thuộc nguồn lực trong nước hay ngoài nước?|ngoài nước / nước ngoài|Còn gọi là ngoại lực.
+B 20|GDP và GNI: hai cái thước đo độ lớn của nền kinh tế.
+K Cơ cấu theo ngành=nông – lâm – thủy sản; công nghiệp – xây dựng; dịch vụ=🥧;Theo thành phần=nhà nước, ngoài nhà nước, có vốn nước ngoài=🏢;Theo lãnh thổ=vùng, tiểu vùng=🗺️;GDP=tổng sản phẩm trong nước, trong phạm vi lãnh thổ=🏠;GNI=tổng thu nhập quốc gia = GDP + chênh lệch thu nhập với nước ngoài=🌍
+L Cơ cấu nền kinh tế::Nước phát triển: **dịch vụ** chiếm tỉ trọng cao nhất, nông nghiệp rất thấp
+D bd_quat([('Nông, lâm, thủy sản',11.64),('Công nghiệp – xây dựng',37.65),('Dịch vụ',42.75),('Thuế trừ trợ cấp',7.96)])|Cơ cấu GDP Việt Nam năm 2025
+L GDP và GNI::GNI > GDP khi nước đó đầu tư **ra nước ngoài** nhiều hơn nhận đầu tư//GNI bình quân của Việt Nam năm 2025: 4 970 USD, vào nhóm **thu nhập trung bình cao** (Ngân hàng Thế giới, 7/2026)
+W Tính GDP bình quân đầu người|GDP/người = GDP : số dân//Đổi: 1 tỉ USD : 1 triệu người = 1 000 USD/người
+V Năm 2025 GDP Việt Nam khoảng 514 tỉ USD, dân số 102,3 triệu người. Tính GDP bình quân.|514 : 102,3 · 1 000 ≈ 5 024 (USD).|Khoảng 5 024 USD/người.|round(514/102.3*1000)==5024
+M Nước có nhiều vốn đầu tư ra nước ngoài thường có|GNI lớn hơn GDP;GNI nhỏ hơn GDP;GNI bằng 0;GDP bằng 0|Ví dụ Nhật Bản.
+Y 1|g:100,200,300,400,500 ; d:20,25,40,50,100|Một nước có GDP {g} tỉ USD, dân số {d} triệu người. GDP bình quân đầu người là bao nhiêu USD?|g*1000//d|{g} · 1 000 : {d} = {g*1000//d} (USD/người).
+B 21|Không có nông nghiệp, không có bữa cơm: ngành sản xuất lâu đời nhất của loài người.
+K Vai trò=cung cấp lương thực, nguyên liệu, việc làm, xuất khẩu=🌾;Đặc điểm=đất là tư liệu sản xuất chủ yếu; cây trồng, vật nuôi là đối tượng; có tính mùa vụ=🌱;Cây lương thực=lúa gạo (châu Á gió mùa), lúa mì (ôn đới), ngô=🌽;Chăn nuôi=phụ thuộc nguồn thức ăn=🐄;Lâm nghiệp=trồng, khai thác, chế biến; giữ môi trường=🌲;Thủy sản=nuôi trồng tăng nhanh hơn khai thác=🐟
+L Nhân tố ảnh hưởng::Tự nhiên là **tiền đề**; kinh tế – xã hội **quyết định** trình độ, phân bố
+L Địa lí các ngành::Nước xuất khẩu gạo lớn: **Ấn Độ, Thái Lan, Việt Nam**
+W Tính năng suất, sản lượng|Năng suất = sản lượng : diện tích//Bình quân lương thực = sản lượng : số dân
+M Đặc điểm quan trọng nhất phân biệt nông nghiệp với công nghiệp là|đất trồng là tư liệu sản xuất không thể thay thế;sản xuất tập trung;ít phụ thuộc tự nhiên;chia nhiều công đoạn|Không có đất thì không có nông nghiệp.
+M Cây lúa mì phân bố chủ yếu ở miền|ôn đới, cận nhiệt;xích đạo;nhiệt đới gió mùa;cực|Ưa khí hậu ấm, khô.
+Y 1|q:20,30,40,50,60 ; d:40,50,80,100|Một nước có sản lượng lương thực {q} triệu tấn, dân số {d} triệu người. Bình quân lương thực đầu người là bao nhiêu kg?|q*1000//d|{q} · 1 000 : {d} = {q*1000//d} (kg/người).
+S Cây lương thực chính của châu Á gió mùa là gì?|lúa gạo / lúa / lúa nước|Ưa nóng ẩm, đất phù sa.
+B 22|Trang trại, thể tổng hợp, vùng nông nghiệp: sắp xếp để đất sinh lợi cao nhất.
+K Trang trại=sản xuất hàng hóa, chuyên môn hóa, thâm canh, thuê lao động=🚜;Thể tổng hợp nông nghiệp=kết hợp chặt chẽ với công nghiệp chế biến=🏭;Vùng nông nghiệp=hình thức cao nhất, lãnh thổ rộng, tương đối đồng nhất=🗺️;Vai trò=khai thác hợp lí điều kiện, nâng năng suất, bảo vệ môi trường=🌿;Định hướng tương lai=nông nghiệp công nghệ cao, hữu cơ, thông minh=🤖
+L Các hình thức::Từ thấp đến cao: hộ gia đình → **trang trại** → thể tổng hợp → **vùng nông nghiệp**
+L Vấn đề và định hướng::Ứng dụng công nghệ, **liên kết** theo chuỗi, phát triển bền vững
+O Sắp xếp các hình thức tổ chức lãnh thổ nông nghiệp từ thấp đến cao:|Hộ gia đình;Trang trại;Thể tổng hợp nông nghiệp;Vùng nông nghiệp|Quy mô, trình độ tăng dần.
+M Mục đích chủ yếu của trang trại là|sản xuất hàng hóa;tự cung tự cấp;nghiên cứu khoa học;giải trí|Bán ra thị trường.
+S Hình thức cao nhất của tổ chức lãnh thổ nông nghiệp là gì?|vùng nông nghiệp|Ví dụ Đồng bằng sông Cửu Long.
+B 23|Từ điện, than, dầu đến chip bán dẫn: bức tranh công nghiệp thế giới.
+K Vai trò=chủ đạo trong nền kinh tế, cung cấp tư liệu sản xuất=🏭;Đặc điểm=hai giai đoạn, tập trung cao độ, chuyên môn hóa=⚙️;Dầu khí="vàng đen", Trung Đông trữ lượng lớn nhất=🛢️;Điện=nhiệt điện, thủy điện, hạt nhân, tái tạo=⚡;Điện tử – tin học=thước đo trình độ phát triển=💻;Tiêu dùng, thực phẩm=vốn ít, quay vòng nhanh=👕
+L Vai trò, đặc điểm::Sản xuất gồm giai đoạn **tác động vào đối tượng lao động** và **chế biến nguyên liệu**; gắn với **tiêu thụ nhiều năng lượng, phát thải**
+L Địa lí một số ngành::**Than**: Trung Quốc, Ấn Độ…; **dầu**: Mỹ, Ả-rập Xê-út, Nga; **điện tử**: Hoa Kỳ, Đông Á, EU
+M Ngành được coi là thước đo trình độ phát triển kinh tế – kĩ thuật của mọi quốc gia là|điện tử – tin học;dệt may;khai thác than;thực phẩm|Hàm lượng khoa học cao.
+M Khu vực có trữ lượng dầu mỏ lớn nhất thế giới là|Trung Đông;Tây Âu;Đông Á;Ô-xtrây-li-a|Khoảng một nửa trữ lượng.
+X Về ngành công nghiệp:|Có tính tập trung cao độ +Đ;Phụ thuộc chặt chẽ vào mùa vụ +S;Giữ vai trò chủ đạo trong nền kinh tế quốc dân +Đ;Có thể gây ô nhiễm môi trường +Đ|Tính mùa vụ là của nông nghiệp.
+S Dầu mỏ được ví là “vàng …”. Điền từ chỉ màu.|đen|Nguyên liệu, nhiên liệu quý.
+B 24|Một nhà máy đơn lẻ hay cả một thành phố công nghiệp?
+K Điểm công nghiệp=một vài xí nghiệp gần nguyên liệu, không có liên hệ=📍;Khu công nghiệp=ranh giới rõ, nhiều xí nghiệp, hạ tầng chung, không có dân cư=🏭;Trung tâm công nghiệp=gắn với đô thị vừa và lớn, có xí nghiệp nòng cốt=🏙️;Vùng công nghiệp=lãnh thổ rộng, hình thức cao nhất=🗺️;Xu hướng=khu công nghiệp sinh thái, công nghệ cao=♻️
+L So sánh::Quy mô và mức độ liên kết **tăng dần** từ điểm đến vùng
+L Tác động đến môi trường::Ô nhiễm nước, không khí; giải pháp: **sản xuất sạch, năng lượng tái tạo**
+O Sắp xếp các hình thức tổ chức lãnh thổ công nghiệp từ đơn giản đến phức tạp:|Điểm công nghiệp;Khu công nghiệp;Trung tâm công nghiệp;Vùng công nghiệp|Quy mô tăng dần.
+M Đặc điểm của khu công nghiệp tập trung là|có ranh giới xác định, không có dân cư sinh sống;gắn với đô thị lớn;đồng nhất với điểm dân cư;chỉ có một xí nghiệp|Hưởng ưu đãi, hạ tầng chung.
+S Thành phố Hồ Chí Minh là hình thức tổ chức lãnh thổ công nghiệp nào? (… công nghiệp)|trung tâm / trung tâm công nghiệp|Gắn với đô thị lớn.
+B 25|Ngành “không khói” nhưng tạo ra phần lớn của cải ở các nước phát triển.
+K Dịch vụ kinh doanh=vận tải, tài chính, bất động sản, viễn thông=🏦;Dịch vụ tiêu dùng=bán lẻ, y tế, giáo dục, du lịch=🛍️;Dịch vụ công=hành chính công, hoạt động đoàn thể=🏛️;Vai trò=thúc đẩy sản xuất, việc làm, nâng cao đời sống=📈;Nhân tố=trình độ phát triển, dân số, văn hóa, tài nguyên du lịch=🧭
+L Vai trò, đặc điểm::Sản phẩm phần lớn **phi vật chất**; sản xuất và tiêu dùng diễn ra **đồng thời**
+L Nhân tố ảnh hưởng::**Trình độ kinh tế, năng suất lao động** quyết định quy mô; **quy mô, cơ cấu dân số** ảnh hưởng nhịp độ
+M Giáo dục, y tế thuộc nhóm dịch vụ|tiêu dùng;kinh doanh;công;sản xuất|Phục vụ nhu cầu cá nhân.
+S Ở các nước phát triển, ngành nào chiếm tỉ trọng cao nhất trong GDP?|dịch vụ|Thường trên 65 – 70%.
+B 26|Đường nào tới đích nhanh nhất, rẻ nhất, xanh nhất?
+K Đường ô tô=cơ động, hiệu quả ở cự li ngắn, trung bình=🚗;Đường sắt=ổn định, chở nặng đường dài, kém linh hoạt=🚆;Đường biển=khối lượng luân chuyển lớn nhất, hàng quốc tế=🚢;Đường hàng không=nhanh nhất, cước cao=✈️;Đường ống=dầu khí=🛢️;Bưu chính viễn thông=chuyển thông tin nhanh=📡
+L Giao thông vận tải::Sản phẩm là **sự chuyên chở**; tiêu chí: khối lượng vận chuyển (tấn), khối lượng luân chuyển (tấn.km), cự li trung bình
+L Bưu chính viễn thông::Thu hẹp **khoảng cách**, hạ tầng của xã hội số
+W Tính cự li vận chuyển trung bình|Cự li trung bình (km) = khối lượng luân chuyển (tấn.km) : khối lượng vận chuyển (tấn)
+V Đường sắt một nước vận chuyển 5 triệu tấn hàng, luân chuyển 4 000 triệu tấn.km. Tính cự li vận chuyển trung bình.|4 000 : 5 = 800 (km).|800 km.|4000/5==800
+M Loại hình vận tải có khối lượng luân chuyển hàng hóa quốc tế lớn nhất là|đường biển;đường hàng không;đường ô tô;đường ống|Quãng đường dài, tải trọng lớn.
+Y 2|v:5,8,10,20,25,40 ; c:50,80,120,300,500,1500|Khối lượng hàng vận chuyển là {v} triệu tấn, khối lượng luân chuyển {v*c} triệu tấn.km. Cự li vận chuyển trung bình là bao nhiêu km?|c|{v*c} : {v} = {c} (km).
+S Phương tiện vận tải nào có tốc độ nhanh nhất?|máy bay / hàng không / đường hàng không|Cước phí cao.
+B 27|Mua bán, gửi tiền, du lịch: những dòng chảy kết nối thế giới.
+K Thương mại=khâu nối sản xuất với tiêu dùng; nội thương và ngoại thương=🛒;Cung – cầu=quyết định giá cả thị trường=⚖️;Cán cân xuất nhập khẩu=xuất khẩu trừ nhập khẩu=📊;Tài chính ngân hàng=huyết mạch của nền kinh tế=🏦;Du lịch=ngành “công nghiệp không khói”=🧳;WTO=tổ chức thương mại lớn nhất thế giới=🌐
+L Thương mại, tài chính::Trung tâm tài chính: **Niu Oóc, Luân Đôn, Tô-ky-ô, Xin-ga-po**
+L Du lịch::Phụ thuộc **tài nguyên, an ninh, hạ tầng**; hướng tới du lịch bền vững
+W Tính tổng giá trị và cán cân xuất nhập khẩu|Tổng giá trị xuất nhập khẩu = xuất khẩu + nhập khẩu//Cán cân = xuất khẩu − nhập khẩu
+V Năm 2025 Việt Nam xuất khẩu 475 tỉ USD, nhập khẩu 455 tỉ USD. Tính tổng giá trị xuất nhập khẩu.|475 + 455 = 930 (tỉ USD).|Khoảng 930 tỉ USD.|475+455==930
+M Khi cung lớn hơn cầu, giá cả thường|giảm;tăng;không đổi;tăng gấp đôi|Có lợi cho người mua.
+Y 1|x:120,200,350,475 ; n:100,180,300,455 ; ?x>n|Một nước xuất khẩu {x} tỉ USD, nhập khẩu {n} tỉ USD. Tổng giá trị xuất nhập khẩu là bao nhiêu tỉ USD?|x+n|{x} + {n} = {x+n} (tỉ USD).
+S Tổ chức Thương mại Thế giới có tên viết tắt là gì?|WTO|Việt Nam gia nhập năm 2007.
+B 28|Môi trường nuôi ta, ta nuôi lại môi trường bằng cách nào?
+K Môi trường=các yếu tố tự nhiên, nhân tạo bao quanh con người=🌍;Môi trường tự nhiên, nhân tạo, xã hội=ba thành phần=🔺;Vai trò=không gian sống, cung cấp tài nguyên, chứa chất thải=♻️;Tài nguyên có thể bị hao kiệt=khôi phục được (đất, sinh vật), không khôi phục được (khoáng sản)=⛏️;Tài nguyên không bị hao kiệt=năng lượng mặt trời, gió, không khí=☀️
+L Khái niệm::Tài nguyên là thành phần của tự nhiên được con người **sử dụng**; mở rộng theo trình độ phát triển
+L Vai trò::Môi trường **không quyết định** sự phát triển xã hội nhưng ảnh hưởng rất lớn
+M Tài nguyên nào khôi phục được nếu sử dụng hợp lí?|Đất trồng, sinh vật;Than đá;Dầu mỏ;Quặng sắt|Cần khai thác đi đôi phục hồi.
+S Khoáng sản là tài nguyên khôi phục được hay không khôi phục được?|không khôi phục được / không|Hình thành hàng triệu năm.
+B 29|Xanh hôm nay để giàu bền lâu ngày mai.
+K Phát triển bền vững=đáp ứng nhu cầu hiện tại không làm hại tương lai=♻️;Ba trụ cột=kinh tế – xã hội – môi trường=🔺;17 mục tiêu (SDGs)=Liên hợp quốc thông qua năm 2015, đến năm 2030=🎯;Tăng trưởng xanh=dùng hiệu quả tài nguyên, giảm phát thải=🌱;Biểu hiện=sản xuất xanh, lối sống xanh, giảm khí nhà kính=🚲
+L Sự cần thiết::Tài nguyên cạn kiệt, ô nhiễm, biến đổi khí hậu, chênh lệch giàu nghèo
+L Việt Nam::Cam kết đạt **phát thải ròng bằng 0 vào năm 2050** (COP26)
+M Ba trụ cột của phát triển bền vững là|kinh tế, xã hội, môi trường;công nghiệp, nông nghiệp, dịch vụ;đất, nước, không khí;dân số, tài nguyên, quân sự|Hài hòa cả ba.
+S Việt Nam cam kết đạt phát thải ròng bằng 0 vào năm nào?|2050|Tuyên bố tại COP26 năm 2021.
+F 10-khxh|Giáo dục kinh tế và pháp luật 10
+B 1|Bát cơm, chiếc áo, ly trà sữa đều đi qua bốn hoạt động kinh tế.
+K Sản xuất=con người tác động, biến đổi vật chất tạo ra sản phẩm; đóng vai trò quyết định=🏭;Phân phối=phân chia yếu tố sản xuất và kết quả sản xuất=📦;Trao đổi=đưa sản phẩm đến người tiêu dùng qua mua bán=🔄;Tiêu dùng=sử dụng sản phẩm; mục đích và động lực của sản xuất=🛍️
+L Mối quan hệ::Sản xuất **quyết định**; phân phối, trao đổi là **cầu nối**; tiêu dùng **kích thích** sản xuất
+D qtrinh(['Sản xuất','Phân phối','Trao đổi','Tiêu dùng'])|Bốn hoạt động kinh tế cơ bản
+M Hoạt động đóng vai trò cơ bản, quyết định các hoạt động khác là|sản xuất;phân phối;trao đổi;tiêu dùng|Không sản xuất thì không có gì để tiêu dùng.
+M Mẹ em mua rau ở chợ là hoạt động|trao đổi;sản xuất;phân phối;đầu tư|Mua bán hàng hóa.
+S Hoạt động nào là mục đích, động lực của sản xuất?|tiêu dùng|Đặt hàng cho sản xuất.
+B 2|Bốn “diễn viên chính” trên sân khấu kinh tế.
+K Chủ thể sản xuất=kết hợp yếu tố sản xuất, tạo hàng hóa, dịch vụ=🏭;Chủ thể tiêu dùng=mua, sử dụng hàng hóa, định hướng sản xuất=🛒;Chủ thể trung gian=thương nhân, môi giới, kết nối sản xuất – tiêu dùng=🤝;Chủ thể Nhà nước=quản lí vĩ mô, tạo môi trường, khắc phục khuyết tật thị trường=🏛️
+L Vai trò các chủ thể::Quan hệ **chặt chẽ**, mỗi chủ thể có quyền, trách nhiệm riêng
+L Trách nhiệm::Sản xuất: không làm **hàng giả, gây ô nhiễm**; tiêu dùng: lựa chọn thông minh
+M Siêu thị, sàn thương mại điện tử là chủ thể|trung gian;sản xuất;tiêu dùng;Nhà nước|Kết nối người bán, người mua.
+S Chủ thể nào quản lí vĩ mô nền kinh tế bằng pháp luật, chính sách?|Nhà nước|Duy trì ổn định kinh tế.
+B 3|Chợ quê, sàn chứng khoán hay cửa hàng trên mạng đều là thị trường.
+K Thị trường=lĩnh vực trao đổi, mua bán, nơi xác định giá cả và số lượng=🏪;Yếu tố cấu thành=người mua – người bán, hàng hóa – tiền tệ, cung – cầu, giá cả=🧩;Chức năng thừa nhận=công nhận công dụng, giá trị hàng hóa=✅;Chức năng thông tin=cho biết nhu cầu, giá cả, chất lượng=📢;Chức năng điều tiết, kích thích=tăng hoặc giảm sản xuất, tiêu dùng=🎚️
+L Phân loại::Theo **đối tượng** (gạo, vàng, lao động…), theo **phạm vi** (trong nước, thế giới), theo tính chất cạnh tranh
+L Chức năng::Ba chức năng cơ bản
+M Hàng bán chạy, được khách mua nhiều thể hiện chức năng nào của thị trường?|Thừa nhận;Thông tin;Điều tiết;Dự trữ|Giá trị hàng hóa được xã hội chấp nhận.
+M Giá thịt lợn tăng khiến người nuôi mở rộng chuồng trại thể hiện chức năng|điều tiết, kích thích;thừa nhận;thông tin đơn thuần;cất trữ|Kích thích sản xuất.
+S Người mua, người bán, hàng hóa, … và giá cả là các yếu tố của thị trường. Điền từ (vật ngang giá).|tiền tệ / tiền|Phương tiện trao đổi.
+B 4|Bàn tay vô hình: không ai ra lệnh mà giá cứ lên rồi xuống.
+K Cơ chế thị trường=hệ thống quan hệ kinh tế tự điều chỉnh theo quy luật=⚙️;Ưu điểm=năng động, sáng tạo, phân bổ nguồn lực hiệu quả=📈;Nhược điểm=khủng hoảng, phân hóa giàu nghèo, ô nhiễm=⚠️;Giá cả thị trường=giá thực tế thỏa thuận giữa người mua, người bán=🏷️;Chức năng của giá=cung cấp thông tin, phân bổ nguồn lực, thước đo giá trị=📊
+L Cơ chế thị trường::Chịu tác động của quy luật **giá trị, cung – cầu, cạnh tranh, lưu thông tiền tệ**
+L Giá cả thị trường::Tác động đến người sản xuất, tiêu dùng; Nhà nước **điều tiết** khi cần
+M Nhược điểm của cơ chế thị trường là|có thể gây phân hóa giàu nghèo, ô nhiễm;kìm hãm sáng tạo;không có cạnh tranh;hàng hóa khan hiếm|Cần sự quản lí của Nhà nước.
+S Khi giá một mặt hàng tăng, người sản xuất thường mở rộng hay thu hẹp sản xuất?|mở rộng|Vì lợi nhuận tăng.
+B 5|Tiền xây cầu, trả lương thầy cô, mua vắc-xin đến từ đâu?
+K Ngân sách nhà nước=toàn bộ khoản thu, chi của Nhà nước trong dự toán, thời gian nhất định=🏛️;Đặc điểm=do Quốc hội quyết định, không hoàn trả trực tiếp=📜;Thu ngân sách=thuế, phí, lệ phí, viện trợ…=💰;Chi ngân sách=đầu tư, giáo dục, y tế, quốc phòng, an sinh=🏥;Bội chi=chi lớn hơn thu=📉
+L Vai trò::Duy trì bộ máy, **điều tiết** kinh tế, ổn định giá cả, giảm bất bình đẳng
+L Quyền, nghĩa vụ công dân::Được hưởng dịch vụ công, được **giám sát**; có nghĩa vụ nộp thuế
+M Cơ quan quyết định dự toán ngân sách nhà nước là|Quốc hội;Chính phủ;Bộ Tài chính;Kho bạc|Theo Hiến pháp.
+Y 1|t:1200,1500,1800,2000,2400 ; c:1500,1900,2100,2500,2700 ; ?c>t|Một nước có tổng thu ngân sách {t} nghìn tỉ đồng, tổng chi {c} nghìn tỉ đồng. Bội chi ngân sách là bao nhiêu nghìn tỉ đồng?|c-t|{c} − {t} = {c-t} (nghìn tỉ đồng).
+S Nguồn thu lớn nhất của ngân sách nhà nước là gì?|thuế|Khoản thu bắt buộc.
+B 6|Trong giá mỗi chai nước em mua đã có một phần thuế.
+K Thuế=khoản nộp bắt buộc cho ngân sách nhà nước theo luật=🧾;Thuế trực thu=người nộp đồng thời là người chịu thuế: thuế thu nhập=👤;Thuế gián thu=cộng vào giá bán, người tiêu dùng chịu: thuế giá trị gia tăng=🛒;Một số loại=giá trị gia tăng, tiêu thụ đặc biệt, thu nhập doanh nghiệp, thu nhập cá nhân, bảo vệ môi trường=📋;Vai trò=nguồn thu chính, điều tiết kinh tế, công bằng xã hội=⚖️
+L Các loại thuế::**Trực thu** và **gián thu**
+L Quyền, nghĩa vụ::Kê khai trung thực, nộp đúng, đủ, đúng hạn; được bảo mật, hỗ trợ
+W Tính thuế giá trị gia tăng|Tiền thuế = giá chưa thuế × thuế suất//Giá thanh toán = giá chưa thuế + tiền thuế
+V Một chiếc quạt giá chưa thuế 500 nghìn đồng, thuế giá trị gia tăng 10%. Tính giá thanh toán.|Tiền thuế: 500 · 10 : 100 = 50 (nghìn đồng).//Giá thanh toán: 500 + 50 = 550 (nghìn đồng).|550 nghìn đồng.|500+500*10/100==550
+M Thuế giá trị gia tăng là loại thuế|gián thu;trực thu;thu nhập;tài sản|Người tiêu dùng chịu thuế qua giá.
+Y 2|g:200,300,400,600,800,1000 ; t:5,8,10|Một món hàng có giá chưa thuế {g} nghìn đồng, thuế giá trị gia tăng {t}%. Người mua phải trả bao nhiêu nghìn đồng?|g*(100+t)//100|{g} + {g} · {t} : 100 = {g*(100+t)//100} (nghìn đồng).
+S Thuế thu nhập cá nhân là thuế trực thu hay gián thu?|trực thu|Người có thu nhập trực tiếp nộp.
+B 7|Từ gánh hàng của mẹ đến tập đoàn nghìn tỉ: đâu là mô hình phù hợp?
+K Sản xuất kinh doanh=tạo sản phẩm, dịch vụ nhằm mục tiêu lợi nhuận=🏪;Hộ kinh doanh=cá nhân, hộ gia đình đăng kí, chịu trách nhiệm bằng toàn bộ tài sản=👨‍👩‍👧;Hợp tác xã=tổ chức kinh tế tập thể, tự nguyện, dân chủ=🤝;Doanh nghiệp tư nhân=một cá nhân làm chủ, không có tư cách pháp nhân=👤;Công ty=TNHH, cổ phần, hợp danh; có tư cách pháp nhân=🏢
+L Vai trò::Tạo **sản phẩm, việc làm, thu nhập**, đóng góp ngân sách
+L Các mô hình::Chọn theo **vốn, quy mô, mức độ rủi ro**
+D bang(['Mô hình','Trách nhiệm tài sản'],[['Hộ kinh doanh','vô hạn (toàn bộ tài sản)'],['Doanh nghiệp tư nhân','vô hạn'],['Công ty TNHH, cổ phần','hữu hạn trong phần vốn góp'],['Hợp tác xã','hữu hạn trong vốn điều lệ']],rong=[270,310],co=17)|Trách nhiệm tài sản của một số mô hình
+M Mô hình được phát hành cổ phiếu để huy động vốn là|công ty cổ phần;hộ kinh doanh;doanh nghiệp tư nhân;hợp tác xã|Vốn chia thành cổ phần.
+S Công ty TNHH: chữ “TNHH” viết tắt của “trách nhiệm …”?|hữu hạn|Thành viên chịu trách nhiệm trong phần vốn góp.
+B 8|Vay hôm nay, trả ngày mai: niềm tin là vốn của tín dụng.
+K Tín dụng=quan hệ vay – cho vay dựa trên lòng tin, có hoàn trả cả gốc và lãi=🤝;Đặc điểm=có thời hạn, có hoàn trả, có rủi ro, nhường quyền sử dụng=📋;Vai trò=huy động vốn, thúc đẩy sản xuất, tiêu dùng=📈;Lãi=chi phí trả cho việc sử dụng vốn=💵
+L Chênh lệch chi phí::Khi mua trả góp, tổng số tiền **lớn hơn** mua trả ngay do có lãi
+W Tính lãi đơn|Tiền lãi = vốn gốc × lãi suất năm × số năm//Tổng phải trả = gốc + lãi
+V Vay 20 triệu đồng, lãi suất 9%/năm, trả gốc và lãi sau 2 năm (lãi đơn). Tính tổng số tiền phải trả.|Tiền lãi: 20 · 9 : 100 · 2 = 3,6 (triệu đồng).//Tổng: 20 + 3,6 = 23,6 (triệu đồng).|23,6 triệu đồng.|round(20*0.09*2,1)==3.6
+M Đặc điểm quan trọng nhất của tín dụng là|hoàn trả cả gốc và lãi sau thời hạn;cho không;không cần thời hạn;chỉ dành cho doanh nghiệp|Dựa trên sự tin tưởng.
+Y 2|v:10,20,30,50,100 ; r:5,6,8,9,12 ; n:1,2,3|Vay {v} triệu đồng với lãi suất {r}%/năm (lãi đơn). Sau {n} năm phải trả bao nhiêu triệu đồng tiền lãi?|round(v*r*n/100,2)|{v} · {r} : 100 · {n} = {round(v*r*n/100,2)} (triệu đồng).
+S Số tiền phải trả thêm ngoài vốn gốc khi vay gọi là gì?|lãi / tiền lãi / lãi suất|Chi phí sử dụng vốn.
+B 9|Ngân hàng, thẻ, trả góp: dùng khéo thì có lợi, dùng ẩu thì mắc nợ.
+K Tín dụng ngân hàng=vay thế chấp, vay tín chấp, thẻ tín dụng, vay trả góp=🏦;Tín dụng thương mại=mua bán chịu hàng hóa giữa doanh nghiệp=🛒;Tín dụng tiêu dùng=vay phục vụ mua sắm, học tập=🎓;Tín dụng nhà nước=công trái, trái phiếu chính phủ, vay chính sách=🏛️;Tín dụng đen=lãi cắt cổ, đe dọa, trái pháp luật=🚫
+L Các dịch vụ::So sánh **lãi suất, thời hạn, điều kiện** trước khi vay
+L Sử dụng có trách nhiệm::Chỉ vay khi cần, đọc kĩ hợp đồng, trả đúng hạn, tránh **tín dụng đen, ứng dụng vay nặng lãi**
+M Hình thức vay cần có tài sản bảo đảm là|thế chấp;tín chấp;thẻ tín dụng;mượn bạn bè|Nhà, đất, xe…
+M Dấu hiệu của “tín dụng đen” là|lãi suất rất cao, thủ tục mập mờ, đe dọa khi đòi nợ;có hợp đồng rõ ràng;ngân hàng được cấp phép;lãi suất công khai|Vi phạm pháp luật.
+S Vay chính sách cho học sinh, sinh viên thuộc loại tín dụng nào? (tín dụng …)|nhà nước / tín dụng nhà nước|Qua Ngân hàng Chính sách xã hội.
+B 10|Tiền của mình, kế hoạch của mình, tương lai của mình.
+K Kế hoạch tài chính cá nhân=kế hoạch thu, chi, tiết kiệm, đầu tư để đạt mục tiêu=📒;Ngắn hạn=dưới 3 tháng=📅;Trung hạn=3 – 6 tháng=🗓️;Dài hạn=từ 6 tháng trở lên=🏠;Quy tắc=chi ít hơn thu, tiết kiệm trước, có quỹ dự phòng=🛡️
+L Tầm quan trọng::Chủ động tài chính, tránh nợ, đạt **mục tiêu**
+L Các bước::Xác định mục tiêu, thời hạn → theo dõi thu chi → đặt quy tắc → **tuân thủ, điều chỉnh**
+O Sắp xếp các bước lập kế hoạch tài chính cá nhân:|Xác định mục tiêu và thời hạn;Theo dõi, kiểm soát thu chi;Thiết lập quy tắc thu chi;Tuân thủ kế hoạch và điều chỉnh|Theo trình tự.
+V Lan muốn mua máy tính 12 triệu đồng sau 10 tháng, đã có 4 triệu đồng. Mỗi tháng cần tiết kiệm bao nhiêu?|Còn thiếu: 12 − 4 = 8 (triệu đồng).//Mỗi tháng: 8 : 10 = 0,8 (triệu đồng).|800 nghìn đồng/tháng.|(12-4)/10==0.8
+M Kế hoạch mua xe máy sau một năm là kế hoạch tài chính|dài hạn;ngắn hạn;trung hạn;không cần thời hạn|Từ 6 tháng trở lên.
+Y 1|m:3,4,5,6,8 ; n:4,5,8,10|Em muốn có {m} triệu đồng sau {n} tháng, bắt đầu từ 0 đồng. Mỗi tháng cần tiết kiệm bao nhiêu nghìn đồng?|round(m*1000/n,1)|{m} · 1 000 : {n} = {round(m*1000/n,1)} (nghìn đồng).
+B 11|Pháp luật là khung cửa: giữ mọi người trong trật tự, mở ra tự do an toàn.
+K Pháp luật=hệ thống quy tắc xử sự chung do Nhà nước ban hành, bảo đảm thực hiện=⚖️;Tính quy phạm phổ biến=áp dụng với mọi người, nhiều lần=👥;Tính quyền lực, bắt buộc chung=bảo đảm bằng sức mạnh nhà nước=🏛️;Tính xác định chặt chẽ về hình thức=văn bản rõ ràng, đúng thẩm quyền=📜;Vai trò=quản lí xã hội, bảo vệ quyền công dân=🛡️
+L Đặc điểm::Ba đặc điểm phân biệt pháp luật với **đạo đức, phong tục**
+L Vai trò::Phương tiện để **Nhà nước quản lí** và **công dân bảo vệ quyền** của mình
+M Đặc điểm giúp phân biệt pháp luật với đạo đức là|tính quyền lực, bắt buộc chung;hướng con người đến điều tốt;có từ lâu đời;được mọi người ủng hộ|Nhà nước cưỡng chế khi vi phạm.
+S Pháp luật do cơ quan, tổ chức nào ban hành và bảo đảm thực hiện?|Nhà nước|Mang tính quyền lực nhà nước.
+B 12|Hiến pháp ở đỉnh tháp, mọi văn bản khác phải phù hợp với Hiến pháp.
+K Quy phạm pháp luật=quy tắc xử sự chung, đơn vị nhỏ nhất=🔹;Chế định pháp luật=nhóm quy phạm điều chỉnh quan hệ cùng loại=🔷;Ngành luật=nhóm chế định điều chỉnh một lĩnh vực=📚;Văn bản quy phạm pháp luật=chứa quy phạm, đúng thẩm quyền, trình tự=📜;Văn bản áp dụng pháp luật=áp dụng cho trường hợp cụ thể: bản án, quyết định xử phạt=📝
+L Hệ thống pháp luật::Cấu trúc bên trong: **quy phạm → chế định → ngành luật**; hình thức: hệ thống văn bản
+L Hệ thống văn bản::**Hiến pháp** → luật, bộ luật, nghị quyết của Quốc hội → pháp lệnh → lệnh, quyết định của Chủ tịch nước → nghị định, nghị quyết của Chính phủ → quyết định của Thủ tướng → thông tư → văn bản của chính quyền địa phương
+O Sắp xếp các văn bản theo hiệu lực pháp lí giảm dần:|Hiến pháp;Bộ luật, luật;Pháp lệnh;Nghị định của Chính phủ;Thông tư của Bộ trưởng|Văn bản dưới không được trái văn bản trên.
+M Văn bản có hiệu lực pháp lí cao nhất là|Hiến pháp;Bộ luật Dân sự;Nghị định;Thông tư|Luật cơ bản của Nhà nước.
+M Quyết định xử phạt anh A 5 triệu đồng vì vượt đèn đỏ là|văn bản áp dụng pháp luật;văn bản quy phạm pháp luật;Hiến pháp;chế định pháp luật|Áp dụng cho một người cụ thể.
+S Đơn vị nhỏ nhất cấu thành hệ thống pháp luật là gì?|quy phạm pháp luật|Quy tắc xử sự chung.
+B 13|Bốn cách để pháp luật “sống” trong đời thường.
+K Sử dụng pháp luật=làm điều pháp luật cho phép: kinh doanh, bầu cử=✅;Thi hành pháp luật=chủ động làm nghĩa vụ: nộp thuế, nhập ngũ=🪖;Tuân thủ pháp luật=không làm điều pháp luật cấm=🚫;Áp dụng pháp luật=cơ quan có thẩm quyền ra quyết định: xử phạt, cấp giấy=📝
+L Khái niệm thực hiện pháp luật::Hoạt động có mục đích làm cho quy định pháp luật đi vào **đời sống**
+L Phân biệt bốn hình thức::Sử dụng: **được làm**; thi hành: **phải làm**; tuân thủ: **không được làm**; áp dụng: **cơ quan nhà nước**
+D bang(['Hình thức','Từ khóa','Ví dụ'],[['Sử dụng','được làm','mở cửa hàng'],['Thi hành','phải làm','nộp thuế'],['Tuân thủ','không làm điều cấm','không vượt đèn đỏ'],['Áp dụng','cơ quan thẩm quyền','cảnh sát xử phạt']],rong=[140,220,220],co=17)|Bốn hình thức thực hiện pháp luật
+M Anh B đến tuổi lên đường nhập ngũ là|thi hành pháp luật;sử dụng pháp luật;tuân thủ pháp luật;áp dụng pháp luật|Thực hiện nghĩa vụ.
+M Chị C không buôn bán hàng cấm là|tuân thủ pháp luật;thi hành pháp luật;áp dụng pháp luật;sử dụng pháp luật|Không làm điều pháp luật cấm.
+S Tòa án tuyên phạt bị cáo là hình thức thực hiện pháp luật nào?|áp dụng pháp luật / áp dụng|Do cơ quan nhà nước tiến hành.
+B 14|Một văn bản, gốc rễ của mọi đạo luật.
+K Hiến pháp=luật cơ bản, hiệu lực pháp lí cao nhất=📜;Đặc điểm=quy định vấn đề cơ bản nhất; quy trình ban hành, sửa đổi đặc biệt=🔒;Các bản Hiến pháp=1946, 1959, 1980, 1992, 2013=📅;Hiến pháp 2013=được sửa đổi, bổ sung một số điều năm 2025=🔄;Nghĩa vụ công dân=tuân theo, bảo vệ Hiến pháp=🛡️
+L Vị trí::Mọi văn bản pháp luật khác phải **phù hợp** với Hiến pháp
+D truc([('1946','Hiến pháp đầu tiên'),('1959','Hiến pháp 1959'),('1980','Hiến pháp 1980'),('1992','Hiến pháp 1992'),('2013','Hiến pháp hiện hành'),('2025','Sửa đổi, bổ sung')])|Các bản Hiến pháp Việt Nam
+L Sửa đổi năm 2025::Nghị quyết 203/2025/QH15: quy định về Mặt trận Tổ quốc và **chính quyền địa phương hai cấp**
+M Cơ quan có quyền làm và sửa đổi Hiến pháp là|Quốc hội;Chính phủ;Chủ tịch nước;Tòa án nhân dân tối cao|Ít nhất hai phần ba tổng số đại biểu tán thành.
+S Bản Hiến pháp đầu tiên của nước ta ra đời năm nào?|1946|Ngày 9/11/1946.
+B 15|Nước ta là của ai? Hiến pháp trả lời: của Nhân dân.
+K Bản chất Nhà nước=nhà nước pháp quyền XHCN của Nhân dân, do Nhân dân, vì Nhân dân=🏛️;Chế độ chính trị=quyền lực nhà nước thuộc về Nhân dân=👥;Đảng Cộng sản Việt Nam=lực lượng lãnh đạo Nhà nước và xã hội=🚩;Dân chủ trực tiếp, đại diện=hai hình thức thực hiện quyền lực=🗳️;Đối ngoại=độc lập, tự chủ, hòa bình, hữu nghị=🕊️;Biểu tượng=quốc kì, quốc huy, quốc ca, Quốc khánh 2/9, Thủ đô Hà Nội=🇻🇳
+L Nội dung cơ bản::Hiến pháp quy định **chính thể, bản chất nhà nước, tổ chức chính trị**
+L Toàn vẹn lãnh thổ::Gồm **đất liền, hải đảo, vùng biển, vùng trời**, là thiêng liêng, bất khả xâm phạm
+M Nhân dân bỏ phiếu bầu đại biểu Quốc hội là thực hiện dân chủ|đại diện (gián tiếp);trực tiếp;tập trung;hình thức|Thông qua người đại diện để quản lí nhà nước.
+M Hình thức dân chủ trực tiếp là|biểu quyết khi Nhà nước trưng cầu ý dân;thông qua Quốc hội;thông qua Hội đồng nhân dân;thông qua Chính phủ|Nhân dân trực tiếp quyết định.
+S Theo Hiến pháp 2013, tất cả quyền lực nhà nước thuộc về ai?|Nhân dân|Điều 2 Hiến pháp.
+B 16|Quyền sống, quyền học, quyền nói; và nghĩa vụ với Tổ quốc.
+K Quyền con người=mọi người đều có, tự nhiên, vốn có=🧍;Quyền công dân=của người có quốc tịch Việt Nam=🇻🇳;Quyền về chính trị=bầu cử, ứng cử, tham gia quản lí, khiếu nại=🗳️;Quyền về dân sự=bất khả xâm phạm thân thể, chỗ ở, tự do đi lại=🏠;Quyền kinh tế, văn hóa, xã hội=kinh doanh, lao động, học tập, y tế=📚;Nghĩa vụ=trung thành với Tổ quốc, bảo vệ Tổ quốc, nộp thuế, tuân theo pháp luật=🛡️
+L Nguyên tắc::Quyền con người, quyền công dân chỉ có thể bị hạn chế theo quy định của **luật** trong trường hợp cần thiết
+L Mối quan hệ quyền và nghĩa vụ::**Không tách rời**; công dân bình đẳng trước pháp luật
+M Quyền học tập thuộc nhóm quyền|kinh tế, văn hóa, xã hội;chính trị;dân sự;quốc phòng|Hiến pháp 2013, Điều 39.
+S Bảo vệ Tổ quốc là nghĩa vụ thiêng liêng và … cao quý của công dân. Điền từ.|quyền|Điều 45 Hiến pháp 2013.
+B 17|Hiến pháp vẽ hướng đi của nền kinh tế, văn hóa, giáo dục và môi trường.
+K Kinh tế=kinh tế thị trường định hướng XHCN, nhiều thành phần, kinh tế nhà nước giữ vai trò chủ đạo=📈;Đất đai, tài nguyên=thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu=🌾;Văn hóa=tiên tiến, đậm đà bản sắc dân tộc=🎭;Giáo dục=quốc sách hàng đầu=🎓;Khoa học, công nghệ=quốc sách hàng đầu, vai trò then chốt=🔬;Môi trường=mọi người có quyền sống trong môi trường trong lành=🌿
+L Về kinh tế::Các thành phần kinh tế **bình đẳng**, hợp tác, cạnh tranh theo pháp luật
+L Về văn hóa, giáo dục, môi trường::Nhà nước đầu tư; tổ chức, cá nhân gây ô nhiễm phải bị **xử lí, bồi thường**
+M Theo Hiến pháp 2013, đất đai thuộc sở hữu|toàn dân do Nhà nước đại diện chủ sở hữu;tư nhân;của xã, phường;của doanh nghiệp|Người dân có quyền sử dụng đất.
+S “Phát triển giáo dục là quốc … hàng đầu”. Điền từ.|sách|Điều 61 Hiến pháp 2013.
+B 18|Đảng lãnh đạo, Nhà nước quản lí, Nhân dân làm chủ.
+K Hệ thống chính trị=Đảng Cộng sản, Nhà nước, Mặt trận Tổ quốc và các tổ chức chính trị – xã hội=🏛️;Đảng=lãnh đạo hệ thống chính trị=🚩;Nhà nước=trung tâm, trụ cột quản lí xã hội=⚖️;Mặt trận Tổ quốc=liên minh chính trị, giám sát, phản biện xã hội=🤝;Tổ chức chính trị – xã hội=Công đoàn, Đoàn Thanh niên, Hội Phụ nữ, Hội Nông dân, Hội Cựu chiến binh=👥
+L Đặc điểm, nguyên tắc::**Nhất nguyên chính trị**; nguyên tắc: Đảng lãnh đạo, quyền lực thuộc về Nhân dân, **tập trung dân chủ**, pháp chế
+L Trách nhiệm công dân::Tham gia xây dựng, bảo vệ, chấp hành chủ trương, pháp luật
+M Tổ chức có vai trò lãnh đạo hệ thống chính trị là|Đảng Cộng sản Việt Nam;Quốc hội;Chính phủ;Mặt trận Tổ quốc|Điều 4 Hiến pháp 2013.
+S Đoàn Thanh niên Cộng sản … là tổ chức chính trị – xã hội của thanh niên. Điền tên lãnh tụ.|Hồ Chí Minh|Đoàn TNCS Hồ Chí Minh.
+B 19|Quốc hội làm luật, Chủ tịch nước công bố, Chính phủ thi hành.
+K Quốc hội=cơ quan đại biểu cao nhất, cơ quan quyền lực nhà nước cao nhất=🏛️;Chức năng Quốc hội=lập hiến, lập pháp, quyết định vấn đề quan trọng, giám sát tối cao=📜;Nhiệm kì=5 năm=📅;Chủ tịch nước=đứng đầu Nhà nước, đối nội, đối ngoại, thống lĩnh lực lượng vũ trang=🎖️;Chính phủ=cơ quan hành chính cao nhất, thực hiện quyền hành pháp=🏢
+L Quốc hội::Do cử tri cả nước bầu; làm việc theo **hội nghị, quyết định theo đa số**
+L Chủ tịch nước, Chính phủ::Chủ tịch nước do **Quốc hội bầu** trong số đại biểu Quốc hội; Chính phủ gồm Thủ tướng, Phó Thủ tướng, Bộ trưởng, Thủ trưởng cơ quan ngang bộ
+M Cơ quan duy nhất có quyền lập hiến, lập pháp là|Quốc hội;Chính phủ;Chủ tịch nước;Tòa án nhân dân tối cao|Điều 69 Hiến pháp.
+M Người đứng đầu Chính phủ là|Thủ tướng Chính phủ;Chủ tịch nước;Chủ tịch Quốc hội;Tổng Bí thư|Lãnh đạo công tác của Chính phủ.
+S Nhiệm kì của mỗi khóa Quốc hội là mấy năm?|5|Trừ trường hợp đặc biệt.
+B 20|Tòa án xét xử, Viện kiểm sát công tố và giám sát: cán cân công lí.
+K Tòa án nhân dân=cơ quan xét xử, thực hiện quyền tư pháp=⚖️;Nguyên tắc=xét xử công khai, độc lập, chỉ tuân theo pháp luật=📜;Hệ thống tòa án=Tòa án nhân dân tối cao, cấp tỉnh, khu vực (từ 1/7/2025) và Tòa án quân sự=🏛️;Viện kiểm sát nhân dân=thực hành quyền công tố, kiểm sát hoạt động tư pháp=🔎;Hệ thống viện kiểm sát=tối cao, cấp tỉnh, khu vực và quân sự=🏢
+L Tòa án::Nhiệm vụ: bảo vệ **công lí, quyền con người, quyền công dân**
+L Viện kiểm sát::Bảo đảm pháp luật được chấp hành **nghiêm chỉnh, thống nhất**
+M Cơ quan thực hành quyền công tố là|Viện kiểm sát nhân dân;Tòa án nhân dân;Công an;Thanh tra|Buộc tội trước tòa.
+M Khi xét xử, thẩm phán và hội thẩm|độc lập và chỉ tuân theo pháp luật;theo ý kiến của cấp trên;theo dư luận;theo ý bị hại|Nguyên tắc hiến định.
+S Cơ quan duy nhất có quyền xét xử ở nước ta là gì?|Tòa án / Tòa án nhân dân / Toà án nhân dân|Thực hiện quyền tư pháp.
+B 21|Từ ngày 1/7/2025, cả nước vận hành chính quyền địa phương hai cấp.
+K Hai cấp=cấp tỉnh (tỉnh, thành phố trực thuộc trung ương) và cấp xã (xã, phường, đặc khu)=🗺️;Hội đồng nhân dân=cơ quan quyền lực nhà nước ở địa phương, do cử tri bầu=🗳️;Ủy ban nhân dân=cơ quan chấp hành của HĐND, cơ quan hành chính ở địa phương=🏢;Nhiệm kì HĐND=5 năm=📅;Người dân=giám sát, đóng góp ý kiến, giải quyết thủ tục tại trung tâm hành chính công=🙋
+L Hội đồng nhân dân::Quyết định các vấn đề của địa phương, **giám sát** việc tuân theo pháp luật
+L Ủy ban nhân dân::Tổ chức thi hành **Hiến pháp, pháp luật**, nghị quyết của HĐND
+M Từ 1/7/2025, đơn vị hành chính cấp xã gồm|xã, phường, đặc khu;xã, phường, thị trấn;quận, huyện, thị xã;thôn, tổ dân phố|Kết thúc hoạt động của cấp huyện.
+M Cơ quan do cử tri địa phương trực tiếp bầu ra là|Hội đồng nhân dân;Ủy ban nhân dân;Tòa án nhân dân;Viện kiểm sát nhân dân|UBND do HĐND cùng cấp bầu.
+S Chính quyền địa phương nước ta hiện nay được tổ chức thành mấy cấp?|2 / hai|Cấp tỉnh và cấp xã.
