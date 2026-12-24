@@ -1,0 +1,15 @@
+# Máy chủ tài khoản và thành tích học tập của Bảng Xanh.
+# Triển khai: xem HUONG-DAN-MAY-CHU.md (dùng bảng điều khiển Cloudflare hoặc lệnh wrangler).
+name = "bangxanh-taikhoan"
+main = "index.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bangxanh"
+
+[[kv_namespaces]]
+binding = "KHOA"
+
+[observability]
+enabled = true
