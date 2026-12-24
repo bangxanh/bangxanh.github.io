@@ -1,12 +1,12 @@
 # Bảng Xanh
 
-**https://bangxanh.github.io** – trang học miễn phí lớp 1 đến lớp 12 theo SGK Kết nối tri thức với cuộc sống. Không quảng cáo, không bắt buộc tài khoản.
+**https://bangxanh.pages.dev** – trang học miễn phí lớp 1 đến lớp 12 theo SGK Kết nối tri thức với cuộc sống. Không quảng cáo, không bắt buộc tài khoản.
 
 ## Các phần của hệ thống
 
 | Phần | Nằm ở đâu | Cập nhật thế nào |
 |---|---|---|
-| Trang web | `site/`, chạy trên GitHub Pages | Đẩy lên `main` là tự xuất bản sau khoảng 1 phút |
+| Trang web | `site/`, chạy trên Cloudflare Pages (địa chỉ chính) và GitHub Pages (địa chỉ cũ) | Đẩy lên `main` là tự xuất bản sau khoảng 1 phút |
 | Bài học (2.319 bài) | `noi-dung/bai/`, cách soạn ở `noi-dung/bai/HUONG-DAN.md` | Như trên |
 | Thông báo, tài liệu, đề thi | `site/data/site-data.json` | Sửa trực tiếp trên GitHub (biểu tượng bút chì) |
 | Tin giáo dục | `site/data/news.json` | Tự cập nhật mỗi 3 giờ |
@@ -14,7 +14,7 @@
 | Trợ lý AI | `worker/`, chạy trên Cloudflare | Xem `worker/HUONG-DAN-AI.md` |
 | Ứng dụng Android, iOS | `app/` | GitHub tự dựng khi thư mục đổi. Xem `app/README.md` |
 
-Gắn tên miền riêng: xem `TEN-MIEN.md`.
+Địa chỉ chính của trang ghi ở `dia-chi.txt`. Gắn tên miền riêng: xem `TEN-MIEN.md`.
 
 ## Mã giao diện
 
@@ -28,6 +28,6 @@ Sửa tệp trong `site/js` hoặc `site/css` thì tăng số phiên bản `?v=`
 
 ```
 node scripts/build-lessons.js noi-dung/bai site
-node scripts/build-seo.js site https://bangxanh.github.io/
+node scripts/build-seo.js site
 cd site && python3 -m http.server 8080
 ```

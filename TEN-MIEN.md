@@ -1,26 +1,24 @@
-# Gắn tên miền riêng (bangxanh.net)
+# Tên miền của Bảng Xanh
 
-Mã nguồn đã sẵn sàng: khi GitHub Pages nhận tên miền mới, mọi địa chỉ trong trang, sơ đồ trang, mã QR, tờ rơi tự đổi theo ở lần xuất bản kế tiếp. Địa chỉ cũ bangxanh.github.io tự chuyển sang tên miền mới.
+Địa chỉ chính hiện nay: **https://bangxanh.pages.dev** (miễn phí, chạy trên Cloudflare Pages, dự án `bangxanh`). Địa chỉ cũ https://bangxanh.github.io vẫn mở được và chỉ Google về địa chỉ chính.
 
-1. **Mua tên miền** tại Cloudflare: Domains → Registrations → tìm `bangxanh` → `bangxanh.net`. Mua tại Cloudflare thì DNS nằm sẵn trong tài khoản.
-2. **Xác minh tên miền** (chống người khác chiếm): GitHub → Settings của `bangxanh` → Pages → Add a domain, thêm bản ghi TXT mà GitHub đưa vào DNS.
-3. **DNS** (Cloudflare → bangxanh.net → DNS → Records), tất cả để **DNS only** (đám mây xám):
+Địa chỉ chính ghi trong tệp `dia-chi.txt`. Đổi tệp này thì mọi đường dẫn, sơ đồ trang, mã QR, tờ rơi, lời chia sẻ và ứng dụng điện thoại đổi theo ở lần xuất bản kế tiếp.
 
-   | Loại | Tên | Nội dung |
-   |---|---|---|
-   | A | @ | 185.199.108.153 |
-   | A | @ | 185.199.109.153 |
-   | A | @ | 185.199.110.153 |
-   | A | @ | 185.199.111.153 |
-   | AAAA | @ | 2606:50c0:8000::153 |
-   | AAAA | @ | 2606:50c0:8001::153 |
-   | AAAA | @ | 2606:50c0:8002::153 |
-   | AAAA | @ | 2606:50c0:8003::153 |
-   | CNAME | www | bangxanh.github.io |
+## Khi mua tên miền riêng
 
-4. **GitHub** (làm ngay sau bước 3): kho mã → Settings → Pages → Custom domain → `bangxanh.net` → Save. Chờ dấu xanh, rồi bật **Enforce HTTPS**.
-5. **Xuất bản lại**: Actions → Xuat ban va cap nhat → Run workflow.
-6. **Google Search Console**: thêm tài sản `bangxanh.net`, gửi `sitemap.xml`; trong tài sản cũ chọn Cài đặt → Thay đổi địa chỉ.
-7. Sửa `DIA_CHI` trong `.github/workflows/ung-dung.yml` để ứng dụng điện thoại hỏi bài mới ở tên miền mới.
+Giá xem ngày 24/12/2026:
 
-Không đặt tên miền ở bước 4 trước khi xong bước 3, nếu không trang sẽ tạm ngừng.
+| Tên miền | Nơi xem giá | Năm đầu | Các năm sau |
+|---|---|---|---|
+| bangxanh.io.vn | iNET | 30.000 ₫ | xem ở trang iNET khi mua |
+| bangxanh.net | Cloudflare | 11,86 USD | 11,86 USD |
+| bangxanh.net | iNET | 349.000 ₫ | xem ở trang iNET khi mua |
+| bangxanh.io | Cloudflare | 32 USD | 50 USD |
+
+1. Mua tên miền. Bật tự gia hạn: quên gia hạn thì người khác có thể mua mất.
+2. Nếu mua ở nơi khác Cloudflare: Cloudflare → Domains → thêm tên miền (gói Free) → chép 2 máy chủ tên (nameserver) Cloudflare đưa vào trang quản lí tên miền ở nơi mua. Mua tại Cloudflare thì bỏ qua bước này.
+3. Cloudflare → Workers & Pages → `bangxanh` → **Custom domains** → thêm tên miền, thêm cả bản có `www`. Chờ trạng thái Active.
+4. Sửa `dia-chi.txt` thành địa chỉ mới, ví dụ `https://bangxanh.io.vn/`, rồi lưu.
+5. Google Search Console: thêm tài sản mới, gửi `sitemap.xml`; ở tài sản cũ chọn Cài đặt → Thay đổi địa chỉ.
+
+Máy chủ tài khoản và trợ lý AI đã cho phép sẵn bangxanh.net, bangxanh.io.vn, bangxanh.io (kể cả `www`). Tên miền khác thì thêm vào `NGUON` trong `worker/may-chu/index.js` và `ALLOWED_ORIGINS` trong `worker/wrangler.toml`.

@@ -15,8 +15,12 @@ Cài khóa: **Settings → Secrets and variables → Actions → New repository 
 
 ## Khi đổi tên miền
 
-Sửa `DIA_CHI` trong `.github/workflows/ung-dung.yml`.
+Sửa `dia-chi.txt` ở gốc kho mã, rồi chạy lại quy trình dựng ứng dụng.
 
 ## Tăng phiên bản
 
 Sửa `version` trong `app/package.json` rồi đẩy lên `main`.
+
+## Ảnh chụp trên máy ảo
+
+Mỗi lần dựng, GitHub mở thử ứng dụng rồi lưu ảnh ở nhánh `anh-android` và `anh-iphone`.
