@@ -2,17 +2,602 @@
 # 9 | khtn | Khoa học tự nhiên 9
 ## Bài mở đầu
 ### Bài 1. Nhận biết một số dụng cụ, hóa chất. Thuyết trình một vấn đề khoa học
+// @soan
+> Nhà khoa học không chỉ làm thí nghiệm giỏi mà còn phải biết trình bày kết quả thuyết phục.
+MT: Nắm được: một số dụng cụ, hóa chất; viết và trình bày báo cáo.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Một số dụng cụ, hóa chất
+- Dụng cụ thí nghiệm quang học, điện từ, dụng cụ đun hóa chất, tiêu bản nhiễm sắc thể. Hóa chất: đọc **nhãn cảnh báo**.
+HINH: 9-khtn/b1-1.svg | Các bước chuẩn bị bài thuyết trình khoa học.
+LT: 2. Viết và trình bày báo cáo
+- Cấu trúc: tiêu đề – tóm tắt – giới thiệu – phương pháp – **kết quả – thảo luận** – kết luận – tài liệu tham khảo.
+LT: 3. Ghi nhớ nhanh
+- **Nguồn sáng, bán trụ, thấu kính**: dụng cụ thí nghiệm quang học.
+- **Điện kế, đồng hồ đo điện đa năng**: dụng cụ thí nghiệm điện từ.
+- **Hóa chất dễ cháy, độc**: dùng lượng nhỏ, trong tủ hút, có bảo hộ.
+- **Bài báo cáo khoa học**: tên, tóm tắt, giới thiệu, phương pháp, kết quả, thảo luận, kết luận, tài liệu tham khảo.
+- **Bài thuyết trình**: ngắn gọn, nhiều hình ảnh, ít chữ.
+HINH: 9-khtn/b1-2.svg | Tóm tắt bằng hình: Nguồn sáng, bán trụ, thấu kính, Điện kế, đồng hồ đo điện đa năng, Hóa chất dễ cháy, độc, Bài báo cáo khoa học, Bài thuyết trình.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nguồn sáng, bán trụ, thấu kính”? Nêu một ví dụ.
+B: Nhớ lại: Nguồn sáng, bán trụ, thấu kính – dụng cụ thí nghiệm quang học.
+KQ: Nguồn sáng, bán trụ, thấu kính: dụng cụ thí nghiệm quang học.
+GN: Nguồn sáng, bán trụ, thấu kính: dụng cụ thí nghiệm quang học.
+GN: Điện kế, đồng hồ đo điện đa năng: dụng cụ thí nghiệm điện từ.
+GN: Hóa chất dễ cháy, độc: dùng lượng nhỏ, trong tủ hút, có bảo hộ.
+Q: mc | Điện kế dùng để
+A) đo khối lượng
+B) đo nhiệt độ
+C) phát hiện dòng điện cảm ứng *
+D) quan sát tế bào
+E: Kim điện kế lệch khi có dòng điện.
+Q: mc | Phần nào trong báo cáo khoa học trình bày số liệu thu được?
+A) Tiêu đề
+B) Tài liệu tham khảo
+C) Kết quả *
+D) Tóm tắt
+E: Sau đó mới đến thảo luận.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bài thuyết trình | ngắn gọn, nhiều hình ảnh, ít chữ
+2) Điện kế, đồng hồ đo điện đa năng | dụng cụ thí nghiệm điện từ
+3) Hóa chất dễ cháy, độc | dùng lượng nhỏ, trong tủ hút, có bảo hộ
+4) Bài báo cáo khoa học | tên, tóm tắt, giới thiệu, phương pháp, kết quả, thảo luận, kết luận, tài liệu tham khảo
+5) Nguồn sáng, bán trụ, thấu kính | dụng cụ thí nghiệm quang học
+E: Bài thuyết trình – ngắn gọn, nhiều hình ảnh, ít chữ; Điện kế, đồng hồ đo điện đa năng – dụng cụ thí nghiệm điện từ; Hóa chất dễ cháy, độc – dùng lượng nhỏ, trong tủ hút, có bảo hộ; Bài báo cáo khoa học – tên, tóm tắt, giới thiệu, phương pháp, kết quả, thảo luận, kết luận, tài liệu tham khảo; Nguồn sáng, bán trụ, thấu kính – dụng cụ thí nghiệm quang học.
+Q: tf | Đúng hay sai?
+a) Bài thuyết trình: tên, tóm tắt, giới thiệu, phương pháp, kết quả, thảo luận, kết luận, tài liệu tham khảo. | S
+b) Điện kế, đồng hồ đo điện đa năng: ngắn gọn, nhiều hình ảnh, ít chữ. | S
+c) Bài báo cáo khoa học: tên, tóm tắt, giới thiệu, phương pháp, kết quả, thảo luận, kết luận, tài liệu tham khảo. | Đ
+d) Hóa chất dễ cháy, độc: dùng lượng nhỏ, trong tủ hút, có bảo hộ. | Đ
+E: Sửa lại – Bài thuyết trình: ngắn gọn, nhiều hình ảnh, ít chữ; Điện kế, đồng hồ đo điện đa năng: dụng cụ thí nghiệm điện từ.
+Q: sa | Khi quan sát tiêu bản nhiễm sắc thể ta dùng dụng cụ nào?
+ANS: kính hiển vi
+E: Nhiễm sắc thể rất nhỏ.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước chuẩn bị bài thuyết trình khoa học:
+1) Xác định vấn đề và người nghe
+2) Lập dàn ý, chọn kết quả chính
+3) Thiết kế trang trình chiếu có hình ảnh, biểu đồ
+4) Luyện tập, trình bày và trả lời câu hỏi
+E: Nội dung trước, hình thức sau.
+
 ## Chương 1. Năng lượng cơ học
 ### Bài 2. Động năng. Thế năng
+// @soan
+> Quả bóng lăn, viên đá trên cao: vật chuyển động hay ở trên cao đều có năng lượng.
+MT: Nắm được: động năng; thế năng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Động năng
+- **W_đ = ½mv²** (m: kg; v: m/s). Động năng phụ thuộc **khối lượng** và **bình phương tốc độ**.
+LT: 2. Thế năng
+- **W_t = P·h** = 10·m·h (P: N; h: m) với gốc thế năng ở mặt đất.
+LT: 3. Ghi nhớ nhanh
+- **Động năng**: năng lượng vật có do chuyển động.
+- **Công thức động năng**: W(đ) bằng nửa tích m·v².
+- **Thế năng trọng trường**: năng lượng của vật khi ở độ cao nhất định so với mặt đất.
+- **Công thức thế năng**: W(t) bằng P·h.
+- **Đơn vị**: joule (J).
+HINH: 9-khtn/b2-1.svg | Tóm tắt bằng hình: Động năng, Công thức động năng, Thế năng trọng trường, Công thức thế năng, Đơn vị.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính động năng của ô tô 1 000 kg đang chạy với tốc độ 20 m/s.
+B: ½·1 000·20² = 200 000.
+KQ: 200 000 J = 200 kJ.
+GN: Động năng: năng lượng vật có do chuyển động.
+GN: Công thức động năng: W(đ) bằng nửa tích m·v².
+GN: Thế năng trọng trường: năng lượng của vật khi ở độ cao nhất định so với mặt đất.
+Q: mc | Khi tốc độ của vật tăng gấp đôi thì động năng tăng
+A) 4 lần *
+B) 2 lần
+C) 8 lần
+D) không đổi
+E: Tỉ lệ với v².
+Q: mc | Vật nào có cả động năng và thế năng (gốc ở mặt đất)?
+A) Ô tô chạy trên đường nằm ngang
+B) Quyển sách trên mặt đất
+C) Máy bay đang bay *
+D) Viên bi nằm yên dưới đất
+E: Vừa chuyển động vừa ở trên cao.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Công thức thế năng | W(t) bằng P·h
+2) Đơn vị | joule (J)
+3) Thế năng trọng trường | năng lượng của vật khi ở độ cao nhất định so với mặt đất
+4) Động năng | năng lượng vật có do chuyển động
+5) Công thức động năng | W(đ) bằng nửa tích m·v²
+E: Công thức thế năng – W(t) bằng P·h; Đơn vị – joule (J); Thế năng trọng trường – năng lượng của vật khi ở độ cao nhất định so với mặt đất; Động năng – năng lượng vật có do chuyển động; Công thức động năng – W(đ) bằng nửa tích m·v².
+Q: tf | Đúng hay sai?
+a) Động năng: năng lượng vật có do chuyển động. | Đ
+b) Công thức thế năng: joule (J). | S
+c) Thế năng trọng trường: năng lượng của vật khi ở độ cao nhất định so với mặt đất. | Đ
+d) Đơn vị: W(đ) bằng nửa tích m·v². | S
+E: Sửa lại – Công thức thế năng: W(t) bằng P·h; Đơn vị: joule (J).
+Q: sa | Tính động năng (J) của vật khối lượng 8 kg chuyển động với tốc độ 2 m/s.
+ANS: 16
+E: ½ · 8 · 4 = 16 (J).
+Q: sa | Vật có trọng lượng 20 N ở độ cao 3 m so với mặt đất. Tính thế năng trọng trường (J).
+ANS: 60
+E: 20 · 3 = 60 (J).
+
 ### Bài 3. Cơ năng
+// @soan
+> Tàu lượn lao xuống rồi lại vọt lên: động năng và thế năng “đổi chỗ” cho nhau.
+MT: Nắm được: khái niệm cơ năng; sự chuyển hóa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm cơ năng
+- **W = W_đ + W_t = ½mv² + Ph** (J).
+LT: 2. Sự chuyển hóa
+- Nếu bỏ qua lực cản, ma sát thì **cơ năng không đổi**. Thực tế cơ năng giảm dần do chuyển thành **nhiệt năng**, năng lượng âm.
+LT: 3. Ghi nhớ nhanh
+- **Cơ năng**: tổng động năng và thế năng của vật.
+- **Vật rơi**: thế năng chuyển hóa thành động năng.
+- **Vật đi lên**: động năng chuyển hóa thành thế năng.
+- **Con lắc**: động năng và thế năng chuyển hóa qua lại liên tục.
+- **Có ma sát**: một phần cơ năng chuyển thành nhiệt.
+HINH: 9-khtn/b3-1.svg | Tóm tắt bằng hình: Cơ năng, Vật rơi, Vật đi lên, Con lắc, Có ma sát.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Thả vật 2 kg từ độ cao 5 m (P = 20 N), bỏ qua lực cản. Tính tốc độ khi chạm đất.
+B: W_t = 20·5 = 100 J chuyển hết thành động năng.
+B: ½·2·v² = 100 ⇒ v² = 100.
+KQ: 10 m/s.
+VD: Vì sao con lắc dao động một thời gian rồi dừng lại?
+B: Có lực cản không khí, ma sát ở điểm treo.
+KQ: Cơ năng chuyển dần thành nhiệt năng.
+GN: Cơ năng: tổng động năng và thế năng của vật.
+GN: Vật rơi: thế năng chuyển hóa thành động năng.
+GN: Vật đi lên: động năng chuyển hóa thành thế năng.
+Q: mc | Khi quả bóng đang rơi thì
+A) thế năng tăng, động năng giảm
+B) cả hai tăng
+C) cả hai giảm
+D) thế năng giảm, động năng tăng *
+E: Chuyển hóa từ thế năng sang động năng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cơ năng | tổng động năng và thế năng của vật
+2) Vật đi lên | động năng chuyển hóa thành thế năng
+3) Có ma sát | một phần cơ năng chuyển thành nhiệt
+4) Vật rơi | thế năng chuyển hóa thành động năng
+5) Con lắc | động năng và thế năng chuyển hóa qua lại liên tục
+E: Cơ năng – tổng động năng và thế năng của vật; Vật đi lên – động năng chuyển hóa thành thế năng; Có ma sát – một phần cơ năng chuyển thành nhiệt; Vật rơi – thế năng chuyển hóa thành động năng; Con lắc – động năng và thế năng chuyển hóa qua lại liên tục.
+Q: tf | Đúng hay sai?
+a) Con lắc: động năng và thế năng chuyển hóa qua lại liên tục. | Đ
+b) Cơ năng: động năng và thế năng chuyển hóa qua lại liên tục. | S
+c) Vật rơi: thế năng chuyển hóa thành động năng. | Đ
+d) Có ma sát: động năng và thế năng chuyển hóa qua lại liên tục. | S
+E: Sửa lại – Cơ năng: tổng động năng và thế năng của vật; Có ma sát: một phần cơ năng chuyển thành nhiệt.
+Q: sa | Một vật có động năng 84 J và thế năng 57 J. Tính cơ năng (J).
+ANS: 141
+E: 84 + 57 = 141 (J).
+Q: sa | Một vật có động năng 26 J và thế năng 19 J. Tính cơ năng (J).
+ANS: 45
+E: 26 + 19 = 45 (J).
+Q: sa | Vật rơi không có lực cản, cơ năng ban đầu 80 J. Khi thế năng còn 30 J thì động năng bằng bao nhiêu jun?
+ANS: 50
+E: 80 − 30 = 50.
+
 ### Bài 4. Công và công suất
+// @soan
+> Đẩy xe nặng đi một đoạn là đã thực hiện công. Ai làm nhanh hơn thì công suất lớn hơn.
+MT: Nắm được: công; công suất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Công
+- **A = F·s** (lực cùng hướng chuyển động). Nếu lực **vuông góc** với hướng chuyển động thì công bằng 0.
+LT: 2. Công suất
+- **P = A/t**; 1 W = 1 J/s; 1 kW = 1 000 W; 1 HP = 746 W.
+LT: 3. Ghi nhớ nhanh
+- **Công cơ học**: lực tác dụng làm vật dịch chuyển theo hướng của lực.
+- **Công thức công**: A bằng F·s.
+- **Công suất**: công thực hiện trong một đơn vị thời gian.
+- **Công thức công suất**: P bằng A chia t.
+- **Đơn vị**: công: J; công suất: W, kW, mã lực (HP).
+HINH: 9-khtn/b4-1.svg | Tóm tắt bằng hình: Công cơ học, Công thức công, Công suất, Công thức công suất, Đơn vị.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cần cẩu nâng vật nặng 5 000 N lên cao 12 m trong 30 giây. Tính công và công suất.
+B: A = 5 000·12 = 60 000 J.
+B: P = 60 000/30.
+KQ: 60 kJ; 2 000 W.
+GN: Công cơ học: lực tác dụng làm vật dịch chuyển theo hướng của lực.
+GN: Công thức công: A bằng F·s.
+GN: Công suất: công thực hiện trong một đơn vị thời gian.
+Q: mc | Trường hợp nào không có công cơ học?
+A) Đẩy xe chuyển động
+B) Nâng vật lên cao
+C) Kéo gàu nước từ giếng lên
+D) Đứng yên xách túi nặng *
+E: Vật không dịch chuyển.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đơn vị | công: J; công suất: W, kW, mã lực (HP)
+2) Công thức công suất | P bằng A chia t
+3) Công suất | công thực hiện trong một đơn vị thời gian
+4) Công thức công | A bằng F·s
+5) Công cơ học | lực tác dụng làm vật dịch chuyển theo hướng của lực
+E: Đơn vị – công: J; công suất: W, kW, mã lực (HP); Công thức công suất – P bằng A chia t; Công suất – công thực hiện trong một đơn vị thời gian; Công thức công – A bằng F·s; Công cơ học – lực tác dụng làm vật dịch chuyển theo hướng của lực.
+Q: tf | Đúng hay sai?
+a) Công cơ học: lực tác dụng làm vật dịch chuyển theo hướng của lực. | Đ
+b) Công thức công suất: P bằng A chia t. | Đ
+c) Công suất: công: J; công suất: W, kW, mã lực (HP). | S
+d) Đơn vị: lực tác dụng làm vật dịch chuyển theo hướng của lực. | S
+E: Sửa lại – Công suất: công thực hiện trong một đơn vị thời gian; Đơn vị: công: J; công suất: W, kW, mã lực (HP).
+Q: sa | Đẩy thùng hàng bằng lực 300 N theo phương ngang đi 6 m. Tính công (J).
+ANS: 1 800
+E: A = 300 · 6 = 1 800 (J).
+Q: sa | Đẩy thùng hàng bằng lực 200 N theo phương ngang đi 11 m. Tính công (J).
+ANS: 2 200
+E: A = 200 · 11 = 2 200 (J).
+Q: sa | Một máy thực hiện công 5 000 J trong 20 giây. Tính công suất (W).
+ANS: 250
+E: 5 000 : 20 = 250 (W).
+
 ## Chương 2. Ánh sáng
 ### Bài 5. Khúc xạ ánh sáng
+// @soan
+> Chiếc đũa trong cốc nước trông như bị gãy: ánh sáng đã đổi hướng!
+MT: Nắm được: hiện tượng và định luật khúc xạ; chiết suất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hiện tượng và định luật khúc xạ
+- Tia khúc xạ nằm trong mặt phẳng tới, ở bên kia pháp tuyến so với tia tới. **n₁·sin i = n₂·sin r**.
+HINH: 9-khtn/b5-1.svg | Từ không khí vào nước: góc khúc xạ r nhỏ hơn góc tới i.
+LT: 2. Chiết suất
+- **n = c/v** (c = 3·10⁸ m/s). Nước n ≈ 1,33; thủy tinh n ≈ 1,5; không khí ≈ 1.
+LT: 3. Ghi nhớ nhanh
+- **Khúc xạ ánh sáng**: tia sáng bị gãy khúc khi truyền xiên góc qua mặt phân cách hai môi trường.
+- **Góc tới i**: góc giữa tia tới và pháp tuyến.
+- **Góc khúc xạ r**: góc giữa tia khúc xạ và pháp tuyến.
+- **Định luật**: tỉ số sin i chia sin r không đổi với hai môi trường nhất định.
+- **Chiết suất n**: bằng tốc độ ánh sáng trong chân không chia tốc độ trong môi trường.
+HINH: 9-khtn/b5-2.svg | Tóm tắt bằng hình: Khúc xạ ánh sáng, Góc tới i, Góc khúc xạ r, Định luật, Chiết suất n.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tia sáng đi từ không khí vào nước (n = 4/3) với i = 60°. Tính r.
+B: sin r = sin 60°/(4/3) ≈ 0,65.
+KQ: r ≈ 40,5°.
+GN: Khúc xạ ánh sáng: tia sáng bị gãy khúc khi truyền xiên góc qua mặt phân cách hai môi trường.
+GN: Góc tới i: góc giữa tia tới và pháp tuyến.
+GN: Góc khúc xạ r: góc giữa tia khúc xạ và pháp tuyến.
+Q: mc | Khi ánh sáng truyền từ không khí vào nước thì
+A) góc khúc xạ lớn hơn góc tới
+B) góc khúc xạ nhỏ hơn góc tới *
+C) hai góc luôn bằng nhau
+D) tia sáng truyền thẳng với mọi góc tới
+E: Nước có chiết suất lớn hơn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chiết suất n | bằng tốc độ ánh sáng trong chân không chia tốc độ trong môi trường
+2) Định luật | tỉ số sin i chia sin r không đổi với hai môi trường nhất định
+3) Góc khúc xạ r | góc giữa tia khúc xạ và pháp tuyến
+4) Khúc xạ ánh sáng | tia sáng bị gãy khúc khi truyền xiên góc qua mặt phân cách hai môi trường
+5) Góc tới i | góc giữa tia tới và pháp tuyến
+E: Chiết suất n – bằng tốc độ ánh sáng trong chân không chia tốc độ trong môi trường; Định luật – tỉ số sin i chia sin r không đổi với hai môi trường nhất định; Góc khúc xạ r – góc giữa tia khúc xạ và pháp tuyến; Khúc xạ ánh sáng – tia sáng bị gãy khúc khi truyền xiên góc qua mặt phân cách hai môi trường; Góc tới i – góc giữa tia tới và pháp tuyến.
+Q: tf | Đúng hay sai?
+a) Định luật: tia sáng bị gãy khúc khi truyền xiên góc qua mặt phân cách hai môi trường. | S
+b) Góc khúc xạ r: góc giữa tia khúc xạ và pháp tuyến. | Đ
+c) Khúc xạ ánh sáng: tia sáng bị gãy khúc khi truyền xiên góc qua mặt phân cách hai môi trường. | Đ
+d) Góc tới i: tia sáng bị gãy khúc khi truyền xiên góc qua mặt phân cách hai môi trường. | S
+E: Sửa lại – Định luật: tỉ số sin i chia sin r không đổi với hai môi trường nhất định; Góc tới i: góc giữa tia tới và pháp tuyến.
+Q: sa | Tốc độ ánh sáng trong thủy tinh là 2·10⁸ m/s. Tính chiết suất của thủy tinh.
+ANS: 1,5
+E: 3·10⁸/(2·10⁸).
+Q: sa | Tia sáng chiếu vuông góc với mặt nước (i = 0°). Góc khúc xạ bằng bao nhiêu độ?
+ANS: 0
+E: Tia sáng truyền thẳng.
+
 ### Bài 6. Phản xạ toàn phần
+// @soan
+> Cáp quang truyền Internet, ảo ảnh trên đường nhựa: đều nhờ phản xạ toàn phần.
+MT: Nắm được: hiện tượng phản xạ toàn phần; điều kiện và ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hiện tượng phản xạ toàn phần
+- Khi tăng góc tới, tia khúc xạ mờ dần rồi biến mất, chỉ còn tia phản xạ.
+LT: 2. Điều kiện và ứng dụng
+- **n₁ > n₂** và **i ≥ i_th** với **sin i_th = n₂/n₁**. Cáp quang: lõi có chiết suất lớn hơn vỏ.
+LT: 3. Ghi nhớ nhanh
+- **Phản xạ toàn phần**: toàn bộ ánh sáng bị phản xạ tại mặt phân cách.
+- **Điều kiện 1**: ánh sáng truyền từ môi trường chiết suất lớn sang môi trường chiết suất nhỏ.
+- **Điều kiện 2**: góc tới lớn hơn hoặc bằng góc tới hạn.
+- **Góc tới hạn**: sin i(th) bằng n₂ chia n₁.
+- **Ứng dụng**: cáp quang, lăng kính phản xạ toàn phần trong ống nhòm.
+HINH: 9-khtn/b6-1.svg | Tóm tắt bằng hình: Phản xạ toàn phần, Điều kiện 1, Điều kiện 2, Góc tới hạn, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính góc tới hạn khi ánh sáng đi từ thủy tinh (n = 1,5) ra không khí.
+B: sin i_th = 1/1,5 ≈ 0,667.
+KQ: ≈ 41,8°.
+GN: Phản xạ toàn phần: toàn bộ ánh sáng bị phản xạ tại mặt phân cách.
+GN: Điều kiện 1: ánh sáng truyền từ môi trường chiết suất lớn sang môi trường chiết suất nhỏ.
+GN: Điều kiện 2: góc tới lớn hơn hoặc bằng góc tới hạn.
+Q: mc | Phản xạ toàn phần có thể xảy ra khi ánh sáng truyền từ
+A) nước ra không khí *
+B) không khí vào nước
+C) không khí vào thủy tinh
+D) chân không vào nước
+E: Từ n lớn sang n nhỏ.
+Q: mc | Ứng dụng của phản xạ toàn phần là
+A) kính lúp
+B) cáp quang *
+C) gương phẳng
+D) kính cận
+E: Ánh sáng truyền trong lõi nhờ phản xạ nhiều lần.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phản xạ toàn phần | toàn bộ ánh sáng bị phản xạ tại mặt phân cách
+2) Điều kiện 1 | ánh sáng truyền từ môi trường chiết suất lớn sang môi trường chiết suất nhỏ
+3) Góc tới hạn | sin i(th) bằng n₂ chia n₁
+4) Ứng dụng | cáp quang, lăng kính phản xạ toàn phần trong ống nhòm
+5) Điều kiện 2 | góc tới lớn hơn hoặc bằng góc tới hạn
+E: Phản xạ toàn phần – toàn bộ ánh sáng bị phản xạ tại mặt phân cách; Điều kiện 1 – ánh sáng truyền từ môi trường chiết suất lớn sang môi trường chiết suất nhỏ; Góc tới hạn – sin i(th) bằng n₂ chia n₁; Ứng dụng – cáp quang, lăng kính phản xạ toàn phần trong ống nhòm; Điều kiện 2 – góc tới lớn hơn hoặc bằng góc tới hạn.
+Q: tf | Đúng hay sai?
+a) Điều kiện 1: toàn bộ ánh sáng bị phản xạ tại mặt phân cách. | S
+b) Điều kiện 2: góc tới lớn hơn hoặc bằng góc tới hạn. | Đ
+c) Góc tới hạn: toàn bộ ánh sáng bị phản xạ tại mặt phân cách. | S
+d) Ứng dụng: cáp quang, lăng kính phản xạ toàn phần trong ống nhòm. | Đ
+E: Sửa lại – Điều kiện 1: ánh sáng truyền từ môi trường chiết suất lớn sang môi trường chiết suất nhỏ; Góc tới hạn: sin i(th) bằng n₂ chia n₁.
+Q: sa | Góc tới hạn là 42°. Tia sáng tới với góc 50° (từ môi trường chiết suất lớn). Có tia khúc xạ không? (có/không)
+ANS: không
+E: 50° > 42° nên phản xạ toàn phần.
+
 ### Bài 7. Lăng kính
+// @soan
+> Newton chiếu ánh sáng trắng qua lăng kính và thấy cả một dải cầu vồng.
+MT: Nắm được: đường truyền của tia sáng qua lăng kính; màu sắc của vật.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đường truyền của tia sáng qua lăng kính
+- Tia ló bị **lệch về phía đáy** lăng kính. Tia tím lệch **nhiều nhất**, tia đỏ lệch **ít nhất**.
+HINH: 9-khtn/b7-1.svg | Thứ tự các màu trong quang phổ từ lệch ít đến lệch nhiều.
+LT: 2. Màu sắc của vật
+- Vật màu đỏ dưới ánh sáng trắng **phản xạ** ánh sáng đỏ, hấp thụ các màu khác. Vật trắng phản xạ mọi màu.
+LT: 3. Ghi nhớ nhanh
+- **Lăng kính**: khối trong suốt đồng chất, thường có dạng lăng trụ tam giác.
+- **Tán sắc ánh sáng**: ánh sáng trắng bị tách thành dải màu từ đỏ đến tím.
+- **Ánh sáng đơn sắc**: có một màu nhất định, không bị tán sắc.
+- **Màu của vật**: màu của ánh sáng mà vật phản xạ (truyền qua).
+- **Vật màu đen**: hấp thụ hầu hết ánh sáng chiếu tới.
+HINH: 9-khtn/b7-2.svg | Tóm tắt bằng hình: Lăng kính, Tán sắc ánh sáng, Ánh sáng đơn sắc, Màu của vật, Vật màu đen.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Lá cây màu xanh lục đặt dưới ánh sáng đỏ có màu gì?
+B: Lá phản xạ ánh sáng lục, hấp thụ ánh sáng đỏ.
+KQ: Gần như đen.
+GN: Lăng kính: khối trong suốt đồng chất, thường có dạng lăng trụ tam giác.
+GN: Tán sắc ánh sáng: ánh sáng trắng bị tách thành dải màu từ đỏ đến tím.
+GN: Ánh sáng đơn sắc: có một màu nhất định, không bị tán sắc.
+Q: mc | Ánh sáng bị lệch nhiều nhất khi qua lăng kính là
+A) đỏ
+B) vàng
+C) tím *
+D) lục
+E: Chiết suất với ánh sáng tím lớn nhất.
+Q: mc | Tờ giấy trắng dưới ánh sáng xanh lam có màu
+A) trắng
+B) đen
+C) xanh lam *
+D) đỏ
+E: Phản xạ ánh sáng chiếu tới.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Màu của vật | màu của ánh sáng mà vật phản xạ (truyền qua)
+2) Tán sắc ánh sáng | ánh sáng trắng bị tách thành dải màu từ đỏ đến tím
+3) Lăng kính | khối trong suốt đồng chất, thường có dạng lăng trụ tam giác
+4) Ánh sáng đơn sắc | có một màu nhất định, không bị tán sắc
+5) Vật màu đen | hấp thụ hầu hết ánh sáng chiếu tới
+E: Màu của vật – màu của ánh sáng mà vật phản xạ (truyền qua); Tán sắc ánh sáng – ánh sáng trắng bị tách thành dải màu từ đỏ đến tím; Lăng kính – khối trong suốt đồng chất, thường có dạng lăng trụ tam giác; Ánh sáng đơn sắc – có một màu nhất định, không bị tán sắc; Vật màu đen – hấp thụ hầu hết ánh sáng chiếu tới.
+Q: tf | Đúng hay sai?
+a) Màu của vật: màu của ánh sáng mà vật phản xạ (truyền qua). | Đ
+b) Lăng kính: khối trong suốt đồng chất, thường có dạng lăng trụ tam giác. | Đ
+c) Vật màu đen: màu của ánh sáng mà vật phản xạ (truyền qua). | S
+d) Ánh sáng đơn sắc: ánh sáng trắng bị tách thành dải màu từ đỏ đến tím. | S
+E: Sửa lại – Vật màu đen: hấp thụ hầu hết ánh sáng chiếu tới; Ánh sáng đơn sắc: có một màu nhất định, không bị tán sắc.
+Q: sa | Hiện tượng ánh sáng trắng tách thành dải màu gọi là gì?
+ANS: tán sắc || tán sắc ánh sáng || sự tán sắc ánh sáng
+E: Ví dụ: cầu vồng.
+Q: ord | Sắp xếp theo đúng thứ tự – Thứ tự các màu trong quang phổ từ lệch ít đến lệch nhiều:
+1) Đỏ
+2) Cam
+3) Vàng
+4) Lục
+5) Lam
+6) Tím
+E: Đỏ lệch ít nhất, tím lệch nhiều nhất.
+
 ### Bài 8. Thấu kính
+// @soan
+> Kính lúp phóng to chữ, kính cận giúp nhìn rõ: tất cả là thấu kính.
+MT: Nắm được: đường truyền của tia sáng; ảnh của vật qua thấu kính.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đường truyền của tia sáng
+- Thấu kính hội tụ: tia qua **O** truyền thẳng; tia song song trục chính cho tia ló qua **F'**; tia qua **F** cho tia ló song song trục chính.
+HINH: 9-khtn/b8-1.svg | Vật AB đặt ngoài tiêu cự của thấu kính hội tụ cho ảnh thật A'B', ngược chiều với vật.
+LT: 2. Ảnh của vật qua thấu kính
+- **Hội tụ**: d > f → ảnh **thật, ngược chiều**; d < f → ảnh **ảo, cùng chiều, lớn hơn** vật. **Phân kì**: luôn cho ảnh **ảo, cùng chiều, nhỏ hơn** vật.
+LT: 3. Ghi nhớ nhanh
+- **Thấu kính hội tụ**: phần rìa mỏng hơn phần giữa, làm chùm sáng song song hội tụ.
+- **Thấu kính phân kì**: phần rìa dày hơn phần giữa, làm chùm sáng song song phân kì.
+- **Quang tâm O**: tia sáng qua O truyền thẳng.
+- **Tiêu điểm F**: nơi chùm tia song song trục chính hội tụ.
+- **Tiêu cự f**: khoảng cách từ quang tâm đến tiêu điểm.
+HINH: 9-khtn/b8-2.svg | Tóm tắt bằng hình: Thấu kính hội tụ, Thấu kính phân kì, Quang tâm O, Tiêu điểm F, Tiêu cự f.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vật đặt trước thấu kính hội tụ f = 10 cm, cách thấu kính 6 cm. Ảnh có đặc điểm gì?
+B: d = 6 < f = 10.
+KQ: Ảnh ảo, cùng chiều, lớn hơn vật.
+GN: Thấu kính hội tụ: phần rìa mỏng hơn phần giữa, làm chùm sáng song song hội tụ.
+GN: Thấu kính phân kì: phần rìa dày hơn phần giữa, làm chùm sáng song song phân kì.
+GN: Quang tâm O: tia sáng qua O truyền thẳng.
+Q: mc | Thấu kính phân kì luôn cho ảnh
+A) ảo, nhỏ hơn vật *
+B) thật, lớn hơn vật
+C) ảo, lớn hơn vật
+D) thật, ngược chiều
+E: Đặc điểm ảnh của thấu kính phân kì (vật thật).
+Q: mc | Tia sáng đi qua quang tâm của thấu kính thì
+A) đi qua tiêu điểm
+B) song song trục chính
+C) bị phản xạ
+D) truyền thẳng *
+E: Không đổi hướng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tiêu cự f | khoảng cách từ quang tâm đến tiêu điểm
+2) Thấu kính hội tụ | phần rìa mỏng hơn phần giữa, làm chùm sáng song song hội tụ
+3) Thấu kính phân kì | phần rìa dày hơn phần giữa, làm chùm sáng song song phân kì
+4) Tiêu điểm F | nơi chùm tia song song trục chính hội tụ
+5) Quang tâm O | tia sáng qua O truyền thẳng
+E: Tiêu cự f – khoảng cách từ quang tâm đến tiêu điểm; Thấu kính hội tụ – phần rìa mỏng hơn phần giữa, làm chùm sáng song song hội tụ; Thấu kính phân kì – phần rìa dày hơn phần giữa, làm chùm sáng song song phân kì; Tiêu điểm F – nơi chùm tia song song trục chính hội tụ; Quang tâm O – tia sáng qua O truyền thẳng.
+Q: tf | Đúng hay sai?
+a) Thấu kính phân kì: phần rìa dày hơn phần giữa, làm chùm sáng song song phân kì. | Đ
+b) Tiêu điểm F: khoảng cách từ quang tâm đến tiêu điểm. | S
+c) Tiêu cự f: khoảng cách từ quang tâm đến tiêu điểm. | Đ
+d) Thấu kính hội tụ: tia sáng qua O truyền thẳng. | S
+E: Sửa lại – Tiêu điểm F: nơi chùm tia song song trục chính hội tụ; Thấu kính hội tụ: phần rìa mỏng hơn phần giữa, làm chùm sáng song song hội tụ.
+Q: sa | Vật đặt cách thấu kính hội tụ 30 cm, f = 12 cm. Ảnh thật hay ảo?
+ANS: thật || ảnh thật
+E: d > f.
+
 ### Bài 9. Thực hành đo tiêu cự của thấu kính hội tụ
+// @soan
+> Đo tiêu cự chỉ với một cây nến, một màn chắn và một chiếc thước.
+MT: Nắm được: cơ sở lí thuyết; tiến hành.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ sở lí thuyết
+- Khi vật cách thấu kính hội tụ **2f**, ảnh thật cách thấu kính 2f và **bằng vật**: d + d' = 4f ⇒ **f = (d + d')/4**.
+HINH: 9-khtn/b9-1.svg | Đo tiêu cự của thấu kính hội tụ.
+LT: 2. Tiến hành
+- Đặt vật, màn sát thấu kính, dịch **đồng thời** vật và màn ra xa với khoảng cách bằng nhau đến khi ảnh rõ và cao bằng vật.
+LT: 3. Ghi nhớ nhanh
+- **Dụng cụ**: nguồn sáng, vật sáng hình chữ F, thấu kính, màn, giá quang học.
+- **Vị trí đặc biệt**: d bằng d' bằng 2f thì ảnh bằng vật.
+- **Công thức**: f bằng (d + d') chia 4.
+- **Dấu hiệu**: ảnh rõ nét trên màn, cao bằng vật.
+HINH: 9-khtn/b9-2.svg | Tóm tắt bằng hình: Dụng cụ, Vị trí đặc biệt, Công thức, Dấu hiệu.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Khoảng cách vật – màn đo được 48 cm khi ảnh cao bằng vật. Tính f.
+B: f = 48/4.
+KQ: 12 cm.
+GN: Dụng cụ: nguồn sáng, vật sáng hình chữ F, thấu kính, màn, giá quang học.
+GN: Vị trí đặc biệt: d bằng d' bằng 2f thì ảnh bằng vật.
+GN: Công thức: f bằng (d + d') chia 4.
+Q: mc | Khi ảnh thật cao bằng vật, vật cách thấu kính hội tụ một khoảng
+A) f
+B) f/2
+C) 2f *
+D) 4f
+E: Vị trí đặc biệt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vị trí đặc biệt | d bằng d' bằng 2f thì ảnh bằng vật
+2) Dấu hiệu | ảnh rõ nét trên màn, cao bằng vật
+3) Công thức | f bằng (d + d') chia 4
+4) Dụng cụ | nguồn sáng, vật sáng hình chữ F, thấu kính, màn, giá quang học
+E: Vị trí đặc biệt – d bằng d' bằng 2f thì ảnh bằng vật; Dấu hiệu – ảnh rõ nét trên màn, cao bằng vật; Công thức – f bằng (d + d') chia 4; Dụng cụ – nguồn sáng, vật sáng hình chữ F, thấu kính, màn, giá quang học.
+Q: tf | Đúng hay sai?
+a) Vị trí đặc biệt: d bằng d' bằng 2f thì ảnh bằng vật. | Đ
+b) Dụng cụ: d bằng d' bằng 2f thì ảnh bằng vật. | S
+c) Dấu hiệu: f bằng (d + d') chia 4. | S
+d) Công thức: f bằng (d + d') chia 4. | Đ
+E: Sửa lại – Dụng cụ: nguồn sáng, vật sáng hình chữ F, thấu kính, màn, giá quang học; Dấu hiệu: ảnh rõ nét trên màn, cao bằng vật.
+Q: sa | Khi ảnh rõ nét và cao bằng vật, khoảng cách từ vật đến màn là 20 cm. Tính tiêu cự (cm).
+ANS: 5
+E: 20 : 4 = 5 (cm).
+Q: sa | Khi ảnh rõ nét và cao bằng vật, khoảng cách từ vật đến màn là 40 cm. Tính tiêu cự (cm).
+ANS: 10
+E: 40 : 4 = 10 (cm).
+Q: ord | Sắp xếp theo đúng thứ tự – Đo tiêu cự của thấu kính hội tụ:
+1) Bố trí vật và màn sát thấu kính, cách đều thấu kính
+2) Dịch đồng thời vật và màn ra xa thấu kính những khoảng bằng nhau
+3) Dừng khi ảnh rõ nét và cao bằng vật
+4) Đo khoảng cách vật – màn, chia cho 4
+E: Lặp lại nhiều lần rồi lấy trung bình.
+
 ### Bài 10. Kính lúp. Bài tập thấu kính
+// @soan
+> Thợ sửa đồng hồ, nhà khảo cổ, người yêu tem: ai cũng cần một chiếc kính lúp.
+MT: Nắm được: kính lúp; bài tập thấu kính.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Kính lúp
+- Số ghi 2x, 3x, 5x… là **số bội giác**: **G = 25/f**.
+LT: 2. Bài tập thấu kính
+- Vẽ ảnh bằng **hai trong ba tia đặc biệt**; dùng **tam giác đồng dạng** để tính khoảng cách và chiều cao ảnh.
+LT: 3. Ghi nhớ nhanh
+- **Kính lúp**: thấu kính hội tụ có tiêu cự ngắn.
+- **Số bội giác**: G bằng 25 chia f (f tính bằng cm).
+- **Cách dùng**: đặt vật trong khoảng tiêu cự để thấy ảnh ảo lớn hơn vật.
+- **Công thức thấu kính**: 1/f = 1/d + 1/d' (vật thật, ảnh thật qua thấu kính hội tụ).
+HINH: 9-khtn/b10-1.svg | Tóm tắt bằng hình: Kính lúp, Số bội giác, Cách dùng, Công thức thấu kính.
+DB: Dạng 1. Vẽ ảnh của vật AB vuông góc trục chính
+- Từ B vẽ tia qua O và tia song song trục chính.
+- Giao của hai tia ló (hoặc đường kéo dài) là B'.
+- Hạ vuông góc xuống trục chính được A'.
+VD: Vật cao 2 cm, cách thấu kính hội tụ f = 10 cm một đoạn 15 cm. Tính vị trí và chiều cao ảnh.
+B: Dùng tam giác đồng dạng: d' = d·f/(d − f) = 150/5 = 30 (cm).
+B: A'B'/AB = d'/d = 2 ⇒ A'B' = 4 (cm).
+KQ: d' = 30 cm; ảnh thật cao 4 cm.
+GN: Kính lúp: thấu kính hội tụ có tiêu cự ngắn.
+GN: Số bội giác: G bằng 25 chia f (f tính bằng cm).
+GN: Cách dùng: đặt vật trong khoảng tiêu cự để thấy ảnh ảo lớn hơn vật.
+Q: mc | Để quan sát vật bằng kính lúp, vật phải đặt
+A) trong khoảng tiêu cự *
+B) ngoài khoảng tiêu cự
+C) tại vị trí 2f
+D) rất xa kính
+E: Để có ảnh ảo lớn hơn vật.
+Q: mc | Kính lúp nào phóng to nhiều nhất?
+A) G = 5x *
+B) G = 2x
+C) G = 3x
+D) G = 1,5x
+E: G càng lớn ảnh quan sát được càng lớn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Số bội giác | G bằng 25 chia f (f tính bằng cm)
+2) Công thức thấu kính | 1/f = 1/d + 1/d' (vật thật, ảnh thật qua thấu kính hội tụ)
+3) Kính lúp | thấu kính hội tụ có tiêu cự ngắn
+4) Cách dùng | đặt vật trong khoảng tiêu cự để thấy ảnh ảo lớn hơn vật
+E: Số bội giác – G bằng 25 chia f (f tính bằng cm); Công thức thấu kính – 1/f = 1/d + 1/d' (vật thật, ảnh thật qua thấu kính hội tụ); Kính lúp – thấu kính hội tụ có tiêu cự ngắn; Cách dùng – đặt vật trong khoảng tiêu cự để thấy ảnh ảo lớn hơn vật.
+Q: tf | Đúng hay sai?
+a) Số bội giác: đặt vật trong khoảng tiêu cự để thấy ảnh ảo lớn hơn vật. | S
+b) Kính lúp: thấu kính hội tụ có tiêu cự ngắn. | Đ
+c) Công thức thấu kính: 1/f = 1/d + 1/d' (vật thật, ảnh thật qua thấu kính hội tụ). | Đ
+d) Cách dùng: G bằng 25 chia f (f tính bằng cm). | S
+E: Sửa lại – Số bội giác: G bằng 25 chia f (f tính bằng cm); Cách dùng: đặt vật trong khoảng tiêu cự để thấy ảnh ảo lớn hơn vật.
+Q: sa | Kính lúp có số bội giác ghi 5x. Tính tiêu cự của kính (cm).
+ANS: 5
+E: f = 25/G = 25/5 = 5 (cm).
+Q: sa | Kính lúp có số bội giác ghi 10x. Tính tiêu cự của kính (cm).
+ANS: 2,5
+E: f = 25/G = 25/10 = 2,5 (cm).
+
 ## Chương 3. Điện
 ### Bài 11. Điện trở. Định luật Ohm
 > Cùng một hiệu điện thế, vì sao dòng điện qua dây này mạnh, qua dây kia yếu? Điện trở và định luật Ohm sẽ trả lời.
@@ -79,53 +664,2394 @@ TC: Tính đúng R = 30 Ω | 1
 TC: Tính đúng U' = 6 V | 1
 
 ### Bài 12. Đoạn mạch nối tiếp, song song
+// @soan
+> Đèn trang trí nối tiếp hỏng một bóng là tắt cả dây; đèn trong nhà mắc song song thì không.
+MT: Nắm được: đoạn mạch nối tiếp; đoạn mạch song song.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đoạn mạch nối tiếp
+- Dòng điện có cường độ **như nhau** tại mọi điểm. **R_tđ = R₁ + R₂ + …**
+LT: 2. Đoạn mạch song song
+- Các nhánh có **cùng hiệu điện thế**. **1/R_tđ = 1/R₁ + 1/R₂**; với hai điện trở: **R_tđ = R₁R₂/(R₁ + R₂)**.
+LT: 3. Ghi nhớ nhanh
+- **Nối tiếp – cường độ**: I = I₁ = I₂.
+- **Nối tiếp – hiệu điện thế**: U = U₁ + U₂.
+- **Nối tiếp – điện trở**: R = R₁ + R₂.
+- **Song song – cường độ**: I = I₁ + I₂.
+- **Song song – hiệu điện thế**: U = U₁ = U₂.
+- **Song song – điện trở**: 1/R = 1/R₁ + 1/R₂.
+HINH: 9-khtn/b12-1.svg | Tóm tắt bằng hình: Nối tiếp – cường độ, Nối tiếp – hiệu điện thế, Nối tiếp – điện trở, Song song – cường độ, Song song – hiệu điện thế, Song song – điện trở.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: R₁ = 6 Ω, R₂ = 12 Ω mắc song song vào U = 12 V. Tính R_tđ và I.
+B: R_tđ = 6·12/18 = 4 Ω.
+B: I = 12/4 = 3 A.
+KQ: 4 Ω; 3 A.
+GN: Nối tiếp – cường độ: I = I₁ = I₂.
+GN: Nối tiếp – hiệu điện thế: U = U₁ + U₂.
+GN: Nối tiếp – điện trở: R = R₁ + R₂.
+Q: mc | Các thiết bị điện trong gia đình được mắc
+A) nối tiếp
+B) hỗn hợp bất kì
+C) không cần mắc với nhau
+D) song song *
+E: Để hoạt động độc lập và cùng hiệu điện thế 220 V.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nối tiếp – điện trở | R = R₁ + R₂
+2) Song song – hiệu điện thế | U = U₁ = U₂
+3) Song song – điện trở | 1/R = 1/R₁ + 1/R₂
+4) Song song – cường độ | I = I₁ + I₂
+5) Nối tiếp – cường độ | I = I₁ = I₂
+E: Nối tiếp – điện trở – R = R₁ + R₂; Song song – hiệu điện thế – U = U₁ = U₂; Song song – điện trở – 1/R = 1/R₁ + 1/R₂; Song song – cường độ – I = I₁ + I₂; Nối tiếp – cường độ – I = I₁ = I₂.
+Q: tf | Đúng hay sai?
+a) Nối tiếp – hiệu điện thế: 1/R = 1/R₁ + 1/R₂. | S
+b) Nối tiếp – cường độ: I = I₁ = I₂. | Đ
+c) Song song – cường độ: I = I₁ = I₂. | S
+d) Nối tiếp – điện trở: R = R₁ + R₂. | Đ
+E: Sửa lại – Nối tiếp – hiệu điện thế: U = U₁ + U₂; Song song – cường độ: I = I₁ + I₂.
+Q: sa | Hai điện trở 28 Ω và 29 Ω mắc nối tiếp. Tính điện trở tương đương (Ω).
+ANS: 57
+E: 28 + 29 = 57.
+Q: sa | Hai điện trở 6 Ω và 30 Ω mắc song song. Tính điện trở tương đương (Ω).
+ANS: 5
+E: 6 · 30/(6 + 30) = 5.
+Q: sa | Hai điện trở 5 Ω và 10 Ω nối tiếp vào nguồn 30 V. Tính cường độ dòng điện (A).
+ANS: 2
+E: 30/15 = 2.
+
 ### Bài 13. Năng lượng của dòng điện và công suất điện
+// @soan
+> Hóa đơn tiền điện tính theo kWh. Một số điện là bao nhiêu năng lượng?
+MT: Nắm được: năng lượng của dòng điện; công suất điện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Năng lượng của dòng điện
+- **W = P·t = UIt**. Tiền điện = số kWh × đơn giá.
+LT: 2. Công suất điện
+- Bóng đèn ghi **220 V – 40 W**: khi mắc vào 220 V thì công suất tiêu thụ là 40 W, I = 40/220 A.
+LT: 3. Ghi nhớ nhanh
+- **Năng lượng điện**: W = U·I·t.
+- **Công suất điện**: P = U·I = I²·R = U²/R.
+- **Đơn vị**: 1 kWh = 3 600 000 J.
+- **Công suất định mức**: công suất khi thiết bị hoạt động ở hiệu điện thế định mức.
+- **Tiết kiệm**: dùng thiết bị hiệu suất cao, tắt khi không dùng.
+HINH: 9-khtn/b13-1.svg | Tóm tắt bằng hình: Năng lượng điện, Công suất điện, Đơn vị, Công suất định mức, Tiết kiệm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Bếp điện 220 V – 1 100 W dùng đúng hiệu điện thế 2 giờ mỗi ngày. Tính I và điện năng tiêu thụ trong 30 ngày.
+B: I = 1 100/220 = 5 A.
+B: W = 1,1 kW·2 h·30 = 66 kWh.
+KQ: 5 A; 66 kWh.
+GN: Năng lượng điện: W = U·I·t.
+GN: Công suất điện: P = U·I = I²·R = U²/R.
+GN: Đơn vị: 1 kWh = 3 600 000 J.
+Q: mc | Công thức nào không phải công thức tính công suất điện?
+A) P = UI
+B) P = I²R
+C) P = U²/R
+D) P = U/I *
+E: U/I là điện trở.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đơn vị | 1 kWh = 3 600 000 J
+2) Năng lượng điện | W = U·I·t
+3) Công suất định mức | công suất khi thiết bị hoạt động ở hiệu điện thế định mức
+4) Công suất điện | P = U·I = I²·R = U²/R
+5) Tiết kiệm | dùng thiết bị hiệu suất cao, tắt khi không dùng
+E: Đơn vị – 1 kWh = 3 600 000 J; Năng lượng điện – W = U·I·t; Công suất định mức – công suất khi thiết bị hoạt động ở hiệu điện thế định mức; Công suất điện – P = U·I = I²·R = U²/R; Tiết kiệm – dùng thiết bị hiệu suất cao, tắt khi không dùng.
+Q: tf | Đúng hay sai?
+a) Đơn vị: 1 kWh = 3 600 000 J. | Đ
+b) Tiết kiệm: dùng thiết bị hiệu suất cao, tắt khi không dùng. | Đ
+c) Công suất điện: W = U·I·t. | S
+d) Năng lượng điện: dùng thiết bị hiệu suất cao, tắt khi không dùng. | S
+E: Sửa lại – Công suất điện: P = U·I = I²·R = U²/R; Năng lượng điện: W = U·I·t.
+Q: sa | Thiết bị công suất 500 W hoạt động 8 giờ. Tính điện năng tiêu thụ (kWh).
+ANS: 4
+E: 0,5 kW · 8 h = 4 (kWh).
+Q: sa | Thiết bị công suất 200 W hoạt động 5 giờ. Tính điện năng tiêu thụ (kWh).
+ANS: 1
+E: 0,2 kW · 5 h = 1 (kWh).
+Q: sa | Đèn hoạt động với U = 6 V, I = 0,6 A. Tính công suất (W).
+ANS: 3,6
+E: 6 · 0,6 = 3,6 (W).
+
 ## Chương 4. Điện từ
 ### Bài 14. Cảm ứng điện từ. Nguyên tắc tạo ra dòng điện xoay chiều
+// @soan
+> Đưa nam châm vào cuộn dây, đèn LED lóe sáng – Faraday đã khai sinh ra kỉ nguyên điện.
+MT: Nắm được: hiện tượng cảm ứng điện từ; nguyên tắc tạo ra dòng điện xoay chiều.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hiện tượng cảm ứng điện từ
+- Điều kiện: **số đường sức từ xuyên qua tiết diện S của cuộn dây dẫn kín biến thiên**.
+LT: 2. Nguyên tắc tạo ra dòng điện xoay chiều
+- Cho **nam châm quay** trước cuộn dây kín hoặc cho **cuộn dây quay** trong từ trường.
+LT: 3. Ghi nhớ nhanh
+- **Hiện tượng cảm ứng điện từ**: xuất hiện dòng điện trong cuộn dây kín khi số đường sức từ xuyên qua biến thiên.
+- **Dòng điện cảm ứng**: dòng điện sinh ra nhờ cảm ứng điện từ.
+- **Dòng điện xoay chiều**: có chiều luân phiên thay đổi theo thời gian.
+- **Máy phát điện xoay chiều**: gồm nam châm và cuộn dây, một bộ phận quay (rotor), một đứng yên (stator).
+- **Đổi chiều**: số đường sức từ đang tăng chuyển sang giảm hoặc ngược lại.
+HINH: 9-khtn/b14-1.svg | Tóm tắt bằng hình: Hiện tượng cảm ứng điện từ, Dòng điện cảm ứng, Dòng điện xoay chiều, Máy phát điện xoay chiều, Đổi chiều.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đặt nam châm đứng yên trong cuộn dây kín có dòng điện cảm ứng không? Vì sao?
+B: Số đường sức từ qua cuộn dây không thay đổi.
+KQ: Không có dòng điện cảm ứng.
+GN: Hiện tượng cảm ứng điện từ: xuất hiện dòng điện trong cuộn dây kín khi số đường sức từ xuyên qua biến thiên.
+GN: Dòng điện cảm ứng: dòng điện sinh ra nhờ cảm ứng điện từ.
+GN: Dòng điện xoay chiều: có chiều luân phiên thay đổi theo thời gian.
+Q: mc | Cách nào tạo ra dòng điện cảm ứng?
+A) Để nam châm nằm yên trong cuộn dây
+B) Nối cuộn dây với đèn
+C) Đưa nam châm lại gần cuộn dây kín *
+D) Đun nóng cuộn dây
+E: Số đường sức từ biến thiên.
+Q: mc | Dòng điện trong mạng điện gia đình nước ta là dòng điện
+A) một chiều 220 V
+B) xoay chiều 110 V – 60 Hz
+C) một chiều 12 V
+D) xoay chiều 220 V – 50 Hz *
+E: Tần số 50 Hz.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đổi chiều | số đường sức từ đang tăng chuyển sang giảm hoặc ngược lại
+2) Dòng điện cảm ứng | dòng điện sinh ra nhờ cảm ứng điện từ
+3) Máy phát điện xoay chiều | gồm nam châm và cuộn dây, một bộ phận quay (rotor), một đứng yên (stator)
+4) Dòng điện xoay chiều | có chiều luân phiên thay đổi theo thời gian
+5) Hiện tượng cảm ứng điện từ | xuất hiện dòng điện trong cuộn dây kín khi số đường sức từ xuyên qua biến thiên
+E: Đổi chiều – số đường sức từ đang tăng chuyển sang giảm hoặc ngược lại; Dòng điện cảm ứng – dòng điện sinh ra nhờ cảm ứng điện từ; Máy phát điện xoay chiều – gồm nam châm và cuộn dây, một bộ phận quay (rotor), một đứng yên (stator); Dòng điện xoay chiều – có chiều luân phiên thay đổi theo thời gian; Hiện tượng cảm ứng điện từ – xuất hiện dòng điện trong cuộn dây kín khi số đường sức từ xuyên qua biến thiên.
+Q: tf | Đúng hay sai?
+a) Đổi chiều: số đường sức từ đang tăng chuyển sang giảm hoặc ngược lại. | Đ
+b) Hiện tượng cảm ứng điện từ: dòng điện sinh ra nhờ cảm ứng điện từ. | S
+c) Dòng điện xoay chiều: số đường sức từ đang tăng chuyển sang giảm hoặc ngược lại. | S
+d) Máy phát điện xoay chiều: gồm nam châm và cuộn dây, một bộ phận quay (rotor), một đứng yên (stator). | Đ
+E: Sửa lại – Hiện tượng cảm ứng điện từ: xuất hiện dòng điện trong cuộn dây kín khi số đường sức từ xuyên qua biến thiên; Dòng điện xoay chiều: có chiều luân phiên thay đổi theo thời gian.
+Q: sa | Ai là người phát hiện ra hiện tượng cảm ứng điện từ (1831)?
+ANS: Faraday || Michael Faraday
+E: Nhà vật lí người Anh.
+
 ### Bài 15. Tác dụng của dòng điện xoay chiều
+// @soan
+> Cùng dòng điện xoay chiều ấy có thể nấu cơm, thắp sáng, chạy quạt và cả gây nguy hiểm.
+MT: Nắm được: các tác dụng; an toàn khi sử dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các tác dụng
+- Dòng điện xoay chiều có tác dụng **nhiệt, phát sáng, từ, sinh lí**. Lực từ tác dụng lên nam châm **đổi chiều** khi dòng điện đổi chiều.
+LT: 2. An toàn khi sử dụng
+- Dòng điện xoay chiều tần số 50 Hz rất **nguy hiểm** với cơ thể người.
+LT: 3. Ghi nhớ nhanh
+- **Tác dụng nhiệt**: bàn là, nồi cơm điện, bếp điện.
+- **Tác dụng phát sáng**: bóng đèn, đèn LED.
+- **Tác dụng từ**: chuông điện, động cơ, rơ-le.
+- **Tác dụng sinh lí**: gây co cơ, tê liệt, dùng trong y tế.
+- **An toàn**: không chạm trực tiếp, lắp cầu dao chống giật.
+HINH: 9-khtn/b15-1.svg | Tóm tắt bằng hình: Tác dụng nhiệt, Tác dụng phát sáng, Tác dụng từ, Tác dụng sinh lí, An toàn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đặt nam châm vĩnh cửu gần cuộn dây có dòng xoay chiều chạy qua thấy nam châm rung. Vì sao?
+B: Dòng điện đổi chiều liên tục, lực từ lần lượt hút và đẩy nam châm.
+KQ: Do tác dụng từ của dòng điện xoay chiều.
+GN: Tác dụng nhiệt: bàn là, nồi cơm điện, bếp điện.
+GN: Tác dụng phát sáng: bóng đèn, đèn LED.
+GN: Tác dụng từ: chuông điện, động cơ, rơ-le.
+Q: mc | Quạt điện hoạt động dựa chủ yếu vào tác dụng
+A) từ *
+B) nhiệt
+C) sinh lí
+D) hóa học
+E: Động cơ điện quay nhờ lực từ.
+Q: mc | Nồi cơm điện dựa vào tác dụng
+A) nhiệt *
+B) phát sáng
+C) từ
+D) sinh lí
+E: Biến điện năng thành nhiệt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tác dụng nhiệt | bàn là, nồi cơm điện, bếp điện
+2) Tác dụng từ | chuông điện, động cơ, rơ-le
+3) Tác dụng phát sáng | bóng đèn, đèn LED
+4) An toàn | không chạm trực tiếp, lắp cầu dao chống giật
+5) Tác dụng sinh lí | gây co cơ, tê liệt, dùng trong y tế
+E: Tác dụng nhiệt – bàn là, nồi cơm điện, bếp điện; Tác dụng từ – chuông điện, động cơ, rơ-le; Tác dụng phát sáng – bóng đèn, đèn LED; An toàn – không chạm trực tiếp, lắp cầu dao chống giật; Tác dụng sinh lí – gây co cơ, tê liệt, dùng trong y tế.
+Q: tf | Đúng hay sai?
+a) Tác dụng từ: không chạm trực tiếp, lắp cầu dao chống giật. | S
+b) Tác dụng sinh lí: chuông điện, động cơ, rơ-le. | S
+c) An toàn: không chạm trực tiếp, lắp cầu dao chống giật. | Đ
+d) Tác dụng phát sáng: bóng đèn, đèn LED. | Đ
+E: Sửa lại – Tác dụng từ: chuông điện, động cơ, rơ-le; Tác dụng sinh lí: gây co cơ, tê liệt, dùng trong y tế.
+Q: sa | Máy kích thích cơ trong vật lí trị liệu dùng tác dụng nào của dòng điện?
+ANS: sinh lí || tác dụng sinh lí
+E: Làm co cơ.
+
 ## Chương 5. Năng lượng với cuộc sống
 ### Bài 16. Vòng năng lượng trên Trái Đất. Năng lượng hóa thạch
+// @soan
+> Hầu hết năng lượng chúng ta dùng đều bắt nguồn từ Mặt Trời – kể cả than đá và xăng dầu.
+MT: Nắm được: vòng năng lượng trên Trái Đất; năng lượng hóa thạch.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vòng năng lượng trên Trái Đất
+- Mặt Trời → **quang hợp** → sinh vật → nhiên liệu hóa thạch; Mặt Trời → gió, **vòng tuần hoàn nước** → thủy điện.
+LT: 2. Năng lượng hóa thạch
+- Hình thành qua **hàng trăm triệu năm**, sẽ cạn kiệt nếu khai thác quá mức.
+LT: 3. Ghi nhớ nhanh
+- **Vòng năng lượng**: năng lượng Mặt Trời được chuyển hóa qua quang hợp, vòng tuần hoàn nước, gió, nhiên liệu.
+- **Năng lượng hóa thạch**: than mỏ, dầu mỏ, khí tự nhiên.
+- **Ưu điểm**: dễ khai thác, vận chuyển, giá thành hợp lí.
+- **Nhược điểm**: không tái tạo, gây ô nhiễm, phát thải CO₂.
+- **Sử dụng hợp lí**: tiết kiệm, thay thế dần bằng năng lượng tái tạo.
+HINH: 9-khtn/b16-1.svg | Tóm tắt bằng hình: Vòng năng lượng, Năng lượng hóa thạch, Ưu điểm, Nhược điểm, Sử dụng hợp lí.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vòng năng lượng”? Nêu một ví dụ.
+B: Nhớ lại: Vòng năng lượng – năng lượng Mặt Trời được chuyển hóa qua quang hợp, vòng tuần hoàn nước, gió, nhiên liệu.
+KQ: Vòng năng lượng: năng lượng Mặt Trời được chuyển hóa qua quang hợp, vòng tuần hoàn nước, gió, nhiên liệu.
+GN: Vòng năng lượng: năng lượng Mặt Trời được chuyển hóa qua quang hợp, vòng tuần hoàn nước, gió, nhiên liệu.
+GN: Năng lượng hóa thạch: than mỏ, dầu mỏ, khí tự nhiên.
+GN: Ưu điểm: dễ khai thác, vận chuyển, giá thành hợp lí.
+Q: mc | Năng lượng của than đá có nguồn gốc từ
+A) Mặt Trăng
+B) năng lượng Mặt Trời *
+C) lõi Trái Đất
+D) gió
+E: Thực vật cổ đại quang hợp.
+Q: mc | Nhược điểm lớn của năng lượng hóa thạch là
+A) không tái tạo và gây ô nhiễm *
+B) không cháy được
+C) rất khó vận chuyển
+D) không tạo ra nhiệt
+E: Đốt sinh ra CO₂, SO₂, bụi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhược điểm | không tái tạo, gây ô nhiễm, phát thải CO₂
+2) Ưu điểm | dễ khai thác, vận chuyển, giá thành hợp lí
+3) Vòng năng lượng | năng lượng Mặt Trời được chuyển hóa qua quang hợp, vòng tuần hoàn nước, gió, nhiên liệu
+4) Năng lượng hóa thạch | than mỏ, dầu mỏ, khí tự nhiên
+5) Sử dụng hợp lí | tiết kiệm, thay thế dần bằng năng lượng tái tạo
+E: Nhược điểm – không tái tạo, gây ô nhiễm, phát thải CO₂; Ưu điểm – dễ khai thác, vận chuyển, giá thành hợp lí; Vòng năng lượng – năng lượng Mặt Trời được chuyển hóa qua quang hợp, vòng tuần hoàn nước, gió, nhiên liệu; Năng lượng hóa thạch – than mỏ, dầu mỏ, khí tự nhiên; Sử dụng hợp lí – tiết kiệm, thay thế dần bằng năng lượng tái tạo.
+Q: tf | Đúng hay sai?
+a) Sử dụng hợp lí: dễ khai thác, vận chuyển, giá thành hợp lí. | S
+b) Nhược điểm: không tái tạo, gây ô nhiễm, phát thải CO₂. | Đ
+c) Vòng năng lượng: dễ khai thác, vận chuyển, giá thành hợp lí. | S
+d) Năng lượng hóa thạch: than mỏ, dầu mỏ, khí tự nhiên. | Đ
+E: Sửa lại – Sử dụng hợp lí: tiết kiệm, thay thế dần bằng năng lượng tái tạo; Vòng năng lượng: năng lượng Mặt Trời được chuyển hóa qua quang hợp, vòng tuần hoàn nước, gió, nhiên liệu.
+Q: sa | Đốt nhiên liệu hóa thạch thải ra khí nhà kính chủ yếu nào?
+ANS: CO₂ || CO2 || carbon dioxide
+E: Gây ấm lên toàn cầu.
+
 ### Bài 17. Một số dạng năng lượng tái tạo
+// @soan
+> Nắng, gió, sóng, thủy triều – những nhà máy điện không bao giờ hết nhiên liệu.
+MT: Nắm được: một số dạng năng lượng tái tạo; sử dụng hiệu quả, bảo vệ môi trường.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Một số dạng năng lượng tái tạo
+- Ít phát thải khí nhà kính, không cạn kiệt. Thủy điện lớn có thể ảnh hưởng **hệ sinh thái**.
+LT: 2. Sử dụng hiệu quả, bảo vệ môi trường
+- Kết hợp nhiều nguồn, lưu trữ điện, dùng thiết bị tiết kiệm năng lượng.
+LT: 3. Ghi nhớ nhanh
+- **Năng lượng mặt trời**: pin mặt trời, bình nước nóng.
+- **Năng lượng gió**: tua-bin gió.
+- **Năng lượng sóng biển, thủy triều**: nhà máy điện sóng, điện thủy triều.
+- **Năng lượng dòng sông**: thủy điện.
+- **Năng lượng tái tạo**: nguồn liên tục được bổ sung trong tự nhiên.
+- **Hạn chế**: phụ thuộc thời tiết, chi phí đầu tư lớn.
+HINH: 9-khtn/b17-1.svg | Tóm tắt bằng hình: Năng lượng mặt trời, Năng lượng gió, Năng lượng sóng biển, thủy triều, Năng lượng dòng sông, Năng lượng tái tạo, Hạn chế.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Năng lượng mặt trời”? Nêu một ví dụ.
+B: Nhớ lại: Năng lượng mặt trời – pin mặt trời, bình nước nóng.
+KQ: Năng lượng mặt trời: pin mặt trời, bình nước nóng.
+GN: Năng lượng mặt trời: pin mặt trời, bình nước nóng.
+GN: Năng lượng gió: tua-bin gió.
+GN: Năng lượng sóng biển, thủy triều: nhà máy điện sóng, điện thủy triều.
+Q: mc | Nguồn năng lượng nào là năng lượng tái tạo?
+A) Than đá
+B) Gió *
+C) Dầu mỏ
+D) Khí tự nhiên
+E: Liên tục được bổ sung.
+Q: mc | Hạn chế chính của điện mặt trời là
+A) phụ thuộc thời tiết, ban đêm không phát điện *
+B) gây tiếng ồn lớn
+C) thải nhiều CO₂
+D) nhiên liệu đắt
+E: Cần pin lưu trữ hoặc nguồn bổ sung.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Năng lượng tái tạo | nguồn liên tục được bổ sung trong tự nhiên
+2) Năng lượng sóng biển, thủy triều | nhà máy điện sóng, điện thủy triều
+3) Năng lượng mặt trời | pin mặt trời, bình nước nóng
+4) Năng lượng dòng sông | thủy điện
+5) Hạn chế | phụ thuộc thời tiết, chi phí đầu tư lớn
+E: Năng lượng tái tạo – nguồn liên tục được bổ sung trong tự nhiên; Năng lượng sóng biển, thủy triều – nhà máy điện sóng, điện thủy triều; Năng lượng mặt trời – pin mặt trời, bình nước nóng; Năng lượng dòng sông – thủy điện; Hạn chế – phụ thuộc thời tiết, chi phí đầu tư lớn.
+Q: tf | Đúng hay sai?
+a) Hạn chế: tua-bin gió. | S
+b) Năng lượng gió: tua-bin gió. | Đ
+c) Năng lượng mặt trời: pin mặt trời, bình nước nóng. | Đ
+d) Năng lượng dòng sông: nhà máy điện sóng, điện thủy triều. | S
+E: Sửa lại – Hạn chế: phụ thuộc thời tiết, chi phí đầu tư lớn; Năng lượng dòng sông: thủy điện.
+Q: sa | Tấm pin mặt trời nhận công suất ánh sáng 1 000 W trên mỗi mét vuông, hiệu suất 20%. 19 m² pin cho công suất điện bao nhiêu oát?
+ANS: 3 800
+E: 19 · 1 000 · 20% = 3 800 (W).
+Q: sa | Thiết bị biến năng lượng ánh sáng thành điện năng là gì?
+ANS: pin mặt trời || tấm pin mặt trời || pin quang điện
+E: Pin mặt trời.
+
 ## Chương 6. Kim loại. Sự khác nhau cơ bản giữa phi kim và kim loại
 ### Bài 18. Tính chất chung của kim loại
+// @soan
+> Vàng dát mỏng đến mức nhìn xuyên qua được; đồng dẫn điện; sắt gỉ trong không khí ẩm.
+MT: Nắm được: tính chất vật lí; tính chất hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tính chất vật lí
+- **Dẻo, dẫn điện, dẫn nhiệt, ánh kim**. Hg là kim loại **lỏng** ở điều kiện thường; W có nhiệt độ nóng chảy cao nhất.
+LT: 2. Tính chất hóa học
+- Với **oxygen**: 2Mg + O₂ → 2MgO; với **phi kim khác**: 2Fe + 3Cl₂ → 2FeCl₃; Fe + S → FeS.
+- Với **acid**: Zn + 2HCl → ZnCl₂ + H₂; với **nước**: 2Na + 2H₂O → 2NaOH + H₂; với **muối**: Fe + CuSO₄ → FeSO₄ + Cu.
+LT: 3. Ghi nhớ nhanh
+- **Tính dẻo**: dễ dát mỏng, kéo sợi: vàng dẻo nhất.
+- **Tính dẫn điện**: bạc, đồng, vàng, nhôm dẫn điện tốt.
+- **Tính dẫn nhiệt**: kim loại dẫn nhiệt tốt: làm nồi, chảo.
+- **Ánh kim**: vẻ sáng lấp lánh trên bề mặt.
+- **Tác dụng với phi kim**: tạo oxide hoặc muối.
+- **Tác dụng với acid, nước, muối**: tạo H₂ hoặc kim loại mới.
+HINH: 9-khtn/b18-1.svg | Tóm tắt bằng hình: Tính dẻo, Tính dẫn điện, Tính dẫn nhiệt, Ánh kim, Tác dụng với phi kim, Tác dụng với acid, nước, muối.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao dùng nhôm làm dây dẫn điện cao thế?
+B: Nhôm dẫn điện tốt, nhẹ, giá rẻ hơn đồng.
+KQ: Dây nhẹ giúp giảm số cột đỡ, tiết kiệm chi phí.
+GN: Tính dẻo: dễ dát mỏng, kéo sợi: vàng dẻo nhất.
+GN: Tính dẫn điện: bạc, đồng, vàng, nhôm dẫn điện tốt.
+GN: Tính dẫn nhiệt: kim loại dẫn nhiệt tốt: làm nồi, chảo.
+Q: mc | Kim loại dẫn điện tốt nhất là
+A) đồng (Cu)
+B) nhôm (Al)
+C) sắt (Fe)
+D) bạc (Ag) *
+E: Ag > Cu > Au > Al > Fe.
+Q: mc | Kim loại nào ở thể lỏng trong điều kiện thường?
+A) Fe
+B) Na
+C) Hg *
+D) Pb
+E: Thủy ngân dùng trong nhiệt kế cũ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tính dẻo | dễ dát mỏng, kéo sợi: vàng dẻo nhất
+2) Tính dẫn điện | bạc, đồng, vàng, nhôm dẫn điện tốt
+3) Tính dẫn nhiệt | kim loại dẫn nhiệt tốt: làm nồi, chảo
+4) Tác dụng với phi kim | tạo oxide hoặc muối
+5) Ánh kim | vẻ sáng lấp lánh trên bề mặt
+E: Tính dẻo – dễ dát mỏng, kéo sợi: vàng dẻo nhất; Tính dẫn điện – bạc, đồng, vàng, nhôm dẫn điện tốt; Tính dẫn nhiệt – kim loại dẫn nhiệt tốt: làm nồi, chảo; Tác dụng với phi kim – tạo oxide hoặc muối; Ánh kim – vẻ sáng lấp lánh trên bề mặt.
+Q: tf | Đúng hay sai?
+a) Ánh kim: vẻ sáng lấp lánh trên bề mặt. | Đ
+b) Tính dẫn nhiệt: bạc, đồng, vàng, nhôm dẫn điện tốt. | S
+c) Tính dẻo: dễ dát mỏng, kéo sợi: vàng dẻo nhất. | Đ
+d) Tính dẫn điện: kim loại dẫn nhiệt tốt: làm nồi, chảo. | S
+E: Sửa lại – Tính dẫn nhiệt: kim loại dẫn nhiệt tốt: làm nồi, chảo; Tính dẫn điện: bạc, đồng, vàng, nhôm dẫn điện tốt.
+Q: sa | Cân bằng phương trình: 2Fe + aCl₂ → 2FeCl₃. Tìm a.
+ANS: 3
+E: 6 nguyên tử Cl ở vế phải.
+
 ### Bài 19. Dãy hoạt động hóa học
+// @soan
+> Xếp hạng các kim loại từ “năng động” nhất đến “lười biếng” nhất.
+MT: Nắm được: xây dựng dãy hoạt động hóa học; ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Xây dựng dãy hoạt động hóa học
+- Dựa trên thí nghiệm: Fe đẩy Cu; Cu đẩy Ag; Fe đẩy H₂ khỏi acid còn Cu thì không; Na phản ứng mạnh với nước.
+HINH: 9-khtn/b19-1.svg | Sắp xếp theo mức độ hoạt động hóa học giảm dần.
+LT: 2. Ý nghĩa
+- Dự đoán phản ứng của kim loại với **nước, acid, dung dịch muối**.
+LT: 3. Ghi nhớ nhanh
+- **Dãy hoạt động hóa học**: K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au.
+- **Từ trái sang phải**: mức độ hoạt động hóa học giảm dần.
+- **Đứng trước Mg**: phản ứng với nước ở điều kiện thường giải phóng H₂ (K, Na, Ca).
+- **Đứng trước H**: phản ứng với dung dịch HCl, H₂SO₄ loãng giải phóng H₂.
+- **Từ Mg trở đi**: kim loại đứng trước đẩy kim loại đứng sau ra khỏi dung dịch muối.
+HINH: 9-khtn/b19-2.svg | Tóm tắt bằng hình: Dãy hoạt động hóa học, Từ trái sang phải, Đứng trước Mg, Đứng trước H, Từ Mg trở đi.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cu có tác dụng với dung dịch HCl và AgNO₃ không?
+B: Cu đứng sau H: không tác dụng với HCl.
+B: Cu đứng trước Ag: Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag.
+KQ: Không tác dụng với HCl; có tác dụng với AgNO₃.
+GN: Dãy hoạt động hóa học: K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au.
+GN: Từ trái sang phải: mức độ hoạt động hóa học giảm dần.
+GN: Đứng trước Mg: phản ứng với nước ở điều kiện thường giải phóng H₂ (K, Na, Ca).
+Q: mc | Kim loại nào phản ứng mãnh liệt với nước ở nhiệt độ thường?
+A) Na *
+B) Fe
+C) Cu
+D) Ag
+E: Đứng đầu dãy hoạt động.
+Q: mc | Cặp chất nào không xảy ra phản ứng?
+A) Fe + CuSO₄
+B) Zn + AgNO₃
+C) Cu + FeSO₄ *
+D) Mg + HCl
+E: Cu đứng sau Fe.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đứng trước H | phản ứng với dung dịch HCl, H₂SO₄ loãng giải phóng H₂
+2) Từ Mg trở đi | kim loại đứng trước đẩy kim loại đứng sau ra khỏi dung dịch muối
+3) Đứng trước Mg | phản ứng với nước ở điều kiện thường giải phóng H₂ (K, Na, Ca)
+4) Dãy hoạt động hóa học | K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au
+5) Từ trái sang phải | mức độ hoạt động hóa học giảm dần
+E: Đứng trước H – phản ứng với dung dịch HCl, H₂SO₄ loãng giải phóng H₂; Từ Mg trở đi – kim loại đứng trước đẩy kim loại đứng sau ra khỏi dung dịch muối; Đứng trước Mg – phản ứng với nước ở điều kiện thường giải phóng H₂ (K, Na, Ca); Dãy hoạt động hóa học – K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au; Từ trái sang phải – mức độ hoạt động hóa học giảm dần.
+Q: tf | Đúng hay sai?
+a) Đứng trước H: phản ứng với dung dịch HCl, H₂SO₄ loãng giải phóng H₂. | Đ
+b) Từ Mg trở đi: mức độ hoạt động hóa học giảm dần. | S
+c) Đứng trước Mg: phản ứng với nước ở điều kiện thường giải phóng H₂ (K, Na, Ca). | Đ
+d) Từ trái sang phải: K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au. | S
+E: Sửa lại – Từ Mg trở đi: kim loại đứng trước đẩy kim loại đứng sau ra khỏi dung dịch muối; Từ trái sang phải: mức độ hoạt động hóa học giảm dần.
+Q: sa | Cho 13 g Zn (M = 65) tác dụng hết với HCl. Tính thể tích H₂ (lít, đkc 24,79 L/mol).
+ANS: 4,958
+E: n = 0,2 mol; V = 0,2·24,79.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp theo mức độ hoạt động hóa học giảm dần:
+1) Na
+2) Mg
+3) Zn
+4) Fe
+5) Cu
+6) Ag
+E: Theo dãy hoạt động hóa học.
+
 ### Bài 20. Tách kim loại và việc sử dụng hợp kim
+// @soan
+> Từ quặng đất đá đến chiếc cầu thép: hành trình của kim loại.
+MT: Nắm được: tách kim loại; hợp kim.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tách kim loại
+- Nhôm: 2Al₂O₃ → 4Al + 3O₂ (điện phân nóng chảy có cryolite). Sắt: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Kẽm: ZnO + C → Zn + CO.
+HINH: 9-khtn/b20-1.svg | Sản xuất gang trong lò cao.
+LT: 2. Hợp kim
+- Hợp kim thường **cứng hơn, bền hơn** kim loại nguyên chất: **duralumin** nhẹ, bền (máy bay); **thép không gỉ** (inox) chứa Cr, Ni.
+LT: 3. Ghi nhớ nhanh
+- **Điện phân nóng chảy**: tách kim loại hoạt động mạnh: Na, Ca, Mg, Al.
+- **Nhiệt luyện**: dùng C, CO, Al khử oxide của Zn, Fe, Pb.
+- **Thủy luyện**: dùng kim loại mạnh đẩy kim loại yếu khỏi dung dịch muối.
+- **Gang**: hợp kim Fe với 2% – 5% C, cứng, giòn.
+- **Thép**: hợp kim Fe với dưới 2% C, cứng, đàn hồi.
+- **Hợp kim**: vật liệu kim loại chứa ít nhất một kim loại cơ bản và nguyên tố khác.
+HINH: 9-khtn/b20-2.svg | Tóm tắt bằng hình: Điện phân nóng chảy, Nhiệt luyện, Thủy luyện, Gang, Thép, Hợp kim.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính khối lượng sắt thu được từ 160 tấn Fe₂O₃ (M = 160; Fe = 56), hiệu suất 100%.
+B: 1 mol Fe₂O₃ tạo 2 mol Fe: 160 → 112.
+KQ: 112 tấn.
+GN: Điện phân nóng chảy: tách kim loại hoạt động mạnh: Na, Ca, Mg, Al.
+GN: Nhiệt luyện: dùng C, CO, Al khử oxide của Zn, Fe, Pb.
+GN: Thủy luyện: dùng kim loại mạnh đẩy kim loại yếu khỏi dung dịch muối.
+Q: mc | Phương pháp tách nhôm trong công nghiệp là
+A) dùng CO khử Al₂O₃
+B) dùng Fe đẩy Al khỏi muối
+C) nung quặng
+D) điện phân nóng chảy Al₂O₃ *
+E: Al hoạt động mạnh.
+Q: mc | Hợp kim của sắt chứa dưới 2% carbon là
+A) gang
+B) duralumin
+C) thép *
+D) đồng thau
+E: Gang chứa 2 – 5% C.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhiệt luyện | dùng C, CO, Al khử oxide của Zn, Fe, Pb
+2) Thủy luyện | dùng kim loại mạnh đẩy kim loại yếu khỏi dung dịch muối
+3) Hợp kim | vật liệu kim loại chứa ít nhất một kim loại cơ bản và nguyên tố khác
+4) Điện phân nóng chảy | tách kim loại hoạt động mạnh: Na, Ca, Mg, Al
+5) Gang | hợp kim Fe với 2% – 5% C, cứng, giòn
+E: Nhiệt luyện – dùng C, CO, Al khử oxide của Zn, Fe, Pb; Thủy luyện – dùng kim loại mạnh đẩy kim loại yếu khỏi dung dịch muối; Hợp kim – vật liệu kim loại chứa ít nhất một kim loại cơ bản và nguyên tố khác; Điện phân nóng chảy – tách kim loại hoạt động mạnh: Na, Ca, Mg, Al; Gang – hợp kim Fe với 2% – 5% C, cứng, giòn.
+Q: tf | Đúng hay sai?
+a) Thép: dùng kim loại mạnh đẩy kim loại yếu khỏi dung dịch muối. | S
+b) Thủy luyện: hợp kim Fe với 2% – 5% C, cứng, giòn. | S
+c) Nhiệt luyện: dùng C, CO, Al khử oxide của Zn, Fe, Pb. | Đ
+d) Điện phân nóng chảy: tách kim loại hoạt động mạnh: Na, Ca, Mg, Al. | Đ
+E: Sửa lại – Thép: hợp kim Fe với dưới 2% C, cứng, đàn hồi; Thủy luyện: dùng kim loại mạnh đẩy kim loại yếu khỏi dung dịch muối.
+Q: sa | Hợp kim nhẹ, bền dùng chế tạo máy bay, thành phần chính là nhôm có tên là gì?
+ANS: duralumin || đuy-ra || đuyra
+E: Al với Cu, Mg, Mn.
+Q: ord | Sắp xếp theo đúng thứ tự – Sản xuất gang trong lò cao:
+1) Than cốc cháy tạo CO₂ và nhiệt
+2) CO₂ tác dụng với C tạo CO
+3) CO khử iron(III) oxide thành sắt
+4) Sắt nóng chảy hòa tan một phần C tạo thành gang
+E: CO là chất khử chính.
+
 ### Bài 21. Sự khác nhau cơ bản giữa phi kim và kim loại
+// @soan
+> Than chì viết được chữ, kim cương cắt được kính – đều là phi kim carbon!
+MT: Nắm được: ứng dụng của một số phi kim; khác nhau giữa phi kim và kim loại.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Ứng dụng của một số phi kim
+- Carbon, lưu huỳnh, chlorine có vai trò quan trọng trong đời sống và công nghiệp.
+LT: 2. Khác nhau giữa phi kim và kim loại
+- Phi kim tồn tại ở **cả ba thể**; kim loại chủ yếu ở thể rắn. Kim loại tạo ion **dương**, phi kim tạo ion **âm**.
+LT: 3. Ghi nhớ nhanh
+- **Phi kim**: thường không dẫn điện (trừ than chì), dẫn nhiệt kém, không có ánh kim.
+- **Khi phản ứng**: kim loại dễ nhường electron, phi kim dễ nhận electron.
+- **Oxide**: kim loại thường tạo oxide base, phi kim thường tạo oxide acid.
+- **Carbon**: than chì làm điện cực, ruột bút chì; kim cương làm trang sức, mũi khoan.
+- **Chlorine**: khử trùng nước, sản xuất PVC, nước Javel.
+- **Lưu huỳnh**: lưu hóa cao su, sản xuất H₂SO₄, thuốc diệt nấm.
+HINH: 9-khtn/b21-1.svg | Tóm tắt bằng hình: Phi kim, Khi phản ứng, Oxide, Carbon, Chlorine, Lưu huỳnh.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao than hoạt tính được dùng trong khẩu trang, bình lọc nước?
+B: Có nhiều lỗ xốp, diện tích bề mặt lớn, hấp phụ tốt.
+KQ: Giữ lại khí độc, chất màu, mùi.
+GN: Phi kim: thường không dẫn điện (trừ than chì), dẫn nhiệt kém, không có ánh kim.
+GN: Khi phản ứng: kim loại dễ nhường electron, phi kim dễ nhận electron.
+GN: Oxide: kim loại thường tạo oxide base, phi kim thường tạo oxide acid.
+Q: mc | Phi kim nào dẫn điện?
+A) Lưu huỳnh
+B) Phosphorus đỏ
+C) Than chì *
+D) Iodine
+E: Dùng làm điện cực.
+Q: mc | Chất dùng để khử trùng nước máy là
+A) lưu huỳnh
+B) nitrogen
+C) carbon
+D) chlorine *
+E: Cl₂ có tính tẩy trùng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phi kim | thường không dẫn điện (trừ than chì), dẫn nhiệt kém, không có ánh kim
+2) Khi phản ứng | kim loại dễ nhường electron, phi kim dễ nhận electron
+3) Carbon | than chì làm điện cực, ruột bút chì; kim cương làm trang sức, mũi khoan
+4) Lưu huỳnh | lưu hóa cao su, sản xuất H₂SO₄, thuốc diệt nấm
+5) Oxide | kim loại thường tạo oxide base, phi kim thường tạo oxide acid
+E: Phi kim – thường không dẫn điện (trừ than chì), dẫn nhiệt kém, không có ánh kim; Khi phản ứng – kim loại dễ nhường electron, phi kim dễ nhận electron; Carbon – than chì làm điện cực, ruột bút chì; kim cương làm trang sức, mũi khoan; Lưu huỳnh – lưu hóa cao su, sản xuất H₂SO₄, thuốc diệt nấm; Oxide – kim loại thường tạo oxide base, phi kim thường tạo oxide acid.
+Q: tf | Đúng hay sai?
+a) Phi kim: thường không dẫn điện (trừ than chì), dẫn nhiệt kém, không có ánh kim. | Đ
+b) Khi phản ứng: lưu hóa cao su, sản xuất H₂SO₄, thuốc diệt nấm. | S
+c) Lưu huỳnh: lưu hóa cao su, sản xuất H₂SO₄, thuốc diệt nấm. | Đ
+d) Chlorine: thường không dẫn điện (trừ than chì), dẫn nhiệt kém, không có ánh kim. | S
+E: Sửa lại – Khi phản ứng: kim loại dễ nhường electron, phi kim dễ nhận electron; Chlorine: khử trùng nước, sản xuất PVC, nước Javel.
+Q: sa | Oxide SO₂ là oxide acid hay oxide base?
+ANS: oxide acid || acid
+E: Oxide của phi kim.
+
 ## Chương 7. Giới thiệu hợp chất hữu cơ. Hydrocarbon và nguồn nhiên liệu
 ### Bài 22. Giới thiệu về hợp chất hữu cơ
+// @soan
+> Cồn, giấm, đường, xăng, nhựa… phần lớn vật chất quanh ta là hợp chất hữu cơ.
+MT: Nắm được: khái niệm, phân loại; đặc điểm cấu tạo phân tử.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, phân loại
+- **Hydrocarbon** (CH₄, C₂H₄, C₆H₆) và **dẫn xuất** (C₂H₅OH, CH₃COOH, CH₃Cl).
+LT: 2. Đặc điểm cấu tạo phân tử
+- Các nguyên tử C liên kết với nhau tạo **mạch hở không nhánh, có nhánh, mạch vòng**.
+LT: 3. Ghi nhớ nhanh
+- **Hợp chất hữu cơ**: hợp chất của carbon (trừ CO, CO₂, muối carbonate, HCN, muối cyanide, carbide…).
+- **Hydrocarbon**: chỉ chứa C và H.
+- **Dẫn xuất của hydrocarbon**: ngoài C, H còn có O, N, Cl….
+- **Công thức phân tử**: cho biết thành phần và số nguyên tử.
+- **Công thức cấu tạo**: cho biết trật tự liên kết giữa các nguyên tử.
+- **Hóa trị**: C hóa trị IV, H hóa trị I, O hóa trị II.
+HINH: 9-khtn/b22-1.svg | Tóm tắt bằng hình: Hợp chất hữu cơ, Hydrocarbon, Dẫn xuất của hydrocarbon, Công thức phân tử, Công thức cấu tạo, Hóa trị.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Viết công thức cấu tạo của C₂H₆.
+B: Mỗi C có 4 liên kết, hai C liên kết đơn với nhau.
+KQ: CH₃–CH₃.
+GN: Hợp chất hữu cơ: hợp chất của carbon (trừ CO, CO₂, muối carbonate, HCN, muối cyanide, carbide…).
+GN: Hydrocarbon: chỉ chứa C và H.
+GN: Dẫn xuất của hydrocarbon: ngoài C, H còn có O, N, Cl….
+Q: mc | Chất nào là hợp chất hữu cơ?
+A) CO₂
+B) CaCO₃
+C) C₂H₅OH *
+D) NaCl
+E: Hợp chất của carbon, không thuộc các ngoại lệ.
+Q: mc | Chất nào là hydrocarbon?
+A) C₃H₈ *
+B) CH₃OH
+C) CH₃COOH
+D) CH₃Cl
+E: Chỉ chứa C và H.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Công thức cấu tạo | cho biết trật tự liên kết giữa các nguyên tử
+2) Hydrocarbon | chỉ chứa C và H
+3) Hợp chất hữu cơ | hợp chất của carbon (trừ CO, CO₂, muối carbonate, HCN, muối cyanide, carbide…)
+4) Dẫn xuất của hydrocarbon | ngoài C, H còn có O, N, Cl…
+5) Công thức phân tử | cho biết thành phần và số nguyên tử
+E: Công thức cấu tạo – cho biết trật tự liên kết giữa các nguyên tử; Hydrocarbon – chỉ chứa C và H; Hợp chất hữu cơ – hợp chất của carbon (trừ CO, CO₂, muối carbonate, HCN, muối cyanide, carbide…); Dẫn xuất của hydrocarbon – ngoài C, H còn có O, N, Cl…; Công thức phân tử – cho biết thành phần và số nguyên tử.
+Q: tf | Đúng hay sai?
+a) Hydrocarbon: chỉ chứa C và H. | Đ
+b) Hợp chất hữu cơ: cho biết trật tự liên kết giữa các nguyên tử. | S
+c) Hóa trị: C hóa trị IV, H hóa trị I, O hóa trị II. | Đ
+d) Dẫn xuất của hydrocarbon: C hóa trị IV, H hóa trị I, O hóa trị II. | S
+E: Sửa lại – Hợp chất hữu cơ: hợp chất của carbon (trừ CO, CO₂, muối carbonate, HCN, muối cyanide, carbide…); Dẫn xuất của hydrocarbon: ngoài C, H còn có O, N, Cl….
+Q: sa | Phân tử C4H10 có khối lượng phân tử bao nhiêu amu (C = 12, H = 1)?
+ANS: 58
+E: 12 · 4 + 10 = 58.
+Q: sa | Trong hợp chất hữu cơ, carbon có hóa trị mấy?
+ANS: 4 || IV
+E: Carbon luôn có hóa trị IV.
+
 ### Bài 23. Alkane
+// @soan
+> Khí gas trong bếp, nến thắp sinh nhật, xăng xe: đều chứa alkane.
+MT: Nắm được: khái niệm; phản ứng cháy và ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- CH₄, C₂H₆, C₃H₈, C₄H₁₀… Methane là chất khí không màu, không mùi, nhẹ hơn không khí, ít tan trong nước.
+LT: 2. Phản ứng cháy và ứng dụng
+- **CH₄ + 2O₂ → CO₂ + 2H₂O** (tỏa nhiệt). Hỗn hợp methane và oxygen có thể **nổ** khi gặp lửa.
+LT: 3. Ghi nhớ nhanh
+- **Alkane**: hydrocarbon mạch hở, chỉ có liên kết đơn, công thức chung CₙH₂ₙ₊₂ (n ≥ 1).
+- **Tên gọi**: methane, ethane, propane, butane.
+- **Phản ứng cháy**: tạo CO₂, H₂O và tỏa nhiều nhiệt.
+- **Ứng dụng**: làm nhiên liệu: gas chứa propane, butane.
+- **Methane CH₄**: thành phần chính của khí thiên nhiên, khí biogas.
+HINH: 9-khtn/b23-1.svg | Tóm tắt bằng hình: Alkane, Tên gọi, Phản ứng cháy, Ứng dụng, Methane CH₄.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đốt cháy hoàn toàn 0,1 mol C₃H₈. Tính số mol O₂ cần dùng.
+B: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.
+KQ: 0,5 mol.
+GN: Alkane: hydrocarbon mạch hở, chỉ có liên kết đơn, công thức chung CₙH₂ₙ₊₂ (n ≥ 1).
+GN: Tên gọi: methane, ethane, propane, butane.
+GN: Phản ứng cháy: tạo CO₂, H₂O và tỏa nhiều nhiệt.
+Q: mc | Công thức của butane là
+A) C₃H₈
+B) C₂H₆
+C) C₄H₈
+D) C₄H₁₀ *
+E: n = 4: H = 10.
+Q: mc | Alkane có công thức chung là
+A) CₙH₂ₙ
+B) CₙH₂ₙ₋₂
+C) CₙH₂ₙ₊₂ *
+D) CₙH₂ₙ₋₆
+E: Chỉ có liên kết đơn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tên gọi | methane, ethane, propane, butane
+2) Ứng dụng | làm nhiên liệu: gas chứa propane, butane
+3) Alkane | hydrocarbon mạch hở, chỉ có liên kết đơn, công thức chung CₙH₂ₙ₊₂ (n ≥ 1)
+4) Methane CH₄ | thành phần chính của khí thiên nhiên, khí biogas
+5) Phản ứng cháy | tạo CO₂, H₂O và tỏa nhiều nhiệt
+E: Tên gọi – methane, ethane, propane, butane; Ứng dụng – làm nhiên liệu: gas chứa propane, butane; Alkane – hydrocarbon mạch hở, chỉ có liên kết đơn, công thức chung CₙH₂ₙ₊₂ (n ≥ 1); Methane CH₄ – thành phần chính của khí thiên nhiên, khí biogas; Phản ứng cháy – tạo CO₂, H₂O và tỏa nhiều nhiệt.
+Q: tf | Đúng hay sai?
+a) Tên gọi: làm nhiên liệu: gas chứa propane, butane. | S
+b) Ứng dụng: methane, ethane, propane, butane. | S
+c) Methane CH₄: thành phần chính của khí thiên nhiên, khí biogas. | Đ
+d) Phản ứng cháy: tạo CO₂, H₂O và tỏa nhiều nhiệt. | Đ
+E: Sửa lại – Tên gọi: methane, ethane, propane, butane; Ứng dụng: làm nhiên liệu: gas chứa propane, butane.
+Q: sa | Đốt cháy hoàn toàn 1 mol alkane có 6 nguyên tử carbon thu được bao nhiêu mol H₂O?
+ANS: 7
+E: CₙH₂ₙ₊₂ tạo n + 1 = 7 mol H₂O.
+Q: sa | Phát hiện mùi gas rò rỉ, việc đầu tiên là khóa van bình gas và mở cửa hay bật quạt điện?
+ANS: khóa van bình gas và mở cửa || khóa van và mở cửa || khóa van
+E: Bật quạt có thể tạo tia lửa điện gây nổ.
+
 ### Bài 24. Alkene
+// @soan
+> Vì sao quả chín để cạnh quả xanh thì quả xanh mau chín? Có khí ethylene đấy!
+MT: Nắm được: khái niệm, tính chất vật lí; tính chất hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, tính chất vật lí
+- Trong liên kết đôi có một liên kết **kém bền** dễ bị đứt khi phản ứng.
+LT: 2. Tính chất hóa học
+- **Cháy**: C₂H₄ + 3O₂ → 2CO₂ + 2H₂O. **Cộng bromine** làm mất màu nước bromine – dùng để nhận biết. **Trùng hợp** tạo PE.
+LT: 3. Ghi nhớ nhanh
+- **Alkene**: hydrocarbon mạch hở có một liên kết đôi, công thức chung CₙH₂ₙ (n ≥ 2).
+- **Ethylene C₂H₄**: CH₂=CH₂, chất khí không màu, kích thích quả chín.
+- **Làm mất màu nước bromine**: CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br.
+- **Trùng hợp**: nhiều phân tử ethylene tạo polyethylene (PE).
+- **Ứng dụng**: sản xuất nhựa, ethylic alcohol, giấm chín hoa quả.
+HINH: 9-khtn/b24-1.svg | Tóm tắt bằng hình: Alkene, Ethylene C₂H₄, Làm mất màu nước bromine, Trùng hợp, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Phân biệt hai khí methane và ethylene.
+B: Dẫn lần lượt qua nước bromine.
+KQ: Khí làm mất màu nước bromine là ethylene.
+GN: Alkene: hydrocarbon mạch hở có một liên kết đôi, công thức chung CₙH₂ₙ (n ≥ 2).
+GN: Ethylene C₂H₄: CH₂=CH₂, chất khí không màu, kích thích quả chín.
+GN: Làm mất màu nước bromine: CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br.
+Q: mc | Dẫn ethylene qua nước bromine thấy
+A) có kết tủa trắng
+B) dung dịch hóa xanh
+C) không hiện tượng
+D) nước bromine mất màu *
+E: Phản ứng cộng vào liên kết đôi.
+Q: mc | Chất nào là alkene?
+A) C₃H₆ (có một liên kết đôi, mạch hở) *
+B) C₃H₈
+C) CH₄
+D) C₂H₆
+E: CₙH₂ₙ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Alkene | hydrocarbon mạch hở có một liên kết đôi, công thức chung CₙH₂ₙ (n ≥ 2)
+2) Ứng dụng | sản xuất nhựa, ethylic alcohol, giấm chín hoa quả
+3) Ethylene C₂H₄ | CH₂=CH₂, chất khí không màu, kích thích quả chín
+4) Làm mất màu nước bromine | CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br
+5) Trùng hợp | nhiều phân tử ethylene tạo polyethylene (PE)
+E: Alkene – hydrocarbon mạch hở có một liên kết đôi, công thức chung CₙH₂ₙ (n ≥ 2); Ứng dụng – sản xuất nhựa, ethylic alcohol, giấm chín hoa quả; Ethylene C₂H₄ – CH₂=CH₂, chất khí không màu, kích thích quả chín; Làm mất màu nước bromine – CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br; Trùng hợp – nhiều phân tử ethylene tạo polyethylene (PE).
+Q: tf | Đúng hay sai?
+a) Trùng hợp: CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br. | S
+b) Làm mất màu nước bromine: CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br. | Đ
+c) Ứng dụng: CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br. | S
+d) Alkene: hydrocarbon mạch hở có một liên kết đôi, công thức chung CₙH₂ₙ (n ≥ 2). | Đ
+E: Sửa lại – Trùng hợp: nhiều phân tử ethylene tạo polyethylene (PE); Ứng dụng: sản xuất nhựa, ethylic alcohol, giấm chín hoa quả.
+Q: sa | 0,1 mol C₂H₄ làm mất màu tối đa bao nhiêu mol Br₂?
+ANS: 0,1
+E: Tỉ lệ 1 : 1.
+
 ### Bài 25. Nguồn nhiên liệu
+// @soan
+> Than, dầu, khí đốt vận hành cả thế giới, nhưng liệu có thể dùng mãi?
+MT: Nắm được: dầu mỏ, khí thiên nhiên; nhiên liệu và cách sử dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dầu mỏ, khí thiên nhiên
+- Mỏ dầu thường có 3 lớp: **khí** (trên), **dầu lỏng** (giữa), **nước mặn** (đáy).
+LT: 2. Nhiên liệu và cách sử dụng
+- Nhiên liệu **rắn** (than, gỗ), **lỏng** (xăng, dầu, cồn), **khí** (gas, biogas). Chẻ nhỏ củi, tạo lỗ viên than để tăng tiếp xúc với oxygen.
+LT: 3. Ghi nhớ nhanh
+- **Nhiên liệu**: chất cháy được, khi cháy tỏa nhiều nhiệt.
+- **Dầu mỏ**: hỗn hợp phức tạp chủ yếu là hydrocarbon.
+- **Khí thiên nhiên**: chủ yếu là methane.
+- **Chưng cất dầu mỏ**: thu được khí đốt, xăng, dầu hỏa, dầu diesel, nhựa đường.
+- **Dùng hiệu quả**: cung cấp đủ không khí, tăng diện tích tiếp xúc, điều chỉnh lượng nhiên liệu.
+HINH: 9-khtn/b25-1.svg | Tóm tắt bằng hình: Nhiên liệu, Dầu mỏ, Khí thiên nhiên, Chưng cất dầu mỏ, Dùng hiệu quả.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhiên liệu”? Nêu một ví dụ.
+B: Nhớ lại: Nhiên liệu – chất cháy được, khi cháy tỏa nhiều nhiệt.
+KQ: Nhiên liệu: chất cháy được, khi cháy tỏa nhiều nhiệt.
+GN: Nhiên liệu: chất cháy được, khi cháy tỏa nhiều nhiệt.
+GN: Dầu mỏ: hỗn hợp phức tạp chủ yếu là hydrocarbon.
+GN: Khí thiên nhiên: chủ yếu là methane.
+Q: mc | Thành phần chính của khí thiên nhiên là
+A) ethylene
+B) butane
+C) hydrogen
+D) methane *
+E: Khoảng 95%.
+Q: mc | Sản phẩm nào không thu được từ chưng cất dầu mỏ?
+A) Ethanol *
+B) Xăng
+C) Dầu diesel
+D) Nhựa đường
+E: Ethanol thu từ lên men hoặc ethylene.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhiên liệu | chất cháy được, khi cháy tỏa nhiều nhiệt
+2) Khí thiên nhiên | chủ yếu là methane
+3) Chưng cất dầu mỏ | thu được khí đốt, xăng, dầu hỏa, dầu diesel, nhựa đường
+4) Dầu mỏ | hỗn hợp phức tạp chủ yếu là hydrocarbon
+5) Dùng hiệu quả | cung cấp đủ không khí, tăng diện tích tiếp xúc, điều chỉnh lượng nhiên liệu
+E: Nhiên liệu – chất cháy được, khi cháy tỏa nhiều nhiệt; Khí thiên nhiên – chủ yếu là methane; Chưng cất dầu mỏ – thu được khí đốt, xăng, dầu hỏa, dầu diesel, nhựa đường; Dầu mỏ – hỗn hợp phức tạp chủ yếu là hydrocarbon; Dùng hiệu quả – cung cấp đủ không khí, tăng diện tích tiếp xúc, điều chỉnh lượng nhiên liệu.
+Q: tf | Đúng hay sai?
+a) Khí thiên nhiên: chất cháy được, khi cháy tỏa nhiều nhiệt. | S
+b) Dầu mỏ: hỗn hợp phức tạp chủ yếu là hydrocarbon. | Đ
+c) Chưng cất dầu mỏ: chủ yếu là methane. | S
+d) Dùng hiệu quả: cung cấp đủ không khí, tăng diện tích tiếp xúc, điều chỉnh lượng nhiên liệu. | Đ
+E: Sửa lại – Khí thiên nhiên: chủ yếu là methane; Chưng cất dầu mỏ: thu được khí đốt, xăng, dầu hỏa, dầu diesel, nhựa đường.
+Q: sa | Than tổ ong có nhiều lỗ nhằm tăng diện tích tiếp xúc của than với chất khí nào?
+ANS: oxygen || O2 || O₂ || không khí || oxi
+E: Giúp than cháy hoàn toàn hơn.
+
 ## Chương 8. Ethylic alcohol và acetic acid
 ### Bài 26. Ethylic alcohol
+// @soan
+> Cồn y tế, rượu, nhiên liệu sinh học E5 đều có ethylic alcohol.
+MT: Nắm được: cấu tạo, tính chất vật lí, độ cồn; tính chất hóa học, điều chế.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cấu tạo, tính chất vật lí, độ cồn
+- **CH₃–CH₂–OH**. Độ cồn = **V(C₂H₅OH)/V(dd)·100**.
+LT: 2. Tính chất hóa học, điều chế
+- Cháy: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Với Na: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂. Lên men: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.
+LT: 3. Ghi nhớ nhanh
+- **Ethylic alcohol**: C₂H₅OH, chất lỏng không màu, tan vô hạn trong nước, sôi 78,3°C.
+- **Nhóm –OH**: làm cho ethylic alcohol có tính chất đặc trưng.
+- **Độ cồn**: số mL ethylic alcohol nguyên chất trong 100 mL hỗn hợp với nước ở 20°C.
+- **Phản ứng với Na**: giải phóng khí H₂.
+- **Điều chế**: lên men tinh bột, glucose hoặc từ ethylene.
+- **Tác hại của rượu bia**: hại gan, thần kinh, gây tai nạn giao thông.
+HINH: 9-khtn/b26-1.svg | Tóm tắt bằng hình: Ethylic alcohol, Nhóm –OH, Độ cồn, Phản ứng với Na, Điều chế, Tác hại của rượu bia.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Có bao nhiêu mL ethylic alcohol nguyên chất trong 500 mL rượu 40°?
+B: 500·40/100.
+KQ: 200 mL.
+GN: Ethylic alcohol: C₂H₅OH, chất lỏng không màu, tan vô hạn trong nước, sôi 78,3°C.
+GN: Nhóm –OH: làm cho ethylic alcohol có tính chất đặc trưng.
+GN: Độ cồn: số mL ethylic alcohol nguyên chất trong 100 mL hỗn hợp với nước ở 20°C.
+Q: mc | Nhóm nguyên tử gây nên tính chất đặc trưng của ethylic alcohol là
+A) –CH₃
+B) –COOH
+C) –OH *
+D) –CH₂–
+E: Nhóm hydroxy.
+Q: mc | Xăng E5 chứa khoảng bao nhiêu phần trăm thể tích ethanol?
+A) 50%
+B) 0,5%
+C) 5% *
+D) 95%
+E: Trộn 5% ethanol với 95% xăng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Độ cồn | số mL ethylic alcohol nguyên chất trong 100 mL hỗn hợp với nước ở 20°C
+2) Tác hại của rượu bia | hại gan, thần kinh, gây tai nạn giao thông
+3) Phản ứng với Na | giải phóng khí H₂
+4) Nhóm –OH | làm cho ethylic alcohol có tính chất đặc trưng
+5) Điều chế | lên men tinh bột, glucose hoặc từ ethylene
+E: Độ cồn – số mL ethylic alcohol nguyên chất trong 100 mL hỗn hợp với nước ở 20°C; Tác hại của rượu bia – hại gan, thần kinh, gây tai nạn giao thông; Phản ứng với Na – giải phóng khí H₂; Nhóm –OH – làm cho ethylic alcohol có tính chất đặc trưng; Điều chế – lên men tinh bột, glucose hoặc từ ethylene.
+Q: tf | Đúng hay sai?
+a) Nhóm –OH: làm cho ethylic alcohol có tính chất đặc trưng. | Đ
+b) Ethylic alcohol: C₂H₅OH, chất lỏng không màu, tan vô hạn trong nước, sôi 78,3°C. | Đ
+c) Độ cồn: hại gan, thần kinh, gây tai nạn giao thông. | S
+d) Tác hại của rượu bia: giải phóng khí H₂. | S
+E: Sửa lại – Độ cồn: số mL ethylic alcohol nguyên chất trong 100 mL hỗn hợp với nước ở 20°C; Tác hại của rượu bia: hại gan, thần kinh, gây tai nạn giao thông.
+Q: sa | Tính thể tích (mL) ethylic alcohol nguyên chất có trong 300 mL cồn 10°.
+ANS: 30
+E: 300 · 10/100 = 30 (mL).
+Q: sa | Tính thể tích (mL) ethylic alcohol nguyên chất có trong 200 mL cồn 20°.
+ANS: 40
+E: 200 · 20/100 = 40 (mL).
+
 ### Bài 27. Acetic acid
+// @soan
+> Giấm ăn chua dịu nhờ khoảng 2 – 5% acetic acid.
+MT: Nắm được: tính chất hóa học; điều chế, ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tính chất hóa học
+- Là **acid yếu**: 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂; CH₃COOH + NaOH → CH₃COONa + H₂O.
+- **Ester hóa**: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (H₂SO₄ đặc, đun nóng).
+LT: 2. Điều chế, ứng dụng
+- C₂H₅OH + O₂ → CH₃COOH + H₂O (men giấm). Ứng dụng: giấm, tơ, phẩm nhuộm, dược phẩm.
+LT: 3. Ghi nhớ nhanh
+- **Acetic acid**: CH₃COOH, chất lỏng không màu, vị chua, tan vô hạn trong nước.
+- **Nhóm –COOH**: gây ra tính acid.
+- **Tính acid**: làm quỳ tím hóa đỏ, tác dụng với kim loại, base, oxide base, muối carbonate.
+- **Phản ứng ester hóa**: với ethylic alcohol tạo ethyl acetate có mùi thơm.
+- **Điều chế giấm**: lên men ethylic alcohol loãng.
+HINH: 9-khtn/b27-1.svg | Tóm tắt bằng hình: Acetic acid, Nhóm –COOH, Tính acid, Phản ứng ester hóa, Điều chế giấm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao dùng giấm tẩy được cặn trắng trong ấm đun nước?
+B: Cặn chủ yếu là CaCO₃.
+B: 2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + H₂O + CO₂.
+KQ: Acetic acid hòa tan CaCO₃.
+GN: Acetic acid: CH₃COOH, chất lỏng không màu, vị chua, tan vô hạn trong nước.
+GN: Nhóm –COOH: gây ra tính acid.
+GN: Tính acid: làm quỳ tím hóa đỏ, tác dụng với kim loại, base, oxide base, muối carbonate.
+Q: mc | Dung dịch nào làm quỳ tím hóa đỏ?
+A) CH₃COOH *
+B) C₂H₅OH
+C) C₆H₁₂O₆
+D) NaCl
+E: Có tính acid.
+Q: mc | Sản phẩm có mùi thơm của phản ứng giữa acetic acid và ethylic alcohol là
+A) sodium acetate
+B) methane
+C) glucose
+D) ethyl acetate *
+E: Thuộc loại ester.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tính acid | làm quỳ tím hóa đỏ, tác dụng với kim loại, base, oxide base, muối carbonate
+2) Nhóm –COOH | gây ra tính acid
+3) Phản ứng ester hóa | với ethylic alcohol tạo ethyl acetate có mùi thơm
+4) Acetic acid | CH₃COOH, chất lỏng không màu, vị chua, tan vô hạn trong nước
+5) Điều chế giấm | lên men ethylic alcohol loãng
+E: Tính acid – làm quỳ tím hóa đỏ, tác dụng với kim loại, base, oxide base, muối carbonate; Nhóm –COOH – gây ra tính acid; Phản ứng ester hóa – với ethylic alcohol tạo ethyl acetate có mùi thơm; Acetic acid – CH₃COOH, chất lỏng không màu, vị chua, tan vô hạn trong nước; Điều chế giấm – lên men ethylic alcohol loãng.
+Q: tf | Đúng hay sai?
+a) Nhóm –COOH: lên men ethylic alcohol loãng. | S
+b) Acetic acid: CH₃COOH, chất lỏng không màu, vị chua, tan vô hạn trong nước. | Đ
+c) Điều chế giấm: lên men ethylic alcohol loãng. | Đ
+d) Phản ứng ester hóa: gây ra tính acid. | S
+E: Sửa lại – Nhóm –COOH: gây ra tính acid; Phản ứng ester hóa: với ethylic alcohol tạo ethyl acetate có mùi thơm.
+Q: sa | 0,2 mol CH₃COOH phản ứng vừa đủ với bao nhiêu mol NaOH?
+ANS: 0,2
+E: Tỉ lệ 1 : 1.
+
 ## Chương 9. Lipid. Carbohydrate. Protein. Polymer
 ### Bài 28. Lipid
+// @soan
+> Dầu ăn, mỡ lợn, bơ: nguồn năng lượng dồi dào nhưng ăn nhiều thì hại tim.
+MT: Nắm được: khái niệm, tính chất; xà phòng hóa và ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, tính chất
+- Dầu (lỏng) thường từ **thực vật**; mỡ (rắn) thường từ **động vật**. Chất béo **nhẹ hơn nước**.
+LT: 2. Xà phòng hóa và ứng dụng
+- (RCOO)₃C₃H₅ + 3NaOH → C₃H₅(OH)₃ + 3RCOONa.
+LT: 3. Ghi nhớ nhanh
+- **Lipid**: hợp chất hữu cơ có trong tế bào sống, không tan trong nước, tan trong dung môi hữu cơ.
+- **Chất béo**: ester của glycerol và acid béo, công thức chung (RCOO)₃C₃H₅.
+- **Phản ứng xà phòng hóa**: chất béo + kiềm → glycerol + muối của acid béo.
+- **Vai trò**: dự trữ năng lượng, hòa tan vitamin A, D, E, K.
+- **Dùng hợp lí**: hạn chế mỡ động vật, dầu chiên lại nhiều lần.
+HINH: 9-khtn/b28-1.svg | Tóm tắt bằng hình: Lipid, Chất béo, Phản ứng xà phòng hóa, Vai trò, Dùng hợp lí.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao không rửa sạch được bát dính mỡ chỉ bằng nước lạnh?
+B: Chất béo không tan trong nước.
+KQ: Cần nước rửa bát hoặc xà phòng để phân tán chất béo.
+GN: Lipid: hợp chất hữu cơ có trong tế bào sống, không tan trong nước, tan trong dung môi hữu cơ.
+GN: Chất béo: ester của glycerol và acid béo, công thức chung (RCOO)₃C₃H₅.
+GN: Phản ứng xà phòng hóa: chất béo + kiềm → glycerol + muối của acid béo.
+Q: mc | Đun chất béo với dung dịch NaOH thu được
+A) ethanol và acid
+B) glucose
+C) chỉ có nước
+D) glycerol và xà phòng *
+E: Phản ứng xà phòng hóa.
+Q: mc | Vitamin nào tan trong chất béo?
+A) C
+B) B1
+C) A *
+D) B12
+E: A, D, E, K tan trong chất béo.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chất béo | ester của glycerol và acid béo, công thức chung (RCOO)₃C₃H₅
+2) Vai trò | dự trữ năng lượng, hòa tan vitamin A, D, E, K
+3) Dùng hợp lí | hạn chế mỡ động vật, dầu chiên lại nhiều lần
+4) Lipid | hợp chất hữu cơ có trong tế bào sống, không tan trong nước, tan trong dung môi hữu cơ
+5) Phản ứng xà phòng hóa | chất béo + kiềm → glycerol + muối của acid béo
+E: Chất béo – ester của glycerol và acid béo, công thức chung (RCOO)₃C₃H₅; Vai trò – dự trữ năng lượng, hòa tan vitamin A, D, E, K; Dùng hợp lí – hạn chế mỡ động vật, dầu chiên lại nhiều lần; Lipid – hợp chất hữu cơ có trong tế bào sống, không tan trong nước, tan trong dung môi hữu cơ; Phản ứng xà phòng hóa – chất béo + kiềm → glycerol + muối của acid béo.
+Q: tf | Đúng hay sai?
+a) Phản ứng xà phòng hóa: chất béo + kiềm → glycerol + muối của acid béo. | Đ
+b) Dùng hợp lí: chất béo + kiềm → glycerol + muối của acid béo. | S
+c) Vai trò: hạn chế mỡ động vật, dầu chiên lại nhiều lần. | S
+d) Chất béo: ester của glycerol và acid béo, công thức chung (RCOO)₃C₃H₅. | Đ
+E: Sửa lại – Dùng hợp lí: hạn chế mỡ động vật, dầu chiên lại nhiều lần; Vai trò: dự trữ năng lượng, hòa tan vitamin A, D, E, K.
+Q: sa | Xà phòng hóa 1 mol chất béo cần bao nhiêu mol NaOH?
+ANS: 3
+E: Có 3 gốc acid béo.
+
 ### Bài 29. Carbohydrate. Glucose và saccharose
+// @soan
+> Vị ngọt của nho, mía, củ cải đường đến từ glucose và saccharose.
+MT: Nắm được: glucose; saccharose.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Glucose
+- C₆H₁₂O₆ + Ag₂O → C₆H₁₂O₇ + **2Ag** (trong NH₃). Dùng truyền dịch, tráng gương, ruột phích.
+LT: 2. Saccharose
+- C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ (glucose) + C₆H₁₂O₆ (fructose). Ăn nhiều đường dễ **béo phì, sâu răng, đái tháo đường**.
+LT: 3. Ghi nhớ nhanh
+- **Carbohydrate**: hợp chất hữu cơ có công thức chung Cₙ(H₂O)ₘ.
+- **Glucose C₆H₁₂O₆**: có nhiều trong quả chín, đặc biệt là nho.
+- **Saccharose C₁₂H₂₂O₁₁**: có nhiều trong mía, củ cải đường, thốt nốt.
+- **Phản ứng tráng bạc**: glucose tác dụng với AgNO₃ trong NH₃ tạo Ag.
+- **Lên men**: glucose → ethylic alcohol + CO₂.
+- **Thủy phân saccharose**: tạo glucose và fructose.
+HINH: 9-khtn/b29-1.svg | Tóm tắt bằng hình: Carbohydrate, Glucose C₆H₁₂O₆, Saccharose C₁₂H₂₂O₁₁, Phản ứng tráng bạc, Lên men, Thủy phân saccharose.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Phân biệt dung dịch glucose và saccharose.
+B: Cho tác dụng với AgNO₃ trong NH₃, đun nóng nhẹ.
+KQ: Dung dịch tạo lớp bạc sáng là glucose.
+GN: Carbohydrate: hợp chất hữu cơ có công thức chung Cₙ(H₂O)ₘ.
+GN: Glucose C₆H₁₂O₆: có nhiều trong quả chín, đặc biệt là nho.
+GN: Saccharose C₁₂H₂₂O₁₁: có nhiều trong mía, củ cải đường, thốt nốt.
+Q: mc | Chất nào tham gia phản ứng tráng bạc?
+A) Glucose *
+B) Saccharose
+C) Tinh bột
+D) Cellulose
+E: Glucose bị oxi hóa.
+Q: mc | Đường mía có thành phần chính là
+A) glucose
+B) saccharose *
+C) fructose
+D) tinh bột
+E: C₁₂H₂₂O₁₁.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Carbohydrate | hợp chất hữu cơ có công thức chung Cₙ(H₂O)ₘ
+2) Glucose C₆H₁₂O₆ | có nhiều trong quả chín, đặc biệt là nho
+3) Thủy phân saccharose | tạo glucose và fructose
+4) Lên men | glucose → ethylic alcohol + CO₂
+5) Saccharose C₁₂H₂₂O₁₁ | có nhiều trong mía, củ cải đường, thốt nốt
+E: Carbohydrate – hợp chất hữu cơ có công thức chung Cₙ(H₂O)ₘ; Glucose C₆H₁₂O₆ – có nhiều trong quả chín, đặc biệt là nho; Thủy phân saccharose – tạo glucose và fructose; Lên men – glucose → ethylic alcohol + CO₂; Saccharose C₁₂H₂₂O₁₁ – có nhiều trong mía, củ cải đường, thốt nốt.
+Q: tf | Đúng hay sai?
+a) Glucose C₆H₁₂O₆: có nhiều trong mía, củ cải đường, thốt nốt. | S
+b) Thủy phân saccharose: glucose tác dụng với AgNO₃ trong NH₃ tạo Ag. | S
+c) Lên men: glucose → ethylic alcohol + CO₂. | Đ
+d) Saccharose C₁₂H₂₂O₁₁: có nhiều trong mía, củ cải đường, thốt nốt. | Đ
+E: Sửa lại – Glucose C₆H₁₂O₆: có nhiều trong quả chín, đặc biệt là nho; Thủy phân saccharose: tạo glucose và fructose.
+Q: sa | Lên men 1 mol glucose (hiệu suất 100%) thu được bao nhiêu mol ethylic alcohol?
+ANS: 2
+E: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.
+Q: sa | 0,1 mol glucose tráng bạc hoàn toàn tạo bao nhiêu gam Ag (M = 108)?
+ANS: 21,6
+E: 0,2·108.
+
 ### Bài 30. Tinh bột và cellulose
+// @soan
+> Hạt gạo và sợi bông: cùng được tạo từ glucose mà một thứ ăn được, một thứ để mặc.
+MT: Nắm được: tính chất; ứng dụng, vai trò.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tính chất
+- Tinh bột tan một phần trong **nước nóng** tạo hồ; cellulose **không tan** trong nước.
+LT: 2. Ứng dụng, vai trò
+- Người tiêu hóa được tinh bột nhưng **không tiêu hóa được cellulose** (chất xơ giúp nhu động ruột).
+LT: 3. Ghi nhớ nhanh
+- **Tinh bột**: (C₆H₁₀O₅)ₙ, có trong hạt, củ, quả.
+- **Cellulose**: (C₆H₁₀O₅)ₘ, thành phần chính của thành tế bào thực vật, bông, gỗ.
+- **Nhận biết tinh bột**: tạo màu xanh tím với iodine.
+- **Thủy phân**: cả hai đều tạo glucose.
+- **Quang hợp**: 6nCO₂ + 5nH₂O → (C₆H₁₀O₅)ₙ + 6nO₂.
+- **Ứng dụng**: lương thực, sản xuất cồn, giấy, vải.
+HINH: 9-khtn/b30-1.svg | Tóm tắt bằng hình: Tinh bột, Cellulose, Nhận biết tinh bột, Thủy phân, Quang hợp, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao nhai kĩ bánh mì thấy ngọt?
+B: Enzyme amylase trong nước bọt thủy phân tinh bột thành đường.
+KQ: Do tạo ra maltose, glucose.
+GN: Tinh bột: (C₆H₁₀O₅)ₙ, có trong hạt, củ, quả.
+GN: Cellulose: (C₆H₁₀O₅)ₘ, thành phần chính của thành tế bào thực vật, bông, gỗ.
+GN: Nhận biết tinh bột: tạo màu xanh tím với iodine.
+Q: mc | Nhỏ dung dịch iodine vào hồ tinh bột thấy
+A) màu đỏ
+B) kết tủa trắng
+C) không đổi màu
+D) màu xanh tím *
+E: Phản ứng đặc trưng.
+Q: mc | Sản phẩm cuối của thủy phân hoàn toàn tinh bột là
+A) fructose
+B) saccharose
+C) ethanol
+D) glucose *
+E: (C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cellulose | (C₆H₁₀O₅)ₘ, thành phần chính của thành tế bào thực vật, bông, gỗ
+2) Tinh bột | (C₆H₁₀O₅)ₙ, có trong hạt, củ, quả
+3) Nhận biết tinh bột | tạo màu xanh tím với iodine
+4) Quang hợp | 6nCO₂ + 5nH₂O → (C₆H₁₀O₅)ₙ + 6nO₂
+5) Ứng dụng | lương thực, sản xuất cồn, giấy, vải
+E: Cellulose – (C₆H₁₀O₅)ₘ, thành phần chính của thành tế bào thực vật, bông, gỗ; Tinh bột – (C₆H₁₀O₅)ₙ, có trong hạt, củ, quả; Nhận biết tinh bột – tạo màu xanh tím với iodine; Quang hợp – 6nCO₂ + 5nH₂O → (C₆H₁₀O₅)ₙ + 6nO₂; Ứng dụng – lương thực, sản xuất cồn, giấy, vải.
+Q: tf | Đúng hay sai?
+a) Quang hợp: 6nCO₂ + 5nH₂O → (C₆H₁₀O₅)ₙ + 6nO₂. | Đ
+b) Tinh bột: cả hai đều tạo glucose. | S
+c) Ứng dụng: (C₆H₁₀O₅)ₘ, thành phần chính của thành tế bào thực vật, bông, gỗ. | S
+d) Cellulose: (C₆H₁₀O₅)ₘ, thành phần chính của thành tế bào thực vật, bông, gỗ. | Đ
+E: Sửa lại – Tinh bột: (C₆H₁₀O₅)ₙ, có trong hạt, củ, quả; Ứng dụng: lương thực, sản xuất cồn, giấy, vải.
+Q: sa | Bông vải có thành phần chủ yếu là chất gì?
+ANS: cellulose || xenlulozơ
+E: Sợi bông chứa trên 90% cellulose.
+
 ### Bài 31. Protein
+// @soan
+> Tóc, móng tay, lòng trắng trứng, tơ tằm: tất cả đều là protein.
+MT: Nắm được: cấu tạo; tính chất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cấu tạo
+- Các amino acid liên kết với nhau bằng **liên kết peptide**: H₂N–CH₂–COOH là glycine.
+LT: 2. Tính chất
+- **Phản ứng thủy phân, đông tụ, phân hủy bởi nhiệt**.
+LT: 3. Ghi nhớ nhanh
+- **Protein**: hợp chất hữu cơ phức tạp, khối lượng phân tử rất lớn, tạo từ các amino acid.
+- **Thành phần**: C, H, O, N và có thể có S, P.
+- **Thủy phân**: trong acid, kiềm hoặc nhờ enzyme tạo amino acid.
+- **Đông tụ**: khi đun nóng hoặc thêm acid, base, muối kim loại nặng.
+- **Cháy**: có mùi khét đặc trưng.
+- **Vai trò**: xây dựng tế bào, xúc tác, vận chuyển, bảo vệ.
+HINH: 9-khtn/b31-1.svg | Tóm tắt bằng hình: Protein, Thành phần, Thủy phân, Đông tụ, Cháy, Vai trò.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Phân biệt lụa tơ tằm và lụa tổng hợp.
+B: Đốt một mẩu nhỏ, ngửi mùi.
+KQ: Lụa tơ tằm (protein) cháy có mùi khét như tóc cháy.
+GN: Protein: hợp chất hữu cơ phức tạp, khối lượng phân tử rất lớn, tạo từ các amino acid.
+GN: Thành phần: C, H, O, N và có thể có S, P.
+GN: Thủy phân: trong acid, kiềm hoặc nhờ enzyme tạo amino acid.
+Q: mc | Hiện tượng khi đun nóng lòng trắng trứng là
+A) đông tụ *
+B) tan ra
+C) bay hơi
+D) không đổi
+E: Protein bị biến tính, đông lại.
+Q: mc | Làm đậu phụ là ứng dụng tính chất nào của protein?
+A) Đông tụ *
+B) Cháy
+C) Thủy phân
+D) Hòa tan
+E: Nước chua, thạch cao làm protein đậu nành đông lại.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thành phần | C, H, O, N và có thể có S, P
+2) Vai trò | xây dựng tế bào, xúc tác, vận chuyển, bảo vệ
+3) Thủy phân | trong acid, kiềm hoặc nhờ enzyme tạo amino acid
+4) Protein | hợp chất hữu cơ phức tạp, khối lượng phân tử rất lớn, tạo từ các amino acid
+5) Cháy | có mùi khét đặc trưng
+E: Thành phần – C, H, O, N và có thể có S, P; Vai trò – xây dựng tế bào, xúc tác, vận chuyển, bảo vệ; Thủy phân – trong acid, kiềm hoặc nhờ enzyme tạo amino acid; Protein – hợp chất hữu cơ phức tạp, khối lượng phân tử rất lớn, tạo từ các amino acid; Cháy – có mùi khét đặc trưng.
+Q: tf | Đúng hay sai?
+a) Vai trò: xây dựng tế bào, xúc tác, vận chuyển, bảo vệ. | Đ
+b) Đông tụ: trong acid, kiềm hoặc nhờ enzyme tạo amino acid. | S
+c) Thủy phân: trong acid, kiềm hoặc nhờ enzyme tạo amino acid. | Đ
+d) Protein: xây dựng tế bào, xúc tác, vận chuyển, bảo vệ. | S
+E: Sửa lại – Đông tụ: khi đun nóng hoặc thêm acid, base, muối kim loại nặng; Protein: hợp chất hữu cơ phức tạp, khối lượng phân tử rất lớn, tạo từ các amino acid.
+Q: sa | Đơn vị cấu tạo nên protein là gì?
+ANS: amino acid || axit amin
+E: Có khoảng 20 loại amino acid phổ biến.
+
 ### Bài 32. Polymer
+// @soan
+> Túi ni lông, lốp xe, áo khoác: những phân tử khổng lồ quanh ta.
+MT: Nắm được: khái niệm, phân loại, tính chất; vật liệu và môi trường.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, phân loại, tính chất
+- PE: (–CH₂–CH₂–)ₙ điều chế từ ethylene; PP từ propylene. Polymer thường là chất **rắn, không bay hơi, không tan trong nước**.
+LT: 2. Vật liệu và môi trường
+- Rác thải nhựa **khó phân hủy**: hạn chế dùng một lần, tái sử dụng, tái chế.
+LT: 3. Ghi nhớ nhanh
+- **Polymer**: chất có khối lượng phân tử rất lớn do nhiều mắt xích liên kết tạo nên.
+- **Polymer thiên nhiên**: tinh bột, cellulose, protein, cao su thiên nhiên.
+- **Polymer tổng hợp**: PE, PP, PVC, cao su buna.
+- **Chất dẻo**: có tính dẻo, dễ tạo hình.
+- **Tơ**: dạng sợi dài, mảnh, bền.
+- **Cao su**: có tính đàn hồi.
+- **Composite**: vật liệu tổ hợp gồm vật liệu nền và cốt.
+HINH: 9-khtn/b32-1.svg | Tóm tắt bằng hình: Polymer, Polymer thiên nhiên, Polymer tổng hợp, Chất dẻo, Tơ, Cao su.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Polymer”? Nêu một ví dụ.
+B: Nhớ lại: Polymer – chất có khối lượng phân tử rất lớn do nhiều mắt xích liên kết tạo nên.
+KQ: Polymer: chất có khối lượng phân tử rất lớn do nhiều mắt xích liên kết tạo nên.
+GN: Polymer: chất có khối lượng phân tử rất lớn do nhiều mắt xích liên kết tạo nên.
+GN: Polymer thiên nhiên: tinh bột, cellulose, protein, cao su thiên nhiên.
+GN: Polymer tổng hợp: PE, PP, PVC, cao su buna.
+Q: mc | Polyethylene được điều chế từ
+A) CH₂=CH₂ *
+B) CH₄
+C) C₂H₅OH
+D) CH₃COOH
+E: Phản ứng trùng hợp ethylene.
+Q: mc | Polymer nào là polymer thiên nhiên?
+A) PE
+B) PVC
+C) PP
+D) Cellulose *
+E: Có trong thực vật.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Composite | vật liệu tổ hợp gồm vật liệu nền và cốt
+2) Polymer tổng hợp | PE, PP, PVC, cao su buna
+3) Polymer | chất có khối lượng phân tử rất lớn do nhiều mắt xích liên kết tạo nên
+4) Polymer thiên nhiên | tinh bột, cellulose, protein, cao su thiên nhiên
+5) Tơ | dạng sợi dài, mảnh, bền
+E: Composite – vật liệu tổ hợp gồm vật liệu nền và cốt; Polymer tổng hợp – PE, PP, PVC, cao su buna; Polymer – chất có khối lượng phân tử rất lớn do nhiều mắt xích liên kết tạo nên; Polymer thiên nhiên – tinh bột, cellulose, protein, cao su thiên nhiên; Tơ – dạng sợi dài, mảnh, bền.
+Q: tf | Đúng hay sai?
+a) Polymer tổng hợp: PE, PP, PVC, cao su buna. | Đ
+b) Composite: vật liệu tổ hợp gồm vật liệu nền và cốt. | Đ
+c) Chất dẻo: vật liệu tổ hợp gồm vật liệu nền và cốt. | S
+d) Tơ: vật liệu tổ hợp gồm vật liệu nền và cốt. | S
+E: Sửa lại – Chất dẻo: có tính dẻo, dễ tạo hình; Tơ: dạng sợi dài, mảnh, bền.
+Q: sa | Phân tử polyethylene (–CH₂–CH₂–)ₙ có n = 1 000. Tính khối lượng phân tử (amu).
+ANS: 28 000
+E: Mỗi mắt xích 28 amu: 28 · 1 000 = 28 000.
+Q: sa | Loại vật liệu polymer nào có tính đàn hồi, dùng làm lốp xe?
+ANS: cao su
+E: Cao su thiên nhiên hoặc tổng hợp.
+
 ## Chương 10. Khai thác tài nguyên từ vỏ Trái Đất
 ### Bài 33. Sơ lược về hóa học vỏ Trái Đất và khai thác tài nguyên từ vỏ Trái Đất
+// @soan
+> Oxygen và silicon chiếm gần ba phần tư khối lượng vỏ Trái Đất.
+MT: Nắm được: hóa học vỏ Trái Đất; khai thác tài nguyên.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hóa học vỏ Trái Đất
+- Các nguyên tố chính: O, Si, Al, Fe, Ca, Na, K, Mg. Khoáng vật: thạch anh SiO₂, đá vôi CaCO₃, hematite Fe₂O₃, bauxite.
+LT: 2. Khai thác tài nguyên
+- Lợi ích: nguyên liệu, nhiên liệu, việc làm. Cần **tiết kiệm, tái chế**, phục hồi môi trường.
+LT: 3. Ghi nhớ nhanh
+- **Oxygen (khoảng 46%)**: nguyên tố nhiều nhất trong vỏ Trái Đất.
+- **Silicon (khoảng 28%)**: nguyên tố nhiều thứ hai.
+- **Aluminium (khoảng 8%)**: kim loại nhiều nhất trong vỏ Trái Đất.
+- **Dạng tồn tại**: chủ yếu là oxide và muối (silicate, carbonate…).
+- **Khai thác**: đem lại lợi ích kinh tế nhưng ảnh hưởng môi trường.
+HINH: 9-khtn/b33-1.svg | Tóm tắt bằng hình: Oxygen (khoảng 46%), Silicon (khoảng 28%), Aluminium (khoảng 8%), Dạng tồn tại, Khai thác.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Nêu hai lợi ích của việc tái chế nhôm thay vì khai thác quặng mới.
+B: Tiết kiệm khoảng 95% năng lượng so với sản xuất từ quặng.
+B: Giảm khai thác bauxite, giảm chất thải.
+KQ: Tiết kiệm năng lượng, tài nguyên và bảo vệ môi trường.
+GN: Oxygen (khoảng 46%): nguyên tố nhiều nhất trong vỏ Trái Đất.
+GN: Silicon (khoảng 28%): nguyên tố nhiều thứ hai.
+GN: Aluminium (khoảng 8%): kim loại nhiều nhất trong vỏ Trái Đất.
+Q: mc | Kim loại phổ biến nhất trong vỏ Trái Đất là
+A) nhôm *
+B) sắt
+C) đồng
+D) vàng
+E: Khoảng 8% khối lượng.
+Q: mc | Thành phần chính của cát là
+A) CaCO₃
+B) Fe₂O₃
+C) SiO₂ *
+D) NaCl
+E: Silicon dioxide.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Silicon (khoảng 28%) | nguyên tố nhiều thứ hai
+2) Oxygen (khoảng 46%) | nguyên tố nhiều nhất trong vỏ Trái Đất
+3) Aluminium (khoảng 8%) | kim loại nhiều nhất trong vỏ Trái Đất
+4) Khai thác | đem lại lợi ích kinh tế nhưng ảnh hưởng môi trường
+5) Dạng tồn tại | chủ yếu là oxide và muối (silicate, carbonate…)
+E: Silicon (khoảng 28%) – nguyên tố nhiều thứ hai; Oxygen (khoảng 46%) – nguyên tố nhiều nhất trong vỏ Trái Đất; Aluminium (khoảng 8%) – kim loại nhiều nhất trong vỏ Trái Đất; Khai thác – đem lại lợi ích kinh tế nhưng ảnh hưởng môi trường; Dạng tồn tại – chủ yếu là oxide và muối (silicate, carbonate…).
+Q: tf | Đúng hay sai?
+a) Silicon (khoảng 28%): chủ yếu là oxide và muối (silicate, carbonate…). | S
+b) Aluminium (khoảng 8%): chủ yếu là oxide và muối (silicate, carbonate…). | S
+c) Oxygen (khoảng 46%): nguyên tố nhiều nhất trong vỏ Trái Đất. | Đ
+d) Dạng tồn tại: chủ yếu là oxide và muối (silicate, carbonate…). | Đ
+E: Sửa lại – Silicon (khoảng 28%): nguyên tố nhiều thứ hai; Aluminium (khoảng 8%): kim loại nhiều nhất trong vỏ Trái Đất.
+Q: sa | Nguyên tố nào chiếm khối lượng lớn nhất trong vỏ Trái Đất?
+ANS: oxygen || oxi || O
+E: Khoảng 46%.
+
 ### Bài 34. Khai thác đá vôi. Công nghiệp silicate
+// @soan
+> Những dãy núi đá vôi cho ta xi măng, vôi, thủy tinh, và cả cảnh đẹp Hạ Long.
+MT: Nắm được: khai thác đá vôi; công nghiệp silicate.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khai thác đá vôi
+- Dùng làm vật liệu xây dựng, sản xuất vôi, xi măng, khử chua đất, luyện gang. Tác động: phá cảnh quan, bụi, tiếng ồn.
+HINH: 9-khtn/b34-1.svg | Sản xuất đồ gốm.
+LT: 2. Công nghiệp silicate
+- Nung nguyên liệu ở **nhiệt độ cao**: xi măng khoảng 1 400 – 1 500°C.
+LT: 3. Ghi nhớ nhanh
+- **Đá vôi**: thành phần chính CaCO₃.
+- **Nung vôi**: CaCO₃ → CaO + CO₂.
+- **Gốm, sứ**: từ đất sét, cao lanh, thạch anh.
+- **Thủy tinh thường**: từ cát trắng, đá vôi, soda.
+- **Xi măng**: từ đá vôi, đất sét, quặng sắt.
+- **Công nghiệp silicate**: sản xuất gốm sứ, thủy tinh, xi măng.
+HINH: 9-khtn/b34-2.svg | Tóm tắt bằng hình: Đá vôi, Nung vôi, Gốm, sứ, Thủy tinh thường, Xi măng, Công nghiệp silicate.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Nung 200 kg đá vôi chứa 90% CaCO₃ (M = 100) thu được tối đa bao nhiêu kg CaO (M = 56)?
+B: m(CaCO₃) = 180 kg.
+B: 180·56/100.
+KQ: 100,8 kg.
+GN: Đá vôi: thành phần chính CaCO₃.
+GN: Nung vôi: CaCO₃ → CaO + CO₂.
+GN: Gốm, sứ: từ đất sét, cao lanh, thạch anh.
+Q: mc | Nguyên liệu chính sản xuất thủy tinh thường là
+A) đất sét, than
+B) cát trắng, đá vôi, soda *
+C) đá vôi, quặng sắt
+D) cao lanh
+E: SiO₂, CaCO₃, Na₂CO₃.
+Q: mc | Vôi sống có công thức
+A) Ca(OH)₂
+B) CaCO₃
+C) CaO *
+D) CaSO₄
+E: Vôi tôi là Ca(OH)₂.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Công nghiệp silicate | sản xuất gốm sứ, thủy tinh, xi măng
+2) Đá vôi | thành phần chính CaCO₃
+3) Nung vôi | CaCO₃ → CaO + CO₂
+4) Xi măng | từ đá vôi, đất sét, quặng sắt
+5) Thủy tinh thường | từ cát trắng, đá vôi, soda
+E: Công nghiệp silicate – sản xuất gốm sứ, thủy tinh, xi măng; Đá vôi – thành phần chính CaCO₃; Nung vôi – CaCO₃ → CaO + CO₂; Xi măng – từ đá vôi, đất sét, quặng sắt; Thủy tinh thường – từ cát trắng, đá vôi, soda.
+Q: tf | Đúng hay sai?
+a) Công nghiệp silicate: CaCO₃ → CaO + CO₂. | S
+b) Nung vôi: CaCO₃ → CaO + CO₂. | Đ
+c) Thủy tinh thường: thành phần chính CaCO₃. | S
+d) Gốm, sứ: từ đất sét, cao lanh, thạch anh. | Đ
+E: Sửa lại – Công nghiệp silicate: sản xuất gốm sứ, thủy tinh, xi măng; Thủy tinh thường: từ cát trắng, đá vôi, soda.
+Q: sa | Khí nào thoát ra từ lò nung vôi góp phần gây hiệu ứng nhà kính?
+ANS: CO₂ || CO2 || carbon dioxide
+E: CaCO₃ → CaO + CO₂.
+Q: ord | Sắp xếp theo đúng thứ tự – Sản xuất đồ gốm:
+1) Nhào đất sét với nước thành khối dẻo
+2) Tạo hình
+3) Sấy khô
+4) Nung ở nhiệt độ cao, tráng men
+E: Nhào – tạo hình – sấy – nung.
+
 ### Bài 35. Khai thác nhiên liệu hóa thạch. Nguồn carbon. Chu trình carbon và sự ấm lên toàn cầu
+// @soan
+> Carbon đi vòng quanh: từ khí quyển vào cây, vào người, vào đất rồi lại trở về bầu trời.
+MT: Nắm được: khai thác nhiên liệu hóa thạch; chu trình carbon, sự ấm lên toàn cầu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khai thác nhiên liệu hóa thạch
+- Lợi ích: năng lượng, nguyên liệu hóa chất. Tác hại: cạn kiệt, tràn dầu, phát thải.
+LT: 2. Chu trình carbon, sự ấm lên toàn cầu
+- Hoạt động của con người làm nồng độ CO₂ **tăng**, gây băng tan, nước biển dâng, thời tiết cực đoan.
+LT: 3. Ghi nhớ nhanh
+- **Nhiên liệu hóa thạch**: than, dầu mỏ, khí thiên nhiên: nguồn carbon lớn.
+- **Chu trình carbon**: carbon tuần hoàn giữa khí quyển, sinh vật, đất, đại dương.
+- **Quang hợp**: lấy CO₂ khỏi khí quyển.
+- **Hô hấp, đốt cháy, phân giải**: trả CO₂ về khí quyển.
+- **Ấm lên toàn cầu**: do khí nhà kính CO₂, CH₄ tăng.
+- **Giảm phát thải**: dùng năng lượng tái tạo, trồng rừng, tiết kiệm.
+HINH: 9-khtn/b35-1.svg | Tóm tắt bằng hình: Nhiên liệu hóa thạch, Chu trình carbon, Quang hợp, Hô hấp, đốt cháy, phân giải, Ấm lên toàn cầu, Giảm phát thải.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhiên liệu hóa thạch”? Nêu một ví dụ.
+B: Nhớ lại: Nhiên liệu hóa thạch – than, dầu mỏ, khí thiên nhiên: nguồn carbon lớn.
+KQ: Nhiên liệu hóa thạch: than, dầu mỏ, khí thiên nhiên: nguồn carbon lớn.
+GN: Nhiên liệu hóa thạch: than, dầu mỏ, khí thiên nhiên: nguồn carbon lớn.
+GN: Chu trình carbon: carbon tuần hoàn giữa khí quyển, sinh vật, đất, đại dương.
+GN: Quang hợp: lấy CO₂ khỏi khí quyển.
+Q: mc | Quá trình nào làm giảm CO₂ trong khí quyển?
+A) Hô hấp
+B) Đốt rừng
+C) Núi lửa phun
+D) Quang hợp *
+E: Cây xanh hấp thụ CO₂.
+Q: mc | Hậu quả của sự ấm lên toàn cầu là
+A) băng dày lên
+B) nước biển dâng *
+C) bớt thiên tai
+D) tăng đa dạng sinh học
+E: Do băng tan và nước giãn nở.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Quang hợp | lấy CO₂ khỏi khí quyển
+2) Chu trình carbon | carbon tuần hoàn giữa khí quyển, sinh vật, đất, đại dương
+3) Giảm phát thải | dùng năng lượng tái tạo, trồng rừng, tiết kiệm
+4) Hô hấp, đốt cháy, phân giải | trả CO₂ về khí quyển
+5) Nhiên liệu hóa thạch | than, dầu mỏ, khí thiên nhiên: nguồn carbon lớn
+E: Quang hợp – lấy CO₂ khỏi khí quyển; Chu trình carbon – carbon tuần hoàn giữa khí quyển, sinh vật, đất, đại dương; Giảm phát thải – dùng năng lượng tái tạo, trồng rừng, tiết kiệm; Hô hấp, đốt cháy, phân giải – trả CO₂ về khí quyển; Nhiên liệu hóa thạch – than, dầu mỏ, khí thiên nhiên: nguồn carbon lớn.
+Q: tf | Đúng hay sai?
+a) Ấm lên toàn cầu: carbon tuần hoàn giữa khí quyển, sinh vật, đất, đại dương. | S
+b) Chu trình carbon: than, dầu mỏ, khí thiên nhiên: nguồn carbon lớn. | S
+c) Nhiên liệu hóa thạch: than, dầu mỏ, khí thiên nhiên: nguồn carbon lớn. | Đ
+d) Quang hợp: lấy CO₂ khỏi khí quyển. | Đ
+E: Sửa lại – Ấm lên toàn cầu: do khí nhà kính CO₂, CH₄ tăng; Chu trình carbon: carbon tuần hoàn giữa khí quyển, sinh vật, đất, đại dương.
+Q: sa | Khí nhà kính sinh ra nhiều từ bãi rác, ruộng lúa ngập nước, dạ dày trâu bò là khí gì?
+ANS: methane || CH₄ || CH4 || metan
+E: Methane gây hiệu ứng nhà kính mạnh.
+
 ## Chương 11. Di truyền học Mendel. Cơ sở phân tử của hiện tượng di truyền
 ### Bài 36. Khái quát về di truyền học
+// @soan
+> Con giống cha mẹ nhưng không hoàn toàn. Di truyền và biến dị giải thích vì sao.
+MT: Nắm được: di truyền, biến dị; gene là trung tâm của di truyền học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Di truyền, biến dị
+- Hai hiện tượng **song song**, gắn liền với quá trình sinh sản.
+LT: 2. Gene là trung tâm của di truyền học
+- Gene quy định **tính trạng**; di truyền học nghiên cứu cơ sở vật chất, cơ chế, quy luật của di truyền và biến dị.
+LT: 3. Ghi nhớ nhanh
+- **Di truyền**: truyền đạt các đặc điểm từ bố mẹ, tổ tiên cho con cháu.
+- **Biến dị**: con sinh ra khác bố mẹ và khác nhau ở nhiều chi tiết.
+- **Nhân tố di truyền (gene)**: quy định các tính trạng của sinh vật.
+- **Tính trạng**: đặc điểm hình thái, cấu tạo, sinh lí: màu mắt, chiều cao.
+- **Mendel**: người đặt nền móng cho di truyền học, thí nghiệm trên đậu hà lan.
+HINH: 9-khtn/b36-1.svg | Tóm tắt bằng hình: Di truyền, Biến dị, Nhân tố di truyền (gene), Tính trạng, Mendel.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Di truyền”? Nêu một ví dụ.
+B: Nhớ lại: Di truyền – truyền đạt các đặc điểm từ bố mẹ, tổ tiên cho con cháu.
+KQ: Di truyền: truyền đạt các đặc điểm từ bố mẹ, tổ tiên cho con cháu.
+GN: Di truyền: truyền đạt các đặc điểm từ bố mẹ, tổ tiên cho con cháu.
+GN: Biến dị: con sinh ra khác bố mẹ và khác nhau ở nhiều chi tiết.
+GN: Nhân tố di truyền (gene): quy định các tính trạng của sinh vật.
+Q: mc | Hiện tượng di truyền là
+A) con cao hơn bố mẹ
+B) hai anh em khác nhau
+C) con có màu mắt giống mẹ *
+D) cây bị héo vì thiếu nước
+E: Truyền đặc điểm từ bố mẹ sang con.
+Q: mc | Đối tượng nghiên cứu thành công của Mendel là
+A) ruồi giấm
+B) cây lúa
+C) đậu hà lan *
+D) chuột
+E: Tự thụ phấn nghiêm ngặt, nhiều cặp tính trạng tương phản.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Di truyền | truyền đạt các đặc điểm từ bố mẹ, tổ tiên cho con cháu
+2) Tính trạng | đặc điểm hình thái, cấu tạo, sinh lí: màu mắt, chiều cao
+3) Biến dị | con sinh ra khác bố mẹ và khác nhau ở nhiều chi tiết
+4) Nhân tố di truyền (gene) | quy định các tính trạng của sinh vật
+5) Mendel | người đặt nền móng cho di truyền học, thí nghiệm trên đậu hà lan
+E: Di truyền – truyền đạt các đặc điểm từ bố mẹ, tổ tiên cho con cháu; Tính trạng – đặc điểm hình thái, cấu tạo, sinh lí: màu mắt, chiều cao; Biến dị – con sinh ra khác bố mẹ và khác nhau ở nhiều chi tiết; Nhân tố di truyền (gene) – quy định các tính trạng của sinh vật; Mendel – người đặt nền móng cho di truyền học, thí nghiệm trên đậu hà lan.
+Q: tf | Đúng hay sai?
+a) Mendel: quy định các tính trạng của sinh vật. | S
+b) Biến dị: quy định các tính trạng của sinh vật. | S
+c) Tính trạng: đặc điểm hình thái, cấu tạo, sinh lí: màu mắt, chiều cao. | Đ
+d) Nhân tố di truyền (gene): quy định các tính trạng của sinh vật. | Đ
+E: Sửa lại – Mendel: người đặt nền móng cho di truyền học, thí nghiệm trên đậu hà lan; Biến dị: con sinh ra khác bố mẹ và khác nhau ở nhiều chi tiết.
+Q: sa | Người đặt nền móng cho di truyền học là ai?
+ANS: Mendel || Gregor Mendel || G. Mendel
+E: Công bố năm 1866.
+
 ### Bài 37. Các quy luật di truyền của Mendel
+// @soan
+> Lai đậu hoa tím với hoa trắng, đời con F₁ toàn hoa tím, F₂ lại xuất hiện hoa trắng. Vì sao?
+MT: Nắm được: quy luật phân li; quy luật phân li độc lập.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quy luật phân li
+- P: AA × aa → F₁: Aa → F₂: **1AA : 2Aa : 1aa**, kiểu hình **3 trội : 1 lặn**.
+HINH: 9-khtn/b37-1.svg | Khung Punnett của phép lai Aa × Aa: 3 hoa tím : 1 hoa trắng.
+LT: 2. Quy luật phân li độc lập
+- Lai hai cặp tính trạng AaBb × AaBb: F₂ có tỉ lệ kiểu hình **9 : 3 : 3 : 1**.
+LT: 3. Ghi nhớ nhanh
+- **Tính trạng trội**: biểu hiện ở F₁ khi lai hai bố mẹ thuần chủng tương phản.
+- **Tính trạng lặn**: đến F₂ mới biểu hiện.
+- **Kiểu gene, kiểu hình**: AA, Aa, aa; hoa tím, hoa trắng.
+- **Quy luật phân li**: mỗi giao tử chỉ chứa một nhân tố của cặp nhân tố di truyền.
+- **Phép lai phân tích**: lai cá thể trội cần xác định kiểu gene với cá thể lặn.
+- **Quy luật phân li độc lập**: các cặp nhân tố phân li độc lập, tổ hợp tự do.
+HINH: 9-khtn/b37-2.svg | Tóm tắt bằng hình: Tính trạng trội, Tính trạng lặn, Kiểu gene, kiểu hình, Quy luật phân li, Phép lai phân tích, Quy luật phân li độc lập.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cây hoa tím (Aa) lai phân tích. Xác định tỉ lệ đời con.
+B: Aa × aa: giao tử A, a và a.
+KQ: 1Aa : 1aa – 1 hoa tím : 1 hoa trắng.
+VD: Hai cây hoa tím lai với nhau thu được 302 cây hoa tím, 99 cây hoa trắng. Xác định kiểu gene của P.
+B: Tỉ lệ ≈ 3 : 1.
+KQ: Aa × Aa.
+GN: Tính trạng trội: biểu hiện ở F₁ khi lai hai bố mẹ thuần chủng tương phản.
+GN: Tính trạng lặn: đến F₂ mới biểu hiện.
+GN: Kiểu gene, kiểu hình: AA, Aa, aa; hoa tím, hoa trắng.
+Q: mc | Phép lai nào cho tỉ lệ kiểu hình 3 : 1 (trội hoàn toàn)?
+A) AA × aa
+B) Aa × aa
+C) Aa × Aa *
+D) AA × Aa
+E: Kết quả F₂ của Mendel.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tính trạng trội | biểu hiện ở F₁ khi lai hai bố mẹ thuần chủng tương phản
+2) Kiểu gene, kiểu hình | AA, Aa, aa; hoa tím, hoa trắng
+3) Phép lai phân tích | lai cá thể trội cần xác định kiểu gene với cá thể lặn
+4) Tính trạng lặn | đến F₂ mới biểu hiện
+5) Quy luật phân li | mỗi giao tử chỉ chứa một nhân tố của cặp nhân tố di truyền
+E: Tính trạng trội – biểu hiện ở F₁ khi lai hai bố mẹ thuần chủng tương phản; Kiểu gene, kiểu hình – AA, Aa, aa; hoa tím, hoa trắng; Phép lai phân tích – lai cá thể trội cần xác định kiểu gene với cá thể lặn; Tính trạng lặn – đến F₂ mới biểu hiện; Quy luật phân li – mỗi giao tử chỉ chứa một nhân tố của cặp nhân tố di truyền.
+Q: tf | Đúng hay sai?
+a) Quy luật phân li: mỗi giao tử chỉ chứa một nhân tố của cặp nhân tố di truyền. | Đ
+b) Tính trạng trội: biểu hiện ở F₁ khi lai hai bố mẹ thuần chủng tương phản. | Đ
+c) Quy luật phân li độc lập: biểu hiện ở F₁ khi lai hai bố mẹ thuần chủng tương phản. | S
+d) Kiểu gene, kiểu hình: các cặp nhân tố phân li độc lập, tổ hợp tự do. | S
+E: Sửa lại – Quy luật phân li độc lập: các cặp nhân tố phân li độc lập, tổ hợp tự do; Kiểu gene, kiểu hình: AA, Aa, aa; hoa tím, hoa trắng.
+Q: sa | Cho Aa × Aa thu được 232 cây. Theo lí thuyết có bao nhiêu cây mang kiểu hình lặn?
+ANS: 58
+E: 1/4 · 232 = 58.
+Q: sa | Cơ thể có kiểu gene AaBb giảm phân cho bao nhiêu loại giao tử (phân li độc lập)?
+ANS: 4
+E: AB, Ab, aB, ab.
+
 ### Bài 38. Nucleic acid và gene
+// @soan
+> Một phân tử dài ngoằn xoắn lại, chứa toàn bộ “bản thiết kế” của sự sống.
+MT: Nắm được: cấu trúc và chức năng của DNA; rNA và gene.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cấu trúc và chức năng của DNA
+- **A = T, G = C** ⇒ A + G = 50% tổng số nucleotide. Chức năng: **lưu giữ, bảo quản, truyền đạt** thông tin di truyền.
+LT: 2. RNA và gene
+- Tính đa dạng, đặc trưng của DNA do **số lượng, thành phần, trình tự** nucleotide quy định; ứng dụng phân tích DNA trong **nhận dạng, truy tìm huyết thống**.
+LT: 3. Ghi nhớ nhanh
+- **DNA**: nucleic acid xoắn kép, gồm hai mạch polynucleotide song song, ngược chiều.
+- **Bốn loại nucleotide của DNA**: A, T, G, C.
+- **Nguyên tắc bổ sung**: A liên kết với T (2 liên kết hydrogen), G với C (3 liên kết).
+- **RNA**: thường một mạch, đơn phân A, U, G, C.
+- **Ba loại RNA**: mRNA (thông tin), tRNA (vận chuyển), rRNA (ribosome).
+- **Gene**: một đoạn DNA mang thông tin quy định sản phẩm nhất định.
+HINH: 9-khtn/b38-1.svg | Tóm tắt bằng hình: DNA, Bốn loại nucleotide của DNA, Nguyên tắc bổ sung, RNA, Ba loại RNA, Gene.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Một mạch của đoạn DNA có trình tự A–T–G–C–C–A. Viết mạch bổ sung.
+B: A↔T, G↔C.
+KQ: T–A–C–G–G–T.
+GN: DNA: nucleic acid xoắn kép, gồm hai mạch polynucleotide song song, ngược chiều.
+GN: Bốn loại nucleotide của DNA: A, T, G, C.
+GN: Nguyên tắc bổ sung: A liên kết với T (2 liên kết hydrogen), G với C (3 liên kết).
+Q: mc | Nucleotide nào chỉ có ở RNA?
+A) A
+B) G
+C) U *
+D) C
+E: DNA có T thay cho U.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Gene | một đoạn DNA mang thông tin quy định sản phẩm nhất định
+2) Ba loại RNA | mRNA (thông tin), tRNA (vận chuyển), rRNA (ribosome)
+3) DNA | nucleic acid xoắn kép, gồm hai mạch polynucleotide song song, ngược chiều
+4) Bốn loại nucleotide của DNA | A, T, G, C
+5) RNA | thường một mạch, đơn phân A, U, G, C
+E: Gene – một đoạn DNA mang thông tin quy định sản phẩm nhất định; Ba loại RNA – mRNA (thông tin), tRNA (vận chuyển), rRNA (ribosome); DNA – nucleic acid xoắn kép, gồm hai mạch polynucleotide song song, ngược chiều; Bốn loại nucleotide của DNA – A, T, G, C; RNA – thường một mạch, đơn phân A, U, G, C.
+Q: tf | Đúng hay sai?
+a) RNA: A, T, G, C. | S
+b) DNA: nucleic acid xoắn kép, gồm hai mạch polynucleotide song song, ngược chiều. | Đ
+c) Bốn loại nucleotide của DNA: thường một mạch, đơn phân A, U, G, C. | S
+d) Gene: một đoạn DNA mang thông tin quy định sản phẩm nhất định. | Đ
+E: Sửa lại – RNA: thường một mạch, đơn phân A, U, G, C; Bốn loại nucleotide của DNA: A, T, G, C.
+Q: sa | Một phân tử DNA có 39% nucleotide loại A. Tính tỉ lệ phần trăm nucleotide loại G.
+ANS: 11
+E: A + G = 50% ⇒ G = 11%.
+Q: sa | Một phân tử DNA có 21% nucleotide loại A. Tính tỉ lệ phần trăm nucleotide loại G.
+ANS: 29
+E: A + G = 50% ⇒ G = 29%.
+Q: sa | Gene có 400 nucleotide loại A và 600 nucleotide loại G. Tính tổng số nucleotide.
+ANS: 2 000
+E: N = 2(A + G) = 2 · 1 000 = 2 000.
+
 ### Bài 39. Tái bản DNA và phiên mã tạo RNA
+// @soan
+> DNA tự nhân đôi rồi chép thông tin sang RNA – như photocopy và ghi chép.
+MT: Nắm được: quá trình tái bản DNA; quá trình phiên mã.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quá trình tái bản DNA
+- Hai mạch **tách nhau**, mỗi mạch làm khuôn tổng hợp mạch mới theo nguyên tắc bổ sung. Mỗi DNA con có **một mạch cũ, một mạch mới**.
+HINH: 9-khtn/b39-1.svg | Quá trình tái bản DNA.
+LT: 2. Quá trình phiên mã
+- Enzyme RNA polymerase tổng hợp RNA từ **một mạch khuôn** của gene.
+LT: 3. Ghi nhớ nhanh
+- **Tái bản DNA**: từ một phân tử tạo hai phân tử giống nhau và giống DNA ban đầu.
+- **Nguyên tắc tái bản**: bổ sung và bán bảo toàn.
+- **Phiên mã**: tổng hợp RNA dựa trên mạch khuôn của gene.
+- **Bổ sung trong phiên mã**: A–U, T–A, G–C, C–G.
+- **Ý nghĩa**: truyền thông tin di truyền qua các thế hệ và từ DNA sang RNA.
+HINH: 9-khtn/b39-2.svg | Tóm tắt bằng hình: Tái bản DNA, Nguyên tắc tái bản, Phiên mã, Bổ sung trong phiên mã, Ý nghĩa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Mạch khuôn của gene: T–A–C–G–G–A. Viết trình tự mRNA.
+B: T→A, A→U, C→G, G→C.
+KQ: A–U–G–C–C–U.
+GN: Tái bản DNA: từ một phân tử tạo hai phân tử giống nhau và giống DNA ban đầu.
+GN: Nguyên tắc tái bản: bổ sung và bán bảo toàn.
+GN: Phiên mã: tổng hợp RNA dựa trên mạch khuôn của gene.
+Q: mc | Nguyên tắc bán bảo toàn nghĩa là mỗi DNA con có
+A) hai mạch mới
+B) hai mạch cũ
+C) một mạch của DNA mẹ và một mạch mới *
+D) một nửa số nucleotide
+E: Giữ lại một nửa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ý nghĩa | truyền thông tin di truyền qua các thế hệ và từ DNA sang RNA
+2) Tái bản DNA | từ một phân tử tạo hai phân tử giống nhau và giống DNA ban đầu
+3) Nguyên tắc tái bản | bổ sung và bán bảo toàn
+4) Bổ sung trong phiên mã | A–U, T–A, G–C, C–G
+5) Phiên mã | tổng hợp RNA dựa trên mạch khuôn của gene
+E: Ý nghĩa – truyền thông tin di truyền qua các thế hệ và từ DNA sang RNA; Tái bản DNA – từ một phân tử tạo hai phân tử giống nhau và giống DNA ban đầu; Nguyên tắc tái bản – bổ sung và bán bảo toàn; Bổ sung trong phiên mã – A–U, T–A, G–C, C–G; Phiên mã – tổng hợp RNA dựa trên mạch khuôn của gene.
+Q: tf | Đúng hay sai?
+a) Tái bản DNA: từ một phân tử tạo hai phân tử giống nhau và giống DNA ban đầu. | Đ
+b) Nguyên tắc tái bản: A–U, T–A, G–C, C–G. | S
+c) Ý nghĩa: truyền thông tin di truyền qua các thế hệ và từ DNA sang RNA. | Đ
+d) Bổ sung trong phiên mã: tổng hợp RNA dựa trên mạch khuôn của gene. | S
+E: Sửa lại – Nguyên tắc tái bản: bổ sung và bán bảo toàn; Bổ sung trong phiên mã: A–U, T–A, G–C, C–G.
+Q: sa | Một phân tử DNA tái bản 4 lần liên tiếp tạo ra bao nhiêu phân tử DNA?
+ANS: 16
+E: 2 mũ 4 = 16.
+Q: ord | Sắp xếp theo đúng thứ tự – Quá trình tái bản DNA:
+1) Phân tử DNA tháo xoắn, hai mạch tách nhau
+2) Các nucleotide tự do liên kết với hai mạch khuôn theo nguyên tắc bổ sung
+3) Hai phân tử DNA con được tạo thành, đóng xoắn
+E: Kết quả hai DNA giống nhau.
+
 ### Bài 40. Dịch mã và mối quan hệ từ gene đến tính trạng
+// @soan
+> Ba chữ cái trên mRNA mã hóa một amino acid. Ribosome là “nhà máy” lắp ráp protein.
+MT: Nắm được: mã di truyền và dịch mã; mối quan hệ gene – tính trạng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Mã di truyền và dịch mã
+- tRNA mang amino acid, **anticodon** khớp với **codon** trên mRNA theo nguyên tắc bổ sung.
+HINH: 9-khtn/b40-1.svg | Mối quan hệ từ gene đến tính trạng.
+LT: 2. Mối quan hệ gene – tính trạng
+- Trình tự nucleotide trên DNA quy định trình tự trên **mRNA**, quy định trình tự **amino acid** trong protein, từ đó biểu hiện **tính trạng**.
+LT: 3. Ghi nhớ nhanh
+- **Mã di truyền**: mã bộ ba: ba nucleotide liên tiếp mã hóa một amino acid.
+- **64 bộ ba**: 61 bộ ba mã hóa amino acid, 3 bộ ba kết thúc UAA, UAG, UGA.
+- **AUG**: bộ ba mở đầu, mã hóa methionine.
+- **Dịch mã**: tổng hợp chuỗi polypeptide tại ribosome.
+- **Từ gene đến tính trạng**: DNA → mRNA → protein → tính trạng.
+HINH: 9-khtn/b40-2.svg | Tóm tắt bằng hình: Mã di truyền, 64 bộ ba, AUG, Dịch mã, Từ gene đến tính trạng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đoạn mRNA 5'–AUG–GCU–UUU–UAA–3' được dịch mã thành mấy amino acid?
+B: AUG, GCU, UUU mã hóa amino acid; UAA là bộ ba kết thúc.
+KQ: 3 amino acid.
+GN: Mã di truyền: mã bộ ba: ba nucleotide liên tiếp mã hóa một amino acid.
+GN: 64 bộ ba: 61 bộ ba mã hóa amino acid, 3 bộ ba kết thúc UAA, UAG, UGA.
+GN: AUG: bộ ba mở đầu, mã hóa methionine.
+Q: mc | Bộ ba nào là bộ ba kết thúc?
+A) UAA *
+B) AUG
+C) GCU
+D) UUU
+E: UAA, UAG, UGA.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Từ gene đến tính trạng | DNA → mRNA → protein → tính trạng
+2) AUG | bộ ba mở đầu, mã hóa methionine
+3) Mã di truyền | mã bộ ba: ba nucleotide liên tiếp mã hóa một amino acid
+4) Dịch mã | tổng hợp chuỗi polypeptide tại ribosome
+5) 64 bộ ba | 61 bộ ba mã hóa amino acid, 3 bộ ba kết thúc UAA, UAG, UGA
+E: Từ gene đến tính trạng – DNA → mRNA → protein → tính trạng; AUG – bộ ba mở đầu, mã hóa methionine; Mã di truyền – mã bộ ba: ba nucleotide liên tiếp mã hóa một amino acid; Dịch mã – tổng hợp chuỗi polypeptide tại ribosome; 64 bộ ba – 61 bộ ba mã hóa amino acid, 3 bộ ba kết thúc UAA, UAG, UGA.
+Q: tf | Đúng hay sai?
+a) AUG: bộ ba mở đầu, mã hóa methionine. | Đ
+b) Mã di truyền: bộ ba mở đầu, mã hóa methionine. | S
+c) Từ gene đến tính trạng: DNA → mRNA → protein → tính trạng. | Đ
+d) 64 bộ ba: DNA → mRNA → protein → tính trạng. | S
+E: Sửa lại – Mã di truyền: mã bộ ba: ba nucleotide liên tiếp mã hóa một amino acid; 64 bộ ba: 61 bộ ba mã hóa amino acid, 3 bộ ba kết thúc UAA, UAG, UGA.
+Q: sa | Đoạn mã hóa trên mRNA (kể cả bộ ba mở đầu và kết thúc) có 765 nucleotide. Chuỗi polypeptide vừa tổng hợp có bao nhiêu amino acid?
+ANS: 254
+E: 765 : 3 = 255 bộ ba, trừ bộ ba kết thúc còn 254.
+Q: sa | Quá trình dịch mã diễn ra ở bào quan nào?
+ANS: ribosome || ribôxôm
+E: Trong tế bào chất.
+Q: ord | Sắp xếp theo đúng thứ tự – Mối quan hệ từ gene đến tính trạng:
+1) Gene (DNA)
+2) mRNA
+3) Chuỗi polypeptide (protein)
+4) Tính trạng
+E: Phiên mã – dịch mã – biểu hiện.
+
 ### Bài 41. Đột biến gene
+// @soan
+> Chỉ thay một “chữ cái” trong gene cũng đủ gây bệnh hồng cầu hình liềm.
+MT: Nắm được: khái niệm và các dạng; ý nghĩa và tác hại.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm và các dạng
+- Đột biến thay thế một cặp thường **ít ảnh hưởng** hơn mất hoặc thêm một cặp (làm dịch khung đọc mã).
+LT: 2. Ý nghĩa và tác hại
+- Có hại: hồng cầu hình liềm, bạch tạng. Có lợi: giống lúa thơm, chín sớm.
+LT: 3. Ghi nhớ nhanh
+- **Đột biến gene**: biến đổi trong cấu trúc gene liên quan đến một hoặc một số cặp nucleotide.
+- **Các dạng**: mất, thêm, thay thế cặp nucleotide.
+- **Tác nhân**: tia phóng xạ, tia UV, hóa chất, virus hoặc sai sót khi tái bản.
+- **Hậu quả**: đa số trung tính hoặc có hại, một số có lợi.
+- **Vai trò**: nguồn nguyên liệu cho tiến hóa và chọn giống.
+HINH: 9-khtn/b41-1.svg | Tóm tắt bằng hình: Đột biến gene, Các dạng, Tác nhân, Hậu quả, Vai trò.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Gene ban đầu có 3 000 nucleotide, sau đột biến có 2 998. Dạng đột biến nào?
+B: Giảm 2 nucleotide = 1 cặp.
+KQ: Mất một cặp nucleotide.
+GN: Đột biến gene: biến đổi trong cấu trúc gene liên quan đến một hoặc một số cặp nucleotide.
+GN: Các dạng: mất, thêm, thay thế cặp nucleotide.
+GN: Tác nhân: tia phóng xạ, tia UV, hóa chất, virus hoặc sai sót khi tái bản.
+Q: mc | Dạng đột biến nào không làm thay đổi chiều dài gene?
+A) Mất một cặp
+B) Thêm một cặp
+C) Thay thế một cặp nucleotide *
+D) Mất hai cặp
+E: Số cặp không đổi.
+Q: mc | Bệnh hồng cầu hình liềm do
+A) thiếu sắt
+B) đột biến gene *
+C) vi khuẩn
+D) thiếu vitamin
+E: Thay thế một cặp nucleotide trong gene hemoglobin.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đột biến gene | biến đổi trong cấu trúc gene liên quan đến một hoặc một số cặp nucleotide
+2) Các dạng | mất, thêm, thay thế cặp nucleotide
+3) Hậu quả | đa số trung tính hoặc có hại, một số có lợi
+4) Tác nhân | tia phóng xạ, tia UV, hóa chất, virus hoặc sai sót khi tái bản
+5) Vai trò | nguồn nguyên liệu cho tiến hóa và chọn giống
+E: Đột biến gene – biến đổi trong cấu trúc gene liên quan đến một hoặc một số cặp nucleotide; Các dạng – mất, thêm, thay thế cặp nucleotide; Hậu quả – đa số trung tính hoặc có hại, một số có lợi; Tác nhân – tia phóng xạ, tia UV, hóa chất, virus hoặc sai sót khi tái bản; Vai trò – nguồn nguyên liệu cho tiến hóa và chọn giống.
+Q: tf | Đúng hay sai?
+a) Đột biến gene: biến đổi trong cấu trúc gene liên quan đến một hoặc một số cặp nucleotide. | Đ
+b) Vai trò: mất, thêm, thay thế cặp nucleotide. | S
+c) Tác nhân: tia phóng xạ, tia UV, hóa chất, virus hoặc sai sót khi tái bản. | Đ
+d) Các dạng: nguồn nguyên liệu cho tiến hóa và chọn giống. | S
+E: Sửa lại – Vai trò: nguồn nguyên liệu cho tiến hóa và chọn giống; Các dạng: mất, thêm, thay thế cặp nucleotide.
+Q: sa | Đột biến thay một cặp A–T bằng một cặp G–C làm số liên kết hydrogen tăng thêm bao nhiêu?
+ANS: 1
+E: Từ 2 lên 3 liên kết.
+
 ## Chương 12. Di truyền nhiễm sắc thể
 ### Bài 42. Nhiễm sắc thể và bộ nhiễm sắc thể
+// @soan
+> Mỗi tế bào của em chứa 46 nhiễm sắc thể, xếp thành 23 cặp.
+MT: Nắm được: khái niệm và cấu trúc; bộ nhiễm sắc thể.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm và cấu trúc
+- Gene nằm trên NST tại vị trí xác định gọi là **locus**.
+LT: 2. Bộ nhiễm sắc thể
+- Mỗi loài có bộ NST **đặc trưng** về số lượng, hình dạng, cấu trúc. Số lượng NST **không** phản ánh mức tiến hóa.
+LT: 3. Ghi nhớ nhanh
+- **Nhiễm sắc thể (NST)**: cấu trúc mang gene, nằm trong nhân tế bào.
+- **NST kép**: gồm hai chromatid chị em dính nhau ở tâm động.
+- **Cặp NST tương đồng**: hai NST giống nhau về hình dạng, kích thước, trình tự gene.
+- **Bộ NST lưỡng bội 2n**: có trong tế bào sinh dưỡng: người 46, ruồi giấm 8.
+- **Bộ NST đơn bội n**: có trong giao tử: người 23.
+- **Thành phần**: DNA và protein histone.
+HINH: 9-khtn/b42-1.svg | Tóm tắt bằng hình: Nhiễm sắc thể (NST), NST kép, Cặp NST tương đồng, Bộ NST lưỡng bội 2n, Bộ NST đơn bội n, Thành phần.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhiễm sắc thể (NST)”? Nêu một ví dụ.
+B: Nhớ lại: Nhiễm sắc thể (NST) – cấu trúc mang gene, nằm trong nhân tế bào.
+KQ: Nhiễm sắc thể (NST): cấu trúc mang gene, nằm trong nhân tế bào.
+GN: Nhiễm sắc thể (NST): cấu trúc mang gene, nằm trong nhân tế bào.
+GN: NST kép: gồm hai chromatid chị em dính nhau ở tâm động.
+GN: Cặp NST tương đồng: hai NST giống nhau về hình dạng, kích thước, trình tự gene.
+Q: mc | Bộ NST lưỡng bội của người là
+A) 23
+B) 46 *
+C) 48
+D) 44
+E: 23 cặp.
+Q: mc | NST kép gồm
+A) hai NST khác nguồn
+B) hai chromatid giống nhau dính ở tâm động *
+C) một chromatid
+D) bốn chromatid
+E: Hình thành sau khi DNA tái bản.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thành phần | DNA và protein histone
+2) NST kép | gồm hai chromatid chị em dính nhau ở tâm động
+3) Bộ NST đơn bội n | có trong giao tử: người 23
+4) Bộ NST lưỡng bội 2n | có trong tế bào sinh dưỡng: người 46, ruồi giấm 8
+5) Cặp NST tương đồng | hai NST giống nhau về hình dạng, kích thước, trình tự gene
+E: Thành phần – DNA và protein histone; NST kép – gồm hai chromatid chị em dính nhau ở tâm động; Bộ NST đơn bội n – có trong giao tử: người 23; Bộ NST lưỡng bội 2n – có trong tế bào sinh dưỡng: người 46, ruồi giấm 8; Cặp NST tương đồng – hai NST giống nhau về hình dạng, kích thước, trình tự gene.
+Q: tf | Đúng hay sai?
+a) Cặp NST tương đồng: có trong tế bào sinh dưỡng: người 46, ruồi giấm 8. | S
+b) Bộ NST lưỡng bội 2n: DNA và protein histone. | S
+c) NST kép: gồm hai chromatid chị em dính nhau ở tâm động. | Đ
+d) Thành phần: DNA và protein histone. | Đ
+E: Sửa lại – Cặp NST tương đồng: hai NST giống nhau về hình dạng, kích thước, trình tự gene; Bộ NST lưỡng bội 2n: có trong tế bào sinh dưỡng: người 46, ruồi giấm 8.
+Q: sa | Loài có bộ NST 2n = 18. Giao tử bình thường có bao nhiêu NST?
+ANS: 9
+E: 18 : 2 = 9.
+Q: sa | Ruồi giấm có 2n = 8. Có bao nhiêu cặp NST tương đồng?
+ANS: 4
+E: 8 : 2 = 4.
+
 ### Bài 43. Nguyên phân và giảm phân
+// @soan
+> Từ một tế bào thành hàng nghìn tỉ tế bào; từ 46 còn 23 để tạo giao tử.
+MT: Nắm được: nguyên phân; giảm phân.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nguyên phân
+- Các kì: đầu, **giữa** (NST xếp một hàng ở mặt phẳng xích đạo), sau, cuối. Kết quả: **2 tế bào 2n**.
+HINH: 9-khtn/b43-1.svg | Các kì của nguyên phân.
+LT: 2. Giảm phân
+- Gồm giảm phân I và II, NST nhân đôi **một lần**. Kết quả: **4 tế bào n**.
+LT: 3. Ghi nhớ nhanh
+- **Nguyên phân**: một tế bào mẹ tạo 2 tế bào con có bộ NST giống nhau và giống mẹ (2n).
+- **Giảm phân**: một tế bào sinh dục chín (2n) tạo 4 tế bào con (n).
+- **Số lần phân bào**: nguyên phân 1 lần, giảm phân 2 lần.
+- **Trao đổi chéo**: xảy ra ở kì đầu giảm phân I, tạo biến dị tổ hợp.
+- **Ý nghĩa**: nguyên phân giúp lớn lên, tái tạo; giảm phân và thụ tinh duy trì bộ NST của loài.
+HINH: 9-khtn/b43-2.svg | Tóm tắt bằng hình: Nguyên phân, Giảm phân, Số lần phân bào, Trao đổi chéo, Ý nghĩa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: So sánh kết quả nguyên phân và giảm phân từ một tế bào 2n = 8.
+B: Nguyên phân: 2 tế bào, mỗi tế bào 8 NST.
+B: Giảm phân: 4 tế bào, mỗi tế bào 4 NST.
+KQ: 2 tế bào 2n = 8; 4 tế bào n = 4.
+GN: Nguyên phân: một tế bào mẹ tạo 2 tế bào con có bộ NST giống nhau và giống mẹ (2n).
+GN: Giảm phân: một tế bào sinh dục chín (2n) tạo 4 tế bào con (n).
+GN: Số lần phân bào: nguyên phân 1 lần, giảm phân 2 lần.
+Q: mc | Giảm phân xảy ra ở
+A) tế bào sinh dưỡng
+B) hợp tử
+C) tế bào sinh dục giai đoạn chín *
+D) mọi tế bào
+E: Để tạo giao tử.
+Q: mc | NST xếp thành một hàng ở mặt phẳng xích đạo vào
+A) kì đầu
+B) kì giữa nguyên phân *
+C) kì sau
+D) kì cuối
+E: Dễ quan sát NST nhất.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Giảm phân | một tế bào sinh dục chín (2n) tạo 4 tế bào con (n)
+2) Số lần phân bào | nguyên phân 1 lần, giảm phân 2 lần
+3) Trao đổi chéo | xảy ra ở kì đầu giảm phân I, tạo biến dị tổ hợp
+4) Nguyên phân | một tế bào mẹ tạo 2 tế bào con có bộ NST giống nhau và giống mẹ (2n)
+5) Ý nghĩa | nguyên phân giúp lớn lên, tái tạo; giảm phân và thụ tinh duy trì bộ NST của loài
+E: Giảm phân – một tế bào sinh dục chín (2n) tạo 4 tế bào con (n); Số lần phân bào – nguyên phân 1 lần, giảm phân 2 lần; Trao đổi chéo – xảy ra ở kì đầu giảm phân I, tạo biến dị tổ hợp; Nguyên phân – một tế bào mẹ tạo 2 tế bào con có bộ NST giống nhau và giống mẹ (2n); Ý nghĩa – nguyên phân giúp lớn lên, tái tạo; giảm phân và thụ tinh duy trì bộ NST của loài.
+Q: tf | Đúng hay sai?
+a) Ý nghĩa: xảy ra ở kì đầu giảm phân I, tạo biến dị tổ hợp. | S
+b) Nguyên phân: một tế bào mẹ tạo 2 tế bào con có bộ NST giống nhau và giống mẹ (2n). | Đ
+c) Giảm phân: một tế bào sinh dục chín (2n) tạo 4 tế bào con (n). | Đ
+d) Trao đổi chéo: một tế bào sinh dục chín (2n) tạo 4 tế bào con (n). | S
+E: Sửa lại – Ý nghĩa: nguyên phân giúp lớn lên, tái tạo; giảm phân và thụ tinh duy trì bộ NST của loài; Trao đổi chéo: xảy ra ở kì đầu giảm phân I, tạo biến dị tổ hợp.
+Q: sa | Một tế bào nguyên phân liên tiếp 4 lần tạo ra bao nhiêu tế bào con?
+ANS: 16
+E: 2 mũ 4 = 16.
+Q: sa | Một tế bào nguyên phân liên tiếp 6 lần tạo ra bao nhiêu tế bào con?
+ANS: 64
+E: 2 mũ 6 = 64.
+Q: ord | Sắp xếp theo đúng thứ tự – Các kì của nguyên phân:
+1) Kì đầu: NST co xoắn, thoi phân bào hình thành
+2) Kì giữa: NST xếp thành một hàng ở mặt phẳng xích đạo
+3) Kì sau: hai chromatid tách nhau, đi về hai cực
+4) Kì cuối: hai nhân mới hình thành
+E: Đầu – giữa – sau – cuối.
+
 ### Bài 44. Nhiễm sắc thể giới tính và cơ chế xác định giới tính
+// @soan
+> Sinh con trai hay con gái do bố hay do mẹ? Khoa học có câu trả lời rõ ràng.
+MT: Nắm được: nhiễm sắc thể giới tính; cơ chế xác định giới tính.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nhiễm sắc thể giới tính
+- NST thường gồm nhiều cặp, giống nhau ở hai giới; NST giới tính có **một cặp**, khác nhau ở hai giới.
+HINH: 9-khtn/b44-1.svg | Mẹ chỉ cho trứng mang X; bố cho hai loại tinh trùng mang X hoặc Y.
+LT: 2. Cơ chế xác định giới tính
+- Giới tính của con do **tinh trùng** (X hay Y) của bố quyết định, xác suất mỗi giới khoảng 50%.
+LT: 3. Ghi nhớ nhanh
+- **NST giới tính**: mang gene quy định giới tính và một số tính trạng khác.
+- **Ở người**: nữ XX, nam XY.
+- **Cơ chế**: do sự phân li và tổ hợp cặp NST giới tính trong giảm phân và thụ tinh.
+- **Tỉ lệ**: xấp xỉ 1 nam : 1 nữ.
+- **Yếu tố môi trường**: nhiệt độ ấp trứng quyết định giới tính ở rùa, cá sấu.
+HINH: 9-khtn/b44-2.svg | Tóm tắt bằng hình: NST giới tính, Ở người, Cơ chế, Tỉ lệ, Yếu tố môi trường.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Quan niệm “người vợ quyết định sinh con trai hay con gái” đúng hay sai?
+B: Mẹ chỉ tạo một loại trứng mang X; bố tạo hai loại tinh trùng X và Y.
+KQ: Sai.
+GN: NST giới tính: mang gene quy định giới tính và một số tính trạng khác.
+GN: Ở người: nữ XX, nam XY.
+GN: Cơ chế: do sự phân li và tổ hợp cặp NST giới tính trong giảm phân và thụ tinh.
+Q: mc | Cặp NST giới tính của nam là
+A) XX
+B) YY
+C) XO
+D) XY *
+E: Nữ là XX.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tỉ lệ | xấp xỉ 1 nam : 1 nữ
+2) NST giới tính | mang gene quy định giới tính và một số tính trạng khác
+3) Ở người | nữ XX, nam XY
+4) Yếu tố môi trường | nhiệt độ ấp trứng quyết định giới tính ở rùa, cá sấu
+5) Cơ chế | do sự phân li và tổ hợp cặp NST giới tính trong giảm phân và thụ tinh
+E: Tỉ lệ – xấp xỉ 1 nam : 1 nữ; NST giới tính – mang gene quy định giới tính và một số tính trạng khác; Ở người – nữ XX, nam XY; Yếu tố môi trường – nhiệt độ ấp trứng quyết định giới tính ở rùa, cá sấu; Cơ chế – do sự phân li và tổ hợp cặp NST giới tính trong giảm phân và thụ tinh.
+Q: tf | Đúng hay sai?
+a) NST giới tính: mang gene quy định giới tính và một số tính trạng khác. | Đ
+b) Ở người: nhiệt độ ấp trứng quyết định giới tính ở rùa, cá sấu. | S
+c) Tỉ lệ: xấp xỉ 1 nam : 1 nữ. | Đ
+d) Cơ chế: nhiệt độ ấp trứng quyết định giới tính ở rùa, cá sấu. | S
+E: Sửa lại – Ở người: nữ XX, nam XY; Cơ chế: do sự phân li và tổ hợp cặp NST giới tính trong giảm phân và thụ tinh.
+Q: sa | Xác suất sinh con gái ở mỗi lần sinh khoảng bao nhiêu phần trăm?
+ANS: 50
+E: Tinh trùng X và Y ngang nhau.
+Q: sa | Tế bào sinh dưỡng của người có bao nhiêu NST giới tính?
+ANS: 2
+E: Một cặp.
+
 ### Bài 45. Di truyền liên kết
+// @soan
+> Ruồi giấm thân xám luôn đi cùng cánh dài: các gene “ngồi chung một chuyến xe”.
+MT: Nắm được: thí nghiệm của Morgan; so sánh với phân li độc lập.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Thí nghiệm của Morgan
+- Lai ruồi đực F₁ thân xám, cánh dài (BV/bv) với ruồi cái thân đen, cánh cụt (bv/bv) thu được **1 xám, dài : 1 đen, cụt**.
+LT: 2. So sánh với phân li độc lập
+- Phân li độc lập: tỉ lệ lai phân tích **1 : 1 : 1 : 1**, nhiều biến dị tổ hợp. Liên kết hoàn toàn: **1 : 1**, hạn chế biến dị tổ hợp.
+LT: 3. Ghi nhớ nhanh
+- **Di truyền liên kết**: nhóm tính trạng di truyền cùng nhau do các gene nằm trên cùng một NST.
+- **Morgan**: phát hiện di truyền liên kết ở ruồi giấm.
+- **Nhóm gene liên kết**: các gene trên một NST, số nhóm thường bằng số NST đơn bội n.
+- **Ứng dụng**: chọn nhóm tính trạng tốt đi kèm nhau.
+HINH: 9-khtn/b45-1.svg | Tóm tắt bằng hình: Di truyền liên kết, Morgan, Nhóm gene liên kết, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Di truyền liên kết”? Nêu một ví dụ.
+B: Nhớ lại: Di truyền liên kết – nhóm tính trạng di truyền cùng nhau do các gene nằm trên cùng một NST.
+KQ: Di truyền liên kết: nhóm tính trạng di truyền cùng nhau do các gene nằm trên cùng một NST.
+GN: Di truyền liên kết: nhóm tính trạng di truyền cùng nhau do các gene nằm trên cùng một NST.
+GN: Morgan: phát hiện di truyền liên kết ở ruồi giấm.
+GN: Nhóm gene liên kết: các gene trên một NST, số nhóm thường bằng số NST đơn bội n.
+Q: mc | Số nhóm gene liên kết ở ruồi giấm (2n = 8) là
+A) 8
+B) 2
+C) 16
+D) 4 *
+E: Bằng n = 4.
+Q: mc | Các gene di truyền liên kết khi
+A) nằm trên các NST khác nhau
+B) nằm trên cùng một NST *
+C) ở hai tế bào khác nhau
+D) bị đột biến
+E: Cùng phân li về một giao tử.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ứng dụng | chọn nhóm tính trạng tốt đi kèm nhau
+2) Nhóm gene liên kết | các gene trên một NST, số nhóm thường bằng số NST đơn bội n
+3) Morgan | phát hiện di truyền liên kết ở ruồi giấm
+4) Di truyền liên kết | nhóm tính trạng di truyền cùng nhau do các gene nằm trên cùng một NST
+E: Ứng dụng – chọn nhóm tính trạng tốt đi kèm nhau; Nhóm gene liên kết – các gene trên một NST, số nhóm thường bằng số NST đơn bội n; Morgan – phát hiện di truyền liên kết ở ruồi giấm; Di truyền liên kết – nhóm tính trạng di truyền cùng nhau do các gene nằm trên cùng một NST.
+Q: tf | Đúng hay sai?
+a) Morgan: chọn nhóm tính trạng tốt đi kèm nhau. | S
+b) Nhóm gene liên kết: các gene trên một NST, số nhóm thường bằng số NST đơn bội n. | Đ
+c) Ứng dụng: chọn nhóm tính trạng tốt đi kèm nhau. | Đ
+d) Di truyền liên kết: phát hiện di truyền liên kết ở ruồi giấm. | S
+E: Sửa lại – Morgan: phát hiện di truyền liên kết ở ruồi giấm; Di truyền liên kết: nhóm tính trạng di truyền cùng nhau do các gene nằm trên cùng một NST.
+Q: sa | Nhà khoa học nào phát hiện hiện tượng di truyền liên kết?
+ANS: Morgan || Thomas Morgan || T.H. Morgan
+E: Nghiên cứu trên ruồi giấm.
+
 ### Bài 46. Đột biến nhiễm sắc thể
+// @soan
+> Hội chứng Down do thừa một nhiễm sắc thể số 21. Dưa hấu không hạt cũng do đột biến!
+MT: Nắm được: đột biến cấu trúc; đột biến số lượng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đột biến cấu trúc
+- Mất đoạn NST số 5 gây hội chứng **tiếng mèo kêu**. Lặp đoạn ở lúa mạch làm tăng hoạt tính enzyme amylase.
+LT: 2. Đột biến số lượng
+- Lệch bội: Down (47, +21), Turner (45, XO). Đa bội ở thực vật: cơ quan **to, sinh trưởng mạnh, chống chịu tốt**.
+LT: 3. Ghi nhớ nhanh
+- **Đột biến cấu trúc NST**: mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn.
+- **Đột biến số lượng NST**: lệch bội và đa bội.
+- **Lệch bội**: thay đổi số lượng ở một hoặc một số cặp: 2n + 1, 2n − 1.
+- **Đa bội**: bộ NST là bội số của n, lớn hơn 2n: 3n, 4n.
+- **Hội chứng Down**: thừa một NST 21, có 47 NST.
+- **Ứng dụng**: tạo giống cây không hạt, năng suất cao.
+HINH: 9-khtn/b46-1.svg | Tóm tắt bằng hình: Đột biến cấu trúc NST, Đột biến số lượng NST, Lệch bội, Đa bội, Hội chứng Down, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Đột biến cấu trúc NST”? Nêu một ví dụ.
+B: Nhớ lại: Đột biến cấu trúc NST – mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn.
+KQ: Đột biến cấu trúc NST: mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn.
+GN: Đột biến cấu trúc NST: mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn.
+GN: Đột biến số lượng NST: lệch bội và đa bội.
+GN: Lệch bội: thay đổi số lượng ở một hoặc một số cặp: 2n + 1, 2n − 1.
+Q: mc | Người mắc hội chứng Down có số NST là
+A) 46
+B) 45
+C) 47 *
+D) 44
+E: Thừa một NST 21.
+Q: mc | Dưa hấu không hạt thường là thể
+A) lưỡng bội 2n
+B) tam bội 3n *
+C) đơn bội n
+D) lệch bội 2n + 1
+E: Không tạo giao tử bình thường nên không có hạt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đa bội | bộ NST là bội số của n, lớn hơn 2n: 3n, 4n
+2) Lệch bội | thay đổi số lượng ở một hoặc một số cặp: 2n + 1, 2n − 1
+3) Hội chứng Down | thừa một NST 21, có 47 NST
+4) Ứng dụng | tạo giống cây không hạt, năng suất cao
+5) Đột biến số lượng NST | lệch bội và đa bội
+E: Đa bội – bộ NST là bội số của n, lớn hơn 2n: 3n, 4n; Lệch bội – thay đổi số lượng ở một hoặc một số cặp: 2n + 1, 2n − 1; Hội chứng Down – thừa một NST 21, có 47 NST; Ứng dụng – tạo giống cây không hạt, năng suất cao; Đột biến số lượng NST – lệch bội và đa bội.
+Q: tf | Đúng hay sai?
+a) Ứng dụng: thay đổi số lượng ở một hoặc một số cặp: 2n + 1, 2n − 1. | S
+b) Hội chứng Down: tạo giống cây không hạt, năng suất cao. | S
+c) Đột biến số lượng NST: lệch bội và đa bội. | Đ
+d) Lệch bội: thay đổi số lượng ở một hoặc một số cặp: 2n + 1, 2n − 1. | Đ
+E: Sửa lại – Ứng dụng: tạo giống cây không hạt, năng suất cao; Hội chứng Down: thừa một NST 21, có 47 NST.
+Q: sa | Loài có 2n = 40. Thể tam bội có bao nhiêu NST trong tế bào sinh dưỡng?
+ANS: 60
+E: 3n = 3 · 20 = 60.
+Q: sa | Bệnh nhân Turner (nữ) chỉ có một NST giới tính X, số NST trong tế bào là bao nhiêu?
+ANS: 45
+E: 2n − 1 = 45.
+
 ## Chương 13. Di truyền học với con người và đời sống
 ### Bài 47. Di truyền học với con người
+// @soan
+> Vì sao luật cấm kết hôn gần huyết thống? Di truyền học trả lời.
+MT: Nắm được: tính trạng, bệnh, tật di truyền ở người; di truyền học với hôn nhân.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tính trạng, bệnh, tật di truyền ở người
+- Tác nhân: **đột biến gene, đột biến NST**, ô nhiễm môi trường, chất độc hóa học (dioxin).
+LT: 2. Di truyền học với hôn nhân
+- Luật Hôn nhân và gia đình cấm kết hôn giữa những người có họ trong phạm vi **ba đời**. Cấm **lựa chọn giới tính thai nhi**.
+LT: 3. Ghi nhớ nhanh
+- **Bệnh di truyền**: bệnh do rối loạn vật chất di truyền: bạch tạng, câm điếc bẩm sinh.
+- **Tật di truyền**: bất thường hình thái bẩm sinh: hở khe môi hàm, dính ngón.
+- **Kết hôn cận huyết**: tăng nguy cơ gene lặn có hại biểu hiện.
+- **Tuổi sinh con**: phụ nữ sinh con sau 35 tuổi tăng nguy cơ con mắc Down.
+- **Phòng ngừa**: khám sàng lọc, tránh hóa chất, tia phóng xạ.
+HINH: 9-khtn/b47-1.svg | Tóm tắt bằng hình: Bệnh di truyền, Tật di truyền, Kết hôn cận huyết, Tuổi sinh con, Phòng ngừa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Bố mẹ bình thường (Aa) sinh con. Xác suất con bị bạch tạng (aa) là bao nhiêu?
+B: Aa × Aa → 1/4 aa.
+KQ: 25%.
+GN: Bệnh di truyền: bệnh do rối loạn vật chất di truyền: bạch tạng, câm điếc bẩm sinh.
+GN: Tật di truyền: bất thường hình thái bẩm sinh: hở khe môi hàm, dính ngón.
+GN: Kết hôn cận huyết: tăng nguy cơ gene lặn có hại biểu hiện.
+Q: mc | Bệnh nào là bệnh di truyền?
+A) Bạch tạng *
+B) Cúm
+C) Sốt xuất huyết
+D) Lao phổi
+E: Do gene lặn.
+Q: mc | Hôn nhân cận huyết gây hậu quả
+A) con thông minh hơn
+B) không ảnh hưởng
+C) giảm bệnh tật
+D) tăng khả năng con mắc bệnh di truyền *
+E: Gene lặn có hại dễ gặp nhau ở thể đồng hợp.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Kết hôn cận huyết | tăng nguy cơ gene lặn có hại biểu hiện
+2) Tật di truyền | bất thường hình thái bẩm sinh: hở khe môi hàm, dính ngón
+3) Tuổi sinh con | phụ nữ sinh con sau 35 tuổi tăng nguy cơ con mắc Down
+4) Bệnh di truyền | bệnh do rối loạn vật chất di truyền: bạch tạng, câm điếc bẩm sinh
+5) Phòng ngừa | khám sàng lọc, tránh hóa chất, tia phóng xạ
+E: Kết hôn cận huyết – tăng nguy cơ gene lặn có hại biểu hiện; Tật di truyền – bất thường hình thái bẩm sinh: hở khe môi hàm, dính ngón; Tuổi sinh con – phụ nữ sinh con sau 35 tuổi tăng nguy cơ con mắc Down; Bệnh di truyền – bệnh do rối loạn vật chất di truyền: bạch tạng, câm điếc bẩm sinh; Phòng ngừa – khám sàng lọc, tránh hóa chất, tia phóng xạ.
+Q: tf | Đúng hay sai?
+a) Tật di truyền: phụ nữ sinh con sau 35 tuổi tăng nguy cơ con mắc Down. | S
+b) Bệnh di truyền: bệnh do rối loạn vật chất di truyền: bạch tạng, câm điếc bẩm sinh. | Đ
+c) Phòng ngừa: phụ nữ sinh con sau 35 tuổi tăng nguy cơ con mắc Down. | S
+d) Kết hôn cận huyết: tăng nguy cơ gene lặn có hại biểu hiện. | Đ
+E: Sửa lại – Tật di truyền: bất thường hình thái bẩm sinh: hở khe môi hàm, dính ngón; Phòng ngừa: khám sàng lọc, tránh hóa chất, tia phóng xạ.
+Q: sa | Luật cấm kết hôn giữa những người có họ trong phạm vi mấy đời?
+ANS: 3 || ba
+E: Điều kiện trong Luật Hôn nhân và gia đình.
+
 ### Bài 48. Ứng dụng công nghệ di truyền vào đời sống
+// @soan
+> Vi khuẩn sản xuất insulin cứu sống hàng triệu người bệnh tiểu đường.
+MT: Nắm được: ứng dụng; đạo đức sinh học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Ứng dụng
+- Trong **nông nghiệp, y tế, pháp y, bảo vệ môi trường, an toàn sinh học**.
+HINH: 9-khtn/b48-1.svg | Tạo vi khuẩn sản xuất insulin người.
+LT: 2. Đạo đức sinh học
+- Các quy tắc ứng xử phù hợp trong nghiên cứu và ứng dụng: tôn trọng con người, tránh rủi ro cho sức khỏe, môi trường.
+LT: 3. Ghi nhớ nhanh
+- **Công nghệ di truyền**: kĩ thuật thao tác trên gene, hệ gene của sinh vật.
+- **Nông nghiệp**: cây kháng sâu bệnh, ngô, bông Bt, gạo vàng.
+- **Y tế**: sản xuất insulin, vaccine, liệu pháp gene.
+- **Pháp y**: xác định danh tính, huyết thống bằng DNA.
+- **Làm sạch môi trường**: vi khuẩn phân giải dầu tràn.
+- **Đạo đức sinh học**: không nhân bản vô tính người, dán nhãn sản phẩm biến đổi gene.
+HINH: 9-khtn/b48-2.svg | Tóm tắt bằng hình: Công nghệ di truyền, Nông nghiệp, Y tế, Pháp y, Làm sạch môi trường, Đạo đức sinh học.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Công nghệ di truyền”? Nêu một ví dụ.
+B: Nhớ lại: Công nghệ di truyền – kĩ thuật thao tác trên gene, hệ gene của sinh vật.
+KQ: Công nghệ di truyền: kĩ thuật thao tác trên gene, hệ gene của sinh vật.
+GN: Công nghệ di truyền: kĩ thuật thao tác trên gene, hệ gene của sinh vật.
+GN: Nông nghiệp: cây kháng sâu bệnh, ngô, bông Bt, gạo vàng.
+GN: Y tế: sản xuất insulin, vaccine, liệu pháp gene.
+Q: mc | Insulin chữa bệnh hiện nay chủ yếu được sản xuất nhờ
+A) chiết từ cây
+B) tổng hợp từ dầu mỏ
+C) vi khuẩn, nấm men chuyển gene *
+D) lấy từ máu người
+E: Giá thành thấp, an toàn.
+Q: mc | Phân tích DNA trong pháp y dùng để
+A) chữa bệnh
+B) tăng chiều cao
+C) xác định huyết thống, danh tính *
+D) sản xuất phân bón
+E: DNA của mỗi người gần như duy nhất.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Y tế | sản xuất insulin, vaccine, liệu pháp gene
+2) Nông nghiệp | cây kháng sâu bệnh, ngô, bông Bt, gạo vàng
+3) Đạo đức sinh học | không nhân bản vô tính người, dán nhãn sản phẩm biến đổi gene
+4) Pháp y | xác định danh tính, huyết thống bằng DNA
+5) Làm sạch môi trường | vi khuẩn phân giải dầu tràn
+E: Y tế – sản xuất insulin, vaccine, liệu pháp gene; Nông nghiệp – cây kháng sâu bệnh, ngô, bông Bt, gạo vàng; Đạo đức sinh học – không nhân bản vô tính người, dán nhãn sản phẩm biến đổi gene; Pháp y – xác định danh tính, huyết thống bằng DNA; Làm sạch môi trường – vi khuẩn phân giải dầu tràn.
+Q: tf | Đúng hay sai?
+a) Làm sạch môi trường: vi khuẩn phân giải dầu tràn. | Đ
+b) Pháp y: sản xuất insulin, vaccine, liệu pháp gene. | S
+c) Y tế: kĩ thuật thao tác trên gene, hệ gene của sinh vật. | S
+d) Công nghệ di truyền: kĩ thuật thao tác trên gene, hệ gene của sinh vật. | Đ
+E: Sửa lại – Pháp y: xác định danh tính, huyết thống bằng DNA; Y tế: sản xuất insulin, vaccine, liệu pháp gene.
+Q: sa | Gạo vàng được chuyển gene để giàu tiền vitamin nào?
+ANS: A || vitamin A
+E: Chứa β-carotene.
+Q: ord | Sắp xếp theo đúng thứ tự – Tạo vi khuẩn sản xuất insulin người:
+1) Tách gene mã hóa insulin của người
+2) Gắn gene vào plasmid tạo DNA tái tổ hợp
+3) Chuyển DNA tái tổ hợp vào vi khuẩn
+4) Nuôi vi khuẩn, thu insulin
+E: Nguyên tắc của kĩ thuật chuyển gene.
+
 ## Chương 14. Tiến hóa
 ### Bài 49. Khái niệm tiến hóa và các hình thức chọn lọc
+// @soan
+> Từ chó sói đến chó cảnh, từ bướm trắng thành bướm đen: sinh vật luôn thay đổi.
+MT: Nắm được: chọn lọc nhân tạo; chọn lọc tự nhiên.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chọn lọc nhân tạo
+- Từ cây cải dại, con người tạo ra **súp lơ, bắp cải, su hào**…
+LT: 2. Chọn lọc tự nhiên
+- **Đào thải** cá thể kém thích nghi, **tích lũy** biến dị có lợi. Ví dụ bướm bạch dương, vi khuẩn kháng kháng sinh.
+LT: 3. Ghi nhớ nhanh
+- **Tiến hóa sinh học**: sự thay đổi các đặc tính di truyền của quần thể qua các thế hệ.
+- **Chọn lọc nhân tạo**: con người giữ lại cá thể có đặc tính mong muốn.
+- **Chọn lọc tự nhiên**: cá thể có đặc điểm thích nghi sống sót, sinh sản nhiều hơn.
+- **Kết quả chọn lọc nhân tạo**: tạo giống vật nuôi, cây trồng đa dạng.
+- **Kết quả chọn lọc tự nhiên**: hình thành đặc điểm thích nghi.
+HINH: 9-khtn/b49-1.svg | Tóm tắt bằng hình: Tiến hóa sinh học, Chọn lọc nhân tạo, Chọn lọc tự nhiên, Kết quả chọn lọc nhân tạo, Kết quả chọn lọc tự nhiên.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao lạm dụng kháng sinh làm vi khuẩn “nhờn thuốc”?
+B: Vi khuẩn có gene kháng thuốc sống sót, sinh sản nhiều.
+B: Các vi khuẩn nhạy cảm bị tiêu diệt.
+KQ: Chọn lọc tự nhiên giữ lại dạng kháng thuốc.
+GN: Tiến hóa sinh học: sự thay đổi các đặc tính di truyền của quần thể qua các thế hệ.
+GN: Chọn lọc nhân tạo: con người giữ lại cá thể có đặc tính mong muốn.
+GN: Chọn lọc tự nhiên: cá thể có đặc điểm thích nghi sống sót, sinh sản nhiều hơn.
+Q: mc | Các giống gà khác nhau là kết quả của
+A) chọn lọc tự nhiên
+B) đột biến một lần
+C) chọn lọc nhân tạo *
+D) di cư
+E: Do nhu cầu của con người.
+Q: mc | Chọn lọc tự nhiên tác động dựa trên
+A) biến dị di truyền trong quần thể *
+B) ý muốn của sinh vật
+C) nhu cầu con người
+D) sự may rủi hoàn toàn
+E: Biến dị có lợi được giữ lại.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Kết quả chọn lọc tự nhiên | hình thành đặc điểm thích nghi
+2) Chọn lọc nhân tạo | con người giữ lại cá thể có đặc tính mong muốn
+3) Tiến hóa sinh học | sự thay đổi các đặc tính di truyền của quần thể qua các thế hệ
+4) Chọn lọc tự nhiên | cá thể có đặc điểm thích nghi sống sót, sinh sản nhiều hơn
+5) Kết quả chọn lọc nhân tạo | tạo giống vật nuôi, cây trồng đa dạng
+E: Kết quả chọn lọc tự nhiên – hình thành đặc điểm thích nghi; Chọn lọc nhân tạo – con người giữ lại cá thể có đặc tính mong muốn; Tiến hóa sinh học – sự thay đổi các đặc tính di truyền của quần thể qua các thế hệ; Chọn lọc tự nhiên – cá thể có đặc điểm thích nghi sống sót, sinh sản nhiều hơn; Kết quả chọn lọc nhân tạo – tạo giống vật nuôi, cây trồng đa dạng.
+Q: tf | Đúng hay sai?
+a) Kết quả chọn lọc nhân tạo: hình thành đặc điểm thích nghi. | S
+b) Chọn lọc tự nhiên: cá thể có đặc điểm thích nghi sống sót, sinh sản nhiều hơn. | Đ
+c) Chọn lọc nhân tạo: con người giữ lại cá thể có đặc tính mong muốn. | Đ
+d) Tiến hóa sinh học: con người giữ lại cá thể có đặc tính mong muốn. | S
+E: Sửa lại – Kết quả chọn lọc nhân tạo: tạo giống vật nuôi, cây trồng đa dạng; Tiến hóa sinh học: sự thay đổi các đặc tính di truyền của quần thể qua các thế hệ.
+Q: sa | Người đưa ra học thuyết chọn lọc tự nhiên là ai?
+ANS: Darwin || Charles Darwin || Đacuyn
+E: Tác phẩm “Nguồn gốc các loài” (1859).
+
 ### Bài 50. Cơ chế tiến hóa
+// @soan
+> Từ quan niệm của Lamarck, Darwin đến thuyết tiến hóa hiện đại.
+MT: Nắm được: quan điểm của Lamarck và Darwin; thuyết tiến hóa tổng hợp hiện đại.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quan điểm của Lamarck và Darwin
+- Darwin giải thích được **sự thích nghi và đa dạng** nhưng chưa hiểu nguyên nhân phát sinh và cơ chế di truyền biến dị.
+LT: 2. Thuyết tiến hóa tổng hợp hiện đại
+- Đơn vị tiến hóa cơ sở là **quần thể**. **Chọn lọc tự nhiên** là nhân tố định hướng quá trình tiến hóa.
+LT: 3. Ghi nhớ nhanh
+- **Lamarck**: sinh vật chủ động biến đổi do sử dụng hay không sử dụng cơ quan.
+- **Darwin**: chọn lọc tự nhiên dựa trên biến dị cá thể.
+- **Nguồn biến dị di truyền**: đột biến và biến dị tổ hợp.
+- **Nhân tố tiến hóa**: đột biến, di – nhập gene, chọn lọc tự nhiên, yếu tố ngẫu nhiên, giao phối không ngẫu nhiên.
+- **Tiến hóa nhỏ**: hình thành loài mới.
+- **Tiến hóa lớn**: hình thành các đơn vị phân loại trên loài.
+HINH: 9-khtn/b50-1.svg | Tóm tắt bằng hình: Lamarck, Darwin, Nguồn biến dị di truyền, Nhân tố tiến hóa, Tiến hóa nhỏ, Tiến hóa lớn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Lamarck”? Nêu một ví dụ.
+B: Nhớ lại: Lamarck – sinh vật chủ động biến đổi do sử dụng hay không sử dụng cơ quan.
+KQ: Lamarck: sinh vật chủ động biến đổi do sử dụng hay không sử dụng cơ quan.
+GN: Lamarck: sinh vật chủ động biến đổi do sử dụng hay không sử dụng cơ quan.
+GN: Darwin: chọn lọc tự nhiên dựa trên biến dị cá thể.
+GN: Nguồn biến dị di truyền: đột biến và biến dị tổ hợp.
+Q: mc | Theo Darwin, hươu cao cổ có cổ dài vì
+A) hươu vươn cổ nên cổ dài ra rồi di truyền
+B) những con cổ dài có lợi được chọn lọc giữ lại *
+C) do con người chọn
+D) do ngẫu nhiên hoàn toàn
+E: Quan niệm vươn cổ là của Lamarck.
+Q: mc | Nhân tố định hướng tiến hóa là
+A) đột biến
+B) chọn lọc tự nhiên *
+C) di – nhập gene
+D) yếu tố ngẫu nhiên
+E: Quy định chiều hướng thay đổi tần số allele.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhân tố tiến hóa | đột biến, di – nhập gene, chọn lọc tự nhiên, yếu tố ngẫu nhiên, giao phối không ngẫu nhiên
+2) Lamarck | sinh vật chủ động biến đổi do sử dụng hay không sử dụng cơ quan
+3) Darwin | chọn lọc tự nhiên dựa trên biến dị cá thể
+4) Nguồn biến dị di truyền | đột biến và biến dị tổ hợp
+5) Tiến hóa lớn | hình thành các đơn vị phân loại trên loài
+E: Nhân tố tiến hóa – đột biến, di – nhập gene, chọn lọc tự nhiên, yếu tố ngẫu nhiên, giao phối không ngẫu nhiên; Lamarck – sinh vật chủ động biến đổi do sử dụng hay không sử dụng cơ quan; Darwin – chọn lọc tự nhiên dựa trên biến dị cá thể; Nguồn biến dị di truyền – đột biến và biến dị tổ hợp; Tiến hóa lớn – hình thành các đơn vị phân loại trên loài.
+Q: tf | Đúng hay sai?
+a) Tiến hóa lớn: hình thành các đơn vị phân loại trên loài. | Đ
+b) Lamarck: hình thành loài mới. | S
+c) Tiến hóa nhỏ: hình thành loài mới. | Đ
+d) Darwin: đột biến và biến dị tổ hợp. | S
+E: Sửa lại – Lamarck: sinh vật chủ động biến đổi do sử dụng hay không sử dụng cơ quan; Darwin: chọn lọc tự nhiên dựa trên biến dị cá thể.
+Q: sa | Tiến hóa nhỏ kết thúc khi hình thành cấp phân loại nào?
+ANS: loài || loài mới
+E: Dấu hiệu là cách li sinh sản.
+
 ### Bài 51. Sự phát sinh và phát triển sự sống trên Trái Đất
+// @soan
+> 3,8 tỉ năm trước, sự sống đầu tiên xuất hiện trong đại dương nguyên thủy.
+MT: Nắm được: sự phát sinh sự sống; sự phát triển sự sống và loài người.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự phát sinh sự sống
+- Ba giai đoạn: **tiến hóa hóa học → tiền sinh học → sinh học**.
+HINH: 9-khtn/b51-1.svg | Các giai đoạn phát sinh loài người.
+LT: 2. Sự phát triển sự sống và loài người
+- Đại Cổ sinh: sinh vật lên cạn; đại Trung sinh: **khủng long**, thực vật hạt trần; đại Tân sinh: thú, thực vật hạt kín, **loài người**.
+LT: 3. Ghi nhớ nhanh
+- **Tiến hóa hóa học**: chất vô cơ → chất hữu cơ đơn giản → đại phân tử hữu cơ.
+- **Tiến hóa tiền sinh học**: hình thành các tế bào sơ khai (protocell).
+- **Tiến hóa sinh học**: từ tế bào nhân sơ đến nhân thực, đa bào.
+- **Sinh vật nhân thực**: xuất hiện khoảng 2,1 tỉ năm trước (đơn bào).
+- **Loài người Homo sapiens**: xuất hiện khoảng 200 000 – 300 000 năm trước ở châu Phi.
+HINH: 9-khtn/b51-2.svg | Tóm tắt bằng hình: Tiến hóa hóa học, Tiến hóa tiền sinh học, Tiến hóa sinh học, Sinh vật nhân thực, Loài người Homo sapiens.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tiến hóa hóa học”? Nêu một ví dụ.
+B: Nhớ lại: Tiến hóa hóa học – chất vô cơ → chất hữu cơ đơn giản → đại phân tử hữu cơ.
+KQ: Tiến hóa hóa học: chất vô cơ → chất hữu cơ đơn giản → đại phân tử hữu cơ.
+GN: Tiến hóa hóa học: chất vô cơ → chất hữu cơ đơn giản → đại phân tử hữu cơ.
+GN: Tiến hóa tiền sinh học: hình thành các tế bào sơ khai (protocell).
+GN: Tiến hóa sinh học: từ tế bào nhân sơ đến nhân thực, đa bào.
+Q: mc | Khủng long thống trị ở đại
+A) Cổ sinh
+B) Tân sinh
+C) Thái cổ
+D) Trung sinh *
+E: Tuyệt chủng khoảng 66 triệu năm trước.
+Q: mc | Giai đoạn đầu tiên của quá trình phát sinh sự sống là
+A) tiến hóa sinh học
+B) tiến hóa tiền sinh học
+C) tiến hóa hóa học *
+D) tiến hóa xã hội
+E: Hình thành chất hữu cơ từ chất vô cơ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tiến hóa sinh học | từ tế bào nhân sơ đến nhân thực, đa bào
+2) Tiến hóa tiền sinh học | hình thành các tế bào sơ khai (protocell)
+3) Sinh vật nhân thực | xuất hiện khoảng 2,1 tỉ năm trước (đơn bào)
+4) Loài người Homo sapiens | xuất hiện khoảng 200 000 – 300 000 năm trước ở châu Phi
+5) Tiến hóa hóa học | chất vô cơ → chất hữu cơ đơn giản → đại phân tử hữu cơ
+E: Tiến hóa sinh học – từ tế bào nhân sơ đến nhân thực, đa bào; Tiến hóa tiền sinh học – hình thành các tế bào sơ khai (protocell); Sinh vật nhân thực – xuất hiện khoảng 2,1 tỉ năm trước (đơn bào); Loài người Homo sapiens – xuất hiện khoảng 200 000 – 300 000 năm trước ở châu Phi; Tiến hóa hóa học – chất vô cơ → chất hữu cơ đơn giản → đại phân tử hữu cơ.
+Q: tf | Đúng hay sai?
+a) Tiến hóa tiền sinh học: chất vô cơ → chất hữu cơ đơn giản → đại phân tử hữu cơ. | S
+b) Tiến hóa sinh học: từ tế bào nhân sơ đến nhân thực, đa bào. | Đ
+c) Sinh vật nhân thực: xuất hiện khoảng 2,1 tỉ năm trước (đơn bào). | Đ
+d) Loài người Homo sapiens: từ tế bào nhân sơ đến nhân thực, đa bào. | S
+E: Sửa lại – Tiến hóa tiền sinh học: hình thành các tế bào sơ khai (protocell); Loài người Homo sapiens: xuất hiện khoảng 200 000 – 300 000 năm trước ở châu Phi.
+Q: sa | Loài người hiện đại có tên khoa học là gì?
+ANS: Homo sapiens
+E: Người tinh khôn.
+Q: ord | Sắp xếp theo đúng thứ tự – Các giai đoạn phát sinh loài người:
+1) Vượn người
+2) Người khéo léo (Homo habilis)
+3) Người đứng thẳng (Homo erectus)
+4) Người hiện đại (Homo sapiens)
+E: Từ vượn người đến người hiện đại.

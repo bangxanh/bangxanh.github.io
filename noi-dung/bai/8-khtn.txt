@@ -2,6 +2,71 @@
 # 8 | khtn | Khoa học tự nhiên 8
 ## Mở đầu
 ### Bài 1. Sử dụng một số hóa chất, thiết bị cơ bản trong phòng thí nghiệm
+// @soan
+> Bước vào phòng thí nghiệm, điều đầu tiên cần học không phải là pha chế mà là… đọc nhãn hóa chất!
+MT: Nắm được: nhận biết hóa chất và quy tắc sử dụng an toàn; một số dụng cụ, thiết bị.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nhận biết hóa chất và quy tắc sử dụng an toàn
+- Hóa chất đựng trong lọ kín **có dán nhãn**; không dùng hóa chất mất nhãn.
+- Không ngửi trực tiếp, không nếm, không dùng tay lấy hóa chất; hóa chất dùng xong **không đổ lại** bình chứa.
+HINH: 8-khtn/b1-1.svg | Đun nóng hóa chất trong ống nghiệm.
+LT: 2. Một số dụng cụ, thiết bị
+- Khi đun ống nghiệm: hơ nóng đều, để **nghiêng khoảng 60°**, miệng ống hướng về nơi không có người. Lấy chất lỏng bằng **ống hút nhỏ giọt**, chất rắn bằng **thìa**.
+LT: 3. Ghi nhớ nhanh
+- **Nhãn hóa chất**: cho biết tên, công thức, nồng độ, cảnh báo nguy hiểm.
+- **Ống nghiệm**: chứa lượng nhỏ hóa chất để làm thí nghiệm.
+- **Đèn cồn**: đun nóng, tắt bằng cách đậy nắp.
+- **Máy đo pH**: xác định pH của dung dịch.
+- **Ampe kế, vôn kế**: đo cường độ dòng điện, hiệu điện thế.
+- **Kính bảo hộ**: bảo vệ mắt khi làm thí nghiệm.
+HINH: 8-khtn/b1-2.svg | Tóm tắt bằng hình: Nhãn hóa chất, Ống nghiệm, Đèn cồn, Máy đo pH, Ampe kế, vôn kế, Kính bảo hộ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhãn hóa chất”? Nêu một ví dụ.
+B: Nhớ lại: Nhãn hóa chất – cho biết tên, công thức, nồng độ, cảnh báo nguy hiểm.
+KQ: Nhãn hóa chất: cho biết tên, công thức, nồng độ, cảnh báo nguy hiểm.
+GN: Nhãn hóa chất: cho biết tên, công thức, nồng độ, cảnh báo nguy hiểm.
+GN: Ống nghiệm: chứa lượng nhỏ hóa chất để làm thí nghiệm.
+GN: Đèn cồn: đun nóng, tắt bằng cách đậy nắp.
+Q: mc | Tắt đèn cồn đúng cách là
+A) thổi bằng miệng
+B) đậy nắp đèn *
+C) đổ nước vào
+D) dùng tay bóp bấc
+E: Đậy nắp làm lửa thiếu oxygen nên tắt an toàn.
+Q: mc | Khi bị acid bắn vào tay, việc đầu tiên cần làm là
+A) lau bằng giấy khô rồi thôi
+B) bôi kem
+C) đợi tự khô
+D) rửa ngay dưới vòi nước sạch nhiều lần *
+E: Rửa nước để làm loãng, trôi acid, rồi báo giáo viên.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhãn hóa chất | cho biết tên, công thức, nồng độ, cảnh báo nguy hiểm
+2) Ampe kế, vôn kế | đo cường độ dòng điện, hiệu điện thế
+3) Đèn cồn | đun nóng, tắt bằng cách đậy nắp
+4) Máy đo pH | xác định pH của dung dịch
+5) Ống nghiệm | chứa lượng nhỏ hóa chất để làm thí nghiệm
+E: Nhãn hóa chất – cho biết tên, công thức, nồng độ, cảnh báo nguy hiểm; Ampe kế, vôn kế – đo cường độ dòng điện, hiệu điện thế; Đèn cồn – đun nóng, tắt bằng cách đậy nắp; Máy đo pH – xác định pH của dung dịch; Ống nghiệm – chứa lượng nhỏ hóa chất để làm thí nghiệm.
+Q: tf | Đúng hay sai?
+a) Kính bảo hộ: xác định pH của dung dịch. | S
+b) Nhãn hóa chất: cho biết tên, công thức, nồng độ, cảnh báo nguy hiểm. | Đ
+c) Ampe kế, vôn kế: đo cường độ dòng điện, hiệu điện thế. | Đ
+d) Đèn cồn: cho biết tên, công thức, nồng độ, cảnh báo nguy hiểm. | S
+E: Sửa lại – Kính bảo hộ: bảo vệ mắt khi làm thí nghiệm; Đèn cồn: đun nóng, tắt bằng cách đậy nắp.
+Q: sa | Dụng cụ nào dùng để đo hiệu điện thế?
+ANS: vôn kế
+E: Ampe kế đo cường độ dòng điện, vôn kế đo hiệu điện thế.
+Q: ord | Sắp xếp theo đúng thứ tự – Đun nóng hóa chất trong ống nghiệm:
+1) Kẹp ống nghiệm ở khoảng 1/3 ống tính từ miệng
+2) Hơ nóng đều ống nghiệm
+3) Đun tập trung ở đáy ống, để nghiêng khoảng 60°
+4) Tắt đèn cồn bằng cách đậy nắp
+E: Hơ đều trước để ống không bị nứt.
+
 ## Chương I. Phản ứng hóa học
 ### Bài 2. Phản ứng hóa học
 > Sắt bị gỉ, gas cháy, thức ăn bị chua… đều là phản ứng hóa học: các nguyên tử sắp xếp lại để tạo thành chất mới.
@@ -75,21 +140,888 @@ TC: Chỉ đúng giai đoạn biến đổi hóa học, nêu sản phẩm | 1
 TC: Kết luận đầy đủ | 1
 
 ### Bài 3. Mol và tỉ khối chất khí
+// @soan
+> Không thể đếm từng phân tử nước, nhưng cân 18 gam nước là ta có ngay 1 mol!
+MT: Nắm được: mol và khối lượng mol; thể tích mol và tỉ khối của chất khí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Mol và khối lượng mol
+- **1 mol** chứa **6,022·10²³** hạt (số Avogadro). Khối lượng mol (g/mol) có **trị số bằng** khối lượng nguyên tử, phân tử (amu).
+- **n = m/M ; m = n·M**.
+LT: 2. Thể tích mol và tỉ khối của chất khí
+- Ở điều kiện chuẩn (25°C, 1 bar), 1 mol khí bất kì chiếm **24,79 lít**: **V = n·24,79**.
+- **d(A/B) = M_A/M_B**; so với không khí: **d = M_A/29**.
+LT: 3. Ghi nhớ nhanh
+- **Mol**: lượng chất chứa 6,022·10²³ nguyên tử hoặc phân tử.
+- **Khối lượng mol M**: khối lượng của 1 mol chất, đơn vị g/mol.
+- **Số mol theo khối lượng**: n bằng m chia M.
+- **Số mol khí ở đkc**: n bằng V chia 24,79 (25°C, 1 bar).
+- **Tỉ khối khí**: d(A/B) bằng M(A) chia M(B).
+HINH: 8-khtn/b3-1.svg | Tóm tắt bằng hình: Mol, Khối lượng mol M, Số mol theo khối lượng, Số mol khí ở đkc, Tỉ khối khí.
+DB: Dạng 1. Tính số mol, khối lượng, thể tích
+- Tính M của chất.
+- Dùng n = m/M hoặc n = V/24,79.
+VD: Tính số mol của 9 gam nước (H = 1, O = 16).
+B: M(H₂O) = 18 g/mol.
+B: n = 9/18.
+KQ: 0,5 mol.
+VD: Tính thể tích (đkc) của 0,2 mol khí CO₂.
+B: V = 0,2·24,79.
+KQ: 4,958 lít.
+GN: Mol: lượng chất chứa 6,022·10²³ nguyên tử hoặc phân tử.
+GN: Khối lượng mol M: khối lượng của 1 mol chất, đơn vị g/mol.
+GN: Số mol theo khối lượng: n bằng m chia M.
+Q: mc | Khí nào nhẹ hơn không khí?
+A) CO₂ (M = 44)
+B) O₂ (M = 32)
+C) NH₃ (M = 17) *
+D) SO₂ (M = 64)
+E: 17 < 29.
+Q: mc | Khối lượng mol của CaCO₃ (Ca = 40, C = 12, O = 16) là
+A) 68 g/mol
+B) 100 g/mol *
+C) 84 g/mol
+D) 50 g/mol
+E: 40 + 12 + 48 = 100.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Khối lượng mol M | khối lượng của 1 mol chất, đơn vị g/mol
+2) Mol | lượng chất chứa 6,022·10²³ nguyên tử hoặc phân tử
+3) Tỉ khối khí | d(A/B) bằng M(A) chia M(B)
+4) Số mol khí ở đkc | n bằng V chia 24,79 (25°C, 1 bar)
+5) Số mol theo khối lượng | n bằng m chia M
+E: Khối lượng mol M – khối lượng của 1 mol chất, đơn vị g/mol; Mol – lượng chất chứa 6,022·10²³ nguyên tử hoặc phân tử; Tỉ khối khí – d(A/B) bằng M(A) chia M(B); Số mol khí ở đkc – n bằng V chia 24,79 (25°C, 1 bar); Số mol theo khối lượng – n bằng m chia M.
+Q: tf | Đúng hay sai?
+a) Tỉ khối khí: d(A/B) bằng M(A) chia M(B). | Đ
+b) Khối lượng mol M: d(A/B) bằng M(A) chia M(B). | S
+c) Số mol theo khối lượng: d(A/B) bằng M(A) chia M(B). | S
+d) Số mol khí ở đkc: n bằng V chia 24,79 (25°C, 1 bar). | Đ
+E: Sửa lại – Khối lượng mol M: khối lượng của 1 mol chất, đơn vị g/mol; Số mol theo khối lượng: n bằng m chia M.
+Q: sa | Một chất có khối lượng mol 44 g/mol. Tính khối lượng (gam) của 0,8 mol chất đó.
+ANS: 35,2
+E: m = n·M = 0,8 · 44 = 35,2 (g).
+Q: sa | Một chất có khối lượng mol 98 g/mol. Tính khối lượng (gam) của 0,8 mol chất đó.
+ANS: 78,4
+E: m = n·M = 0,8 · 98 = 78,4 (g).
+Q: sa | Tính số mol có trong 22,4 gam chất có khối lượng mol 56 g/mol.
+ANS: 0,4
+E: n = 22,4 : 56 = 0,4 (mol).
+
 ### Bài 4. Dung dịch và nồng độ
+// @soan
+> Nước muối nhạt hay mặn? Nồng độ là con số trả lời.
+MT: Nắm được: dung dịch, độ tan; nồng độ dung dịch.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dung dịch, độ tan
+- **S = m(chất tan)·100/m(nước)**. Đa số chất rắn tan nhiều hơn khi nhiệt độ tăng.
+LT: 2. Nồng độ dung dịch
+- **C% = m(ct)/m(dd)·100%**; **C_M = n/V** (mol/L, kí hiệu M). m(dd) = m(ct) + m(dm).
+LT: 3. Ghi nhớ nhanh
+- **Dung dịch**: hỗn hợp đồng nhất của chất tan và dung môi.
+- **Độ tan S**: số gam chất tan hòa tan trong 100 gam nước để tạo dung dịch bão hòa.
+- **Nồng độ phần trăm**: C% bằng khối lượng chất tan chia khối lượng dung dịch, nhân 100%.
+- **Nồng độ mol**: C_M bằng số mol chất tan chia thể tích dung dịch (lít).
+- **Dung dịch bão hòa**: không thể hòa tan thêm chất tan ở nhiệt độ đó.
+HINH: 8-khtn/b4-1.svg | Tóm tắt bằng hình: Dung dịch, Độ tan S, Nồng độ phần trăm, Nồng độ mol, Dung dịch bão hòa.
+DB: Dạng 1. Pha chế dung dịch
+- Tính khối lượng chất tan, dung môi.
+- Cân, đong, hòa tan và khuấy đều.
+VD: Hòa tan 20 g muối vào 180 g nước. Tính C%.
+B: m(dd) = 200 g; C% = 20/200·100%.
+KQ: 10%.
+VD: Hòa tan 0,1 mol NaOH thành 500 mL dung dịch. Tính C_M.
+B: V = 0,5 L; C_M = 0,1/0,5.
+KQ: 0,2 M.
+GN: Dung dịch: hỗn hợp đồng nhất của chất tan và dung môi.
+GN: Độ tan S: số gam chất tan hòa tan trong 100 gam nước để tạo dung dịch bão hòa.
+GN: Nồng độ phần trăm: C% bằng khối lượng chất tan chia khối lượng dung dịch, nhân 100%.
+Q: mc | Công thức tính nồng độ mol là
+A) C_M = n·V
+B) C_M = m/V
+C) C_M = n/V *
+D) C_M = V/n
+E: V tính bằng lít.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Dung dịch | hỗn hợp đồng nhất của chất tan và dung môi
+2) Nồng độ phần trăm | C% bằng khối lượng chất tan chia khối lượng dung dịch, nhân 100%
+3) Nồng độ mol | C_M bằng số mol chất tan chia thể tích dung dịch (lít)
+4) Độ tan S | số gam chất tan hòa tan trong 100 gam nước để tạo dung dịch bão hòa
+5) Dung dịch bão hòa | không thể hòa tan thêm chất tan ở nhiệt độ đó
+E: Dung dịch – hỗn hợp đồng nhất của chất tan và dung môi; Nồng độ phần trăm – C% bằng khối lượng chất tan chia khối lượng dung dịch, nhân 100%; Nồng độ mol – C_M bằng số mol chất tan chia thể tích dung dịch (lít); Độ tan S – số gam chất tan hòa tan trong 100 gam nước để tạo dung dịch bão hòa; Dung dịch bão hòa – không thể hòa tan thêm chất tan ở nhiệt độ đó.
+Q: tf | Đúng hay sai?
+a) Dung dịch bão hòa: không thể hòa tan thêm chất tan ở nhiệt độ đó. | Đ
+b) Dung dịch: hỗn hợp đồng nhất của chất tan và dung môi. | Đ
+c) Nồng độ mol: C% bằng khối lượng chất tan chia khối lượng dung dịch, nhân 100%. | S
+d) Nồng độ phần trăm: số gam chất tan hòa tan trong 100 gam nước để tạo dung dịch bão hòa. | S
+E: Sửa lại – Nồng độ mol: C_M bằng số mol chất tan chia thể tích dung dịch (lít); Nồng độ phần trăm: C% bằng khối lượng chất tan chia khối lượng dung dịch, nhân 100%.
+Q: sa | Tính khối lượng chất tan (gam) có trong 100 gam dung dịch nồng độ 5%.
+ANS: 5
+E: 100 · 5% = 5 (g).
+Q: sa | Tính khối lượng chất tan (gam) có trong 100 gam dung dịch nồng độ 25%.
+ANS: 25
+E: 100 · 25% = 25 (g).
+Q: sa | Tính số mol chất tan trong 500 mL dung dịch nồng độ 0,1 M.
+ANS: 0,05
+E: 500 mL = 0,5 L; n = 0,1 · 0,5 = 0,05 (mol).
+Q: sa | Ở 25°C, 100 g nước hòa tan tối đa 36 g NaCl. Độ tan của NaCl là bao nhiêu (g/100 g nước)?
+ANS: 36
+E: Theo định nghĩa độ tan.
+
 ### Bài 5. Định luật bảo toàn khối lượng và phương trình hóa học
+// @soan
+> Cây nến cháy hết, vật chất có biến mất không? Lavoisier và Lomonosov đã trả lời.
+MT: Nắm được: định luật bảo toàn khối lượng; phương trình hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Định luật bảo toàn khối lượng
+- A + B → C + D thì **m_A + m_B = m_C + m_D**.
+HINH: 8-khtn/b5-1.svg | Các bước lập phương trình hóa học.
+LT: 2. Phương trình hóa học
+- Lập theo ba bước. Tỉ lệ hệ số = **tỉ lệ số mol, số phân tử** các chất.
+LT: 3. Ghi nhớ nhanh
+- **Định luật bảo toàn khối lượng**: tổng khối lượng chất tham gia bằng tổng khối lượng sản phẩm.
+- **Nguyên nhân**: số nguyên tử mỗi nguyên tố không đổi.
+- **Phương trình hóa học**: biểu diễn ngắn gọn phản ứng bằng công thức hóa học.
+- **Hệ số cân bằng**: đặt trước công thức, không thay đổi chỉ số.
+- **Ý nghĩa PTHH**: cho biết tỉ lệ số mol các chất.
+HINH: 8-khtn/b5-2.svg | Tóm tắt bằng hình: Định luật bảo toàn khối lượng, Nguyên nhân, Phương trình hóa học, Hệ số cân bằng, Ý nghĩa PTHH.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đốt 2,4 g Mg trong oxygen thu được 4 g MgO. Tính khối lượng oxygen đã phản ứng.
+B: m(O₂) = 4 − 2,4.
+KQ: 1,6 g.
+VD: Cân bằng: Al + O₂ → Al₂O₃.
+B: Vế phải có 3 O, vế trái 2 O: lấy bội 6 ⇒ 3O₂ và 2Al₂O₃ ⇒ 4Al.
+KQ: 4Al + 3O₂ → 2Al₂O₃.
+GN: Định luật bảo toàn khối lượng: tổng khối lượng chất tham gia bằng tổng khối lượng sản phẩm.
+GN: Nguyên nhân: số nguyên tử mỗi nguyên tố không đổi.
+GN: Phương trình hóa học: biểu diễn ngắn gọn phản ứng bằng công thức hóa học.
+Q: mc | Hệ số cân bằng của H₂ trong phương trình H₂ + O₂ → H₂O là
+A) 1
+B) 3
+C) 2 *
+D) 4
+E: 2H₂ + O₂ → 2H₂O.
+Q: mc | Phương trình nào cân bằng đúng?
+A) Na + Cl₂ → NaCl
+B) 2Na + Cl₂ → 2NaCl *
+C) Na + Cl₂ → 2NaCl
+D) 2Na + 2Cl₂ → 2NaCl
+E: Mỗi vế 2 Na, 2 Cl.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nguyên nhân | số nguyên tử mỗi nguyên tố không đổi
+2) Hệ số cân bằng | đặt trước công thức, không thay đổi chỉ số
+3) Phương trình hóa học | biểu diễn ngắn gọn phản ứng bằng công thức hóa học
+4) Định luật bảo toàn khối lượng | tổng khối lượng chất tham gia bằng tổng khối lượng sản phẩm
+5) Ý nghĩa PTHH | cho biết tỉ lệ số mol các chất
+E: Nguyên nhân – số nguyên tử mỗi nguyên tố không đổi; Hệ số cân bằng – đặt trước công thức, không thay đổi chỉ số; Phương trình hóa học – biểu diễn ngắn gọn phản ứng bằng công thức hóa học; Định luật bảo toàn khối lượng – tổng khối lượng chất tham gia bằng tổng khối lượng sản phẩm; Ý nghĩa PTHH – cho biết tỉ lệ số mol các chất.
+Q: tf | Đúng hay sai?
+a) Định luật bảo toàn khối lượng: tổng khối lượng chất tham gia bằng tổng khối lượng sản phẩm. | Đ
+b) Phương trình hóa học: biểu diễn ngắn gọn phản ứng bằng công thức hóa học. | Đ
+c) Hệ số cân bằng: tổng khối lượng chất tham gia bằng tổng khối lượng sản phẩm. | S
+d) Ý nghĩa PTHH: số nguyên tử mỗi nguyên tố không đổi. | S
+E: Sửa lại – Hệ số cân bằng: đặt trước công thức, không thay đổi chỉ số; Ý nghĩa PTHH: cho biết tỉ lệ số mol các chất.
+Q: sa | Cho 3,1 g chất A phản ứng vừa đủ với 4,5 g chất B tạo thành duy nhất chất C. Tính khối lượng chất C (gam).
+ANS: 7,6
+E: 3,1 + 4,5 = 7,6 (g).
+Q: sa | Trong phương trình Fe + 2HCl → FeCl₂ + H₂, 0,1 mol Fe phản ứng với bao nhiêu mol HCl?
+ANS: 0,2
+E: Tỉ lệ 1 : 2.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước lập phương trình hóa học:
+1) Viết sơ đồ phản ứng với công thức đúng của các chất
+2) Chọn hệ số để cân bằng số nguyên tử mỗi nguyên tố
+3) Viết phương trình hóa học hoàn chỉnh
+E: Không thay đổi chỉ số trong công thức.
+
 ### Bài 6. Tính theo phương trình hóa học
+// @soan
+> Muốn thu được 10 lít khí hydrogen cần bao nhiêu gam kẽm? Phương trình hóa học trả lời.
+MT: Nắm được: tính lượng chất theo phương trình hóa học; hiệu suất phản ứng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tính lượng chất theo phương trình hóa học
+- Dựa vào **tỉ lệ mol** trong phương trình.
+HINH: 8-khtn/b6-1.svg | Các bước tính theo phương trình hóa học.
+LT: 2. Hiệu suất phản ứng
+- **H = m(thực tế)/m(lí thuyết)·100%**. Thực tế H thường nhỏ hơn 100% vì phản ứng không hoàn toàn, hao hụt.
+LT: 3. Ghi nhớ nhanh
+- **Bước 1**: viết phương trình hóa học.
+- **Bước 2**: đổi dữ kiện ra số mol.
+- **Bước 3**: dùng tỉ lệ mol để tính số mol chất cần tìm.
+- **Bước 4**: đổi ra khối lượng hoặc thể tích.
+- **Hiệu suất H**: lượng thực tế chia lượng theo lí thuyết, nhân 100%.
+HINH: 8-khtn/b6-2.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Bước 4, Hiệu suất H.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cho 6,5 g Zn (M = 65) tác dụng hết với HCl. Tính thể tích H₂ (đkc).
+B: Zn + 2HCl → ZnCl₂ + H₂.
+B: n(Zn) = 0,1 mol ⇒ n(H₂) = 0,1 mol.
+B: V = 0,1·24,79.
+KQ: 2,479 lít.
+VD: Nung 10 g CaCO₃ (M = 100) thu được 4,48 g CaO (M = 56). Tính hiệu suất.
+B: CaCO₃ → CaO + CO₂; lí thuyết: 0,1·56 = 5,6 g.
+B: H = 4,48/5,6.
+KQ: 80%.
+GN: Bước 1: viết phương trình hóa học.
+GN: Bước 2: đổi dữ kiện ra số mol.
+GN: Bước 3: dùng tỉ lệ mol để tính số mol chất cần tìm.
+Q: mc | Trong phản ứng 4P + 5O₂ → 2P₂O₅, 0,4 mol P cần bao nhiêu mol O₂?
+A) 0,4
+B) 0,2
+C) 1
+D) 0,5 *
+E: 0,4·5/4 = 0,5.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bước 2 | đổi dữ kiện ra số mol
+2) Bước 1 | viết phương trình hóa học
+3) Hiệu suất H | lượng thực tế chia lượng theo lí thuyết, nhân 100%
+4) Bước 4 | đổi ra khối lượng hoặc thể tích
+5) Bước 3 | dùng tỉ lệ mol để tính số mol chất cần tìm
+E: Bước 2 – đổi dữ kiện ra số mol; Bước 1 – viết phương trình hóa học; Hiệu suất H – lượng thực tế chia lượng theo lí thuyết, nhân 100%; Bước 4 – đổi ra khối lượng hoặc thể tích; Bước 3 – dùng tỉ lệ mol để tính số mol chất cần tìm.
+Q: tf | Đúng hay sai?
+a) Bước 1: viết phương trình hóa học. | Đ
+b) Bước 3: dùng tỉ lệ mol để tính số mol chất cần tìm. | Đ
+c) Hiệu suất H: viết phương trình hóa học. | S
+d) Bước 4: lượng thực tế chia lượng theo lí thuyết, nhân 100%. | S
+E: Sửa lại – Hiệu suất H: lượng thực tế chia lượng theo lí thuyết, nhân 100%; Bước 4: đổi ra khối lượng hoặc thể tích.
+Q: sa | Đốt cháy hoàn toàn 12 g Mg (M = 24) theo phương trình 2Mg + O₂ → 2MgO. Tính khối lượng MgO (M = 40) thu được (gam).
+ANS: 20
+E: n(Mg) = 0,5 mol = n(MgO); m = 0,5 · 40 = 20 (g).
+Q: sa | Đốt cháy hoàn toàn 2,4 g Mg (M = 24) theo phương trình 2Mg + O₂ → 2MgO. Tính khối lượng MgO (M = 40) thu được (gam).
+ANS: 4
+E: n(Mg) = 0,1 mol = n(MgO); m = 0,1 · 40 = 4 (g).
+Q: sa | Theo lí thuyết thu được 20 g sản phẩm, thực tế thu được 17 g. Tính hiệu suất (%).
+ANS: 85
+E: 17/20·100% = 85%.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước tính theo phương trình hóa học:
+1) Viết phương trình hóa học
+2) Tính số mol chất đã biết
+3) Dựa vào phương trình tìm số mol chất cần tính
+4) Tính khối lượng hoặc thể tích
+E: Viết – đổi mol – tỉ lệ – đổi ngược.
+
 ### Bài 7. Tốc độ phản ứng và chất xúc tác
+// @soan
+> Vì sao thức ăn để tủ lạnh lâu hỏng hơn? Vì sao chẻ nhỏ củi thì cháy nhanh hơn?
+MT: Nắm được: khái niệm; các yếu tố ảnh hưởng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- So sánh tốc độ qua **thời gian** phản ứng hoặc **lượng chất** phản ứng, tạo thành trong một khoảng thời gian.
+LT: 2. Các yếu tố ảnh hưởng
+- **Nồng độ, nhiệt độ, diện tích bề mặt tiếp xúc, chất xúc tác**.
+LT: 3. Ghi nhớ nhanh
+- **Tốc độ phản ứng**: đặc trưng cho sự nhanh, chậm của phản ứng hóa học.
+- **Nồng độ tăng**: tốc độ phản ứng tăng.
+- **Nhiệt độ tăng**: tốc độ phản ứng tăng.
+- **Diện tích bề mặt tăng**: tốc độ phản ứng tăng.
+- **Chất xúc tác**: làm tăng tốc độ phản ứng nhưng không bị thay đổi sau phản ứng.
+- **Chất ức chế**: làm giảm tốc độ phản ứng.
+HINH: 8-khtn/b7-1.svg | Tóm tắt bằng hình: Tốc độ phản ứng, Nồng độ tăng, Nhiệt độ tăng, Diện tích bề mặt tăng, Chất xúc tác, Chất ức chế.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao viên thuốc sủi tan nhanh hơn khi nghiền nhỏ và cho vào nước ấm?
+B: Nghiền nhỏ làm tăng diện tích bề mặt tiếp xúc.
+B: Nước ấm làm tăng nhiệt độ.
+KQ: Cả hai yếu tố đều làm tăng tốc độ phản ứng.
+GN: Tốc độ phản ứng: đặc trưng cho sự nhanh, chậm của phản ứng hóa học.
+GN: Nồng độ tăng: tốc độ phản ứng tăng.
+GN: Nhiệt độ tăng: tốc độ phản ứng tăng.
+Q: mc | Bảo quản thịt cá trong tủ lạnh là vận dụng yếu tố
+A) nồng độ
+B) diện tích bề mặt
+C) nhiệt độ *
+D) chất xúc tác
+E: Nhiệt độ thấp làm chậm phản ứng phân hủy.
+Q: mc | MnO₂ làm H₂O₂ phân hủy nhanh hơn nhưng khối lượng MnO₂ không đổi. MnO₂ là
+A) chất phản ứng
+B) sản phẩm
+C) dung môi
+D) chất xúc tác *
+E: Không bị thay đổi sau phản ứng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tốc độ phản ứng | đặc trưng cho sự nhanh, chậm của phản ứng hóa học
+2) Nồng độ tăng | tốc độ phản ứng tăng
+3) Chất xúc tác | làm tăng tốc độ phản ứng nhưng không bị thay đổi sau phản ứng
+4) Chất ức chế | làm giảm tốc độ phản ứng
+E: Tốc độ phản ứng – đặc trưng cho sự nhanh, chậm của phản ứng hóa học; Nồng độ tăng – tốc độ phản ứng tăng; Chất xúc tác – làm tăng tốc độ phản ứng nhưng không bị thay đổi sau phản ứng; Chất ức chế – làm giảm tốc độ phản ứng.
+Q: tf | Đúng hay sai?
+a) Tốc độ phản ứng: làm tăng tốc độ phản ứng nhưng không bị thay đổi sau phản ứng. | S
+b) Chất ức chế: làm giảm tốc độ phản ứng. | Đ
+c) Nhiệt độ tăng: tốc độ phản ứng tăng. | Đ
+d) Diện tích bề mặt tăng: đặc trưng cho sự nhanh, chậm của phản ứng hóa học. | S
+E: Sửa lại – Tốc độ phản ứng: đặc trưng cho sự nhanh, chậm của phản ứng hóa học; Diện tích bề mặt tăng: tốc độ phản ứng tăng.
+Q: sa | Đá vôi dạng bột hay dạng viên phản ứng với HCl nhanh hơn?
+ANS: bột || dạng bột
+E: Diện tích bề mặt của bột lớn hơn.
+
 ## Chương II. Một số hợp chất thông dụng
 ### Bài 8. Acid
+// @soan
+> Vị chua của chanh, giấm, sữa chua đều do một loại chất: acid.
+MT: Nắm được: khái niệm và tính chất; một số acid thông dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm và tính chất
+- Dung dịch acid làm **quỳ tím hóa đỏ**; tác dụng với một số kim loại (Mg, Zn, Fe…) giải phóng **H₂**: Fe + 2HCl → FeCl₂ + H₂.
+HINH: 8-khtn/b8-1.svg | Pha loãng sulfuric acid đặc an toàn.
+LT: 2. Một số acid thông dụng
+- Pha loãng H₂SO₄ đặc: **rót từ từ acid vào nước**, không làm ngược lại vì tỏa nhiệt mạnh gây bắn acid.
+LT: 3. Ghi nhớ nhanh
+- **Acid**: phân tử có H liên kết với gốc acid, tan trong nước tạo ion H⁺.
+- **Quỳ tím**: acid làm quỳ tím chuyển đỏ.
+- **Acid + kim loại**: muối + hydrogen (với nhiều kim loại).
+- **Hydrochloric acid HCl**: tẩy gỉ thép, có trong dịch vị dạ dày.
+- **Sulfuric acid H₂SO₄**: sản xuất phân bón, ắc quy.
+- **Acetic acid CH₃COOH**: có trong giấm ăn.
+HINH: 8-khtn/b8-2.svg | Tóm tắt bằng hình: Acid, Quỳ tím, Acid + kim loại, Hydrochloric acid HCl, Sulfuric acid H₂SO₄, Acetic acid CH₃COOH.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hoàn thành phương trình: Mg + HCl → ?
+B: Mg đẩy H₂ ra khỏi acid tạo muối MgCl₂.
+KQ: Mg + 2HCl → MgCl₂ + H₂.
+GN: Acid: phân tử có H liên kết với gốc acid, tan trong nước tạo ion H⁺.
+GN: Quỳ tím: acid làm quỳ tím chuyển đỏ.
+GN: Acid + kim loại: muối + hydrogen (với nhiều kim loại).
+Q: mc | Dung dịch nào làm quỳ tím chuyển đỏ?
+A) NaOH
+B) NaCl
+C) nước cất
+D) HCl *
+E: HCl là acid.
+Q: mc | Dạ dày của người chứa acid nào?
+A) HCl *
+B) H₂SO₄
+C) HNO₃
+D) CH₃COOH
+E: Trong dịch vị có HCl.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Sulfuric acid H₂SO₄ | sản xuất phân bón, ắc quy
+2) Acid + kim loại | muối + hydrogen (với nhiều kim loại)
+3) Quỳ tím | acid làm quỳ tím chuyển đỏ
+4) Hydrochloric acid HCl | tẩy gỉ thép, có trong dịch vị dạ dày
+5) Acid | phân tử có H liên kết với gốc acid, tan trong nước tạo ion H⁺
+E: Sulfuric acid H₂SO₄ – sản xuất phân bón, ắc quy; Acid + kim loại – muối + hydrogen (với nhiều kim loại); Quỳ tím – acid làm quỳ tím chuyển đỏ; Hydrochloric acid HCl – tẩy gỉ thép, có trong dịch vị dạ dày; Acid – phân tử có H liên kết với gốc acid, tan trong nước tạo ion H⁺.
+Q: tf | Đúng hay sai?
+a) Acetic acid CH₃COOH: tẩy gỉ thép, có trong dịch vị dạ dày. | S
+b) Sulfuric acid H₂SO₄: sản xuất phân bón, ắc quy. | Đ
+c) Hydrochloric acid HCl: sản xuất phân bón, ắc quy. | S
+d) Acid: phân tử có H liên kết với gốc acid, tan trong nước tạo ion H⁺. | Đ
+E: Sửa lại – Acetic acid CH₃COOH: có trong giấm ăn; Hydrochloric acid HCl: tẩy gỉ thép, có trong dịch vị dạ dày.
+Q: sa | Khí nào sinh ra khi cho Zn tác dụng với dung dịch HCl?
+ANS: H₂ || hydrogen || H2
+E: Zn + 2HCl → ZnCl₂ + H₂.
+Q: sa | Cho 5,6 g Fe (M = 56) tác dụng hết với HCl. Tính số mol H₂ sinh ra.
+ANS: 0,1
+E: n(Fe) = 0,1 = n(H₂).
+Q: ord | Sắp xếp theo đúng thứ tự – Pha loãng sulfuric acid đặc an toàn:
+1) Đeo kính, găng tay bảo hộ
+2) Cho nước vào cốc trước
+3) Rót từ từ acid theo đũa thủy tinh vào nước
+4) Khuấy nhẹ cho đều
+E: Luôn cho acid vào nước.
+
 ### Bài 9. Base. Thang pH
+// @soan
+> Xà phòng trơn nhờn, nước vôi làm lành đất chua: thế giới của base.
+MT: Nắm được: khái niệm và tính chất; thang pH.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm và tính chất
+- Base tan (kiềm) và base không tan (Cu(OH)₂, Fe(OH)₃). Base tác dụng với acid tạo **muối và nước**: NaOH + HCl → NaCl + H₂O.
+LT: 2. Thang pH
+- Từ **0 đến 14**: pH < 7 acid; pH = 7 trung tính; pH > 7 base. pH càng nhỏ, độ acid càng mạnh.
+LT: 3. Ghi nhớ nhanh
+- **Base**: phân tử có kim loại liên kết với nhóm OH.
+- **Kiềm**: base tan trong nước: NaOH, KOH, Ca(OH)₂, Ba(OH)₂.
+- **Chất chỉ thị**: kiềm làm quỳ tím hóa xanh, phenolphthalein hóa hồng.
+- **Phản ứng trung hòa**: acid + base → muối + nước.
+- **pH nhỏ hơn 7**: môi trường acid.
+- **pH lớn hơn 7**: môi trường base.
+HINH: 8-khtn/b9-1.svg | Tóm tắt bằng hình: Base, Kiềm, Chất chỉ thị, Phản ứng trung hòa, pH nhỏ hơn 7, pH lớn hơn 7.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đất có pH = 4,5. Cần bón gì để cải tạo?
+B: pH < 7: đất chua.
+B: Bón vôi (CaO, Ca(OH)₂) để trung hòa acid.
+KQ: Bón vôi.
+GN: Base: phân tử có kim loại liên kết với nhóm OH.
+GN: Kiềm: base tan trong nước: NaOH, KOH, Ca(OH)₂, Ba(OH)₂.
+GN: Chất chỉ thị: kiềm làm quỳ tím hóa xanh, phenolphthalein hóa hồng.
+Q: mc | Base nào không tan trong nước?
+A) NaOH
+B) KOH
+C) Cu(OH)₂ *
+D) Ba(OH)₂
+E: Cu(OH)₂ là chất rắn màu xanh lam, không tan.
+Q: mc | Dung dịch có pH = 12 là
+A) acid
+B) base *
+C) trung tính
+D) nước tinh khiết
+E: pH > 7.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) pH lớn hơn 7 | môi trường base
+2) Kiềm | base tan trong nước: NaOH, KOH, Ca(OH)₂, Ba(OH)₂
+3) Base | phân tử có kim loại liên kết với nhóm OH
+4) Chất chỉ thị | kiềm làm quỳ tím hóa xanh, phenolphthalein hóa hồng
+5) Phản ứng trung hòa | acid + base → muối + nước
+E: pH lớn hơn 7 – môi trường base; Kiềm – base tan trong nước: NaOH, KOH, Ca(OH)₂, Ba(OH)₂; Base – phân tử có kim loại liên kết với nhóm OH; Chất chỉ thị – kiềm làm quỳ tím hóa xanh, phenolphthalein hóa hồng; Phản ứng trung hòa – acid + base → muối + nước.
+Q: tf | Đúng hay sai?
+a) pH nhỏ hơn 7: môi trường acid. | Đ
+b) Phản ứng trung hòa: acid + base → muối + nước. | Đ
+c) pH lớn hơn 7: kiềm làm quỳ tím hóa xanh, phenolphthalein hóa hồng. | S
+d) Base: môi trường acid. | S
+E: Sửa lại – pH lớn hơn 7: môi trường base; Base: phân tử có kim loại liên kết với nhóm OH.
+Q: sa | Phenolphthalein chuyển màu gì trong dung dịch NaOH?
+ANS: hồng || màu hồng
+E: Kiềm làm phenolphthalein không màu hóa hồng.
+Q: sa | Cần bao nhiêu mol NaOH để trung hòa 0,2 mol H₂SO₄?
+ANS: 0,4
+E: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O.
+
 ### Bài 10. Oxide
+// @soan
+> Gỉ sắt, vôi sống, khí thải nhà máy – đều là oxide.
+MT: Nắm được: khái niệm, phân loại; tính chất hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, phân loại
+- Oxide tạo từ **kim loại** hoặc **phi kim** với oxygen. Gọi tên: tên nguyên tố (hóa trị) + oxide: Fe₂O₃ – iron(III) oxide.
+LT: 2. Tính chất hóa học
+- CO₂ + Ca(OH)₂ → **CaCO₃** + H₂O (làm đục nước vôi trong). CuO + H₂SO₄ → CuSO₄ + H₂O.
+LT: 3. Ghi nhớ nhanh
+- **Oxide**: hợp chất của hai nguyên tố, trong đó một nguyên tố là oxygen.
+- **Oxide acid**: tác dụng với base tạo muối và nước: CO₂, SO₂.
+- **Oxide base**: tác dụng với acid tạo muối và nước: CaO, Fe₂O₃.
+- **Oxide lưỡng tính**: tác dụng với cả acid và base: Al₂O₃, ZnO.
+- **Oxide trung tính**: không tác dụng với acid, base: CO, N₂O.
+HINH: 8-khtn/b10-1.svg | Tóm tắt bằng hình: Oxide, Oxide acid, Oxide base, Oxide lưỡng tính, Oxide trung tính.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Dẫn khí CO₂ vào nước vôi trong thấy hiện tượng gì? Viết phương trình.
+B: CO₂ là oxide acid, phản ứng với Ca(OH)₂ tạo CaCO₃ không tan.
+KQ: Nước vôi vẩn đục: CO₂ + Ca(OH)₂ → CaCO₃ + H₂O.
+GN: Oxide: hợp chất của hai nguyên tố, trong đó một nguyên tố là oxygen.
+GN: Oxide acid: tác dụng với base tạo muối và nước: CO₂, SO₂.
+GN: Oxide base: tác dụng với acid tạo muối và nước: CaO, Fe₂O₃.
+Q: mc | Chất nào là oxide base?
+A) SO₂
+B) CO₂
+C) CaO *
+D) P₂O₅
+E: CaO tác dụng với acid.
+Q: mc | Oxide nào là oxide lưỡng tính?
+A) Na₂O
+B) Al₂O₃ *
+C) SO₃
+D) CO
+E: Tác dụng với cả acid và kiềm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Oxide | hợp chất của hai nguyên tố, trong đó một nguyên tố là oxygen
+2) Oxide trung tính | không tác dụng với acid, base: CO, N₂O
+3) Oxide acid | tác dụng với base tạo muối và nước: CO₂, SO₂
+4) Oxide lưỡng tính | tác dụng với cả acid và base: Al₂O₃, ZnO
+5) Oxide base | tác dụng với acid tạo muối và nước: CaO, Fe₂O₃
+E: Oxide – hợp chất của hai nguyên tố, trong đó một nguyên tố là oxygen; Oxide trung tính – không tác dụng với acid, base: CO, N₂O; Oxide acid – tác dụng với base tạo muối và nước: CO₂, SO₂; Oxide lưỡng tính – tác dụng với cả acid và base: Al₂O₃, ZnO; Oxide base – tác dụng với acid tạo muối và nước: CaO, Fe₂O₃.
+Q: tf | Đúng hay sai?
+a) Oxide trung tính: không tác dụng với acid, base: CO, N₂O. | Đ
+b) Oxide lưỡng tính: tác dụng với acid tạo muối và nước: CaO, Fe₂O₃. | S
+c) Oxide base: tác dụng với acid tạo muối và nước: CaO, Fe₂O₃. | Đ
+d) Oxide: tác dụng với base tạo muối và nước: CO₂, SO₂. | S
+E: Sửa lại – Oxide lưỡng tính: tác dụng với cả acid và base: Al₂O₃, ZnO; Oxide: hợp chất của hai nguyên tố, trong đó một nguyên tố là oxygen.
+Q: sa | Khí nào làm đục nước vôi trong, có trong hơi thở của người?
+ANS: CO₂ || carbon dioxide || CO2
+E: Tạo kết tủa CaCO₃.
+Q: sa | Tính khối lượng CuO (M = 80) cần để phản ứng với 0,1 mol H₂SO₄ (gam).
+ANS: 8
+E: CuO + H₂SO₄ → CuSO₄ + H₂O: 0,1·80 = 8.
+
 ### Bài 11. Muối
+// @soan
+> Muối đâu chỉ là muối ăn: thạch cao, bột nở, đá vôi cũng là muối!
+MT: Nắm được: khái niệm, tên gọi, tính tan; tính chất và điều chế.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, tên gọi, tính tan
+- Tên muối = tên kim loại (hóa trị) + tên gốc acid: Na₂SO₄ – sodium sulfate. Muối của Na, K, muối nitrate **đều tan**.
+LT: 2. Tính chất và điều chế
+- Fe + CuSO₄ → FeSO₄ + **Cu**; BaCl₂ + Na₂SO₄ → **BaSO₄**↓ + 2NaCl; CaCO₃ + 2HCl → CaCl₂ + H₂O + **CO₂**↑.
+LT: 3. Ghi nhớ nhanh
+- **Muối**: hợp chất tạo thành khi thay ion H⁺ của acid bằng ion kim loại hoặc NH₄⁺.
+- **Muối + kim loại**: muối mới + kim loại mới.
+- **Muối + acid**: muối mới + acid mới (có khí, kết tủa…).
+- **Muối + base**: muối mới + base mới (ít nhất một chất không tan).
+- **Muối + muối**: hai muối mới (ít nhất một chất không tan).
+HINH: 8-khtn/b11-1.svg | Tóm tắt bằng hình: Muối, Muối + kim loại, Muối + acid, Muối + base, Muối + muối.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Ngâm đinh sắt trong dung dịch CuSO₄, hiện tượng gì xảy ra?
+B: Fe đẩy Cu ra khỏi muối: Fe + CuSO₄ → FeSO₄ + Cu.
+KQ: Có lớp kim loại màu đỏ bám trên đinh, màu xanh của dung dịch nhạt dần.
+GN: Muối: hợp chất tạo thành khi thay ion H⁺ của acid bằng ion kim loại hoặc NH₄⁺.
+GN: Muối + kim loại: muối mới + kim loại mới.
+GN: Muối + acid: muối mới + acid mới (có khí, kết tủa…).
+Q: mc | Chất nào là muối?
+A) CaCO₃ *
+B) H₂SO₄
+C) NaOH
+D) SO₂
+E: Kim loại Ca và gốc carbonate.
+Q: mc | Cặp chất nào phản ứng tạo kết tủa trắng?
+A) NaCl và KNO₃
+B) BaCl₂ và H₂SO₄ *
+C) HCl và NaOH
+D) NaCl và K₂SO₄
+E: Tạo BaSO₄ không tan.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Muối + muối | hai muối mới (ít nhất một chất không tan)
+2) Muối + acid | muối mới + acid mới (có khí, kết tủa…)
+3) Muối + base | muối mới + base mới (ít nhất một chất không tan)
+4) Muối + kim loại | muối mới + kim loại mới
+5) Muối | hợp chất tạo thành khi thay ion H⁺ của acid bằng ion kim loại hoặc NH₄⁺
+E: Muối + muối – hai muối mới (ít nhất một chất không tan); Muối + acid – muối mới + acid mới (có khí, kết tủa…); Muối + base – muối mới + base mới (ít nhất một chất không tan); Muối + kim loại – muối mới + kim loại mới; Muối – hợp chất tạo thành khi thay ion H⁺ của acid bằng ion kim loại hoặc NH₄⁺.
+Q: tf | Đúng hay sai?
+a) Muối + kim loại: muối mới + kim loại mới. | Đ
+b) Muối + muối: hai muối mới (ít nhất một chất không tan). | Đ
+c) Muối: muối mới + acid mới (có khí, kết tủa…). | S
+d) Muối + acid: hai muối mới (ít nhất một chất không tan). | S
+E: Sửa lại – Muối: hợp chất tạo thành khi thay ion H⁺ của acid bằng ion kim loại hoặc NH₄⁺; Muối + acid: muối mới + acid mới (có khí, kết tủa…).
+Q: sa | Khí thoát ra khi nhỏ giấm hoặc HCl lên vỏ trứng, đá vôi là khí gì?
+ANS: CO₂ || CO2 || carbon dioxide
+E: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂.
+
 ### Bài 12. Phân bón hóa học
+// @soan
+> Ba chữ N – P – K trên bao phân bón có ý nghĩa gì?
+MT: Nắm được: vai trò và các loại phân bón; sử dụng hợp lí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vai trò và các loại phân bón
+- Nguyên tố **đa lượng**: N, P, K; trung lượng: Ca, Mg, S; vi lượng: Zn, Cu, Mn, B…
+- Phân đạm: urea (NH₂)₂CO, NH₄NO₃; lân: superphosphate; kali: KCl.
+LT: 2. Sử dụng hợp lí
+- Bón thừa gây **ô nhiễm đất, nước**, tồn dư nitrate trong nông sản. Tăng dùng phân hữu cơ, vi sinh.
+LT: 3. Ghi nhớ nhanh
+- **Phân đạm**: cung cấp nguyên tố N, giúp cây xanh tốt, nhiều lá.
+- **Phân lân**: cung cấp P, kích thích ra rễ, ra hoa.
+- **Phân kali**: cung cấp K, tăng sức chống chịu, chất lượng quả.
+- **Phân NPK**: phân hỗn hợp chứa cả N, P, K.
+- **Bón đúng**: đúng loại, đúng lúc, đúng liều, đúng cách.
+HINH: 8-khtn/b12-1.svg | Tóm tắt bằng hình: Phân đạm, Phân lân, Phân kali, Phân NPK, Bón đúng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Trên bao phân ghi NPK 16-16-8. Ý nghĩa là gì?
+B: Các số cho biết tỉ lệ khối lượng của N, P₂O₅, K₂O.
+KQ: 16% N, 16% P₂O₅, 8% K₂O.
+GN: Phân đạm: cung cấp nguyên tố N, giúp cây xanh tốt, nhiều lá.
+GN: Phân lân: cung cấp P, kích thích ra rễ, ra hoa.
+GN: Phân kali: cung cấp K, tăng sức chống chịu, chất lượng quả.
+Q: mc | Cây còi cọc, lá vàng úa thường thiếu
+A) kali
+B) lân
+C) đạm (N) *
+D) vi lượng B
+E: Đạm giúp phát triển lá, thân.
+Q: mc | Urea là loại phân
+A) lân
+B) kali
+C) hỗn hợp NPK
+D) đạm *
+E: Chứa hàm lượng N cao (khoảng 46%).
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phân lân | cung cấp P, kích thích ra rễ, ra hoa
+2) Phân NPK | phân hỗn hợp chứa cả N, P, K
+3) Bón đúng | đúng loại, đúng lúc, đúng liều, đúng cách
+4) Phân kali | cung cấp K, tăng sức chống chịu, chất lượng quả
+5) Phân đạm | cung cấp nguyên tố N, giúp cây xanh tốt, nhiều lá
+E: Phân lân – cung cấp P, kích thích ra rễ, ra hoa; Phân NPK – phân hỗn hợp chứa cả N, P, K; Bón đúng – đúng loại, đúng lúc, đúng liều, đúng cách; Phân kali – cung cấp K, tăng sức chống chịu, chất lượng quả; Phân đạm – cung cấp nguyên tố N, giúp cây xanh tốt, nhiều lá.
+Q: tf | Đúng hay sai?
+a) Phân kali: cung cấp P, kích thích ra rễ, ra hoa. | S
+b) Phân đạm: cung cấp nguyên tố N, giúp cây xanh tốt, nhiều lá. | Đ
+c) Phân lân: cung cấp P, kích thích ra rễ, ra hoa. | Đ
+d) Phân NPK: đúng loại, đúng lúc, đúng liều, đúng cách. | S
+E: Sửa lại – Phân kali: cung cấp K, tăng sức chống chịu, chất lượng quả; Phân NPK: phân hỗn hợp chứa cả N, P, K.
+Q: sa | Tính phần trăm khối lượng N trong NH₄NO₃ (M = 80, N = 14).
+ANS: 35
+E: 2·14/80·100% = 35%.
+
 ## Chương III. Khối lượng riêng và áp suất
 ### Bài 13. Khối lượng riêng
+// @soan
+> Một kg sắt và một kg bông: cái nào chiếm chỗ nhiều hơn? Khối lượng riêng sẽ giải thích.
+MT: Nắm được: khái niệm; đơn vị.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- **D = m/V**; suy ra m = D·V, V = m/D. Trọng lượng riêng d = P/V = 10D.
+LT: 2. Đơn vị
+- 1 g/cm³ = 1 g/mL = **1 000 kg/m³**.
+LT: 3. Ghi nhớ nhanh
+- **Khối lượng riêng D**: khối lượng của một đơn vị thể tích chất đó.
+- **Công thức**: D bằng m chia V.
+- **Đơn vị**: kg/m³, g/cm³ (1 g/cm³ bằng 1 000 kg/m³).
+- **Nước**: có D bằng 1 000 kg/m³.
+- **Nổi hay chìm**: vật có D nhỏ hơn chất lỏng thì nổi.
+HINH: 8-khtn/b13-1.svg | Tóm tắt bằng hình: Khối lượng riêng D, Công thức, Đơn vị, Nước, Nổi hay chìm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Khối gỗ có m = 210 g, V = 300 cm³. Tính D, gỗ nổi hay chìm trong nước?
+B: D = 210/300 = 0,7 g/cm³ < 1 g/cm³.
+KQ: 0,7 g/cm³; gỗ nổi.
+GN: Khối lượng riêng D: khối lượng của một đơn vị thể tích chất đó.
+GN: Công thức: D bằng m chia V.
+GN: Đơn vị: kg/m³, g/cm³ (1 g/cm³ bằng 1 000 kg/m³).
+Q: mc | Công thức tính khối lượng riêng là
+A) D = m·V
+B) D = V/m
+C) D = m/V *
+D) D = P/V
+E: Khối lượng chia thể tích.
+Q: mc | 7,8 g/cm³ bằng
+A) 780 kg/m³
+B) 78 kg/m³
+C) 0,0078 kg/m³
+D) 7 800 kg/m³ *
+E: Nhân với 1 000.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Công thức | D bằng m chia V
+2) Khối lượng riêng D | khối lượng của một đơn vị thể tích chất đó
+3) Nổi hay chìm | vật có D nhỏ hơn chất lỏng thì nổi
+4) Nước | có D bằng 1 000 kg/m³
+5) Đơn vị | kg/m³, g/cm³ (1 g/cm³ bằng 1 000 kg/m³)
+E: Công thức – D bằng m chia V; Khối lượng riêng D – khối lượng của một đơn vị thể tích chất đó; Nổi hay chìm – vật có D nhỏ hơn chất lỏng thì nổi; Nước – có D bằng 1 000 kg/m³; Đơn vị – kg/m³, g/cm³ (1 g/cm³ bằng 1 000 kg/m³).
+Q: tf | Đúng hay sai?
+a) Công thức: kg/m³, g/cm³ (1 g/cm³ bằng 1 000 kg/m³). | S
+b) Đơn vị: kg/m³, g/cm³ (1 g/cm³ bằng 1 000 kg/m³). | Đ
+c) Khối lượng riêng D: có D bằng 1 000 kg/m³. | S
+d) Nổi hay chìm: vật có D nhỏ hơn chất lỏng thì nổi. | Đ
+E: Sửa lại – Công thức: D bằng m chia V; Khối lượng riêng D: khối lượng của một đơn vị thể tích chất đó.
+Q: sa | Một vật bằng kim loại có khối lượng riêng 11,3 g/cm³, thể tích 50 cm³. Tính khối lượng (gam).
+ANS: 565
+E: m = D·V = 11,3 · 50 = 565 (g).
+Q: sa | Một vật bằng kim loại có khối lượng riêng 8,9 g/cm³, thể tích 50 cm³. Tính khối lượng (gam).
+ANS: 445
+E: m = D·V = 8,9 · 50 = 445 (g).
+Q: sa | Dầu ăn nổi trên nước vì khối lượng riêng của dầu lớn hơn hay nhỏ hơn của nước?
+ANS: nhỏ hơn
+E: D nhỏ hơn thì nổi lên trên.
+
 ### Bài 14. Thực hành xác định khối lượng riêng
+// @soan
+> Làm sao đo khối lượng riêng của một viên sỏi méo mó? Bình tràn và cân sẽ giúp.
+MT: Nắm được: xác định D của vật hình hộp và chất lỏng; xác định D của vật không thấm nước, hình dạng bất kì.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Xác định D của vật hình hộp và chất lỏng
+- Khối hộp: đo a, b, c ⇒ V = a·b·c, cân m ⇒ **D = m/V**.
+- Chất lỏng: cân ống đong rỗng m₁, cân ống đong chứa chất lỏng m₂ ⇒ m = m₂ − m₁.
+HINH: 8-khtn/b14-1.svg | Xác định khối lượng riêng của hòn sỏi.
+LT: 2. Xác định D của vật không thấm nước, hình dạng bất kì
+- Đo thể tích nước trước V₁ và sau khi thả vật V₂: **V = V₂ − V₁**.
+LT: 3. Ghi nhớ nhanh
+- **Cân**: đo khối lượng m.
+- **Thước**: đo kích thước vật có dạng hình hộp.
+- **Ống đong**: đo thể tích chất lỏng.
+- **Phương pháp dời nước**: đo thể tích vật rắn không thấm nước, hình dạng bất kì.
+- **Đo nhiều lần**: lấy giá trị trung bình để giảm sai số.
+HINH: 8-khtn/b14-2.svg | Tóm tắt bằng hình: Cân, Thước, Ống đong, Phương pháp dời nước, Đo nhiều lần.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hòn sỏi m = 52 g, V₁ = 60 mL, V₂ = 80 mL. Tính D.
+B: V = 20 mL = 20 cm³; D = 52/20.
+KQ: 2,6 g/cm³.
+GN: Cân: đo khối lượng m.
+GN: Thước: đo kích thước vật có dạng hình hộp.
+GN: Ống đong: đo thể tích chất lỏng.
+Q: mc | Dùng cách dời nước để đo thể tích của
+A) cục đường
+B) viên sỏi *
+C) miếng bông
+D) viên muối
+E: Vật không tan, không thấm nước.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đo nhiều lần | lấy giá trị trung bình để giảm sai số
+2) Ống đong | đo thể tích chất lỏng
+3) Cân | đo khối lượng m
+4) Phương pháp dời nước | đo thể tích vật rắn không thấm nước, hình dạng bất kì
+5) Thước | đo kích thước vật có dạng hình hộp
+E: Đo nhiều lần – lấy giá trị trung bình để giảm sai số; Ống đong – đo thể tích chất lỏng; Cân – đo khối lượng m; Phương pháp dời nước – đo thể tích vật rắn không thấm nước, hình dạng bất kì; Thước – đo kích thước vật có dạng hình hộp.
+Q: tf | Đúng hay sai?
+a) Phương pháp dời nước: đo khối lượng m. | S
+b) Đo nhiều lần: đo thể tích chất lỏng. | S
+c) Thước: đo kích thước vật có dạng hình hộp. | Đ
+d) Ống đong: đo thể tích chất lỏng. | Đ
+E: Sửa lại – Phương pháp dời nước: đo thể tích vật rắn không thấm nước, hình dạng bất kì; Đo nhiều lần: lấy giá trị trung bình để giảm sai số.
+Q: sa | Ống đong có 62 mL nước. Thả hòn đá 40 g vào, mực nước dâng lên 82 mL. Tính khối lượng riêng (g/cm³).
+ANS: 2
+E: V = 82 − 62 = 20 cm³; D = 40/20 = 2.
+Q: sa | Ống đong có 66 mL nước. Thả hòn đá 50 g vào, mực nước dâng lên 91 mL. Tính khối lượng riêng (g/cm³).
+ANS: 2
+E: V = 91 − 66 = 25 cm³; D = 50/25 = 2.
+Q: ord | Sắp xếp theo đúng thứ tự – Xác định khối lượng riêng của hòn sỏi:
+1) Cân khối lượng m của hòn sỏi
+2) Đổ nước vào ống đong, đọc thể tích V₁
+3) Thả nhẹ hòn sỏi chìm hẳn, đọc thể tích V₂
+4) Tính D bằng m chia (V₂ − V₁)
+E: Lặp lại ít nhất 3 lần rồi lấy trung bình.
+
 ### Bài 15. Áp suất trên một bề mặt
+// @soan
+> Vì sao xe tăng nặng không bị lún còn người đi giày cao gót lại lún xuống đất mềm?
+MT: Nắm được: áp lực và áp suất; tăng, giảm áp suất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Áp lực và áp suất
+- **p = F/S** (F: N; S: m²; p: Pa).
+LT: 2. Tăng, giảm áp suất
+- Tăng áp suất: lưỡi dao mỏng, mũi đinh nhọn. Giảm áp suất: đường ray đặt trên tà vẹt, bánh xích.
+LT: 3. Ghi nhớ nhanh
+- **Áp lực**: lực ép có phương vuông góc với mặt bị ép.
+- **Áp suất p**: áp lực trên một đơn vị diện tích bị ép.
+- **Công thức**: p bằng F chia S.
+- **Đơn vị**: pascal: 1 Pa bằng 1 N/m².
+- **Tăng áp suất**: tăng F hoặc giảm S (mài sắc dao, kim nhọn).
+- **Giảm áp suất**: giảm F hoặc tăng S (bánh xích, móng nhà rộng).
+HINH: 8-khtn/b15-1.svg | Tóm tắt bằng hình: Áp lực, Áp suất p, Công thức, Đơn vị, Tăng áp suất, Giảm áp suất.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Người nặng 600 N đứng bằng hai chân, diện tích tiếp xúc 0,03 m². Tính áp suất.
+B: p = 600/0,03.
+KQ: 20 000 Pa.
+GN: Áp lực: lực ép có phương vuông góc với mặt bị ép.
+GN: Áp suất p: áp lực trên một đơn vị diện tích bị ép.
+GN: Công thức: p bằng F chia S.
+Q: mc | Để lưỡi dao sắc hơn, người ta mài mỏng nhằm
+A) giảm diện tích bị ép, tăng áp suất *
+B) tăng diện tích bị ép
+C) giảm áp suất
+D) giảm trọng lượng dao
+E: S nhỏ thì p lớn.
+Q: mc | Đơn vị của áp suất là
+A) N
+B) J
+C) kg
+D) Pa *
+E: 1 Pa = 1 N/m².
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Công thức | p bằng F chia S
+2) Tăng áp suất | tăng F hoặc giảm S (mài sắc dao, kim nhọn)
+3) Áp lực | lực ép có phương vuông góc với mặt bị ép
+4) Đơn vị | pascal: 1 Pa bằng 1 N/m²
+5) Giảm áp suất | giảm F hoặc tăng S (bánh xích, móng nhà rộng)
+E: Công thức – p bằng F chia S; Tăng áp suất – tăng F hoặc giảm S (mài sắc dao, kim nhọn); Áp lực – lực ép có phương vuông góc với mặt bị ép; Đơn vị – pascal: 1 Pa bằng 1 N/m²; Giảm áp suất – giảm F hoặc tăng S (bánh xích, móng nhà rộng).
+Q: tf | Đúng hay sai?
+a) Áp suất p: áp lực trên một đơn vị diện tích bị ép. | Đ
+b) Công thức: tăng F hoặc giảm S (mài sắc dao, kim nhọn). | S
+c) Đơn vị: pascal: 1 Pa bằng 1 N/m². | Đ
+d) Tăng áp suất: áp lực trên một đơn vị diện tích bị ép. | S
+E: Sửa lại – Công thức: p bằng F chia S; Tăng áp suất: tăng F hoặc giảm S (mài sắc dao, kim nhọn).
+Q: sa | Một vật tác dụng áp lực 600 N lên diện tích 0,2 m². Tính áp suất (Pa).
+ANS: 3000
+E: p = 600 : 0,2 = 3000 (Pa).
+Q: sa | Một vật tác dụng áp lực 600 N lên diện tích 0,4 m². Tính áp suất (Pa).
+ANS: 1500
+E: p = 600 : 0,4 = 1500 (Pa).
+Q: sa | Áp lực 50 N lên diện tích 0,01 m² gây áp suất bao nhiêu Pa?
+ANS: 5000
+E: 50/0,01 = 5 000.
+
 ### Bài 16. Áp suất chất lỏng. Áp suất khí quyển
+// @soan
+> Lặn càng sâu tai càng đau; hút hết không khí trong hộp sữa, vỏ hộp bẹp lại. Vì sao?
+MT: Nắm được: áp suất chất lỏng; áp suất khí quyển.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Áp suất chất lỏng
+- Ở **cùng độ sâu**, áp suất bằng nhau; càng **sâu** áp suất càng lớn.
+- Máy thủy lực: **F₂/F₁ = S₂/S₁**.
+LT: 2. Áp suất khí quyển
+- Ứng dụng: giác mút, bình xịt, tàu đệm khí. Khi lên cao nhanh bị **ù tai** do chênh lệch áp suất.
+LT: 3. Ghi nhớ nhanh
+- **Áp suất chất lỏng**: tác dụng theo mọi hướng, tăng theo độ sâu.
+- **Truyền áp suất**: chất lỏng truyền nguyên vẹn áp suất theo mọi hướng (máy thủy lực).
+- **Áp suất khí quyển**: lớp không khí quanh Trái Đất tác dụng lên mọi vật.
+- **Độ lớn**: áp suất khí quyển ở mực nước biển khoảng 101 300 Pa (760 mmHg).
+- **Lên cao**: áp suất khí quyển giảm.
+HINH: 8-khtn/b16-1.svg | Tóm tắt bằng hình: Áp suất chất lỏng, Truyền áp suất, Áp suất khí quyển, Độ lớn, Lên cao.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Máy thủy lực có S₁ = 2 cm², S₂ = 100 cm². Tác dụng F₁ = 200 N, tính F₂.
+B: F₂ = F₁·S₂/S₁ = 200·50.
+KQ: 10 000 N.
+GN: Áp suất chất lỏng: tác dụng theo mọi hướng, tăng theo độ sâu.
+GN: Truyền áp suất: chất lỏng truyền nguyên vẹn áp suất theo mọi hướng (máy thủy lực).
+GN: Áp suất khí quyển: lớp không khí quanh Trái Đất tác dụng lên mọi vật.
+Q: mc | Đáy đập nước xây dày hơn đỉnh đập vì
+A) để đẹp
+B) nước ở đáy lạnh hơn
+C) càng sâu áp suất nước càng lớn *
+D) tiết kiệm vật liệu
+E: Áp suất tăng theo độ sâu.
+Q: mc | Hiện tượng do áp suất khí quyển gây ra là
+A) vật rơi xuống đất
+B) giác mút bám chặt vào kính *
+C) nam châm hút sắt
+D) nước sôi
+E: Áp suất bên ngoài lớn hơn bên trong.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Áp suất chất lỏng | tác dụng theo mọi hướng, tăng theo độ sâu
+2) Áp suất khí quyển | lớp không khí quanh Trái Đất tác dụng lên mọi vật
+3) Lên cao | áp suất khí quyển giảm
+4) Truyền áp suất | chất lỏng truyền nguyên vẹn áp suất theo mọi hướng (máy thủy lực)
+5) Độ lớn | áp suất khí quyển ở mực nước biển khoảng 101 300 Pa (760 mmHg)
+E: Áp suất chất lỏng – tác dụng theo mọi hướng, tăng theo độ sâu; Áp suất khí quyển – lớp không khí quanh Trái Đất tác dụng lên mọi vật; Lên cao – áp suất khí quyển giảm; Truyền áp suất – chất lỏng truyền nguyên vẹn áp suất theo mọi hướng (máy thủy lực); Độ lớn – áp suất khí quyển ở mực nước biển khoảng 101 300 Pa (760 mmHg).
+Q: tf | Đúng hay sai?
+a) Độ lớn: áp suất khí quyển ở mực nước biển khoảng 101 300 Pa (760 mmHg). | Đ
+b) Truyền áp suất: áp suất khí quyển giảm. | S
+c) Áp suất chất lỏng: chất lỏng truyền nguyên vẹn áp suất theo mọi hướng (máy thủy lực). | S
+d) Lên cao: áp suất khí quyển giảm. | Đ
+E: Sửa lại – Truyền áp suất: chất lỏng truyền nguyên vẹn áp suất theo mọi hướng (máy thủy lực); Áp suất chất lỏng: tác dụng theo mọi hướng, tăng theo độ sâu.
+Q: sa | Máy thủy lực có pít-tông nhỏ 1 cm², pít-tông lớn 30 cm². Tác dụng lực 200 N lên pít-tông nhỏ, pít-tông lớn nâng được vật có trọng lượng bao nhiêu niutơn?
+ANS: 6 000
+E: F₂ = 200 · 30/1 = 6 000 (N).
+Q: sa | Máy thủy lực có pít-tông nhỏ 5 cm², pít-tông lớn 150 cm². Tác dụng lực 50 N lên pít-tông nhỏ, pít-tông lớn nâng được vật có trọng lượng bao nhiêu niutơn?
+ANS: 1 500
+E: F₂ = 50 · 150/5 = 1 500 (N).
+Q: sa | Càng lên cao áp suất khí quyển tăng hay giảm?
+ANS: giảm
+E: Lớp không khí phía trên mỏng dần.
+
 ### Bài 17. Lực đẩy Archimedes
 > Vì sao con tàu nặng hàng nghìn tấn vẫn nổi trên mặt nước? Câu trả lời nằm ở lực đẩy Archimedes.
 MT: Nêu được phương, chiều và độ lớn của lực đẩy Archimedes.
@@ -161,36 +1093,1813 @@ TC: Lập luận P = F_A và tính đúng d_gỗ = 6000 N/m³ | 1
 
 ## Chương IV. Tác dụng làm quay của lực
 ### Bài 18. Tác dụng làm quay của lực. Moment lực
+// @soan
+> Vì sao tay nắm cửa luôn được gắn xa bản lề?
+MT: Nắm được: lực làm quay vật; moment lực.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Lực làm quay vật
+- Lực tác dụng làm **quay** cánh cửa quanh bản lề, bánh xe quanh trục.
+- Lực có giá **đi qua trục quay** hoặc **song song** với trục thì không làm quay vật.
+LT: 2. Moment lực
+- Lực càng **lớn**, giá của lực càng **xa** trục quay thì tác dụng làm quay (moment lực) càng lớn.
+LT: 3. Ghi nhớ nhanh
+- **Tác dụng làm quay**: lực có giá không song song và không cắt trục quay làm vật quay.
+- **Moment lực**: đặc trưng cho tác dụng làm quay của lực.
+- **Cánh tay đòn**: khoảng cách từ trục quay đến giá của lực.
+- **Tăng moment**: tăng lực hoặc tăng khoảng cách từ giá đến trục quay.
+HINH: 8-khtn/b18-1.svg | Tóm tắt bằng hình: Tác dụng làm quay, Moment lực, Cánh tay đòn, Tăng moment.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao dùng cờ-lê dài dễ vặn đai ốc hơn cờ-lê ngắn?
+B: Cờ-lê dài làm tăng khoảng cách từ trục quay đến giá của lực.
+KQ: Moment lực lớn hơn nên dễ vặn hơn.
+GN: Tác dụng làm quay: lực có giá không song song và không cắt trục quay làm vật quay.
+GN: Moment lực: đặc trưng cho tác dụng làm quay của lực.
+GN: Cánh tay đòn: khoảng cách từ trục quay đến giá của lực.
+Q: mc | Đẩy cửa ở vị trí nào dễ mở nhất?
+A) Sát bản lề
+B) Xa bản lề nhất *
+C) Ở giữa cánh cửa
+D) Mọi vị trí như nhau
+E: Khoảng cách tới trục quay lớn nhất.
+Q: mc | Lực nào không làm quay cánh cửa?
+A) Lực đẩy vuông góc cánh cửa ở tay nắm
+B) Lực có giá đi qua bản lề *
+C) Lực kéo tay nắm
+D) Lực đẩy ở giữa cánh cửa
+E: Moment bằng 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Moment lực | đặc trưng cho tác dụng làm quay của lực
+2) Tác dụng làm quay | lực có giá không song song và không cắt trục quay làm vật quay
+3) Cánh tay đòn | khoảng cách từ trục quay đến giá của lực
+4) Tăng moment | tăng lực hoặc tăng khoảng cách từ giá đến trục quay
+E: Moment lực – đặc trưng cho tác dụng làm quay của lực; Tác dụng làm quay – lực có giá không song song và không cắt trục quay làm vật quay; Cánh tay đòn – khoảng cách từ trục quay đến giá của lực; Tăng moment – tăng lực hoặc tăng khoảng cách từ giá đến trục quay.
+Q: tf | Đúng hay sai?
+a) Moment lực: đặc trưng cho tác dụng làm quay của lực. | Đ
+b) Tác dụng làm quay: đặc trưng cho tác dụng làm quay của lực. | S
+c) Tăng moment: tăng lực hoặc tăng khoảng cách từ giá đến trục quay. | Đ
+d) Cánh tay đòn: đặc trưng cho tác dụng làm quay của lực. | S
+E: Sửa lại – Tác dụng làm quay: lực có giá không song song và không cắt trục quay làm vật quay; Cánh tay đòn: khoảng cách từ trục quay đến giá của lực.
+Q: sa | Đại lượng đặc trưng cho tác dụng làm quay của lực gọi là gì?
+ANS: moment lực || mômen lực || momen lực
+E: Moment lực.
+
 ### Bài 19. Đòn bẩy và ứng dụng
+// @soan
+> “Cho tôi một điểm tựa, tôi sẽ nhấc bổng Trái Đất!” – Archimedes nói về đòn bẩy.
+MT: Nắm được: tác dụng của đòn bẩy; các loại đòn bẩy và ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tác dụng của đòn bẩy
+- Đòn bẩy có thể **đổi hướng** lực và **cho lợi về lực**.
+- Cân bằng: **F₁·d₁ = F₂·d₂**.
+LT: 2. Các loại đòn bẩy và ứng dụng
+- Trong cơ thể: đầu – cổ (loại 1), bàn chân kiễng (loại 2), cẳng tay (loại 2 không cho lợi về lực).
+HINH: 8-khtn/b19-1.svg | Đòn bẩy loại 1: d₂ > d₁ nên F₂ < F₁ (được lợi về lực).
+LT: 3. Ghi nhớ nhanh
+- **Đòn bẩy**: vật rắn quay quanh một trục cố định (điểm tựa O).
+- **Loại 1**: điểm tựa nằm giữa hai lực: kéo, bập bênh.
+- **Loại 2**: vật nằm giữa điểm tựa và lực tác dụng: xe cút kít, kìm bóc vỏ hạt.
+- **Loại 2 không lợi về lực**: lực tác dụng nằm giữa điểm tựa và vật: nhíp, cẳng tay.
+- **Lợi về lực**: khi cánh tay đòn của lực tác dụng dài hơn của vật.
+HINH: 8-khtn/b19-2.svg | Tóm tắt bằng hình: Đòn bẩy, Loại 1, Loại 2, Loại 2 không lợi về lực, Lợi về lực.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Bập bênh: bạn A nặng 300 N ngồi cách trục 1,5 m. Bạn B nặng 450 N phải ngồi cách trục bao nhiêu để thăng bằng?
+B: 300·1,5 = 450·d.
+B: d = 450/450.
+KQ: 1 m.
+GN: Đòn bẩy: vật rắn quay quanh một trục cố định (điểm tựa O).
+GN: Loại 1: điểm tựa nằm giữa hai lực: kéo, bập bênh.
+GN: Loại 2: vật nằm giữa điểm tựa và lực tác dụng: xe cút kít, kìm bóc vỏ hạt.
+Q: mc | Dụng cụ nào là đòn bẩy loại 1?
+A) Xe cút kít
+B) Nhíp
+C) Kéo cắt giấy *
+D) Kẹp gắp đá
+E: Điểm tựa ở giữa hai lực.
+Q: mc | Muốn bẩy hòn đá dễ hơn, ta nên
+A) đặt điểm tựa xa hòn đá
+B) đặt điểm tựa gần hòn đá *
+C) dùng đòn ngắn hơn
+D) đẩy sát điểm tựa
+E: d của vật ngắn, d của lực dài.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đòn bẩy | vật rắn quay quanh một trục cố định (điểm tựa O)
+2) Loại 2 không lợi về lực | lực tác dụng nằm giữa điểm tựa và vật: nhíp, cẳng tay
+3) Loại 2 | vật nằm giữa điểm tựa và lực tác dụng: xe cút kít, kìm bóc vỏ hạt
+4) Lợi về lực | khi cánh tay đòn của lực tác dụng dài hơn của vật
+5) Loại 1 | điểm tựa nằm giữa hai lực: kéo, bập bênh
+E: Đòn bẩy – vật rắn quay quanh một trục cố định (điểm tựa O); Loại 2 không lợi về lực – lực tác dụng nằm giữa điểm tựa và vật: nhíp, cẳng tay; Loại 2 – vật nằm giữa điểm tựa và lực tác dụng: xe cút kít, kìm bóc vỏ hạt; Lợi về lực – khi cánh tay đòn của lực tác dụng dài hơn của vật; Loại 1 – điểm tựa nằm giữa hai lực: kéo, bập bênh.
+Q: tf | Đúng hay sai?
+a) Loại 2: khi cánh tay đòn của lực tác dụng dài hơn của vật. | S
+b) Loại 1: vật nằm giữa điểm tựa và lực tác dụng: xe cút kít, kìm bóc vỏ hạt. | S
+c) Lợi về lực: khi cánh tay đòn của lực tác dụng dài hơn của vật. | Đ
+d) Đòn bẩy: vật rắn quay quanh một trục cố định (điểm tựa O). | Đ
+E: Sửa lại – Loại 2: vật nằm giữa điểm tựa và lực tác dụng: xe cút kít, kìm bóc vỏ hạt; Loại 1: điểm tựa nằm giữa hai lực: kéo, bập bênh.
+Q: sa | Đòn bẩy có vật nặng 100 N cách điểm tựa 10 cm. Đặt lực cách điểm tựa 40 cm về phía bên kia. Cần lực bao nhiêu niutơn để cân bằng?
+ANS: 25
+E: F · 40 = 100 · 10 ⇒ F = 25 (N).
+Q: sa | Đòn bẩy có vật nặng 300 N cách điểm tựa 10 cm. Đặt lực cách điểm tựa 50 cm về phía bên kia. Cần lực bao nhiêu niutơn để cân bằng?
+ANS: 60
+E: F · 50 = 300 · 10 ⇒ F = 60 (N).
+
 ## Chương V. Điện
 ### Bài 20. Hiện tượng nhiễm điện do cọ xát
+// @soan
+> Chải tóc ngày hanh khô, tóc bay theo lược. Tĩnh điện đấy!
+MT: Nắm được: sự nhiễm điện do cọ xát; vật dẫn điện, vật cách điện và hiện tượng liên quan.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự nhiễm điện do cọ xát
+- Vật nhận thêm electron **nhiễm điện âm**, vật mất bớt electron **nhiễm điện dương**.
+LT: 2. Vật dẫn điện, vật cách điện và hiện tượng liên quan
+- Sét là sự **phóng điện** giữa đám mây với đám mây hoặc mặt đất. Xe chở xăng có **dây xích** kéo lê để truyền điện tích xuống đất.
+LT: 3. Ghi nhớ nhanh
+- **Nhiễm điện do cọ xát**: vật cách điện bị cọ xát có thể hút vật nhẹ.
+- **Hai loại điện tích**: dương và âm.
+- **Cùng dấu**: đẩy nhau.
+- **Khác dấu**: hút nhau.
+- **Giải thích**: electron dịch chuyển từ vật này sang vật khác.
+HINH: 8-khtn/b20-1.svg | Tóm tắt bằng hình: Nhiễm điện do cọ xát, Hai loại điện tích, Cùng dấu, Khác dấu, Giải thích.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cọ xát thanh thủy tinh vào lụa, thanh thủy tinh nhiễm điện dương. Lụa nhiễm điện gì? Vì sao?
+B: Electron chuyển từ thủy tinh sang lụa.
+KQ: Lụa nhiễm điện âm vì nhận thêm electron.
+GN: Nhiễm điện do cọ xát: vật cách điện bị cọ xát có thể hút vật nhẹ.
+GN: Hai loại điện tích: dương và âm.
+GN: Cùng dấu: đẩy nhau.
+Q: mc | Hai vật nhiễm điện cùng dấu đặt gần nhau thì
+A) hút nhau
+B) không tương tác
+C) đẩy nhau *
+D) trung hòa
+E: Cùng dấu đẩy, khác dấu hút.
+Q: mc | Cánh quạt điện bám nhiều bụi vì
+A) có keo dính
+B) quạt nóng
+C) cọ xát với không khí nên nhiễm điện, hút bụi *
+D) bụi nặng
+E: Nhiễm điện do cọ xát.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Khác dấu | hút nhau
+2) Giải thích | electron dịch chuyển từ vật này sang vật khác
+3) Hai loại điện tích | dương và âm
+4) Cùng dấu | đẩy nhau
+5) Nhiễm điện do cọ xát | vật cách điện bị cọ xát có thể hút vật nhẹ
+E: Khác dấu – hút nhau; Giải thích – electron dịch chuyển từ vật này sang vật khác; Hai loại điện tích – dương và âm; Cùng dấu – đẩy nhau; Nhiễm điện do cọ xát – vật cách điện bị cọ xát có thể hút vật nhẹ.
+Q: tf | Đúng hay sai?
+a) Hai loại điện tích: hút nhau. | S
+b) Cùng dấu: đẩy nhau. | Đ
+c) Nhiễm điện do cọ xát: vật cách điện bị cọ xát có thể hút vật nhẹ. | Đ
+d) Khác dấu: electron dịch chuyển từ vật này sang vật khác. | S
+E: Sửa lại – Hai loại điện tích: dương và âm; Khác dấu: hút nhau.
+Q: sa | Vật mất bớt electron thì nhiễm điện gì?
+ANS: dương || điện dương || điện tích dương
+E: Thiếu điện tích âm nên mang điện dương.
+
 ### Bài 21. Dòng điện, nguồn điện
+// @soan
+> Dòng nước chảy trong ống, dòng điện tích chuyển động có hướng trong dây dẫn.
+MT: Nắm được: dòng điện, nguồn điện; vật dẫn điện và vật cách điện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dòng điện, nguồn điện
+- Nguồn điện: pin, ắc quy, pin mặt trời, máy phát điện; có **cực dương (+)** và **cực âm (−)**.
+LT: 2. Vật dẫn điện và vật cách điện
+- Vật dẫn điện có **hạt mang điện tự do**; vật cách điện hầu như không có.
+LT: 3. Ghi nhớ nhanh
+- **Dòng điện**: dòng chuyển dời có hướng của các hạt mang điện.
+- **Trong kim loại**: là dòng chuyển dời có hướng của electron tự do.
+- **Nguồn điện**: cung cấp dòng điện lâu dài, có hai cực dương và âm.
+- **Vật dẫn điện**: cho dòng điện đi qua: đồng, nhôm, dung dịch muối.
+- **Vật cách điện**: không cho dòng điện đi qua: nhựa, sứ, cao su.
+HINH: 8-khtn/b21-1.svg | Tóm tắt bằng hình: Dòng điện, Trong kim loại, Nguồn điện, Vật dẫn điện, Vật cách điện.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao lõi dây điện làm bằng đồng, vỏ bọc bằng nhựa?
+B: Đồng dẫn điện tốt; nhựa cách điện giúp an toàn.
+KQ: Để dẫn điện tốt và tránh điện giật.
+GN: Dòng điện: dòng chuyển dời có hướng của các hạt mang điện.
+GN: Trong kim loại: là dòng chuyển dời có hướng của electron tự do.
+GN: Nguồn điện: cung cấp dòng điện lâu dài, có hai cực dương và âm.
+Q: mc | Vật nào là vật dẫn điện?
+A) Ruột bút chì *
+B) Thước nhựa
+C) Thanh gỗ khô
+D) Miếng sứ
+E: Than chì dẫn điện.
+Q: mc | Nguồn điện nào là nguồn pin?
+A) Pin con thỏ *
+B) Bóng đèn
+C) Dây đồng
+D) Công tắc
+E: Pin cung cấp dòng điện.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nguồn điện | cung cấp dòng điện lâu dài, có hai cực dương và âm
+2) Trong kim loại | là dòng chuyển dời có hướng của electron tự do
+3) Vật dẫn điện | cho dòng điện đi qua: đồng, nhôm, dung dịch muối
+4) Vật cách điện | không cho dòng điện đi qua: nhựa, sứ, cao su
+5) Dòng điện | dòng chuyển dời có hướng của các hạt mang điện
+E: Nguồn điện – cung cấp dòng điện lâu dài, có hai cực dương và âm; Trong kim loại – là dòng chuyển dời có hướng của electron tự do; Vật dẫn điện – cho dòng điện đi qua: đồng, nhôm, dung dịch muối; Vật cách điện – không cho dòng điện đi qua: nhựa, sứ, cao su; Dòng điện – dòng chuyển dời có hướng của các hạt mang điện.
+Q: tf | Đúng hay sai?
+a) Vật dẫn điện: cho dòng điện đi qua: đồng, nhôm, dung dịch muối. | Đ
+b) Nguồn điện: không cho dòng điện đi qua: nhựa, sứ, cao su. | S
+c) Trong kim loại: là dòng chuyển dời có hướng của electron tự do. | Đ
+d) Dòng điện: cung cấp dòng điện lâu dài, có hai cực dương và âm. | S
+E: Sửa lại – Nguồn điện: cung cấp dòng điện lâu dài, có hai cực dương và âm; Dòng điện: dòng chuyển dời có hướng của các hạt mang điện.
+Q: sa | Hạt mang điện chuyển động có hướng trong dây kim loại là hạt gì?
+ANS: electron || êlectron
+E: Electron tự do.
+
 ### Bài 22. Mạch điện đơn giản
+// @soan
+> Sơ đồ mạch điện là “ngôn ngữ chung” của thợ điện khắp thế giới.
+MT: Nắm được: mạch điện và sơ đồ mạch điện; công dụng của một số thiết bị.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Mạch điện và sơ đồ mạch điện
+- Mạch gồm **nguồn, dây dẫn, công tắc, thiết bị tiêu thụ**. Mạch **kín** mới có dòng điện.
+HINH: 8-khtn/b22-1.svg | Sơ đồ mạch điện gồm nguồn, công tắc và bóng đèn (mạch đang hở, đèn không sáng).
+LT: 2. Công dụng của một số thiết bị
+- Cầu chì, cầu dao tự động **bảo vệ** mạch; rơ-le **tự động điều khiển**; chuông điện **báo hiệu**.
+LT: 3. Ghi nhớ nhanh
+- **Sơ đồ mạch điện**: dùng kí hiệu quy ước để biểu diễn mạch điện.
+- **Chiều dòng điện quy ước**: từ cực dương qua vật dẫn, dụng cụ điện về cực âm của nguồn.
+- **Cầu chì**: ngắt mạch khi dòng điện quá lớn.
+- **Rơ-le**: công tắc điện tự động đóng ngắt.
+- **Cầu dao tự động (aptomat)**: tự ngắt khi quá tải, ngắn mạch.
+- **Chuông điện**: phát âm thanh báo hiệu.
+HINH: 8-khtn/b22-2.svg | Tóm tắt bằng hình: Sơ đồ mạch điện, Chiều dòng điện quy ước, Cầu chì, Rơ-le, Cầu dao tự động (aptomat), Chuông điện.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đèn pin không sáng dù pin còn tốt. Nêu hai nguyên nhân có thể.
+B: Mạch bị hở: công tắc hỏng, dây đứt, tiếp xúc kém.
+B: Bóng đèn bị hỏng.
+KQ: Mạch hở hoặc đèn hỏng.
+GN: Sơ đồ mạch điện: dùng kí hiệu quy ước để biểu diễn mạch điện.
+GN: Chiều dòng điện quy ước: từ cực dương qua vật dẫn, dụng cụ điện về cực âm của nguồn.
+GN: Cầu chì: ngắt mạch khi dòng điện quá lớn.
+Q: mc | Theo quy ước, dòng điện trong mạch kín có chiều
+A) từ cực âm đến cực dương ở mạch ngoài
+B) tùy ý
+C) từ cực dương qua dụng cụ điện đến cực âm *
+D) từ công tắc đến đèn
+E: Quy ước quốc tế.
+Q: mc | Thiết bị nào tự ngắt mạch khi có sự cố quá tải?
+A) Cầu dao tự động *
+B) Bóng đèn
+C) Ổ cắm
+D) Dây dẫn
+E: Aptomat ngắt khi dòng quá lớn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chuông điện | phát âm thanh báo hiệu
+2) Cầu chì | ngắt mạch khi dòng điện quá lớn
+3) Sơ đồ mạch điện | dùng kí hiệu quy ước để biểu diễn mạch điện
+4) Rơ-le | công tắc điện tự động đóng ngắt
+5) Cầu dao tự động (aptomat) | tự ngắt khi quá tải, ngắn mạch
+E: Chuông điện – phát âm thanh báo hiệu; Cầu chì – ngắt mạch khi dòng điện quá lớn; Sơ đồ mạch điện – dùng kí hiệu quy ước để biểu diễn mạch điện; Rơ-le – công tắc điện tự động đóng ngắt; Cầu dao tự động (aptomat) – tự ngắt khi quá tải, ngắn mạch.
+Q: tf | Đúng hay sai?
+a) Chuông điện: dùng kí hiệu quy ước để biểu diễn mạch điện. | S
+b) Cầu chì: ngắt mạch khi dòng điện quá lớn. | Đ
+c) Cầu dao tự động (aptomat): phát âm thanh báo hiệu. | S
+d) Rơ-le: công tắc điện tự động đóng ngắt. | Đ
+E: Sửa lại – Chuông điện: phát âm thanh báo hiệu; Cầu dao tự động (aptomat): tự ngắt khi quá tải, ngắn mạch.
+Q: sa | Khi công tắc mở, mạch điện hở, trong mạch có dòng điện không? (có/không)
+ANS: không
+E: Chỉ mạch kín mới có dòng điện.
+
 ### Bài 23. Tác dụng của dòng điện
+// @soan
+> Bàn là nóng lên, đèn sáng, kim loại được mạ vàng: dòng điện làm được rất nhiều việc!
+MT: Nắm được: tác dụng nhiệt và phát sáng; tác dụng hóa học và sinh lí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tác dụng nhiệt và phát sáng
+- Dòng điện đi qua mọi vật dẫn thông thường đều làm vật **nóng lên**. Đèn LED phát sáng khi dòng điện đi qua theo **một chiều**.
+LT: 2. Tác dụng hóa học và sinh lí
+- Dòng điện qua dung dịch CuSO₄ làm **đồng bám** vào cực âm. Dòng điện qua người gây **co cơ, tê liệt, tim ngừng đập** – phải cẩn thận.
+LT: 3. Ghi nhớ nhanh
+- **Tác dụng nhiệt**: làm vật dẫn nóng lên: bàn là, bếp điện.
+- **Tác dụng phát sáng**: đèn LED, đèn huỳnh quang.
+- **Tác dụng hóa học**: mạ điện, tách đồng khỏi dung dịch muối đồng.
+- **Tác dụng sinh lí**: gây co giật, dùng trong châm cứu điện, sốc tim.
+HINH: 8-khtn/b23-1.svg | Tóm tắt bằng hình: Tác dụng nhiệt, Tác dụng phát sáng, Tác dụng hóa học, Tác dụng sinh lí.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao đèn LED tiết kiệm điện hơn đèn sợi đốt?
+B: Đèn sợi đốt biến phần lớn điện năng thành nhiệt; LED biến phần lớn thành ánh sáng.
+KQ: LED ít hao phí nhiệt nên cùng độ sáng dùng ít điện hơn.
+GN: Tác dụng nhiệt: làm vật dẫn nóng lên: bàn là, bếp điện.
+GN: Tác dụng phát sáng: đèn LED, đèn huỳnh quang.
+GN: Tác dụng hóa học: mạ điện, tách đồng khỏi dung dịch muối đồng.
+Q: mc | Bếp điện hoạt động dựa vào tác dụng
+A) hóa học
+B) sinh lí
+C) nhiệt *
+D) phát sáng
+E: Biến điện năng thành nhiệt.
+Q: mc | Mạ vàng cho đồ trang sức ứng dụng tác dụng
+A) hóa học *
+B) nhiệt
+C) phát sáng
+D) sinh lí
+E: Vàng bám vào vật ở cực âm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tác dụng nhiệt | làm vật dẫn nóng lên: bàn là, bếp điện
+2) Tác dụng hóa học | mạ điện, tách đồng khỏi dung dịch muối đồng
+3) Tác dụng sinh lí | gây co giật, dùng trong châm cứu điện, sốc tim
+4) Tác dụng phát sáng | đèn LED, đèn huỳnh quang
+E: Tác dụng nhiệt – làm vật dẫn nóng lên: bàn là, bếp điện; Tác dụng hóa học – mạ điện, tách đồng khỏi dung dịch muối đồng; Tác dụng sinh lí – gây co giật, dùng trong châm cứu điện, sốc tim; Tác dụng phát sáng – đèn LED, đèn huỳnh quang.
+Q: tf | Đúng hay sai?
+a) Tác dụng sinh lí: làm vật dẫn nóng lên: bàn là, bếp điện. | S
+b) Tác dụng phát sáng: đèn LED, đèn huỳnh quang. | Đ
+c) Tác dụng hóa học: làm vật dẫn nóng lên: bàn là, bếp điện. | S
+d) Tác dụng nhiệt: làm vật dẫn nóng lên: bàn là, bếp điện. | Đ
+E: Sửa lại – Tác dụng sinh lí: gây co giật, dùng trong châm cứu điện, sốc tim; Tác dụng hóa học: mạ điện, tách đồng khỏi dung dịch muối đồng.
+Q: sa | Máy sốc tim trong bệnh viện dùng tác dụng nào của dòng điện?
+ANS: sinh lí || tác dụng sinh lí || sinh lý
+E: Kích thích tim đập trở lại.
+
 ### Bài 24. Cường độ dòng điện và hiệu điện thế
+// @soan
+> Dòng điện mạnh hay yếu, “sức đẩy” của nguồn lớn hay nhỏ? Hãy dùng ampe kế và vôn kế.
+MT: Nắm được: cường độ dòng điện; hiệu điện thế.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cường độ dòng điện
+- Kí hiệu **I**, đơn vị **A, mA**. Ampe kế mắc **nối tiếp**, cực (+) của ampe kế nối về phía cực (+) của nguồn.
+LT: 2. Hiệu điện thế
+- Kí hiệu **U**, đơn vị **V, mV, kV**. Vôn kế mắc **song song**. Số vôn ghi trên dụng cụ là hiệu điện thế **định mức**.
+LT: 3. Ghi nhớ nhanh
+- **Cường độ dòng điện I**: cho biết độ mạnh, yếu của dòng điện, đơn vị ampe (A).
+- **Ampe kế**: đo I, mắc nối tiếp với dụng cụ.
+- **Hiệu điện thế U**: khả năng sinh ra dòng điện của nguồn, đơn vị vôn (V).
+- **Vôn kế**: đo U, mắc song song với dụng cụ.
+- **Đổi đơn vị**: 1 A bằng 1 000 mA; 1 kV bằng 1 000 V.
+HINH: 8-khtn/b24-1.svg | Tóm tắt bằng hình: Cường độ dòng điện I, Ampe kế, Hiệu điện thế U, Vôn kế, Đổi đơn vị.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Cường độ dòng điện I”? Nêu một ví dụ.
+B: Nhớ lại: Cường độ dòng điện I – cho biết độ mạnh, yếu của dòng điện, đơn vị ampe (A).
+KQ: Cường độ dòng điện I: cho biết độ mạnh, yếu của dòng điện, đơn vị ampe (A).
+GN: Cường độ dòng điện I: cho biết độ mạnh, yếu của dòng điện, đơn vị ampe (A).
+GN: Ampe kế: đo I, mắc nối tiếp với dụng cụ.
+GN: Hiệu điện thế U: khả năng sinh ra dòng điện của nguồn, đơn vị vôn (V).
+Q: mc | Muốn đo cường độ dòng điện qua đèn, mắc ampe kế
+A) song song với đèn
+B) nối tiếp với đèn *
+C) trực tiếp vào hai cực nguồn
+D) tùy ý
+E: Dòng điện đi qua ampe kế bằng dòng qua đèn.
+Q: mc | Bóng đèn ghi 6 V nên mắc vào nguồn
+A) 12 V
+B) 6 V *
+C) 220 V
+D) 24 V
+E: Hoạt động bình thường ở hiệu điện thế định mức.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đổi đơn vị | 1 A bằng 1 000 mA; 1 kV bằng 1 000 V
+2) Cường độ dòng điện I | cho biết độ mạnh, yếu của dòng điện, đơn vị ampe (A)
+3) Vôn kế | đo U, mắc song song với dụng cụ
+4) Ampe kế | đo I, mắc nối tiếp với dụng cụ
+5) Hiệu điện thế U | khả năng sinh ra dòng điện của nguồn, đơn vị vôn (V)
+E: Đổi đơn vị – 1 A bằng 1 000 mA; 1 kV bằng 1 000 V; Cường độ dòng điện I – cho biết độ mạnh, yếu của dòng điện, đơn vị ampe (A); Vôn kế – đo U, mắc song song với dụng cụ; Ampe kế – đo I, mắc nối tiếp với dụng cụ; Hiệu điện thế U – khả năng sinh ra dòng điện của nguồn, đơn vị vôn (V).
+Q: tf | Đúng hay sai?
+a) Ampe kế: đo U, mắc song song với dụng cụ. | S
+b) Hiệu điện thế U: khả năng sinh ra dòng điện của nguồn, đơn vị vôn (V). | Đ
+c) Cường độ dòng điện I: đo I, mắc nối tiếp với dụng cụ. | S
+d) Vôn kế: đo U, mắc song song với dụng cụ. | Đ
+E: Sửa lại – Ampe kế: đo I, mắc nối tiếp với dụng cụ; Cường độ dòng điện I: cho biết độ mạnh, yếu của dòng điện, đơn vị ampe (A).
+Q: sa | Đổi 125 mA sang ampe (A).
+ANS: 0,125
+E: 125 : 1 000 = 0,125 (A).
+Q: sa | Đổi 463 mA sang ampe (A).
+ANS: 0,463
+E: 463 : 1 000 = 0,463 (A).
+Q: sa | 0,35 A bằng bao nhiêu mi-li-ampe?
+ANS: 350
+E: 0,35·1 000 = 350.
+
 ### Bài 25. Thực hành đo cường độ dòng điện và hiệu điện thế
+// @soan
+> Tự tay mắc mạch điện và đọc số chỉ – bước đầu làm nhà khoa học.
+MT: Nắm được: đo cường độ dòng điện; đo hiệu điện thế.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đo cường độ dòng điện
+- Mắc nguồn, công tắc, ampe kế, bóng đèn **nối tiếp**; đóng công tắc, đọc số chỉ, đo nhiều lần.
+HINH: 8-khtn/b25-1.svg | Các bước đo cường độ dòng điện qua bóng đèn.
+LT: 2. Đo hiệu điện thế
+- Mắc vôn kế **song song** hai đầu bóng đèn; so sánh với hiệu điện thế ghi trên nguồn.
+LT: 3. Ghi nhớ nhanh
+- **Chọn thang đo**: lớn hơn giá trị cần đo để không hỏng dụng cụ.
+- **Mắc ampe kế**: nối tiếp, dòng vào cực (+), ra cực (−).
+- **Mắc vôn kế**: song song, cực (+) nối về phía cực (+) của nguồn.
+- **Đọc số chỉ**: nhìn thẳng góc với mặt số khi kim đã đứng yên.
+- **An toàn**: kiểm tra mạch trước khi đóng công tắc.
+HINH: 8-khtn/b25-2.svg | Tóm tắt bằng hình: Chọn thang đo, Mắc ampe kế, Mắc vôn kế, Đọc số chỉ, An toàn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Ba lần đo I được: 0,22 A; 0,24 A; 0,23 A. Tính giá trị trung bình.
+B: (0,22 + 0,24 + 0,23)/3.
+KQ: 0,23 A.
+GN: Chọn thang đo: lớn hơn giá trị cần đo để không hỏng dụng cụ.
+GN: Mắc ampe kế: nối tiếp, dòng vào cực (+), ra cực (−).
+GN: Mắc vôn kế: song song, cực (+) nối về phía cực (+) của nguồn.
+Q: mc | Nếu mắc ampe kế trực tiếp vào hai cực của nguồn thì
+A) đo được hiệu điện thế
+B) ampe kế có thể hỏng do dòng điện rất lớn *
+C) kim không quay
+D) đèn sáng mạnh
+E: Ampe kế có điện trở rất nhỏ gây đoản mạch.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mắc vôn kế | song song, cực (+) nối về phía cực (+) của nguồn
+2) An toàn | kiểm tra mạch trước khi đóng công tắc
+3) Đọc số chỉ | nhìn thẳng góc với mặt số khi kim đã đứng yên
+4) Mắc ampe kế | nối tiếp, dòng vào cực (+), ra cực (−)
+5) Chọn thang đo | lớn hơn giá trị cần đo để không hỏng dụng cụ
+E: Mắc vôn kế – song song, cực (+) nối về phía cực (+) của nguồn; An toàn – kiểm tra mạch trước khi đóng công tắc; Đọc số chỉ – nhìn thẳng góc với mặt số khi kim đã đứng yên; Mắc ampe kế – nối tiếp, dòng vào cực (+), ra cực (−); Chọn thang đo – lớn hơn giá trị cần đo để không hỏng dụng cụ.
+Q: tf | Đúng hay sai?
+a) Mắc ampe kế: song song, cực (+) nối về phía cực (+) của nguồn. | S
+b) An toàn: kiểm tra mạch trước khi đóng công tắc. | Đ
+c) Chọn thang đo: song song, cực (+) nối về phía cực (+) của nguồn. | S
+d) Đọc số chỉ: nhìn thẳng góc với mặt số khi kim đã đứng yên. | Đ
+E: Sửa lại – Mắc ampe kế: nối tiếp, dòng vào cực (+), ra cực (−); Chọn thang đo: lớn hơn giá trị cần đo để không hỏng dụng cụ.
+Q: sa | Kim vôn kế quay ngược về phía trái vạch 0. Cần đổi chỗ các … nối vào vôn kế. Điền từ.
+ANS: dây || dây nối || chốt || cực
+E: Vôn kế bị mắc ngược cực.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước đo cường độ dòng điện qua bóng đèn:
+1) Lắp mạch theo sơ đồ, công tắc mở
+2) Kiểm tra cách mắc và thang đo của ampe kế
+3) Đóng công tắc, đọc số chỉ ampe kế
+4) Ngắt công tắc, ghi kết quả vào bảng
+E: Luôn lắp mạch khi công tắc mở.
+
 ## Chương VI. Nhiệt
 ### Bài 26. Năng lượng nhiệt và nội năng
+// @soan
+> Xoa hai bàn tay vào nhau thấy ấm lên: năng lượng nhiệt đến từ đâu?
+MT: Nắm được: năng lượng nhiệt; nội năng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Năng lượng nhiệt
+- Chuyển động của các phân tử gọi là **chuyển động nhiệt**. Vật nóng lên khi các phân tử chuyển động nhanh hơn.
+LT: 2. Nội năng
+- Khi vật được **làm nóng**, nội năng tăng; làm lạnh, nội năng giảm.
+LT: 3. Ghi nhớ nhanh
+- **Phân tử, nguyên tử**: chuyển động không ngừng, nhiệt độ càng cao chuyển động càng nhanh.
+- **Năng lượng nhiệt**: năng lượng vật có được nhờ chuyển động nhiệt.
+- **Nội năng**: tổng động năng và thế năng của các phân tử tạo nên vật.
+- **Hai cách làm thay đổi nội năng**: thực hiện công và truyền nhiệt.
+- **Joule (J)**: đơn vị của năng lượng nhiệt.
+HINH: 8-khtn/b26-1.svg | Tóm tắt bằng hình: Phân tử, nguyên tử, Năng lượng nhiệt, Nội năng, Hai cách làm thay đổi nội năng, Joule (J).
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Bơm lốp xe đạp thấy thân bơm nóng lên. Giải thích.
+B: Ta thực hiện công nén khí và có ma sát, nội năng của khí và thân bơm tăng.
+KQ: Nội năng tăng do thực hiện công.
+GN: Phân tử, nguyên tử: chuyển động không ngừng, nhiệt độ càng cao chuyển động càng nhanh.
+GN: Năng lượng nhiệt: năng lượng vật có được nhờ chuyển động nhiệt.
+GN: Nội năng: tổng động năng và thế năng của các phân tử tạo nên vật.
+Q: mc | Khi nhiệt độ của vật tăng, các phân tử cấu tạo nên vật
+A) chuyển động nhanh hơn *
+B) chuyển động chậm lại
+C) đứng yên
+D) biến mất
+E: Nhiệt độ gắn với tốc độ chuyển động phân tử.
+Q: mc | Cách nào làm tăng nội năng của miếng đồng bằng thực hiện công?
+A) Thả vào nước nóng
+B) Đặt cạnh bếp lửa
+C) Phơi nắng
+D) Cọ xát miếng đồng *
+E: Các cách còn lại là truyền nhiệt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hai cách làm thay đổi nội năng | thực hiện công và truyền nhiệt
+2) Joule (J) | đơn vị của năng lượng nhiệt
+3) Phân tử, nguyên tử | chuyển động không ngừng, nhiệt độ càng cao chuyển động càng nhanh
+4) Nội năng | tổng động năng và thế năng của các phân tử tạo nên vật
+5) Năng lượng nhiệt | năng lượng vật có được nhờ chuyển động nhiệt
+E: Hai cách làm thay đổi nội năng – thực hiện công và truyền nhiệt; Joule (J) – đơn vị của năng lượng nhiệt; Phân tử, nguyên tử – chuyển động không ngừng, nhiệt độ càng cao chuyển động càng nhanh; Nội năng – tổng động năng và thế năng của các phân tử tạo nên vật; Năng lượng nhiệt – năng lượng vật có được nhờ chuyển động nhiệt.
+Q: tf | Đúng hay sai?
+a) Phân tử, nguyên tử: chuyển động không ngừng, nhiệt độ càng cao chuyển động càng nhanh. | Đ
+b) Năng lượng nhiệt: chuyển động không ngừng, nhiệt độ càng cao chuyển động càng nhanh. | S
+c) Joule (J): đơn vị của năng lượng nhiệt. | Đ
+d) Nội năng: năng lượng vật có được nhờ chuyển động nhiệt. | S
+E: Sửa lại – Năng lượng nhiệt: năng lượng vật có được nhờ chuyển động nhiệt; Nội năng: tổng động năng và thế năng của các phân tử tạo nên vật.
+Q: sa | Nhỏ mực vào cốc nước nóng và cốc nước lạnh. Mực lan nhanh hơn trong cốc nào?
+ANS: nước nóng || cốc nước nóng
+E: Phân tử chuyển động nhanh hơn.
+
 ### Bài 27. Thực hành đo năng lượng nhiệt bằng joulemeter
+// @soan
+> Cần bao nhiêu năng lượng để đun nóng một ca nước? Joulemeter đo được chính xác.
+MT: Nắm được: tiến hành thí nghiệm; kết quả.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tiến hành thí nghiệm
+- Cho nước vào bình nhiệt lượng kế, đo nhiệt độ ban đầu, đun và **khuấy đều**, ghi số chỉ joulemeter theo nhiệt độ.
+HINH: 8-khtn/b27-1.svg | Đo năng lượng nhiệt bằng joulemeter.
+LT: 2. Kết quả
+- Khối lượng nước **càng lớn**, độ tăng nhiệt độ **càng lớn** thì năng lượng cần **càng nhiều**: **Q = m·c·Δt**.
+LT: 3. Ghi nhớ nhanh
+- **Joulemeter**: thiết bị đo năng lượng điện cung cấp cho dây đun.
+- **Bình nhiệt lượng kế**: giữ nhiệt, giảm trao đổi nhiệt với môi trường.
+- **Nhiệt kế**: theo dõi nhiệt độ của nước.
+- **Nhận xét**: năng lượng cung cấp tỉ lệ với khối lượng nước và độ tăng nhiệt độ.
+- **Nhiệt dung riêng của nước**: khoảng 4 200 J/(kg·K).
+HINH: 8-khtn/b27-2.svg | Tóm tắt bằng hình: Joulemeter, Bình nhiệt lượng kế, Nhiệt kế, Nhận xét, Nhiệt dung riêng của nước.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cần bao nhiêu năng lượng để 0,5 kg nước tăng thêm 10°C (c = 4 200 J/(kg·K))?
+B: Q = 0,5·4 200·10.
+KQ: 21 000 J.
+GN: Joulemeter: thiết bị đo năng lượng điện cung cấp cho dây đun.
+GN: Bình nhiệt lượng kế: giữ nhiệt, giảm trao đổi nhiệt với môi trường.
+GN: Nhiệt kế: theo dõi nhiệt độ của nước.
+Q: mc | Vì sao phải dùng bình nhiệt lượng kế có vỏ cách nhiệt?
+A) Để nước mau nguội
+B) Để dễ nhìn
+C) Để giảm thất thoát nhiệt ra môi trường *
+D) Để nhẹ hơn
+E: Kết quả đo chính xác hơn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bình nhiệt lượng kế | giữ nhiệt, giảm trao đổi nhiệt với môi trường
+2) Nhiệt kế | theo dõi nhiệt độ của nước
+3) Nhiệt dung riêng của nước | khoảng 4 200 J/(kg·K)
+4) Joulemeter | thiết bị đo năng lượng điện cung cấp cho dây đun
+5) Nhận xét | năng lượng cung cấp tỉ lệ với khối lượng nước và độ tăng nhiệt độ
+E: Bình nhiệt lượng kế – giữ nhiệt, giảm trao đổi nhiệt với môi trường; Nhiệt kế – theo dõi nhiệt độ của nước; Nhiệt dung riêng của nước – khoảng 4 200 J/(kg·K); Joulemeter – thiết bị đo năng lượng điện cung cấp cho dây đun; Nhận xét – năng lượng cung cấp tỉ lệ với khối lượng nước và độ tăng nhiệt độ.
+Q: tf | Đúng hay sai?
+a) Nhiệt dung riêng của nước: khoảng 4 200 J/(kg·K). | Đ
+b) Joulemeter: khoảng 4 200 J/(kg·K). | S
+c) Nhiệt kế: theo dõi nhiệt độ của nước. | Đ
+d) Bình nhiệt lượng kế: năng lượng cung cấp tỉ lệ với khối lượng nước và độ tăng nhiệt độ. | S
+E: Sửa lại – Joulemeter: thiết bị đo năng lượng điện cung cấp cho dây đun; Bình nhiệt lượng kế: giữ nhiệt, giảm trao đổi nhiệt với môi trường.
+Q: sa | Tính năng lượng (kJ) cần cung cấp cho 2 kg nước tăng thêm 30°C (c = 4,2 kJ/(kg·K)).
+ANS: 252
+E: 2 · 4,2 · 30 = 252 (kJ).
+Q: sa | Tính năng lượng (kJ) cần cung cấp cho 1 kg nước tăng thêm 20°C (c = 4,2 kJ/(kg·K)).
+ANS: 84
+E: 1 · 4,2 · 20 = 84 (kJ).
+Q: ord | Sắp xếp theo đúng thứ tự – Đo năng lượng nhiệt bằng joulemeter:
+1) Đổ nước đã biết khối lượng vào bình nhiệt lượng kế
+2) Đo nhiệt độ ban đầu của nước
+3) Bật nguồn, khuấy đều nước
+4) Đọc nhiệt độ và số chỉ joulemeter khi nước tăng nhiệt độ
+E: Khuấy đều để nhiệt độ nước đồng nhất.
+
 ### Bài 28. Sự truyền nhiệt
+// @soan
+> Phích nước, áo khoác, hiệu ứng nhà kính: nhiệt truyền đi bằng ba con đường.
+MT: Nắm được: dẫn nhiệt và đối lưu; bức xạ nhiệt và hiệu ứng nhà kính.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dẫn nhiệt và đối lưu
+- Dẫn nhiệt chủ yếu ở **chất rắn**; đối lưu chủ yếu ở **chất lỏng, chất khí**.
+LT: 2. Bức xạ nhiệt và hiệu ứng nhà kính
+- Vật **sẫm màu, xù xì** hấp thụ bức xạ nhiệt tốt; vật **sáng, nhẵn** phản xạ tốt.
+LT: 3. Ghi nhớ nhanh
+- **Dẫn nhiệt**: truyền năng lượng từ phân tử này sang phân tử khác qua va chạm.
+- **Đối lưu**: truyền nhiệt bằng dòng chất lỏng, chất khí.
+- **Bức xạ nhiệt**: truyền nhiệt qua tia nhiệt, cả trong chân không.
+- **Vật dẫn nhiệt tốt**: kim loại.
+- **Vật cách nhiệt tốt**: len, bông, xốp, không khí, chân không.
+- **Hiệu ứng nhà kính**: khí quyển giữ lại nhiệt bức xạ từ mặt đất.
+HINH: 8-khtn/b28-1.svg | Tóm tắt bằng hình: Dẫn nhiệt, Đối lưu, Bức xạ nhiệt, Vật dẫn nhiệt tốt, Vật cách nhiệt tốt, Hiệu ứng nhà kính.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao phích giữ được nước nóng lâu?
+B: Lớp chân không ngăn dẫn nhiệt và đối lưu; thành tráng bạc phản xạ bức xạ nhiệt; nút ngăn đối lưu.
+KQ: Hạn chế cả ba cách truyền nhiệt.
+GN: Dẫn nhiệt: truyền năng lượng từ phân tử này sang phân tử khác qua va chạm.
+GN: Đối lưu: truyền nhiệt bằng dòng chất lỏng, chất khí.
+GN: Bức xạ nhiệt: truyền nhiệt qua tia nhiệt, cả trong chân không.
+Q: mc | Năng lượng từ Mặt Trời đến Trái Đất bằng
+A) dẫn nhiệt
+B) đối lưu
+C) bức xạ nhiệt *
+D) cả ba cách
+E: Khoảng không gian giữa hai thiên thể là chân không.
+Q: mc | Điều hòa làm lạnh thường lắp ở trên cao vì
+A) để đẹp
+B) dễ sửa
+C) không khí lạnh đi xuống tạo đối lưu *
+D) tránh bụi
+E: Không khí lạnh nặng hơn nên chìm xuống.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vật cách nhiệt tốt | len, bông, xốp, không khí, chân không
+2) Bức xạ nhiệt | truyền nhiệt qua tia nhiệt, cả trong chân không
+3) Đối lưu | truyền nhiệt bằng dòng chất lỏng, chất khí
+4) Dẫn nhiệt | truyền năng lượng từ phân tử này sang phân tử khác qua va chạm
+5) Hiệu ứng nhà kính | khí quyển giữ lại nhiệt bức xạ từ mặt đất
+E: Vật cách nhiệt tốt – len, bông, xốp, không khí, chân không; Bức xạ nhiệt – truyền nhiệt qua tia nhiệt, cả trong chân không; Đối lưu – truyền nhiệt bằng dòng chất lỏng, chất khí; Dẫn nhiệt – truyền năng lượng từ phân tử này sang phân tử khác qua va chạm; Hiệu ứng nhà kính – khí quyển giữ lại nhiệt bức xạ từ mặt đất.
+Q: tf | Đúng hay sai?
+a) Vật cách nhiệt tốt: kim loại. | S
+b) Bức xạ nhiệt: truyền nhiệt qua tia nhiệt, cả trong chân không. | Đ
+c) Hiệu ứng nhà kính: truyền nhiệt bằng dòng chất lỏng, chất khí. | S
+d) Vật dẫn nhiệt tốt: kim loại. | Đ
+E: Sửa lại – Vật cách nhiệt tốt: len, bông, xốp, không khí, chân không; Hiệu ứng nhà kính: khí quyển giữ lại nhiệt bức xạ từ mặt đất.
+Q: sa | Khuấy canh bằng thìa kim loại thấy cán thìa nóng lên. Đó là hình thức truyền nhiệt nào?
+ANS: dẫn nhiệt
+E: Truyền qua vật rắn.
+
 ### Bài 29. Sự nở vì nhiệt
+// @soan
+> Đường ray có khe hở, dây điện mùa hè võng xuống: vì các chất nở ra khi nóng lên.
+MT: Nắm được: sự nở vì nhiệt của các chất; công dụng và tác hại.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự nở vì nhiệt của các chất
+- **Khí > lỏng > rắn**. Nước có đặc điểm riêng: từ 0°C đến 4°C nước **co lại** khi nóng lên.
+LT: 2. Công dụng và tác hại
+- Công dụng: nhiệt kế, băng kép, khinh khí cầu. Tác hại: đường ray cong, cốc thủy tinh dày nứt khi rót nước sôi.
+LT: 3. Ghi nhớ nhanh
+- **Nở vì nhiệt**: hầu hết các chất nở ra khi nóng lên, co lại khi lạnh đi.
+- **So sánh**: chất khí nở nhiều hơn chất lỏng, chất lỏng nở nhiều hơn chất rắn.
+- **Chất rắn, chất lỏng khác nhau**: nở vì nhiệt khác nhau.
+- **Chất khí khác nhau**: nở vì nhiệt như nhau.
+- **Băng kép**: hai thanh kim loại khác nhau ghép lại, cong khi nóng: tự ngắt bàn là.
+HINH: 8-khtn/b29-1.svg | Tóm tắt bằng hình: Nở vì nhiệt, So sánh, Chất rắn, chất lỏng khác nhau, Chất khí khác nhau, Băng kép.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao không đổ đầy nước vào ấm khi đun?
+B: Nước nóng lên nở ra nhiều hơn ấm.
+KQ: Nước sẽ tràn ra ngoài.
+VD: Quả bóng bàn bị móp thả vào nước nóng lại phồng lên. Vì sao?
+B: Không khí trong bóng nóng lên, nở ra đẩy vỏ bóng.
+KQ: Do chất khí nở vì nhiệt.
+GN: Nở vì nhiệt: hầu hết các chất nở ra khi nóng lên, co lại khi lạnh đi.
+GN: So sánh: chất khí nở nhiều hơn chất lỏng, chất lỏng nở nhiều hơn chất rắn.
+GN: Chất rắn, chất lỏng khác nhau: nở vì nhiệt khác nhau.
+Q: mc | Thứ tự nở vì nhiệt từ nhiều đến ít là
+A) rắn, lỏng, khí
+B) khí, lỏng, rắn *
+C) lỏng, khí, rắn
+D) khí, rắn, lỏng
+E: Chất khí nở nhiều nhất.
+Q: mc | Khe hở giữa các thanh ray nhằm
+A) tiết kiệm sắt
+B) cho ray nở ra khi nóng *
+C) tạo âm thanh
+D) thoát nước
+E: Tránh ray bị cong.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Băng kép | hai thanh kim loại khác nhau ghép lại, cong khi nóng: tự ngắt bàn là
+2) Chất khí khác nhau | nở vì nhiệt như nhau
+3) So sánh | chất khí nở nhiều hơn chất lỏng, chất lỏng nở nhiều hơn chất rắn
+4) Nở vì nhiệt | hầu hết các chất nở ra khi nóng lên, co lại khi lạnh đi
+5) Chất rắn, chất lỏng khác nhau | nở vì nhiệt khác nhau
+E: Băng kép – hai thanh kim loại khác nhau ghép lại, cong khi nóng: tự ngắt bàn là; Chất khí khác nhau – nở vì nhiệt như nhau; So sánh – chất khí nở nhiều hơn chất lỏng, chất lỏng nở nhiều hơn chất rắn; Nở vì nhiệt – hầu hết các chất nở ra khi nóng lên, co lại khi lạnh đi; Chất rắn, chất lỏng khác nhau – nở vì nhiệt khác nhau.
+Q: tf | Đúng hay sai?
+a) Nở vì nhiệt: chất khí nở nhiều hơn chất lỏng, chất lỏng nở nhiều hơn chất rắn. | S
+b) Băng kép: nở vì nhiệt khác nhau. | S
+c) Chất khí khác nhau: nở vì nhiệt như nhau. | Đ
+d) Chất rắn, chất lỏng khác nhau: nở vì nhiệt khác nhau. | Đ
+E: Sửa lại – Nở vì nhiệt: hầu hết các chất nở ra khi nóng lên, co lại khi lạnh đi; Băng kép: hai thanh kim loại khác nhau ghép lại, cong khi nóng: tự ngắt bàn là.
+Q: sa | Lọ thủy tinh có nút bị kẹt, cần hơ nóng phần nào: cổ lọ hay nút?
+ANS: cổ lọ
+E: Cổ lọ nở ra, nút lỏng.
+
 ## Chương VII. Sinh học cơ thể người
 ### Bài 30. Khái quát về cơ thể người
+// @soan
+> Cơ thể em là một cỗ máy kì diệu gồm nhiều hệ cơ quan phối hợp nhịp nhàng.
+MT: Nắm được: các phần của cơ thể; vai trò và sự phối hợp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các phần của cơ thể
+- Cơ thể gồm **đầu, cổ, thân, chi**; các cơ quan tập hợp thành **hệ cơ quan**: vận động, tuần hoàn, hô hấp, tiêu hóa, bài tiết, thần kinh, nội tiết, sinh dục, da và giác quan.
+LT: 2. Vai trò và sự phối hợp
+- Các hệ cơ quan hoạt động **thống nhất** dưới sự điều khiển của hệ **thần kinh và nội tiết**.
+LT: 3. Ghi nhớ nhanh
+- **Hệ vận động**: nâng đỡ, tạo hình dáng, giúp cơ thể di chuyển.
+- **Hệ tuần hoàn**: vận chuyển chất dinh dưỡng, oxygen, chất thải.
+- **Hệ hô hấp**: trao đổi khí oxygen và carbon dioxide.
+- **Hệ tiêu hóa**: biến đổi thức ăn thành chất dinh dưỡng.
+- **Hệ bài tiết**: lọc và thải chất thải.
+- **Hệ thần kinh, nội tiết**: điều khiển, điều hòa hoạt động các cơ quan.
+HINH: 8-khtn/b30-1.svg | Tóm tắt bằng hình: Hệ vận động, Hệ tuần hoàn, Hệ hô hấp, Hệ tiêu hóa, Hệ bài tiết, Hệ thần kinh, nội tiết.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Khi chạy, những hệ cơ quan nào hoạt động mạnh hơn?
+B: Cơ co mạnh cần nhiều oxygen, năng lượng.
+B: Tim đập nhanh, thở nhanh, ra mồ hôi.
+KQ: Hệ vận động, tuần hoàn, hô hấp, bài tiết (dưới sự điều khiển của hệ thần kinh).
+GN: Hệ vận động: nâng đỡ, tạo hình dáng, giúp cơ thể di chuyển.
+GN: Hệ tuần hoàn: vận chuyển chất dinh dưỡng, oxygen, chất thải.
+GN: Hệ hô hấp: trao đổi khí oxygen và carbon dioxide.
+Q: mc | Hệ cơ quan nào vận chuyển oxygen đến tế bào?
+A) Hệ tiêu hóa
+B) Hệ tuần hoàn *
+C) Hệ bài tiết
+D) Hệ sinh dục
+E: Máu mang oxygen.
+Q: mc | Cơ quan nào thuộc hệ hô hấp?
+A) Gan
+B) Phổi *
+C) Thận
+D) Dạ dày
+E: Phổi trao đổi khí.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hệ vận động | nâng đỡ, tạo hình dáng, giúp cơ thể di chuyển
+2) Hệ tuần hoàn | vận chuyển chất dinh dưỡng, oxygen, chất thải
+3) Hệ thần kinh, nội tiết | điều khiển, điều hòa hoạt động các cơ quan
+4) Hệ hô hấp | trao đổi khí oxygen và carbon dioxide
+5) Hệ bài tiết | lọc và thải chất thải
+E: Hệ vận động – nâng đỡ, tạo hình dáng, giúp cơ thể di chuyển; Hệ tuần hoàn – vận chuyển chất dinh dưỡng, oxygen, chất thải; Hệ thần kinh, nội tiết – điều khiển, điều hòa hoạt động các cơ quan; Hệ hô hấp – trao đổi khí oxygen và carbon dioxide; Hệ bài tiết – lọc và thải chất thải.
+Q: tf | Đúng hay sai?
+a) Hệ bài tiết: nâng đỡ, tạo hình dáng, giúp cơ thể di chuyển. | S
+b) Hệ thần kinh, nội tiết: điều khiển, điều hòa hoạt động các cơ quan. | Đ
+c) Hệ tiêu hóa: trao đổi khí oxygen và carbon dioxide. | S
+d) Hệ hô hấp: trao đổi khí oxygen và carbon dioxide. | Đ
+E: Sửa lại – Hệ bài tiết: lọc và thải chất thải; Hệ tiêu hóa: biến đổi thức ăn thành chất dinh dưỡng.
+Q: sa | Hai hệ cơ quan nào điều khiển, điều hòa mọi hoạt động của cơ thể: hệ thần kinh và hệ …?
+ANS: nội tiết
+E: Hệ nội tiết điều hòa qua hormone.
+
 ### Bài 31. Hệ vận động ở người
+// @soan
+> 206 chiếc xương và hơn 600 cơ giúp em đứng thẳng, chạy nhảy, cầm bút.
+MT: Nắm được: cấu tạo và chức năng; bảo vệ hệ vận động.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cấu tạo và chức năng
+- Xương – khớp – cơ hoạt động như **đòn bẩy**: khớp là điểm tựa, cơ tạo lực.
+HINH: 8-khtn/b31-1.svg | Sơ cứu người bị gãy xương cẳng tay.
+LT: 2. Bảo vệ hệ vận động
+- Ăn đủ **calcium, vitamin D**, vận động vừa sức, ngồi đúng tư thế, tắm nắng sớm.
+LT: 3. Ghi nhớ nhanh
+- **Bộ xương**: gồm xương đầu, xương thân, xương chi.
+- **Thành phần của xương**: chất hữu cơ (mềm dẻo) và chất khoáng (cứng chắc).
+- **Khớp**: khớp động, khớp bán động, khớp bất động.
+- **Cơ vân**: bám vào xương, co duỗi kéo xương chuyển động.
+- **Loãng xương**: mật độ chất khoáng giảm, xương giòn, dễ gãy.
+- **Tật cong vẹo cột sống**: do ngồi sai tư thế, mang vác nặng.
+HINH: 8-khtn/b31-2.svg | Tóm tắt bằng hình: Bộ xương, Thành phần của xương, Khớp, Cơ vân, Loãng xương, Tật cong vẹo cột sống.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao khi hầm xương lâu, nước dùng ngọt còn xương bở?
+B: Chất hữu cơ (cốt giao) tan vào nước hầm.
+B: Phần còn lại chủ yếu là chất khoáng nên bở.
+KQ: Do chất hữu cơ bị phân hủy, tan ra.
+GN: Bộ xương: gồm xương đầu, xương thân, xương chi.
+GN: Thành phần của xương: chất hữu cơ (mềm dẻo) và chất khoáng (cứng chắc).
+GN: Khớp: khớp động, khớp bán động, khớp bất động.
+Q: mc | Xương trẻ em dẻo dai hơn người già vì
+A) nhiều chất khoáng hơn
+B) tỉ lệ chất hữu cơ cao hơn *
+C) xương dài hơn
+D) không có tủy
+E: Chất hữu cơ (collagen) làm xương mềm dẻo.
+Q: mc | Khớp nào là khớp động?
+A) Khớp hộp sọ
+B) Khớp gối *
+C) Khớp đốt sống
+D) Khớp mặt
+E: Khớp gối cử động linh hoạt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tật cong vẹo cột sống | do ngồi sai tư thế, mang vác nặng
+2) Cơ vân | bám vào xương, co duỗi kéo xương chuyển động
+3) Thành phần của xương | chất hữu cơ (mềm dẻo) và chất khoáng (cứng chắc)
+4) Khớp | khớp động, khớp bán động, khớp bất động
+5) Loãng xương | mật độ chất khoáng giảm, xương giòn, dễ gãy
+E: Tật cong vẹo cột sống – do ngồi sai tư thế, mang vác nặng; Cơ vân – bám vào xương, co duỗi kéo xương chuyển động; Thành phần của xương – chất hữu cơ (mềm dẻo) và chất khoáng (cứng chắc); Khớp – khớp động, khớp bán động, khớp bất động; Loãng xương – mật độ chất khoáng giảm, xương giòn, dễ gãy.
+Q: tf | Đúng hay sai?
+a) Thành phần của xương: gồm xương đầu, xương thân, xương chi. | S
+b) Bộ xương: gồm xương đầu, xương thân, xương chi. | Đ
+c) Khớp: mật độ chất khoáng giảm, xương giòn, dễ gãy. | S
+d) Tật cong vẹo cột sống: do ngồi sai tư thế, mang vác nặng. | Đ
+E: Sửa lại – Thành phần của xương: chất hữu cơ (mềm dẻo) và chất khoáng (cứng chắc); Khớp: khớp động, khớp bán động, khớp bất động.
+Q: sa | Thiếu chất khoáng nào làm xương kém chắc khỏe?
+ANS: calcium || canxi || calci || can-xi
+E: Calcium là thành phần khoáng chính của xương.
+Q: ord | Sắp xếp theo đúng thứ tự – Sơ cứu người bị gãy xương cẳng tay:
+1) Đặt nạn nhân ở tư thế thoải mái, trấn an
+2) Đặt hai nẹp dọc cẳng tay, lót vải mềm
+3) Buộc cố định nẹp ở hai đầu chỗ gãy
+4) Làm dây đeo tay và đưa đến cơ sở y tế
+E: Không nắn, kéo chỗ xương gãy.
+
 ### Bài 32. Dinh dưỡng và tiêu hóa ở người
+// @soan
+> Bữa cơm đi qua một “dây chuyền” dài khoảng 8 mét trong cơ thể em.
+MT: Nắm được: hệ tiêu hóa ở người; dinh dưỡng và an toàn thực phẩm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hệ tiêu hóa ở người
+- Ống tiêu hóa: miệng → thực quản → dạ dày → ruột non → ruột già → hậu môn. Tuyến tiêu hóa: nước bọt, vị, gan, tụy, ruột.
+LT: 2. Dinh dưỡng và an toàn thực phẩm
+- Chế độ dinh dưỡng phụ thuộc **độ tuổi, giới tính, lao động, sức khỏe**. Ăn đa dạng, cân đối, ăn chín uống sôi.
+LT: 3. Ghi nhớ nhanh
+- **Chất dinh dưỡng**: chất trong thức ăn cơ thể dùng làm nguyên liệu, cung cấp năng lượng.
+- **Tiêu hóa cơ học**: nhai, co bóp, nhào trộn.
+- **Tiêu hóa hóa học**: enzyme phân giải thức ăn.
+- **Ruột non**: nơi tiêu hóa chủ yếu và hấp thu chất dinh dưỡng.
+- **An toàn thực phẩm**: giữ thực phẩm không gây hại cho sức khỏe.
+- **Sâu răng**: vi khuẩn lên men đường tạo acid ăn mòn men răng.
+HINH: 8-khtn/b32-1.svg | Tóm tắt bằng hình: Chất dinh dưỡng, Tiêu hóa cơ học, Tiêu hóa hóa học, Ruột non, An toàn thực phẩm, Sâu răng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Nhai cơm lâu thấy vị ngọt. Vì sao?
+B: Enzyme amylase trong nước bọt biến đổi một phần tinh bột thành đường maltose.
+KQ: Tinh bột bị phân giải thành đường.
+GN: Chất dinh dưỡng: chất trong thức ăn cơ thể dùng làm nguyên liệu, cung cấp năng lượng.
+GN: Tiêu hóa cơ học: nhai, co bóp, nhào trộn.
+GN: Tiêu hóa hóa học: enzyme phân giải thức ăn.
+Q: mc | Protein bắt đầu được tiêu hóa hóa học ở
+A) miệng
+B) thực quản
+C) ruột già
+D) dạ dày *
+E: Enzyme pepsin trong dịch vị.
+Q: mc | Cơ quan tiết dịch mật là
+A) tụy
+B) dạ dày
+C) gan *
+D) ruột già
+E: Mật giúp tiêu hóa chất béo.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) An toàn thực phẩm | giữ thực phẩm không gây hại cho sức khỏe
+2) Ruột non | nơi tiêu hóa chủ yếu và hấp thu chất dinh dưỡng
+3) Sâu răng | vi khuẩn lên men đường tạo acid ăn mòn men răng
+4) Tiêu hóa hóa học | enzyme phân giải thức ăn
+5) Chất dinh dưỡng | chất trong thức ăn cơ thể dùng làm nguyên liệu, cung cấp năng lượng
+E: An toàn thực phẩm – giữ thực phẩm không gây hại cho sức khỏe; Ruột non – nơi tiêu hóa chủ yếu và hấp thu chất dinh dưỡng; Sâu răng – vi khuẩn lên men đường tạo acid ăn mòn men răng; Tiêu hóa hóa học – enzyme phân giải thức ăn; Chất dinh dưỡng – chất trong thức ăn cơ thể dùng làm nguyên liệu, cung cấp năng lượng.
+Q: tf | Đúng hay sai?
+a) Sâu răng: vi khuẩn lên men đường tạo acid ăn mòn men răng. | Đ
+b) Chất dinh dưỡng: nơi tiêu hóa chủ yếu và hấp thu chất dinh dưỡng. | S
+c) Tiêu hóa cơ học: enzyme phân giải thức ăn. | S
+d) Tiêu hóa hóa học: enzyme phân giải thức ăn. | Đ
+E: Sửa lại – Chất dinh dưỡng: chất trong thức ăn cơ thể dùng làm nguyên liệu, cung cấp năng lượng; Tiêu hóa cơ học: nhai, co bóp, nhào trộn.
+Q: sa | Phần nào của ống tiêu hóa hấp thu hầu hết chất dinh dưỡng?
+ANS: ruột non
+E: Có nhiều lông ruột làm tăng diện tích hấp thu.
+
 ### Bài 33. Máu và hệ tuần hoàn của cơ thể người
+// @soan
+> Mỗi ngày tim đập khoảng 100 000 lần, bơm hàng nghìn lít máu đi khắp cơ thể.
+MT: Nắm được: máu và miễn dịch; hệ tuần hoàn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Máu và miễn dịch
+- Kháng nguyên – kháng thể phản ứng **đặc hiệu**. Truyền máu phải **xét nghiệm nhóm máu** để tránh kết dính hồng cầu.
+HINH: 8-khtn/b33-1.svg | Vòng tuần hoàn nhỏ.
+LT: 2. Hệ tuần hoàn
+- Tim (4 ngăn) và mạch máu. **Vòng tuần hoàn nhỏ**: tim → phổi → tim. **Vòng tuần hoàn lớn**: tim → cơ quan → tim.
+LT: 3. Ghi nhớ nhanh
+- **Huyết tương**: vận chuyển chất dinh dưỡng, chất thải, chiếm khoảng 55% thể tích máu.
+- **Hồng cầu**: vận chuyển oxygen và carbon dioxide.
+- **Bạch cầu**: bảo vệ cơ thể, chống vi khuẩn, virus.
+- **Tiểu cầu**: tham gia đông máu, cầm máu.
+- **Nhóm máu ABO**: A, B, AB, O.
+- **Vaccine**: giúp cơ thể tạo miễn dịch chủ động.
+HINH: 8-khtn/b33-2.svg | Tóm tắt bằng hình: Huyết tương, Hồng cầu, Bạch cầu, Tiểu cầu, Nhóm máu ABO, Vaccine.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Người nhóm máu O có thể truyền hồng cầu cho người nhóm nào? Vì sao?
+B: Hồng cầu nhóm O không có kháng nguyên A, B.
+KQ: Truyền được cho cả bốn nhóm (về nguyên tắc, vẫn cần xét nghiệm).
+GN: Huyết tương: vận chuyển chất dinh dưỡng, chất thải, chiếm khoảng 55% thể tích máu.
+GN: Hồng cầu: vận chuyển oxygen và carbon dioxide.
+GN: Bạch cầu: bảo vệ cơ thể, chống vi khuẩn, virus.
+Q: mc | Tế bào máu nào vận chuyển oxygen?
+A) Bạch cầu
+B) Tiểu cầu
+C) Hồng cầu *
+D) Tế bào thần kinh
+E: Hemoglobin trong hồng cầu gắn oxygen.
+Q: mc | Tiêm vaccine giúp cơ thể
+A) chữa khỏi bệnh ngay
+B) tăng số hồng cầu
+C) cầm máu
+D) tạo miễn dịch chủ động *
+E: Kích thích tạo kháng thể và tế bào nhớ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhóm máu ABO | A, B, AB, O
+2) Huyết tương | vận chuyển chất dinh dưỡng, chất thải, chiếm khoảng 55% thể tích máu
+3) Hồng cầu | vận chuyển oxygen và carbon dioxide
+4) Tiểu cầu | tham gia đông máu, cầm máu
+5) Vaccine | giúp cơ thể tạo miễn dịch chủ động
+E: Nhóm máu ABO – A, B, AB, O; Huyết tương – vận chuyển chất dinh dưỡng, chất thải, chiếm khoảng 55% thể tích máu; Hồng cầu – vận chuyển oxygen và carbon dioxide; Tiểu cầu – tham gia đông máu, cầm máu; Vaccine – giúp cơ thể tạo miễn dịch chủ động.
+Q: tf | Đúng hay sai?
+a) Vaccine: bảo vệ cơ thể, chống vi khuẩn, virus. | S
+b) Tiểu cầu: A, B, AB, O. | S
+c) Huyết tương: vận chuyển chất dinh dưỡng, chất thải, chiếm khoảng 55% thể tích máu. | Đ
+d) Bạch cầu: bảo vệ cơ thể, chống vi khuẩn, virus. | Đ
+E: Sửa lại – Vaccine: giúp cơ thể tạo miễn dịch chủ động; Tiểu cầu: tham gia đông máu, cầm máu.
+Q: sa | Ngăn tim nào có thành cơ dày nhất?
+ANS: tâm thất trái
+E: Bơm máu đi khắp cơ thể.
+Q: ord | Sắp xếp theo đúng thứ tự – Vòng tuần hoàn nhỏ:
+1) Tâm thất phải
+2) Động mạch phổi
+3) Mao mạch phổi (trao đổi khí)
+4) Tĩnh mạch phổi
+5) Tâm nhĩ trái
+E: Máu nhận oxygen ở phổi.
+
 ### Bài 34. Hệ hô hấp ở người
+// @soan
+> Nhịn ăn được vài tuần nhưng nhịn thở chỉ được vài phút.
+MT: Nắm được: cấu tạo và chức năng hệ hô hấp; bảo vệ hệ hô hấp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cấu tạo và chức năng hệ hô hấp
+- Phổi có hàng trăm triệu **phế nang**, thành mỏng, mạng mao mạch dày đặc giúp trao đổi khí hiệu quả.
+HINH: 8-khtn/b34-1.svg | Hô hấp nhân tạo bằng cách thổi ngạt.
+LT: 2. Bảo vệ hệ hô hấp
+- Đeo khẩu trang nơi bụi, không hút thuốc, trồng cây, tập thở sâu, tiêm phòng.
+LT: 3. Ghi nhớ nhanh
+- **Đường dẫn khí**: mũi, họng, thanh quản, khí quản, phế quản: làm sạch, ấm, ẩm không khí.
+- **Phế nang**: túi khí nhỏ, nơi trao đổi khí với máu.
+- **Thông khí**: hít vào, thở ra nhờ cơ hoành, cơ liên sườn.
+- **Trao đổi khí ở phổi**: oxygen vào máu, carbon dioxide ra phế nang.
+- **Khói thuốc lá**: chứa nicotine, CO, chất gây ung thư.
+- **Hô hấp nhân tạo**: cứu người ngừng thở.
+HINH: 8-khtn/b34-2.svg | Tóm tắt bằng hình: Đường dẫn khí, Phế nang, Thông khí, Trao đổi khí ở phổi, Khói thuốc lá, Hô hấp nhân tạo.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao nên hít thở sâu và giảm số nhịp thở trong mỗi phút?
+B: Hít thở sâu tăng lượng khí hữu ích đến phế nang.
+KQ: Tăng hiệu quả trao đổi khí.
+GN: Đường dẫn khí: mũi, họng, thanh quản, khí quản, phế quản: làm sạch, ấm, ẩm không khí.
+GN: Phế nang: túi khí nhỏ, nơi trao đổi khí với máu.
+GN: Thông khí: hít vào, thở ra nhờ cơ hoành, cơ liên sườn.
+Q: mc | Trao đổi khí ở phổi diễn ra tại
+A) phế nang *
+B) khí quản
+C) phế quản
+D) thanh quản
+E: Phế nang tiếp xúc với mao mạch.
+Q: mc | Khí CO trong khói thuốc nguy hiểm vì
+A) làm ấm phổi
+B) giúp thở nhanh
+C) chiếm chỗ của oxygen trong hồng cầu *
+D) không ảnh hưởng
+E: CO kết hợp chặt với hemoglobin.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trao đổi khí ở phổi | oxygen vào máu, carbon dioxide ra phế nang
+2) Đường dẫn khí | mũi, họng, thanh quản, khí quản, phế quản: làm sạch, ấm, ẩm không khí
+3) Khói thuốc lá | chứa nicotine, CO, chất gây ung thư
+4) Hô hấp nhân tạo | cứu người ngừng thở
+5) Phế nang | túi khí nhỏ, nơi trao đổi khí với máu
+E: Trao đổi khí ở phổi – oxygen vào máu, carbon dioxide ra phế nang; Đường dẫn khí – mũi, họng, thanh quản, khí quản, phế quản: làm sạch, ấm, ẩm không khí; Khói thuốc lá – chứa nicotine, CO, chất gây ung thư; Hô hấp nhân tạo – cứu người ngừng thở; Phế nang – túi khí nhỏ, nơi trao đổi khí với máu.
+Q: tf | Đúng hay sai?
+a) Đường dẫn khí: oxygen vào máu, carbon dioxide ra phế nang. | S
+b) Trao đổi khí ở phổi: oxygen vào máu, carbon dioxide ra phế nang. | Đ
+c) Hô hấp nhân tạo: cứu người ngừng thở. | Đ
+d) Khói thuốc lá: oxygen vào máu, carbon dioxide ra phế nang. | S
+E: Sửa lại – Đường dẫn khí: mũi, họng, thanh quản, khí quản, phế quản: làm sạch, ấm, ẩm không khí; Khói thuốc lá: chứa nicotine, CO, chất gây ung thư.
+Q: sa | Khi hít vào, thể tích lồng ngực tăng hay giảm?
+ANS: tăng
+E: Cơ hoành hạ xuống, lồng ngực mở rộng.
+Q: ord | Sắp xếp theo đúng thứ tự – Hô hấp nhân tạo bằng cách thổi ngạt:
+1) Đặt nạn nhân nằm ngửa, đầu ngửa ra sau
+2) Bịt mũi nạn nhân
+3) Hít sâu, áp sát miệng thổi vào miệng nạn nhân
+4) Lặp lại đều đặn cho đến khi nạn nhân tự thở
+E: Kết hợp ép tim nếu tim ngừng đập, gọi 115.
+
 ### Bài 35. Hệ bài tiết ở người
+// @soan
+> Mỗi ngày hai quả thận lọc khoảng 180 lít dịch để tạo ra 1,5 lít nước tiểu.
+MT: Nắm được: hệ bài tiết nước tiểu; phòng bệnh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hệ bài tiết nước tiểu
+- Gồm **thận, ống dẫn nước tiểu, bóng đái, ống đái**. Mỗi nephron gồm **cầu thận** và **ống thận**.
+HINH: 8-khtn/b35-1.svg | Quá trình tạo thành nước tiểu.
+LT: 2. Phòng bệnh
+- Uống đủ nước, không nhịn tiểu, ăn ít mặn, không lạm dụng thuốc. Suy thận nặng cần **chạy thận nhân tạo** hoặc **ghép thận**.
+LT: 3. Ghi nhớ nhanh
+- **Bài tiết**: lọc và thải ra môi trường chất cặn bã, chất độc, chất dư thừa.
+- **Thận**: lọc máu, tạo nước tiểu.
+- **Nephron**: đơn vị chức năng của thận, mỗi thận khoảng 1 triệu.
+- **Da, phổi**: cũng tham gia bài tiết: mồ hôi, carbon dioxide.
+- **Sỏi thận**: chất khoáng lắng đọng trong đường tiết niệu.
+HINH: 8-khtn/b35-2.svg | Tóm tắt bằng hình: Bài tiết, Thận, Nephron, Da, phổi, Sỏi thận.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Bài tiết”? Nêu một ví dụ.
+B: Nhớ lại: Bài tiết – lọc và thải ra môi trường chất cặn bã, chất độc, chất dư thừa.
+KQ: Bài tiết: lọc và thải ra môi trường chất cặn bã, chất độc, chất dư thừa.
+GN: Bài tiết: lọc và thải ra môi trường chất cặn bã, chất độc, chất dư thừa.
+GN: Thận: lọc máu, tạo nước tiểu.
+GN: Nephron: đơn vị chức năng của thận, mỗi thận khoảng 1 triệu.
+Q: mc | Đơn vị chức năng của thận là
+A) nephron *
+B) phế nang
+C) nơron
+D) lông ruột
+E: Mỗi quả thận có khoảng 1 triệu nephron.
+Q: mc | Thói quen nào dễ gây sỏi thận?
+A) Uống đủ nước
+B) Uống ít nước, nhịn tiểu *
+C) Ăn nhạt
+D) Tập thể dục
+E: Chất khoáng dễ kết tinh.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nephron | đơn vị chức năng của thận, mỗi thận khoảng 1 triệu
+2) Sỏi thận | chất khoáng lắng đọng trong đường tiết niệu
+3) Da, phổi | cũng tham gia bài tiết: mồ hôi, carbon dioxide
+4) Thận | lọc máu, tạo nước tiểu
+5) Bài tiết | lọc và thải ra môi trường chất cặn bã, chất độc, chất dư thừa
+E: Nephron – đơn vị chức năng của thận, mỗi thận khoảng 1 triệu; Sỏi thận – chất khoáng lắng đọng trong đường tiết niệu; Da, phổi – cũng tham gia bài tiết: mồ hôi, carbon dioxide; Thận – lọc máu, tạo nước tiểu; Bài tiết – lọc và thải ra môi trường chất cặn bã, chất độc, chất dư thừa.
+Q: tf | Đúng hay sai?
+a) Thận: cũng tham gia bài tiết: mồ hôi, carbon dioxide. | S
+b) Nephron: lọc máu, tạo nước tiểu. | S
+c) Da, phổi: cũng tham gia bài tiết: mồ hôi, carbon dioxide. | Đ
+d) Sỏi thận: chất khoáng lắng đọng trong đường tiết niệu. | Đ
+E: Sửa lại – Thận: lọc máu, tạo nước tiểu; Nephron: đơn vị chức năng của thận, mỗi thận khoảng 1 triệu.
+Q: sa | Sản phẩm bài tiết của da là gì?
+ANS: mồ hôi
+E: Tuyến mồ hôi bài tiết nước, muối khoáng, urea.
+Q: ord | Sắp xếp theo đúng thứ tự – Quá trình tạo thành nước tiểu:
+1) Lọc máu ở cầu thận tạo nước tiểu đầu
+2) Tái hấp thu nước, chất dinh dưỡng ở ống thận
+3) Bài tiết tiếp chất độc vào ống thận
+4) Tạo thành nước tiểu chính thức
+E: Lọc – tái hấp thu – bài tiết tiếp.
+
 ### Bài 36. Điều hòa môi trường trong của cơ thể người
+// @soan
+> Uống nhiều nước thì tiểu nhiều, ăn mặn thì khát: cơ thể luôn giữ cân bằng bên trong.
+MT: Nắm được: khái niệm môi trường trong; cân bằng môi trường trong.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm môi trường trong
+- Môi trường trong thường xuyên liên hệ với môi trường ngoài qua da, hệ tiêu hóa, hô hấp, bài tiết.
+LT: 2. Cân bằng môi trường trong
+- Mất cân bằng (đường huyết, acid uric, muối…) gây **bệnh**. Đọc **kết quả xét nghiệm** và so với khoảng tham chiếu để theo dõi sức khỏe.
+LT: 3. Ghi nhớ nhanh
+- **Môi trường trong**: gồm máu, nước mô và bạch huyết.
+- **Cân bằng môi trường trong**: duy trì ổn định các điều kiện vật lí, hóa học.
+- **Đường huyết**: khoảng 3,9 – 6,4 mmol/L khi đói.
+- **Đái tháo đường**: đường huyết cao kéo dài.
+- **Gout**: acid uric trong máu cao, lắng đọng ở khớp.
+HINH: 8-khtn/b36-1.svg | Tóm tắt bằng hình: Môi trường trong, Cân bằng môi trường trong, Đường huyết, Đái tháo đường, Gout.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Kết quả xét nghiệm lúc đói: glucose 9,2 mmol/L (tham chiếu 3,9 – 6,4). Nhận xét và khuyên thế nào?
+B: 9,2 > 6,4: đường huyết cao hơn bình thường.
+KQ: Nên đi khám để được chẩn đoán, giảm đồ ngọt, tăng vận động theo hướng dẫn của bác sĩ.
+GN: Môi trường trong: gồm máu, nước mô và bạch huyết.
+GN: Cân bằng môi trường trong: duy trì ổn định các điều kiện vật lí, hóa học.
+GN: Đường huyết: khoảng 3,9 – 6,4 mmol/L khi đói.
+Q: mc | Môi trường trong không gồm
+A) máu
+B) nước mô
+C) bạch huyết
+D) dịch vị dạ dày *
+E: Dịch vị nằm trong ống tiêu hóa.
+Q: mc | Nồng độ acid uric trong máu cao kéo dài gây bệnh
+A) còi xương
+B) bướu cổ
+C) gout *
+D) thiếu máu
+E: Tinh thể urate lắng ở khớp.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Môi trường trong | gồm máu, nước mô và bạch huyết
+2) Đường huyết | khoảng 3,9 – 6,4 mmol/L khi đói
+3) Gout | acid uric trong máu cao, lắng đọng ở khớp
+4) Cân bằng môi trường trong | duy trì ổn định các điều kiện vật lí, hóa học
+5) Đái tháo đường | đường huyết cao kéo dài
+E: Môi trường trong – gồm máu, nước mô và bạch huyết; Đường huyết – khoảng 3,9 – 6,4 mmol/L khi đói; Gout – acid uric trong máu cao, lắng đọng ở khớp; Cân bằng môi trường trong – duy trì ổn định các điều kiện vật lí, hóa học; Đái tháo đường – đường huyết cao kéo dài.
+Q: tf | Đúng hay sai?
+a) Cân bằng môi trường trong: đường huyết cao kéo dài. | S
+b) Đường huyết: khoảng 3,9 – 6,4 mmol/L khi đói. | Đ
+c) Môi trường trong: duy trì ổn định các điều kiện vật lí, hóa học. | S
+d) Đái tháo đường: đường huyết cao kéo dài. | Đ
+E: Sửa lại – Cân bằng môi trường trong: duy trì ổn định các điều kiện vật lí, hóa học; Môi trường trong: gồm máu, nước mô và bạch huyết.
+Q: sa | Hormone nào làm giảm đường huyết?
+ANS: insulin
+E: Do tuyến tụy tiết ra.
+
 ### Bài 37. Hệ thần kinh và các giác quan ở người
+// @soan
+> Mắt nhìn, tai nghe, não hiểu: tất cả chỉ trong chưa đầy một giây.
+MT: Nắm được: hệ thần kinh; giác quan.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hệ thần kinh
+- Bảo vệ: ngủ đủ, học tập nghỉ ngơi hợp lí, **không dùng chất gây nghiện**.
+HINH: 8-khtn/b37-1.svg | Quá trình thu nhận ánh sáng của mắt.
+LT: 2. Giác quan
+- Đường truyền ánh sáng: giác mạc → thủy dịch → **thể thủy tinh** → dịch kính → **màng lưới**. Sóng âm: ống tai → màng nhĩ → chuỗi xương tai → **ốc tai**.
+LT: 3. Ghi nhớ nhanh
+- **Hệ thần kinh**: gồm bộ phận trung ương (não, tủy sống) và ngoại biên (dây, hạch thần kinh).
+- **Chức năng**: điều khiển, điều hòa, phối hợp hoạt động các cơ quan.
+- **Mắt**: tiếp nhận hình ảnh qua màng lưới.
+- **Tai**: tiếp nhận âm thanh qua ốc tai.
+- **Cận thị**: nhìn xa không rõ, đeo kính phân kì.
+- **Chất gây nghiện**: gây tổn thương hệ thần kinh.
+HINH: 8-khtn/b37-2.svg | Tóm tắt bằng hình: Hệ thần kinh, Chức năng, Mắt, Tai, Cận thị, Chất gây nghiện.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Hệ thần kinh”? Nêu một ví dụ.
+B: Nhớ lại: Hệ thần kinh – gồm bộ phận trung ương (não, tủy sống) và ngoại biên (dây, hạch thần kinh).
+KQ: Hệ thần kinh: gồm bộ phận trung ương (não, tủy sống) và ngoại biên (dây, hạch thần kinh).
+GN: Hệ thần kinh: gồm bộ phận trung ương (não, tủy sống) và ngoại biên (dây, hạch thần kinh).
+GN: Chức năng: điều khiển, điều hòa, phối hợp hoạt động các cơ quan.
+GN: Mắt: tiếp nhận hình ảnh qua màng lưới.
+Q: mc | Người cận thị cần đeo kính
+A) phân kì *
+B) hội tụ
+C) lão
+D) râm
+E: Giúp ảnh lùi về đúng màng lưới.
+Q: mc | Trung ương thần kinh gồm
+A) dây thần kinh
+B) não và tủy sống *
+C) hạch thần kinh
+D) giác quan
+E: Bộ phận ngoại biên là dây và hạch.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chức năng | điều khiển, điều hòa, phối hợp hoạt động các cơ quan
+2) Cận thị | nhìn xa không rõ, đeo kính phân kì
+3) Hệ thần kinh | gồm bộ phận trung ương (não, tủy sống) và ngoại biên (dây, hạch thần kinh)
+4) Chất gây nghiện | gây tổn thương hệ thần kinh
+5) Tai | tiếp nhận âm thanh qua ốc tai
+E: Chức năng – điều khiển, điều hòa, phối hợp hoạt động các cơ quan; Cận thị – nhìn xa không rõ, đeo kính phân kì; Hệ thần kinh – gồm bộ phận trung ương (não, tủy sống) và ngoại biên (dây, hạch thần kinh); Chất gây nghiện – gây tổn thương hệ thần kinh; Tai – tiếp nhận âm thanh qua ốc tai.
+Q: tf | Đúng hay sai?
+a) Hệ thần kinh: nhìn xa không rõ, đeo kính phân kì. | S
+b) Chức năng: điều khiển, điều hòa, phối hợp hoạt động các cơ quan. | Đ
+c) Tai: nhìn xa không rõ, đeo kính phân kì. | S
+d) Cận thị: nhìn xa không rõ, đeo kính phân kì. | Đ
+E: Sửa lại – Hệ thần kinh: gồm bộ phận trung ương (não, tủy sống) và ngoại biên (dây, hạch thần kinh); Tai: tiếp nhận âm thanh qua ốc tai.
+Q: sa | Viêm tai giữa thường do vi khuẩn từ mũi, họng lan theo vòi tai vào tai giữa. Đúng hay sai?
+ANS: đúng
+E: Vì vậy cần chữa dứt điểm viêm họng.
+Q: ord | Sắp xếp theo đúng thứ tự – Quá trình thu nhận ánh sáng của mắt:
+1) Ánh sáng qua giác mạc
+2) Qua thể thủy tinh hội tụ
+3) Ảnh rơi trên màng lưới
+4) Xung thần kinh theo dây thần kinh thị giác về não
+E: Não phân tích cho ta cảm nhận hình ảnh.
+
 ### Bài 38. Hệ nội tiết ở người
+// @soan
+> Một lượng hormone rất nhỏ cũng đủ làm em cao lớn, vui buồn, thay đổi giọng nói.
+MT: Nắm được: các tuyến nội tiết; một số bệnh và cách phòng tránh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các tuyến nội tiết
+- Tuyến yên, tuyến giáp, tuyến cận giáp, tuyến ức, tuyến trên thận, tuyến tụy, tuyến sinh dục (tinh hoàn, buồng trứng).
+LT: 2. Một số bệnh và cách phòng tránh
+- **Đái tháo đường**: hạn chế đường, vận động. **Bướu cổ**: dùng muối **iodine**. Khám sức khỏe định kì.
+LT: 3. Ghi nhớ nhanh
+- **Tuyến nội tiết**: tiết hormone trực tiếp vào máu.
+- **Tuyến yên**: chỉ huy các tuyến khác, tiết hormone tăng trưởng.
+- **Tuyến giáp**: tiết hormone thyroxine điều hòa trao đổi chất.
+- **Tuyến tụy**: tiết insulin và glucagon điều hòa đường huyết.
+- **Bướu cổ**: do thiếu iodine.
+- **Lùn hoặc khổng lồ**: rối loạn hormone tăng trưởng.
+HINH: 8-khtn/b38-1.svg | Tóm tắt bằng hình: Tuyến nội tiết, Tuyến yên, Tuyến giáp, Tuyến tụy, Bướu cổ, Lùn hoặc khổng lồ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao ăn muối iodine phòng được bướu cổ?
+B: Tuyến giáp cần iodine để tạo hormone thyroxine.
+B: Thiếu iodine, tuyến giáp phì đại.
+KQ: Muối iodine cung cấp đủ iodine.
+GN: Tuyến nội tiết: tiết hormone trực tiếp vào máu.
+GN: Tuyến yên: chỉ huy các tuyến khác, tiết hormone tăng trưởng.
+GN: Tuyến giáp: tiết hormone thyroxine điều hòa trao đổi chất.
+Q: mc | Tuyến nào điều hòa lượng đường trong máu?
+A) Tuyến giáp
+B) Tuyến ức
+C) Tuyến cận giáp
+D) Tuyến tụy *
+E: Insulin và glucagon.
+Q: mc | Tuyến nội tiết khác tuyến ngoại tiết ở chỗ
+A) tiết hormone trực tiếp vào máu *
+B) có ống dẫn
+C) tiết mồ hôi
+D) tiết nước bọt
+E: Không có ống dẫn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tuyến nội tiết | tiết hormone trực tiếp vào máu
+2) Tuyến tụy | tiết insulin và glucagon điều hòa đường huyết
+3) Tuyến yên | chỉ huy các tuyến khác, tiết hormone tăng trưởng
+4) Bướu cổ | do thiếu iodine
+5) Tuyến giáp | tiết hormone thyroxine điều hòa trao đổi chất
+E: Tuyến nội tiết – tiết hormone trực tiếp vào máu; Tuyến tụy – tiết insulin và glucagon điều hòa đường huyết; Tuyến yên – chỉ huy các tuyến khác, tiết hormone tăng trưởng; Bướu cổ – do thiếu iodine; Tuyến giáp – tiết hormone thyroxine điều hòa trao đổi chất.
+Q: tf | Đúng hay sai?
+a) Tuyến giáp: do thiếu iodine. | S
+b) Bướu cổ: do thiếu iodine. | Đ
+c) Tuyến nội tiết: tiết hormone trực tiếp vào máu. | Đ
+d) Lùn hoặc khổng lồ: tiết insulin và glucagon điều hòa đường huyết. | S
+E: Sửa lại – Tuyến giáp: tiết hormone thyroxine điều hòa trao đổi chất; Lùn hoặc khổng lồ: rối loạn hormone tăng trưởng.
+Q: sa | Tuyến nội tiết quan trọng nhất, chỉ huy nhiều tuyến khác là tuyến gì?
+ANS: tuyến yên || yên
+E: Tuyến yên nằm ở nền sọ.
+
 ### Bài 39. Da và điều hòa thân nhiệt ở người
+// @soan
+> Trời nóng em toát mồ hôi, trời lạnh em nổi da gà. Đó là da đang điều hòa thân nhiệt.
+MT: Nắm được: cấu tạo và chức năng của da; điều hòa thân nhiệt.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cấu tạo và chức năng của da
+- Bảo vệ, điều hòa thân nhiệt, nhận biết kích thích, bài tiết mồ hôi.
+HINH: 8-khtn/b39-1.svg | Sơ cứu người bị cảm nóng (say nắng).
+LT: 2. Điều hòa thân nhiệt
+- Hệ **thần kinh** giữ vai trò chủ đạo. **Cảm nóng, cảm lạnh** xảy ra khi rối loạn điều hòa thân nhiệt.
+LT: 3. Ghi nhớ nhanh
+- **Lớp biểu bì**: lớp ngoài cùng, có tầng sừng và tế bào sống.
+- **Lớp bì**: chứa mạch máu, tuyến mồ hôi, thụ quan, nang lông.
+- **Lớp mỡ dưới da**: cách nhiệt, dự trữ năng lượng.
+- **Thân nhiệt**: ổn định khoảng 37°C.
+- **Trời nóng**: dãn mạch dưới da, tăng tiết mồ hôi.
+- **Trời lạnh**: co mạch dưới da, co chân lông, run.
+HINH: 8-khtn/b39-2.svg | Tóm tắt bằng hình: Lớp biểu bì, Lớp bì, Lớp mỡ dưới da, Thân nhiệt, Trời nóng, Trời lạnh.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Lớp biểu bì”? Nêu một ví dụ.
+B: Nhớ lại: Lớp biểu bì – lớp ngoài cùng, có tầng sừng và tế bào sống.
+KQ: Lớp biểu bì: lớp ngoài cùng, có tầng sừng và tế bào sống.
+GN: Lớp biểu bì: lớp ngoài cùng, có tầng sừng và tế bào sống.
+GN: Lớp bì: chứa mạch máu, tuyến mồ hôi, thụ quan, nang lông.
+GN: Lớp mỡ dưới da: cách nhiệt, dự trữ năng lượng.
+Q: mc | Thân nhiệt bình thường của người khoảng
+A) 35°C
+B) 40°C
+C) 37°C *
+D) 25°C
+E: Trên 38°C là sốt.
+Q: mc | Khi trời lạnh, mạch máu dưới da co lại để
+A) tăng tỏa nhiệt
+B) tiết mồ hôi
+C) thải độc
+D) giảm tỏa nhiệt *
+E: Giữ ấm cho cơ thể.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lớp bì | chứa mạch máu, tuyến mồ hôi, thụ quan, nang lông
+2) Trời lạnh | co mạch dưới da, co chân lông, run
+3) Lớp biểu bì | lớp ngoài cùng, có tầng sừng và tế bào sống
+4) Lớp mỡ dưới da | cách nhiệt, dự trữ năng lượng
+5) Trời nóng | dãn mạch dưới da, tăng tiết mồ hôi
+E: Lớp bì – chứa mạch máu, tuyến mồ hôi, thụ quan, nang lông; Trời lạnh – co mạch dưới da, co chân lông, run; Lớp biểu bì – lớp ngoài cùng, có tầng sừng và tế bào sống; Lớp mỡ dưới da – cách nhiệt, dự trữ năng lượng; Trời nóng – dãn mạch dưới da, tăng tiết mồ hôi.
+Q: tf | Đúng hay sai?
+a) Trời lạnh: chứa mạch máu, tuyến mồ hôi, thụ quan, nang lông. | S
+b) Lớp bì: ổn định khoảng 37°C. | S
+c) Lớp biểu bì: lớp ngoài cùng, có tầng sừng và tế bào sống. | Đ
+d) Thân nhiệt: ổn định khoảng 37°C. | Đ
+E: Sửa lại – Trời lạnh: co mạch dưới da, co chân lông, run; Lớp bì: chứa mạch máu, tuyến mồ hôi, thụ quan, nang lông.
+Q: sa | Lớp nào của da chứa tuyến mồ hôi và mạch máu?
+ANS: lớp bì || bì
+E: Nằm dưới lớp biểu bì.
+Q: ord | Sắp xếp theo đúng thứ tự – Sơ cứu người bị cảm nóng (say nắng):
+1) Đưa nạn nhân vào nơi thoáng mát
+2) Nới lỏng quần áo
+3) Lau mát cơ thể bằng khăn ướt, quạt nhẹ
+4) Cho uống nước nếu tỉnh táo và gọi 115 nếu nặng
+E: Hạ nhiệt từ từ, theo dõi thân nhiệt.
+
 ### Bài 40. Sinh sản ở người
+// @soan
+> Hiểu đúng về sức khỏe sinh sản giúp em tự tin và biết bảo vệ bản thân.
+MT: Nắm được: hệ sinh dục; sinh sản và bảo vệ sức khỏe sinh sản.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hệ sinh dục
+- Chức năng: duy trì nòi giống. Tử cung là nơi **nuôi dưỡng** phôi thai (khoảng 9 tháng).
+LT: 2. Sinh sản và bảo vệ sức khỏe sinh sản
+- Bệnh lây qua đường tình dục: HIV/AIDS, giang mai, lậu, sùi mào gà. **Mang thai ở tuổi vị thành niên** gây nhiều nguy cơ cho mẹ và con.
+LT: 3. Ghi nhớ nhanh
+- **Tinh hoàn**: sản sinh tinh trùng và hormone sinh dục nam.
+- **Buồng trứng**: sản sinh trứng và hormone sinh dục nữ.
+- **Thụ tinh**: trứng kết hợp với tinh trùng tạo hợp tử, ở ống dẫn trứng.
+- **Thụ thai**: phôi làm tổ ở niêm mạc tử cung.
+- **Chu kì kinh nguyệt**: thường 28 – 32 ngày.
+- **Phòng bệnh**: giữ vệ sinh, tiêm vaccine HPV, không quan hệ tình dục sớm.
+HINH: 8-khtn/b40-1.svg | Tóm tắt bằng hình: Tinh hoàn, Buồng trứng, Thụ tinh, Thụ thai, Chu kì kinh nguyệt, Phòng bệnh.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao không nên mang thai ở tuổi vị thành niên?
+B: Cơ thể chưa phát triển hoàn thiện, tâm lí, kinh tế chưa sẵn sàng.
+B: Dễ sảy thai, sinh non, ảnh hưởng học tập.
+KQ: Ảnh hưởng xấu đến sức khỏe, tâm lí và tương lai.
+GN: Tinh hoàn: sản sinh tinh trùng và hormone sinh dục nam.
+GN: Buồng trứng: sản sinh trứng và hormone sinh dục nữ.
+GN: Thụ tinh: trứng kết hợp với tinh trùng tạo hợp tử, ở ống dẫn trứng.
+Q: mc | Sự thụ tinh thường diễn ra ở
+A) tử cung
+B) buồng trứng
+C) âm đạo
+D) ống dẫn trứng *
+E: Hợp tử sau đó di chuyển về tử cung.
+Q: mc | HIV không lây qua đường nào?
+A) Bắt tay, ăn chung mâm *
+B) Máu
+C) Quan hệ tình dục không an toàn
+D) Từ mẹ sang con
+E: Tiếp xúc thông thường không lây HIV.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Buồng trứng | sản sinh trứng và hormone sinh dục nữ
+2) Chu kì kinh nguyệt | thường 28 – 32 ngày
+3) Thụ thai | phôi làm tổ ở niêm mạc tử cung
+4) Thụ tinh | trứng kết hợp với tinh trùng tạo hợp tử, ở ống dẫn trứng
+5) Tinh hoàn | sản sinh tinh trùng và hormone sinh dục nam
+E: Buồng trứng – sản sinh trứng và hormone sinh dục nữ; Chu kì kinh nguyệt – thường 28 – 32 ngày; Thụ thai – phôi làm tổ ở niêm mạc tử cung; Thụ tinh – trứng kết hợp với tinh trùng tạo hợp tử, ở ống dẫn trứng; Tinh hoàn – sản sinh tinh trùng và hormone sinh dục nam.
+Q: tf | Đúng hay sai?
+a) Phòng bệnh: phôi làm tổ ở niêm mạc tử cung. | S
+b) Thụ tinh: giữ vệ sinh, tiêm vaccine HPV, không quan hệ tình dục sớm. | S
+c) Buồng trứng: sản sinh trứng và hormone sinh dục nữ. | Đ
+d) Tinh hoàn: sản sinh tinh trùng và hormone sinh dục nam. | Đ
+E: Sửa lại – Phòng bệnh: giữ vệ sinh, tiêm vaccine HPV, không quan hệ tình dục sớm; Thụ tinh: trứng kết hợp với tinh trùng tạo hợp tử, ở ống dẫn trứng.
+Q: sa | Khi cần tư vấn vì bị xâm hại, trẻ em có thể gọi tổng đài miễn phí số nào?
+ANS: 111
+E: Tổng đài quốc gia bảo vệ trẻ em.
+
 ## Chương VIII. Sinh vật và môi trường
 ### Bài 41. Môi trường và các nhân tố sinh thái
+// @soan
+> Cây xương rồng ở sa mạc, cá ở biển: mỗi sinh vật gắn với môi trường của mình.
+MT: Nắm được: môi trường sống; nhân tố sinh thái, giới hạn sinh thái.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Môi trường sống
+- Giun đũa sống trong ruột người: **môi trường sinh vật**.
+LT: 2. Nhân tố sinh thái, giới hạn sinh thái
+- Ngoài giới hạn sinh thái, sinh vật **chết**. Trong giới hạn có **khoảng thuận lợi** và khoảng chống chịu.
+HINH: 8-khtn/b41-1.svg | Giới hạn nhiệt độ của cá rô phi ở Việt Nam: từ 5,6°C đến 42°C.
+LT: 3. Ghi nhớ nhanh
+- **Môi trường sống**: tất cả các nhân tố bao quanh sinh vật, tác động đến sinh vật.
+- **Bốn loại môi trường**: nước, trong đất, trên cạn, sinh vật.
+- **Nhân tố vô sinh**: ánh sáng, nhiệt độ, độ ẩm, đất, gió.
+- **Nhân tố hữu sinh**: thực vật, động vật, vi sinh vật, con người.
+- **Giới hạn sinh thái**: khoảng giá trị của nhân tố sinh thái mà sinh vật tồn tại được.
+HINH: 8-khtn/b41-2.svg | Tóm tắt bằng hình: Môi trường sống, Bốn loại môi trường, Nhân tố vô sinh, Nhân tố hữu sinh, Giới hạn sinh thái.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao cây trong rừng rậm thường có thân cao, cành tập trung ở ngọn?
+B: Các cây cạnh tranh ánh sáng.
+B: Cành phía dưới thiếu sáng, rụng sớm.
+KQ: Thích nghi với điều kiện ánh sáng.
+GN: Môi trường sống: tất cả các nhân tố bao quanh sinh vật, tác động đến sinh vật.
+GN: Bốn loại môi trường: nước, trong đất, trên cạn, sinh vật.
+GN: Nhân tố vô sinh: ánh sáng, nhiệt độ, độ ẩm, đất, gió.
+Q: mc | Nhân tố nào là nhân tố hữu sinh?
+A) Ánh sáng
+B) Độ ẩm
+C) Nhiệt độ
+D) Sâu ăn lá *
+E: Sinh vật khác tác động.
+Q: mc | Cá rô phi (5,6°C – 42°C) chết khi nhiệt độ là
+A) 3°C *
+B) 20°C
+C) 30°C
+D) 40°C
+E: Ngoài giới hạn sinh thái.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Giới hạn sinh thái | khoảng giá trị của nhân tố sinh thái mà sinh vật tồn tại được
+2) Nhân tố hữu sinh | thực vật, động vật, vi sinh vật, con người
+3) Bốn loại môi trường | nước, trong đất, trên cạn, sinh vật
+4) Môi trường sống | tất cả các nhân tố bao quanh sinh vật, tác động đến sinh vật
+5) Nhân tố vô sinh | ánh sáng, nhiệt độ, độ ẩm, đất, gió
+E: Giới hạn sinh thái – khoảng giá trị của nhân tố sinh thái mà sinh vật tồn tại được; Nhân tố hữu sinh – thực vật, động vật, vi sinh vật, con người; Bốn loại môi trường – nước, trong đất, trên cạn, sinh vật; Môi trường sống – tất cả các nhân tố bao quanh sinh vật, tác động đến sinh vật; Nhân tố vô sinh – ánh sáng, nhiệt độ, độ ẩm, đất, gió.
+Q: tf | Đúng hay sai?
+a) Nhân tố vô sinh: tất cả các nhân tố bao quanh sinh vật, tác động đến sinh vật. | S
+b) Môi trường sống: tất cả các nhân tố bao quanh sinh vật, tác động đến sinh vật. | Đ
+c) Giới hạn sinh thái: khoảng giá trị của nhân tố sinh thái mà sinh vật tồn tại được. | Đ
+d) Bốn loại môi trường: tất cả các nhân tố bao quanh sinh vật, tác động đến sinh vật. | S
+E: Sửa lại – Nhân tố vô sinh: ánh sáng, nhiệt độ, độ ẩm, đất, gió; Bốn loại môi trường: nước, trong đất, trên cạn, sinh vật.
+Q: sa | Môi trường sống của giun đất là gì?
+ANS: đất || trong đất || môi trường trong đất
+E: Giun đất đào hang trong đất.
+
 ### Bài 42. Quần thể sinh vật
+// @soan
+> Đàn voi, ruộng lúa, bầy cá chép trong ao: mỗi nhóm là một quần thể.
+MT: Nắm được: khái niệm; các đặc trưng cơ bản.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- Các cá thể có quan hệ **hỗ trợ** (chống kẻ thù, giữ ấm) và **cạnh tranh** (thức ăn, nơi ở).
+LT: 2. Các đặc trưng cơ bản
+- Kích thước, **mật độ** (quan trọng), tỉ lệ giới tính, nhóm tuổi, kiểu phân bố.
+LT: 3. Ghi nhớ nhanh
+- **Quần thể**: tập hợp cá thể cùng loài, cùng nơi, cùng thời điểm, có khả năng sinh sản.
+- **Kích thước quần thể**: số lượng cá thể trong khoảng không gian của quần thể.
+- **Mật độ**: số lượng cá thể trên một đơn vị diện tích hay thể tích.
+- **Tỉ lệ giới tính**: tỉ lệ số cá thể đực và cái.
+- **Nhóm tuổi**: trước sinh sản, sinh sản, sau sinh sản.
+- **Tháp tuổi**: dạng phát triển, ổn định, suy giảm.
+HINH: 8-khtn/b42-1.svg | Tóm tắt bằng hình: Quần thể, Kích thước quần thể, Mật độ, Tỉ lệ giới tính, Nhóm tuổi, Tháp tuổi.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Ruộng 200 m² có 5 000 cây lúa. Tính mật độ.
+B: 5 000/200.
+KQ: 25 cây/m².
+GN: Quần thể: tập hợp cá thể cùng loài, cùng nơi, cùng thời điểm, có khả năng sinh sản.
+GN: Kích thước quần thể: số lượng cá thể trong khoảng không gian của quần thể.
+GN: Mật độ: số lượng cá thể trên một đơn vị diện tích hay thể tích.
+Q: mc | Tập hợp nào là quần thể?
+A) Các loài cá trong hồ
+B) Cây trong vườn
+C) Chim trong rừng
+D) Các cây thông trong rừng thông Đà Lạt *
+E: Cùng một loài, cùng khu vực.
+Q: mc | Tháp tuổi có đáy rộng, đỉnh nhọn thể hiện quần thể
+A) phát triển *
+B) ổn định
+C) suy giảm
+D) tuyệt chủng
+E: Nhiều cá thể trước sinh sản.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tỉ lệ giới tính | tỉ lệ số cá thể đực và cái
+2) Kích thước quần thể | số lượng cá thể trong khoảng không gian của quần thể
+3) Nhóm tuổi | trước sinh sản, sinh sản, sau sinh sản
+4) Quần thể | tập hợp cá thể cùng loài, cùng nơi, cùng thời điểm, có khả năng sinh sản
+5) Mật độ | số lượng cá thể trên một đơn vị diện tích hay thể tích
+E: Tỉ lệ giới tính – tỉ lệ số cá thể đực và cái; Kích thước quần thể – số lượng cá thể trong khoảng không gian của quần thể; Nhóm tuổi – trước sinh sản, sinh sản, sau sinh sản; Quần thể – tập hợp cá thể cùng loài, cùng nơi, cùng thời điểm, có khả năng sinh sản; Mật độ – số lượng cá thể trên một đơn vị diện tích hay thể tích.
+Q: tf | Đúng hay sai?
+a) Tháp tuổi: dạng phát triển, ổn định, suy giảm. | Đ
+b) Mật độ: số lượng cá thể trong khoảng không gian của quần thể. | S
+c) Kích thước quần thể: số lượng cá thể trong khoảng không gian của quần thể. | Đ
+d) Tỉ lệ giới tính: dạng phát triển, ổn định, suy giảm. | S
+E: Sửa lại – Mật độ: số lượng cá thể trên một đơn vị diện tích hay thể tích; Tỉ lệ giới tính: tỉ lệ số cá thể đực và cái.
+Q: sa | Một khu đất 100 m² có 2 700 cá thể cùng loài. Tính mật độ quần thể (cá thể/m²).
+ANS: 27
+E: 2 700 : 100 = 27.
+Q: sa | Một khu đất 500 m² có 19 500 cá thể cùng loài. Tính mật độ quần thể (cá thể/m²).
+ANS: 39
+E: 19 500 : 500 = 39.
+
 ### Bài 43. Quần xã sinh vật
+// @soan
+> Một cái ao có cá, tôm, rong, ốc, vi khuẩn… cùng sống: đó là một quần xã.
+MT: Nắm được: khái niệm; một số đặc trưng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- Các quần thể trong quần xã có quan hệ **gắn bó** với nhau (hỗ trợ, đối địch).
+LT: 2. Một số đặc trưng
+- **Thành phần loài**: độ đa dạng, loài ưu thế, loài đặc trưng. Bảo vệ đa dạng sinh học: bảo vệ rừng, cấm săn bắt, lập khu bảo tồn.
+LT: 3. Ghi nhớ nhanh
+- **Quần xã**: tập hợp các quần thể khác loài sống trong một không gian, thời gian nhất định.
+- **Độ đa dạng**: mức độ phong phú về số loài và số cá thể mỗi loài.
+- **Loài ưu thế**: loài đóng vai trò quan trọng do số lượng nhiều, hoạt động mạnh.
+- **Loài đặc trưng**: chỉ có ở một quần xã hoặc có nhiều hơn hẳn.
+HINH: 8-khtn/b43-1.svg | Tóm tắt bằng hình: Quần xã, Độ đa dạng, Loài ưu thế, Loài đặc trưng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: So sánh quần thể và quần xã sinh vật.
+B: Quần thể: các cá thể cùng loài. Quần xã: nhiều quần thể khác loài.
+KQ: Quần xã ở cấp độ tổ chức cao hơn quần thể.
+GN: Quần xã: tập hợp các quần thể khác loài sống trong một không gian, thời gian nhất định.
+GN: Độ đa dạng: mức độ phong phú về số loài và số cá thể mỗi loài.
+GN: Loài ưu thế: loài đóng vai trò quan trọng do số lượng nhiều, hoạt động mạnh.
+Q: mc | Quần xã nào có độ đa dạng cao nhất?
+A) Rừng mưa nhiệt đới *
+B) Sa mạc
+C) Đồng lúa
+D) Rừng thông trồng
+E: Nhiều loài sinh vật nhất.
+Q: mc | Trong ruộng lúa, loài ưu thế là
+A) châu chấu
+B) lúa *
+C) ốc bươu vàng
+D) cỏ
+E: Số lượng nhiều nhất, ảnh hưởng lớn nhất.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Loài ưu thế | loài đóng vai trò quan trọng do số lượng nhiều, hoạt động mạnh
+2) Độ đa dạng | mức độ phong phú về số loài và số cá thể mỗi loài
+3) Loài đặc trưng | chỉ có ở một quần xã hoặc có nhiều hơn hẳn
+4) Quần xã | tập hợp các quần thể khác loài sống trong một không gian, thời gian nhất định
+E: Loài ưu thế – loài đóng vai trò quan trọng do số lượng nhiều, hoạt động mạnh; Độ đa dạng – mức độ phong phú về số loài và số cá thể mỗi loài; Loài đặc trưng – chỉ có ở một quần xã hoặc có nhiều hơn hẳn; Quần xã – tập hợp các quần thể khác loài sống trong một không gian, thời gian nhất định.
+Q: tf | Đúng hay sai?
+a) Độ đa dạng: tập hợp các quần thể khác loài sống trong một không gian, thời gian nhất định. | S
+b) Quần xã: tập hợp các quần thể khác loài sống trong một không gian, thời gian nhất định. | Đ
+c) Loài đặc trưng: loài đóng vai trò quan trọng do số lượng nhiều, hoạt động mạnh. | S
+d) Loài ưu thế: loài đóng vai trò quan trọng do số lượng nhiều, hoạt động mạnh. | Đ
+E: Sửa lại – Độ đa dạng: mức độ phong phú về số loài và số cá thể mỗi loài; Loài đặc trưng: chỉ có ở một quần xã hoặc có nhiều hơn hẳn.
+Q: sa | Tràm là loài đặc trưng của quần xã rừng nào ở miền Tây Nam Bộ?
+ANS: rừng tràm || rừng U Minh || U Minh
+E: Rừng tràm U Minh.
+
 ### Bài 44. Hệ sinh thái
+// @soan
+> Khu rừng, hồ nước, thậm chí bể cá cảnh đều là những hệ sinh thái.
+MT: Nắm được: khái niệm và thành phần; trao đổi chất và năng lượng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm và thành phần
+- Gồm thành phần **vô sinh** và **hữu sinh** (sản xuất, tiêu thụ, phân giải). Có hệ sinh thái **tự nhiên** và **nhân tạo**.
+HINH: 8-khtn/b44-1.svg | Chuỗi thức ăn trong hệ sinh thái đồng cỏ.
+LT: 2. Trao đổi chất và năng lượng
+- Vật chất được **tuần hoàn**; năng lượng truyền **một chiều**, giảm dần qua mỗi bậc dinh dưỡng (chỉ khoảng 10% được chuyển lên bậc sau).
+LT: 3. Ghi nhớ nhanh
+- **Hệ sinh thái**: quần xã sinh vật và môi trường sống của chúng.
+- **Sinh vật sản xuất**: thực vật, tảo tự tổng hợp chất hữu cơ.
+- **Sinh vật tiêu thụ**: động vật ăn thực vật, động vật ăn thịt.
+- **Sinh vật phân giải**: vi khuẩn, nấm phân giải xác sinh vật.
+- **Chuỗi thức ăn**: dãy các loài có quan hệ dinh dưỡng.
+- **Lưới thức ăn**: nhiều chuỗi thức ăn có mắt xích chung.
+- **Tháp sinh thái**: biểu diễn số lượng, sinh khối, năng lượng các bậc dinh dưỡng.
+HINH: 8-khtn/b44-2.svg | Tóm tắt bằng hình: Hệ sinh thái, Sinh vật sản xuất, Sinh vật tiêu thụ, Sinh vật phân giải, Chuỗi thức ăn, Lưới thức ăn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Sinh vật sản xuất tích lũy 10 000 kcal. Bậc dinh dưỡng thứ ba nhận được khoảng bao nhiêu (hiệu suất 10%)?
+B: Bậc 2: 1 000 kcal; bậc 3: 100 kcal.
+KQ: 100 kcal.
+GN: Hệ sinh thái: quần xã sinh vật và môi trường sống của chúng.
+GN: Sinh vật sản xuất: thực vật, tảo tự tổng hợp chất hữu cơ.
+GN: Sinh vật tiêu thụ: động vật ăn thực vật, động vật ăn thịt.
+Q: mc | Trong hệ sinh thái, nấm và vi khuẩn hoại sinh là
+A) sinh vật phân giải *
+B) sinh vật sản xuất
+C) sinh vật tiêu thụ bậc 1
+D) sinh vật tiêu thụ bậc 2
+E: Phân giải chất hữu cơ thành chất vô cơ.
+Q: mc | Hệ sinh thái nào là hệ sinh thái nhân tạo?
+A) Đồng ruộng *
+B) Rừng nguyên sinh
+C) Rạn san hô
+D) Đầm lầy tự nhiên
+E: Do con người tạo ra.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lưới thức ăn | nhiều chuỗi thức ăn có mắt xích chung
+2) Sinh vật tiêu thụ | động vật ăn thực vật, động vật ăn thịt
+3) Hệ sinh thái | quần xã sinh vật và môi trường sống của chúng
+4) Chuỗi thức ăn | dãy các loài có quan hệ dinh dưỡng
+5) Sinh vật phân giải | vi khuẩn, nấm phân giải xác sinh vật
+E: Lưới thức ăn – nhiều chuỗi thức ăn có mắt xích chung; Sinh vật tiêu thụ – động vật ăn thực vật, động vật ăn thịt; Hệ sinh thái – quần xã sinh vật và môi trường sống của chúng; Chuỗi thức ăn – dãy các loài có quan hệ dinh dưỡng; Sinh vật phân giải – vi khuẩn, nấm phân giải xác sinh vật.
+Q: tf | Đúng hay sai?
+a) Sinh vật tiêu thụ: động vật ăn thực vật, động vật ăn thịt. | Đ
+b) Hệ sinh thái: vi khuẩn, nấm phân giải xác sinh vật. | S
+c) Chuỗi thức ăn: dãy các loài có quan hệ dinh dưỡng. | Đ
+d) Tháp sinh thái: động vật ăn thực vật, động vật ăn thịt. | S
+E: Sửa lại – Hệ sinh thái: quần xã sinh vật và môi trường sống của chúng; Tháp sinh thái: biểu diễn số lượng, sinh khối, năng lượng các bậc dinh dưỡng.
+Q: sa | Chuỗi thức ăn: tảo → tôm → cá → chim bói cá. Sinh vật tiêu thụ bậc 2 là loài nào?
+ANS: cá
+E: Tôm là bậc 1, cá là bậc 2.
+Q: ord | Sắp xếp theo đúng thứ tự – Chuỗi thức ăn trong hệ sinh thái đồng cỏ:
+1) Cỏ
+2) Châu chấu
+3) Ếch
+4) Rắn
+5) Đại bàng
+E: Bắt đầu từ sinh vật sản xuất.
+
 ### Bài 45. Sinh quyển
+// @soan
+> Từ đáy đại dương đến đỉnh núi cao, nơi nào có sự sống nơi đó là sinh quyển.
+MT: Nắm được: sinh quyển; các khu sinh học chủ yếu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sinh quyển
+- Gồm lớp đất (địa quyển), nước (thủy quyển), không khí (khí quyển) có sinh vật.
+LT: 2. Các khu sinh học chủ yếu
+- Mỗi khu có **khí hậu và sinh vật đặc trưng**. Việt Nam có **rừng mưa nhiệt đới**.
+LT: 3. Ghi nhớ nhanh
+- **Sinh quyển**: toàn bộ sinh vật và môi trường sống của chúng trên Trái Đất.
+- **Giới hạn**: gồm đất đến độ sâu vài chục mét, nước đến đáy sâu trên 10 km, không khí đến độ cao 6 – 7 km.
+- **Khu sinh học trên cạn**: đồng rêu, rừng lá kim, rừng mưa nhiệt đới, sa mạc….
+- **Khu sinh học nước ngọt**: sông, suối, hồ, đầm.
+- **Khu sinh học biển**: phân tầng theo chiều sâu và chiều ngang.
+HINH: 8-khtn/b45-1.svg | Tóm tắt bằng hình: Sinh quyển, Giới hạn, Khu sinh học trên cạn, Khu sinh học nước ngọt, Khu sinh học biển.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao sinh vật ở tầng đáy biển sâu thường có cơ quan phát sáng hoặc mắt tiêu giảm?
+B: Ánh sáng không chiếu tới tầng đáy.
+KQ: Thích nghi với môi trường không có ánh sáng.
+GN: Sinh quyển: toàn bộ sinh vật và môi trường sống của chúng trên Trái Đất.
+GN: Giới hạn: gồm đất đến độ sâu vài chục mét, nước đến đáy sâu trên 10 km, không khí đến độ cao 6 – 7 km.
+GN: Khu sinh học trên cạn: đồng rêu, rừng lá kim, rừng mưa nhiệt đới, sa mạc….
+Q: mc | Khu sinh học có thực vật chủ yếu là rêu, địa y là
+A) sa mạc
+B) rừng mưa nhiệt đới
+C) đồng rêu hàn đới *
+D) thảo nguyên
+E: Khí hậu lạnh quanh năm.
+Q: mc | Khu sinh học có độ đa dạng sinh học cao nhất trên cạn là
+A) rừng lá kim
+B) đồng rêu
+C) rừng mưa nhiệt đới *
+D) sa mạc
+E: Nhiệt độ, độ ẩm cao quanh năm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Khu sinh học biển | phân tầng theo chiều sâu và chiều ngang
+2) Giới hạn | gồm đất đến độ sâu vài chục mét, nước đến đáy sâu trên 10 km, không khí đến độ cao 6 – 7 km
+3) Khu sinh học trên cạn | đồng rêu, rừng lá kim, rừng mưa nhiệt đới, sa mạc…
+4) Khu sinh học nước ngọt | sông, suối, hồ, đầm
+5) Sinh quyển | toàn bộ sinh vật và môi trường sống của chúng trên Trái Đất
+E: Khu sinh học biển – phân tầng theo chiều sâu và chiều ngang; Giới hạn – gồm đất đến độ sâu vài chục mét, nước đến đáy sâu trên 10 km, không khí đến độ cao 6 – 7 km; Khu sinh học trên cạn – đồng rêu, rừng lá kim, rừng mưa nhiệt đới, sa mạc…; Khu sinh học nước ngọt – sông, suối, hồ, đầm; Sinh quyển – toàn bộ sinh vật và môi trường sống của chúng trên Trái Đất.
+Q: tf | Đúng hay sai?
+a) Khu sinh học biển: phân tầng theo chiều sâu và chiều ngang. | Đ
+b) Sinh quyển: sông, suối, hồ, đầm. | S
+c) Khu sinh học trên cạn: sông, suối, hồ, đầm. | S
+d) Giới hạn: gồm đất đến độ sâu vài chục mét, nước đến đáy sâu trên 10 km, không khí đến độ cao 6 – 7 km. | Đ
+E: Sửa lại – Sinh quyển: toàn bộ sinh vật và môi trường sống của chúng trên Trái Đất; Khu sinh học trên cạn: đồng rêu, rừng lá kim, rừng mưa nhiệt đới, sa mạc….
+Q: sa | Khu sinh học chiếm phần lớn diện tích bề mặt Trái Đất là khu sinh học gì?
+ANS: biển || khu sinh học biển
+E: Biển chiếm khoảng 71% bề mặt.
+
 ### Bài 46. Cân bằng tự nhiên
+// @soan
+> Mèo rừng tăng thì thỏ giảm, thỏ giảm thì mèo cũng giảm: tự nhiên tự điều chỉnh.
+MT: Nắm được: khái niệm; nguyên nhân mất cân bằng và biện pháp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- Biểu hiện: cân bằng **quần thể**, **khống chế sinh học** trong quần xã, cân bằng **hệ sinh thái**.
+LT: 2. Nguyên nhân mất cân bằng và biện pháp
+- Nguyên nhân chủ yếu do **con người**. Biện pháp: bảo vệ đa dạng sinh học, kiểm soát loài ngoại lai xâm hại, khai thác hợp lí.
+LT: 3. Ghi nhớ nhanh
+- **Cân bằng tự nhiên**: trạng thái ổn định của quần thể, quần xã, hệ sinh thái.
+- **Khống chế sinh học**: số lượng loài này bị loài khác kìm hãm ở mức nhất định.
+- **Cân bằng quần thể**: số lượng cá thể ổn định, phù hợp với nguồn sống.
+- **Mất cân bằng**: do phá rừng, săn bắt, ô nhiễm, loài ngoại lai.
+- **Duy trì**: bảo tồn đa dạng, hạn chế ô nhiễm, ứng phó biến đổi khí hậu.
+HINH: 8-khtn/b46-1.svg | Tóm tắt bằng hình: Cân bằng tự nhiên, Khống chế sinh học, Cân bằng quần thể, Mất cân bằng, Duy trì.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Ốc bươu vàng nhập vào nước ta gây hại thế nào?
+B: Sinh sản nhanh, ít kẻ thù tự nhiên, ăn lúa non.
+KQ: Là loài ngoại lai xâm hại, làm mất cân bằng tự nhiên, phá hoại mùa màng.
+GN: Cân bằng tự nhiên: trạng thái ổn định của quần thể, quần xã, hệ sinh thái.
+GN: Khống chế sinh học: số lượng loài này bị loài khác kìm hãm ở mức nhất định.
+GN: Cân bằng quần thể: số lượng cá thể ổn định, phù hợp với nguồn sống.
+Q: mc | Dùng ong mắt đỏ diệt sâu đục thân là ứng dụng
+A) chọn giống
+B) lai tạo
+C) khống chế sinh học *
+D) ô nhiễm môi trường
+E: Dùng thiên địch.
+Q: mc | Hoạt động nào gây mất cân bằng tự nhiên?
+A) Trồng rừng
+B) Lập khu bảo tồn
+C) Xử lí nước thải
+D) Phá rừng làm nương rẫy *
+E: Mất nơi ở của nhiều loài.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cân bằng tự nhiên | trạng thái ổn định của quần thể, quần xã, hệ sinh thái
+2) Cân bằng quần thể | số lượng cá thể ổn định, phù hợp với nguồn sống
+3) Mất cân bằng | do phá rừng, săn bắt, ô nhiễm, loài ngoại lai
+4) Duy trì | bảo tồn đa dạng, hạn chế ô nhiễm, ứng phó biến đổi khí hậu
+5) Khống chế sinh học | số lượng loài này bị loài khác kìm hãm ở mức nhất định
+E: Cân bằng tự nhiên – trạng thái ổn định của quần thể, quần xã, hệ sinh thái; Cân bằng quần thể – số lượng cá thể ổn định, phù hợp với nguồn sống; Mất cân bằng – do phá rừng, săn bắt, ô nhiễm, loài ngoại lai; Duy trì – bảo tồn đa dạng, hạn chế ô nhiễm, ứng phó biến đổi khí hậu; Khống chế sinh học – số lượng loài này bị loài khác kìm hãm ở mức nhất định.
+Q: tf | Đúng hay sai?
+a) Cân bằng tự nhiên: trạng thái ổn định của quần thể, quần xã, hệ sinh thái. | Đ
+b) Mất cân bằng: do phá rừng, săn bắt, ô nhiễm, loài ngoại lai. | Đ
+c) Cân bằng quần thể: số lượng loài này bị loài khác kìm hãm ở mức nhất định. | S
+d) Duy trì: số lượng cá thể ổn định, phù hợp với nguồn sống. | S
+E: Sửa lại – Cân bằng quần thể: số lượng cá thể ổn định, phù hợp với nguồn sống; Duy trì: bảo tồn đa dạng, hạn chế ô nhiễm, ứng phó biến đổi khí hậu.
+Q: sa | Hiện tượng số lượng cá thể loài này bị kìm hãm bởi loài khác gọi là gì?
+ANS: khống chế sinh học
+E: Biểu hiện của cân bằng quần xã.
+
 ### Bài 47. Bảo vệ môi trường
+// @soan
+> Trái Đất nóng lên, băng tan, rác nhựa trôi khắp đại dương. Chúng ta phải làm gì?
+MT: Nắm được: tác động của con người; biện pháp bảo vệ môi trường.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tác động của con người
+- Từ thời nguyên thủy đến công nghiệp hóa, tác động ngày càng **mạnh**. Hậu quả: suy giảm đa dạng sinh học, ô nhiễm, thiên tai.
+LT: 2. Biện pháp bảo vệ môi trường
+- Xử lí chất thải, dùng **năng lượng sạch**, trồng rừng, giảm nhựa một lần, tuyên truyền. Thích ứng với biến đổi khí hậu: đê biển, giống cây chịu mặn, chịu hạn.
+LT: 3. Ghi nhớ nhanh
+- **Ô nhiễm môi trường**: tính chất vật lí, hóa học, sinh học bị thay đổi, gây hại.
+- **Nguyên nhân**: chất thải sinh hoạt, công nghiệp, hóa chất bảo vệ thực vật, chất phóng xạ, vi sinh vật.
+- **Biến đổi khí hậu**: thay đổi khí hậu trong thời gian dài, chủ yếu do khí nhà kính.
+- **Bảo vệ động vật hoang dã**: không săn bắt, không tiêu thụ sản phẩm.
+- **Hành động**: tiết kiệm năng lượng, phân loại rác, trồng cây.
+HINH: 8-khtn/b47-1.svg | Tóm tắt bằng hình: Ô nhiễm môi trường, Nguyên nhân, Biến đổi khí hậu, Bảo vệ động vật hoang dã, Hành động.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Ô nhiễm môi trường”? Nêu một ví dụ.
+B: Nhớ lại: Ô nhiễm môi trường – tính chất vật lí, hóa học, sinh học bị thay đổi, gây hại.
+KQ: Ô nhiễm môi trường: tính chất vật lí, hóa học, sinh học bị thay đổi, gây hại.
+GN: Ô nhiễm môi trường: tính chất vật lí, hóa học, sinh học bị thay đổi, gây hại.
+GN: Nguyên nhân: chất thải sinh hoạt, công nghiệp, hóa chất bảo vệ thực vật, chất phóng xạ, vi sinh vật.
+GN: Biến đổi khí hậu: thay đổi khí hậu trong thời gian dài, chủ yếu do khí nhà kính.
+Q: mc | Khí nào là khí nhà kính chủ yếu do con người thải ra?
+A) O₂
+B) N₂
+C) H₂
+D) CO₂ *
+E: Từ đốt nhiên liệu hóa thạch.
+Q: mc | Biện pháp nào góp phần giảm biến đổi khí hậu?
+A) Dùng điện mặt trời *
+B) Đốt rơm rạ
+C) Dùng nhiều than đá
+D) Phá rừng
+E: Giảm phát thải khí nhà kính.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Biến đổi khí hậu | thay đổi khí hậu trong thời gian dài, chủ yếu do khí nhà kính
+2) Hành động | tiết kiệm năng lượng, phân loại rác, trồng cây
+3) Nguyên nhân | chất thải sinh hoạt, công nghiệp, hóa chất bảo vệ thực vật, chất phóng xạ, vi sinh vật
+4) Bảo vệ động vật hoang dã | không săn bắt, không tiêu thụ sản phẩm
+5) Ô nhiễm môi trường | tính chất vật lí, hóa học, sinh học bị thay đổi, gây hại
+E: Biến đổi khí hậu – thay đổi khí hậu trong thời gian dài, chủ yếu do khí nhà kính; Hành động – tiết kiệm năng lượng, phân loại rác, trồng cây; Nguyên nhân – chất thải sinh hoạt, công nghiệp, hóa chất bảo vệ thực vật, chất phóng xạ, vi sinh vật; Bảo vệ động vật hoang dã – không săn bắt, không tiêu thụ sản phẩm; Ô nhiễm môi trường – tính chất vật lí, hóa học, sinh học bị thay đổi, gây hại.
+Q: tf | Đúng hay sai?
+a) Biến đổi khí hậu: tiết kiệm năng lượng, phân loại rác, trồng cây. | S
+b) Hành động: chất thải sinh hoạt, công nghiệp, hóa chất bảo vệ thực vật, chất phóng xạ, vi sinh vật. | S
+c) Ô nhiễm môi trường: tính chất vật lí, hóa học, sinh học bị thay đổi, gây hại. | Đ
+d) Bảo vệ động vật hoang dã: không săn bắt, không tiêu thụ sản phẩm. | Đ
+E: Sửa lại – Biến đổi khí hậu: thay đổi khí hậu trong thời gian dài, chủ yếu do khí nhà kính; Hành động: tiết kiệm năng lượng, phân loại rác, trồng cây.
+Q: sa | Kể tên một loại năng lượng sạch lấy từ gió: năng lượng …
+ANS: gió || điện gió
+E: Tua-bin gió tạo ra điện.
+TL: Lập kế hoạch 4 việc lớp em có thể làm trong một tháng để giảm rác thải nhựa.
+MAU: Mỗi bạn mang bình nước cá nhân, hộp cơm riêng.
+MAU: Đặt thùng phân loại rác, thu gom chai nhựa để tái chế.
+MAU: Tổ chức buổi tuyên truyền, vẽ tranh cổ động.
+MAU: Tổng kết lượng nhựa giảm được cuối tháng.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1

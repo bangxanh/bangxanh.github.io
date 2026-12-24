@@ -128,12 +128,12 @@ b) A ∪ B = (−2; 6). | Đ
 c) A \ B = (−2; 1]. | S
 d) B \ A = (3; 6). | Đ
 E: A \ B = (−2; 1) vì 1 ∈ B.
-Q: sa | Tập hợp có 6 phần tử có bao nhiêu tập con?
-ANS: 64
-E: 2 mũ 6 = 64.
-Q: sa | n(A) = 15, n(B) = 23, n(A ∩ B) = 8. Tính n(A ∪ B).
+Q: sa | Tập hợp có 3 phần tử có bao nhiêu tập con?
+ANS: 8
+E: 2 mũ 3 = 8.
+Q: sa | n(A) = 25, n(B) = 13, n(A ∩ B) = 8. Tính n(A ∪ B).
 ANS: 30
-E: 15 + 23 − 8 = 30.
+E: 25 + 13 − 8 = 30.
 
 ## Chương II. Bất phương trình và hệ bất phương trình bậc nhất hai ẩn
 ### Bài 3. Bất phương trình bậc nhất hai ẩn
@@ -664,17 +664,17 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 5) Độ dài | ∣u⃗∣ = √(x² + y²)
 E: Vectơ AB – AB⃗ = (x_B − x_A; y_B − y_A); Trung điểm – M((x_A + x_B)/2; (y_A + y_B)/2); Trọng tâm – G((x_A + x_B + x_C)/3; (y_A + y_B + y_C)/3); Tọa độ vectơ – u⃗ = x·i⃗ + y·j⃗ ⇔ u⃗ = (x; y); Độ dài – ∣u⃗∣ = √(x² + y²).
 Q: tf | Đúng hay sai?
-a) Tọa độ vectơ: G((x_A + x_B + x_C)/3; (y_A + y_B + y_C)/3). | S
-b) Trọng tâm: G((x_A + x_B + x_C)/3; (y_A + y_B + y_C)/3). | Đ
-c) Cùng phương: x·y' = x'·y. | Đ
-d) Vectơ AB: G((x_A + x_B + x_C)/3; (y_A + y_B + y_C)/3). | S
-E: Sửa lại – Tọa độ vectơ: u⃗ = x·i⃗ + y·j⃗ ⇔ u⃗ = (x; y); Vectơ AB: AB⃗ = (x_B − x_A; y_B − y_A).
-Q: sa | Cho A(3; 4), B(8; 16). Tính độ dài đoạn AB.
-ANS: 13
-E: AB⃗ = (5; 12), AB = √(25 + 144) = 13.
-Q: sa | △ABC có hoành độ các đỉnh lần lượt là 2; 1; 0. Tính hoành độ trọng tâm G.
-ANS: 1
-E: (2 + 1 + 0)/3 = 1.
+a) Trọng tâm: M((x_A + x_B)/2; (y_A + y_B)/2). | S
+b) Tọa độ vectơ: u⃗ = x·i⃗ + y·j⃗ ⇔ u⃗ = (x; y). | Đ
+c) Trung điểm: M((x_A + x_B)/2; (y_A + y_B)/2). | Đ
+d) Vectơ AB: x·y' = x'·y. | S
+E: Sửa lại – Trọng tâm: G((x_A + x_B + x_C)/3; (y_A + y_B + y_C)/3); Vectơ AB: AB⃗ = (x_B − x_A; y_B − y_A).
+Q: sa | Cho A(4; 0), B(7; 4). Tính độ dài đoạn AB.
+ANS: 5
+E: AB⃗ = (3; 4), AB = √(9 + 16) = 5.
+Q: sa | △ABC có hoành độ các đỉnh lần lượt là 0; −6; 0. Tính hoành độ trọng tâm G.
+ANS: −2
+E: (0 + (−6) + 0)/3 = (−2).
 Q: sa | Tìm m để a⃗ = (2; m) và b⃗ = (4; 6) cùng phương.
 ANS: 3
 E: 2·6 = 4m ⇒ m = 3.
@@ -737,12 +737,12 @@ b) AB⃗·AC⃗ = 4. | Đ
 c) AB⃗·DC⃗ = 4. | Đ
 d) AB⃗·CD⃗ = 4. | S
 E: AB⃗·CD⃗ = 2·2·cos 180° = −4.
-Q: sa | Cho a⃗ = (−2; 1), b⃗ = (4; −2). Tính a⃗·b⃗.
-ANS: −10
-E: −2 · 4 + 1 · (−2) = −10.
-Q: sa | Cho a⃗ = (−3; −1), b⃗ = (−2; −3). Tính a⃗·b⃗.
-ANS: 9
-E: −3 · (−2) + (−1) · (−3) = 9.
+Q: sa | Cho a⃗ = (1; 4), b⃗ = (−2; −3). Tính a⃗·b⃗.
+ANS: −14
+E: 1 · (−2) + 4 · (−3) = −14.
+Q: sa | Cho a⃗ = (−1; −2), b⃗ = (−3; 4). Tính a⃗·b⃗.
+ANS: −5
+E: −1 · (−3) + (−2) · 4 = −5.
 Q: sa | Tìm m để a⃗ = (m; 2) vuông góc với b⃗ = (3; −6).
 ANS: 4
 E: 3m − 12 = 0 ⇒ m = 4.

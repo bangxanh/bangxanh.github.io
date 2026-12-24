@@ -1262,17 +1262,17 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 5) Lôgarit thập phân, tự nhiên | log M (cơ số 10); ln M (cơ số e ≈ 2,718)
 E: Lôgarit của tích – log_a(MN) = log_a M + log_a N; Lôgarit của lũy thừa – log_a Mᵅ = α·log_a M; Lôgarit của thương – log_a(M/N) = log_a M − log_a N; Đổi cơ số – log_a M = log_b M/log_b a; Lôgarit thập phân, tự nhiên – log M (cơ số 10); ln M (cơ số e ≈ 2,718).
 Q: tf | Đúng hay sai?
-a) Lôgarit của thương: log M (cơ số 10); ln M (cơ số e ≈ 2,718). | S
-b) Định nghĩa: log_a M = α ⇔ aᵅ = M (a > 0, a ≠ 1, M > 0). | Đ
-c) Lôgarit thập phân, tự nhiên: log_a M = log_b M/log_b a. | S
-d) Lôgarit của tích: log_a(MN) = log_a M + log_a N. | Đ
-E: Sửa lại – Lôgarit của thương: log_a(M/N) = log_a M − log_a N; Lôgarit thập phân, tự nhiên: log M (cơ số 10); ln M (cơ số e ≈ 2,718).
-Q: sa | Tính lôgarit cơ số 7 của 2 401.
-ANS: 4
-E: 7 mũ 4 = 2 401.
-Q: sa | Tính lôgarit cơ số 2 của 8.
+a) Định nghĩa: log_a M = α ⇔ aᵅ = M (a > 0, a ≠ 1, M > 0). | Đ
+b) Lôgarit của thương: log_a(M/N) = log_a M − log_a N. | Đ
+c) Đổi cơ số: log_a Mᵅ = α·log_a M. | S
+d) Lôgarit thập phân, tự nhiên: log_a Mᵅ = α·log_a M. | S
+E: Sửa lại – Đổi cơ số: log_a M = log_b M/log_b a; Lôgarit thập phân, tự nhiên: log M (cơ số 10); ln M (cơ số e ≈ 2,718).
+Q: sa | Tính lôgarit cơ số 3 của 27.
 ANS: 3
-E: 2 mũ 3 = 8.
+E: 3 mũ 3 = 27.
+Q: sa | Tính lôgarit cơ số 5 của 125.
+ANS: 3
+E: 5 mũ 3 = 125.
 Q: sa | Cho log₂ 3 = a. Biểu diễn log₂ 24 = m + a. Tìm m.
 ANS: 3
 E: log₂ (8·3) = 3 + log₂ 3.
@@ -1403,10 +1403,10 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 E: aˣ = b (b > 0) – x = log_a b; nếu b ≤ 0 thì vô nghiệm; log_a x = b – x = aᵇ; Điều kiện – biểu thức trong lôgarit phải dương; Bất phương trình, 0 < a < 1 – đổi chiều; Đưa về cùng cơ số – a^f(x) = a^g(x) ⇔ f(x) = g(x).
 Q: tf | Đúng hay sai?
 a) Điều kiện: biểu thức trong lôgarit phải dương. | Đ
-b) log_a x = b: x = aᵇ. | Đ
-c) Đưa về cùng cơ số: giữ nguyên chiều. | S
-d) Bất phương trình, 0 < a < 1: giữ nguyên chiều. | S
-E: Sửa lại – Đưa về cùng cơ số: a^f(x) = a^g(x) ⇔ f(x) = g(x); Bất phương trình, 0 < a < 1: đổi chiều.
+b) Đưa về cùng cơ số: a^f(x) = a^g(x) ⇔ f(x) = g(x). | Đ
+c) Bất phương trình, 0 < a < 1: a^f(x) = a^g(x) ⇔ f(x) = g(x). | S
+d) Bất phương trình, a > 1: đổi chiều. | S
+E: Sửa lại – Bất phương trình, 0 < a < 1: đổi chiều; Bất phương trình, a > 1: giữ nguyên chiều.
 Q: sa | Giải phương trình 2^(x − 3) = 8.
 ANS: 6
 E: x − 3 = 3 ⇒ x = 6.

@@ -579,11 +579,11 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 5) Vật cách điện | nhựa, cao su, gỗ khô, sứ
 E: Nguồn điện – pin, ắc quy; Mạch kín – dòng điện chạy qua, đèn sáng; Công tắc – đóng, ngắt mạch điện; Vật dẫn điện – đồng, nhôm, sắt, nước; Vật cách điện – nhựa, cao su, gỗ khô, sứ.
 Q: tf | Đúng hay sai?
-a) Vật cách điện: đồng, nhôm, sắt, nước. | S
-b) Dây dẫn: dòng điện chạy qua, đèn sáng. | S
-c) Nguồn điện: pin, ắc quy. | Đ
-d) Vật dẫn điện: đồng, nhôm, sắt, nước. | Đ
-E: Sửa lại – Vật cách điện: nhựa, cao su, gỗ khô, sứ; Dây dẫn: nối các bộ phận.
+a) Nguồn điện: pin, ắc quy. | Đ
+b) Mạch kín: đóng, ngắt mạch điện. | S
+c) Dây dẫn: đồng, nhôm, sắt, nước. | S
+d) Vật cách điện: nhựa, cao su, gỗ khô, sứ. | Đ
+E: Sửa lại – Mạch kín: dòng điện chạy qua, đèn sáng; Dây dẫn: nối các bộ phận.
 Q: sa | Lõi dây điện thường làm bằng kim loại nào?
 ANS: đồng || nhôm || đồng hoặc nhôm
 E: Đồng dẫn điện rất tốt.

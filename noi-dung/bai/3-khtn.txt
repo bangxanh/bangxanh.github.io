@@ -172,9 +172,9 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 5) Vây | giúp bơi
 E: Lông vũ – gà, vịt, chim; Cánh – giúp bay; Lông mao – chó, mèo, thỏ, bò; Vảy – cá, rắn; Vây – giúp bơi.
 Q: tf | Đúng hay sai?
-a) Vỏ cứng: cua, tôm, ốc. | Đ
-b) Lông mao: cá, rắn. | S
-c) Lông vũ: chó, mèo, thỏ, bò. | S
+a) Lông mao: gà, vịt, chim. | S
+b) Lông vũ: chó, mèo, thỏ, bò. | S
+c) Vây: giúp bơi. | Đ
 d) Vảy: cá, rắn. | Đ
 E: Sửa lại – Lông mao: chó, mèo, thỏ, bò; Lông vũ: gà, vịt, chim.
 Q: sa | Cơ quan di chuyển của cá là gì?
@@ -395,11 +395,11 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 5) Thực quản | đưa thức ăn xuống dạ dày
 E: Hậu môn – thải phân ra ngoài; Ruột già – chứa chất cặn bã thành phân; Dạ dày – nhào trộn, tiêu hóa một phần; Miệng – răng nghiền nhỏ, lưỡi đảo trộn thức ăn; Thực quản – đưa thức ăn xuống dạ dày.
 Q: tf | Đúng hay sai?
-a) Ruột già: chứa chất cặn bã thành phân. | Đ
-b) Dạ dày: răng nghiền nhỏ, lưỡi đảo trộn thức ăn. | S
-c) Thực quản: đưa thức ăn xuống dạ dày. | Đ
-d) Ruột non: nhào trộn, tiêu hóa một phần. | S
-E: Sửa lại – Dạ dày: nhào trộn, tiêu hóa một phần; Ruột non: tiêu hóa, hấp thụ chất dinh dưỡng.
+a) Thực quản: chứa chất cặn bã thành phân. | S
+b) Dạ dày: nhào trộn, tiêu hóa một phần. | Đ
+c) Ruột già: chứa chất cặn bã thành phân. | Đ
+d) Hậu môn: đưa thức ăn xuống dạ dày. | S
+E: Sửa lại – Thực quản: đưa thức ăn xuống dạ dày; Hậu môn: thải phân ra ngoài.
 Q: sa | Bộ phận nào nối từ miệng xuống dạ dày?
 ANS: thực quản
 E: Thực quản đưa thức ăn xuống dạ dày.
@@ -858,11 +858,11 @@ C) Không ai
 D) Cả người hút và người xung quanh *
 E: Hít khói thuốc thụ động cũng có hại.
 Q: tf | Đúng hay sai?
-a) Ruột già: chứa chất cặn bã thành phân. | Đ
-b) Dạ dày: răng nghiền nhỏ, lưỡi đảo trộn thức ăn. | S
-c) Thực quản: đưa thức ăn xuống dạ dày. | Đ
-d) Ruột non: nhào trộn, tiêu hóa một phần. | S
-E: Sửa lại – Dạ dày: nhào trộn, tiêu hóa một phần; Ruột non: tiêu hóa, hấp thụ chất dinh dưỡng.
+a) Thực quản: chứa chất cặn bã thành phân. | S
+b) Dạ dày: nhào trộn, tiêu hóa một phần. | Đ
+c) Ruột già: chứa chất cặn bã thành phân. | Đ
+d) Hậu môn: đưa thức ăn xuống dạ dày. | S
+E: Sửa lại – Thực quản: đưa thức ăn xuống dạ dày; Hậu môn: thải phân ra ngoài.
 
 ## Chủ đề 6. Trái Đất và bầu trời
 ### Bài 26. Xác định các phương trong không gian
@@ -1030,11 +1030,11 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 5) Cao nguyên | đất cao, khá bằng phẳng
 E: Đại dương – vùng nước mặn mênh mông; Lục địa – khối đất liền rất lớn; Núi – cao, sườn dốc, đỉnh nhọn; Đồi – thấp hơn núi, đỉnh tròn; Cao nguyên – đất cao, khá bằng phẳng.
 Q: tf | Đúng hay sai?
-a) Đồng bằng: vùng nước mặn mênh mông. | S
-b) Đồi: thấp hơn núi, đỉnh tròn. | Đ
-c) Đại dương: khối đất liền rất lớn. | S
-d) Núi: cao, sườn dốc, đỉnh nhọn. | Đ
-E: Sửa lại – Đồng bằng: đất thấp, bằng phẳng; Đại dương: vùng nước mặn mênh mông.
+a) Đại dương: đất cao, khá bằng phẳng. | S
+b) Cao nguyên: cao, sườn dốc, đỉnh nhọn. | S
+c) Đồi: thấp hơn núi, đỉnh tròn. | Đ
+d) Lục địa: khối đất liền rất lớn. | Đ
+E: Sửa lại – Đại dương: vùng nước mặn mênh mông; Cao nguyên: đất cao, khá bằng phẳng.
 Q: sa | Việt Nam thuộc châu lục nào?
 ANS: châu Á || Á
 E: Việt Nam nằm ở Đông Nam Á, châu Á.

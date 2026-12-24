@@ -1113,11 +1113,11 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 5) Tưới nước | nhiều hay ít tùy loại cây
 E: Cho ăn, uống đủ – vật nuôi lớn nhanh; Bón phân – cung cấp chất khoáng; Vệ sinh chuồng trại – phòng bệnh cho vật nuôi; Tiêm phòng – phòng dịch bệnh; Tưới nước – nhiều hay ít tùy loại cây.
 Q: tf | Đúng hay sai?
-a) Giữ ấm mùa đông: che chắn chuồng, đốt đèn sưởi. | Đ
-b) Vệ sinh chuồng trại: vật nuôi lớn nhanh. | S
-c) Tưới nước: vật nuôi lớn nhanh. | S
-d) Tiêm phòng: phòng dịch bệnh. | Đ
-E: Sửa lại – Vệ sinh chuồng trại: phòng bệnh cho vật nuôi; Tưới nước: nhiều hay ít tùy loại cây.
+a) Tưới nước: che chắn chuồng, đốt đèn sưởi. | S
+b) Bón phân: cung cấp chất khoáng. | Đ
+c) Tiêm phòng: phòng dịch bệnh. | Đ
+d) Vệ sinh chuồng trại: phòng dịch bệnh. | S
+E: Sửa lại – Tưới nước: nhiều hay ít tùy loại cây; Vệ sinh chuồng trại: phòng bệnh cho vật nuôi.
 Q: sa | Cây xương rồng cần tưới nhiều nước hay ít nước?
 ANS: ít nước || ít
 E: Xương rồng chịu hạn, tưới nhiều sẽ thối rễ.
@@ -1207,11 +1207,11 @@ C) Các-bô-níc *
 D) Hi-đrô
 E: Cây lấy các-bô-níc, thải ô-xi.
 Q: tf | Đúng hay sai?
-a) Giữ ấm mùa đông: che chắn chuồng, đốt đèn sưởi. | Đ
-b) Vệ sinh chuồng trại: vật nuôi lớn nhanh. | S
-c) Tưới nước: vật nuôi lớn nhanh. | S
-d) Tiêm phòng: phòng dịch bệnh. | Đ
-E: Sửa lại – Vệ sinh chuồng trại: phòng bệnh cho vật nuôi; Tưới nước: nhiều hay ít tùy loại cây.
+a) Tưới nước: che chắn chuồng, đốt đèn sưởi. | S
+b) Bón phân: cung cấp chất khoáng. | Đ
+c) Tiêm phòng: phòng dịch bệnh. | Đ
+d) Vệ sinh chuồng trại: phòng dịch bệnh. | S
+E: Sửa lại – Tưới nước: nhiều hay ít tùy loại cây; Vệ sinh chuồng trại: phòng bệnh cho vật nuôi.
 Q: sa | Con bò ăn cỏ, con hổ ăn thịt. Con nào là động vật ăn thực vật?
 ANS: con bò || bò
 E: Bò ăn cỏ.

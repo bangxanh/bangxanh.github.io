@@ -64,7 +64,7 @@ Y 2|b:4,5,8,16,20,25,40 ; a:1..39 ; ?gcd(a,b)==1 and a<2*b|Viết phân số {a}
 S Làm tròn 12,3456 với độ chính xác 0,05.|12,3|Làm tròn đến hàng phần mười: chữ số hàng phần trăm là 4 < 5.
 S 2/9 = 0,(a). Tìm chữ số a.|2|2 : 9 = 0,222…
 B 6|Hình vuông có diện tích 2 thì cạnh dài bao nhiêu? Không phân số nào bình phương bằng 2 – đó là số vô tỉ √2.
-K Số vô tỉ~số thập phân vô hạn không tuần hoàn, tập hợp kí hiệu là 𝕀~♾️;Căn bậc hai số học~√a là số x không âm sao cho x² = a~√;Ví dụ~√9 = 3；√0,25 = 0,5；√0 = 0~✅;√a với a không phải số chính phương~là số vô tỉ (a nguyên dương)~🔢
+K Số vô tỉ~số thập phân vô hạn không tuần hoàn, tập hợp kí hiệu là I~♾️;Căn bậc hai số học~√a là số x không âm sao cho x² = a~√;Ví dụ~√9 = 3；√0,25 = 0,5；√0 = 0~✅;√a với a không phải số chính phương~là số vô tỉ (a nguyên dương)~🔢
 L Số vô tỉ::Số viết được dưới dạng **số thập phân vô hạn không tuần hoàn** là số vô tỉ: √2 = 1,41421356…; π = 3,14159265…
 D hh('A230,200 B380,200 C380,50 D230,50','AB BC CD DA AC',dam='AC',g='ABC',t='1@305,225;1@400,130;√2@290,115')|Đường chéo của hình vuông cạnh 1 có độ dài √2 – một số vô tỉ.
 L Căn bậc hai số học::**√a (a ≥ 0)** là số **không âm** x sao cho x² = a.//(√a)² = a với a ≥ 0.

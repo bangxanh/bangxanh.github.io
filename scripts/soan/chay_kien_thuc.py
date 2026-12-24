@@ -129,8 +129,11 @@ KT = [0]
 def kiem(a, i, m):
     if len(a) > i and a[i].strip(): KT[0] += 1; assert eval(a[i], globals()), 'KIỂM SAI: ' + m
 MON = ['']
+def tach(x):
+    u = x.split('~') if '~' in x else re.split(r'(?<! )=(?! )', x); assert len(u) >= 3 and len(u[-1]) <= 6, 'thẻ sai: ' + x
+    return P2(u[0]).strip(), P2(('~' if '~' in x else '=').join(u[1:-1])).strip(), u[-1].strip()
 def lam(d, ten):
-    K = [tuple(P2(y) for y in x.split('~' if '~' in d['K'][0] else '=', 2)) for x in cc(d['K'][0])] if 'K' in d else []; ck = lambda i: K[i]; lt = []; hin = {}
+    K = [tach(x) for x in cc(d['K'][0])] if 'K' in d else []; ck = lambda i: K[i]; lt = []; hin = {}
     for i, l in d.get('D', []): c, t = l.rsplit('|', 1); hin.setdefault(i, []).append((eval(c, globals()), t))
     if K: kf = (the(K), 'Tóm tắt bằng hình: %s.' % ', '.join(k[0] for k in K[:6]))
     LL = [x.split('::') for x in d.get('L', [])]
@@ -140,12 +143,13 @@ def lam(d, ten):
     qs = []; ten_ = lambda k: k[0]
     for m in d.get('M', []): a = m.split('|'); kiem(a, 3, m); o = [P2(x) for x in cc(a[1])]; qs.append(mc(a[0], o[0], o[1:], a[2]))
     if len(K) >= 4:
-        k = R.sample(K, min(5, len(K))); qs.append(match('Nối mỗi ý ở cột A với một ý ở cột B:', [(x[0], x[1]) for x in k], '; '.join('%s – %s' % (x[0], x[1]) for x in k) + '.'))
+        k = R.sample(K, len(K)); k = [x for i, x in enumerate(k) if x[1] not in [y[1] for y in k[:i]]][:5]
+        if len(k) > 2: qs.append(match('Nối mỗi ý ở cột A với một ý ở cột B:', [(x[0], x[1]) for x in k], '; '.join('%s – %s' % (x[0], x[1]) for x in k) + '.'))
         if 'X' not in d:
             k = R.sample(K, 4); dg = [True, True, False, False]; R.shuffle(dg); ys, su = [], []
             for x, v in zip(k, dg):
                 if v: ys.append(('%s: %s.' % (x[0], x[1]), True))
-                else: z = R.choice([y for y in K if y != x]); ys.append(('%s: %s.' % (x[0], z[1]), False)); su.append('%s: %s' % (x[0], x[1]))
+                else: z = R.choice([y for y in K if y[1] != x[1]]); ys.append(('%s: %s.' % (x[0], z[1]), False)); su.append('%s: %s' % (x[0], x[1]))
             qs.append(tf('Đúng hay sai?', ys, 'Sửa lại – ' + '; '.join(su) + '.'))
     for m in d.get('X', []): a = m.split('|'); qs.append(tf(a[0], [(P2(x)[:-2].strip(), x.endswith('+Đ')) for x in cc(a[1])], a[2]))
     for m in d.get('Z', []): qs += sinh(m, True)

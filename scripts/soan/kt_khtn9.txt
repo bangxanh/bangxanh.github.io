@@ -1,0 +1,413 @@
+F 9-khtn
+B 1|Nhà khoa học không chỉ làm thí nghiệm giỏi mà còn phải biết trình bày kết quả thuyết phục.
+K Nguồn sáng, bán trụ, thấu kính=dụng cụ thí nghiệm quang học=🔦;Điện kế, đồng hồ đo điện đa năng=dụng cụ thí nghiệm điện từ=📟;Hóa chất dễ cháy, độc=dùng lượng nhỏ, trong tủ hút, có bảo hộ=⚠️;Bài báo cáo khoa học=tên, tóm tắt, giới thiệu, phương pháp, kết quả, thảo luận, kết luận, tài liệu tham khảo=📄;Bài thuyết trình=ngắn gọn, nhiều hình ảnh, ít chữ=🎤
+L Một số dụng cụ, hóa chất::Dụng cụ thí nghiệm quang học, điện từ, dụng cụ đun hóa chất, tiêu bản nhiễm sắc thể. Hóa chất: đọc **nhãn cảnh báo**.
+L Viết và trình bày báo cáo::Cấu trúc: tiêu đề – tóm tắt – giới thiệu – phương pháp – **kết quả – thảo luận** – kết luận – tài liệu tham khảo.
+O Các bước chuẩn bị bài thuyết trình khoa học:|Xác định vấn đề và người nghe;Lập dàn ý, chọn kết quả chính;Thiết kế trang trình chiếu có hình ảnh, biểu đồ;Luyện tập, trình bày và trả lời câu hỏi|Nội dung trước, hình thức sau.
+M Điện kế dùng để|phát hiện dòng điện cảm ứng;đo khối lượng;đo nhiệt độ;quan sát tế bào|Kim điện kế lệch khi có dòng điện.
+M Phần nào trong báo cáo khoa học trình bày số liệu thu được?|Kết quả;Tiêu đề;Tài liệu tham khảo;Tóm tắt|Sau đó mới đến thảo luận.
+S Khi quan sát tiêu bản nhiễm sắc thể ta dùng dụng cụ nào?|kính hiển vi|Nhiễm sắc thể rất nhỏ.
+B 2|Quả bóng lăn, viên đá trên cao: vật chuyển động hay ở trên cao đều có năng lượng.
+K Động năng=năng lượng vật có do chuyển động=🏃;Công thức động năng=W(đ) bằng nửa tích m·v²=⚡;Thế năng trọng trường=năng lượng của vật khi ở độ cao nhất định so với mặt đất=🏔️;Công thức thế năng=W(t) bằng P·h=📏;Đơn vị=joule (J)=🔢
+L Động năng::**W_đ = ½mv²** (m: kg; v: m/s). Động năng phụ thuộc **khối lượng** và **bình phương tốc độ**.
+L Thế năng::**W_t = P·h** = 10·m·h (P: N; h: m) với gốc thế năng ở mặt đất.
+V Tính động năng của ô tô 1 000 kg đang chạy với tốc độ 20 m/s.|½·1 000·20² = 200 000.|200 000 J = 200 kJ.|.5*1000*400==200000
+Y 1|m:2,4,6,8,10 ; v:2..12|Tính động năng (J) của vật khối lượng {m} kg chuyển động với tốc độ {v} m/s.|m*v*v//2|½ · {m} · {v*v} = {m*v*v//2} (J).
+Y 1|P:10,20,50,100,200 ; h:2..15|Vật có trọng lượng {P} N ở độ cao {h} m so với mặt đất. Tính thế năng trọng trường (J).|P*h|{P} · {h} = {P*h} (J).
+M Khi tốc độ của vật tăng gấp đôi thì động năng tăng|4 lần;2 lần;8 lần;không đổi|Tỉ lệ với v².
+M Vật nào có cả động năng và thế năng (gốc ở mặt đất)?|Máy bay đang bay;Ô tô chạy trên đường nằm ngang;Quyển sách trên mặt đất;Viên bi nằm yên dưới đất|Vừa chuyển động vừa ở trên cao.
+B 3|Tàu lượn lao xuống rồi lại vọt lên: động năng và thế năng “đổi chỗ” cho nhau.
+K Cơ năng=tổng động năng và thế năng của vật=➕;Vật rơi=thế năng chuyển hóa thành động năng=⬇️;Vật đi lên=động năng chuyển hóa thành thế năng=⬆️;Con lắc=động năng và thế năng chuyển hóa qua lại liên tục=🔁;Có ma sát=một phần cơ năng chuyển thành nhiệt=🔥
+L Khái niệm cơ năng::**W = W_đ + W_t = ½mv² + Ph** (J).
+L Sự chuyển hóa::Nếu bỏ qua lực cản, ma sát thì **cơ năng không đổi**. Thực tế cơ năng giảm dần do chuyển thành **nhiệt năng**, năng lượng âm.
+V Thả vật 2 kg từ độ cao 5 m (P = 20 N), bỏ qua lực cản. Tính tốc độ khi chạm đất.|W_t = 20·5 = 100 J chuyển hết thành động năng.//½·2·v² = 100 ⇒ v² = 100.|10 m/s.|.5*2*100==100
+V Vì sao con lắc dao động một thời gian rồi dừng lại?|Có lực cản không khí, ma sát ở điểm treo.|Cơ năng chuyển dần thành nhiệt năng.
+M Khi quả bóng đang rơi thì|thế năng giảm, động năng tăng;thế năng tăng, động năng giảm;cả hai tăng;cả hai giảm|Chuyển hóa từ thế năng sang động năng.
+Y 2|a:20..90 ; b:10..60|Một vật có động năng {a} J và thế năng {b} J. Tính cơ năng (J).|a+b|{a} + {b} = {a+b} (J).
+S Vật rơi không có lực cản, cơ năng ban đầu 80 J. Khi thế năng còn 30 J thì động năng bằng bao nhiêu jun?|50|80 − 30 = 50.
+B 4|Đẩy xe nặng đi một đoạn là đã thực hiện công. Ai làm nhanh hơn thì công suất lớn hơn.
+K Công cơ học=lực tác dụng làm vật dịch chuyển theo hướng của lực=🛒;Công thức công=A bằng F·s=✖️;Công suất=công thực hiện trong một đơn vị thời gian=⏱️;Công thức công suất=P bằng A chia t=➗;Đơn vị=công: J；công suất: W, kW, mã lực (HP)=🔢
+L Công::**A = F·s** (lực cùng hướng chuyển động). Nếu lực **vuông góc** với hướng chuyển động thì công bằng 0.
+L Công suất::**P = A/t**; 1 W = 1 J/s; 1 kW = 1 000 W; 1 HP = 746 W.
+V Cần cẩu nâng vật nặng 5 000 N lên cao 12 m trong 30 giây. Tính công và công suất.|A = 5 000·12 = 60 000 J.//P = 60 000/30.|60 kJ; 2 000 W.|5000*12/30==2000
+Y 2|F:50,100,200,300 ; s:2..20|Đẩy thùng hàng bằng lực {F} N theo phương ngang đi {s} m. Tính công (J).|F*s|A = {F} · {s} = {F*s} (J).
+Y 1|P:20,50,100,250 ; t:10,20,30,60|Một máy thực hiện công {P*t} J trong {t} giây. Tính công suất (W).|P|{P*t} : {t} = {P} (W).
+M Trường hợp nào không có công cơ học?|Đứng yên xách túi nặng;Đẩy xe chuyển động;Nâng vật lên cao;Kéo gàu nước từ giếng lên|Vật không dịch chuyển.
+B 5|Chiếc đũa trong cốc nước trông như bị gãy: ánh sáng đã đổi hướng!
+K Khúc xạ ánh sáng=tia sáng bị gãy khúc khi truyền xiên góc qua mặt phân cách hai môi trường=🥢;Góc tới i=góc giữa tia tới và pháp tuyến=📐;Góc khúc xạ r=góc giữa tia khúc xạ và pháp tuyến=📏;Định luật=tỉ số sin i chia sin r không đổi với hai môi trường nhất định=⚖️;Chiết suất n=bằng tốc độ ánh sáng trong chân không chia tốc độ trong môi trường=💨
+L Hiện tượng và định luật khúc xạ::Tia khúc xạ nằm trong mặt phẳng tới, ở bên kia pháp tuyến so với tia tới. **n₁·sin i = n₂·sin r**.
+D hinhve([('d',80,120,560,120,'xanh'),('d',320,15,320,225,'xam','6 5'),('m',180,20,318,118,'do'),('m',320,120,395,222,'lam'),('t',150,40,'Tia tới','do'),('t',470,215,'Tia khúc xạ','lam'),('t',290,75,'i','do'),('t',342,175,'r','lam'),('t',520,105,'Không khí'),('t',520,150,'Nước')],236)|Từ không khí vào nước: góc khúc xạ r nhỏ hơn góc tới i.
+L Chiết suất::**n = c/v** (c = 3·10⁸ m/s). Nước n ≈ 1,33; thủy tinh n ≈ 1,5; không khí ≈ 1.
+V Tia sáng đi từ không khí vào nước (n = 4/3) với i = 60°. Tính r.|sin r = sin 60°/(4/3) ≈ 0,65.|r ≈ 40,5°.|abs(degrees(asin(sin(radians(60))*3/4))-40.5)<.05
+M Khi ánh sáng truyền từ không khí vào nước thì|góc khúc xạ nhỏ hơn góc tới;góc khúc xạ lớn hơn góc tới;hai góc luôn bằng nhau;tia sáng truyền thẳng với mọi góc tới|Nước có chiết suất lớn hơn.
+S Tốc độ ánh sáng trong thủy tinh là 2·10⁸ m/s. Tính chiết suất của thủy tinh.|1,5|3·10⁸/(2·10⁸).
+S Tia sáng chiếu vuông góc với mặt nước (i = 0°). Góc khúc xạ bằng bao nhiêu độ?|0|Tia sáng truyền thẳng.
+B 6|Cáp quang truyền Internet, ảo ảnh trên đường nhựa: đều nhờ phản xạ toàn phần.
+K Phản xạ toàn phần=toàn bộ ánh sáng bị phản xạ tại mặt phân cách=🔁;Điều kiện 1=ánh sáng truyền từ môi trường chiết suất lớn sang môi trường chiết suất nhỏ=1️⃣;Điều kiện 2=góc tới lớn hơn hoặc bằng góc tới hạn=2️⃣;Góc tới hạn=sin i(th) bằng n₂ chia n₁=📐;Ứng dụng=cáp quang, lăng kính phản xạ toàn phần trong ống nhòm=🌐
+L Hiện tượng phản xạ toàn phần::Khi tăng góc tới, tia khúc xạ mờ dần rồi biến mất, chỉ còn tia phản xạ.
+L Điều kiện và ứng dụng::**n₁ > n₂** và **i ≥ i_th** với **sin i_th = n₂/n₁**. Cáp quang: lõi có chiết suất lớn hơn vỏ.
+V Tính góc tới hạn khi ánh sáng đi từ thủy tinh (n = 1,5) ra không khí.|sin i_th = 1/1,5 ≈ 0,667.|≈ 41,8°.|abs(degrees(asin(1/1.5))-41.8)<.05
+M Phản xạ toàn phần có thể xảy ra khi ánh sáng truyền từ|nước ra không khí;không khí vào nước;không khí vào thủy tinh;chân không vào nước|Từ n lớn sang n nhỏ.
+M Ứng dụng của phản xạ toàn phần là|cáp quang;kính lúp;gương phẳng;kính cận|Ánh sáng truyền trong lõi nhờ phản xạ nhiều lần.
+S Góc tới hạn là 42°. Tia sáng tới với góc 50° (từ môi trường chiết suất lớn). Có tia khúc xạ không? (có/không)|không|50° > 42° nên phản xạ toàn phần.
+B 7|Newton chiếu ánh sáng trắng qua lăng kính và thấy cả một dải cầu vồng.
+K Lăng kính=khối trong suốt đồng chất, thường có dạng lăng trụ tam giác=🔺;Tán sắc ánh sáng=ánh sáng trắng bị tách thành dải màu từ đỏ đến tím=🌈;Ánh sáng đơn sắc=có một màu nhất định, không bị tán sắc=🔴;Màu của vật=màu của ánh sáng mà vật phản xạ (truyền qua)=🍎;Vật màu đen=hấp thụ hầu hết ánh sáng chiếu tới=⚫
+L Đường truyền của tia sáng qua lăng kính::Tia ló bị **lệch về phía đáy** lăng kính. Tia tím lệch **nhiều nhất**, tia đỏ lệch **ít nhất**.
+L Màu sắc của vật::Vật màu đỏ dưới ánh sáng trắng **phản xạ** ánh sáng đỏ, hấp thụ các màu khác. Vật trắng phản xạ mọi màu.
+O Thứ tự các màu trong quang phổ từ lệch ít đến lệch nhiều:|Đỏ;Cam;Vàng;Lục;Lam;Tím|Đỏ lệch ít nhất, tím lệch nhiều nhất.
+V Lá cây màu xanh lục đặt dưới ánh sáng đỏ có màu gì?|Lá phản xạ ánh sáng lục, hấp thụ ánh sáng đỏ.|Gần như đen.
+M Ánh sáng bị lệch nhiều nhất khi qua lăng kính là|tím;đỏ;vàng;lục|Chiết suất với ánh sáng tím lớn nhất.
+M Tờ giấy trắng dưới ánh sáng xanh lam có màu|xanh lam;trắng;đen;đỏ|Phản xạ ánh sáng chiếu tới.
+S Hiện tượng ánh sáng trắng tách thành dải màu gọi là gì?|tán sắc / tán sắc ánh sáng / sự tán sắc ánh sáng|Ví dụ: cầu vồng.
+B 8|Kính lúp phóng to chữ, kính cận giúp nhìn rõ: tất cả là thấu kính.
+K Thấu kính hội tụ=phần rìa mỏng hơn phần giữa, làm chùm sáng song song hội tụ=🔍;Thấu kính phân kì=phần rìa dày hơn phần giữa, làm chùm sáng song song phân kì=👓;Quang tâm O=tia sáng qua O truyền thẳng=⭕;Tiêu điểm F=nơi chùm tia song song trục chính hội tụ=🎯;Tiêu cự f=khoảng cách từ quang tâm đến tiêu điểm=📏
+L Đường truyền của tia sáng::Thấu kính hội tụ: tia qua **O** truyền thẳng; tia song song trục chính cho tia ló qua **F'**; tia qua **F** cho tia ló song song trục chính.
+D hinhve([('m',40,120,610,120),('m',300,125,300,20,'xanh'),('m',300,115,300,215,'xanh'),('t',286,140,'O'),('c',220,120),('t',220,145,'F','do'),('c',380,120),('t',380,145,"F'",'do'),('m',140,120,140,60,'do'),('t',128,52,'B','do'),('t',140,142,'A'),('d',140,60,300,60,'cam'),('d',300,60,460,180,'cam'),('d',140,60,460,180,'lam'),('m',460,120,460,180,'do'),('t',472,200,"B'",'do'),('t',462,108,"A'")],232)|Vật AB đặt ngoài tiêu cự của thấu kính hội tụ cho ảnh thật A'B', ngược chiều với vật.
+L Ảnh của vật qua thấu kính::**Hội tụ**: d > f → ảnh **thật, ngược chiều**; d < f → ảnh **ảo, cùng chiều, lớn hơn** vật. **Phân kì**: luôn cho ảnh **ảo, cùng chiều, nhỏ hơn** vật.
+V Vật đặt trước thấu kính hội tụ f = 10 cm, cách thấu kính 6 cm. Ảnh có đặc điểm gì?|d = 6 < f = 10.|Ảnh ảo, cùng chiều, lớn hơn vật.
+M Thấu kính phân kì luôn cho ảnh|ảo, nhỏ hơn vật;thật, lớn hơn vật;ảo, lớn hơn vật;thật, ngược chiều|Đặc điểm ảnh của thấu kính phân kì (vật thật).
+M Tia sáng đi qua quang tâm của thấu kính thì|truyền thẳng;đi qua tiêu điểm;song song trục chính;bị phản xạ|Không đổi hướng.
+S Vật đặt cách thấu kính hội tụ 30 cm, f = 12 cm. Ảnh thật hay ảo?|thật / ảnh thật|d > f.
+B 9|Đo tiêu cự chỉ với một cây nến, một màn chắn và một chiếc thước.
+K Dụng cụ=nguồn sáng, vật sáng hình chữ F, thấu kính, màn, giá quang học=🔦;Vị trí đặc biệt=d bằng d' bằng 2f thì ảnh bằng vật=⚖️;Công thức=f bằng (d + d') chia 4=➗;Dấu hiệu=ảnh rõ nét trên màn, cao bằng vật=🎯
+L Cơ sở lí thuyết::Khi vật cách thấu kính hội tụ **2f**, ảnh thật cách thấu kính 2f và **bằng vật**: d + d' = 4f ⇒ **f = (d + d')/4**.
+L Tiến hành::Đặt vật, màn sát thấu kính, dịch **đồng thời** vật và màn ra xa với khoảng cách bằng nhau đến khi ảnh rõ và cao bằng vật.
+O Đo tiêu cự của thấu kính hội tụ:|Bố trí vật và màn sát thấu kính, cách đều thấu kính;Dịch đồng thời vật và màn ra xa thấu kính những khoảng bằng nhau;Dừng khi ảnh rõ nét và cao bằng vật;Đo khoảng cách vật – màn, chia cho 4|Lặp lại nhiều lần rồi lấy trung bình.
+V Khoảng cách vật – màn đo được 48 cm khi ảnh cao bằng vật. Tính f.|f = 48/4.|12 cm.|48/4==12
+Y 2|f:5..20|Khi ảnh rõ nét và cao bằng vật, khoảng cách từ vật đến màn là {4*f} cm. Tính tiêu cự (cm).|f|{4*f} : 4 = {f} (cm).
+M Khi ảnh thật cao bằng vật, vật cách thấu kính hội tụ một khoảng|2f;f;f/2;4f|Vị trí đặc biệt.
+B 10|Thợ sửa đồng hồ, nhà khảo cổ, người yêu tem: ai cũng cần một chiếc kính lúp.
+K Kính lúp=thấu kính hội tụ có tiêu cự ngắn=🔍;Số bội giác=G bằng 25 chia f (f tính bằng cm)=✖️;Cách dùng=đặt vật trong khoảng tiêu cự để thấy ảnh ảo lớn hơn vật=👁️;Công thức thấu kính=1/f = 1/d + 1/d' (vật thật, ảnh thật qua thấu kính hội tụ)=🧮
+L Kính lúp::Số ghi 2x, 3x, 5x… là **số bội giác**: **G = 25/f**.
+L Bài tập thấu kính::Vẽ ảnh bằng **hai trong ba tia đặc biệt**; dùng **tam giác đồng dạng** để tính khoảng cách và chiều cao ảnh.
+W Vẽ ảnh của vật AB vuông góc trục chính|Từ B vẽ tia qua O và tia song song trục chính.//Giao của hai tia ló (hoặc đường kéo dài) là B'.//Hạ vuông góc xuống trục chính được A'.
+V Vật cao 2 cm, cách thấu kính hội tụ f = 10 cm một đoạn 15 cm. Tính vị trí và chiều cao ảnh.|Dùng tam giác đồng dạng: d' = d·f/(d − f) = 150/5 = 30 (cm).//A'B'/AB = d'/d = 2 ⇒ A'B' = 4 (cm).|d' = 30 cm; ảnh thật cao 4 cm.|15*10/(15-10)==30
+Y 2|G:2,2.5,5,10|Kính lúp có số bội giác ghi {G}x. Tính tiêu cự của kính (cm).|25/G|f = 25/G = 25/{G} = {25/G} (cm).
+M Để quan sát vật bằng kính lúp, vật phải đặt|trong khoảng tiêu cự;ngoài khoảng tiêu cự;tại vị trí 2f;rất xa kính|Để có ảnh ảo lớn hơn vật.
+M Kính lúp nào phóng to nhiều nhất?|G = 5x;G = 2x;G = 3x;G = 1,5x|G càng lớn ảnh quan sát được càng lớn.
+B 12|Đèn trang trí nối tiếp hỏng một bóng là tắt cả dây; đèn trong nhà mắc song song thì không.
+K Nối tiếp – cường độ=I = I₁ = I₂=➡️;Nối tiếp – hiệu điện thế=U = U₁ + U₂=➕;Nối tiếp – điện trở=R = R₁ + R₂=🔗;Song song – cường độ=I = I₁ + I₂=🔀;Song song – hiệu điện thế=U = U₁ = U₂=⚖️;Song song – điện trở=1/R = 1/R₁ + 1/R₂=🧮
+L Đoạn mạch nối tiếp::Dòng điện có cường độ **như nhau** tại mọi điểm. **R_tđ = R₁ + R₂ + …**
+L Đoạn mạch song song::Các nhánh có **cùng hiệu điện thế**. **1/R_tđ = 1/R₁ + 1/R₂**; với hai điện trở: **R_tđ = R₁R₂/(R₁ + R₂)**.
+V R₁ = 6 Ω, R₂ = 12 Ω mắc song song vào U = 12 V. Tính R_tđ và I.|R_tđ = 6·12/18 = 4 Ω.//I = 12/4 = 3 A.|4 Ω; 3 A.|6*12/18==4
+Y 1|a:2..30 ; b:2..30|Hai điện trở {a} Ω và {b} Ω mắc nối tiếp. Tính điện trở tương đương (Ω).|a+b|{a} + {b} = {a+b}.
+Y 1|a:3,4,6,10,12,20 ; b:4,6,12,15,20,30 ; ?a*b%(a+b)==0|Hai điện trở {a} Ω và {b} Ω mắc song song. Tính điện trở tương đương (Ω).|a*b//(a+b)|{a} · {b}/({a} + {b}) = {a*b//(a+b)}.
+M Các thiết bị điện trong gia đình được mắc|song song;nối tiếp;hỗn hợp bất kì;không cần mắc với nhau|Để hoạt động độc lập và cùng hiệu điện thế 220 V.
+S Hai điện trở 5 Ω và 10 Ω nối tiếp vào nguồn 30 V. Tính cường độ dòng điện (A).|2|30/15 = 2.|30/15==2
+B 13|Hóa đơn tiền điện tính theo kWh. Một số điện là bao nhiêu năng lượng?
+K Năng lượng điện=W = U·I·t=⚡;Công suất điện=P = U·I = I²·R = U²/R=🔌;Đơn vị=1 kWh = 3 600 000 J=🔢;Công suất định mức=công suất khi thiết bị hoạt động ở hiệu điện thế định mức=🏷️;Tiết kiệm=dùng thiết bị hiệu suất cao, tắt khi không dùng=💡
+L Năng lượng của dòng điện::**W = P·t = UIt**. Tiền điện = số kWh × đơn giá.
+L Công suất điện::Bóng đèn ghi **220 V – 40 W**: khi mắc vào 220 V thì công suất tiêu thụ là 40 W, I = 40/220 A.
+V Bếp điện 220 V – 1 100 W dùng đúng hiệu điện thế 2 giờ mỗi ngày. Tính I và điện năng tiêu thụ trong 30 ngày.|I = 1 100/220 = 5 A.//W = 1,1 kW·2 h·30 = 66 kWh.|5 A; 66 kWh.|abs(1.1*2*30-66)<1e-9
+Y 2|p:100,200,500,1000,2000 ; t:2..10|Thiết bị công suất {p} W hoạt động {t} giờ. Tính điện năng tiêu thụ (kWh).|p*t/1000|{p/1000} kW · {t} h = {p*t/1000} (kWh).
+Y 1|u:6,12,24 ; i:2..9|Đèn hoạt động với U = {u} V, I = {i/10} A. Tính công suất (W).|u*i/10|{u} · {i/10} = {u*i/10} (W).
+M Công thức nào không phải công thức tính công suất điện?|P = U/I;P = UI;P = I²R;P = U²/R|U/I là điện trở.
+B 14|Đưa nam châm vào cuộn dây, đèn LED lóe sáng – Faraday đã khai sinh ra kỉ nguyên điện.
+K Hiện tượng cảm ứng điện từ=xuất hiện dòng điện trong cuộn dây kín khi số đường sức từ xuyên qua biến thiên=🧲;Dòng điện cảm ứng=dòng điện sinh ra nhờ cảm ứng điện từ=⚡;Dòng điện xoay chiều=có chiều luân phiên thay đổi theo thời gian=🔁;Máy phát điện xoay chiều=gồm nam châm và cuộn dây, một bộ phận quay (rotor), một đứng yên (stator)=🏭;Đổi chiều=số đường sức từ đang tăng chuyển sang giảm hoặc ngược lại=↔️
+L Hiện tượng cảm ứng điện từ::Điều kiện: **số đường sức từ xuyên qua tiết diện S của cuộn dây dẫn kín biến thiên**.
+L Nguyên tắc tạo ra dòng điện xoay chiều::Cho **nam châm quay** trước cuộn dây kín hoặc cho **cuộn dây quay** trong từ trường.
+V Đặt nam châm đứng yên trong cuộn dây kín có dòng điện cảm ứng không? Vì sao?|Số đường sức từ qua cuộn dây không thay đổi.|Không có dòng điện cảm ứng.
+M Cách nào tạo ra dòng điện cảm ứng?|Đưa nam châm lại gần cuộn dây kín;Để nam châm nằm yên trong cuộn dây;Nối cuộn dây với đèn;Đun nóng cuộn dây|Số đường sức từ biến thiên.
+M Dòng điện trong mạng điện gia đình nước ta là dòng điện|xoay chiều 220 V – 50 Hz;một chiều 220 V;xoay chiều 110 V – 60 Hz;một chiều 12 V|Tần số 50 Hz.
+S Ai là người phát hiện ra hiện tượng cảm ứng điện từ (1831)?|Faraday / Michael Faraday|Nhà vật lí người Anh.
+B 15|Cùng dòng điện xoay chiều ấy có thể nấu cơm, thắp sáng, chạy quạt và cả gây nguy hiểm.
+K Tác dụng nhiệt=bàn là, nồi cơm điện, bếp điện=♨️;Tác dụng phát sáng=bóng đèn, đèn LED=💡;Tác dụng từ=chuông điện, động cơ, rơ-le=🧲;Tác dụng sinh lí=gây co cơ, tê liệt, dùng trong y tế=💓;An toàn=không chạm trực tiếp, lắp cầu dao chống giật=🛡️
+L Các tác dụng::Dòng điện xoay chiều có tác dụng **nhiệt, phát sáng, từ, sinh lí**. Lực từ tác dụng lên nam châm **đổi chiều** khi dòng điện đổi chiều.
+L An toàn khi sử dụng::Dòng điện xoay chiều tần số 50 Hz rất **nguy hiểm** với cơ thể người.
+M Quạt điện hoạt động dựa chủ yếu vào tác dụng|từ;nhiệt;sinh lí;hóa học|Động cơ điện quay nhờ lực từ.
+M Nồi cơm điện dựa vào tác dụng|nhiệt;phát sáng;từ;sinh lí|Biến điện năng thành nhiệt.
+S Máy kích thích cơ trong vật lí trị liệu dùng tác dụng nào của dòng điện?|sinh lí / tác dụng sinh lí|Làm co cơ.
+V Đặt nam châm vĩnh cửu gần cuộn dây có dòng xoay chiều chạy qua thấy nam châm rung. Vì sao?|Dòng điện đổi chiều liên tục, lực từ lần lượt hút và đẩy nam châm.|Do tác dụng từ của dòng điện xoay chiều.
+B 16|Hầu hết năng lượng chúng ta dùng đều bắt nguồn từ Mặt Trời – kể cả than đá và xăng dầu.
+K Vòng năng lượng=năng lượng Mặt Trời được chuyển hóa qua quang hợp, vòng tuần hoàn nước, gió, nhiên liệu=☀️;Năng lượng hóa thạch=than mỏ, dầu mỏ, khí tự nhiên=🛢️;Ưu điểm=dễ khai thác, vận chuyển, giá thành hợp lí=👍;Nhược điểm=không tái tạo, gây ô nhiễm, phát thải CO₂=👎;Sử dụng hợp lí=tiết kiệm, thay thế dần bằng năng lượng tái tạo=♻️
+L Vòng năng lượng trên Trái Đất::Mặt Trời → **quang hợp** → sinh vật → nhiên liệu hóa thạch; Mặt Trời → gió, **vòng tuần hoàn nước** → thủy điện.
+L Năng lượng hóa thạch::Hình thành qua **hàng trăm triệu năm**, sẽ cạn kiệt nếu khai thác quá mức.
+M Năng lượng của than đá có nguồn gốc từ|năng lượng Mặt Trời;Mặt Trăng;lõi Trái Đất;gió|Thực vật cổ đại quang hợp.
+M Nhược điểm lớn của năng lượng hóa thạch là|không tái tạo và gây ô nhiễm;không cháy được;rất khó vận chuyển;không tạo ra nhiệt|Đốt sinh ra CO₂, SO₂, bụi.
+S Đốt nhiên liệu hóa thạch thải ra khí nhà kính chủ yếu nào?|CO₂ / CO2 / carbon dioxide|Gây ấm lên toàn cầu.
+B 17|Nắng, gió, sóng, thủy triều – những nhà máy điện không bao giờ hết nhiên liệu.
+K Năng lượng mặt trời=pin mặt trời, bình nước nóng=☀️;Năng lượng gió=tua-bin gió=🌬️;Năng lượng sóng biển, thủy triều=nhà máy điện sóng, điện thủy triều=🌊;Năng lượng dòng sông=thủy điện=🏞️;Năng lượng tái tạo=nguồn liên tục được bổ sung trong tự nhiên=♻️;Hạn chế=phụ thuộc thời tiết, chi phí đầu tư lớn=⚠️
+L Một số dạng năng lượng tái tạo::Ít phát thải khí nhà kính, không cạn kiệt. Thủy điện lớn có thể ảnh hưởng **hệ sinh thái**.
+L Sử dụng hiệu quả, bảo vệ môi trường::Kết hợp nhiều nguồn, lưu trữ điện, dùng thiết bị tiết kiệm năng lượng.
+M Nguồn năng lượng nào là năng lượng tái tạo?|Gió;Than đá;Dầu mỏ;Khí tự nhiên|Liên tục được bổ sung.
+M Hạn chế chính của điện mặt trời là|phụ thuộc thời tiết, ban đêm không phát điện;gây tiếng ồn lớn;thải nhiều CO₂;nhiên liệu đắt|Cần pin lưu trữ hoặc nguồn bổ sung.
+S Thiết bị biến năng lượng ánh sáng thành điện năng là gì?|pin mặt trời / tấm pin mặt trời / pin quang điện|Pin mặt trời.
+Y 1|s:2..20|Tấm pin mặt trời nhận công suất ánh sáng 1 000 W trên mỗi mét vuông, hiệu suất 20%. {s} m² pin cho công suất điện bao nhiêu oát?|200*s|{s} · 1 000 · 20% = {200*s} (W).
+B 18|Vàng dát mỏng đến mức nhìn xuyên qua được; đồng dẫn điện; sắt gỉ trong không khí ẩm.
+K Tính dẻo=dễ dát mỏng, kéo sợi: vàng dẻo nhất=🥇;Tính dẫn điện=bạc, đồng, vàng, nhôm dẫn điện tốt=⚡;Tính dẫn nhiệt=kim loại dẫn nhiệt tốt: làm nồi, chảo=🍳;Ánh kim=vẻ sáng lấp lánh trên bề mặt=✨;Tác dụng với phi kim=tạo oxide hoặc muối=🔥;Tác dụng với acid, nước, muối=tạo H₂ hoặc kim loại mới=🧪
+L Tính chất vật lí::**Dẻo, dẫn điện, dẫn nhiệt, ánh kim**. Hg là kim loại **lỏng** ở điều kiện thường; W có nhiệt độ nóng chảy cao nhất.
+L Tính chất hóa học::Với **oxygen**: 2Mg + O₂ → 2MgO; với **phi kim khác**: 2Fe + 3Cl₂ → 2FeCl₃; Fe + S → FeS.//Với **acid**: Zn + 2HCl → ZnCl₂ + H₂; với **nước**: 2Na + 2H₂O → 2NaOH + H₂; với **muối**: Fe + CuSO₄ → FeSO₄ + Cu.
+V Vì sao dùng nhôm làm dây dẫn điện cao thế?|Nhôm dẫn điện tốt, nhẹ, giá rẻ hơn đồng.|Dây nhẹ giúp giảm số cột đỡ, tiết kiệm chi phí.
+M Kim loại dẫn điện tốt nhất là|bạc (Ag);đồng (Cu);nhôm (Al);sắt (Fe)|Ag > Cu > Au > Al > Fe.
+M Kim loại nào ở thể lỏng trong điều kiện thường?|Hg;Fe;Na;Pb|Thủy ngân dùng trong nhiệt kế cũ.
+S Cân bằng phương trình: 2Fe + aCl₂ → 2FeCl₃. Tìm a.|3|6 nguyên tử Cl ở vế phải.
+B 19|Xếp hạng các kim loại từ “năng động” nhất đến “lười biếng” nhất.
+K Dãy hoạt động hóa học=K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au=📋;Từ trái sang phải=mức độ hoạt động hóa học giảm dần=📉;Đứng trước Mg=phản ứng với nước ở điều kiện thường giải phóng H₂ (K, Na, Ca)=💧;Đứng trước H=phản ứng với dung dịch HCl, H₂SO₄ loãng giải phóng H₂=🫧;Từ Mg trở đi=kim loại đứng trước đẩy kim loại đứng sau ra khỏi dung dịch muối=🔄
+L Xây dựng dãy hoạt động hóa học::Dựa trên thí nghiệm: Fe đẩy Cu; Cu đẩy Ag; Fe đẩy H₂ khỏi acid còn Cu thì không; Na phản ứng mạnh với nước.
+L Ý nghĩa::Dự đoán phản ứng của kim loại với **nước, acid, dung dịch muối**.
+V Cu có tác dụng với dung dịch HCl và AgNO₃ không?|Cu đứng sau H: không tác dụng với HCl.//Cu đứng trước Ag: Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag.|Không tác dụng với HCl; có tác dụng với AgNO₃.
+M Kim loại nào phản ứng mãnh liệt với nước ở nhiệt độ thường?|Na;Fe;Cu;Ag|Đứng đầu dãy hoạt động.
+M Cặp chất nào không xảy ra phản ứng?|Cu + FeSO₄;Fe + CuSO₄;Zn + AgNO₃;Mg + HCl|Cu đứng sau Fe.
+O Sắp xếp theo mức độ hoạt động hóa học giảm dần:|Na;Mg;Zn;Fe;Cu;Ag|Theo dãy hoạt động hóa học.
+S Cho 13 g Zn (M = 65) tác dụng hết với HCl. Tính thể tích H₂ (lít, đkc 24,79 L/mol).|4,958|n = 0,2 mol; V = 0,2·24,79.|abs(13/65*24.79-4.958)<1e-9
+B 20|Từ quặng đất đá đến chiếc cầu thép: hành trình của kim loại.
+K Điện phân nóng chảy=tách kim loại hoạt động mạnh: Na, Ca, Mg, Al=⚡;Nhiệt luyện=dùng C, CO, Al khử oxide của Zn, Fe, Pb=🔥;Thủy luyện=dùng kim loại mạnh đẩy kim loại yếu khỏi dung dịch muối=💧;Gang=hợp kim Fe với 2% – 5% C, cứng, giòn=🍳;Thép=hợp kim Fe với dưới 2% C, cứng, đàn hồi=🏗️;Hợp kim=vật liệu kim loại chứa ít nhất một kim loại cơ bản và nguyên tố khác=🔩
+L Tách kim loại::Nhôm: 2Al₂O₃ → 4Al + 3O₂ (điện phân nóng chảy có cryolite). Sắt: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Kẽm: ZnO + C → Zn + CO.
+L Hợp kim::Hợp kim thường **cứng hơn, bền hơn** kim loại nguyên chất: **duralumin** nhẹ, bền (máy bay); **thép không gỉ** (inox) chứa Cr, Ni.
+O Sản xuất gang trong lò cao:|Than cốc cháy tạo CO₂ và nhiệt;CO₂ tác dụng với C tạo CO;CO khử iron(III) oxide thành sắt;Sắt nóng chảy hòa tan một phần C tạo thành gang|CO là chất khử chính.
+V Tính khối lượng sắt thu được từ 160 tấn Fe₂O₃ (M = 160; Fe = 56), hiệu suất 100%.|1 mol Fe₂O₃ tạo 2 mol Fe: 160 → 112.|112 tấn.|2*56==112
+M Phương pháp tách nhôm trong công nghiệp là|điện phân nóng chảy Al₂O₃;dùng CO khử Al₂O₃;dùng Fe đẩy Al khỏi muối;nung quặng|Al hoạt động mạnh.
+M Hợp kim của sắt chứa dưới 2% carbon là|thép;gang;duralumin;đồng thau|Gang chứa 2 – 5% C.
+S Hợp kim nhẹ, bền dùng chế tạo máy bay, thành phần chính là nhôm có tên là gì?|duralumin / đuy-ra / đuyra|Al với Cu, Mg, Mn.
+B 21|Than chì viết được chữ, kim cương cắt được kính – đều là phi kim carbon!
+K Phi kim=thường không dẫn điện (trừ than chì), dẫn nhiệt kém, không có ánh kim=⚫;Khi phản ứng=kim loại dễ nhường electron, phi kim dễ nhận electron=⚛️;Oxide=kim loại thường tạo oxide base, phi kim thường tạo oxide acid=🧪;Carbon=than chì làm điện cực, ruột bút chì; kim cương làm trang sức, mũi khoan=💎;Chlorine=khử trùng nước, sản xuất PVC, nước Javel=🟢;Lưu huỳnh=lưu hóa cao su, sản xuất H₂SO₄, thuốc diệt nấm=🟡
+L Ứng dụng của một số phi kim::Carbon, lưu huỳnh, chlorine có vai trò quan trọng trong đời sống và công nghiệp.
+L Khác nhau giữa phi kim và kim loại::Phi kim tồn tại ở **cả ba thể**; kim loại chủ yếu ở thể rắn. Kim loại tạo ion **dương**, phi kim tạo ion **âm**.
+M Phi kim nào dẫn điện?|Than chì;Lưu huỳnh;Phosphorus đỏ;Iodine|Dùng làm điện cực.
+M Chất dùng để khử trùng nước máy là|chlorine;lưu huỳnh;nitrogen;carbon|Cl₂ có tính tẩy trùng.
+S Oxide SO₂ là oxide acid hay oxide base?|oxide acid / acid|Oxide của phi kim.
+V Vì sao than hoạt tính được dùng trong khẩu trang, bình lọc nước?|Có nhiều lỗ xốp, diện tích bề mặt lớn, hấp phụ tốt.|Giữ lại khí độc, chất màu, mùi.
+B 22|Cồn, giấm, đường, xăng, nhựa… phần lớn vật chất quanh ta là hợp chất hữu cơ.
+K Hợp chất hữu cơ=hợp chất của carbon (trừ CO, CO₂, muối carbonate, HCN, muối cyanide, carbide…)=🌿;Hydrocarbon=chỉ chứa C và H=⛽;Dẫn xuất của hydrocarbon=ngoài C, H còn có O, N, Cl…=🧴;Công thức phân tử=cho biết thành phần và số nguyên tử=🔢;Công thức cấu tạo=cho biết trật tự liên kết giữa các nguyên tử=🔗;Hóa trị=C hóa trị IV, H hóa trị I, O hóa trị II=4️⃣
+L Khái niệm, phân loại::**Hydrocarbon** (CH₄, C₂H₄, C₆H₆) và **dẫn xuất** (C₂H₅OH, CH₃COOH, CH₃Cl).
+L Đặc điểm cấu tạo phân tử::Các nguyên tử C liên kết với nhau tạo **mạch hở không nhánh, có nhánh, mạch vòng**.
+M Chất nào là hợp chất hữu cơ?|C₂H₅OH;CO₂;CaCO₃;NaCl|Hợp chất của carbon, không thuộc các ngoại lệ.
+M Chất nào là hydrocarbon?|C₃H₈;CH₃OH;CH₃COOH;CH₃Cl|Chỉ chứa C và H.
+Y 1|a:1..6|Phân tử C{a}H{2*a+2} có khối lượng phân tử bao nhiêu amu (C = 12, H = 1)?|14*a+2|12 · {a} + {2*a+2} = {14*a+2}.
+S Trong hợp chất hữu cơ, carbon có hóa trị mấy?|4 / IV|Carbon luôn có hóa trị IV.
+V Viết công thức cấu tạo của C₂H₆.|Mỗi C có 4 liên kết, hai C liên kết đơn với nhau.|CH₃–CH₃.
+B 23|Khí gas trong bếp, nến thắp sinh nhật, xăng xe: đều chứa alkane.
+K Alkane=hydrocarbon mạch hở, chỉ có liên kết đơn, công thức chung CₙH₂ₙ₊₂ (n ≥ 1)=⛓️;Tên gọi=methane, ethane, propane, butane=🏷️;Phản ứng cháy=tạo CO₂, H₂O và tỏa nhiều nhiệt=🔥;Ứng dụng=làm nhiên liệu: gas chứa propane, butane=🛢️;Methane CH₄=thành phần chính của khí thiên nhiên, khí biogas=💨
+L Khái niệm::CH₄, C₂H₆, C₃H₈, C₄H₁₀… Methane là chất khí không màu, không mùi, nhẹ hơn không khí, ít tan trong nước.
+L Phản ứng cháy và ứng dụng::**CH₄ + 2O₂ → CO₂ + 2H₂O** (tỏa nhiệt). Hỗn hợp methane và oxygen có thể **nổ** khi gặp lửa.
+V Đốt cháy hoàn toàn 0,1 mol C₃H₈. Tính số mol O₂ cần dùng.|C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.|0,5 mol.
+M Công thức của butane là|C₄H₁₀;C₃H₈;C₂H₆;C₄H₈|n = 4: H = 10.
+M Alkane có công thức chung là|CₙH₂ₙ₊₂;CₙH₂ₙ;CₙH₂ₙ₋₂;CₙH₂ₙ₋₆|Chỉ có liên kết đơn.
+Y 1|n:1..8|Đốt cháy hoàn toàn 1 mol alkane có {n} nguyên tử carbon thu được bao nhiêu mol H₂O?|n+1|CₙH₂ₙ₊₂ tạo n + 1 = {n+1} mol H₂O.
+S Phát hiện mùi gas rò rỉ, việc đầu tiên là khóa van bình gas và mở cửa hay bật quạt điện?|khóa van bình gas và mở cửa / khóa van và mở cửa / khóa van|Bật quạt có thể tạo tia lửa điện gây nổ.
+B 24|Vì sao quả chín để cạnh quả xanh thì quả xanh mau chín? Có khí ethylene đấy!
+K Alkene=hydrocarbon mạch hở có một liên kết đôi, công thức chung CₙH₂ₙ (n ≥ 2)=⚯;Ethylene C₂H₄=CH₂=CH₂, chất khí không màu, kích thích quả chín=🍌;Làm mất màu nước bromine=CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br=🟤;Trùng hợp=nhiều phân tử ethylene tạo polyethylene (PE)=🛍️;Ứng dụng=sản xuất nhựa, ethylic alcohol, giấm chín hoa quả=🏭
+L Khái niệm, tính chất vật lí::Trong liên kết đôi có một liên kết **kém bền** dễ bị đứt khi phản ứng.
+L Tính chất hóa học::**Cháy**: C₂H₄ + 3O₂ → 2CO₂ + 2H₂O. **Cộng bromine** làm mất màu nước bromine – dùng để nhận biết. **Trùng hợp** tạo PE.
+M Dẫn ethylene qua nước bromine thấy|nước bromine mất màu;có kết tủa trắng;dung dịch hóa xanh;không hiện tượng|Phản ứng cộng vào liên kết đôi.
+M Chất nào là alkene?|C₃H₆ (có một liên kết đôi, mạch hở);C₃H₈;CH₄;C₂H₆|CₙH₂ₙ.
+S 0,1 mol C₂H₄ làm mất màu tối đa bao nhiêu mol Br₂?|0,1|Tỉ lệ 1 : 1.
+V Phân biệt hai khí methane và ethylene.|Dẫn lần lượt qua nước bromine.|Khí làm mất màu nước bromine là ethylene.
+B 25|Than, dầu, khí đốt vận hành cả thế giới, nhưng liệu có thể dùng mãi?
+K Nhiên liệu=chất cháy được, khi cháy tỏa nhiều nhiệt=🔥;Dầu mỏ=hỗn hợp phức tạp chủ yếu là hydrocarbon=🛢️;Khí thiên nhiên=chủ yếu là methane=💨;Chưng cất dầu mỏ=thu được khí đốt, xăng, dầu hỏa, dầu diesel, nhựa đường=🏭;Dùng hiệu quả=cung cấp đủ không khí, tăng diện tích tiếp xúc, điều chỉnh lượng nhiên liệu=✅
+L Dầu mỏ, khí thiên nhiên::Mỏ dầu thường có 3 lớp: **khí** (trên), **dầu lỏng** (giữa), **nước mặn** (đáy).
+L Nhiên liệu và cách sử dụng::Nhiên liệu **rắn** (than, gỗ), **lỏng** (xăng, dầu, cồn), **khí** (gas, biogas). Chẻ nhỏ củi, tạo lỗ viên than để tăng tiếp xúc với oxygen.
+M Thành phần chính của khí thiên nhiên là|methane;ethylene;butane;hydrogen|Khoảng 95%.
+M Sản phẩm nào không thu được từ chưng cất dầu mỏ?|Ethanol;Xăng;Dầu diesel;Nhựa đường|Ethanol thu từ lên men hoặc ethylene.
+S Than tổ ong có nhiều lỗ nhằm tăng diện tích tiếp xúc của than với chất khí nào?|oxygen / O2 / O₂ / không khí / oxi|Giúp than cháy hoàn toàn hơn.
+B 26|Cồn y tế, rượu, nhiên liệu sinh học E5 đều có ethylic alcohol.
+K Ethylic alcohol=C₂H₅OH, chất lỏng không màu, tan vô hạn trong nước, sôi 78,3°C=🍶;Nhóm –OH=làm cho ethylic alcohol có tính chất đặc trưng=🔑;Độ cồn=số mL ethylic alcohol nguyên chất trong 100 mL hỗn hợp với nước ở 20°C=🔢;Phản ứng với Na=giải phóng khí H₂=🫧;Điều chế=lên men tinh bột, glucose hoặc từ ethylene=🏭;Tác hại của rượu bia=hại gan, thần kinh, gây tai nạn giao thông=⚠️
+L Cấu tạo, tính chất vật lí, độ cồn::**CH₃–CH₂–OH**. Độ cồn = **V(C₂H₅OH)/V(dd)·100**.
+L Tính chất hóa học, điều chế::Cháy: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Với Na: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂. Lên men: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.
+V Có bao nhiêu mL ethylic alcohol nguyên chất trong 500 mL rượu 40°?|500·40/100.|200 mL.|500*40/100==200
+Y 2|d:5,10,20,30,40,70,90 ; v:100,200,300,500|Tính thể tích (mL) ethylic alcohol nguyên chất có trong {v} mL cồn {d}°.|v*d//100|{v} · {d}/100 = {v*d//100} (mL).
+M Nhóm nguyên tử gây nên tính chất đặc trưng của ethylic alcohol là|–OH;–CH₃;–COOH;–CH₂–|Nhóm hydroxy.
+M Xăng E5 chứa khoảng bao nhiêu phần trăm thể tích ethanol?|5%;50%;0,5%;95%|Trộn 5% ethanol với 95% xăng.
+B 27|Giấm ăn chua dịu nhờ khoảng 2 – 5% acetic acid.
+K Acetic acid=CH₃COOH, chất lỏng không màu, vị chua, tan vô hạn trong nước=🍾;Nhóm –COOH=gây ra tính acid=🔑;Tính acid=làm quỳ tím hóa đỏ, tác dụng với kim loại, base, oxide base, muối carbonate=🔴;Phản ứng ester hóa=với ethylic alcohol tạo ethyl acetate có mùi thơm=🌸;Điều chế giấm=lên men ethylic alcohol loãng=🫙
+L Tính chất hóa học::Là **acid yếu**: 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂; CH₃COOH + NaOH → CH₃COONa + H₂O.//**Ester hóa**: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (H₂SO₄ đặc, đun nóng).
+L Điều chế, ứng dụng::C₂H₅OH + O₂ → CH₃COOH + H₂O (men giấm). Ứng dụng: giấm, tơ, phẩm nhuộm, dược phẩm.
+V Vì sao dùng giấm tẩy được cặn trắng trong ấm đun nước?|Cặn chủ yếu là CaCO₃.//2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + H₂O + CO₂.|Acetic acid hòa tan CaCO₃.
+M Dung dịch nào làm quỳ tím hóa đỏ?|CH₃COOH;C₂H₅OH;C₆H₁₂O₆;NaCl|Có tính acid.
+M Sản phẩm có mùi thơm của phản ứng giữa acetic acid và ethylic alcohol là|ethyl acetate;sodium acetate;methane;glucose|Thuộc loại ester.
+S 0,2 mol CH₃COOH phản ứng vừa đủ với bao nhiêu mol NaOH?|0,2|Tỉ lệ 1 : 1.
+B 28|Dầu ăn, mỡ lợn, bơ: nguồn năng lượng dồi dào nhưng ăn nhiều thì hại tim.
+K Lipid=hợp chất hữu cơ có trong tế bào sống, không tan trong nước, tan trong dung môi hữu cơ=🧈;Chất béo=ester của glycerol và acid béo, công thức chung (RCOO)₃C₃H₅=🫒;Phản ứng xà phòng hóa=chất béo + kiềm → glycerol + muối của acid béo=🧼;Vai trò=dự trữ năng lượng, hòa tan vitamin A, D, E, K=🔋;Dùng hợp lí=hạn chế mỡ động vật, dầu chiên lại nhiều lần=⚠️
+L Khái niệm, tính chất::Dầu (lỏng) thường từ **thực vật**; mỡ (rắn) thường từ **động vật**. Chất béo **nhẹ hơn nước**.
+L Xà phòng hóa và ứng dụng::(RCOO)₃C₃H₅ + 3NaOH → C₃H₅(OH)₃ + 3RCOONa.
+V Vì sao không rửa sạch được bát dính mỡ chỉ bằng nước lạnh?|Chất béo không tan trong nước.|Cần nước rửa bát hoặc xà phòng để phân tán chất béo.
+M Đun chất béo với dung dịch NaOH thu được|glycerol và xà phòng;ethanol và acid;glucose;chỉ có nước|Phản ứng xà phòng hóa.
+M Vitamin nào tan trong chất béo?|A;C;B1;B12|A, D, E, K tan trong chất béo.
+S Xà phòng hóa 1 mol chất béo cần bao nhiêu mol NaOH?|3|Có 3 gốc acid béo.
+B 29|Vị ngọt của nho, mía, củ cải đường đến từ glucose và saccharose.
+K Carbohydrate=hợp chất hữu cơ có công thức chung Cₙ(H₂O)ₘ=🍬;Glucose C₆H₁₂O₆=có nhiều trong quả chín, đặc biệt là nho=🍇;Saccharose C₁₂H₂₂O₁₁=có nhiều trong mía, củ cải đường, thốt nốt=🎋;Phản ứng tráng bạc=glucose tác dụng với AgNO₃ trong NH₃ tạo Ag=🪞;Lên men=glucose → ethylic alcohol + CO₂=🍷;Thủy phân saccharose=tạo glucose và fructose=💧
+L Glucose::C₆H₁₂O₆ + Ag₂O → C₆H₁₂O₇ + **2Ag** (trong NH₃). Dùng truyền dịch, tráng gương, ruột phích.
+L Saccharose::C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ (glucose) + C₆H₁₂O₆ (fructose). Ăn nhiều đường dễ **béo phì, sâu răng, đái tháo đường**.
+V Phân biệt dung dịch glucose và saccharose.|Cho tác dụng với AgNO₃ trong NH₃, đun nóng nhẹ.|Dung dịch tạo lớp bạc sáng là glucose.
+M Chất nào tham gia phản ứng tráng bạc?|Glucose;Saccharose;Tinh bột;Cellulose|Glucose bị oxi hóa.
+M Đường mía có thành phần chính là|saccharose;glucose;fructose;tinh bột|C₁₂H₂₂O₁₁.
+S Lên men 1 mol glucose (hiệu suất 100%) thu được bao nhiêu mol ethylic alcohol?|2|C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.
+S 0,1 mol glucose tráng bạc hoàn toàn tạo bao nhiêu gam Ag (M = 108)?|21,6|0,2·108.|abs(.2*108-21.6)<1e-9
+B 30|Hạt gạo và sợi bông: cùng được tạo từ glucose mà một thứ ăn được, một thứ để mặc.
+K Tinh bột=(C₆H₁₀O₅)ₙ, có trong hạt, củ, quả=🍚;Cellulose=(C₆H₁₀O₅)ₘ, thành phần chính của thành tế bào thực vật, bông, gỗ=🌲;Nhận biết tinh bột=tạo màu xanh tím với iodine=🟣;Thủy phân=cả hai đều tạo glucose=💧;Quang hợp=6nCO₂ + 5nH₂O → (C₆H₁₀O₅)ₙ + 6nO₂=☀️;Ứng dụng=lương thực, sản xuất cồn, giấy, vải=📄
+L Tính chất::Tinh bột tan một phần trong **nước nóng** tạo hồ; cellulose **không tan** trong nước.
+L Ứng dụng, vai trò::Người tiêu hóa được tinh bột nhưng **không tiêu hóa được cellulose** (chất xơ giúp nhu động ruột).
+M Nhỏ dung dịch iodine vào hồ tinh bột thấy|màu xanh tím;màu đỏ;kết tủa trắng;không đổi màu|Phản ứng đặc trưng.
+M Sản phẩm cuối của thủy phân hoàn toàn tinh bột là|glucose;fructose;saccharose;ethanol|(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆.
+S Bông vải có thành phần chủ yếu là chất gì?|cellulose / xenlulozơ|Sợi bông chứa trên 90% cellulose.
+V Vì sao nhai kĩ bánh mì thấy ngọt?|Enzyme amylase trong nước bọt thủy phân tinh bột thành đường.|Do tạo ra maltose, glucose.
+B 31|Tóc, móng tay, lòng trắng trứng, tơ tằm: tất cả đều là protein.
+K Protein=hợp chất hữu cơ phức tạp, khối lượng phân tử rất lớn, tạo từ các amino acid=🥚;Thành phần=C, H, O, N và có thể có S, P=⚛️;Thủy phân=trong acid, kiềm hoặc nhờ enzyme tạo amino acid=💧;Đông tụ=khi đun nóng hoặc thêm acid, base, muối kim loại nặng=🍳;Cháy=có mùi khét đặc trưng=🔥;Vai trò=xây dựng tế bào, xúc tác, vận chuyển, bảo vệ=💪
+L Cấu tạo::Các amino acid liên kết với nhau bằng **liên kết peptide**: H₂N–CH₂–COOH là glycine.
+L Tính chất::**Phản ứng thủy phân, đông tụ, phân hủy bởi nhiệt**.
+V Phân biệt lụa tơ tằm và lụa tổng hợp.|Đốt một mẩu nhỏ, ngửi mùi.|Lụa tơ tằm (protein) cháy có mùi khét như tóc cháy.
+M Hiện tượng khi đun nóng lòng trắng trứng là|đông tụ;tan ra;bay hơi;không đổi|Protein bị biến tính, đông lại.
+M Làm đậu phụ là ứng dụng tính chất nào của protein?|Đông tụ;Cháy;Thủy phân;Hòa tan|Nước chua, thạch cao làm protein đậu nành đông lại.
+S Đơn vị cấu tạo nên protein là gì?|amino acid / axit amin|Có khoảng 20 loại amino acid phổ biến.
+B 32|Túi ni lông, lốp xe, áo khoác: những phân tử khổng lồ quanh ta.
+K Polymer=chất có khối lượng phân tử rất lớn do nhiều mắt xích liên kết tạo nên=⛓️;Polymer thiên nhiên=tinh bột, cellulose, protein, cao su thiên nhiên=🌿;Polymer tổng hợp=PE, PP, PVC, cao su buna=🏭;Chất dẻo=có tính dẻo, dễ tạo hình=🧴;Tơ=dạng sợi dài, mảnh, bền=🧵;Cao su=có tính đàn hồi=🛞;Composite=vật liệu tổ hợp gồm vật liệu nền và cốt=🛶
+L Khái niệm, phân loại, tính chất::PE: (–CH₂–CH₂–)ₙ điều chế từ ethylene; PP từ propylene. Polymer thường là chất **rắn, không bay hơi, không tan trong nước**.
+L Vật liệu và môi trường::Rác thải nhựa **khó phân hủy**: hạn chế dùng một lần, tái sử dụng, tái chế.
+M Polyethylene được điều chế từ|CH₂=CH₂;CH₄;C₂H₅OH;CH₃COOH|Phản ứng trùng hợp ethylene.
+M Polymer nào là polymer thiên nhiên?|Cellulose;PE;PVC;PP|Có trong thực vật.
+Y 1|n:200,500,1000,2000|Phân tử polyethylene (–CH₂–CH₂–)ₙ có n = {n}. Tính khối lượng phân tử (amu).|28*n|Mỗi mắt xích 28 amu: 28 · {n} = {28*n}.
+S Loại vật liệu polymer nào có tính đàn hồi, dùng làm lốp xe?|cao su|Cao su thiên nhiên hoặc tổng hợp.
+B 33|Oxygen và silicon chiếm gần ba phần tư khối lượng vỏ Trái Đất.
+K Oxygen (khoảng 46%)=nguyên tố nhiều nhất trong vỏ Trái Đất=🫧;Silicon (khoảng 28%)=nguyên tố nhiều thứ hai=🏖️;Aluminium (khoảng 8%)=kim loại nhiều nhất trong vỏ Trái Đất=🥫;Dạng tồn tại=chủ yếu là oxide và muối (silicate, carbonate…)=🪨;Khai thác=đem lại lợi ích kinh tế nhưng ảnh hưởng môi trường=⛏️
+L Hóa học vỏ Trái Đất::Các nguyên tố chính: O, Si, Al, Fe, Ca, Na, K, Mg. Khoáng vật: thạch anh SiO₂, đá vôi CaCO₃, hematite Fe₂O₃, bauxite.
+L Khai thác tài nguyên::Lợi ích: nguyên liệu, nhiên liệu, việc làm. Cần **tiết kiệm, tái chế**, phục hồi môi trường.
+M Kim loại phổ biến nhất trong vỏ Trái Đất là|nhôm;sắt;đồng;vàng|Khoảng 8% khối lượng.
+M Thành phần chính của cát là|SiO₂;CaCO₃;Fe₂O₃;NaCl|Silicon dioxide.
+S Nguyên tố nào chiếm khối lượng lớn nhất trong vỏ Trái Đất?|oxygen / oxi / O|Khoảng 46%.
+V Nêu hai lợi ích của việc tái chế nhôm thay vì khai thác quặng mới.|Tiết kiệm khoảng 95% năng lượng so với sản xuất từ quặng.//Giảm khai thác bauxite, giảm chất thải.|Tiết kiệm năng lượng, tài nguyên và bảo vệ môi trường.
+B 34|Những dãy núi đá vôi cho ta xi măng, vôi, thủy tinh, và cả cảnh đẹp Hạ Long.
+K Đá vôi=thành phần chính CaCO₃=🪨;Nung vôi=CaCO₃ → CaO + CO₂=🔥;Gốm, sứ=từ đất sét, cao lanh, thạch anh=🏺;Thủy tinh thường=từ cát trắng, đá vôi, soda=🍶;Xi măng=từ đá vôi, đất sét, quặng sắt=🏗️;Công nghiệp silicate=sản xuất gốm sứ, thủy tinh, xi măng=🏭
+L Khai thác đá vôi::Dùng làm vật liệu xây dựng, sản xuất vôi, xi măng, khử chua đất, luyện gang. Tác động: phá cảnh quan, bụi, tiếng ồn.
+L Công nghiệp silicate::Nung nguyên liệu ở **nhiệt độ cao**: xi măng khoảng 1 400 – 1 500°C.
+O Sản xuất đồ gốm:|Nhào đất sét với nước thành khối dẻo;Tạo hình;Sấy khô;Nung ở nhiệt độ cao, tráng men|Nhào – tạo hình – sấy – nung.
+V Nung 200 kg đá vôi chứa 90% CaCO₃ (M = 100) thu được tối đa bao nhiêu kg CaO (M = 56)?|m(CaCO₃) = 180 kg.//180·56/100.|100,8 kg.|abs(180*56/100-100.8)<1e-9
+M Nguyên liệu chính sản xuất thủy tinh thường là|cát trắng, đá vôi, soda;đất sét, than;đá vôi, quặng sắt;cao lanh|SiO₂, CaCO₃, Na₂CO₃.
+M Vôi sống có công thức|CaO;Ca(OH)₂;CaCO₃;CaSO₄|Vôi tôi là Ca(OH)₂.
+S Khí nào thoát ra từ lò nung vôi góp phần gây hiệu ứng nhà kính?|CO₂ / CO2 / carbon dioxide|CaCO₃ → CaO + CO₂.
+B 35|Carbon đi vòng quanh: từ khí quyển vào cây, vào người, vào đất rồi lại trở về bầu trời.
+K Nhiên liệu hóa thạch=than, dầu mỏ, khí thiên nhiên: nguồn carbon lớn=🛢️;Chu trình carbon=carbon tuần hoàn giữa khí quyển, sinh vật, đất, đại dương=🔄;Quang hợp=lấy CO₂ khỏi khí quyển=🌿;Hô hấp, đốt cháy, phân giải=trả CO₂ về khí quyển=🔥;Ấm lên toàn cầu=do khí nhà kính CO₂, CH₄ tăng=🌡️;Giảm phát thải=dùng năng lượng tái tạo, trồng rừng, tiết kiệm=🌱
+L Khai thác nhiên liệu hóa thạch::Lợi ích: năng lượng, nguyên liệu hóa chất. Tác hại: cạn kiệt, tràn dầu, phát thải.
+L Chu trình carbon, sự ấm lên toàn cầu::Hoạt động của con người làm nồng độ CO₂ **tăng**, gây băng tan, nước biển dâng, thời tiết cực đoan.
+M Quá trình nào làm giảm CO₂ trong khí quyển?|Quang hợp;Hô hấp;Đốt rừng;Núi lửa phun|Cây xanh hấp thụ CO₂.
+M Hậu quả của sự ấm lên toàn cầu là|nước biển dâng;băng dày lên;bớt thiên tai;tăng đa dạng sinh học|Do băng tan và nước giãn nở.
+S Khí nhà kính sinh ra nhiều từ bãi rác, ruộng lúa ngập nước, dạ dày trâu bò là khí gì?|methane / CH₄ / CH4 / metan|Methane gây hiệu ứng nhà kính mạnh.
+B 36|Con giống cha mẹ nhưng không hoàn toàn. Di truyền và biến dị giải thích vì sao.
+K Di truyền=truyền đạt các đặc điểm từ bố mẹ, tổ tiên cho con cháu=👨‍👩‍👧;Biến dị=con sinh ra khác bố mẹ và khác nhau ở nhiều chi tiết=🎭;Nhân tố di truyền (gene)=quy định các tính trạng của sinh vật=🧬;Tính trạng=đặc điểm hình thái, cấu tạo, sinh lí: màu mắt, chiều cao=👁️;Mendel=người đặt nền móng cho di truyền học, thí nghiệm trên đậu hà lan=🫛
+L Di truyền, biến dị::Hai hiện tượng **song song**, gắn liền với quá trình sinh sản.
+L Gene là trung tâm của di truyền học::Gene quy định **tính trạng**; di truyền học nghiên cứu cơ sở vật chất, cơ chế, quy luật của di truyền và biến dị.
+M Hiện tượng di truyền là|con có màu mắt giống mẹ;con cao hơn bố mẹ;hai anh em khác nhau;cây bị héo vì thiếu nước|Truyền đặc điểm từ bố mẹ sang con.
+M Đối tượng nghiên cứu thành công của Mendel là|đậu hà lan;ruồi giấm;cây lúa;chuột|Tự thụ phấn nghiêm ngặt, nhiều cặp tính trạng tương phản.
+S Người đặt nền móng cho di truyền học là ai?|Mendel / Gregor Mendel / G. Mendel|Công bố năm 1866.
+B 37|Lai đậu hoa tím với hoa trắng, đời con F₁ toàn hoa tím, F₂ lại xuất hiện hoa trắng. Vì sao?
+K Tính trạng trội=biểu hiện ở F₁ khi lai hai bố mẹ thuần chủng tương phản=🟣;Tính trạng lặn=đến F₂ mới biểu hiện=⚪;Kiểu gene, kiểu hình=AA, Aa, aa; hoa tím, hoa trắng=🧬;Quy luật phân li=mỗi giao tử chỉ chứa một nhân tố của cặp nhân tố di truyền=✂️;Phép lai phân tích=lai cá thể trội cần xác định kiểu gene với cá thể lặn=🔍;Quy luật phân li độc lập=các cặp nhân tố phân li độc lập, tổ hợp tự do=🔀
+L Quy luật phân li::P: AA × aa → F₁: Aa → F₂: **1AA : 2Aa : 1aa**, kiểu hình **3 trội : 1 lặn**.
+D bang(['♂ / ♀','A','a'],[['A','AA (tím)','Aa (tím)'],['a','Aa (tím)','aa (trắng)']],[140,200,200])|Khung Punnett của phép lai Aa × Aa: 3 hoa tím : 1 hoa trắng.
+L Quy luật phân li độc lập::Lai hai cặp tính trạng AaBb × AaBb: F₂ có tỉ lệ kiểu hình **9 : 3 : 3 : 1**.
+V Cây hoa tím (Aa) lai phân tích. Xác định tỉ lệ đời con.|Aa × aa: giao tử A, a và a.|1Aa : 1aa – 1 hoa tím : 1 hoa trắng.
+V Hai cây hoa tím lai với nhau thu được 302 cây hoa tím, 99 cây hoa trắng. Xác định kiểu gene của P.|Tỉ lệ ≈ 3 : 1.|Aa × Aa.
+M Phép lai nào cho tỉ lệ kiểu hình 3 : 1 (trội hoàn toàn)?|Aa × Aa;AA × aa;Aa × aa;AA × Aa|Kết quả F₂ của Mendel.
+Y 1|k:20..90|Cho Aa × Aa thu được {4*k} cây. Theo lí thuyết có bao nhiêu cây mang kiểu hình lặn?|k|1/4 · {4*k} = {k}.
+S Cơ thể có kiểu gene AaBb giảm phân cho bao nhiêu loại giao tử (phân li độc lập)?|4|AB, Ab, aB, ab.
+B 38|Một phân tử dài ngoằn xoắn lại, chứa toàn bộ “bản thiết kế” của sự sống.
+K DNA=nucleic acid xoắn kép, gồm hai mạch polynucleotide song song, ngược chiều=🧬;Bốn loại nucleotide của DNA=A, T, G, C=4️⃣;Nguyên tắc bổ sung=A liên kết với T (2 liên kết hydrogen), G với C (3 liên kết)=🔗;RNA=thường một mạch, đơn phân A, U, G, C=📜;Ba loại RNA=mRNA (thông tin), tRNA (vận chuyển), rRNA (ribosome)=3️⃣;Gene=một đoạn DNA mang thông tin quy định sản phẩm nhất định=🎯
+L Cấu trúc và chức năng của DNA::**A = T, G = C** ⇒ A + G = 50% tổng số nucleotide. Chức năng: **lưu giữ, bảo quản, truyền đạt** thông tin di truyền.
+L RNA và gene::Tính đa dạng, đặc trưng của DNA do **số lượng, thành phần, trình tự** nucleotide quy định; ứng dụng phân tích DNA trong **nhận dạng, truy tìm huyết thống**.
+V Một mạch của đoạn DNA có trình tự A–T–G–C–C–A. Viết mạch bổ sung.|A↔T, G↔C.|T–A–C–G–G–T.
+Y 2|a:10..40 ; ?a!=25|Một phân tử DNA có {a}% nucleotide loại A. Tính tỉ lệ phần trăm nucleotide loại G.|50-a|A + G = 50% ⇒ G = {50-a}%.
+Y 1|a:3..9 ; g:3..9 ; ?a!=g|Gene có {a*100} nucleotide loại A và {g*100} nucleotide loại G. Tính tổng số nucleotide.|200*(a+g)|N = 2(A + G) = 2 · {(a+g)*100} = {200*(a+g)}.
+M Nucleotide nào chỉ có ở RNA?|U;A;G;C|DNA có T thay cho U.
+B 39|DNA tự nhân đôi rồi chép thông tin sang RNA – như photocopy và ghi chép.
+K Tái bản DNA=từ một phân tử tạo hai phân tử giống nhau và giống DNA ban đầu=👯;Nguyên tắc tái bản=bổ sung và bán bảo toàn=🧩;Phiên mã=tổng hợp RNA dựa trên mạch khuôn của gene=✍️;Bổ sung trong phiên mã=A–U, T–A, G–C, C–G=🔤;Ý nghĩa=truyền thông tin di truyền qua các thế hệ và từ DNA sang RNA=📤
+L Quá trình tái bản DNA::Hai mạch **tách nhau**, mỗi mạch làm khuôn tổng hợp mạch mới theo nguyên tắc bổ sung. Mỗi DNA con có **một mạch cũ, một mạch mới**.
+L Quá trình phiên mã::Enzyme RNA polymerase tổng hợp RNA từ **một mạch khuôn** của gene.
+O Quá trình tái bản DNA:|Phân tử DNA tháo xoắn, hai mạch tách nhau;Các nucleotide tự do liên kết với hai mạch khuôn theo nguyên tắc bổ sung;Hai phân tử DNA con được tạo thành, đóng xoắn|Kết quả hai DNA giống nhau.
+V Mạch khuôn của gene: T–A–C–G–G–A. Viết trình tự mRNA.|T→A, A→U, C→G, G→C.|A–U–G–C–C–U.
+Y 1|k:2..7|Một phân tử DNA tái bản {k} lần liên tiếp tạo ra bao nhiêu phân tử DNA?|2**k|2 mũ {k} = {2**k}.
+M Nguyên tắc bán bảo toàn nghĩa là mỗi DNA con có|một mạch của DNA mẹ và một mạch mới;hai mạch mới;hai mạch cũ;một nửa số nucleotide|Giữ lại một nửa.
+B 40|Ba chữ cái trên mRNA mã hóa một amino acid. Ribosome là “nhà máy” lắp ráp protein.
+K Mã di truyền=mã bộ ba: ba nucleotide liên tiếp mã hóa một amino acid=3️⃣;64 bộ ba=61 bộ ba mã hóa amino acid, 3 bộ ba kết thúc UAA, UAG, UGA=🔢;AUG=bộ ba mở đầu, mã hóa methionine=▶️;Dịch mã=tổng hợp chuỗi polypeptide tại ribosome=🏭;Từ gene đến tính trạng=DNA → mRNA → protein → tính trạng=➡️
+L Mã di truyền và dịch mã::tRNA mang amino acid, **anticodon** khớp với **codon** trên mRNA theo nguyên tắc bổ sung.
+L Mối quan hệ gene – tính trạng::Trình tự nucleotide trên DNA quy định trình tự trên **mRNA**, quy định trình tự **amino acid** trong protein, từ đó biểu hiện **tính trạng**.
+O Mối quan hệ từ gene đến tính trạng:|Gene (DNA);mRNA;Chuỗi polypeptide (protein);Tính trạng|Phiên mã – dịch mã – biểu hiện.
+V Đoạn mRNA 5'–AUG–GCU–UUU–UAA–3' được dịch mã thành mấy amino acid?|AUG, GCU, UUU mã hóa amino acid; UAA là bộ ba kết thúc.|3 amino acid.
+M Bộ ba nào là bộ ba kết thúc?|UAA;AUG;GCU;UUU|UAA, UAG, UGA.
+Y 1|k:50..300|Đoạn mã hóa trên mRNA (kể cả bộ ba mở đầu và kết thúc) có {3*(k+1)} nucleotide. Chuỗi polypeptide vừa tổng hợp có bao nhiêu amino acid?|k|{3*(k+1)} : 3 = {k+1} bộ ba, trừ bộ ba kết thúc còn {k}.
+S Quá trình dịch mã diễn ra ở bào quan nào?|ribosome / ribôxôm|Trong tế bào chất.
+B 41|Chỉ thay một “chữ cái” trong gene cũng đủ gây bệnh hồng cầu hình liềm.
+K Đột biến gene=biến đổi trong cấu trúc gene liên quan đến một hoặc một số cặp nucleotide=✏️;Các dạng=mất, thêm, thay thế cặp nucleotide=🔀;Tác nhân=tia phóng xạ, tia UV, hóa chất, virus hoặc sai sót khi tái bản=☢️;Hậu quả=đa số trung tính hoặc có hại, một số có lợi=⚖️;Vai trò=nguồn nguyên liệu cho tiến hóa và chọn giống=🌾
+L Khái niệm và các dạng::Đột biến thay thế một cặp thường **ít ảnh hưởng** hơn mất hoặc thêm một cặp (làm dịch khung đọc mã).
+L Ý nghĩa và tác hại::Có hại: hồng cầu hình liềm, bạch tạng. Có lợi: giống lúa thơm, chín sớm.
+V Gene ban đầu có 3 000 nucleotide, sau đột biến có 2 998. Dạng đột biến nào?|Giảm 2 nucleotide = 1 cặp.|Mất một cặp nucleotide.
+M Dạng đột biến nào không làm thay đổi chiều dài gene?|Thay thế một cặp nucleotide;Mất một cặp;Thêm một cặp;Mất hai cặp|Số cặp không đổi.
+M Bệnh hồng cầu hình liềm do|đột biến gene;thiếu sắt;vi khuẩn;thiếu vitamin|Thay thế một cặp nucleotide trong gene hemoglobin.
+S Đột biến thay một cặp A–T bằng một cặp G–C làm số liên kết hydrogen tăng thêm bao nhiêu?|1|Từ 2 lên 3 liên kết.
+B 42|Mỗi tế bào của em chứa 46 nhiễm sắc thể, xếp thành 23 cặp.
+K Nhiễm sắc thể (NST)=cấu trúc mang gene, nằm trong nhân tế bào=🧬;NST kép=gồm hai chromatid chị em dính nhau ở tâm động=✖️;Cặp NST tương đồng=hai NST giống nhau về hình dạng, kích thước, trình tự gene=👯;Bộ NST lưỡng bội 2n=có trong tế bào sinh dưỡng: người 46, ruồi giấm 8=🔢;Bộ NST đơn bội n=có trong giao tử: người 23=½;Thành phần=DNA và protein histone=🧵
+L Khái niệm và cấu trúc::Gene nằm trên NST tại vị trí xác định gọi là **locus**.
+L Bộ nhiễm sắc thể::Mỗi loài có bộ NST **đặc trưng** về số lượng, hình dạng, cấu trúc. Số lượng NST **không** phản ánh mức tiến hóa.
+M Bộ NST lưỡng bội của người là|46;23;48;44|23 cặp.
+M NST kép gồm|hai chromatid giống nhau dính ở tâm động;hai NST khác nguồn;một chromatid;bốn chromatid|Hình thành sau khi DNA tái bản.
+Y 1|n:4..30|Loài có bộ NST 2n = {2*n}. Giao tử bình thường có bao nhiêu NST?|n|{2*n} : 2 = {n}.
+S Ruồi giấm có 2n = 8. Có bao nhiêu cặp NST tương đồng?|4|8 : 2 = 4.
+B 43|Từ một tế bào thành hàng nghìn tỉ tế bào; từ 46 còn 23 để tạo giao tử.
+K Nguyên phân=một tế bào mẹ tạo 2 tế bào con có bộ NST giống nhau và giống mẹ (2n)=👯;Giảm phân=một tế bào sinh dục chín (2n) tạo 4 tế bào con (n)=🔀;Số lần phân bào=nguyên phân 1 lần, giảm phân 2 lần=🔢;Trao đổi chéo=xảy ra ở kì đầu giảm phân I, tạo biến dị tổ hợp=✂️;Ý nghĩa=nguyên phân giúp lớn lên, tái tạo; giảm phân và thụ tinh duy trì bộ NST của loài=♻️
+L Nguyên phân::Các kì: đầu, **giữa** (NST xếp một hàng ở mặt phẳng xích đạo), sau, cuối. Kết quả: **2 tế bào 2n**.
+L Giảm phân::Gồm giảm phân I và II, NST nhân đôi **một lần**. Kết quả: **4 tế bào n**.
+O Các kì của nguyên phân:|Kì đầu: NST co xoắn, thoi phân bào hình thành;Kì giữa: NST xếp thành một hàng ở mặt phẳng xích đạo;Kì sau: hai chromatid tách nhau, đi về hai cực;Kì cuối: hai nhân mới hình thành|Đầu – giữa – sau – cuối.
+V So sánh kết quả nguyên phân và giảm phân từ một tế bào 2n = 8.|Nguyên phân: 2 tế bào, mỗi tế bào 8 NST.//Giảm phân: 4 tế bào, mỗi tế bào 4 NST.|2 tế bào 2n = 8; 4 tế bào n = 4.
+Y 2|k:2..7|Một tế bào nguyên phân liên tiếp {k} lần tạo ra bao nhiêu tế bào con?|2**k|2 mũ {k} = {2**k}.
+M Giảm phân xảy ra ở|tế bào sinh dục giai đoạn chín;tế bào sinh dưỡng;hợp tử;mọi tế bào|Để tạo giao tử.
+M NST xếp thành một hàng ở mặt phẳng xích đạo vào|kì giữa nguyên phân;kì đầu;kì sau;kì cuối|Dễ quan sát NST nhất.
+B 44|Sinh con trai hay con gái do bố hay do mẹ? Khoa học có câu trả lời rõ ràng.
+K NST giới tính=mang gene quy định giới tính và một số tính trạng khác=⚤;Ở người=nữ XX, nam XY=👫;Cơ chế=do sự phân li và tổ hợp cặp NST giới tính trong giảm phân và thụ tinh=🔀;Tỉ lệ=xấp xỉ 1 nam : 1 nữ=⚖️;Yếu tố môi trường=nhiệt độ ấp trứng quyết định giới tính ở rùa, cá sấu=🐢
+L Nhiễm sắc thể giới tính::NST thường gồm nhiều cặp, giống nhau ở hai giới; NST giới tính có **một cặp**, khác nhau ở hai giới.
+D bang(['Bố / Mẹ','X','X'],[['X','XX (con gái)','XX (con gái)'],['Y','XY (con trai)','XY (con trai)']],[140,200,200])|Mẹ chỉ cho trứng mang X; bố cho hai loại tinh trùng mang X hoặc Y.
+L Cơ chế xác định giới tính::Giới tính của con do **tinh trùng** (X hay Y) của bố quyết định, xác suất mỗi giới khoảng 50%.
+V Quan niệm “người vợ quyết định sinh con trai hay con gái” đúng hay sai?|Mẹ chỉ tạo một loại trứng mang X; bố tạo hai loại tinh trùng X và Y.|Sai.
+M Cặp NST giới tính của nam là|XY;XX;YY;XO|Nữ là XX.
+S Xác suất sinh con gái ở mỗi lần sinh khoảng bao nhiêu phần trăm?|50|Tinh trùng X và Y ngang nhau.
+S Tế bào sinh dưỡng của người có bao nhiêu NST giới tính?|2|Một cặp.
+B 45|Ruồi giấm thân xám luôn đi cùng cánh dài: các gene “ngồi chung một chuyến xe”.
+K Di truyền liên kết=nhóm tính trạng di truyền cùng nhau do các gene nằm trên cùng một NST=🚌;Morgan=phát hiện di truyền liên kết ở ruồi giấm=🪰;Nhóm gene liên kết=các gene trên một NST, số nhóm thường bằng số NST đơn bội n=🔢;Ứng dụng=chọn nhóm tính trạng tốt đi kèm nhau=🌾
+L Thí nghiệm của Morgan::Lai ruồi đực F₁ thân xám, cánh dài (BV/bv) với ruồi cái thân đen, cánh cụt (bv/bv) thu được **1 xám, dài : 1 đen, cụt**.
+L So sánh với phân li độc lập::Phân li độc lập: tỉ lệ lai phân tích **1 : 1 : 1 : 1**, nhiều biến dị tổ hợp. Liên kết hoàn toàn: **1 : 1**, hạn chế biến dị tổ hợp.
+M Số nhóm gene liên kết ở ruồi giấm (2n = 8) là|4;8;2;16|Bằng n = 4.
+M Các gene di truyền liên kết khi|nằm trên cùng một NST;nằm trên các NST khác nhau;ở hai tế bào khác nhau;bị đột biến|Cùng phân li về một giao tử.
+S Nhà khoa học nào phát hiện hiện tượng di truyền liên kết?|Morgan / Thomas Morgan / T.H. Morgan|Nghiên cứu trên ruồi giấm.
+B 46|Hội chứng Down do thừa một nhiễm sắc thể số 21. Dưa hấu không hạt cũng do đột biến!
+K Đột biến cấu trúc NST=mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn=✂️;Đột biến số lượng NST=lệch bội và đa bội=🔢;Lệch bội=thay đổi số lượng ở một hoặc một số cặp: 2n + 1, 2n − 1=➕;Đa bội=bộ NST là bội số của n, lớn hơn 2n: 3n, 4n=🍉;Hội chứng Down=thừa một NST 21, có 47 NST=👶;Ứng dụng=tạo giống cây không hạt, năng suất cao=🌱
+L Đột biến cấu trúc::Mất đoạn NST số 5 gây hội chứng **tiếng mèo kêu**. Lặp đoạn ở lúa mạch làm tăng hoạt tính enzyme amylase.
+L Đột biến số lượng::Lệch bội: Down (47, +21), Turner (45, XO). Đa bội ở thực vật: cơ quan **to, sinh trưởng mạnh, chống chịu tốt**.
+M Người mắc hội chứng Down có số NST là|47;46;45;44|Thừa một NST 21.
+M Dưa hấu không hạt thường là thể|tam bội 3n;lưỡng bội 2n;đơn bội n;lệch bội 2n + 1|Không tạo giao tử bình thường nên không có hạt.
+Y 1|n:5..24|Loài có 2n = {2*n}. Thể tam bội có bao nhiêu NST trong tế bào sinh dưỡng?|3*n|3n = 3 · {n} = {3*n}.
+S Bệnh nhân Turner (nữ) chỉ có một NST giới tính X, số NST trong tế bào là bao nhiêu?|45|2n − 1 = 45.
+B 47|Vì sao luật cấm kết hôn gần huyết thống? Di truyền học trả lời.
+K Bệnh di truyền=bệnh do rối loạn vật chất di truyền: bạch tạng, câm điếc bẩm sinh=🧬;Tật di truyền=bất thường hình thái bẩm sinh: hở khe môi hàm, dính ngón=🖐️;Kết hôn cận huyết=tăng nguy cơ gene lặn có hại biểu hiện=🚫;Tuổi sinh con=phụ nữ sinh con sau 35 tuổi tăng nguy cơ con mắc Down=📈;Phòng ngừa=khám sàng lọc, tránh hóa chất, tia phóng xạ=🩺
+L Tính trạng, bệnh, tật di truyền ở người::Tác nhân: **đột biến gene, đột biến NST**, ô nhiễm môi trường, chất độc hóa học (dioxin).
+L Di truyền học với hôn nhân::Luật Hôn nhân và gia đình cấm kết hôn giữa những người có họ trong phạm vi **ba đời**. Cấm **lựa chọn giới tính thai nhi**.
+V Bố mẹ bình thường (Aa) sinh con. Xác suất con bị bạch tạng (aa) là bao nhiêu?|Aa × Aa → 1/4 aa.|25%.
+M Bệnh nào là bệnh di truyền?|Bạch tạng;Cúm;Sốt xuất huyết;Lao phổi|Do gene lặn.
+M Hôn nhân cận huyết gây hậu quả|tăng khả năng con mắc bệnh di truyền;con thông minh hơn;không ảnh hưởng;giảm bệnh tật|Gene lặn có hại dễ gặp nhau ở thể đồng hợp.
+S Luật cấm kết hôn giữa những người có họ trong phạm vi mấy đời?|3 / ba|Điều kiện trong Luật Hôn nhân và gia đình.
+B 48|Vi khuẩn sản xuất insulin cứu sống hàng triệu người bệnh tiểu đường.
+K Công nghệ di truyền=kĩ thuật thao tác trên gene, hệ gene của sinh vật=🧪;Nông nghiệp=cây kháng sâu bệnh, ngô, bông Bt, gạo vàng=🌽;Y tế=sản xuất insulin, vaccine, liệu pháp gene=💊;Pháp y=xác định danh tính, huyết thống bằng DNA=🔎;Làm sạch môi trường=vi khuẩn phân giải dầu tràn=🛢️;Đạo đức sinh học=không nhân bản vô tính người, dán nhãn sản phẩm biến đổi gene=⚖️
+L Ứng dụng::Trong **nông nghiệp, y tế, pháp y, bảo vệ môi trường, an toàn sinh học**.
+L Đạo đức sinh học::Các quy tắc ứng xử phù hợp trong nghiên cứu và ứng dụng: tôn trọng con người, tránh rủi ro cho sức khỏe, môi trường.
+O Tạo vi khuẩn sản xuất insulin người:|Tách gene mã hóa insulin của người;Gắn gene vào plasmid tạo DNA tái tổ hợp;Chuyển DNA tái tổ hợp vào vi khuẩn;Nuôi vi khuẩn, thu insulin|Nguyên tắc của kĩ thuật chuyển gene.
+M Insulin chữa bệnh hiện nay chủ yếu được sản xuất nhờ|vi khuẩn, nấm men chuyển gene;chiết từ cây;tổng hợp từ dầu mỏ;lấy từ máu người|Giá thành thấp, an toàn.
+M Phân tích DNA trong pháp y dùng để|xác định huyết thống, danh tính;chữa bệnh;tăng chiều cao;sản xuất phân bón|DNA của mỗi người gần như duy nhất.
+S Gạo vàng được chuyển gene để giàu tiền vitamin nào?|A / vitamin A|Chứa β-carotene.
+B 49|Từ chó sói đến chó cảnh, từ bướm trắng thành bướm đen: sinh vật luôn thay đổi.
+K Tiến hóa sinh học=sự thay đổi các đặc tính di truyền của quần thể qua các thế hệ=🔄;Chọn lọc nhân tạo=con người giữ lại cá thể có đặc tính mong muốn=🐕;Chọn lọc tự nhiên=cá thể có đặc điểm thích nghi sống sót, sinh sản nhiều hơn=🦋;Kết quả chọn lọc nhân tạo=tạo giống vật nuôi, cây trồng đa dạng=🥬;Kết quả chọn lọc tự nhiên=hình thành đặc điểm thích nghi=🦒
+L Chọn lọc nhân tạo::Từ cây cải dại, con người tạo ra **súp lơ, bắp cải, su hào**…
+L Chọn lọc tự nhiên::**Đào thải** cá thể kém thích nghi, **tích lũy** biến dị có lợi. Ví dụ bướm bạch dương, vi khuẩn kháng kháng sinh.
+V Vì sao lạm dụng kháng sinh làm vi khuẩn “nhờn thuốc”?|Vi khuẩn có gene kháng thuốc sống sót, sinh sản nhiều.//Các vi khuẩn nhạy cảm bị tiêu diệt.|Chọn lọc tự nhiên giữ lại dạng kháng thuốc.
+M Các giống gà khác nhau là kết quả của|chọn lọc nhân tạo;chọn lọc tự nhiên;đột biến một lần;di cư|Do nhu cầu của con người.
+M Chọn lọc tự nhiên tác động dựa trên|biến dị di truyền trong quần thể;ý muốn của sinh vật;nhu cầu con người;sự may rủi hoàn toàn|Biến dị có lợi được giữ lại.
+S Người đưa ra học thuyết chọn lọc tự nhiên là ai?|Darwin / Charles Darwin / Đacuyn|Tác phẩm “Nguồn gốc các loài” (1859).
+B 50|Từ quan niệm của Lamarck, Darwin đến thuyết tiến hóa hiện đại.
+K Lamarck=sinh vật chủ động biến đổi do sử dụng hay không sử dụng cơ quan=🦒;Darwin=chọn lọc tự nhiên dựa trên biến dị cá thể=🐦;Nguồn biến dị di truyền=đột biến và biến dị tổ hợp=🧬;Nhân tố tiến hóa=đột biến, di – nhập gene, chọn lọc tự nhiên, yếu tố ngẫu nhiên, giao phối không ngẫu nhiên=🔧;Tiến hóa nhỏ=hình thành loài mới=🐜;Tiến hóa lớn=hình thành các đơn vị phân loại trên loài=🌳
+L Quan điểm của Lamarck và Darwin::Darwin giải thích được **sự thích nghi và đa dạng** nhưng chưa hiểu nguyên nhân phát sinh và cơ chế di truyền biến dị.
+L Thuyết tiến hóa tổng hợp hiện đại::Đơn vị tiến hóa cơ sở là **quần thể**. **Chọn lọc tự nhiên** là nhân tố định hướng quá trình tiến hóa.
+M Theo Darwin, hươu cao cổ có cổ dài vì|những con cổ dài có lợi được chọn lọc giữ lại;hươu vươn cổ nên cổ dài ra rồi di truyền;do con người chọn;do ngẫu nhiên hoàn toàn|Quan niệm vươn cổ là của Lamarck.
+M Nhân tố định hướng tiến hóa là|chọn lọc tự nhiên;đột biến;di – nhập gene;yếu tố ngẫu nhiên|Quy định chiều hướng thay đổi tần số allele.
+S Tiến hóa nhỏ kết thúc khi hình thành cấp phân loại nào?|loài / loài mới|Dấu hiệu là cách li sinh sản.
+B 51|3,8 tỉ năm trước, sự sống đầu tiên xuất hiện trong đại dương nguyên thủy.
+K Tiến hóa hóa học=chất vô cơ → chất hữu cơ đơn giản → đại phân tử hữu cơ=🧪;Tiến hóa tiền sinh học=hình thành các tế bào sơ khai (protocell)=🫧;Tiến hóa sinh học=từ tế bào nhân sơ đến nhân thực, đa bào=🦠;Sinh vật nhân thực=xuất hiện khoảng 2,1 tỉ năm trước (đơn bào)=🔬;Loài người Homo sapiens=xuất hiện khoảng 200 000 – 300 000 năm trước ở châu Phi=🚶
+L Sự phát sinh sự sống::Ba giai đoạn: **tiến hóa hóa học → tiền sinh học → sinh học**.
+L Sự phát triển sự sống và loài người::Đại Cổ sinh: sinh vật lên cạn; đại Trung sinh: **khủng long**, thực vật hạt trần; đại Tân sinh: thú, thực vật hạt kín, **loài người**.
+O Các giai đoạn phát sinh loài người:|Vượn người;Người khéo léo (Homo habilis);Người đứng thẳng (Homo erectus);Người hiện đại (Homo sapiens)|Từ vượn người đến người hiện đại.
+M Khủng long thống trị ở đại|Trung sinh;Cổ sinh;Tân sinh;Thái cổ|Tuyệt chủng khoảng 66 triệu năm trước.
+M Giai đoạn đầu tiên của quá trình phát sinh sự sống là|tiến hóa hóa học;tiến hóa sinh học;tiến hóa tiền sinh học;tiến hóa xã hội|Hình thành chất hữu cơ từ chất vô cơ.
+S Loài người hiện đại có tên khoa học là gì?|Homo sapiens|Người tinh khôn.

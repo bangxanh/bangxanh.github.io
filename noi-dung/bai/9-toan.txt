@@ -1277,10 +1277,10 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 E: Biệt thức – Δ = b² − 4ac; Δ > 0 – hai nghiệm phân biệt x = (−b ± √Δ)/(2a); Công thức thu gọn – b = 2b', Δ' = b'² − ac; Phương trình bậc hai – ax² + bx + c = 0 (a ≠ 0); Δ = 0 – nghiệm kép x = −b/(2a).
 Q: tf | Đúng hay sai?
 a) Phương trình bậc hai: ax² + bx + c = 0 (a ≠ 0). | Đ
-b) Công thức thu gọn: Δ = b² − 4ac. | S
-c) Biệt thức: Δ = b² − 4ac. | Đ
-d) Δ < 0: hai nghiệm phân biệt x = (−b ± √Δ)/(2a). | S
-E: Sửa lại – Công thức thu gọn: b = 2b', Δ' = b'² − ac; Δ < 0: phương trình vô nghiệm.
+b) Biệt thức: hai nghiệm phân biệt x = (−b ± √Δ)/(2a). | S
+c) Công thức thu gọn: b = 2b', Δ' = b'² − ac. | Đ
+d) Δ > 0: nghiệm kép x = −b/(2a). | S
+E: Sửa lại – Biệt thức: Δ = b² − 4ac; Δ > 0: hai nghiệm phân biệt x = (−b ± √Δ)/(2a).
 Q: sa | Tính biệt thức Δ của phương trình 1x² + 9x + 4 = 0.
 ANS: 65
 E: 81 − 4 · 1 · 4 = 65.
@@ -2063,7 +2063,7 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 E: Diện tích xung quanh hình trụ – Sxq = 2πrh; Thể tích hình trụ – V = πr²h; Hình nón – quay tam giác vuông một vòng quanh một cạnh góc vuông; Diện tích xung quanh hình nón – Sxq = πrl (l: đường sinh); Hình trụ – quay hình chữ nhật một vòng quanh một cạnh cố định.
 Q: tf | Đúng hay sai?
 a) Hình trụ: V = ⅓πr²h. | S
-b) Thể tích hình nón: V = ⅓πr²h. | Đ
+b) Diện tích xung quanh hình nón: Sxq = πrl (l: đường sinh). | Đ
 c) Thể tích hình trụ: Sxq = 2πrh. | S
 d) Diện tích xung quanh hình trụ: Sxq = 2πrh. | Đ
 E: Sửa lại – Hình trụ: quay hình chữ nhật một vòng quanh một cạnh cố định; Thể tích hình trụ: V = πr²h.

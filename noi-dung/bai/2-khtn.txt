@@ -863,11 +863,11 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 5) Mùa đông | lạnh, cây rụng lá
 E: Mùa xuân – ấm áp, cây nảy lộc; Mùa mưa – mưa nhiều, ở miền Nam; Mùa khô – ít mưa, ở miền Nam; Mùa thu – mát mẻ, lá vàng; Mùa đông – lạnh, cây rụng lá.
 Q: tf | Đúng hay sai?
-a) Mùa đông: ít mưa, ở miền Nam. | S
+a) Mùa khô: mưa nhiều, ở miền Nam. | S
 b) Mùa mưa: ấm áp, cây nảy lộc. | S
-c) Mùa khô: ít mưa, ở miền Nam. | Đ
+c) Mùa đông: lạnh, cây rụng lá. | Đ
 d) Mùa thu: mát mẻ, lá vàng. | Đ
-E: Sửa lại – Mùa đông: lạnh, cây rụng lá; Mùa mưa: mưa nhiều, ở miền Nam.
+E: Sửa lại – Mùa khô: ít mưa, ở miền Nam; Mùa mưa: mưa nhiều, ở miền Nam.
 Q: sa | Mùa nào trong năm lạnh nhất ở miền Bắc?
 ANS: mùa đông || đông
 E: Mùa đông lạnh giá.

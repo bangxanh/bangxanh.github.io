@@ -1296,11 +1296,11 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 5) Dữ liệu định tính | không phải là số: màu sắc, xếp loại
 E: Số liệu rời rạc – nhận từng giá trị tách rời, thường do đếm: số học sinh; Số liệu liên tục – nhận mọi giá trị trong một khoảng, thường do đo: chiều cao; Dữ liệu định lượng – là số liệu; Thu thập gián tiếp – lấy từ sách, báo, website; Dữ liệu định tính – không phải là số: màu sắc, xếp loại.
 Q: tf | Đúng hay sai?
-a) Dữ liệu định tính: lấy từ sách, báo, website. | S
-b) Số liệu rời rạc: nhận từng giá trị tách rời, thường do đếm: số học sinh. | Đ
-c) Thu thập gián tiếp: lấy từ sách, báo, website. | Đ
-d) Số liệu liên tục: không phải là số: màu sắc, xếp loại. | S
-E: Sửa lại – Dữ liệu định tính: không phải là số: màu sắc, xếp loại; Số liệu liên tục: nhận mọi giá trị trong một khoảng, thường do đo: chiều cao.
+a) Số liệu rời rạc: là số liệu. | S
+b) Dữ liệu định tính: không phải là số: màu sắc, xếp loại. | Đ
+c) Số liệu liên tục: lấy từ sách, báo, website. | S
+d) Thu thập gián tiếp: lấy từ sách, báo, website. | Đ
+E: Sửa lại – Số liệu rời rạc: nhận từng giá trị tách rời, thường do đếm: số học sinh; Số liệu liên tục: nhận mọi giá trị trong một khoảng, thường do đo: chiều cao.
 Q: sa | Trong các dữ liệu: số xe máy qua cổng trường, thời gian chạy 100 m, nhiệt độ, số bàn thắng; có mấy loại là số liệu rời rạc?
 ANS: 2
 E: Số xe máy và số bàn thắng (đếm được).
@@ -2045,17 +2045,17 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 5) Song song | a = a' và b ≠ b'
 E: Cắt nhau – a ≠ a'; a < 0 – góc tạo với tia Ox là góc tù, đường thẳng đi xuống; Hệ số góc – số a trong y = ax + b (a ≠ 0); a > 0 – góc tạo với tia Ox là góc nhọn, đường thẳng đi lên; Song song – a = a' và b ≠ b'.
 Q: tf | Đúng hay sai?
-a) Cắt nhau: a = a' và b ≠ b'. | S
-b) Song song: a = a' và b ≠ b'. | Đ
-c) Hệ số góc: góc tạo với tia Ox là góc nhọn, đường thẳng đi lên. | S
-d) a < 0: góc tạo với tia Ox là góc tù, đường thẳng đi xuống. | Đ
-E: Sửa lại – Cắt nhau: a ≠ a'; Hệ số góc: số a trong y = ax + b (a ≠ 0).
-Q: sa | Tìm m để đường thẳng y = mx + 5 song song với đường thẳng y = 7x − 6.
-ANS: 7
-E: m = 7 và 5 ≠ −6.
-Q: sa | Tìm m để đường thẳng y = mx + 4 song song với đường thẳng y = 2x − 6.
-ANS: 2
-E: m = 2 và 4 ≠ −6.
+a) Trùng nhau: góc tạo với tia Ox là góc tù, đường thẳng đi xuống. | S
+b) Hệ số góc: số a trong y = ax + b (a ≠ 0). | Đ
+c) Cắt nhau: a ≠ a'. | Đ
+d) Song song: góc tạo với tia Ox là góc tù, đường thẳng đi xuống. | S
+E: Sửa lại – Trùng nhau: a = a' và b = b'; Song song: a = a' và b ≠ b'.
+Q: sa | Tìm m để đường thẳng y = mx + 1 song song với đường thẳng y = 3x − 2.
+ANS: 3
+E: m = 3 và 1 ≠ −2.
+Q: sa | Tìm m để đường thẳng y = mx + 3 song song với đường thẳng y = 3x − 6.
+ANS: 3
+E: m = 3 và 3 ≠ −6.
 Q: sa | Đường thẳng đi qua gốc tọa độ và điểm (2; 6) có hệ số góc bằng bao nhiêu?
 ANS: 3
 E: y = ax: 6 = 2a ⇒ a = 3.
