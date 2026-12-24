@@ -1,0 +1,311 @@
+F 11-khtn|Hóa học 11
+B 2|Nước cất hầu như không dẫn điện, nhưng thêm chút muối là bóng đèn sáng ngay.
+K Sự điện li~quá trình phân li các chất trong nước tạo thành ion~⚡;Chất điện li mạnh~phân li hoàn toàn: HCl, NaOH, muối tan~💪;Chất điện li yếu~phân li một phần: CH₃COOH, HF, H₂O~🌱;Thuyết Brønsted – Lowry~acid cho H⁺, base nhận H⁺~🔄;pH~pH = −log[H⁺], [H⁺] = 10^(−pH)~🔢;Tích số ion của nước~[H⁺][OH⁻] = 10⁻¹⁴ (25°C)~💧;Chuẩn độ~xác định nồng độ bằng dung dịch đã biết nồng độ, dùng chất chỉ thị~⚗️
+L Sự điện li, thuyết acid – base::HCO₃⁻, H₂O là chất **lưỡng tính** (vừa cho vừa nhận H⁺).
+L pH và chuẩn độ, thủy phân ion::Al³⁺, Fe³⁺ thủy phân tạo môi trường **acid**; CO₃²⁻ tạo môi trường **base**.
+V Tính pH của HCl 0,01 M và NaOH 0,01 M.|[H⁺] = 10⁻² ⇒ pH = 2.//[OH⁻] = 10⁻² ⇒ [H⁺] = 10⁻¹² ⇒ pH = 12.|2 và 12.
+M Dung dịch nào có pH > 7?|Na₂CO₃;NaCl;NH₄Cl;HCl|CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻.
+Y 1|a:10..30 ; b:10,20,40|Chuẩn độ {b} mL dung dịch HCl hết {a*b/20} mL dung dịch NaOH 0,1 M. Tính nồng độ HCl (M).|a/200|C = 0,1 · {a*b/20}/{b} = {a/200}.
+S Chất chỉ thị phenolphthalein chuyển từ không màu sang màu gì khi dư NaOH?|hồng|pH từ 8,3 đến 10.
+R 3|2|Củng cố kiến thức về cân bằng trong dung dịch.
+B 4|Khí nitrogen chiếm 78% không khí nhưng lại “lười” phản ứng. Vì sao?
+K Cấu tạo~N≡N, liên kết ba rất bền (945 kJ/mol)~⛓️;Tính chất vật lí~khí không màu, không mùi, ít tan, không duy trì sự cháy~💨;Tính oxi hóa~N₂ + 3H₂ ⇌ 2NH₃ (t°, p, xt)~🏭;Tính khử~N₂ + O₂ ⇌ 2NO (khoảng 3 000°C hoặc tia lửa điện)~⚡;Ứng dụng~tổng hợp ammonia, bảo quản mẫu vật bằng nitrogen lỏng, khí trơ~❄️
+L Trạng thái tự nhiên, cấu tạo::Ở điều kiện thường khá **trơ** về mặt hóa học.
+L Tính chất hóa học và ứng dụng::Khi có sấm sét: N₂ → NO → NO₂ → HNO₃ theo mưa cung cấp **đạm** cho đất.
+M Nitrogen trơ ở nhiệt độ thường vì|có liên kết ba bền;là phi kim yếu;tan nhiều trong nước;có màu|Năng lượng liên kết rất lớn.
+M Trong phản ứng N₂ + 3H₂ ⇌ 2NH₃, nitrogen là|chất oxi hóa;chất khử;chất xúc tác;môi trường|Số oxi hóa từ 0 xuống −3.
+S Nitrogen chiếm khoảng bao nhiêu phần trăm thể tích không khí?|78|Khoảng 78%.
+V Vì sao gói bim bim thường bơm khí nitrogen?|N₂ trơ, ngăn oxygen làm hỏng thực phẩm.|Bảo quản và chống vỡ vụn.
+B 5|Mùi khai đặc trưng của ammonia: khó chịu nhưng nuôi sống cả thế giới nhờ phân đạm.
+K Ammonia NH₃~phân tử hình chóp tam giác, còn một cặp electron tự do~🔺;Tính chất vật lí~khí không màu, mùi khai, tan rất nhiều trong nước~💧;Tính base~NH₃ + H₂O ⇌ NH₄⁺ + OH⁻; tác dụng với acid tạo muối~🔵;Tính khử~4NH₃ + 5O₂ → 4NO + 6H₂O (Pt, t°)~🔥;Quá trình Haber~N₂ + 3H₂ ⇌ 2NH₃, 400 – 500°C, 200 bar, Fe~🏭;Muối ammonium~dễ tan, kém bền nhiệt; tác dụng với kiềm giải phóng NH₃~🧂
+L Ammonia::NH₃ + HCl → NH₄Cl (khói trắng). Phân tử có **liên kết hydrogen** với nước.
+L Muối ammonium::Nhận biết NH₄⁺: đun với kiềm có khí **mùi khai**, làm xanh quỳ ẩm.
+V Nhận biết dung dịch NH₄Cl và NaCl.|Cho tác dụng với NaOH, đun nhẹ.|NH₄Cl có khí mùi khai: NH₄⁺ + OH⁻ → NH₃ + H₂O.
+M Khí NH₃ làm quỳ tím ẩm chuyển|xanh;đỏ;mất màu;không đổi|Có tính base.
+M Để tăng hiệu suất tổng hợp NH₃ cần|tăng áp suất;giảm áp suất;tăng nhiệt độ thật cao;bớt H₂|Phản ứng thuận làm giảm số mol khí.
+S Tổng hợp từ 1 mol N₂ và 3 mol H₂, hiệu suất 25% thu được bao nhiêu mol NH₃?|0,5|2·25%.
+B 6|Mưa acid, tảo nở hoa: mặt trái của các hợp chất nitrogen với oxygen.
+K Các oxide NOₓ~NO, NO₂ sinh từ động cơ, sấm sét, nhà máy~🚗;Mưa acid~do SO₂, NOₓ tạo H₂SO₄, HNO₃; pH < 5,6~🌧️;Nitric acid HNO₃~acid mạnh, tính oxi hóa mạnh~⚗️;Với kim loại~tác dụng hầu hết kim loại (trừ Au, Pt), không giải phóng H₂~🔩;Thụ động~Al, Fe, Cr không tan trong HNO₃ đặc, nguội~🛡️;Phú dưỡng~nước dư N, P làm tảo phát triển mạnh, thiếu oxygen~🦠
+L Các oxide của nitrogen, mưa acid::Tác hại: phá hủy công trình, chết cây, chua đất.
+L Nitric acid và hiện tượng phú dưỡng::Cu + 4HNO₃(đặc) → Cu(NO₃)₂ + 2NO₂ + 2H₂O.
+V Vì sao có thể dùng thùng nhôm chở HNO₃ đặc, nguội?|Bề mặt nhôm tạo lớp oxide bền bảo vệ.|Nhôm bị thụ động hóa.
+M Khí màu nâu đỏ sinh ra khi Cu tác dụng với HNO₃ đặc là|NO₂;NO;N₂;NH₃|NO₂ độc, mùi hắc.
+M Nguyên nhân chính gây phú dưỡng là nước thải chứa nhiều|N và P;Fe và Cu;NaCl;CO₂|Dinh dưỡng cho tảo.
+S Số oxi hóa của N trong HNO₃ là +n. Tìm n.|5|1 + n − 6 = 0.
+B 7|Lưu huỳnh vàng tươi ở miệng núi lửa, khi cháy tỏa ra khí hắc khó thở.
+K Sulfur~chất rắn màu vàng, không tan trong nước, S₈~🟡;Tính oxi hóa~với kim loại, H₂: Fe + S → FeS; Hg + S → HgS (ở nhiệt độ thường)~⬇️;Tính khử~với O₂, F₂: S + O₂ → SO₂~⬆️;SO₂~khí không màu, mùi hắc, độc; oxide acid~💨;SO₂ vừa khử vừa oxi hóa~tẩy trắng, sản xuất H₂SO₄~⚖️;Giảm phát thải SO₂~hấp thụ bằng vôi, dùng nhiên liệu ít lưu huỳnh~🌿
+L Sulfur::Dùng rắc lên **thủy ngân** rơi vãi. Lưu hóa cao su, sản xuất diêm.
+L Sulfur dioxide::SO₂ + 2H₂S → 3S + 2H₂O (oxi hóa); 2SO₂ + O₂ ⇌ 2SO₃ (khử).
+M Thủy ngân rơi vãi nên rắc|bột sulfur;muối ăn;cát;vôi|Hg + S → HgS.
+M SO₂ là oxide|acid;base;lưỡng tính;trung tính|Tác dụng với kiềm.
+S Đốt cháy 3,2 g S (M = 32) thu được bao nhiêu mol SO₂?|0,1|3,2/32.|abs(3.2/32-.1)<1e-12
+B 8|“Acid của mọi ngành công nghiệp”: hàng trăm triệu tấn mỗi năm.
+K H₂SO₄~chất lỏng sánh như dầu, tan vô hạn trong nước, tỏa nhiều nhiệt~🛢️;H₂SO₄ loãng~tính acid mạnh~🔴;H₂SO₄ đặc~tính oxi hóa mạnh, tính háo nước~🔥;Pha loãng~rót từ từ acid vào nước~⚠️;Sản xuất (tiếp xúc)~S hoặc FeS₂ → SO₂ → SO₃ → oleum → H₂SO₄~🏭;Nhận biết SO₄²⁻~dùng Ba²⁺: BaSO₄ trắng, không tan trong acid~🔍
+L Sulfuric acid::Cu + 2H₂SO₄(đặc, nóng) → CuSO₄ + SO₂ + 2H₂O. C₁₂H₂₂O₁₁ bị **hóa than**.
+L Muối sulfate::Phân (NH₄)₂SO₄, thạch cao CaSO₄, BaSO₄ (chụp X-quang), MgSO₄.
+O Sản xuất H₂SO₄ bằng phương pháp tiếp xúc:|Đốt sulfur hoặc quặng pyrite tạo SO₂;Oxi hóa SO₂ thành SO₃ (V₂O₅, 450°C);Hấp thụ SO₃ bằng H₂SO₄ đặc tạo oleum;Pha loãng oleum bằng nước|Ba giai đoạn chính.
+M Sơ cứu khi bị H₂SO₄ đặc bắn vào da, trước hết cần|rửa ngay dưới vòi nước mát nhiều lần;bôi NaOH;băng kín lại;bôi kem đánh răng|Loại bỏ acid càng nhanh càng tốt.
+M Kim loại bị thụ động trong H₂SO₄ đặc, nguội là|Fe;Cu;Zn;Mg|Al, Fe, Cr.
+S Cho 0,1 mol BaCl₂ vào Na₂SO₄ dư thu được bao nhiêu gam BaSO₄ (M = 233)?|23,3|0,1·233.|abs(.1*233-23.3)<1e-9
+R 9|4,5,6,7,8|Hệ thống kiến thức về nitrogen và sulfur.
+B 10|Từ dầu mỏ đến thuốc men: hơn 100 triệu hợp chất hữu cơ đã được biết.
+K Hợp chất hữu cơ~hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…)~🌿;Đặc điểm~liên kết chủ yếu cộng hóa trị, nhiệt độ nóng chảy, sôi thấp, dễ cháy~🔥;Phản ứng~thường chậm, theo nhiều hướng, tạo hỗn hợp sản phẩm~⏳;Phân loại~hydrocarbon và dẫn xuất của hydrocarbon~📂;Nhóm chức~–OH, –CHO, –COOH, –NH₂… gây ra tính chất đặc trưng~🔑;Phổ hồng ngoại IR~nhận biết nhóm chức qua số sóng hấp thụ~📈
+L Khái niệm, đặc điểm chung::**Hóa học hữu cơ** nghiên cứu các hợp chất hữu cơ.
+L Phân loại, nhóm chức, phổ IR::O–H alcohol: 3 600 – 3 300 cm⁻¹; C=O: 1 780 – 1 650 cm⁻¹.
+M Chất nào là dẫn xuất của hydrocarbon?|CH₃COOH;C₂H₂;C₆H₆;C₃H₈|Có thêm oxygen.
+M Nhóm chức carboxyl là|–COOH;–OH;–CHO;–NH₂|Có trong carboxylic acid.
+S Phương pháp phổ nào giúp phát hiện nhóm chức: phổ khối lượng hay phổ hồng ngoại?|hồng ngoại / phổ hồng ngoại / IR|Dựa vào các peak hấp thụ đặc trưng.
+B 11|Tách tinh dầu sả, tinh chế đường: những kĩ thuật cổ xưa mà hiện đại.
+K Chưng cất~tách các chất lỏng có nhiệt độ sôi khác nhau~🌡️;Chiết~tách nhờ độ tan khác nhau trong hai dung môi không trộn lẫn~🧪;Kết tinh~tách, tinh chế chất rắn nhờ độ tan khác nhau theo nhiệt độ~❄️;Sắc kí cột~tách nhờ khả năng hấp phụ, hòa tan khác nhau giữa pha động và pha tĩnh~🎨;Chưng cất lôi cuốn hơi nước~tách tinh dầu~🌿
+L Chưng cất, chiết::Rượu nấu truyền thống dùng **chưng cất**; ngâm thuốc bắc bằng rượu là **chiết lỏng – rắn**.
+L Kết tinh, sắc kí::Làm **đường phèn** từ đường kính là kết tinh.
+O Các bước kết tinh:|Hòa tan chất rắn trong dung môi nóng;Lọc nóng loại tạp chất không tan;Làm lạnh để chất rắn kết tinh;Lọc, rửa và làm khô tinh thể|Hòa tan – lọc nóng – làm lạnh – lọc.
+M Tách tinh dầu bưởi thường dùng|chưng cất lôi cuốn hơi nước;kết tinh;lọc;cô cạn|Tinh dầu không tan trong nước, dễ bay hơi.
+S Ethanol sôi ở 78°C, nước sôi ở 100°C. Khi chưng cất, chất nào thoát ra trước?|ethanol / ethylic alcohol|Nhiệt độ sôi thấp hơn.
+B 12|Từ phần trăm khối lượng các nguyên tố, ta “giải mã” được công thức phân tử.
+K Công thức phân tử~cho biết số nguyên tử mỗi nguyên tố trong phân tử~🔢;Công thức đơn giản nhất~tỉ lệ tối giản số nguyên tử các nguyên tố~➗;Phổ khối lượng MS~peak ion phân tử [M⁺] có m/z lớn nhất cho biết phân tử khối~📊;Thiết lập~x : y : z = %C/12 : %H/1 : %O/16~🧮
+L Khái niệm::C₂H₄O₂ có công thức đơn giản nhất **CH₂O**.
+L Lập công thức phân tử::(CₚH_qO_r)ₙ = M ⇒ tìm n.
+O Lập công thức phân tử:|Xác định phần trăm khối lượng các nguyên tố;Lập tỉ lệ x : y : z, suy ra công thức đơn giản nhất;Xác định phân tử khối (phổ MS);Tìm n và viết công thức phân tử|Bốn bước.
+V Chất X có 40% C, 6,67% H, 53,33% O, M = 60. Tìm công thức phân tử.|40/12 : 6,67/1 : 53,33/16 = 3,33 : 6,67 : 3,33 = 1 : 2 : 1 ⇒ CH₂O.//30n = 60 ⇒ n = 2.|C₂H₄O₂.
+M Công thức đơn giản nhất của C₆H₁₂O₆ là|CH₂O;C₂H₄O₂;C₃H₆O₃;C₆H₁₂O₆|Chia cho 6.
+Y 1|n:1..6|Hợp chất có công thức đơn giản nhất CH₂O, phân tử khối {30*n}. Phân tử có bao nhiêu nguyên tử carbon?|n|{30*n}/30 = {n}.
+B 13|Cùng công thức C₂H₆O nhưng một chất là cồn, một chất là khí ether gây mê.
+K Thuyết cấu tạo hóa học~các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định~📜;Công thức cấu tạo~đầy đủ, thu gọn, khung phân tử~✍️;Đồng phân~cùng công thức phân tử, khác công thức cấu tạo~👯;Đồng đẳng~hơn kém nhau một hay nhiều nhóm CH₂, tính chất tương tự~⛓️;Loại đồng phân cấu tạo~mạch carbon, vị trí, loại nhóm chức~📂
+L Thuyết cấu tạo, công thức cấu tạo::Carbon hóa trị **4**, tạo mạch hở, mạch vòng.
+L Đồng phân, đồng đẳng::CH₃CH₂OH và CH₃OCH₃ là đồng phân **loại nhóm chức**.
+M C₄H₁₀ có bao nhiêu đồng phân cấu tạo?|2;1;3;4|Butane và 2-methylpropane.
+M Cặp chất nào là đồng đẳng của nhau?|CH₃OH và C₂H₅OH;CH₃OH và CH₃OCH₃;C₂H₄ và C₂H₆;C₂H₅OH và CH₃OCH₃|Hơn kém một CH₂.
+S C₅H₁₂ có bao nhiêu đồng phân cấu tạo?|3|Pentane, isopentane, neopentane.
+R 14|10,11,12,13|Hệ thống đại cương hóa học hữu cơ.
+B 15|Gas, xăng, dầu diesel, sáp nến: cùng một dãy đồng đẳng alkane.
+K Alkane~hydrocarbon no, mạch hở, CₙH₂ₙ₊₂~⛓️;Danh pháp~phần gốc + ane; mạch nhánh: số chỉ vị trí – tên nhánh – tên mạch chính~🏷️;Phản ứng thế halogen~CH₄ + Cl₂ → CH₃Cl + HCl (ánh sáng)~☀️;Cracking, reforming~bẻ gãy mạch, sắp xếp lại mạch~🏭;Phản ứng cháy~CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → nCO₂ + (n + 1)H₂O~🔥
+L Khái niệm, danh pháp::Bốn chất đầu là chất **khí**: methane, ethane, propane, butane.
+L Tính chất hóa học::Ưu tiên thế H ở carbon **bậc cao hơn** (bromine chọn lọc hơn chlorine).
+V Gọi tên (CH₃)₂CH–CH₂–CH₃.|Mạch chính 4C, nhánh CH₃ ở vị trí 2.|2-methylbutane.
+M Phản ứng đặc trưng của alkane là|thế;cộng;trùng hợp;tráng bạc|Chỉ có liên kết đơn.
+Y 1|n:1..8|Đốt cháy hoàn toàn 1 mol C{n}H{2*n+2} cần bao nhiêu mol O₂?|PS(3*n+1,2)|(3n + 1)/2 với n = {n}: {PS(3*n+1,2)}.
+S Đốt alkane thu được 0,3 mol CO₂ và 0,4 mol H₂O. Alkane có mấy nguyên tử C?|3|n = 0,3/(0,4 − 0,3).|round(.3/.1)==3
+B 16|Ethylene giúp quả chín, acetylene hàn cắt kim loại: sức mạnh của liên kết π.
+K Alkene~một liên kết đôi C=C, CₙH₂ₙ (n ≥ 2)~⚯;Alkyne~một liên kết ba C≡C, CₙH₂ₙ₋₂ (n ≥ 2)~☰;Phản ứng cộng~H₂, Br₂, HX, H₂O; theo quy tắc Markovnikov~➕;Đồng phân hình học~cis – trans của alkene~↔️;Alk-1-yne~tạo kết tủa với AgNO₃/NH₃~⚪;Oxi hóa bởi KMnO₄~làm mất màu tím, tạo MnO₂ nâu đen~🟣
+L Khái niệm, đồng phân, danh pháp::Ethene, propene, but-1-ene; ethyne (acetylene), propyne.
+L Tính chất hóa học::**Markovnikov**: H cộng vào C có **nhiều H hơn**, X vào C ít H hơn. Trùng hợp tạo PE, PP.
+V Viết sản phẩm chính: CH₃–CH=CH₂ + HBr.|H cộng vào CH₂, Br vào CH.|CH₃–CHBr–CH₃.
+M Chất tạo kết tủa vàng nhạt với AgNO₃/NH₃ là|CH≡CH;CH₂=CH₂;CH₃–CH₃;CH₃–C≡C–CH₃|Có H liên kết với C≡C đầu mạch.
+M Chất có đồng phân hình học là|CH₃–CH=CH–CH₃;CH₂=CH–CH₃;CH₂=CH₂;(CH₃)₂C=CH₂|Mỗi C nối đôi có hai nhóm khác nhau.
+S 0,1 mol C₂H₂ phản ứng tối đa với bao nhiêu mol Br₂?|0,2|Hai liên kết π.
+B 17|Vòng benzene sáu cạnh – Kekulé kể rằng ông mơ thấy con rắn tự cắn đuôi.
+K Benzene C₆H₆~vòng lục giác đều, 6 electron π giải tỏa đều~⬡;Dãy đồng đẳng~CₙH₂ₙ₋₆ (n ≥ 6): toluene, xylene~⛓️;Phản ứng thế~với Br₂ (FeBr₃), HNO₃ (H₂SO₄ đặc)~🔄;Quy tắc thế~nhóm alkyl định hướng ortho, para~🎯;Phản ứng cộng~với H₂ (Ni, t°), Cl₂ (ánh sáng)~➕;Toluene~bị KMnO₄ oxi hóa khi đun nóng, benzene thì không~🟣
+L Khái niệm, cấu tạo, danh pháp::Dễ **thế**, khó **cộng**, bền với chất oxi hóa.
+L Tính chất, ứng dụng::Styrene → polystyrene. Benzene **độc**, có thể gây ung thư.
+M Phân biệt benzene và toluene dùng|dung dịch KMnO₄ đun nóng;nước bromine;NaOH;quỳ tím|Toluene làm mất màu.
+M Nitro hóa benzene thu được|C₆H₅NO₂;C₆H₅NH₂;C₆H₁₂;C₆H₅OH|Nitrobenzene.
+S Phân tử khối của toluene C₇H₈ là bao nhiêu?|92|7·12 + 8.|7*12+8==92
+R 18|15,16,17|Hệ thống kiến thức về hydrocarbon.
+B 19|Chất làm lạnh, thuốc trừ sâu, chảo chống dính: đều từ dẫn xuất halogen.
+K Dẫn xuất halogen~thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br~🧪;Phản ứng thế~C₂H₅Br + NaOH → C₂H₅OH + NaBr~🔄;Phản ứng tách~C₂H₅Br + KOH (ethanol, t°) → C₂H₄ + KBr + H₂O~✂️;Quy tắc Zaitsev~ưu tiên tách H ở C bên cạnh có bậc cao hơn~📜;CFC~phá hủy tầng ozone~🌍;Ứng dụng~PVC, Teflon, dung môi, thuốc~🏭
+L Khái niệm, tính chất::Không tan trong nước, tan trong dung môi hữu cơ.
+L Ứng dụng::HFC, HFO thay thế CFC.
+M Đun C₂H₅Br với dung dịch NaOH thu được|C₂H₅OH;C₂H₄;C₂H₆;CH₃CHO|Phản ứng thế.
+M Chất gây suy giảm tầng ozone là|CFC (CF₂Cl₂);CO₂;N₂;C₂H₅OH|Giải phóng nguyên tử Cl.
+S Sản phẩm chính khi tách HBr từ 2-bromobutane là but-n-ene. Tìm n.|2|Quy tắc Zaitsev.
+B 20|Cồn sát khuẩn, chất chống đông, glycerol trong mĩ phẩm đều là alcohol.
+K Alcohol~nhóm –OH liên kết với nguyên tử carbon no~🍶;Bậc alcohol~bằng bậc của carbon mang nhóm –OH~🔢;Nhiệt độ sôi cao, tan nhiều trong nước~nhờ liên kết hydrogen~💧;Phản ứng thế H của –OH~với Na giải phóng H₂~🫧;Oxi hóa~bậc I → aldehyde, bậc II → ketone (CuO, t°)~🔥;Alcohol đa chức có –OH kề nhau~hòa tan Cu(OH)₂ tạo dung dịch xanh lam~🔵;Methanol~rất độc, gây mù, tử vong~☠️
+L Khái niệm, danh pháp, tính chất vật lí::Methanol, ethanol, propan-1-ol, glycerol C₃H₅(OH)₃.
+L Tính chất hóa học, điều chế::C₂H₅OH → C₂H₄ + H₂O (H₂SO₄ đặc, 170°C); → ether (140°C).
+V Phân biệt ethanol và glycerol.|Cho tác dụng với Cu(OH)₂.|Glycerol hòa tan Cu(OH)₂ tạo dung dịch xanh lam.
+M Oxi hóa CH₃–CHOH–CH₃ bằng CuO thu được|CH₃COCH₃;CH₃CH₂CHO;CH₃COOH;C₃H₆|Alcohol bậc II tạo ketone.
+S Cho 4,6 g C₂H₅OH (M = 46) tác dụng với Na dư thu được bao nhiêu mol H₂?|0,05|0,1/2.|abs(4.6/46/2-.05)<1e-12
+B 21|Từng dùng để sát trùng vết mổ đầu tiên, phenol cũng là chất độc nguy hiểm.
+K Phenol~nhóm –OH liên kết trực tiếp với carbon của vòng benzene~⬡;Tính chất vật lí~chất rắn không màu, ít tan trong nước lạnh, độc, gây bỏng~⚠️;Tính acid yếu~tác dụng với NaOH, Na₂CO₃; không làm đổi màu quỳ tím~🔴;Phản ứng thế ở vòng~với nước bromine tạo kết tủa trắng~⚪;Ứng dụng~nhựa phenol formaldehyde, thuốc, phẩm nhuộm~🏭
+L Khái niệm, tính chất vật lí::C₆H₅OH; đồng đẳng cresol.
+L Tính chất hóa học::C₆H₅OH + NaOH → C₆H₅ONa + H₂O; C₆H₅ONa + CO₂ + H₂O → C₆H₅OH + NaHCO₃.
+M Phenol tác dụng với nước bromine tạo|kết tủa trắng;dung dịch xanh lam;khí H₂;kết tủa vàng|2,4,6-tribromophenol.
+M Phenol tác dụng được với NaOH còn ethanol thì không, chứng tỏ|phenol có tính acid mạnh hơn ethanol;phenol là base;ethanol là acid mạnh;phenol tan tốt|Ảnh hưởng của vòng benzene.
+S 1 mol phenol phản ứng tối đa với bao nhiêu mol Br₂ (nước bromine)?|3|Thế ở vị trí 2, 4, 6.
+R 22|19,20,21|Hệ thống dẫn xuất halogen, alcohol, phenol.
+B 23|Mùi quế, mùi vani, nước rửa móng tay: thế giới của nhóm C=O.
+K Hợp chất carbonyl~chứa nhóm C=O: aldehyde (–CHO), ketone (C–CO–C)~🔗;Phản ứng khử~với NaBH₄: aldehyde → alcohol bậc I; ketone → alcohol bậc II~⬇️;Oxi hóa aldehyde~thuốc thử Tollens tạo Ag; Cu(OH)₂/OH⁻ tạo Cu₂O đỏ gạch~🪞;Phản ứng tạo iodoform~hợp chất có nhóm CH₃CO–~🟡;Formaldehyde~dung dịch formalin 37 – 40%, ngâm xác, độc~⚠️;Acetone~dung môi hòa tan sơn~💅
+L Khái niệm, danh pháp::HCHO methanal; CH₃CHO ethanal; CH₃COCH₃ propanone.
+L Tính chất hóa học, ứng dụng::CH₃CHO + 2[Ag(NH₃)₂]OH → CH₃COONH₄ + 2Ag + 3NH₃ + H₂O.
+V Phân biệt CH₃CHO và CH₃COCH₃.|Dùng thuốc thử Tollens.|CH₃CHO tạo lớp bạc sáng.
+M Chất tham gia phản ứng tráng bạc là|HCHO;CH₃COCH₃;C₂H₅OH;CH₃COOH|Aldehyde.
+S 0,1 mol CH₃CHO tráng bạc hoàn toàn tạo bao nhiêu mol Ag?|0,2|Mỗi nhóm –CHO tạo 2 Ag.
+B 24|Vị chua của me, chanh, sữa chua, và nọc kiến đều là carboxylic acid.
+K Carboxylic acid~nhóm –COOH liên kết với gốc hydrocarbon hoặc H~🍋;Nhiệt độ sôi~cao hơn alcohol tương ứng nhờ liên kết hydrogen dạng dimer~🌡️;Tính acid yếu~làm đỏ quỳ tím, tác dụng với kim loại, base, muối carbonate~🔴;Ester hóa~RCOOH + R'OH ⇌ RCOOR' + H₂O (H₂SO₄ đặc)~🌸;Điều chế~lên men giấm, oxi hóa alkane~🏭;Tên thường~formic (kiến), acetic (giấm), citric (chanh)~🏷️
+L Khái niệm, danh pháp::HCOOH methanoic; CH₃COOH ethanoic; no, đơn chức, mạch hở: CₙH₂ₙO₂.
+L Tính chất hóa học::2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + CO₂ + H₂O.
+V Đun 6 g CH₃COOH với C₂H₅OH dư (H = 60%) thu được bao nhiêu gam ester (M = 88)?|n acid = 0,1 mol; n ester = 0,06 mol.//0,06·88.|5,28 g.|abs(.06*88-5.28)<1e-9
+O Sắp xếp theo nhiệt độ sôi tăng dần:|C₂H₆;CH₃CHO;C₂H₅OH;CH₃COOH|Alkane < aldehyde < alcohol < acid.
+M Chất làm quỳ tím hóa đỏ là|HCOOH;C₂H₅OH;C₆H₅OH;CH₃CHO|Carboxylic acid.
+S 0,2 mol CH₃COOH tác dụng với Na₂CO₃ dư tạo bao nhiêu mol CO₂?|0,1|2 acid tạo 1 CO₂.
+R 25|23,24|Hệ thống hợp chất carbonyl và carboxylic acid.
+F 12-khtn|Hóa học 12
+B 1|Mùi chuối, mùi dứa, dầu ăn, bơ: cùng thuộc họ ester và lipid.
+K Ester~thay –OH của nhóm –COOH bằng –OR': RCOOR'~🌸;Danh pháp~tên gốc R' + tên gốc acid (đuôi ate): ethyl acetate~🏷️;Thủy phân trong acid~thuận nghịch, tạo acid và alcohol~💧;Xà phòng hóa~thủy phân trong kiềm, một chiều~🧼;Chất béo~triester của glycerol với acid béo~🫒;Hydrogen hóa~chuyển dầu lỏng thành chất béo rắn~🧈;Acid béo omega-3, omega-6~tốt cho tim mạch~🐟
+L Ester::Nhiệt độ sôi **thấp hơn** acid, alcohol cùng phân tử khối vì không có liên kết hydrogen giữa các phân tử.
+L Lipid – chất béo::Acid béo: palmitic C₁₅H₃₁COOH, stearic C₁₇H₃₅COOH, oleic C₁₇H₃₃COOH.
+V Xà phòng hóa 8,8 g ethyl acetate (M = 88) bằng NaOH dư. Tính khối lượng muối (M = 82).|0,1 mol CH₃COONa.|8,2 g.|abs(.1*82-8.2)<1e-9
+M CH₃COOCH₃ có tên là|methyl acetate;ethyl acetate;methyl formate;ethyl formate|Gốc CH₃ và acid acetic.
+M Thủy phân chất béo luôn thu được|glycerol;ethanol;glucose;methanol|C₃H₅(OH)₃.
+S C₄H₈O₂ có bao nhiêu đồng phân ester?|4|HCOOC₃H₇ (2), CH₃COOC₂H₅, C₂H₅COOCH₃.
+B 2|Một đầu yêu nước, một đầu yêu dầu: bí quyết làm sạch của xà phòng.
+K Xà phòng~hỗn hợp muối sodium (potassium) của acid béo và phụ gia~🧼;Chất giặt rửa tổng hợp~muối sodium alkylsulfate, alkylbenzene sulfonate…~🧴;Cấu tạo~đầu ưa nước và đuôi kị nước~↔️;Nước cứng~xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng~🪨;Chất giặt rửa tự nhiên~bồ kết, bồ hòn~🌿
+L Khái niệm, cấu tạo::Đuôi kị nước thâm nhập vết bẩn dầu mỡ, đầu ưa nước kéo ra nước.
+L Sản xuất và sử dụng::Từ **chất béo** (xà phòng) hoặc **dầu mỏ**.
+O Các bước nấu xà phòng:|Đun chất béo với dung dịch NaOH, khuấy đều;Thêm dung dịch NaCl bão hòa;Để nguội, xà phòng nổi lên trên;Vớt, ép khuôn|NaCl làm xà phòng tách ra.
+M Giặt bằng xà phòng trong nước cứng kém hiệu quả vì|tạo kết tủa với Ca²⁺, Mg²⁺;nước quá lạnh;xà phòng bay hơi;nước có acid|(C₁₇H₃₅COO)₂Ca không tan.
+S Phần nào của phân tử xà phòng hòa tan trong dầu mỡ: đầu ưa nước hay đuôi kị nước?|đuôi kị nước|Gốc hydrocarbon dài.
+R 3|1,2|Hệ thống ester, lipid, xà phòng.
+B 4|Glucose – “nhiên liệu” của não; fructose – đường ngọt nhất trong mật ong.
+K Carbohydrate~hợp chất hữu cơ tạp chức, Cₙ(H₂O)ₘ~🍬;Phân loại~monosaccharide, disaccharide, polysaccharide~📂;Glucose~C₆H₁₂O₆, có nhóm –CHO, nhiều nhóm –OH; dạng vòng α, β~⬡;Fructose~đồng phân của glucose, có nhóm C=O; chuyển hóa thành glucose trong kiềm~🍯;Tính chất polyalcohol~hòa tan Cu(OH)₂ ở nhiệt độ thường: xanh lam~🔵;Tính chất aldehyde~tráng bạc, làm mất màu nước bromine (glucose)~🪞;Lên men~tạo ethanol + CO₂ hoặc lactic acid~🍷
+L Khái niệm, trạng thái tự nhiên::Máu người có khoảng **0,1%** glucose.
+L Tính chất::Phân biệt glucose và fructose bằng **nước bromine**.
+V Lên men 18 kg glucose (H = 80%) thu được bao nhiêu kg ethanol?|180 kg → 92 kg; 18·92/180·0,8.|7,36 kg.|abs(18*92/180*.8-7.36)<1e-9
+M Chất làm mất màu nước bromine là|glucose;fructose;saccharose;cellulose|Có nhóm –CHO.
+S 0,05 mol glucose tráng bạc hoàn toàn thu được bao nhiêu gam Ag (M = 108)?|10,8|0,1·108.|abs(.1*108-10.8)<1e-9
+B 5|Đường mía, mạch nha: hai loại đường đôi quen thuộc.
+K Saccharose~C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside~🎋;Maltose~C₁₂H₂₂O₁₁: hai gốc glucose nối α-1,4-glycoside~🌾;Saccharose không tráng bạc~không mở vòng được~❌;Maltose tráng bạc~còn nhóm –OH hemiacetal, mở vòng được~🪞;Thủy phân~saccharose → glucose + fructose; maltose → 2 glucose~💧
+L Saccharose::Hòa tan Cu(OH)₂ tạo dung dịch **xanh lam**.
+L Maltose::Có trong **mạch nha**, tạo ra khi thủy phân tinh bột.
+M Chất không tham gia phản ứng tráng bạc là|saccharose;maltose;glucose;fructose|Không có nhóm –CHO, –OH hemiacetal.
+M Thủy phân hoàn toàn maltose thu được|glucose;glucose và fructose;fructose;galactose|Hai gốc glucose.
+S Thủy phân hoàn toàn 34,2 g saccharose (M = 342) thu được bao nhiêu gam glucose (M = 180)?|18|0,1 mol.|abs(34.2/342*180-18)<1e-9
+B 6|Cùng công thức (C₆H₁₀O₅)ₙ nhưng một thứ là cơm, một thứ là giấy.
+K Tinh bột~amylose (không nhánh) và amylopectin (phân nhánh)~🍚;Cellulose~các gốc β-glucose nối β-1,4-glycoside, mạch không nhánh~🌲;Tinh bột + I₂~màu xanh tím~🟣;Cellulose + HNO₃~cellulose trinitrate: thuốc súng không khói~💥;Cellulose tan trong~nước Schweizer [Cu(NH₃)₄](OH)₂~🔵;Thủy phân~đều tạo glucose~💧
+L Tinh bột::Tạo thành từ **quang hợp**; trong cơ thể: tinh bột → dextrin → maltose → glucose.
+L Cellulose::Sản xuất giấy, tơ visco, tơ acetate.
+M Amylopectin khác amylose ở chỗ|có mạch phân nhánh;không có glucose;tan trong nước lạnh;có nitrogen|Có thêm liên kết α-1,6.
+M Dùng thuốc thử nào nhận biết hồ tinh bột?|dung dịch iodine;quỳ tím;NaOH;nước bromine|Màu xanh tím.
+S Mỗi mắt xích cellulose có bao nhiêu nhóm –OH?|3|[C₆H₇O₂(OH)₃]ₙ.
+R 7|4,5,6|Hệ thống kiến thức carbohydrate.
+B 8|Mùi tanh của cá do amine gây ra – vì thế người ta rửa cá bằng giấm.
+K Amine~thay H trong NH₃ bằng gốc hydrocarbon~🐟;Bậc amine~số gốc hydrocarbon liên kết với N~🔢;Tính base~CH₃NH₂ làm xanh quỳ tím; aniline không làm đổi màu~🔵;Với acid~tạo muối: RNH₂ + HCl → RNH₃Cl~⚗️;Aniline + nước bromine~kết tủa trắng~⚪;Với HNO₂~amine bậc I giải phóng N₂; aniline tạo muối diazonium~🎨
+L Khái niệm, danh pháp, tính chất vật lí::Methylamine, ethylamine: chất khí, mùi khai, tan nhiều trong nước.
+L Tính chất hóa học::Tính base: **amine béo > NH₃ > aniline**.
+V Vì sao dùng giấm khử mùi tanh của cá?|Mùi tanh do amine (trimethylamine).//Amine tác dụng với acetic acid tạo muối dễ tan.|Rửa trôi được muối.
+O Sắp xếp theo tính base tăng dần:|C₆H₅NH₂;NH₃;CH₃NH₂|Ảnh hưởng của gốc hydrocarbon.
+M Chất làm quỳ tím ẩm hóa xanh là|CH₃NH₂;C₆H₅NH₂;CH₃COOH;C₂H₅OH|Tính base mạnh hơn NH₃.
+S C₃H₉N có bao nhiêu đồng phân amine?|4|2 bậc I, 1 bậc II, 1 bậc III.
+B 9|20 loại amino acid ghép lại như chữ cái viết nên mọi protein.
+K Amino acid~phân tử chứa đồng thời –NH₂ và –COOH~🧱;Dạng tồn tại~ion lưỡng cực, chất rắn kết tinh, dễ tan trong nước~⚖️;Tính lưỡng tính~tác dụng với cả acid và base~🔄;Glycine, alanine, valine~H₂NCH₂COOH, CH₃CH(NH₂)COOH, (CH₃)₂CHCH(NH₂)COOH~🏷️;Glutamic acid, lysine~làm quỳ tím hóa đỏ; hóa xanh~🎨;Peptide~2 – 50 gốc α-amino acid nối bằng liên kết peptide –CO–NH–~⛓️;Phản ứng màu biuret~peptide có từ 2 liên kết peptide tạo màu tím với Cu(OH)₂~🟣
+L Amino acid::Phản ứng **trùng ngưng** ε-aminocaproic acid tạo nylon-6. Bột ngọt: monosodium glutamate.
+L Peptide::Thủy phân hoàn toàn tạo **α-amino acid**.
+M Dung dịch làm quỳ tím hóa xanh là|lysine;glycine;glutamic acid;alanine|Có 2 nhóm –NH₂, 1 nhóm –COOH.
+M Gly-Ala là|dipeptide;tripeptide;amino acid;protein|Hai gốc amino acid.
+S Từ glycine và alanine có thể tạo tối đa bao nhiêu dipeptide?|4|Gly-Gly, Ala-Ala, Gly-Ala, Ala-Gly.
+S Thủy phân hoàn toàn 1 mol tripeptide cần bao nhiêu mol H₂O?|2|Hai liên kết peptide.
+B 10|Trứng luộc đông lại, tóc uốn được, enzyme tiêu hóa thức ăn: tất cả là protein.
+K Protein~polypeptide có phân tử khối từ vài chục nghìn đến vài triệu~🥚;Phân loại~protein đơn giản và protein phức tạp~📂;Đông tụ~do nhiệt, acid, base, muối kim loại nặng~🍳;Phản ứng màu~biuret: tím; với HNO₃ đặc: vàng~🎨;Enzyme~hầu hết là protein, xúc tác sinh học có tính chọn lọc cao~⚙️
+L Protein::Thủy phân bởi acid, base, enzyme → peptide → α-amino acid.
+L Enzyme::Tốc độ phản ứng nhanh gấp **10⁹ – 10¹¹** lần xúc tác hóa học.
+M Nhỏ HNO₃ đặc vào lòng trắng trứng thấy|kết tủa màu vàng;màu tím;màu xanh;không hiện tượng|Phản ứng nitro hóa vòng thơm.
+M Người bị ngộ độc kim loại nặng có thể uống sữa vì|protein tạo kết tủa với ion kim loại;sữa ngọt;sữa có nước;sữa có đường|Đông tụ protein, sau đó cần đến cơ sở y tế.
+S Phản ứng màu biuret của protein cho màu gì?|tím|Phức của Cu²⁺.
+R 11|8,9,10|Hệ thống hợp chất chứa nitrogen.
+B 12|Nối hàng nghìn phân tử nhỏ thành một chuỗi khổng lồ: đó là polymer.
+K Polymer~phân tử khối lớn, nhiều mắt xích liên kết với nhau~⛓️;Trùng hợp~monomer có liên kết bội hoặc vòng kém bền, không tách phân tử nhỏ~➕;Trùng ngưng~monomer có ít nhất hai nhóm chức, tách phân tử nhỏ (H₂O)~💧;Phân loại~thiên nhiên, tổng hợp, bán tổng hợp (visco, acetate)~📂;Mạch polymer~không nhánh, phân nhánh, mạng không gian~🕸️;Phản ứng~cắt mạch, tăng mạch (lưu hóa cao su), giữ nguyên mạch~✂️
+L Khái niệm, tính chất vật lí::**Nhiệt dẻo** (PE, PP) nóng chảy khi đun, tái chế được; **nhiệt rắn** (PPF) không nóng chảy.
+L Điều chế::Hệ số polymer hóa n = M/M(mắt xích).
+Y 2|n:500,1000,1500,2000 ; k:28,42,104|Polymer có mắt xích khối lượng {k} amu, hệ số polymer hóa {n}. Tính phân tử khối.|n*k|{n} · {k} = {n*k}.
+M Polymer điều chế bằng phản ứng trùng ngưng là|nylon-6,6;PE;PVC;PP|Hexamethylenediamine và adipic acid.
+M Polymer bán tổng hợp là|tơ visco;tơ tằm;PE;nylon-6|Từ cellulose.
+B 13|Chất dẻo, tơ, cao su, keo dán, composite: vật liệu của thế kỉ.
+K Chất dẻo~PE, PP, PVC, PS, PMMA, PPF~🧴;Tơ~thiên nhiên: bông, len, tơ tằm; tổng hợp: nylon, capron, nitron~🧵;Cao su~thiên nhiên (polyisoprene), tổng hợp: buna, buna-S, buna-N~🛞;Composite~vật liệu nền (polymer) và vật liệu cốt (sợi, bột)~🛶;Keo dán~kết dính hai vật liệu mà không làm biến đổi bản chất~🩹;Rác thải nhựa~giảm dùng, tái chế, nhựa phân hủy sinh học~♻️
+L Chất dẻo, composite::PMMA: thủy tinh hữu cơ (plexiglas).
+L Tơ, cao su, keo dán::Lưu hóa cao su bằng **sulfur** tạo cầu nối –S–S– tăng độ bền, đàn hồi.
+M Cao su buna được trùng hợp từ|CH₂=CH–CH=CH₂;CH₂=CH₂;CH₂=CHCl;CH₂=CH–CN|Buta-1,3-diene.
+M Không nên giặt quần áo len, tơ tằm bằng xà phòng có độ kiềm cao vì|bị thủy phân trong môi trường kiềm;bị phai màu do nước;tan trong nước;bị cháy|Có liên kết –CO–NH–.
+S Tơ nitron (olon) trùng hợp từ chất có tên acrylo…? Điền phần còn thiếu.|nitrile / nitrin|CH₂=CH–CN.
+R 14|12,13|Hệ thống kiến thức về polymer.
+B 15|Hai thanh kim loại cắm vào quả chanh cũng thắp sáng được đèn LED.
+K Cặp oxi hóa – khử~Mⁿ⁺/M: dạng oxi hóa và dạng khử của cùng kim loại~🔄;Thế điện cực chuẩn E°~càng lớn: tính oxi hóa của Mⁿ⁺ càng mạnh, tính khử của M càng yếu~📊;Pin Galvani~hóa năng → điện năng; anode (−) oxi hóa, cathode (+) khử~🔋;Sức điện động chuẩn~E°(pin) = E°(cathode) − E°(anode)~🧮;Quy tắc α~chất oxi hóa mạnh + chất khử mạnh → chất oxi hóa yếu + chất khử yếu~➡️;Nguồn điện khác~acquy, pin nhiên liệu, pin mặt trời~☀️
+L Thế điện cực chuẩn::Quy ước E°(2H⁺/H₂) = **0,00 V**. E°(Zn²⁺/Zn) = −0,76 V; E°(Cu²⁺/Cu) = +0,34 V.
+L Nguồn điện hóa học::Pin Zn – Cu: Zn → Zn²⁺ + 2e; Cu²⁺ + 2e → Cu.
+V Tính sức điện động chuẩn của pin Zn – Cu.|0,34 − (−0,76).|1,10 V.|abs(.34+.76-1.1)<1e-9
+M Trong pin Galvani, tại anode xảy ra|quá trình oxi hóa;quá trình khử;không phản ứng;phản ứng acid – base|Chất khử nhường electron.
+S E°(Ag⁺/Ag) = 0,80 V, E°(Cu²⁺/Cu) = 0,34 V. Tính E° của pin Cu – Ag (V).|0,46|0,80 − 0,34.|abs(.8-.34-.46)<1e-9
+B 16|Mạ vàng, luyện nhôm, tạo khí chlorine: dòng điện buộc phản ứng xảy ra.
+K Điện phân~điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện~⚡;Cathode (−)~quá trình khử: cation nhận electron~⬇️;Anode (+)~quá trình oxi hóa: anion nhường electron~⬆️;Điện phân NaCl có màng ngăn~2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂~🧂;Định luật Faraday~m = A·I·t/(n·F), F = 96 500 C/mol~🧮;Ứng dụng~sản xuất Al, Na, tinh chế Cu, mạ điện~🥇
+L Nguyên tắc::Ở cathode (dung dịch): ưu tiên khử ion có tính oxi hóa **mạnh hơn** (Ag⁺ > Cu²⁺ > H⁺ > Fe²⁺ > … > H₂O; ion K⁺, Na⁺, Mg²⁺, Al³⁺ không bị khử).
+L Ứng dụng::Sản xuất nhôm: điện phân Al₂O₃ nóng chảy trong **cryolite**.
+V Điện phân CuSO₄ với I = 5 A trong 1 930 s. Tính khối lượng Cu (M = 64).|m = 64·5·1 930/(2·96 500).|3,2 g.|abs(64*5*1930/(2*96500)-3.2)<1e-9
+M Điện phân dung dịch CuSO₄ (điện cực trơ), ở anode thu được khí|O₂;H₂;SO₂;Cl₂|H₂O bị oxi hóa.
+S Điện phân NaCl nóng chảy, ở cathode thu được kim loại nào?|Na / sodium / natri|Na⁺ + e → Na.
+R 17|15,16|Hệ thống pin điện và điện phân.
+B 18|Biển electron tự do “dán” các ion dương lại thành kim loại rắn chắc.
+K Vị trí kim loại~nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B~📋;Cấu tạo~thường có 1, 2, 3 electron hóa trị; bán kính lớn~⚛️;Tinh thể kim loại~ion dương ở nút mạng, electron hóa trị chuyển động tự do~🧊;Liên kết kim loại~lực hút giữa electron tự do và các ion dương~🔗;Cấu trúc tinh thể~lập phương tâm khối, tâm diện, lục phương~🔷
+L Đặc điểm cấu tạo nguyên tử kim loại::Ở cùng chu kì, kim loại có bán kính **lớn hơn**, độ âm điện **nhỏ hơn** phi kim.
+L Tinh thể và liên kết kim loại::Khác liên kết cộng hóa trị (dùng chung cặp electron) và liên kết ion.
+M Liên kết kim loại hình thành do|lực hút giữa electron tự do và ion dương;cặp electron dùng chung;lực hút giữa cation và anion;liên kết hydrogen|Electron chuyển động trong toàn mạng.
+M Kim loại có cấu hình [Ne]3s¹ là|Na;Mg;Al;K|Z = 11.
+S Nguyên tử Al có bao nhiêu electron hóa trị?|3|3s² 3p¹.
+B 19|Kim loại dẫn điện, dẻo, sáng – và luôn “hào phóng” cho electron.
+K Tính chất vật lí chung~dẻo, dẫn điện, dẫn nhiệt, ánh kim do electron tự do~✨;Đặc biệt~Hg lỏng; W khó nóng chảy nhất; Cr cứng nhất; Ag dẫn điện tốt nhất; Au dẻo nhất~🏆;Tính khử~M → Mⁿ⁺ + ne~➖;Với phi kim~tạo oxide, chloride, sulfide~🔥;Với nước, acid, muối~theo thế điện cực chuẩn~💧
+L Tính chất vật lí::Nhiệt độ tăng, độ dẫn điện của kim loại **giảm**.
+L Tính chất hóa học::E°(Mⁿ⁺/M) < 0: đẩy được H₂ khỏi acid loãng. E° < −0,414 V: có thể tác dụng với **nước** (nếu không có lớp oxide bảo vệ).
+V Cho 2,4 g Mg vào dung dịch H₂SO₄ loãng dư. Tính thể tích H₂ (đkc).|0,1 mol·24,79.|2,479 lít.
+M Kim loại không tác dụng với H₂SO₄ loãng là|Cu;Zn;Fe;Al|E° > 0.
+M Kim loại có nhiệt độ nóng chảy cao nhất là|W;Fe;Cr;Os|3 422°C, làm dây tóc.
+S Ngâm lá Zn trong 0,1 mol CuSO₄ đến phản ứng hoàn toàn (Zn dư). Khối lượng lá kẽm giảm bao nhiêu gam (Zn = 65, Cu = 64)?|0,1|0,1·(65 − 64).
+B 20|Vàng nằm ngay trong cát sông, còn nhôm phải tốn rất nhiều điện mới lấy ra được.
+K Trong tự nhiên~chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất~⛰️;Nguyên tắc tách kim loại~khử ion kim loại: Mⁿ⁺ + ne → M~⬇️;Nhiệt luyện~kim loại hoạt động trung bình, yếu: dùng C, CO, Al~🔥;Thủy luyện~kim loại yếu: Zn + CuSO₄~💧;Điện phân nóng chảy~kim loại mạnh: Na, Ca, Mg, Al~⚡;Tái chế~tiết kiệm năng lượng, tài nguyên~♻️
+L Trạng thái tự nhiên::Quặng: hematite Fe₂O₃, magnetite Fe₃O₄, bauxite Al₂O₃·2H₂O, pyrite FeS₂.
+L Phương pháp tách, tái chế::Tái chế nhôm chỉ tốn khoảng **5%** năng lượng so với sản xuất từ quặng.
+M Kim loại được tách bằng điện phân nóng chảy là|Na;Fe;Cu;Ag|Kim loại hoạt động mạnh.
+M Quặng dùng sản xuất nhôm là|bauxite;hematite;pyrite;dolomite|Chứa Al₂O₃.
+S Khử 16 g Fe₂O₃ (M = 160) bằng CO dư thu được bao nhiêu gam Fe?|11,2|0,2·56.|abs(16/160*2*56-11.2)<1e-9
+B 21|Pha thêm một chút nguyên tố khác, sắt mềm thành thép cứng, nhôm mềm thành vỏ máy bay.
+K Hợp kim~vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác~🔩;Tính chất~cứng hơn, nhiệt độ nóng chảy thường thấp hơn, dẫn điện kém hơn kim loại thành phần~⚖️;Gang~2 – 5% C; thép: dưới 2% C~🏗️;Duralumin~Al – Cu – Mn – Mg: nhẹ, bền~✈️;Thép không gỉ~Fe – Cr – Ni: chống ăn mòn~🍴;Vàng tây~Au – Cu – Ag~💍
+L Khái niệm, tính chất::Tính chất **hóa học** tương tự các đơn chất thành phần.
+L Một số hợp kim quan trọng::Hợp kim Sn – Pb dễ nóng chảy: thiếc hàn.
+M Hợp kim dùng chế tạo thân máy bay là|duralumin;gang;thiếc hàn;đồng thau|Nhẹ và bền.
+M So với kim loại nguyên chất, hợp kim thường|cứng hơn;mềm hơn;dẫn điện tốt hơn;nóng chảy cao hơn|Cấu trúc mạng bị thay đổi.
+S Vàng 18K chứa bao nhiêu phần trăm khối lượng vàng?|75|18/24.|18/24==.75
+B 22|Mỗi năm gỉ sét “ăn” mất hàng chục triệu tấn thép trên thế giới.
+K Ăn mòn kim loại~sự phá hủy kim loại do tác dụng của môi trường~🦠;Ăn mòn hóa học~kim loại nhường electron trực tiếp cho chất oxi hóa, không tạo dòng điện~🔥;Ăn mòn điện hóa~hai điện cực khác nhau tiếp xúc, cùng trong dung dịch điện li, phát sinh dòng điện~⚡;Gỉ sắt~Fe₂O₃·nH₂O~🟤;Chống ăn mòn~phủ bề mặt (sơn, mạ), bảo vệ điện hóa (gắn Zn vào vỏ tàu thép)~🛡️
+L Khái niệm, các dạng ăn mòn::Trong cặp Fe – C (gang, thép) ở không khí ẩm, **Fe là anode** bị ăn mòn.
+L Chống ăn mòn::Kim loại **hoạt động hơn** bị ăn mòn trước (vật hi sinh).
+V Vì sao gắn tấm kẽm vào vỏ tàu biển bằng thép?|Zn có E° nhỏ hơn Fe nên là anode, bị ăn mòn trước.|Vỏ tàu được bảo vệ.
+M Trường hợp xảy ra ăn mòn điện hóa là|để gang trong không khí ẩm;đốt sắt trong O₂;Cu tác dụng với Cl₂;Na tác dụng với nước|Có hai điện cực Fe – C.
+S Sắt tráng thiếc (sắt tây) bị xước sâu, kim loại nào bị ăn mòn nhanh hơn?|sắt / Fe|Fe hoạt động hơn Sn.
+R 23|18,19,20,21,22|Hệ thống đại cương về kim loại.
+B 24|Cắt được bằng dao, nổi trên nước và bốc cháy: kim loại kiềm thật kì lạ!
+K Nhóm IA~Li, Na, K, Rb, Cs, Fr: ns¹~1️⃣;Tính chất vật lí~mềm, nhẹ, nhiệt độ nóng chảy thấp~🧈;Tính khử rất mạnh~2Na + 2H₂O → 2NaOH + H₂~💥;Bảo quản~trong dầu hỏa~🛢️;Màu ngọn lửa~Li đỏ tía, Na vàng, K tím nhạt~🔥;Hợp chất~NaOH, Na₂CO₃ (soda), NaHCO₃ (baking soda)~🧂;Phương pháp Solvay~sản xuất soda từ NaCl, CO₂, NH₃~🏭
+L Đơn chất::Từ Li đến Cs, mức độ phản ứng với nước **tăng dần**.
+L Hợp chất::Muối của kim loại kiềm hầu hết **dễ tan**. 2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O.
+M Để bảo quản Na người ta ngâm trong|dầu hỏa;nước;cồn;giấm|Tránh tiếp xúc nước, oxygen.
+M Đốt hợp chất của Na, ngọn lửa có màu|vàng;tím;đỏ tía;lục|Đặc trưng của Na⁺.
+S Cho 2,3 g Na (M = 23) vào nước dư thu được bao nhiêu mol H₂?|0,05|0,1/2.|abs(2.3/23/2-.05)<1e-12
+B 25|Cặn trắng trong ấm nước, thạch nhũ trong hang động: câu chuyện của calcium.
+K Nhóm IIA~Be, Mg, Ca, Sr, Ba: ns²~2️⃣;Với nước~Ca, Sr, Ba tác dụng ở nhiệt độ thường; Mg khi đun nóng; Be không~💧;Màu ngọn lửa~Ca đỏ cam, Sr đỏ son, Ba lục~🔥;Muối carbonate~kém bền nhiệt: CaCO₃ → CaO + CO₂~🪨;Nước cứng~chứa nhiều Ca²⁺, Mg²⁺~🚰;Làm mềm nước cứng~đun sôi, dùng Ca(OH)₂, Na₂CO₃, Na₃PO₄, trao đổi ion~🧪
+L Đơn chất và hợp chất::Độ tan: hydroxide **tăng** từ Mg đến Ba; muối sulfate **giảm** từ Mg đến Ba.
+L Nước cứng::**Tạm thời** (HCO₃⁻), **vĩnh cửu** (Cl⁻, SO₄²⁻), **toàn phần**. Tác hại: đóng cặn nồi hơi, tốn xà phòng.
+V Giải thích sự tạo thành thạch nhũ.|CaCO₃ + CO₂ + H₂O ⇌ Ca(HCO₃)₂.//Khi nước nhỏ giọt, CO₂ thoát ra, CaCO₃ kết tủa.|Chiều nghịch tạo thạch nhũ.
+M Chất làm mềm được nước cứng vĩnh cửu là|Na₂CO₃;NaCl;HCl;chỉ đun sôi|Kết tủa Ca²⁺, Mg²⁺.
+S Đun sôi làm mềm được loại nước cứng nào: tạm thời hay vĩnh cửu?|tạm thời|Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O.
+R 26|24,25|Hệ thống nguyên tố nhóm IA, IIA.
+B 27|Sắt, đồng, chromium: những kim loại nhiều “sắc màu” và nhiều số oxi hóa.
+K Dãy thứ nhất~từ Sc (Z = 21) đến Cu (Z = 29), electron điền vào phân lớp 3d~📋;Tính chất vật lí~cứng, khó nóng chảy, khối lượng riêng lớn~🔩;Nhiều số oxi hóa~Fe: +2, +3; Cu: +1, +2; Mn: +2, +4, +7; Cr: +2, +3, +6~🔢;Ion có màu~Cu²⁺ xanh, Fe³⁺ vàng nâu, MnO₄⁻ tím, Cr₂O₇²⁻ da cam~🎨;Chuẩn độ Fe²⁺~bằng KMnO₄ trong H₂SO₄ loãng~⚗️;Nhận biết ion~dùng OH⁻: Cu(OH)₂ xanh lam, Fe(OH)₂ trắng xanh, Fe(OH)₃ nâu đỏ~🔍
+L Đơn chất::Cr mạ chống gỉ; Ti trong hàng không, y tế.
+L Hợp chất và chuẩn độ::5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O.
+V Chuẩn độ 10 mL dung dịch FeSO₄ hết 8 mL KMnO₄ 0,02 M. Tính C(FeSO₄).|n(Fe²⁺) = 5·0,008·0,02 = 8·10⁻⁴ mol.|0,08 M.|abs(5*8*.02/10-.08)<1e-12
+M Kết tủa màu nâu đỏ là|Fe(OH)₃;Fe(OH)₂;Cu(OH)₂;Al(OH)₃|Fe³⁺ + 3OH⁻.
+M Cấu hình electron của Cu (Z = 29) là|[Ar]3d¹⁰4s¹;[Ar]3d⁹4s²;[Ar]3d⁸4s²;[Ar]4s²4p⁹|Phân lớp 3d¹⁰ bão hòa bền hơn nên 1 electron 4s chuyển sang 3d.
+S Số oxi hóa cao nhất của Mn là +n. Tìm n.|7|KMnO₄.
+B 28|Hồng cầu đỏ, lá cây xanh: nhờ phức chất của sắt và magnesium.
+K Phức chất~nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận~⭐;Nguyên tử trung tâm~cation hoặc nguyên tử kim loại, có orbital trống~🎯;Phối tử~anion hoặc phân tử còn cặp electron chưa liên kết: NH₃, H₂O, Cl⁻, CN⁻~🔗;Số phối trí~số liên kết σ giữa phối tử và nguyên tử trung tâm, thường 4 hoặc 6~🔢;Dạng hình học~tứ diện, vuông phẳng, bát diện~🔷
+L Khái niệm::[Cu(NH₃)₄]²⁺, [Ag(NH₃)₂]⁺, [Fe(CN)₆]⁴⁻.
+L Liên kết và cấu tạo::Phối tử cho **cặp electron** vào AO trống của nguyên tử trung tâm.
+M Trong [Cu(NH₃)₄]²⁺, phối tử là|NH₃;Cu²⁺;N;H|NH₃ có cặp electron tự do.
+M Phức chất có 6 phối tử đơn giản thường có dạng|bát diện;tứ diện;vuông phẳng;đường thẳng|[Fe(H₂O)₆]²⁺.
+S Điện tích của ion phức [CuCl₄] với Cu²⁺ và 4 Cl⁻ là −n. Tìm n.|2|2 − 4 = −2.
+B 29|Nhỏ ammonia vào dung dịch xanh lam nhạt, màu xanh thẫm tuyệt đẹp hiện ra.
+K Dấu hiệu tạo phức chất~kết tủa, hòa tan kết tủa, đổi màu~🎨;Phức aqua~[Cu(H₂O)₆]²⁺ màu xanh~💧;Thay thế phối tử~[Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O~🔄;Y học~cisplatin chữa ung thư~💊;Sinh học~hemoglobin chứa Fe, chlorophyll chứa Mg, vitamin B12 chứa Co~🧬
+L Tính chất::CuSO₄ khan màu **trắng**, khi hút ẩm chuyển **xanh** do tạo phức aqua.
+L Ứng dụng::Y học, công nghiệp (xúc tác), phân tích, tách vàng.
+V Nhỏ từ từ NH₃ vào dung dịch CuSO₄ đến dư. Nêu hiện tượng.|Ban đầu có kết tủa xanh nhạt Cu(OH)₂.//Sau đó kết tủa tan do tạo phức.|Dung dịch xanh lam thẫm.
+M Kim loại trung tâm trong hemoglobin là|Fe;Mg;Co;Cu|Vận chuyển oxygen.
+M AgCl tan trong dung dịch NH₃ do tạo|[Ag(NH₃)₂]⁺;AgOH;Ag₂O;AgNO₃|Phức chất tan.
+S Kim loại trung tâm trong chlorophyll (diệp lục) là gì?|Mg / magnesium / magie|Giúp cây quang hợp.
+R 30|27,28,29|Hệ thống kim loại chuyển tiếp và phức chất.

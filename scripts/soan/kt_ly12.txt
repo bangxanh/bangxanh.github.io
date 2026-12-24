@@ -1,0 +1,156 @@
+F 12-khtn|Vật lí 12
+B 2|Xoa tay cho ấm hay hơ lửa cho ấm: hai cách làm tăng nội năng.
+K Nội năng U~tổng động năng và thế năng tương tác của các phân tử~🔥;Phụ thuộc~nhiệt độ và thể tích của vật~🌡️;Hai cách thay đổi nội năng~thực hiện công và truyền nhiệt~🔁;Định luật I~ΔU = A + Q~📜;Quy ước dấu~Q > 0 nhận nhiệt, A > 0 nhận công~➕;Động cơ nhiệt~biến một phần nhiệt lượng thành công~⚙️
+L Khái niệm nội năng::Nội năng của khí lí tưởng chỉ phụ thuộc **nhiệt độ**.
+L Định luật I của nhiệt động lực học::**ΔU = A + Q**. Hệ sinh công: A < 0; truyền nhiệt ra: Q < 0.
+V Khí nhận nhiệt 100 J và thực hiện công 40 J. Tính ΔU.|Q = 100; A = −40.|60 J.
+Y 2|q:50..300 ; a:20..200 ; ?q>a|Một khối khí nhận nhiệt lượng {q} J và thực hiện công {a} J lên môi trường. Tính độ biến thiên nội năng (J).|q-a|ΔU = {q} − {a} = {q-a}.
+M Trường hợp nội năng tăng do nhận công là|bơm lốp xe, thân bơm nóng lên;đun nước;phơi nắng;áp tay vào cốc nước nóng|Nén khí và ma sát.
+M Hệ thức đúng khi hệ truyền nhiệt và nhận công là|ΔU = A + Q với Q < 0, A > 0;Q > 0, A > 0;Q < 0, A < 0;Q > 0, A < 0|Quy ước dấu.
+B 3|0 K là lạnh nhất có thể: −273,15°C. Không gì lạnh hơn được nữa!
+K Nhiệt độ~cho biết trạng thái cân bằng nhiệt và chiều truyền nhiệt~🌡️;Chiều truyền nhiệt~từ vật nhiệt độ cao sang vật nhiệt độ thấp~➡️;Thang Celsius~0°C nước đá tan, 100°C nước sôi (1 atm)~💧;Thang Kelvin~T(K) = t(°C) + 273~🔢;Độ không tuyệt đối~0 K: động năng nhiệt của phân tử nhỏ nhất~❄️;Nhiệt kế~hoạt động dựa vào đại lượng phụ thuộc nhiệt độ~🔬
+L Khái niệm nhiệt độ::Hai vật **cân bằng nhiệt** thì có cùng nhiệt độ.
+L Thang nhiệt độ, nhiệt kế::Độ chênh lệch 1°C bằng độ chênh lệch **1 K**. °F = 1,8·°C + 32.
+V Đổi 27°C sang K; 350 K sang °C.|27 + 273 = 300; 350 − 273 = 77.|300 K; 77°C.
+Y 2|t:-50..200 ; ?t>0|Đổi {t}°C sang thang Kelvin (lấy tròn 273).|t+273|{t} + 273 = {t+273}.
+M Nhiệt độ của nước đá đang tan ở áp suất tiêu chuẩn theo thang Kelvin là|273 K;0 K;100 K;373 K|0°C.
+S Nhiệt độ một vật tăng 20°C thì tăng bao nhiêu kelvin?|20|Độ chia bằng nhau.
+B 4|Cát biển nóng bỏng chân nhưng nước biển vẫn mát: nước “giữ nhiệt” giỏi hơn.
+K Nhiệt lượng~Q = m·c·Δt~♨️;Nhiệt dung riêng c~nhiệt lượng làm 1 kg chất tăng 1 K~📏;Đơn vị~J/(kg·K)~🔢;Nước~c ≈ 4 200 J/(kg·K), rất lớn~💧;Ứng dụng~nước làm mát động cơ, sưởi ấm~🚗;Đo c~dùng dây đun, oát kế, nhiệt lượng kế~🔬
+L Hệ thức tính nhiệt lượng::Q > 0 khi thu nhiệt. Cân bằng nhiệt: **Q_tỏa = Q_thu**.
+L Thực hành đo nhiệt dung riêng của nước::c = **P·Δτ/(m·Δt)** với P là công suất dây đun.
+V Đun 2 kg nước từ 20°C đến 100°C. Tính Q.|Q = 2·4 200·80.|672 000 J = 672 kJ.|2*4200*80==672000
+Y 2|m:1..5 ; d:10,20,30,50|Tính nhiệt lượng (kJ) cần để {m} kg nước tăng thêm {d}°C (c = 4,2 kJ/(kg·K)).|m*4.2*d|{m} · 4,2 · {d} = {m*4.2*d}.
+S Trộn 1 kg nước 80°C với 1 kg nước 20°C (bỏ qua mất nhiệt). Nhiệt độ cân bằng là bao nhiêu °C?|50|(80 + 20)/2.
+M Khí hậu vùng ven biển ôn hòa vì|nước có nhiệt dung riêng lớn;nước biển mặn;có nhiều gió;đất khô|Nước nóng lên và nguội đi chậm.
+B 5|Cục nước đá tan rất chậm vì cần một lượng nhiệt “ẩn” khá lớn.
+K Nhiệt nóng chảy~Q = λ·m~🧊;Nhiệt nóng chảy riêng λ~nhiệt lượng làm 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy~📏;Đơn vị~J/kg~🔢;Nước đá~λ ≈ 3,34·10⁵ J/kg~❄️;Trong khi nóng chảy~nhiệt độ chất rắn kết tinh không đổi~⏸️;Ứng dụng~đúc kim loại, luyện kim, bảo quản lạnh~🏭
+L Khái niệm::Nhiệt dùng để **phá vỡ mạng tinh thể**, tăng thế năng tương tác phân tử.
+L Thực hành đo λ của nước đá::λ = P·Δτ/m với m là khối lượng đá **đã tan**.
+V Tính nhiệt lượng làm nóng chảy 0,5 kg nước đá ở 0°C.|0,5·3,34·10⁵.|1,67·10⁵ J.|abs(.5*3.34e5-1.67e5)<1e-6
+Y 1|m:2,3,4,5|Tính nhiệt lượng (kJ) cần làm nóng chảy hoàn toàn {m} kg nước đá ở 0°C (λ = 334 kJ/kg).|334*m|{m} · 334 = {334*m}.
+M Trong suốt quá trình nóng chảy của nước đá, nhiệt độ|không đổi;tăng dần;giảm dần;tăng rồi giảm|Nhiệt dùng để chuyển thể.
+S Đơn vị của nhiệt nóng chảy riêng là gì?|J/kg|λ = Q/m.
+B 6|Bỏng hơi nước nặng hơn bỏng nước sôi: vì hơi nước mang theo nhiệt hóa hơi khổng lồ.
+K Nhiệt hóa hơi~Q = L·m~💨;Nhiệt hóa hơi riêng L~nhiệt lượng làm 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định~📏;Nước ở 100°C~L ≈ 2,26·10⁶ J/kg~♨️;Khi ngưng tụ~tỏa ra đúng nhiệt lượng đã nhận khi hóa hơi~💧;Ứng dụng~nồi hấp, điều hòa, mồ hôi làm mát cơ thể~❄️
+L Khái niệm::Nhiệt dùng để **phá vỡ liên kết** giữa các phân tử chất lỏng.
+L Thực hành đo L của nước::Đo độ giảm khối lượng nước khi sôi: **L = P·Δτ/Δm**.
+V Tính nhiệt lượng để 0,1 kg nước ở 100°C hóa hơi hoàn toàn.|0,1·2,26·10⁶.|2,26·10⁵ J.|abs(.1*2.26e6-2.26e5)<1e-6
+Y 1|m:2,3,4,5|Tính nhiệt lượng (kJ) làm hóa hơi hoàn toàn {m} kg nước ở 100°C (L = 2 260 kJ/kg).|2260*m|{m} · 2 260 = {2260*m}.
+M Bôi cồn lên da thấy mát vì|cồn bay hơi thu nhiệt từ da;cồn lạnh sẵn;cồn tỏa nhiệt;cồn dẫn điện|Hóa hơi thu nhiệt.
+S Dây đun 1 000 W làm 0,1 kg nước sôi bay hơi trong 226 s. Tính L (J/kg), viết dạng số × 10⁶ – chỉ ghi số.|2,26|1 000·226/0,1 = 2,26·10⁶.|abs(1000*226/.1-2.26e6)<1e-3
+R 7|2,3,4,5,6|Tổng hợp bài tập vật lí nhiệt.
+B 8|Mùi nước hoa lan khắp phòng: các phân tử khí chạy tán loạn với tốc độ hàng trăm m/s.
+K Chuyển động Brown~hạt nhỏ chuyển động hỗn loạn do va chạm của các phân tử~🌀;Thuyết động học phân tử chất khí~phân tử rất nhỏ, chuyển động hỗn loạn không ngừng, va chạm gây áp suất~⚛️;Khí lí tưởng~phân tử coi là chất điểm, chỉ tương tác khi va chạm (đàn hồi)~🎱;Nhiệt độ cao~phân tử chuyển động càng nhanh~🌡️;Số Avogadro~N_A = 6,02·10²³ mol⁻¹~🔢
+L Chuyển động và tương tác của các phân tử khí::Khoảng cách giữa các phân tử rất **lớn** so với kích thước nên khí dễ nén.
+L Mô hình động học, khí lí tưởng::Khí thực ở áp suất **thấp**, nhiệt độ không quá thấp gần giống khí lí tưởng.
+M Áp suất chất khí lên thành bình do|các phân tử va chạm với thành bình;trọng lượng khí;lực hút phân tử;nhiệt truyền qua thành|Vô số va chạm.
+M Hạt phấn hoa trong nước chuyển động hỗn loạn do|phân tử nước va chạm từ mọi phía;hạt phấn sống;trọng lực;nước chảy|Chuyển động Brown.
+Y 1|n:2..9|Số phân tử trong {n} mol khí bằng k·10²³ (N_A = 6,02·10²³). Tìm k.|n*6.02|{n} · 6,02 = {n*6.02}.
+S Tính khối lượng (gam) của 0,5 mol khí O₂ (M = 32 g/mol).|16|0,5·32.
+B 9|Bịt đầu xi lanh rồi ấn pít-tông: càng nén càng khó. Boyle đã tìm ra quy luật.
+K Quá trình đẳng nhiệt~nhiệt độ không đổi~🌡️;Định luật Boyle~p·V = hằng số: p₁V₁ = p₂V₂~📜;Đường đẳng nhiệt~hypebol trong hệ (p, V)~📉;Nhiệt độ cao hơn~đường đẳng nhiệt nằm phía trên~⬆️;Thông số trạng thái~p, V, T~🔢
+L Các thông số trạng thái::1 atm ≈ 1,013·10⁵ Pa; 1 bar = 10⁵ Pa.
+L Định luật Boyle::Khối lượng khí xác định, T không đổi: p **tỉ lệ nghịch** với V.
+D dothi([('6/x if x>0.9 else None','T₁','lam'),('10/x if x>1.5 else None','T₂ > T₁','do')],0,8,0,7)|Hai đường đẳng nhiệt trong hệ tọa độ (V, p).
+V Nén đẳng nhiệt 12 lít khí ở 1 atm xuống 4 lít. Tính áp suất.|p₂ = 1·12/4.|3 atm.
+Y 2|p:1,2,3 ; V:12,24,36 ; k:2,3,4,6|Khí có thể tích {V} lít, áp suất {p} atm được nén đẳng nhiệt còn {V//k} lít. Tính áp suất (atm).|p*k|{p} · {V}/{V//k} = {p*k}.
+M Đường đẳng nhiệt trong hệ (p, V) là|đường hypebol;đường thẳng qua gốc;parabol;đường thẳng song song trục V|pV = hằng số.
+B 10|Quả bóng bay để ngoài nắng căng phồng, bỏ vào tủ lạnh thì xẹp.
+K Quá trình đẳng áp~áp suất không đổi~⚖️;Định luật Charles~V/T = hằng số: V₁/T₁ = V₂/T₂~📜;Đường đẳng áp~trong hệ (V, T) là đường thẳng kéo dài qua gốc O~📈;Dùng nhiệt độ~phải đổi sang kelvin~⚠️;Ứng dụng~khinh khí cầu~🎈
+L Định luật Charles::p không đổi: V **tỉ lệ thuận** với nhiệt độ **tuyệt đối** T.
+L Thí nghiệm minh họa::Xi lanh có pít-tông nhẹ nhúng trong nước nóng, đọc V theo T.
+V Khí 6 lít ở 27°C được đun đẳng áp đến 127°C. Tính thể tích.|T₁ = 300 K, T₂ = 400 K: V₂ = 6·400/300.|8 lít.
+Y 2|a:2..9 ; k:2,3|Khối khí {a} lít ở 27°C được đun nóng đẳng áp đến {300*k-273}°C. Tính thể tích (lít).|a*k|T tăng từ 300 K đến {300*k} K: V = {a} · {k} = {a*k}.
+M Trong quá trình đẳng áp, khi T tăng 1,5 lần thì V|tăng 1,5 lần;giảm 1,5 lần;không đổi;tăng 3 lần|Tỉ lệ thuận.
+B 11|Một phương trình gọn gàng nối cả ba đại lượng p, V, T của chất khí.
+K Phương trình trạng thái~p·V/T = hằng số: p₁V₁/T₁ = p₂V₂/T₂~📜;Phương trình Clapeyron~p·V = n·R·T~🧮;Hằng số R~8,31 J/(mol·K)~🔢;Số mol~n = m/M~⚖️;Đẳng tích~p/T = hằng số~🫙
+L Phương trình trạng thái của khí lí tưởng::Áp dụng cho **khối lượng khí xác định**, T tính bằng **kelvin**.
+L Vận dụng::Khí thực ở điều kiện thường tuân theo **gần đúng**.
+V Bình 8,31 lít chứa 1 mol khí ở 27°C. Tính áp suất.|p = nRT/V = 8,31·300/(8,31·10⁻³).|3·10⁵ Pa.
+V Khí ở 1 atm, 27°C, 20 lít nén còn 10 lít, nhiệt độ 87°C. Tính áp suất.|p₂ = 1·(20/10)·(360/300).|2,4 atm.|abs(2*360/300-2.4)<1e-9
+Y 1|p:1,2,3,4 ; k:2,3|Bình kín chứa khí ở 27°C, áp suất {p} atm. Đun đến {300*k-273}°C, áp suất là bao nhiêu atm?|p*k|Đẳng tích: p tăng {k} lần: {p*k}.
+M Hằng số khí lí tưởng R có giá trị|8,31 J/(mol·K);6,02·10²³;1,38·10⁻²³ J/K;9,8|pV = nRT.
+B 12|Nhiệt độ chính là thước đo động năng của những phân tử tí hon.
+K Áp suất khí~p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ)~🧮;Động năng trung bình~W_đ = (3/2)·k·T~🔥;Hằng số Boltzmann~k = R/N_A = 1,38·10⁻²³ J/K~🔢;Ý nghĩa~nhiệt độ tuyệt đối tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử~🌡️;Cùng nhiệt độ~phân tử các khí khác nhau có cùng động năng trung bình~⚖️
+L Áp suất khí theo mô hình động học phân tử::pV = ⅓·N·m·v̄².
+L Quan hệ động năng phân tử – nhiệt độ::Tốc độ căn quân phương: **√(3RT/M)**.
+V Tính động năng tịnh tiến trung bình của phân tử khí ở 27°C.|(3/2)·1,38·10⁻²³·300.|6,21·10⁻²¹ J.|abs(1.5*1.38e-23*300-6.21e-21)<1e-24
+M Nhiệt độ tuyệt đối tăng 2 lần thì động năng trung bình của phân tử|tăng 2 lần;tăng 4 lần;không đổi;giảm 2 lần|Tỉ lệ thuận T.
+M Ở cùng nhiệt độ, phân tử H₂ so với O₂ có|động năng trung bình bằng nhau, tốc độ lớn hơn;tốc độ bằng nhau;động năng lớn hơn;tốc độ nhỏ hơn|Khối lượng nhỏ hơn.
+S Nhiệt độ khí tăng từ 300 K lên 600 K, động năng trung bình của phân tử tăng bao nhiêu lần?|2|600/300.
+R 13|9,10,11,12|Tổng hợp bài tập về khí lí tưởng.
+B 14|Rắc mạt sắt quanh nam châm, những đường cong bí ẩn hiện ra.
+K Tương tác từ~nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện~🧲;Từ trường~dạng vật chất tồn tại quanh nam châm, dòng điện~🌐;Đường sức từ~đường cong khép kín, tiếp tuyến trùng hướng của từ trường~〰️;Chiều~ra cực Bắc, vào cực Nam (ngoài nam châm)~➡️;Quy tắc nắm tay phải~xác định chiều đường sức từ của dòng điện~✊
+L Từ trường::Dòng điện thẳng dài: đường sức là các **đường tròn đồng tâm**.
+L Đường sức từ::Nơi đường sức **dày** thì từ trường **mạnh**. Trong lòng ống dây: từ trường **đều**.
+M Xung quanh vật nào có từ trường?|Dòng điện;Điện tích đứng yên;Thanh gỗ;Thanh nhựa|Điện tích chuyển động tạo ra từ trường.
+M Đường sức từ có đặc điểm|là đường cong khép kín;bắt đầu ở điện tích dương;cắt nhau;là đường thẳng|Khác đường sức điện.
+S Hai cực cùng tên của hai nam châm đặt gần nhau thì hút hay đẩy?|đẩy / đẩy nhau|Khác tên thì hút.
+B 15|Động cơ điện quay nhờ lực từ đẩy dây dẫn có dòng điện chạy qua.
+K Lực từ~F = B·I·L·sin θ~💪;Quy tắc bàn tay trái~đường sức hướng vào lòng bàn tay, ngón giữa chỉ chiều dòng điện, ngón cái chỉ chiều lực~✋;Cảm ứng từ B~đặc trưng cho từ trường về phương diện tác dụng lực, đơn vị tesla (T)~🧲;F = 0~khi dây song song với đường sức từ~0️⃣;Ứng dụng~động cơ điện, loa~🔊
+L Lực từ::Phương **vuông góc** với mặt phẳng chứa dây dẫn và cảm ứng từ.
+L Cảm ứng từ, thực hành đo::**B = F/(I·L)** khi dây vuông góc với từ trường; đo bằng "cân dòng điện".
+V Dây 20 cm, I = 5 A vuông góc với B = 0,1 T. Tính F.|0,1·5·0,2.|0,1 N.|abs(.1*5*.2-.1)<1e-12
+Y 2|b:1..9 ; i:1..10 ; l:10,20,50|Dây dẫn dài {l} cm mang dòng {i} A đặt vuông góc với từ trường B = {b/10} T. Tính lực từ (N).|b*i*l/1000|{b/10} · {i} · {l/100} = {b*i*l/1000}.
+M Lực từ lớn nhất khi dây dẫn|vuông góc với đường sức từ;song song với đường sức từ;tạo góc 30°;không có dòng điện|sin θ = 1.
+B 16|Đưa nam châm vào cuộn dây là có điện – Faraday thay đổi thế giới bằng một thí nghiệm nhỏ.
+K Từ thông~Φ = B·S·cos α (weber, Wb)~🌀;Hiện tượng cảm ứng điện từ~từ thông qua mạch kín biến thiên thì xuất hiện dòng điện cảm ứng~⚡;Suất điện động cảm ứng~∣e_c∣ = N·∣ΔΦ/Δt∣~🧮;Định luật Lenz~dòng điện cảm ứng có từ trường chống lại sự biến thiên từ thông ban đầu~🔄;α~góc giữa cảm ứng từ và pháp tuyến của mặt S~📐
+L Từ thông::Từ thông thay đổi khi **B, S hoặc α** thay đổi.
+L Định luật Faraday, Lenz::**e_c = −N·ΔΦ/Δt**.
+V Khung 100 vòng, S = 0,02 m², B vuông góc mặt khung giảm từ 0,5 T về 0 trong 0,1 s. Tính suất điện động.|ΔΦ = 0,01 Wb mỗi vòng; e = 100·0,01/0,1.|10 V.|abs(100*.5*.02/.1-10)<1e-9
+Y 2|n:50,100,200 ; p:1..9 ; t:1,2,5|Cuộn dây {n} vòng, từ thông qua mỗi vòng biến thiên {p} mWb trong {t/10} s. Tính độ lớn suất điện động cảm ứng (V).|n*p/(100*t)|{n} · {p/1000}/{t/10} = {n*p/(100*t)}.
+M Đơn vị của từ thông là|Wb;T;V;A|1 Wb = 1 T·m².
+B 17|Hầu hết điện năng trên thế giới đến từ những cuộn dây và nam châm quay.
+K Máy phát điện xoay chiều~dựa trên hiện tượng cảm ứng điện từ~🏭;Phần cảm~nam châm tạo từ trường~🧲;Phần ứng~các cuộn dây xuất hiện suất điện động~🌀;Suất điện động~e = E₀·cos(ωt + φ), E₀ = N·B·S·ω~✍️;Giá trị hiệu dụng~I = I₀/√2, U = U₀/√2~📏;Tần số~f = n·p (n vòng/s, p cặp cực)~🔢
+L Dòng điện xoay chiều::Biến thiên theo quy luật hàm **sin hoặc cos**. Mạng điện Việt Nam: **220 V – 50 Hz**.
+L Máy phát điện xoay chiều::Gồm **stator** và **rotor**. Dòng ba pha: ba dòng lệch pha **2π/3**.
+V Điện áp u = 220√2·cos(100πt) (V). Tính U, f.|U = 220√2/√2; f = 100π/(2π).|220 V; 50 Hz.
+Y 2|n:5,10,12.5,25,50 ; p:1,2,4,5|Rotor có {p} cặp cực quay {n} vòng/s. Tính tần số dòng điện (Hz).|n*p|{n} · {p} = {n*p}.
+M Số chỉ của vôn kế xoay chiều cho biết|giá trị hiệu dụng;giá trị cực đại;giá trị tức thời;giá trị trung bình bằng 0|Theo cách chia độ.
+B 18|Máy biến áp, bếp từ, sạc không dây: chung một nguyên lí cảm ứng điện từ.
+K Máy biến áp~U₂/U₁ = N₂/N₁ (lí tưởng)~🔌;Tăng áp, hạ áp~N₂ > N₁ tăng áp; N₂ < N₁ hạ áp~📈;Truyền tải điện~tăng điện áp để giảm hao phí P_hp = P²R/(U²cos²φ)~🗼;Dòng điện Foucault~dòng cảm ứng trong khối kim loại, gây tỏa nhiệt~🍳;Ứng dụng~bếp từ, phanh điện từ, đàn guitar điện~🎸
+L Máy biến áp::Hoạt động với dòng điện **xoay chiều**, dựa trên cảm ứng điện từ. **U₁I₁ = U₂I₂** (lí tưởng).
+L Các ứng dụng khác::Bếp từ làm nóng **đáy nồi** bằng dòng Foucault nên chỉ dùng được nồi nhiễm từ.
+V Máy biến áp N₁ = 1 000 vòng, N₂ = 50 vòng, U₁ = 220 V. Tính U₂.|220·50/1 000.|11 V.|220*50/1000==11
+Y 2|k:5,10,20,50 ; U:110,220,500|Máy biến áp lí tưởng có N₁ = {k}·N₂, điện áp sơ cấp {U*k//10*10} V. Tính điện áp thứ cấp (V).|(U*k//10*10)/k|{U*k//10*10}/{k} = {(U*k//10*10)/k}.
+M Tăng điện áp truyền tải lên 10 lần thì công suất hao phí giảm|100 lần;10 lần;20 lần;1 000 lần|Tỉ lệ nghịch với U².
+B 19|Maxwell tiên đoán sóng điện từ trên giấy, Hertz tìm thấy nó trong phòng thí nghiệm.
+K Từ trường biến thiên~sinh ra điện trường xoáy~🌀;Điện trường biến thiên~sinh ra từ trường~🧲;Điện từ trường~điện trường và từ trường biến thiên liên hệ mật thiết, chuyển hóa lẫn nhau~🔄;Sóng điện từ~E⃗ và B⃗ vuông góc với nhau và vuông góc phương truyền, cùng pha~📡;Tốc độ~c = 3·10⁸ m/s trong chân không~💨
+L Điện từ trường::Hai mặt **không tách rời** của một trường thống nhất.
+L Mô hình sóng điện từ::Là **sóng ngang**; ba vectơ E⃗, B⃗, v⃗ tạo thành **tam diện thuận**.
+M Trong sóng điện từ, E⃗ và B⃗ dao động|cùng pha, vuông góc với nhau;ngược pha;vuông pha;cùng phương|Tại mỗi điểm.
+M Sóng điện từ truyền được trong|cả chân không và môi trường vật chất;chỉ trong không khí;chỉ trong chất rắn;chỉ trong nước|Khác sóng cơ.
+S Sóng điện từ tần số 150 MHz có bước sóng trong chân không bao nhiêu mét?|2|3·10⁸/1,5·10⁸.
+R 20|14,15,16,17,18|Tổng hợp bài tập về từ trường và cảm ứng điện từ.
+B 21|Nếu nguyên tử to bằng sân vận động thì hạt nhân chỉ như hạt đậu ở giữa sân.
+K Thí nghiệm Rutherford~hạt α bắn vào lá vàng: phát hiện hạt nhân~🥇;Hạt nhân~gồm Z proton và N neutron (nucleon), A = Z + N~⚛️;Kí hiệu~X với A ở trên, Z ở dưới~✍️;Đồng vị~cùng Z, khác N~👯;Bán kính hạt nhân~R ≈ 1,2·10⁻¹⁵·A^(1/3) m~📏;Khối lượng~1 amu = 1,66·10⁻²⁷ kg = 931,5 MeV/c²~⚖️
+L Hiện tượng tán xạ hạt α::Hầu hết hạt α **đi thẳng**; rất ít hạt bị lệch góc lớn ⇒ nguyên tử **rỗng**, hạt nhân nhỏ, mang điện dương.
+L Mô hình hạt nhân::Điện tích hạt nhân: **+Ze**.
+V Hạt nhân ²³⁵U (Z = 92) có bao nhiêu neutron?|N = 235 − 92.|143.
+Y 2|Z:6..92 ; d:0..50 ; ?d<=Z//2+4|Hạt nhân có {2*Z+d} nucleon, trong đó có {Z} proton. Tính số neutron.|Z+d|{2*Z+d} − {Z} = {Z+d}.
+M Hai hạt nhân đồng vị có cùng|số proton;số neutron;số nucleon;khối lượng|Cùng Z.
+B 22|E = mc²: công thức nổi tiếng nhất thế giới giải thích năng lượng của Mặt Trời.
+K Phản ứng hạt nhân~quá trình biến đổi hạt nhân, bảo toàn Z và A~🔁;Hệ thức Einstein~E = m·c²~🌟;Độ hụt khối~Δm = Z·m_p + N·m_n − m_X~⚖️;Năng lượng liên kết~W_lk = Δm·c²~🔗;Năng lượng liên kết riêng~W_lk/A: càng lớn hạt nhân càng bền~💪;Phân hạch, nhiệt hạch~hạt nhân nặng vỡ; hai hạt nhẹ kết hợp – đều tỏa năng lượng~☀️
+L Phản ứng hạt nhân::Bảo toàn: **điện tích, số nucleon, năng lượng, động lượng**.
+L Năng lượng liên kết, phân hạch và tổng hợp::Hạt nhân có A từ 50 đến 80 **bền nhất** (≈ 8,8 MeV/nucleon).
+V Hạt nhân He (A = 4) có Δm = 0,0304 amu. Tính W_lk và W_lk riêng.|0,0304·931,5 ≈ 28,3 MeV; 28,3/4.|28,3 MeV; ≈ 7,1 MeV/nucleon.|abs(.0304*931.5-28.3)<.05
+M Nguồn năng lượng của Mặt Trời là phản ứng|tổng hợp hạt nhân (nhiệt hạch);phân hạch;cháy hydrogen với oxygen;phóng xạ α|Hydrogen thành helium.
+S Trong phản ứng ²H + ³H → ⁴He + X, hạt X có số khối bằng bao nhiêu?|1|2 + 3 = 4 + 1: neutron.
+Y 1|a:20..60 ; w:7,8|Hạt nhân có {a} nucleon, năng lượng liên kết riêng {w} MeV/nucleon. Tính năng lượng liên kết (MeV).|a*w|{a} · {w} = {a*w}.
+B 23|Đồng hồ carbon-14 giúp đọc tuổi của xác ướp nghìn năm.
+K Phóng xạ~hạt nhân không bền tự phát phân rã, phát tia phóng xạ~☢️;Tia α~hạt nhân ⁴He, ion hóa mạnh, đâm xuyên yếu~🔴;Tia β~electron (β⁻) hoặc positron (β⁺)~🔵;Tia γ~sóng điện từ, đâm xuyên rất mạnh~🟣;Định luật phóng xạ~N = N₀·2^(−t/T) = N₀·e^(−λt)~📉;Chu kì bán rã~T = ln 2/λ~⏳;Độ phóng xạ~H = λ·N, đơn vị Bq~🔢
+L Hiện tượng phóng xạ::**Tự phát, ngẫu nhiên**, không phụ thuộc nhiệt độ, áp suất.
+L Định luật phóng xạ, độ phóng xạ::Sau mỗi chu kì T, số hạt nhân còn lại **một nửa**.
+D dothi([('8*2**(-x)','N (theo t/T)','do')],0,6,0,9,[(1,4,'N₀/2'),(2,2,'N₀/4'),(3,1,'N₀/8')])|Số hạt nhân còn lại giảm theo hàm số mũ.
+V Chất phóng xạ có T = 8 ngày, ban đầu 100 g. Sau 24 ngày còn bao nhiêu?|24/8 = 3 chu kì: 100/8.|12,5 g.|100/8==12.5
+Y 2|k:2..5 ; m:32,64,96,160 ; T:5,8,10|Mẫu chất phóng xạ có khối lượng {m} g, chu kì bán rã {T} ngày. Sau {k*T} ngày còn lại bao nhiêu gam?|m/2**k|{m}/2 mũ {k} = {m/2**k}.
+M Tia phóng xạ bị lệch nhiều nhất trong điện trường là|tia β;tia α;tia γ;tia X|Electron có khối lượng rất nhỏ.
+B 24|Từ điện hạt nhân, xạ trị ung thư đến chiếu xạ thực phẩm.
+K Nhà máy điện hạt nhân~dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát~🏭;Thanh điều khiển~hấp thụ neutron để điều khiển phản ứng (cadmi, bo)~🎛️;Y học~xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET)~🏥;Nông nghiệp~chiếu xạ bảo quản, tạo giống đột biến~🌾;An toàn phóng xạ~giảm thời gian, tăng khoảng cách, che chắn~🛡️
+L Nhà máy điện hạt nhân::Ưu: năng lượng lớn, ít phát thải CO₂. Hạn chế: **chất thải phóng xạ**, nguy cơ sự cố.
+L Ứng dụng khác, an toàn::Biển cảnh báo phóng xạ: ba cánh **đen trên nền vàng**.
+O Nguyên tắc hoạt động của nhà máy điện hạt nhân:|Phản ứng phân hạch tỏa nhiệt trong lò;Nhiệt làm nước thành hơi áp suất cao;Hơi làm quay tua-bin;Tua-bin làm quay máy phát điện|Nhiệt – cơ – điện.
+M Vai trò của thanh điều khiển là|hấp thụ neutron;tăng số neutron;làm mát lò;tạo ra uranium|Giữ phản ứng ở mức ổn định.
+S Ba nguyên tắc an toàn: giảm thời gian tiếp xúc, tăng khoảng cách và sử dụng vật … Điền từ.|che chắn|Chì, bê tông.
+R 25|21,22,23,24|Tổng hợp bài tập về vật lí hạt nhân.

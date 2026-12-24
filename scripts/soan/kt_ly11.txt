@@ -1,0 +1,182 @@
+F 11-khtn|Vật lí 11
+B 2|Biên độ, chu kì, tần số, pha: bốn “từ khóa” mô tả mọi dao động điều hòa.
+K Chu kì T~thời gian thực hiện một dao động toàn phần~⏱️;Tần số f~số dao động trong một giây: f = 1/T~🔢;Tần số góc ω~ω = 2π/T = 2πf (rad/s)~🌀;Pha dao động~ωt + φ, xác định trạng thái dao động~📐;Độ lệch pha~Δφ = 2π·Δt/T~↔️;Liên hệ với chuyển động tròn đều~dao động điều hòa là hình chiếu của chuyển động tròn đều lên một đường kính~⭕
+L Các đại lượng đặc trưng::x = A·cos(ωt + φ): **A** biên độ, **φ** pha ban đầu. Một chu kì đi quãng đường **4A**.
+D dothi([('3*cos(pi*x)','x = 3cos(πt)','lam')],0,5,-4,4)|Đồ thị li độ – thời gian: A = 3 cm, T = 2 s.
+L Pha ban đầu, độ lệch pha::Hai dao động cùng tần số: Δφ = 0 **cùng pha**; Δφ = π **ngược pha**; Δφ = π/2 **vuông pha**.
+V Vật dao động x = 5cos(4πt + π/3) (cm). Xác định A, T, f, pha ban đầu.|ω = 4π ⇒ T = 0,5 s, f = 2 Hz.|A = 5 cm; T = 0,5 s; f = 2 Hz; φ = π/3.
+Y 2|n:20,30,40,60 ; t:10,15,20,30 ; ?n%t==0|Vật thực hiện {n} dao động toàn phần trong {t} s. Tính tần số (Hz).|n//t|{n}/{t} = {n//t}.
+M Vật dao động điều hòa đổi chiều chuyển động khi|ở vị trí biên;qua vị trí cân bằng;x = A/2;pha bằng 0 ở mọi thời điểm|Vận tốc bằng 0.
+S Vật dao động điều hòa biên độ 6 cm. Quãng đường đi trong một chu kì là bao nhiêu xăng-ti-mét?|24|4A.
+B 3|Ở vị trí cân bằng vật nhanh nhất, ở biên gia tốc lại lớn nhất.
+K Vận tốc~v = −ωA·sin(ωt + φ), cực đại v_max = ωA~🏃;Gia tốc~a = −ω²·x, cực đại a_max = ω²A~🚀;Tại vị trí cân bằng~tốc độ cực đại, gia tốc bằng 0~⚖️;Tại biên~vận tốc bằng 0, gia tốc có độ lớn cực đại~↔️;Pha~v sớm pha π/2 so với x, a ngược pha với x~📐;Hệ thức độc lập~A² = x² + v²/ω²~🔗
+L Vận tốc::Đồ thị v – t là đường **hình sin**, cùng chu kì với li độ.
+L Gia tốc::Gia tốc luôn hướng về **vị trí cân bằng**, tỉ lệ với li độ.
+V Vật dao động A = 5 cm, ω = 10 rad/s. Tính tốc độ khi x = 3 cm.|v = ω√(A² − x²) = 10·√(25 − 9).|40 cm/s.|10*sqrt(25-9)==40
+Y 1|A:2..10 ; w:2..10|Vật dao động điều hòa biên độ {A} cm, tần số góc {w} rad/s. Tính tốc độ cực đại (cm/s).|A*w|ωA = {w} · {A} = {A*w}.
+Y 1|A:2..10 ; w:2..10|Vật dao động điều hòa biên độ {A} cm, tần số góc {w} rad/s. Tính gia tốc cực đại (cm/s²).|A*w*w|ω²A = {w*w} · {A} = {A*w*w}.
+M Gia tốc của vật dao động điều hòa bằng 0 khi vật ở|vị trí cân bằng;biên dương;biên âm;x = A/2|a = −ω²x.
+B 4|Từ phương trình đến đồ thị, từ đồ thị về phương trình: luyện thành thạo hai chiều.
+K Đọc phương trình~so sánh với x = A·cos(ωt + φ)~👓;Đọc đồ thị~biên độ là giá trị lớn nhất, T là khoảng thời gian lặp lại~📈;Tìm φ~dùng x₀ = A·cos φ và dấu của v₀~🧭;v₀ > 0~thì φ < 0~➡️;v₀ < 0~thì φ > 0~⬅️
+L Các dạng bài::Xác định đại lượng từ **phương trình**, từ **đồ thị**; viết phương trình dao động.
+L Viết phương trình::Tìm A, ω, rồi φ từ điều kiện **t = 0**.
+O Các bước viết phương trình dao động điều hòa:|Xác định biên độ A;Tính tần số góc ω từ T hoặc f;Tìm φ từ x₀ và chiều chuyển động lúc t = 0;Viết x = A·cos(ωt + φ)|A – ω – φ.
+V Vật dao động A = 4 cm, T = 2 s, lúc t = 0 qua vị trí cân bằng theo chiều dương. Viết phương trình.|ω = π; cos φ = 0, v₀ > 0 ⇒ φ = −π/2.|x = 4cos(πt − π/2) (cm).
+Y 2|A:2..10 ; T:1,2,4,5|Vật dao động điều hòa trên đoạn thẳng dài {2*A} cm. Tính biên độ (cm).|A|Quỹ đạo dài 2A nên A = {A}.
+M Lúc t = 0 vật ở biên dương. Pha ban đầu là|0;π;π/2;−π/2|x₀ = A ⇒ cos φ = 1.
+B 5|Con lắc đung đưa: động năng và thế năng thay nhau tăng giảm.
+K Động năng~W_đ = ½·m·v²~🏃;Thế năng~W_t = ½·m·ω²·x²~🏔️;Cơ năng~W = ½·m·ω²·A² không đổi (bỏ qua ma sát)~⚖️;Con lắc lò xo~ω = √(k/m), W = ½·k·A²~🌀;Con lắc đơn~T = 2π√(l/g) với góc nhỏ~⏳;Chuyển hóa~từ biên về cân bằng: thế năng thành động năng~🔁
+L Động năng, thế năng, cơ năng::Cơ năng tỉ lệ với **bình phương biên độ**.
+L Con lắc lò xo và con lắc đơn::**T = 2π√(m/k)**; **T = 2π√(l/g)** (không phụ thuộc khối lượng).
+V Con lắc lò xo k = 100 N/m, A = 5 cm. Tính cơ năng.|W = ½·100·0,05².|0,125 J.|abs(.5*100*.05**2-.125)<1e-12
+Y 2|k:50,100,200 ; A:2,4,6,10|Con lắc lò xo có k = {k} N/m, biên độ {A} cm. Tính cơ năng (J).|k*A*A/20000|½ · {k} · {A/100}² = {k*A*A/20000}.
+M Chiều dài con lắc đơn tăng 4 lần thì chu kì|tăng 2 lần;tăng 4 lần;giảm 2 lần;không đổi|T tỉ lệ √l.
+S Khi động năng bằng 3 lần thế năng thì ∣x∣ = A/n. Tìm n.|2|W = 4W_t ⇒ x² = A²/4.
+B 6|Đoàn quân đi đều có thể làm sập cầu! Cộng hưởng đáng sợ mà cũng hữu ích.
+K Dao động tắt dần~biên độ giảm dần theo thời gian do lực cản~📉;Dao động cưỡng bức~chịu tác dụng của ngoại lực tuần hoàn, tần số bằng tần số ngoại lực~🎡;Cộng hưởng~biên độ cưỡng bức cực đại khi f = f₀~💥;Ứng dụng tắt dần~bộ giảm xóc ô tô, cửa tự khép~🚗;Lợi và hại của cộng hưởng~hộp đàn, lò vi sóng; sập cầu, nứt nhà~⚖️
+L Dao động tắt dần, dao động cưỡng bức::Biên độ dao động cưỡng bức phụ thuộc **biên độ ngoại lực, lực cản, độ chênh lệch f và f₀**.
+L Hiện tượng cộng hưởng::Lực cản càng **nhỏ**, cộng hưởng càng **rõ nét**.
+M Bộ giảm xóc của ô tô ứng dụng|dao động tắt dần;cộng hưởng;dao động điều hòa;dao động duy trì|Dập tắt dao động nhanh.
+M Biên độ dao động cưỡng bức lớn nhất khi|tần số ngoại lực bằng tần số riêng của hệ;tần số ngoại lực rất lớn;lực cản rất lớn;ngoại lực bằng 0|Điều kiện cộng hưởng.
+S Hệ có tần số riêng 5 Hz chịu ngoại lực tần số 3 Hz. Hệ dao động với tần số bao nhiêu héc?|3|Bằng tần số ngoại lực.
+V Người gánh nước, mỗi bước 45 cm, nước trong xô có chu kì dao động riêng 0,3 s. Đi với tốc độ nào nước sánh mạnh nhất?|Cộng hưởng khi thời gian mỗi bước bằng 0,3 s: v = 0,45/0,3.|1,5 m/s.|abs(.45/.3-1.5)<1e-9
+R 7|3,4,5,6|Luyện tập sự chuyển hóa năng lượng trong dao động điều hòa.
+B 8|Ném hòn đá xuống ao, gợn sóng lan xa nhưng chiếc lá trên mặt nước chỉ nhấp nhô tại chỗ.
+K Sóng~sự lan truyền dao động trong môi trường~🌊;Biên độ sóng~độ lệch lớn nhất của phần tử khỏi vị trí cân bằng~📏;Bước sóng λ~quãng đường sóng truyền trong một chu kì~↔️;Tốc độ truyền sóng~v = λ/T = λ·f~💨;Cường độ sóng~I = P/S (W/m²)~🔊;Phương trình sóng~u = A·cos(2πt/T − 2πx/λ)~✍️
+L Giải thích sự tạo thành sóng::Các phần tử dao động **tại chỗ**, không truyền đi theo sóng.
+L Các đại lượng đặc trưng::Khoảng cách giữa hai đỉnh sóng liên tiếp bằng **λ**.
+V Sóng có f = 10 Hz, v = 5 m/s. Tính λ.|λ = v/f.|0,5 m.
+Y 2|l:1..10 ; f:5,10,20,50|Sóng có bước sóng {l} m, tần số {f} Hz. Tính tốc độ truyền sóng (m/s).|l*f|v = {l} · {f} = {l*f}.
+M Đại lượng không đổi khi sóng truyền từ môi trường này sang môi trường khác là|tần số;bước sóng;tốc độ;biên độ|Do nguồn quyết định.
+S Khoảng cách giữa 5 đỉnh sóng liên tiếp là 20 cm. Tính bước sóng (cm).|5|4λ = 20.
+B 9|Sóng trên dây đàn lắc ngang, âm thanh nén – giãn dọc theo phương truyền.
+K Sóng ngang~phương dao động vuông góc với phương truyền sóng~↕️;Sóng dọc~phương dao động trùng với phương truyền sóng~↔️;Ví dụ sóng ngang~sóng trên mặt nước, trên sợi dây~🌊;Ví dụ sóng dọc~sóng âm, sóng trên lò xo bị nén~🔊;Truyền năng lượng~sóng mang năng lượng đi xa~⚡;Độ cao, độ to của âm~gắn với tần số, biên độ (mức cường độ âm)~🎵
+L Sóng ngang, sóng dọc::Sóng cơ **không** truyền được trong chân không.
+L Sự truyền năng lượng::Sóng thần, sóng địa chấn có năng lượng rất lớn. Âm nghe được: **16 Hz – 20 000 Hz**.
+M Sóng âm trong không khí là|sóng dọc;sóng ngang;sóng điện từ;không phải sóng|Các lớp không khí nén, giãn.
+M Sóng siêu âm có tần số|lớn hơn 20 000 Hz;nhỏ hơn 16 Hz;từ 16 Hz đến 20 000 Hz;bằng 0|Tai người không nghe được.
+S Sóng cơ có truyền được trong chân không không? (có/không)|không|Cần môi trường vật chất.
+B 10|Dao động kí điện tử “vẽ” âm thanh thành hình trên màn hình.
+K Âm thoa~phát âm có tần số xác định~🎼;Micro~biến dao động âm thành tín hiệu điện~🎤;Dao động kí~hiển thị tín hiệu theo thời gian~📺;Đọc chu kì~số độ chia ngang nhân thang thời gian~📐;Tính tần số~f = 1/T~🧮
+L Dụng cụ::Âm thoa, búa cao su, micro, bộ khuếch đại, dao động kí.
+L Tiến hành::Điều chỉnh để có hình **ổn định**, đọc T, tính f, lặp lại và tính sai số.
+O Đo tần số âm thoa bằng dao động kí:|Nối micro với bộ khuếch đại và dao động kí;Gõ âm thoa, đưa lại gần micro;Điều chỉnh để tín hiệu ổn định trên màn hình;Đọc chu kì T và tính f = 1/T|Lặp lại nhiều lần.
+V Một chu kì chiếm 4 độ chia, mỗi độ chia 0,5 ms. Tính f.|T = 2 ms.|500 Hz.|1/.002==500
+Y 2|n:2,4,5,8 ; d:1,2,5|Trên màn hình dao động kí, một chu kì chiếm {n} độ chia, thang thời gian {d} ms/độ chia. Tính tần số (Hz).|1000/(n*d)|T = {n*d} ms; f = 1 000/{n*d} = {1000/(n*d)}.
+M Thiết bị biến sóng âm thành tín hiệu điện là|micro;loa;âm thoa;dao động kí|Loa làm ngược lại.
+B 11|Wifi, lò vi sóng, tia X, ánh sáng: cùng một họ sóng điện từ.
+K Sóng điện từ~điện từ trường lan truyền trong không gian~📡;Tốc độ trong chân không~c = 3·10⁸ m/s~💨;Tính chất~sóng ngang, truyền được trong chân không, phản xạ, khúc xạ, giao thoa~🌈;Thang sóng~vô tuyến, vi sóng, hồng ngoại, khả kiến, tử ngoại, tia X, tia gamma~📊;Ánh sáng khả kiến~bước sóng khoảng 0,38 – 0,76 µm~👁️
+L Sóng điện từ::λ = c/f.
+L Thang sóng điện từ::Hồng ngoại: tác dụng **nhiệt**, điều khiển từ xa. Tử ngoại: **diệt khuẩn**. Tia X: **chụp X-quang**. Gamma: xạ trị.
+O Sắp xếp theo bước sóng giảm dần:|Sóng vô tuyến;Hồng ngoại;Ánh sáng nhìn thấy;Tử ngoại;Tia X;Tia gamma|Bước sóng giảm, tần số tăng.
+V Đài FM phát tần số 100 MHz. Tính bước sóng.|λ = 3·10⁸/10⁸.|3 m.
+M Bức xạ dùng trong điều khiển tivi là|hồng ngoại;tử ngoại;tia X;tia gamma|Đèn LED hồng ngoại.
+M Tia nào có khả năng đâm xuyên mạnh, dùng chụp ảnh xương?|Tia X;Hồng ngoại;Sóng vô tuyến;Ánh sáng đỏ|Bước sóng rất ngắn.
+S Sóng có λ = 0,5 m trong chân không có tần số bao nhiêu MHz?|600|3·10⁸/0,5 = 6·10⁸ Hz.
+B 12|Hai nguồn sóng gặp nhau: chỗ dao động mạnh, chỗ đứng yên. Ánh sáng cũng vậy!
+K Giao thoa~hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định~〰️;Nguồn kết hợp~cùng tần số, độ lệch pha không đổi~👯;Cực đại~d₂ − d₁ = k·λ~⬆️;Cực tiểu~d₂ − d₁ = (k + ½)·λ~⬇️;Khoảng vân~i = λ·D/a~🌈;Ý nghĩa thí nghiệm Young~chứng tỏ ánh sáng có tính chất sóng~💡
+L Giao thoa của hai sóng mặt nước::(Hai nguồn cùng pha) Các đường cực đại, cực tiểu là những đường **hypebol**.
+L Thí nghiệm Young về giao thoa ánh sáng::Vân sáng: **x_s = k·i**; vân tối: **x_t = (k + ½)·i**.
+V Young: a = 1 mm, D = 2 m, λ = 0,6 µm. Tính i và vị trí vân sáng bậc 3.|i = 0,6·10⁻⁶·2/10⁻³ = 1,2 mm.//x₃ = 3,6 mm.|1,2 mm; 3,6 mm.|abs(.6*2/1-1.2)<1e-9
+Y 2|l:4,5,6 ; D:1,2,3 ; a:1,2|Thí nghiệm Young: λ = 0,{l} µm, D = {D} m, a = {a} mm. Tính khoảng vân (mm).|l*D/(10*a)|i = 0,{l} · {D}/{a} = {l*D/(10*a)}.
+M Khoảng vân tăng khi|tăng D;tăng a;giảm λ;giảm D|i = λD/a.
+S Khoảng cách giữa 6 vân sáng liên tiếp là 5 mm. Tính khoảng vân (mm).|1|5i = 5.
+B 13|Dây đàn guitar rung thành những “bụng” và “nút” đứng yên: đó là sóng dừng.
+K Sóng dừng~sóng tới và sóng phản xạ giao thoa, tạo nút và bụng cố định~🎸;Nút~điểm luôn đứng yên~⏸️;Bụng~điểm dao động với biên độ lớn nhất~↕️;Hai đầu cố định~l = n·λ/2~🔗;Một đầu cố định, một đầu tự do~l = (2n + 1)·λ/4~🪁;Khoảng cách~hai nút liên tiếp λ/2, nút – bụng liền kề λ/4~📏
+L Sự tạo thành sóng dừng::Tại đầu **cố định**, sóng phản xạ **ngược pha** với sóng tới; đầu **tự do**: cùng pha.
+L Điều kiện::n là số **bụng sóng** (hai đầu cố định), số nút = n + 1.
+V Dây dài 1,2 m hai đầu cố định có 3 bụng, f = 50 Hz. Tính λ, v.|1,2 = 3λ/2 ⇒ λ = 0,8 m; v = 0,8·50.|0,8 m; 40 m/s.|abs(2*1.2/3*50-40)<1e-9
+Y 2|n:2..6 ; k:10,20,30|Dây hai đầu cố định dài {n*k} cm có sóng dừng với {n} bụng sóng. Tính bước sóng (cm).|2*k|λ = 2 · {n*k}/{n} = {2*k}.
+M Khoảng cách giữa hai bụng sóng liên tiếp là|λ/2;λ;λ/4;2λ|Bằng khoảng cách hai nút liên tiếp.
+R 14|8,9,11,12,13|Tổng hợp bài tập về sóng.
+B 15|Đo tốc độ âm thanh chỉ với một ống cộng hưởng, một âm thoa và đôi tai.
+K Nguyên tắc~tạo sóng dừng trong ống khí, âm nghe to nhất khi cộng hưởng~🎺;Đo~vị trí pít-tông l₁, l₂ ở hai lần âm to nhất liên tiếp~📏;Bước sóng~λ = 2(l₂ − l₁)~🧮;Tốc độ~v = λ·f = 2(l₂ − l₁)·f~💨;Tham khảo~tốc độ âm trong không khí khoảng 340 m/s~🔊
+L Dụng cụ, phương án::Ống cộng hưởng có pít-tông di chuyển, loa (âm thoa) tần số f đã biết.
+L Xử lí kết quả::Tính v̄, Δv; so sánh với giá trị tham khảo.
+O Đo tốc độ truyền âm:|Đặt loa phát tần số f gần miệng ống;Dịch pít-tông đến khi nghe âm to nhất lần đầu, ghi l₁;Dịch tiếp đến khi nghe âm to nhất lần hai, ghi l₂;Tính v = 2(l₂ − l₁)·f|Lặp lại 3 lần.
+V f = 500 Hz, l₁ = 17 cm, l₂ = 51 cm. Tính v.|λ = 2·34 = 68 cm; v = 0,68·500.|340 m/s.|abs(.68*500-340)<1e-9
+Y 1|f:400,500,1000 ; d:34,17,42|Hai vị trí âm to nhất liên tiếp cách nhau {d} cm, f = {f} Hz. Tính tốc độ truyền âm (m/s).|2*d*f/100|v = 2 · {d/100} · {f} = {2*d*f/100}.
+M Khoảng cách giữa hai vị trí cộng hưởng liên tiếp bằng|λ/2;λ;λ/4;2λ|Hai lần sóng dừng liên tiếp.
+B 16|Giấy vụn bay lên bám vào thước nhựa: lực điện mạnh đến mức thắng cả trọng lực.
+K Điện tích điểm~vật tích điện có kích thước rất nhỏ so với khoảng cách~⏺️;Định luật Coulomb~F = k·∣q₁q₂∣/r², k = 9·10⁹ N·m²/C²~📜;Cùng dấu~đẩy nhau~↔️;Trái dấu~hút nhau~🧲;Trong điện môi~lực giảm ε lần~🧪;Điện tích nguyên tố~e = 1,6·10⁻¹⁹ C~⚛️
+L Lực hút và lực đẩy giữa các điện tích::Nhiễm điện do **cọ xát, tiếp xúc, hưởng ứng**.
+L Định luật Coulomb::Lực có phương nằm trên **đường nối** hai điện tích; tỉ lệ nghịch với **bình phương** khoảng cách.
+V q₁ = q₂ = 10⁻⁶ C đặt cách nhau 0,3 m trong chân không. Tính lực.|F = 9·10⁹·10⁻¹²/0,09.|0,1 N.|abs(9e9*1e-12/.09-.1)<1e-9
+M Khoảng cách tăng 2 lần thì lực Coulomb|giảm 4 lần;giảm 2 lần;tăng 4 lần;không đổi|F ~ 1/r².
+S Hai điện tích đẩy nhau với lực 12 N trong chân không. Đặt vào điện môi ε = 3 (cùng khoảng cách), lực là bao nhiêu niutơn?|4|12/3.
+Y 1|k:2,3,4,5|Khoảng cách giữa hai điện tích điểm giảm {k} lần thì lực tương tác tăng bao nhiêu lần?|k*k|{k}² = {k*k}.
+B 17|Quanh mỗi điện tích có một “vùng ảnh hưởng” vô hình: điện trường.
+K Điện trường~môi trường vật chất bao quanh điện tích, truyền tương tác điện~🌐;Cường độ điện trường~E⃗ = F⃗/q (V/m)~⚡;Của điện tích điểm~E = k·∣Q∣/r²~🎯;Hướng~ra xa điện tích dương, hướng về điện tích âm~↗️;Đường sức điện~đi ra từ điện tích dương, đi vào điện tích âm, không cắt nhau~〰️;Chồng chất~E⃗ = E⃗₁ + E⃗₂ + …~➕
+L Cường độ điện trường::Lực tác dụng lên điện tích q: **F⃗ = q·E⃗**; q > 0 cùng chiều, q < 0 ngược chiều.
+L Điện phổ, đường sức điện::Nơi đường sức **mau** thì điện trường **mạnh**.
+V Tính E do Q = 4·10⁻⁸ C gây ra tại điểm cách 0,3 m.|E = 9·10⁹·4·10⁻⁸/0,09.|4 000 V/m.|abs(9e9*4e-8/.09-4000)<1e-6
+M Đường sức điện của điện tích dương đứng cô lập|hướng ra xa điện tích;hướng về điện tích;là đường tròn;là đường khép kín|Đi ra từ điện tích dương.
+S Điện tích 2·10⁻⁶ C đặt tại nơi có E = 5·10⁴ V/m chịu lực bao nhiêu niutơn?|0,1|F = qE.|abs(2e-6*5e4-.1)<1e-12
+M Đơn vị cường độ điện trường là|V/m;V·m;C;J|Cũng bằng N/C.
+B 18|Giữa hai bản kim loại song song, điện trường đều như những hàng cây thẳng tắp.
+K Điện trường đều~E⃗ như nhau tại mọi điểm, đường sức song song, cách đều~⏸️;Giữa hai bản phẳng~E = U/d~📏;Điện tích trong điện trường đều~chịu lực không đổi F = qE~➡️;Bay vuông góc đường sức~quỹ đạo là đường parabol~🌈;Ứng dụng~máy lọc bụi tĩnh điện, ống phóng điện tử~🏭
+L Khái niệm, công thức::**E = U/d** (d: khoảng cách hai bản).
+L Tác dụng lên điện tích chuyển động::Tương tự chuyển động **ném ngang** trong trọng trường.
+V Hai bản cách nhau 2 cm, U = 100 V. Tính E.|E = 100/0,02.|5 000 V/m.|abs(100/.02-5000)<1e-9
+Y 2|U:50,100,200,400 ; d:1,2,4,5|Hai bản kim loại song song cách nhau {d} cm, hiệu điện thế {U} V. Tính cường độ điện trường (V/m).|U*100/d|{U}/{d/100} = {U*100/d}.
+M Điện tích dương thả nhẹ trong điện trường đều sẽ|chuyển động nhanh dần theo chiều đường sức;đứng yên;chuyển động ngược chiều đường sức;chuyển động tròn|Lực cùng chiều E⃗.
+S Khí cụ lọc bụi trong ống khói nhà máy dùng loại trường nào?|điện trường|Hạt bụi nhiễm điện bị hút về bản cực.
+B 19|Giống như nước trên cao có thế năng, điện tích trong điện trường cũng vậy.
+K Công của lực điện~A = q·E·d (d: hình chiếu của đường đi lên phương đường sức)~🔧;Tính chất thế~không phụ thuộc hình dạng đường đi, chỉ phụ thuộc điểm đầu và cuối~🔗;Thế năng điện~W_M = A(M→∞) = q·V_M~🏔️;Liên hệ~A_MN = W_M − W_N~➖;Đường kín~công bằng 0~⭕
+L Công của lực điện::d > 0 khi điểm cuối ở phía **cùng chiều** đường sức so với điểm đầu.
+L Thế năng của điện tích trong điện trường::Đặc trưng cho khả năng **sinh công** của điện trường.
+V q = 10⁻⁸ C di chuyển 10 cm dọc đường sức, E = 1 000 V/m. Tính công.|A = 10⁻⁸·1 000·0,1.|10⁻⁶ J.|abs(1e-8*1000*.1-1e-6)<1e-15
+M Công của lực điện khi điện tích đi theo đường cong kín bằng|0;qE;2qEd;tùy đường đi|Lực điện là lực thế.
+S W_M = 5 J, W_N = 2 J. Công của lực điện khi điện tích đi từ M đến N là bao nhiêu jun?|3|W_M − W_N.
+B 20|“Mức cao” của điện: chênh lệch điện thế đẩy các điện tích chuyển động.
+K Điện thế~V_M = A(M→∞)/q (vôn)~📶;Hiệu điện thế~U_MN = V_M − V_N = A_MN/q~⚖️;Liên hệ E và U~E = U_MN/d (điện trường đều)~🔗;Electronvolt~1 eV = 1,6·10⁻¹⁹ J~⚛️;Mốc điện thế~thường chọn ở vô cực hoặc mặt đất~🌍
+L Điện thế::Đại lượng **đại số**, đặc trưng cho điện trường về phương diện tạo ra thế năng.
+L Hiệu điện thế::U_MN = −U_NM. **A = q·U**.
+V U_MN = 50 V. Tính công của lực điện khi q = 2·10⁻⁶ C đi từ M đến N.|A = 2·10⁻⁶·50.|10⁻⁴ J.|abs(2e-6*50-1e-4)<1e-15
+Y 2|a:5..60 ; b:-20..30 ; ?b>0 and a!=b|Điện thế tại M là {a} V, tại N là {b} V. Tính U_MN (V).|a-b|{a} − {b} = {a-b}.
+M Dọc theo chiều đường sức điện, điện thế|giảm dần;tăng dần;không đổi;bằng 0|Từ nơi điện thế cao đến thấp.
+B 21|Đèn flash máy ảnh lóe sáng nhờ tụ điện phóng điện trong tích tắc.
+K Tụ điện~hai vật dẫn đặt gần nhau, ngăn cách bởi lớp cách điện~🔋;Điện dung~C = Q/U, đơn vị fara (F)~📏;Ghép song song~C = C₁ + C₂; U bằng nhau~🔀;Ghép nối tiếp~1/C = 1/C₁ + 1/C₂; Q bằng nhau~🔗;Năng lượng~W = ½·Q·U = ½·C·U²~⚡;Ứng dụng~đèn flash, lọc nguồn, máy khử rung tim~📸
+L Tụ điện, điện dung::1 µF = 10⁻⁶ F; 1 nF = 10⁻⁹ F; 1 pF = 10⁻¹² F.
+L Ghép tụ và năng lượng::Trên vỏ tụ ghi **điện dung** và **hiệu điện thế giới hạn**.
+V Tụ 20 µF nối vào 100 V. Tính Q và W.|Q = 20·10⁻⁶·100 = 2·10⁻³ C.//W = ½·20·10⁻⁶·10⁴.|2 mC; 0,1 J.|abs(.5*20e-6*1e4-.1)<1e-12
+Y 1|a:2..12 ; b:2..12|Hai tụ {a} µF và {b} µF ghép song song. Tính điện dung bộ tụ (µF).|a+b|{a} + {b} = {a+b}.
+Y 1|a:3,4,6,10,12 ; b:6,12,15,30 ; ?a*b%(a+b)==0|Hai tụ {a} µF và {b} µF ghép nối tiếp. Tính điện dung bộ tụ (µF).|a*b//(a+b)|{a*b}/{a+b} = {a*b//(a+b)}.
+M Điện dung của tụ điện|không phụ thuộc vào U và Q;tăng khi U tăng;giảm khi Q tăng;bằng 0 khi U = 0|Phụ thuộc cấu tạo tụ.
+B 22|Dòng electron trong dây dẫn đi chậm như rùa, nhưng đèn vẫn sáng ngay lập tức!
+K Cường độ dòng điện~I = Δq/Δt~⚡;Đơn vị~ampe (A), 1 A = 1 C/s~🔢;Quy ước chiều~chiều chuyển động của điện tích dương~➡️;Trong dây kim loại~I = S·n·v·e~🧮;Electron tự do~chuyển động ngược chiều dòng điện~⬅️
+L Cường độ dòng điện::Đặc trưng cho độ mạnh, yếu của dòng điện. 1 C = lượng điện tích qua tiết diện trong 1 s khi I = 1 A.
+L Liên hệ với mật độ và tốc độ hạt mang điện::**I = Snve** (n: mật độ hạt, v: tốc độ trôi).
+V Trong 2 phút có 60 C chạy qua dây dẫn. Tính I.|I = 60/120.|0,5 A.|60/120==.5
+Y 2|i:1..10 ; t:10,20,30,60|Dòng điện {i} A chạy trong {t} s. Tính điện lượng chuyển qua tiết diện dây (C).|i*t|q = {i} · {t} = {i*t}.
+M Dòng điện trong kim loại là dòng chuyển dời có hướng của|electron tự do;ion dương;ion âm;proton|Electron tự do.
+B 23|Dây dẫn “cản trở” dòng điện: cản ít thì sáng, cản nhiều thì nóng.
+K Điện trở~R = U/I (Ω)~🧱;Định luật Ohm~I = U/R~📜;Điện trở của dây~R = ρ·l/S~📏;Đường đặc trưng vôn – ampe~đường thẳng qua gốc với vật dẫn kim loại ở nhiệt độ không đổi~📈;Nhiệt độ~điện trở kim loại tăng khi nhiệt độ tăng~🌡️;Nhiệt điện trở NTC~điện trở giảm khi nhiệt độ tăng~🔻
+L Điện trở, định luật Ohm::Nguyên nhân: electron va chạm với các **ion dương** ở nút mạng.
+L Ảnh hưởng của nhiệt độ::R = R₀[1 + α(t − t₀)].
+V Dây đồng dài 100 m, S = 1 mm², ρ = 1,7·10⁻⁸ Ω·m. Tính R.|R = 1,7·10⁻⁸·100/10⁻⁶.|1,7 Ω.|abs(1.7e-8*100/1e-6-1.7)<1e-9
+Y 2|r:2..30 ; i:1..5|Đặt hiệu điện thế {r*i} V vào điện trở {r} Ω. Tính cường độ dòng điện (A).|i|{r*i}/{r} = {i}.
+M Dây dẫn dài gấp đôi, tiết diện gấp đôi (cùng chất) thì điện trở|không đổi;tăng 2 lần;tăng 4 lần;giảm 2 lần|R = ρl/S.
+B 24|Bên trong viên pin cũng có điện trở – vì thế pin nóng lên khi dùng nhiều.
+K Suất điện động~ξ = A/q, đặc trưng cho khả năng sinh công của nguồn (V)~🔋;Điện trở trong r~cản trở dòng điện bên trong nguồn~🧱;Hiệu điện thế hai cực~U = ξ − I·r~📉;Định luật Ohm toàn mạch~I = ξ/(R + r)~📜;Đoản mạch~R ≈ 0: I = ξ/r rất lớn, nguy hiểm~⚠️
+L Nguồn điện, suất điện động::**Lực lạ** bên trong nguồn duy trì hiệu điện thế.
+L Ảnh hưởng của điện trở trong::U = ξ khi mạch **hở** (I = 0).
+V Nguồn ξ = 12 V, r = 1 Ω nối R = 5 Ω. Tính I và U.|I = 12/6 = 2 A; U = 12 − 2.|2 A; 10 V.
+Y 2|i:1..4 ; R:2..12 ; r:1..3|Nguồn điện ξ = {i*(R+r)} V, r = {r} Ω nối với điện trở R = {R} Ω. Tính cường độ dòng điện (A).|i|{i*(R+r)}/({R} + {r}) = {i}.
+M Khi mạch ngoài hở, số chỉ vôn kế nối vào hai cực nguồn bằng|suất điện động;0;I·r;ξ/2|I = 0.
+B 25|Đọc hóa đơn điện, bạn đang đọc “công của dòng điện” đấy!
+K Năng lượng điện~A = U·I·t~⚡;Công suất điện~P = U·I = I²·R = U²/R~💡;Nhiệt lượng tỏa ra~Q = R·I²·t~♨️;Công suất của nguồn~P_ng = ξ·I~🔋;Hiệu suất của nguồn~H = U/ξ = R/(R + r)~💯
+L Năng lượng điện, công suất điện::1 kWh = **3,6·10⁶ J**.
+L Năng lượng và công suất của nguồn::ξI = UI + rI².
+V Ấm điện 220 V – 1 000 W đun nước 10 phút. Tính điện năng tiêu thụ.|A = 1 000·600.|6·10⁵ J ≈ 0,167 kWh.|abs(6e5/3.6e6-.1667)<1e-3
+Y 2|i:1..5 ; R:2..20|Dòng điện {i} A chạy qua điện trở {R} Ω. Tính công suất tỏa nhiệt (W).|i*i*R|{i*i} · {R} = {i*i*R}.
+M Đơn vị đo điện năng tiêu thụ trên công tơ là|kWh;W;V;A|Số điện.
+S Nguồn ξ = 6 V, r = 1 Ω, R = 5 Ω. Tính hiệu suất của nguồn (%), làm tròn đến hàng đơn vị.|83|5/6 ≈ 83%.
+B 26|Viên pin ghi 1,5 V nhưng pin cũ thì sao? Tự đo để biết pin còn “khỏe” không.
+K Cơ sở~U = ξ − I·r~📜;Dụng cụ~biến trở, ampe kế, vôn kế, pin, công tắc~🔌;Đồ thị U – I~đường thẳng dốc xuống~📉;Suất điện động~giao điểm của đồ thị với trục U~🎯;Điện trở trong~r = ∣ΔU/ΔI∣~🧮;Pin cũ~điện trở trong tăng mạnh~🔋
+L Phương án thí nghiệm::Thay đổi biến trở để có nhiều cặp **(I; U)**.
+L Xử lí số liệu::Vẽ đồ thị, kéo dài cắt trục tung tại **ξ**; độ dốc cho **r**.
+O Đo suất điện động và điện trở trong của pin:|Mắc mạch điện gồm pin, công tắc, biến trở, ampe kế, vôn kế;Đóng công tắc, ghi U và I;Thay đổi biến trở, ghi các cặp số liệu;Vẽ đồ thị U theo I, xác định ξ và r|Ngắt công tắc sau mỗi lần đo.
+V Đo được U₁ = 1,4 V khi I₁ = 0,2 A; U₂ = 1,2 V khi I₂ = 0,6 A. Tính ξ, r.|r = (1,4 − 1,2)/(0,6 − 0,2) = 0,5 Ω.//ξ = 1,4 + 0,2·0,5.|1,5 V; 0,5 Ω.|abs(1.4+.1-1.5)<1e-9
+M Đồ thị U theo I của mạch kín cắt trục U tại điểm có giá trị bằng|suất điện động;điện trở trong;dòng đoản mạch;0|I = 0 thì U = ξ.
+S U = 9 − 2I (V). Điện trở trong của nguồn là bao nhiêu ôm?|2|So sánh với U = ξ − Ir.

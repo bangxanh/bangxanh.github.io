@@ -75,68 +75,3526 @@ TC: Nêu được nhiệt lượng dùng để phân tử thắng lực liên k�
 TC: Kết luận nhiệt độ không đổi khi sôi | 1
 
 ### Bài 2. Nội năng. Định luật I của nhiệt động lực học
+// @soan
+> Xoa tay cho ấm hay hơ lửa cho ấm: hai cách làm tăng nội năng.
+MT: Nắm được: khái niệm nội năng; định luật I của nhiệt động lực học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm nội năng
+- Nội năng của khí lí tưởng chỉ phụ thuộc **nhiệt độ**.
+LT: 2. Định luật I của nhiệt động lực học
+- **ΔU = A + Q**. Hệ sinh công: A < 0; truyền nhiệt ra: Q < 0.
+LT: 3. Ghi nhớ nhanh
+- **Nội năng U**: tổng động năng và thế năng tương tác của các phân tử.
+- **Phụ thuộc**: nhiệt độ và thể tích của vật.
+- **Hai cách thay đổi nội năng**: thực hiện công và truyền nhiệt.
+- **Định luật I**: ΔU = A + Q.
+- **Quy ước dấu**: Q > 0 nhận nhiệt, A > 0 nhận công.
+- **Động cơ nhiệt**: biến một phần nhiệt lượng thành công.
+HINH: 12-khtn/vlb2-1.svg | Tóm tắt bằng hình: Nội năng U, Phụ thuộc, Hai cách thay đổi nội năng, Định luật I, Quy ước dấu, Động cơ nhiệt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Khí nhận nhiệt 100 J và thực hiện công 40 J. Tính ΔU.
+B: Q = 100; A = −40.
+KQ: 60 J.
+GN: Nội năng U: tổng động năng và thế năng tương tác của các phân tử.
+GN: Phụ thuộc: nhiệt độ và thể tích của vật.
+GN: Hai cách thay đổi nội năng: thực hiện công và truyền nhiệt.
+Q: mc | Trường hợp nội năng tăng do nhận công là
+A) đun nước
+B) phơi nắng
+C) áp tay vào cốc nước nóng
+D) bơm lốp xe, thân bơm nóng lên *
+E: Nén khí và ma sát.
+Q: mc | Hệ thức đúng khi hệ truyền nhiệt và nhận công là
+A) Q > 0, A > 0
+B) Q < 0, A < 0
+C) ΔU = A + Q với Q < 0, A > 0 *
+D) Q > 0, A < 0
+E: Quy ước dấu.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phụ thuộc | nhiệt độ và thể tích của vật
+2) Động cơ nhiệt | biến một phần nhiệt lượng thành công
+3) Hai cách thay đổi nội năng | thực hiện công và truyền nhiệt
+4) Nội năng U | tổng động năng và thế năng tương tác của các phân tử
+5) Định luật I | ΔU = A + Q
+E: Phụ thuộc – nhiệt độ và thể tích của vật; Động cơ nhiệt – biến một phần nhiệt lượng thành công; Hai cách thay đổi nội năng – thực hiện công và truyền nhiệt; Nội năng U – tổng động năng và thế năng tương tác của các phân tử; Định luật I – ΔU = A + Q.
+Q: tf | Đúng hay sai?
+a) Hai cách thay đổi nội năng: thực hiện công và truyền nhiệt. | Đ
+b) Nội năng U: tổng động năng và thế năng tương tác của các phân tử. | Đ
+c) Động cơ nhiệt: ΔU = A + Q. | S
+d) Quy ước dấu: thực hiện công và truyền nhiệt. | S
+E: Sửa lại – Động cơ nhiệt: biến một phần nhiệt lượng thành công; Quy ước dấu: Q > 0 nhận nhiệt, A > 0 nhận công.
+Q: sa | Một khối khí nhận nhiệt lượng 300 J và thực hiện công 96 J lên môi trường. Tính độ biến thiên nội năng (J).
+ANS: 204
+E: ΔU = 300 − 96 = 204.
+Q: sa | Một khối khí nhận nhiệt lượng 197 J và thực hiện công 137 J lên môi trường. Tính độ biến thiên nội năng (J).
+ANS: 60
+E: ΔU = 197 − 137 = 60.
+
 ### Bài 3. Nhiệt độ. Thang nhiệt độ – nhiệt kế
+// @soan
+> 0 K là lạnh nhất có thể: −273,15°C. Không gì lạnh hơn được nữa!
+MT: Nắm được: khái niệm nhiệt độ; thang nhiệt độ, nhiệt kế.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm nhiệt độ
+- Hai vật **cân bằng nhiệt** thì có cùng nhiệt độ.
+LT: 2. Thang nhiệt độ, nhiệt kế
+- Độ chênh lệch 1°C bằng độ chênh lệch **1 K**. °F = 1,8·°C + 32.
+LT: 3. Ghi nhớ nhanh
+- **Nhiệt độ**: cho biết trạng thái cân bằng nhiệt và chiều truyền nhiệt.
+- **Chiều truyền nhiệt**: từ vật nhiệt độ cao sang vật nhiệt độ thấp.
+- **Thang Celsius**: 0°C nước đá tan, 100°C nước sôi (1 atm).
+- **Thang Kelvin**: T(K) = t(°C) + 273.
+- **Độ không tuyệt đối**: 0 K: động năng nhiệt của phân tử nhỏ nhất.
+- **Nhiệt kế**: hoạt động dựa vào đại lượng phụ thuộc nhiệt độ.
+HINH: 12-khtn/vlb3-1.svg | Tóm tắt bằng hình: Nhiệt độ, Chiều truyền nhiệt, Thang Celsius, Thang Kelvin, Độ không tuyệt đối, Nhiệt kế.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đổi 27°C sang K; 350 K sang °C.
+B: 27 + 273 = 300; 350 − 273 = 77.
+KQ: 300 K; 77°C.
+GN: Nhiệt độ: cho biết trạng thái cân bằng nhiệt và chiều truyền nhiệt.
+GN: Chiều truyền nhiệt: từ vật nhiệt độ cao sang vật nhiệt độ thấp.
+GN: Thang Celsius: 0°C nước đá tan, 100°C nước sôi (1 atm).
+Q: mc | Nhiệt độ của nước đá đang tan ở áp suất tiêu chuẩn theo thang Kelvin là
+A) 0 K
+B) 100 K
+C) 273 K *
+D) 373 K
+E: 0°C.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhiệt kế | hoạt động dựa vào đại lượng phụ thuộc nhiệt độ
+2) Thang Celsius | 0°C nước đá tan, 100°C nước sôi (1 atm)
+3) Độ không tuyệt đối | 0 K: động năng nhiệt của phân tử nhỏ nhất
+4) Nhiệt độ | cho biết trạng thái cân bằng nhiệt và chiều truyền nhiệt
+5) Thang Kelvin | T(K) = t(°C) + 273
+E: Nhiệt kế – hoạt động dựa vào đại lượng phụ thuộc nhiệt độ; Thang Celsius – 0°C nước đá tan, 100°C nước sôi (1 atm); Độ không tuyệt đối – 0 K: động năng nhiệt của phân tử nhỏ nhất; Nhiệt độ – cho biết trạng thái cân bằng nhiệt và chiều truyền nhiệt; Thang Kelvin – T(K) = t(°C) + 273.
+Q: tf | Đúng hay sai?
+a) Thang Celsius: hoạt động dựa vào đại lượng phụ thuộc nhiệt độ. | S
+b) Độ không tuyệt đối: hoạt động dựa vào đại lượng phụ thuộc nhiệt độ. | S
+c) Chiều truyền nhiệt: từ vật nhiệt độ cao sang vật nhiệt độ thấp. | Đ
+d) Nhiệt độ: cho biết trạng thái cân bằng nhiệt và chiều truyền nhiệt. | Đ
+E: Sửa lại – Thang Celsius: 0°C nước đá tan, 100°C nước sôi (1 atm); Độ không tuyệt đối: 0 K: động năng nhiệt của phân tử nhỏ nhất.
+Q: sa | Đổi 31°C sang thang Kelvin (lấy tròn 273).
+ANS: 304
+E: 31 + 273 = 304.
+Q: sa | Đổi 174°C sang thang Kelvin (lấy tròn 273).
+ANS: 447
+E: 174 + 273 = 447.
+Q: sa | Nhiệt độ một vật tăng 20°C thì tăng bao nhiêu kelvin?
+ANS: 20
+E: Độ chia bằng nhau.
+
 ### Bài 4. Nhiệt dung riêng
+// @soan
+> Cát biển nóng bỏng chân nhưng nước biển vẫn mát: nước “giữ nhiệt” giỏi hơn.
+MT: Nắm được: hệ thức tính nhiệt lượng; thực hành đo nhiệt dung riêng của nước.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hệ thức tính nhiệt lượng
+- Q > 0 khi thu nhiệt. Cân bằng nhiệt: **Q_tỏa = Q_thu**.
+LT: 2. Thực hành đo nhiệt dung riêng của nước
+- c = **P·Δτ/(m·Δt)** với P là công suất dây đun.
+LT: 3. Ghi nhớ nhanh
+- **Nhiệt lượng**: Q = m·c·Δt.
+- **Nhiệt dung riêng c**: nhiệt lượng làm 1 kg chất tăng 1 K.
+- **Đơn vị**: J/(kg·K).
+- **Nước**: c ≈ 4 200 J/(kg·K), rất lớn.
+- **Ứng dụng**: nước làm mát động cơ, sưởi ấm.
+- **Đo c**: dùng dây đun, oát kế, nhiệt lượng kế.
+HINH: 12-khtn/vlb4-1.svg | Tóm tắt bằng hình: Nhiệt lượng, Nhiệt dung riêng c, Đơn vị, Nước, Ứng dụng, Đo c.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đun 2 kg nước từ 20°C đến 100°C. Tính Q.
+B: Q = 2·4 200·80.
+KQ: 672 000 J = 672 kJ.
+GN: Nhiệt lượng: Q = m·c·Δt.
+GN: Nhiệt dung riêng c: nhiệt lượng làm 1 kg chất tăng 1 K.
+GN: Đơn vị: J/(kg·K).
+Q: mc | Khí hậu vùng ven biển ôn hòa vì
+A) nước có nhiệt dung riêng lớn *
+B) nước biển mặn
+C) có nhiều gió
+D) đất khô
+E: Nước nóng lên và nguội đi chậm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ứng dụng | nước làm mát động cơ, sưởi ấm
+2) Đo c | dùng dây đun, oát kế, nhiệt lượng kế
+3) Nước | c ≈ 4 200 J/(kg·K), rất lớn
+4) Nhiệt lượng | Q = m·c·Δt
+5) Nhiệt dung riêng c | nhiệt lượng làm 1 kg chất tăng 1 K
+E: Ứng dụng – nước làm mát động cơ, sưởi ấm; Đo c – dùng dây đun, oát kế, nhiệt lượng kế; Nước – c ≈ 4 200 J/(kg·K), rất lớn; Nhiệt lượng – Q = m·c·Δt; Nhiệt dung riêng c – nhiệt lượng làm 1 kg chất tăng 1 K.
+Q: tf | Đúng hay sai?
+a) Nhiệt lượng: Q = m·c·Δt. | Đ
+b) Nhiệt dung riêng c: dùng dây đun, oát kế, nhiệt lượng kế. | S
+c) Nước: nhiệt lượng làm 1 kg chất tăng 1 K. | S
+d) Đơn vị: J/(kg·K). | Đ
+E: Sửa lại – Nhiệt dung riêng c: nhiệt lượng làm 1 kg chất tăng 1 K; Nước: c ≈ 4 200 J/(kg·K), rất lớn.
+Q: sa | Tính nhiệt lượng (kJ) cần để 4 kg nước tăng thêm 30°C (c = 4,2 kJ/(kg·K)).
+ANS: 504
+E: 4 · 4,2 · 30 = 504.
+Q: sa | Tính nhiệt lượng (kJ) cần để 3 kg nước tăng thêm 30°C (c = 4,2 kJ/(kg·K)).
+ANS: 378
+E: 3 · 4,2 · 30 = 378.
+Q: sa | Trộn 1 kg nước 80°C với 1 kg nước 20°C (bỏ qua mất nhiệt). Nhiệt độ cân bằng là bao nhiêu °C?
+ANS: 50
+E: (80 + 20)/2.
+
 ### Bài 5. Nhiệt nóng chảy riêng
+// @soan
+> Cục nước đá tan rất chậm vì cần một lượng nhiệt “ẩn” khá lớn.
+MT: Nắm được: khái niệm; thực hành đo λ của nước đá.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- Nhiệt dùng để **phá vỡ mạng tinh thể**, tăng thế năng tương tác phân tử.
+LT: 2. Thực hành đo λ của nước đá
+- λ = P·Δτ/m với m là khối lượng đá **đã tan**.
+LT: 3. Ghi nhớ nhanh
+- **Nhiệt nóng chảy**: Q = λ·m.
+- **Nhiệt nóng chảy riêng λ**: nhiệt lượng làm 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+- **Đơn vị**: J/kg.
+- **Nước đá**: λ ≈ 3,34·10⁵ J/kg.
+- **Trong khi nóng chảy**: nhiệt độ chất rắn kết tinh không đổi.
+- **Ứng dụng**: đúc kim loại, luyện kim, bảo quản lạnh.
+HINH: 12-khtn/vlb5-1.svg | Tóm tắt bằng hình: Nhiệt nóng chảy, Nhiệt nóng chảy riêng λ, Đơn vị, Nước đá, Trong khi nóng chảy, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính nhiệt lượng làm nóng chảy 0,5 kg nước đá ở 0°C.
+B: 0,5·3,34·10⁵.
+KQ: 1,67·10⁵ J.
+GN: Nhiệt nóng chảy: Q = λ·m.
+GN: Nhiệt nóng chảy riêng λ: nhiệt lượng làm 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+GN: Đơn vị: J/kg.
+Q: mc | Trong suốt quá trình nóng chảy của nước đá, nhiệt độ
+A) tăng dần
+B) giảm dần
+C) tăng rồi giảm
+D) không đổi *
+E: Nhiệt dùng để chuyển thể.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trong khi nóng chảy | nhiệt độ chất rắn kết tinh không đổi
+2) Nhiệt nóng chảy riêng λ | nhiệt lượng làm 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy
+3) Nước đá | λ ≈ 3,34·10⁵ J/kg
+4) Ứng dụng | đúc kim loại, luyện kim, bảo quản lạnh
+5) Đơn vị | J/kg
+E: Trong khi nóng chảy – nhiệt độ chất rắn kết tinh không đổi; Nhiệt nóng chảy riêng λ – nhiệt lượng làm 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy; Nước đá – λ ≈ 3,34·10⁵ J/kg; Ứng dụng – đúc kim loại, luyện kim, bảo quản lạnh; Đơn vị – J/kg.
+Q: tf | Đúng hay sai?
+a) Nhiệt nóng chảy riêng λ: Q = λ·m. | S
+b) Nhiệt nóng chảy: Q = λ·m. | Đ
+c) Đơn vị: λ ≈ 3,34·10⁵ J/kg. | S
+d) Ứng dụng: đúc kim loại, luyện kim, bảo quản lạnh. | Đ
+E: Sửa lại – Nhiệt nóng chảy riêng λ: nhiệt lượng làm 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy; Đơn vị: J/kg.
+Q: sa | Tính nhiệt lượng (kJ) cần làm nóng chảy hoàn toàn 4 kg nước đá ở 0°C (λ = 334 kJ/kg).
+ANS: 1 336
+E: 4 · 334 = 1 336.
+Q: sa | Đơn vị của nhiệt nóng chảy riêng là gì?
+ANS: J/kg
+E: λ = Q/m.
+
 ### Bài 6. Nhiệt hóa hơi riêng
+// @soan
+> Bỏng hơi nước nặng hơn bỏng nước sôi: vì hơi nước mang theo nhiệt hóa hơi khổng lồ.
+MT: Nắm được: khái niệm; thực hành đo L của nước.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- Nhiệt dùng để **phá vỡ liên kết** giữa các phân tử chất lỏng.
+LT: 2. Thực hành đo L của nước
+- Đo độ giảm khối lượng nước khi sôi: **L = P·Δτ/Δm**.
+LT: 3. Ghi nhớ nhanh
+- **Nhiệt hóa hơi**: Q = L·m.
+- **Nhiệt hóa hơi riêng L**: nhiệt lượng làm 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định.
+- **Nước ở 100°C**: L ≈ 2,26·10⁶ J/kg.
+- **Khi ngưng tụ**: tỏa ra đúng nhiệt lượng đã nhận khi hóa hơi.
+- **Ứng dụng**: nồi hấp, điều hòa, mồ hôi làm mát cơ thể.
+HINH: 12-khtn/vlb6-1.svg | Tóm tắt bằng hình: Nhiệt hóa hơi, Nhiệt hóa hơi riêng L, Nước ở 100°C, Khi ngưng tụ, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính nhiệt lượng để 0,1 kg nước ở 100°C hóa hơi hoàn toàn.
+B: 0,1·2,26·10⁶.
+KQ: 2,26·10⁵ J.
+GN: Nhiệt hóa hơi: Q = L·m.
+GN: Nhiệt hóa hơi riêng L: nhiệt lượng làm 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định.
+GN: Nước ở 100°C: L ≈ 2,26·10⁶ J/kg.
+Q: mc | Bôi cồn lên da thấy mát vì
+A) cồn lạnh sẵn
+B) cồn bay hơi thu nhiệt từ da *
+C) cồn tỏa nhiệt
+D) cồn dẫn điện
+E: Hóa hơi thu nhiệt.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ứng dụng | nồi hấp, điều hòa, mồ hôi làm mát cơ thể
+2) Nước ở 100°C | L ≈ 2,26·10⁶ J/kg
+3) Nhiệt hóa hơi | Q = L·m
+4) Khi ngưng tụ | tỏa ra đúng nhiệt lượng đã nhận khi hóa hơi
+5) Nhiệt hóa hơi riêng L | nhiệt lượng làm 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định
+E: Ứng dụng – nồi hấp, điều hòa, mồ hôi làm mát cơ thể; Nước ở 100°C – L ≈ 2,26·10⁶ J/kg; Nhiệt hóa hơi – Q = L·m; Khi ngưng tụ – tỏa ra đúng nhiệt lượng đã nhận khi hóa hơi; Nhiệt hóa hơi riêng L – nhiệt lượng làm 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định.
+Q: tf | Đúng hay sai?
+a) Nhiệt hóa hơi riêng L: nhiệt lượng làm 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định. | Đ
+b) Nhiệt hóa hơi: Q = L·m. | Đ
+c) Ứng dụng: tỏa ra đúng nhiệt lượng đã nhận khi hóa hơi. | S
+d) Nước ở 100°C: Q = L·m. | S
+E: Sửa lại – Ứng dụng: nồi hấp, điều hòa, mồ hôi làm mát cơ thể; Nước ở 100°C: L ≈ 2,26·10⁶ J/kg.
+Q: sa | Tính nhiệt lượng (kJ) làm hóa hơi hoàn toàn 2 kg nước ở 100°C (L = 2 260 kJ/kg).
+ANS: 4 520
+E: 2 · 2 260 = 4 520.
+Q: sa | Dây đun 1 000 W làm 0,1 kg nước sôi bay hơi trong 226 s. Tính L (J/kg), viết dạng số × 10⁶ – chỉ ghi số.
+ANS: 2,26
+E: 1 000·226/0,1 = 2,26·10⁶.
+
 ### Bài 7. Bài tập về vật lí nhiệt
+// @soan
+> Tổng hợp bài tập vật lí nhiệt.
+MT: Hệ thống hóa kiến thức: nội năng. Định luật I của nhiệt động lực học; nhiệt độ. Thang nhiệt độ – nhiệt kế; nhiệt dung riêng; nhiệt nóng chảy riêng; nhiệt hóa hơi riêng.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Nội năng. Định luật I của nhiệt động lực học
+- **Nội năng U**: tổng động năng và thế năng tương tác của các phân tử.
+- **Phụ thuộc**: nhiệt độ và thể tích của vật.
+- **Hai cách thay đổi nội năng**: thực hiện công và truyền nhiệt.
+- **Định luật I**: ΔU = A + Q.
+- **Quy ước dấu**: Q > 0 nhận nhiệt, A > 0 nhận công.
+HINH: 12-khtn/vlb7-1.svg | Tóm tắt bằng hình: Nội năng U, Phụ thuộc, Hai cách thay đổi nội năng, Định luật I, Quy ước dấu, Động cơ nhiệt.
+LT: 2. Nhiệt độ. Thang nhiệt độ – nhiệt kế
+- **Nhiệt độ**: cho biết trạng thái cân bằng nhiệt và chiều truyền nhiệt.
+- **Chiều truyền nhiệt**: từ vật nhiệt độ cao sang vật nhiệt độ thấp.
+- **Thang Celsius**: 0°C nước đá tan, 100°C nước sôi (1 atm).
+- **Thang Kelvin**: T(K) = t(°C) + 273.
+- **Độ không tuyệt đối**: 0 K: động năng nhiệt của phân tử nhỏ nhất.
+HINH: 12-khtn/vlb7-2.svg | Tóm tắt bằng hình: Nhiệt độ, Chiều truyền nhiệt, Thang Celsius, Thang Kelvin, Độ không tuyệt đối, Nhiệt kế.
+LT: 3. Nhiệt dung riêng
+- **Nhiệt lượng**: Q = m·c·Δt.
+- **Nhiệt dung riêng c**: nhiệt lượng làm 1 kg chất tăng 1 K.
+- **Đơn vị**: J/(kg·K).
+- **Nước**: c ≈ 4 200 J/(kg·K), rất lớn.
+- **Ứng dụng**: nước làm mát động cơ, sưởi ấm.
+HINH: 12-khtn/vlb7-3.svg | Tóm tắt bằng hình: Nhiệt lượng, Nhiệt dung riêng c, Đơn vị, Nước, Ứng dụng, Đo c.
+LT: 4. Nhiệt nóng chảy riêng
+- **Nhiệt nóng chảy**: Q = λ·m.
+- **Nhiệt nóng chảy riêng λ**: nhiệt lượng làm 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+- **Đơn vị**: J/kg.
+- **Nước đá**: λ ≈ 3,34·10⁵ J/kg.
+- **Trong khi nóng chảy**: nhiệt độ chất rắn kết tinh không đổi.
+LT: 5. Nhiệt hóa hơi riêng
+- **Nhiệt hóa hơi**: Q = L·m.
+- **Nhiệt hóa hơi riêng L**: nhiệt lượng làm 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định.
+- **Nước ở 100°C**: L ≈ 2,26·10⁶ J/kg.
+- **Khi ngưng tụ**: tỏa ra đúng nhiệt lượng đã nhận khi hóa hơi.
+- **Ứng dụng**: nồi hấp, điều hòa, mồ hôi làm mát cơ thể.
+DB: Dạng 1. Nội năng. Định luật I của nhiệt động lực học
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Nhiệt độ. Thang nhiệt độ – nhiệt kế
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Nhiệt dung riêng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Nhiệt nóng chảy riêng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Khí nhận nhiệt 100 J và thực hiện công 40 J. Tính ΔU.
+B: Q = 100; A = −40.
+KQ: 60 J.
+VD: Đổi 27°C sang K; 350 K sang °C.
+B: 27 + 273 = 300; 350 − 273 = 77.
+KQ: 300 K; 77°C.
+VD: Đun 2 kg nước từ 20°C đến 100°C. Tính Q.
+B: Q = 2·4 200·80.
+KQ: 672 000 J = 672 kJ.
+GN: Nội năng U: tổng động năng và thế năng tương tác của các phân tử.
+GN: Nhiệt độ: cho biết trạng thái cân bằng nhiệt và chiều truyền nhiệt.
+GN: Nhiệt lượng: Q = m·c·Δt.
+GN: Nhiệt nóng chảy: Q = λ·m.
+Q: mc | Trường hợp nội năng tăng do nhận công là
+A) đun nước
+B) phơi nắng
+C) áp tay vào cốc nước nóng
+D) bơm lốp xe, thân bơm nóng lên *
+E: Nén khí và ma sát.
+Q: tf | Đúng hay sai?
+a) Thang Celsius: hoạt động dựa vào đại lượng phụ thuộc nhiệt độ. | S
+b) Độ không tuyệt đối: hoạt động dựa vào đại lượng phụ thuộc nhiệt độ. | S
+c) Chiều truyền nhiệt: từ vật nhiệt độ cao sang vật nhiệt độ thấp. | Đ
+d) Nhiệt độ: cho biết trạng thái cân bằng nhiệt và chiều truyền nhiệt. | Đ
+E: Sửa lại – Thang Celsius: 0°C nước đá tan, 100°C nước sôi (1 atm); Độ không tuyệt đối: 0 K: động năng nhiệt của phân tử nhỏ nhất.
+Q: sa | Tính nhiệt lượng (kJ) cần để 4 kg nước tăng thêm 30°C (c = 4,2 kJ/(kg·K)).
+ANS: 504
+E: 4 · 4,2 · 30 = 504.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trong khi nóng chảy | nhiệt độ chất rắn kết tinh không đổi
+2) Nhiệt nóng chảy riêng λ | nhiệt lượng làm 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy
+3) Nước đá | λ ≈ 3,34·10⁵ J/kg
+4) Ứng dụng | đúc kim loại, luyện kim, bảo quản lạnh
+5) Đơn vị | J/kg
+E: Trong khi nóng chảy – nhiệt độ chất rắn kết tinh không đổi; Nhiệt nóng chảy riêng λ – nhiệt lượng làm 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy; Nước đá – λ ≈ 3,34·10⁵ J/kg; Ứng dụng – đúc kim loại, luyện kim, bảo quản lạnh; Đơn vị – J/kg.
+Q: mc | Bôi cồn lên da thấy mát vì
+A) cồn lạnh sẵn
+B) cồn bay hơi thu nhiệt từ da *
+C) cồn tỏa nhiệt
+D) cồn dẫn điện
+E: Hóa hơi thu nhiệt.
+Q: sa | Một khối khí nhận nhiệt lượng 197 J và thực hiện công 137 J lên môi trường. Tính độ biến thiên nội năng (J).
+ANS: 60
+E: ΔU = 197 − 137 = 60.
+Q: mc | Nhiệt độ của nước đá đang tan ở áp suất tiêu chuẩn theo thang Kelvin là
+A) 0 K
+B) 100 K
+C) 273 K *
+D) 373 K
+E: 0°C.
+Q: tf | Đúng hay sai?
+a) Nhiệt lượng: Q = m·c·Δt. | Đ
+b) Nhiệt dung riêng c: dùng dây đun, oát kế, nhiệt lượng kế. | S
+c) Nước: nhiệt lượng làm 1 kg chất tăng 1 K. | S
+d) Đơn vị: J/(kg·K). | Đ
+E: Sửa lại – Nhiệt dung riêng c: nhiệt lượng làm 1 kg chất tăng 1 K; Nước: c ≈ 4 200 J/(kg·K), rất lớn.
+Q: sa | Đơn vị của nhiệt nóng chảy riêng là gì?
+ANS: J/kg
+E: λ = Q/m.
+
 ## Chương II. Khí lí tưởng
 ### Bài 8. Mô hình động học phân tử chất khí
+// @soan
+> Mùi nước hoa lan khắp phòng: các phân tử khí chạy tán loạn với tốc độ hàng trăm m/s.
+MT: Nắm được: chuyển động và tương tác của các phân tử khí; mô hình động học, khí lí tưởng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chuyển động và tương tác của các phân tử khí
+- Khoảng cách giữa các phân tử rất **lớn** so với kích thước nên khí dễ nén.
+LT: 2. Mô hình động học, khí lí tưởng
+- Khí thực ở áp suất **thấp**, nhiệt độ không quá thấp gần giống khí lí tưởng.
+LT: 3. Ghi nhớ nhanh
+- **Chuyển động Brown**: hạt nhỏ chuyển động hỗn loạn do va chạm của các phân tử.
+- **Thuyết động học phân tử chất khí**: phân tử rất nhỏ, chuyển động hỗn loạn không ngừng, va chạm gây áp suất.
+- **Khí lí tưởng**: phân tử coi là chất điểm, chỉ tương tác khi va chạm (đàn hồi).
+- **Nhiệt độ cao**: phân tử chuyển động càng nhanh.
+- **Số Avogadro**: N_A = 6,02·10²³ mol⁻¹.
+HINH: 12-khtn/vlb8-1.svg | Tóm tắt bằng hình: Chuyển động Brown, Thuyết động học phân tử chất khí, Khí lí tưởng, Nhiệt độ cao, Số Avogadro.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chuyển động Brown”? Nêu một ví dụ.
+B: Nhớ lại: Chuyển động Brown – hạt nhỏ chuyển động hỗn loạn do va chạm của các phân tử.
+KQ: Chuyển động Brown: hạt nhỏ chuyển động hỗn loạn do va chạm của các phân tử.
+GN: Chuyển động Brown: hạt nhỏ chuyển động hỗn loạn do va chạm của các phân tử.
+GN: Thuyết động học phân tử chất khí: phân tử rất nhỏ, chuyển động hỗn loạn không ngừng, va chạm gây áp suất.
+GN: Khí lí tưởng: phân tử coi là chất điểm, chỉ tương tác khi va chạm (đàn hồi).
+Q: mc | Áp suất chất khí lên thành bình do
+A) các phân tử va chạm với thành bình *
+B) trọng lượng khí
+C) lực hút phân tử
+D) nhiệt truyền qua thành
+E: Vô số va chạm.
+Q: mc | Hạt phấn hoa trong nước chuyển động hỗn loạn do
+A) phân tử nước va chạm từ mọi phía *
+B) hạt phấn sống
+C) trọng lực
+D) nước chảy
+E: Chuyển động Brown.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Số Avogadro | N_A = 6,02·10²³ mol⁻¹
+2) Thuyết động học phân tử chất khí | phân tử rất nhỏ, chuyển động hỗn loạn không ngừng, va chạm gây áp suất
+3) Chuyển động Brown | hạt nhỏ chuyển động hỗn loạn do va chạm của các phân tử
+4) Nhiệt độ cao | phân tử chuyển động càng nhanh
+5) Khí lí tưởng | phân tử coi là chất điểm, chỉ tương tác khi va chạm (đàn hồi)
+E: Số Avogadro – N_A = 6,02·10²³ mol⁻¹; Thuyết động học phân tử chất khí – phân tử rất nhỏ, chuyển động hỗn loạn không ngừng, va chạm gây áp suất; Chuyển động Brown – hạt nhỏ chuyển động hỗn loạn do va chạm của các phân tử; Nhiệt độ cao – phân tử chuyển động càng nhanh; Khí lí tưởng – phân tử coi là chất điểm, chỉ tương tác khi va chạm (đàn hồi).
+Q: tf | Đúng hay sai?
+a) Thuyết động học phân tử chất khí: hạt nhỏ chuyển động hỗn loạn do va chạm của các phân tử. | S
+b) Khí lí tưởng: phân tử rất nhỏ, chuyển động hỗn loạn không ngừng, va chạm gây áp suất. | S
+c) Chuyển động Brown: hạt nhỏ chuyển động hỗn loạn do va chạm của các phân tử. | Đ
+d) Số Avogadro: N_A = 6,02·10²³ mol⁻¹. | Đ
+E: Sửa lại – Thuyết động học phân tử chất khí: phân tử rất nhỏ, chuyển động hỗn loạn không ngừng, va chạm gây áp suất; Khí lí tưởng: phân tử coi là chất điểm, chỉ tương tác khi va chạm (đàn hồi).
+Q: sa | Số phân tử trong 2 mol khí bằng k·10²³ (N_A = 6,02·10²³). Tìm k.
+ANS: 12,04
+E: 2 · 6,02 = 12,04.
+Q: sa | Tính khối lượng (gam) của 0,5 mol khí O₂ (M = 32 g/mol).
+ANS: 16
+E: 0,5·32.
+
 ### Bài 9. Định luật Boyle
+// @soan
+> Bịt đầu xi lanh rồi ấn pít-tông: càng nén càng khó. Boyle đã tìm ra quy luật.
+MT: Nắm được: các thông số trạng thái; định luật Boyle.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các thông số trạng thái
+- 1 atm ≈ 1,013·10⁵ Pa; 1 bar = 10⁵ Pa.
+LT: 2. Định luật Boyle
+- Khối lượng khí xác định, T không đổi: p **tỉ lệ nghịch** với V.
+HINH: 12-khtn/vlb9-1.svg | Hai đường đẳng nhiệt trong hệ tọa độ (V, p).
+LT: 3. Ghi nhớ nhanh
+- **Quá trình đẳng nhiệt**: nhiệt độ không đổi.
+- **Định luật Boyle**: p·V = hằng số: p₁V₁ = p₂V₂.
+- **Đường đẳng nhiệt**: hypebol trong hệ (p, V).
+- **Nhiệt độ cao hơn**: đường đẳng nhiệt nằm phía trên.
+- **Thông số trạng thái**: p, V, T.
+HINH: 12-khtn/vlb9-2.svg | Tóm tắt bằng hình: Quá trình đẳng nhiệt, Định luật Boyle, Đường đẳng nhiệt, Nhiệt độ cao hơn, Thông số trạng thái.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Nén đẳng nhiệt 12 lít khí ở 1 atm xuống 4 lít. Tính áp suất.
+B: p₂ = 1·12/4.
+KQ: 3 atm.
+GN: Quá trình đẳng nhiệt: nhiệt độ không đổi.
+GN: Định luật Boyle: p·V = hằng số: p₁V₁ = p₂V₂.
+GN: Đường đẳng nhiệt: hypebol trong hệ (p, V).
+Q: mc | Đường đẳng nhiệt trong hệ (p, V) là
+A) đường thẳng qua gốc
+B) parabol
+C) đường thẳng song song trục V
+D) đường hypebol *
+E: pV = hằng số.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Định luật Boyle | p·V = hằng số: p₁V₁ = p₂V₂
+2) Đường đẳng nhiệt | hypebol trong hệ (p, V)
+3) Thông số trạng thái | p, V, T
+4) Quá trình đẳng nhiệt | nhiệt độ không đổi
+5) Nhiệt độ cao hơn | đường đẳng nhiệt nằm phía trên
+E: Định luật Boyle – p·V = hằng số: p₁V₁ = p₂V₂; Đường đẳng nhiệt – hypebol trong hệ (p, V); Thông số trạng thái – p, V, T; Quá trình đẳng nhiệt – nhiệt độ không đổi; Nhiệt độ cao hơn – đường đẳng nhiệt nằm phía trên.
+Q: tf | Đúng hay sai?
+a) Nhiệt độ cao hơn: nhiệt độ không đổi. | S
+b) Định luật Boyle: hypebol trong hệ (p, V). | S
+c) Đường đẳng nhiệt: hypebol trong hệ (p, V). | Đ
+d) Thông số trạng thái: p, V, T. | Đ
+E: Sửa lại – Nhiệt độ cao hơn: đường đẳng nhiệt nằm phía trên; Định luật Boyle: p·V = hằng số: p₁V₁ = p₂V₂.
+Q: sa | Khí có thể tích 36 lít, áp suất 2 atm được nén đẳng nhiệt còn 6 lít. Tính áp suất (atm).
+ANS: 12
+E: 2 · 36/6 = 12.
+Q: sa | Khí có thể tích 12 lít, áp suất 2 atm được nén đẳng nhiệt còn 6 lít. Tính áp suất (atm).
+ANS: 4
+E: 2 · 12/6 = 4.
+
 ### Bài 10. Định luật Charles
+// @soan
+> Quả bóng bay để ngoài nắng căng phồng, bỏ vào tủ lạnh thì xẹp.
+MT: Nắm được: định luật Charles; thí nghiệm minh họa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Định luật Charles
+- p không đổi: V **tỉ lệ thuận** với nhiệt độ **tuyệt đối** T.
+LT: 2. Thí nghiệm minh họa
+- Xi lanh có pít-tông nhẹ nhúng trong nước nóng, đọc V theo T.
+LT: 3. Ghi nhớ nhanh
+- **Quá trình đẳng áp**: áp suất không đổi.
+- **Định luật Charles**: V/T = hằng số: V₁/T₁ = V₂/T₂.
+- **Đường đẳng áp**: trong hệ (V, T) là đường thẳng kéo dài qua gốc O.
+- **Dùng nhiệt độ**: phải đổi sang kelvin.
+- **Ứng dụng**: khinh khí cầu.
+HINH: 12-khtn/vlb10-1.svg | Tóm tắt bằng hình: Quá trình đẳng áp, Định luật Charles, Đường đẳng áp, Dùng nhiệt độ, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Khí 6 lít ở 27°C được đun đẳng áp đến 127°C. Tính thể tích.
+B: T₁ = 300 K, T₂ = 400 K: V₂ = 6·400/300.
+KQ: 8 lít.
+GN: Quá trình đẳng áp: áp suất không đổi.
+GN: Định luật Charles: V/T = hằng số: V₁/T₁ = V₂/T₂.
+GN: Đường đẳng áp: trong hệ (V, T) là đường thẳng kéo dài qua gốc O.
+Q: mc | Trong quá trình đẳng áp, khi T tăng 1,5 lần thì V
+A) tăng 1,5 lần *
+B) giảm 1,5 lần
+C) không đổi
+D) tăng 3 lần
+E: Tỉ lệ thuận.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ứng dụng | khinh khí cầu
+2) Đường đẳng áp | trong hệ (V, T) là đường thẳng kéo dài qua gốc O
+3) Quá trình đẳng áp | áp suất không đổi
+4) Định luật Charles | V/T = hằng số: V₁/T₁ = V₂/T₂
+5) Dùng nhiệt độ | phải đổi sang kelvin
+E: Ứng dụng – khinh khí cầu; Đường đẳng áp – trong hệ (V, T) là đường thẳng kéo dài qua gốc O; Quá trình đẳng áp – áp suất không đổi; Định luật Charles – V/T = hằng số: V₁/T₁ = V₂/T₂; Dùng nhiệt độ – phải đổi sang kelvin.
+Q: tf | Đúng hay sai?
+a) Đường đẳng áp: phải đổi sang kelvin. | S
+b) Định luật Charles: V/T = hằng số: V₁/T₁ = V₂/T₂. | Đ
+c) Quá trình đẳng áp: khinh khí cầu. | S
+d) Ứng dụng: khinh khí cầu. | Đ
+E: Sửa lại – Đường đẳng áp: trong hệ (V, T) là đường thẳng kéo dài qua gốc O; Quá trình đẳng áp: áp suất không đổi.
+Q: sa | Khối khí 4 lít ở 27°C được đun nóng đẳng áp đến 327°C. Tính thể tích (lít).
+ANS: 8
+E: T tăng từ 300 K đến 600 K: V = 4 · 2 = 8.
+Q: sa | Khối khí 7 lít ở 27°C được đun nóng đẳng áp đến 327°C. Tính thể tích (lít).
+ANS: 14
+E: T tăng từ 300 K đến 600 K: V = 7 · 2 = 14.
+
 ### Bài 11. Phương trình trạng thái của khí lí tưởng
+// @soan
+> Một phương trình gọn gàng nối cả ba đại lượng p, V, T của chất khí.
+MT: Nắm được: phương trình trạng thái của khí lí tưởng; vận dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phương trình trạng thái của khí lí tưởng
+- Áp dụng cho **khối lượng khí xác định**, T tính bằng **kelvin**.
+LT: 2. Vận dụng
+- Khí thực ở điều kiện thường tuân theo **gần đúng**.
+LT: 3. Ghi nhớ nhanh
+- **Phương trình trạng thái**: p·V/T = hằng số: p₁V₁/T₁ = p₂V₂/T₂.
+- **Phương trình Clapeyron**: p·V = n·R·T.
+- **Hằng số R**: 8,31 J/(mol·K).
+- **Số mol**: n = m/M.
+- **Đẳng tích**: p/T = hằng số.
+HINH: 12-khtn/vlb11-1.svg | Tóm tắt bằng hình: Phương trình trạng thái, Phương trình Clapeyron, Hằng số R, Số mol, Đẳng tích.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Bình 8,31 lít chứa 1 mol khí ở 27°C. Tính áp suất.
+B: p = nRT/V = 8,31·300/(8,31·10⁻³).
+KQ: 3·10⁵ Pa.
+VD: Khí ở 1 atm, 27°C, 20 lít nén còn 10 lít, nhiệt độ 87°C. Tính áp suất.
+B: p₂ = 1·(20/10)·(360/300).
+KQ: 2,4 atm.
+GN: Phương trình trạng thái: p·V/T = hằng số: p₁V₁/T₁ = p₂V₂/T₂.
+GN: Phương trình Clapeyron: p·V = n·R·T.
+GN: Hằng số R: 8,31 J/(mol·K).
+Q: mc | Hằng số khí lí tưởng R có giá trị
+A) 6,02·10²³
+B) 1,38·10⁻²³ J/K
+C) 8,31 J/(mol·K) *
+D) 9,8
+E: pV = nRT.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phương trình trạng thái | p·V/T = hằng số: p₁V₁/T₁ = p₂V₂/T₂
+2) Hằng số R | 8,31 J/(mol·K)
+3) Phương trình Clapeyron | p·V = n·R·T
+4) Số mol | n = m/M
+5) Đẳng tích | p/T = hằng số
+E: Phương trình trạng thái – p·V/T = hằng số: p₁V₁/T₁ = p₂V₂/T₂; Hằng số R – 8,31 J/(mol·K); Phương trình Clapeyron – p·V = n·R·T; Số mol – n = m/M; Đẳng tích – p/T = hằng số.
+Q: tf | Đúng hay sai?
+a) Số mol: p/T = hằng số. | S
+b) Phương trình Clapeyron: p·V = n·R·T. | Đ
+c) Hằng số R: 8,31 J/(mol·K). | Đ
+d) Phương trình trạng thái: n = m/M. | S
+E: Sửa lại – Số mol: n = m/M; Phương trình trạng thái: p·V/T = hằng số: p₁V₁/T₁ = p₂V₂/T₂.
+Q: sa | Bình kín chứa khí ở 27°C, áp suất 4 atm. Đun đến 627°C, áp suất là bao nhiêu atm?
+ANS: 12
+E: Đẳng tích: p tăng 3 lần: 12.
+
 ### Bài 12. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ
+// @soan
+> Nhiệt độ chính là thước đo động năng của những phân tử tí hon.
+MT: Nắm được: áp suất khí theo mô hình động học phân tử; quan hệ động năng phân tử – nhiệt độ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Áp suất khí theo mô hình động học phân tử
+- pV = ⅓·N·m·v̄².
+LT: 2. Quan hệ động năng phân tử – nhiệt độ
+- Tốc độ căn quân phương: **√(3RT/M)**.
+LT: 3. Ghi nhớ nhanh
+- **Áp suất khí**: p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ).
+- **Động năng trung bình**: W_đ = (3/2)·k·T.
+- **Hằng số Boltzmann**: k = R/N_A = 1,38·10⁻²³ J/K.
+- **Ý nghĩa**: nhiệt độ tuyệt đối tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử.
+- **Cùng nhiệt độ**: phân tử các khí khác nhau có cùng động năng trung bình.
+HINH: 12-khtn/vlb12-1.svg | Tóm tắt bằng hình: Áp suất khí, Động năng trung bình, Hằng số Boltzmann, Ý nghĩa, Cùng nhiệt độ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính động năng tịnh tiến trung bình của phân tử khí ở 27°C.
+B: (3/2)·1,38·10⁻²³·300.
+KQ: 6,21·10⁻²¹ J.
+GN: Áp suất khí: p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ).
+GN: Động năng trung bình: W_đ = (3/2)·k·T.
+GN: Hằng số Boltzmann: k = R/N_A = 1,38·10⁻²³ J/K.
+Q: mc | Nhiệt độ tuyệt đối tăng 2 lần thì động năng trung bình của phân tử
+A) tăng 4 lần
+B) không đổi
+C) tăng 2 lần *
+D) giảm 2 lần
+E: Tỉ lệ thuận T.
+Q: mc | Ở cùng nhiệt độ, phân tử H₂ so với O₂ có
+A) tốc độ bằng nhau
+B) động năng trung bình bằng nhau, tốc độ lớn hơn *
+C) động năng lớn hơn
+D) tốc độ nhỏ hơn
+E: Khối lượng nhỏ hơn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hằng số Boltzmann | k = R/N_A = 1,38·10⁻²³ J/K
+2) Ý nghĩa | nhiệt độ tuyệt đối tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử
+3) Động năng trung bình | W_đ = (3/2)·k·T
+4) Cùng nhiệt độ | phân tử các khí khác nhau có cùng động năng trung bình
+5) Áp suất khí | p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ)
+E: Hằng số Boltzmann – k = R/N_A = 1,38·10⁻²³ J/K; Ý nghĩa – nhiệt độ tuyệt đối tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử; Động năng trung bình – W_đ = (3/2)·k·T; Cùng nhiệt độ – phân tử các khí khác nhau có cùng động năng trung bình; Áp suất khí – p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ).
+Q: tf | Đúng hay sai?
+a) Ý nghĩa: nhiệt độ tuyệt đối tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử. | Đ
+b) Động năng trung bình: W_đ = (3/2)·k·T. | Đ
+c) Hằng số Boltzmann: p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ). | S
+d) Cùng nhiệt độ: k = R/N_A = 1,38·10⁻²³ J/K. | S
+E: Sửa lại – Hằng số Boltzmann: k = R/N_A = 1,38·10⁻²³ J/K; Cùng nhiệt độ: phân tử các khí khác nhau có cùng động năng trung bình.
+Q: sa | Nhiệt độ khí tăng từ 300 K lên 600 K, động năng trung bình của phân tử tăng bao nhiêu lần?
+ANS: 2
+E: 600/300.
+
 ### Bài 13. Bài tập về khí lí tưởng
+// @soan
+> Tổng hợp bài tập về khí lí tưởng.
+MT: Hệ thống hóa kiến thức: định luật Boyle; định luật Charles; phương trình trạng thái của khí lí tưởng; áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Định luật Boyle
+- **Quá trình đẳng nhiệt**: nhiệt độ không đổi.
+- **Định luật Boyle**: p·V = hằng số: p₁V₁ = p₂V₂.
+- **Đường đẳng nhiệt**: hypebol trong hệ (p, V).
+- **Nhiệt độ cao hơn**: đường đẳng nhiệt nằm phía trên.
+- **Thông số trạng thái**: p, V, T.
+HINH: 12-khtn/vlb13-1.svg | Tóm tắt bằng hình: Quá trình đẳng nhiệt, Định luật Boyle, Đường đẳng nhiệt, Nhiệt độ cao hơn, Thông số trạng thái.
+LT: 2. Định luật Charles
+- **Quá trình đẳng áp**: áp suất không đổi.
+- **Định luật Charles**: V/T = hằng số: V₁/T₁ = V₂/T₂.
+- **Đường đẳng áp**: trong hệ (V, T) là đường thẳng kéo dài qua gốc O.
+- **Dùng nhiệt độ**: phải đổi sang kelvin.
+- **Ứng dụng**: khinh khí cầu.
+HINH: 12-khtn/vlb13-2.svg | Tóm tắt bằng hình: Quá trình đẳng áp, Định luật Charles, Đường đẳng áp, Dùng nhiệt độ, Ứng dụng.
+LT: 3. Phương trình trạng thái của khí lí tưởng
+- **Phương trình trạng thái**: p·V/T = hằng số: p₁V₁/T₁ = p₂V₂/T₂.
+- **Phương trình Clapeyron**: p·V = n·R·T.
+- **Hằng số R**: 8,31 J/(mol·K).
+- **Số mol**: n = m/M.
+- **Đẳng tích**: p/T = hằng số.
+HINH: 12-khtn/vlb13-3.svg | Tóm tắt bằng hình: Phương trình trạng thái, Phương trình Clapeyron, Hằng số R, Số mol, Đẳng tích.
+LT: 4. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ
+- **Áp suất khí**: p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ).
+- **Động năng trung bình**: W_đ = (3/2)·k·T.
+- **Hằng số Boltzmann**: k = R/N_A = 1,38·10⁻²³ J/K.
+- **Ý nghĩa**: nhiệt độ tuyệt đối tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử.
+- **Cùng nhiệt độ**: phân tử các khí khác nhau có cùng động năng trung bình.
+DB: Dạng 1. Định luật Boyle
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Định luật Charles
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Phương trình trạng thái của khí lí tưởng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Nén đẳng nhiệt 12 lít khí ở 1 atm xuống 4 lít. Tính áp suất.
+B: p₂ = 1·12/4.
+KQ: 3 atm.
+VD: Khí 6 lít ở 27°C được đun đẳng áp đến 127°C. Tính thể tích.
+B: T₁ = 300 K, T₂ = 400 K: V₂ = 6·400/300.
+KQ: 8 lít.
+VD: Bình 8,31 lít chứa 1 mol khí ở 27°C. Tính áp suất.
+B: p = nRT/V = 8,31·300/(8,31·10⁻³).
+KQ: 3·10⁵ Pa.
+GN: Quá trình đẳng nhiệt: nhiệt độ không đổi.
+GN: Quá trình đẳng áp: áp suất không đổi.
+GN: Phương trình trạng thái: p·V/T = hằng số: p₁V₁/T₁ = p₂V₂/T₂.
+GN: Áp suất khí: p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ).
+Q: mc | Đường đẳng nhiệt trong hệ (p, V) là
+A) đường thẳng qua gốc
+B) parabol
+C) đường thẳng song song trục V
+D) đường hypebol *
+E: pV = hằng số.
+Q: tf | Đúng hay sai?
+a) Đường đẳng áp: phải đổi sang kelvin. | S
+b) Định luật Charles: V/T = hằng số: V₁/T₁ = V₂/T₂. | Đ
+c) Quá trình đẳng áp: khinh khí cầu. | S
+d) Ứng dụng: khinh khí cầu. | Đ
+E: Sửa lại – Đường đẳng áp: trong hệ (V, T) là đường thẳng kéo dài qua gốc O; Quá trình đẳng áp: áp suất không đổi.
+Q: sa | Bình kín chứa khí ở 27°C, áp suất 4 atm. Đun đến 627°C, áp suất là bao nhiêu atm?
+ANS: 12
+E: Đẳng tích: p tăng 3 lần: 12.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hằng số Boltzmann | k = R/N_A = 1,38·10⁻²³ J/K
+2) Ý nghĩa | nhiệt độ tuyệt đối tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử
+3) Động năng trung bình | W_đ = (3/2)·k·T
+4) Cùng nhiệt độ | phân tử các khí khác nhau có cùng động năng trung bình
+5) Áp suất khí | p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ)
+E: Hằng số Boltzmann – k = R/N_A = 1,38·10⁻²³ J/K; Ý nghĩa – nhiệt độ tuyệt đối tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử; Động năng trung bình – W_đ = (3/2)·k·T; Cùng nhiệt độ – phân tử các khí khác nhau có cùng động năng trung bình; Áp suất khí – p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ).
+Q: mc | Trong quá trình đẳng áp, khi T tăng 1,5 lần thì V
+A) tăng 1,5 lần *
+B) giảm 1,5 lần
+C) không đổi
+D) tăng 3 lần
+E: Tỉ lệ thuận.
+Q: sa | Khối khí 4 lít ở 27°C được đun nóng đẳng áp đến 327°C. Tính thể tích (lít).
+ANS: 8
+E: T tăng từ 300 K đến 600 K: V = 4 · 2 = 8.
+Q: mc | Hằng số khí lí tưởng R có giá trị
+A) 6,02·10²³
+B) 1,38·10⁻²³ J/K
+C) 8,31 J/(mol·K) *
+D) 9,8
+E: pV = nRT.
+Q: tf | Đúng hay sai?
+a) Ý nghĩa: nhiệt độ tuyệt đối tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử. | Đ
+b) Động năng trung bình: W_đ = (3/2)·k·T. | Đ
+c) Hằng số Boltzmann: p = ⅓·μ·m·v̄² (μ: mật độ phân tử, v̄²: trung bình bình phương tốc độ). | S
+d) Cùng nhiệt độ: k = R/N_A = 1,38·10⁻²³ J/K. | S
+E: Sửa lại – Hằng số Boltzmann: k = R/N_A = 1,38·10⁻²³ J/K; Cùng nhiệt độ: phân tử các khí khác nhau có cùng động năng trung bình.
+Q: sa | Khí có thể tích 12 lít, áp suất 2 atm được nén đẳng nhiệt còn 6 lít. Tính áp suất (atm).
+ANS: 4
+E: 2 · 12/6 = 4.
+
 ## Chương III. Từ trường
 ### Bài 14. Từ trường
+// @soan
+> Rắc mạt sắt quanh nam châm, những đường cong bí ẩn hiện ra.
+MT: Nắm được: từ trường; đường sức từ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Từ trường
+- Dòng điện thẳng dài: đường sức là các **đường tròn đồng tâm**.
+LT: 2. Đường sức từ
+- Nơi đường sức **dày** thì từ trường **mạnh**. Trong lòng ống dây: từ trường **đều**.
+LT: 3. Ghi nhớ nhanh
+- **Tương tác từ**: nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện.
+- **Từ trường**: dạng vật chất tồn tại quanh nam châm, dòng điện.
+- **Đường sức từ**: đường cong khép kín, tiếp tuyến trùng hướng của từ trường.
+- **Chiều**: ra cực Bắc, vào cực Nam (ngoài nam châm).
+- **Quy tắc nắm tay phải**: xác định chiều đường sức từ của dòng điện.
+HINH: 12-khtn/vlb14-1.svg | Tóm tắt bằng hình: Tương tác từ, Từ trường, Đường sức từ, Chiều, Quy tắc nắm tay phải.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tương tác từ”? Nêu một ví dụ.
+B: Nhớ lại: Tương tác từ – nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện.
+KQ: Tương tác từ: nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện.
+GN: Tương tác từ: nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện.
+GN: Từ trường: dạng vật chất tồn tại quanh nam châm, dòng điện.
+GN: Đường sức từ: đường cong khép kín, tiếp tuyến trùng hướng của từ trường.
+Q: mc | Xung quanh vật nào có từ trường?
+A) Điện tích đứng yên
+B) Thanh gỗ
+C) Dòng điện *
+D) Thanh nhựa
+E: Điện tích chuyển động tạo ra từ trường.
+Q: mc | Đường sức từ có đặc điểm
+A) bắt đầu ở điện tích dương
+B) là đường cong khép kín *
+C) cắt nhau
+D) là đường thẳng
+E: Khác đường sức điện.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chiều | ra cực Bắc, vào cực Nam (ngoài nam châm)
+2) Tương tác từ | nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện
+3) Từ trường | dạng vật chất tồn tại quanh nam châm, dòng điện
+4) Đường sức từ | đường cong khép kín, tiếp tuyến trùng hướng của từ trường
+5) Quy tắc nắm tay phải | xác định chiều đường sức từ của dòng điện
+E: Chiều – ra cực Bắc, vào cực Nam (ngoài nam châm); Tương tác từ – nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện; Từ trường – dạng vật chất tồn tại quanh nam châm, dòng điện; Đường sức từ – đường cong khép kín, tiếp tuyến trùng hướng của từ trường; Quy tắc nắm tay phải – xác định chiều đường sức từ của dòng điện.
+Q: tf | Đúng hay sai?
+a) Quy tắc nắm tay phải: ra cực Bắc, vào cực Nam (ngoài nam châm). | S
+b) Tương tác từ: ra cực Bắc, vào cực Nam (ngoài nam châm). | S
+c) Chiều: ra cực Bắc, vào cực Nam (ngoài nam châm). | Đ
+d) Đường sức từ: đường cong khép kín, tiếp tuyến trùng hướng của từ trường. | Đ
+E: Sửa lại – Quy tắc nắm tay phải: xác định chiều đường sức từ của dòng điện; Tương tác từ: nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện.
+Q: sa | Hai cực cùng tên của hai nam châm đặt gần nhau thì hút hay đẩy?
+ANS: đẩy || đẩy nhau
+E: Khác tên thì hút.
+
 ### Bài 15. Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ
+// @soan
+> Động cơ điện quay nhờ lực từ đẩy dây dẫn có dòng điện chạy qua.
+MT: Nắm được: lực từ; cảm ứng từ, thực hành đo.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Lực từ
+- Phương **vuông góc** với mặt phẳng chứa dây dẫn và cảm ứng từ.
+LT: 2. Cảm ứng từ, thực hành đo
+- **B = F/(I·L)** khi dây vuông góc với từ trường; đo bằng "cân dòng điện".
+LT: 3. Ghi nhớ nhanh
+- **Lực từ**: F = B·I·L·sin θ.
+- **Quy tắc bàn tay trái**: đường sức hướng vào lòng bàn tay, ngón giữa chỉ chiều dòng điện, ngón cái chỉ chiều lực.
+- **Cảm ứng từ B**: đặc trưng cho từ trường về phương diện tác dụng lực, đơn vị tesla (T).
+- **F = 0**: khi dây song song với đường sức từ.
+- **Ứng dụng**: động cơ điện, loa.
+HINH: 12-khtn/vlb15-1.svg | Tóm tắt bằng hình: Lực từ, Quy tắc bàn tay trái, Cảm ứng từ B, F = 0, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Dây 20 cm, I = 5 A vuông góc với B = 0,1 T. Tính F.
+B: 0,1·5·0,2.
+KQ: 0,1 N.
+GN: Lực từ: F = B·I·L·sin θ.
+GN: Quy tắc bàn tay trái: đường sức hướng vào lòng bàn tay, ngón giữa chỉ chiều dòng điện, ngón cái chỉ chiều lực.
+GN: Cảm ứng từ B: đặc trưng cho từ trường về phương diện tác dụng lực, đơn vị tesla (T).
+Q: mc | Lực từ lớn nhất khi dây dẫn
+A) song song với đường sức từ
+B) tạo góc 30°
+C) vuông góc với đường sức từ *
+D) không có dòng điện
+E: sin θ = 1.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) F = 0 | khi dây song song với đường sức từ
+2) Ứng dụng | động cơ điện, loa
+3) Cảm ứng từ B | đặc trưng cho từ trường về phương diện tác dụng lực, đơn vị tesla (T)
+4) Quy tắc bàn tay trái | đường sức hướng vào lòng bàn tay, ngón giữa chỉ chiều dòng điện, ngón cái chỉ chiều lực
+5) Lực từ | F = B·I·L·sin θ
+E: F = 0 – khi dây song song với đường sức từ; Ứng dụng – động cơ điện, loa; Cảm ứng từ B – đặc trưng cho từ trường về phương diện tác dụng lực, đơn vị tesla (T); Quy tắc bàn tay trái – đường sức hướng vào lòng bàn tay, ngón giữa chỉ chiều dòng điện, ngón cái chỉ chiều lực; Lực từ – F = B·I·L·sin θ.
+Q: tf | Đúng hay sai?
+a) F = 0: đặc trưng cho từ trường về phương diện tác dụng lực, đơn vị tesla (T). | S
+b) Lực từ: F = B·I·L·sin θ. | Đ
+c) Ứng dụng: động cơ điện, loa. | Đ
+d) Quy tắc bàn tay trái: khi dây song song với đường sức từ. | S
+E: Sửa lại – F = 0: khi dây song song với đường sức từ; Quy tắc bàn tay trái: đường sức hướng vào lòng bàn tay, ngón giữa chỉ chiều dòng điện, ngón cái chỉ chiều lực.
+Q: sa | Dây dẫn dài 10 cm mang dòng 5 A đặt vuông góc với từ trường B = 0,9 T. Tính lực từ (N).
+ANS: 0,45
+E: 0,9 · 5 · 0,1 = 0,45.
+Q: sa | Dây dẫn dài 10 cm mang dòng 6 A đặt vuông góc với từ trường B = 0,8 T. Tính lực từ (N).
+ANS: 0,48
+E: 0,8 · 6 · 0,1 = 0,48.
+
 ### Bài 16. Từ thông. Hiện tượng cảm ứng điện từ
+// @soan
+> Đưa nam châm vào cuộn dây là có điện – Faraday thay đổi thế giới bằng một thí nghiệm nhỏ.
+MT: Nắm được: từ thông; định luật Faraday, Lenz.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Từ thông
+- Từ thông thay đổi khi **B, S hoặc α** thay đổi.
+LT: 2. Định luật Faraday, Lenz
+- **e_c = −N·ΔΦ/Δt**.
+LT: 3. Ghi nhớ nhanh
+- **Từ thông**: Φ = B·S·cos α (weber, Wb).
+- **Hiện tượng cảm ứng điện từ**: từ thông qua mạch kín biến thiên thì xuất hiện dòng điện cảm ứng.
+- **Suất điện động cảm ứng**: ∣e_c∣ = N·∣ΔΦ/Δt∣.
+- **Định luật Lenz**: dòng điện cảm ứng có từ trường chống lại sự biến thiên từ thông ban đầu.
+- **α**: góc giữa cảm ứng từ và pháp tuyến của mặt S.
+HINH: 12-khtn/vlb16-1.svg | Tóm tắt bằng hình: Từ thông, Hiện tượng cảm ứng điện từ, Suất điện động cảm ứng, Định luật Lenz, α.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Khung 100 vòng, S = 0,02 m², B vuông góc mặt khung giảm từ 0,5 T về 0 trong 0,1 s. Tính suất điện động.
+B: ΔΦ = 0,01 Wb mỗi vòng; e = 100·0,01/0,1.
+KQ: 10 V.
+GN: Từ thông: Φ = B·S·cos α (weber, Wb).
+GN: Hiện tượng cảm ứng điện từ: từ thông qua mạch kín biến thiên thì xuất hiện dòng điện cảm ứng.
+GN: Suất điện động cảm ứng: ∣e_c∣ = N·∣ΔΦ/Δt∣.
+Q: mc | Đơn vị của từ thông là
+A) T
+B) Wb *
+C) V
+D) A
+E: 1 Wb = 1 T·m².
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) α | góc giữa cảm ứng từ và pháp tuyến của mặt S
+2) Suất điện động cảm ứng | ∣e_c∣ = N·∣ΔΦ/Δt∣
+3) Hiện tượng cảm ứng điện từ | từ thông qua mạch kín biến thiên thì xuất hiện dòng điện cảm ứng
+4) Định luật Lenz | dòng điện cảm ứng có từ trường chống lại sự biến thiên từ thông ban đầu
+5) Từ thông | Φ = B·S·cos α (weber, Wb)
+E: α – góc giữa cảm ứng từ và pháp tuyến của mặt S; Suất điện động cảm ứng – ∣e_c∣ = N·∣ΔΦ/Δt∣; Hiện tượng cảm ứng điện từ – từ thông qua mạch kín biến thiên thì xuất hiện dòng điện cảm ứng; Định luật Lenz – dòng điện cảm ứng có từ trường chống lại sự biến thiên từ thông ban đầu; Từ thông – Φ = B·S·cos α (weber, Wb).
+Q: tf | Đúng hay sai?
+a) Định luật Lenz: dòng điện cảm ứng có từ trường chống lại sự biến thiên từ thông ban đầu. | Đ
+b) Từ thông: dòng điện cảm ứng có từ trường chống lại sự biến thiên từ thông ban đầu. | S
+c) Hiện tượng cảm ứng điện từ: Φ = B·S·cos α (weber, Wb). | S
+d) α: góc giữa cảm ứng từ và pháp tuyến của mặt S. | Đ
+E: Sửa lại – Từ thông: Φ = B·S·cos α (weber, Wb); Hiện tượng cảm ứng điện từ: từ thông qua mạch kín biến thiên thì xuất hiện dòng điện cảm ứng.
+Q: sa | Cuộn dây 100 vòng, từ thông qua mỗi vòng biến thiên 8 mWb trong 0,1 s. Tính độ lớn suất điện động cảm ứng (V).
+ANS: 8
+E: 100 · 0,008/0,1 = 8.
+Q: sa | Cuộn dây 200 vòng, từ thông qua mỗi vòng biến thiên 2 mWb trong 0,1 s. Tính độ lớn suất điện động cảm ứng (V).
+ANS: 4
+E: 200 · 0,002/0,1 = 4.
+
 ### Bài 17. Máy phát điện xoay chiều
+// @soan
+> Hầu hết điện năng trên thế giới đến từ những cuộn dây và nam châm quay.
+MT: Nắm được: dòng điện xoay chiều; máy phát điện xoay chiều.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dòng điện xoay chiều
+- Biến thiên theo quy luật hàm **sin hoặc cos**. Mạng điện Việt Nam: **220 V – 50 Hz**.
+LT: 2. Máy phát điện xoay chiều
+- Gồm **stator** và **rotor**. Dòng ba pha: ba dòng lệch pha **2π/3**.
+LT: 3. Ghi nhớ nhanh
+- **Máy phát điện xoay chiều**: dựa trên hiện tượng cảm ứng điện từ.
+- **Phần cảm**: nam châm tạo từ trường.
+- **Phần ứng**: các cuộn dây xuất hiện suất điện động.
+- **Suất điện động**: e = E₀·cos(ωt + φ), E₀ = N·B·S·ω.
+- **Giá trị hiệu dụng**: I = I₀/√2, U = U₀/√2.
+- **Tần số**: f = n·p (n vòng/s, p cặp cực).
+HINH: 12-khtn/vlb17-1.svg | Tóm tắt bằng hình: Máy phát điện xoay chiều, Phần cảm, Phần ứng, Suất điện động, Giá trị hiệu dụng, Tần số.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Điện áp u = 220√2·cos(100πt) (V). Tính U, f.
+B: U = 220√2/√2; f = 100π/(2π).
+KQ: 220 V; 50 Hz.
+GN: Máy phát điện xoay chiều: dựa trên hiện tượng cảm ứng điện từ.
+GN: Phần cảm: nam châm tạo từ trường.
+GN: Phần ứng: các cuộn dây xuất hiện suất điện động.
+Q: mc | Số chỉ của vôn kế xoay chiều cho biết
+A) giá trị cực đại
+B) giá trị hiệu dụng *
+C) giá trị tức thời
+D) giá trị trung bình bằng 0
+E: Theo cách chia độ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phần cảm | nam châm tạo từ trường
+2) Tần số | f = n·p (n vòng/s, p cặp cực)
+3) Phần ứng | các cuộn dây xuất hiện suất điện động
+4) Giá trị hiệu dụng | I = I₀/√2, U = U₀/√2
+5) Máy phát điện xoay chiều | dựa trên hiện tượng cảm ứng điện từ
+E: Phần cảm – nam châm tạo từ trường; Tần số – f = n·p (n vòng/s, p cặp cực); Phần ứng – các cuộn dây xuất hiện suất điện động; Giá trị hiệu dụng – I = I₀/√2, U = U₀/√2; Máy phát điện xoay chiều – dựa trên hiện tượng cảm ứng điện từ.
+Q: tf | Đúng hay sai?
+a) Phần ứng: dựa trên hiện tượng cảm ứng điện từ. | S
+b) Phần cảm: nam châm tạo từ trường. | Đ
+c) Suất điện động: e = E₀·cos(ωt + φ), E₀ = N·B·S·ω. | Đ
+d) Giá trị hiệu dụng: dựa trên hiện tượng cảm ứng điện từ. | S
+E: Sửa lại – Phần ứng: các cuộn dây xuất hiện suất điện động; Giá trị hiệu dụng: I = I₀/√2, U = U₀/√2.
+Q: sa | Rotor có 2 cặp cực quay 50 vòng/s. Tính tần số dòng điện (Hz).
+ANS: 100
+E: 50 · 2 = 100.
+Q: sa | Rotor có 1 cặp cực quay 5 vòng/s. Tính tần số dòng điện (Hz).
+ANS: 5
+E: 5 · 1 = 5.
+
 ### Bài 18. Ứng dụng hiện tượng cảm ứng điện từ
+// @soan
+> Máy biến áp, bếp từ, sạc không dây: chung một nguyên lí cảm ứng điện từ.
+MT: Nắm được: máy biến áp; các ứng dụng khác.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Máy biến áp
+- Hoạt động với dòng điện **xoay chiều**, dựa trên cảm ứng điện từ. **U₁I₁ = U₂I₂** (lí tưởng).
+LT: 2. Các ứng dụng khác
+- Bếp từ làm nóng **đáy nồi** bằng dòng Foucault nên chỉ dùng được nồi nhiễm từ.
+LT: 3. Ghi nhớ nhanh
+- **Máy biến áp**: U₂/U₁ = N₂/N₁ (lí tưởng).
+- **Tăng áp, hạ áp**: N₂ > N₁ tăng áp; N₂ < N₁ hạ áp.
+- **Truyền tải điện**: tăng điện áp để giảm hao phí P_hp = P²R/(U²cos²φ).
+- **Dòng điện Foucault**: dòng cảm ứng trong khối kim loại, gây tỏa nhiệt.
+- **Ứng dụng**: bếp từ, phanh điện từ, đàn guitar điện.
+HINH: 12-khtn/vlb18-1.svg | Tóm tắt bằng hình: Máy biến áp, Tăng áp, hạ áp, Truyền tải điện, Dòng điện Foucault, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Máy biến áp N₁ = 1 000 vòng, N₂ = 50 vòng, U₁ = 220 V. Tính U₂.
+B: 220·50/1 000.
+KQ: 11 V.
+GN: Máy biến áp: U₂/U₁ = N₂/N₁ (lí tưởng).
+GN: Tăng áp, hạ áp: N₂ > N₁ tăng áp; N₂ < N₁ hạ áp.
+GN: Truyền tải điện: tăng điện áp để giảm hao phí P_hp = P²R/(U²cos²φ).
+Q: mc | Tăng điện áp truyền tải lên 10 lần thì công suất hao phí giảm
+A) 10 lần
+B) 100 lần *
+C) 20 lần
+D) 1 000 lần
+E: Tỉ lệ nghịch với U².
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Máy biến áp | U₂/U₁ = N₂/N₁ (lí tưởng)
+2) Ứng dụng | bếp từ, phanh điện từ, đàn guitar điện
+3) Dòng điện Foucault | dòng cảm ứng trong khối kim loại, gây tỏa nhiệt
+4) Tăng áp, hạ áp | N₂ > N₁ tăng áp; N₂ < N₁ hạ áp
+5) Truyền tải điện | tăng điện áp để giảm hao phí P_hp = P²R/(U²cos²φ)
+E: Máy biến áp – U₂/U₁ = N₂/N₁ (lí tưởng); Ứng dụng – bếp từ, phanh điện từ, đàn guitar điện; Dòng điện Foucault – dòng cảm ứng trong khối kim loại, gây tỏa nhiệt; Tăng áp, hạ áp – N₂ > N₁ tăng áp; N₂ < N₁ hạ áp; Truyền tải điện – tăng điện áp để giảm hao phí P_hp = P²R/(U²cos²φ).
+Q: tf | Đúng hay sai?
+a) Máy biến áp: U₂/U₁ = N₂/N₁ (lí tưởng). | Đ
+b) Dòng điện Foucault: N₂ > N₁ tăng áp; N₂ < N₁ hạ áp. | S
+c) Tăng áp, hạ áp: N₂ > N₁ tăng áp; N₂ < N₁ hạ áp. | Đ
+d) Truyền tải điện: dòng cảm ứng trong khối kim loại, gây tỏa nhiệt. | S
+E: Sửa lại – Dòng điện Foucault: dòng cảm ứng trong khối kim loại, gây tỏa nhiệt; Truyền tải điện: tăng điện áp để giảm hao phí P_hp = P²R/(U²cos²φ).
+Q: sa | Máy biến áp lí tưởng có N₁ = 20·N₂, điện áp sơ cấp 4 400 V. Tính điện áp thứ cấp (V).
+ANS: 220
+E: 4 400/20 = 220.
+Q: sa | Máy biến áp lí tưởng có N₁ = 5·N₂, điện áp sơ cấp 550 V. Tính điện áp thứ cấp (V).
+ANS: 110
+E: 550/5 = 110.
+
 ### Bài 19. Điện từ trường. Mô hình sóng điện từ
+// @soan
+> Maxwell tiên đoán sóng điện từ trên giấy, Hertz tìm thấy nó trong phòng thí nghiệm.
+MT: Nắm được: điện từ trường; mô hình sóng điện từ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Điện từ trường
+- Hai mặt **không tách rời** của một trường thống nhất.
+LT: 2. Mô hình sóng điện từ
+- Là **sóng ngang**; ba vectơ E⃗, B⃗, v⃗ tạo thành **tam diện thuận**.
+LT: 3. Ghi nhớ nhanh
+- **Từ trường biến thiên**: sinh ra điện trường xoáy.
+- **Điện trường biến thiên**: sinh ra từ trường.
+- **Điện từ trường**: điện trường và từ trường biến thiên liên hệ mật thiết, chuyển hóa lẫn nhau.
+- **Sóng điện từ**: E⃗ và B⃗ vuông góc với nhau và vuông góc phương truyền, cùng pha.
+- **Tốc độ**: c = 3·10⁸ m/s trong chân không.
+HINH: 12-khtn/vlb19-1.svg | Tóm tắt bằng hình: Từ trường biến thiên, Điện trường biến thiên, Điện từ trường, Sóng điện từ, Tốc độ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Từ trường biến thiên”? Nêu một ví dụ.
+B: Nhớ lại: Từ trường biến thiên – sinh ra điện trường xoáy.
+KQ: Từ trường biến thiên: sinh ra điện trường xoáy.
+GN: Từ trường biến thiên: sinh ra điện trường xoáy.
+GN: Điện trường biến thiên: sinh ra từ trường.
+GN: Điện từ trường: điện trường và từ trường biến thiên liên hệ mật thiết, chuyển hóa lẫn nhau.
+Q: mc | Trong sóng điện từ, E⃗ và B⃗ dao động
+A) ngược pha
+B) vuông pha
+C) cùng phương
+D) cùng pha, vuông góc với nhau *
+E: Tại mỗi điểm.
+Q: mc | Sóng điện từ truyền được trong
+A) chỉ trong không khí
+B) cả chân không và môi trường vật chất *
+C) chỉ trong chất rắn
+D) chỉ trong nước
+E: Khác sóng cơ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Từ trường biến thiên | sinh ra điện trường xoáy
+2) Tốc độ | c = 3·10⁸ m/s trong chân không
+3) Điện từ trường | điện trường và từ trường biến thiên liên hệ mật thiết, chuyển hóa lẫn nhau
+4) Sóng điện từ | E⃗ và B⃗ vuông góc với nhau và vuông góc phương truyền, cùng pha
+5) Điện trường biến thiên | sinh ra từ trường
+E: Từ trường biến thiên – sinh ra điện trường xoáy; Tốc độ – c = 3·10⁸ m/s trong chân không; Điện từ trường – điện trường và từ trường biến thiên liên hệ mật thiết, chuyển hóa lẫn nhau; Sóng điện từ – E⃗ và B⃗ vuông góc với nhau và vuông góc phương truyền, cùng pha; Điện trường biến thiên – sinh ra từ trường.
+Q: tf | Đúng hay sai?
+a) Sóng điện từ: E⃗ và B⃗ vuông góc với nhau và vuông góc phương truyền, cùng pha. | Đ
+b) Tốc độ: điện trường và từ trường biến thiên liên hệ mật thiết, chuyển hóa lẫn nhau. | S
+c) Điện từ trường: sinh ra điện trường xoáy. | S
+d) Từ trường biến thiên: sinh ra điện trường xoáy. | Đ
+E: Sửa lại – Tốc độ: c = 3·10⁸ m/s trong chân không; Điện từ trường: điện trường và từ trường biến thiên liên hệ mật thiết, chuyển hóa lẫn nhau.
+Q: sa | Sóng điện từ tần số 150 MHz có bước sóng trong chân không bao nhiêu mét?
+ANS: 2
+E: 3·10⁸/1,5·10⁸.
+
 ### Bài 20. Bài tập về từ trường
+// @soan
+> Tổng hợp bài tập về từ trường và cảm ứng điện từ.
+MT: Hệ thống hóa kiến thức: từ trường; lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ; từ thông. Hiện tượng cảm ứng điện từ; máy phát điện xoay chiều; ứng dụng hiện tượng cảm ứng điện từ.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Từ trường
+- **Tương tác từ**: nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện.
+- **Từ trường**: dạng vật chất tồn tại quanh nam châm, dòng điện.
+- **Đường sức từ**: đường cong khép kín, tiếp tuyến trùng hướng của từ trường.
+- **Chiều**: ra cực Bắc, vào cực Nam (ngoài nam châm).
+- **Quy tắc nắm tay phải**: xác định chiều đường sức từ của dòng điện.
+HINH: 12-khtn/vlb20-1.svg | Tóm tắt bằng hình: Tương tác từ, Từ trường, Đường sức từ, Chiều, Quy tắc nắm tay phải.
+LT: 2. Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ
+- **Lực từ**: F = B·I·L·sin θ.
+- **Quy tắc bàn tay trái**: đường sức hướng vào lòng bàn tay, ngón giữa chỉ chiều dòng điện, ngón cái chỉ chiều lực.
+- **Cảm ứng từ B**: đặc trưng cho từ trường về phương diện tác dụng lực, đơn vị tesla (T).
+- **F = 0**: khi dây song song với đường sức từ.
+- **Ứng dụng**: động cơ điện, loa.
+HINH: 12-khtn/vlb20-2.svg | Tóm tắt bằng hình: Lực từ, Quy tắc bàn tay trái, Cảm ứng từ B, F = 0, Ứng dụng.
+LT: 3. Từ thông. Hiện tượng cảm ứng điện từ
+- **Từ thông**: Φ = B·S·cos α (weber, Wb).
+- **Hiện tượng cảm ứng điện từ**: từ thông qua mạch kín biến thiên thì xuất hiện dòng điện cảm ứng.
+- **Suất điện động cảm ứng**: ∣e_c∣ = N·∣ΔΦ/Δt∣.
+- **Định luật Lenz**: dòng điện cảm ứng có từ trường chống lại sự biến thiên từ thông ban đầu.
+- **α**: góc giữa cảm ứng từ và pháp tuyến của mặt S.
+HINH: 12-khtn/vlb20-3.svg | Tóm tắt bằng hình: Từ thông, Hiện tượng cảm ứng điện từ, Suất điện động cảm ứng, Định luật Lenz, α.
+LT: 4. Máy phát điện xoay chiều
+- **Máy phát điện xoay chiều**: dựa trên hiện tượng cảm ứng điện từ.
+- **Phần cảm**: nam châm tạo từ trường.
+- **Phần ứng**: các cuộn dây xuất hiện suất điện động.
+- **Suất điện động**: e = E₀·cos(ωt + φ), E₀ = N·B·S·ω.
+- **Giá trị hiệu dụng**: I = I₀/√2, U = U₀/√2.
+LT: 5. Ứng dụng hiện tượng cảm ứng điện từ
+- **Máy biến áp**: U₂/U₁ = N₂/N₁ (lí tưởng).
+- **Tăng áp, hạ áp**: N₂ > N₁ tăng áp; N₂ < N₁ hạ áp.
+- **Truyền tải điện**: tăng điện áp để giảm hao phí P_hp = P²R/(U²cos²φ).
+- **Dòng điện Foucault**: dòng cảm ứng trong khối kim loại, gây tỏa nhiệt.
+- **Ứng dụng**: bếp từ, phanh điện từ, đàn guitar điện.
+DB: Dạng 1. Từ trường
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Từ thông. Hiện tượng cảm ứng điện từ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Máy phát điện xoay chiều
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Tương tác từ”? Nêu một ví dụ.
+B: Nhớ lại: Tương tác từ – nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện.
+KQ: Tương tác từ: nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện.
+VD: Dây 20 cm, I = 5 A vuông góc với B = 0,1 T. Tính F.
+B: 0,1·5·0,2.
+KQ: 0,1 N.
+VD: Khung 100 vòng, S = 0,02 m², B vuông góc mặt khung giảm từ 0,5 T về 0 trong 0,1 s. Tính suất điện động.
+B: ΔΦ = 0,01 Wb mỗi vòng; e = 100·0,01/0,1.
+KQ: 10 V.
+GN: Tương tác từ: nam châm – nam châm, nam châm – dòng điện, dòng điện – dòng điện.
+GN: Lực từ: F = B·I·L·sin θ.
+GN: Từ thông: Φ = B·S·cos α (weber, Wb).
+GN: Máy phát điện xoay chiều: dựa trên hiện tượng cảm ứng điện từ.
+Q: mc | Đường sức từ có đặc điểm
+A) bắt đầu ở điện tích dương
+B) là đường cong khép kín *
+C) cắt nhau
+D) là đường thẳng
+E: Khác đường sức điện.
+Q: tf | Đúng hay sai?
+a) F = 0: đặc trưng cho từ trường về phương diện tác dụng lực, đơn vị tesla (T). | S
+b) Lực từ: F = B·I·L·sin θ. | Đ
+c) Ứng dụng: động cơ điện, loa. | Đ
+d) Quy tắc bàn tay trái: khi dây song song với đường sức từ. | S
+E: Sửa lại – F = 0: khi dây song song với đường sức từ; Quy tắc bàn tay trái: đường sức hướng vào lòng bàn tay, ngón giữa chỉ chiều dòng điện, ngón cái chỉ chiều lực.
+Q: sa | Cuộn dây 200 vòng, từ thông qua mỗi vòng biến thiên 2 mWb trong 0,1 s. Tính độ lớn suất điện động cảm ứng (V).
+ANS: 4
+E: 200 · 0,002/0,1 = 4.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phần cảm | nam châm tạo từ trường
+2) Tần số | f = n·p (n vòng/s, p cặp cực)
+3) Phần ứng | các cuộn dây xuất hiện suất điện động
+4) Giá trị hiệu dụng | I = I₀/√2, U = U₀/√2
+5) Máy phát điện xoay chiều | dựa trên hiện tượng cảm ứng điện từ
+E: Phần cảm – nam châm tạo từ trường; Tần số – f = n·p (n vòng/s, p cặp cực); Phần ứng – các cuộn dây xuất hiện suất điện động; Giá trị hiệu dụng – I = I₀/√2, U = U₀/√2; Máy phát điện xoay chiều – dựa trên hiện tượng cảm ứng điện từ.
+Q: mc | Tăng điện áp truyền tải lên 10 lần thì công suất hao phí giảm
+A) 10 lần
+B) 100 lần *
+C) 20 lần
+D) 1 000 lần
+E: Tỉ lệ nghịch với U².
+Q: sa | Hai cực cùng tên của hai nam châm đặt gần nhau thì hút hay đẩy?
+ANS: đẩy || đẩy nhau
+E: Khác tên thì hút.
+Q: mc | Lực từ lớn nhất khi dây dẫn
+A) song song với đường sức từ
+B) tạo góc 30°
+C) vuông góc với đường sức từ *
+D) không có dòng điện
+E: sin θ = 1.
+Q: tf | Đúng hay sai?
+a) Định luật Lenz: dòng điện cảm ứng có từ trường chống lại sự biến thiên từ thông ban đầu. | Đ
+b) Từ thông: dòng điện cảm ứng có từ trường chống lại sự biến thiên từ thông ban đầu. | S
+c) Hiện tượng cảm ứng điện từ: Φ = B·S·cos α (weber, Wb). | S
+d) α: góc giữa cảm ứng từ và pháp tuyến của mặt S. | Đ
+E: Sửa lại – Từ thông: Φ = B·S·cos α (weber, Wb); Hiện tượng cảm ứng điện từ: từ thông qua mạch kín biến thiên thì xuất hiện dòng điện cảm ứng.
+Q: sa | Rotor có 1 cặp cực quay 5 vòng/s. Tính tần số dòng điện (Hz).
+ANS: 5
+E: 5 · 1 = 5.
+
 ## Chương IV. Vật lí hạt nhân và phóng xạ
 ### Bài 21. Cấu trúc hạt nhân
+// @soan
+> Nếu nguyên tử to bằng sân vận động thì hạt nhân chỉ như hạt đậu ở giữa sân.
+MT: Nắm được: hiện tượng tán xạ hạt α; mô hình hạt nhân.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hiện tượng tán xạ hạt α
+- Hầu hết hạt α **đi thẳng**; rất ít hạt bị lệch góc lớn ⇒ nguyên tử **rỗng**, hạt nhân nhỏ, mang điện dương.
+LT: 2. Mô hình hạt nhân
+- Điện tích hạt nhân: **+Ze**.
+LT: 3. Ghi nhớ nhanh
+- **Thí nghiệm Rutherford**: hạt α bắn vào lá vàng: phát hiện hạt nhân.
+- **Hạt nhân**: gồm Z proton và N neutron (nucleon), A = Z + N.
+- **Kí hiệu**: X với A ở trên, Z ở dưới.
+- **Đồng vị**: cùng Z, khác N.
+- **Bán kính hạt nhân**: R ≈ 1,2·10⁻¹⁵·A^(1/3) m.
+- **Khối lượng**: 1 amu = 1,66·10⁻²⁷ kg = 931,5 MeV/c².
+HINH: 12-khtn/vlb21-1.svg | Tóm tắt bằng hình: Thí nghiệm Rutherford, Hạt nhân, Kí hiệu, Đồng vị, Bán kính hạt nhân, Khối lượng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hạt nhân ²³⁵U (Z = 92) có bao nhiêu neutron?
+B: N = 235 − 92.
+KQ: 143.
+GN: Thí nghiệm Rutherford: hạt α bắn vào lá vàng: phát hiện hạt nhân.
+GN: Hạt nhân: gồm Z proton và N neutron (nucleon), A = Z + N.
+GN: Kí hiệu: X với A ở trên, Z ở dưới.
+Q: mc | Hai hạt nhân đồng vị có cùng
+A) số proton *
+B) số neutron
+C) số nucleon
+D) khối lượng
+E: Cùng Z.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Khối lượng | 1 amu = 1,66·10⁻²⁷ kg = 931,5 MeV/c²
+2) Thí nghiệm Rutherford | hạt α bắn vào lá vàng: phát hiện hạt nhân
+3) Kí hiệu | X với A ở trên, Z ở dưới
+4) Hạt nhân | gồm Z proton và N neutron (nucleon), A = Z + N
+5) Đồng vị | cùng Z, khác N
+E: Khối lượng – 1 amu = 1,66·10⁻²⁷ kg = 931,5 MeV/c²; Thí nghiệm Rutherford – hạt α bắn vào lá vàng: phát hiện hạt nhân; Kí hiệu – X với A ở trên, Z ở dưới; Hạt nhân – gồm Z proton và N neutron (nucleon), A = Z + N; Đồng vị – cùng Z, khác N.
+Q: tf | Đúng hay sai?
+a) Bán kính hạt nhân: R ≈ 1,2·10⁻¹⁵·A^(1/3) m. | Đ
+b) Hạt nhân: R ≈ 1,2·10⁻¹⁵·A^(1/3) m. | S
+c) Đồng vị: cùng Z, khác N. | Đ
+d) Thí nghiệm Rutherford: gồm Z proton và N neutron (nucleon), A = Z + N. | S
+E: Sửa lại – Hạt nhân: gồm Z proton và N neutron (nucleon), A = Z + N; Thí nghiệm Rutherford: hạt α bắn vào lá vàng: phát hiện hạt nhân.
+Q: sa | Hạt nhân có 177 nucleon, trong đó có 81 proton. Tính số neutron.
+ANS: 96
+E: 177 − 81 = 96.
+Q: sa | Hạt nhân có 176 nucleon, trong đó có 72 proton. Tính số neutron.
+ANS: 104
+E: 176 − 72 = 104.
+
 ### Bài 22. Phản ứng hạt nhân và năng lượng liên kết
+// @soan
+> E = mc²: công thức nổi tiếng nhất thế giới giải thích năng lượng của Mặt Trời.
+MT: Nắm được: phản ứng hạt nhân; năng lượng liên kết, phân hạch và tổng hợp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phản ứng hạt nhân
+- Bảo toàn: **điện tích, số nucleon, năng lượng, động lượng**.
+LT: 2. Năng lượng liên kết, phân hạch và tổng hợp
+- Hạt nhân có A từ 50 đến 80 **bền nhất** (≈ 8,8 MeV/nucleon).
+LT: 3. Ghi nhớ nhanh
+- **Phản ứng hạt nhân**: quá trình biến đổi hạt nhân, bảo toàn Z và A.
+- **Hệ thức Einstein**: E = m·c².
+- **Độ hụt khối**: Δm = Z·m_p + N·m_n − m_X.
+- **Năng lượng liên kết**: W_lk = Δm·c².
+- **Năng lượng liên kết riêng**: W_lk/A: càng lớn hạt nhân càng bền.
+- **Phân hạch, nhiệt hạch**: hạt nhân nặng vỡ; hai hạt nhẹ kết hợp – đều tỏa năng lượng.
+HINH: 12-khtn/vlb22-1.svg | Tóm tắt bằng hình: Phản ứng hạt nhân, Hệ thức Einstein, Độ hụt khối, Năng lượng liên kết, Năng lượng liên kết riêng, Phân hạch, nhiệt hạch.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hạt nhân He (A = 4) có Δm = 0,0304 amu. Tính W_lk và W_lk riêng.
+B: 0,0304·931,5 ≈ 28,3 MeV; 28,3/4.
+KQ: 28,3 MeV; ≈ 7,1 MeV/nucleon.
+GN: Phản ứng hạt nhân: quá trình biến đổi hạt nhân, bảo toàn Z và A.
+GN: Hệ thức Einstein: E = m·c².
+GN: Độ hụt khối: Δm = Z·m_p + N·m_n − m_X.
+Q: mc | Nguồn năng lượng của Mặt Trời là phản ứng
+A) phân hạch
+B) tổng hợp hạt nhân (nhiệt hạch) *
+C) cháy hydrogen với oxygen
+D) phóng xạ α
+E: Hydrogen thành helium.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Năng lượng liên kết riêng | W_lk/A: càng lớn hạt nhân càng bền
+2) Phân hạch, nhiệt hạch | hạt nhân nặng vỡ; hai hạt nhẹ kết hợp – đều tỏa năng lượng
+3) Năng lượng liên kết | W_lk = Δm·c²
+4) Độ hụt khối | Δm = Z·m_p + N·m_n − m_X
+5) Phản ứng hạt nhân | quá trình biến đổi hạt nhân, bảo toàn Z và A
+E: Năng lượng liên kết riêng – W_lk/A: càng lớn hạt nhân càng bền; Phân hạch, nhiệt hạch – hạt nhân nặng vỡ; hai hạt nhẹ kết hợp – đều tỏa năng lượng; Năng lượng liên kết – W_lk = Δm·c²; Độ hụt khối – Δm = Z·m_p + N·m_n − m_X; Phản ứng hạt nhân – quá trình biến đổi hạt nhân, bảo toàn Z và A.
+Q: tf | Đúng hay sai?
+a) Năng lượng liên kết: W_lk = Δm·c². | Đ
+b) Năng lượng liên kết riêng: W_lk = Δm·c². | S
+c) Phản ứng hạt nhân: hạt nhân nặng vỡ; hai hạt nhẹ kết hợp – đều tỏa năng lượng. | S
+d) Phân hạch, nhiệt hạch: hạt nhân nặng vỡ; hai hạt nhẹ kết hợp – đều tỏa năng lượng. | Đ
+E: Sửa lại – Năng lượng liên kết riêng: W_lk/A: càng lớn hạt nhân càng bền; Phản ứng hạt nhân: quá trình biến đổi hạt nhân, bảo toàn Z và A.
+Q: sa | Hạt nhân có 34 nucleon, năng lượng liên kết riêng 7 MeV/nucleon. Tính năng lượng liên kết (MeV).
+ANS: 238
+E: 34 · 7 = 238.
+Q: sa | Trong phản ứng ²H + ³H → ⁴He + X, hạt X có số khối bằng bao nhiêu?
+ANS: 1
+E: 2 + 3 = 4 + 1: neutron.
+
 ### Bài 23. Hiện tượng phóng xạ
+// @soan
+> Đồng hồ carbon-14 giúp đọc tuổi của xác ướp nghìn năm.
+MT: Nắm được: hiện tượng phóng xạ; định luật phóng xạ, độ phóng xạ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hiện tượng phóng xạ
+- **Tự phát, ngẫu nhiên**, không phụ thuộc nhiệt độ, áp suất.
+LT: 2. Định luật phóng xạ, độ phóng xạ
+- Sau mỗi chu kì T, số hạt nhân còn lại **một nửa**.
+HINH: 12-khtn/vlb23-1.svg | Số hạt nhân còn lại giảm theo hàm số mũ.
+LT: 3. Ghi nhớ nhanh
+- **Phóng xạ**: hạt nhân không bền tự phát phân rã, phát tia phóng xạ.
+- **Tia α**: hạt nhân ⁴He, ion hóa mạnh, đâm xuyên yếu.
+- **Tia β**: electron (β⁻) hoặc positron (β⁺).
+- **Tia γ**: sóng điện từ, đâm xuyên rất mạnh.
+- **Định luật phóng xạ**: N = N₀·2^(−t/T) = N₀·e^(−λt).
+- **Chu kì bán rã**: T = ln 2/λ.
+- **Độ phóng xạ**: H = λ·N, đơn vị Bq.
+HINH: 12-khtn/vlb23-2.svg | Tóm tắt bằng hình: Phóng xạ, Tia α, Tia β, Tia γ, Định luật phóng xạ, Chu kì bán rã.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Chất phóng xạ có T = 8 ngày, ban đầu 100 g. Sau 24 ngày còn bao nhiêu?
+B: 24/8 = 3 chu kì: 100/8.
+KQ: 12,5 g.
+GN: Phóng xạ: hạt nhân không bền tự phát phân rã, phát tia phóng xạ.
+GN: Tia α: hạt nhân ⁴He, ion hóa mạnh, đâm xuyên yếu.
+GN: Tia β: electron (β⁻) hoặc positron (β⁺).
+Q: mc | Tia phóng xạ bị lệch nhiều nhất trong điện trường là
+A) tia α
+B) tia β *
+C) tia γ
+D) tia X
+E: Electron có khối lượng rất nhỏ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tia γ | sóng điện từ, đâm xuyên rất mạnh
+2) Tia α | hạt nhân ⁴He, ion hóa mạnh, đâm xuyên yếu
+3) Phóng xạ | hạt nhân không bền tự phát phân rã, phát tia phóng xạ
+4) Độ phóng xạ | H = λ·N, đơn vị Bq
+5) Chu kì bán rã | T = ln 2/λ
+E: Tia γ – sóng điện từ, đâm xuyên rất mạnh; Tia α – hạt nhân ⁴He, ion hóa mạnh, đâm xuyên yếu; Phóng xạ – hạt nhân không bền tự phát phân rã, phát tia phóng xạ; Độ phóng xạ – H = λ·N, đơn vị Bq; Chu kì bán rã – T = ln 2/λ.
+Q: tf | Đúng hay sai?
+a) Định luật phóng xạ: N = N₀·2^(−t/T) = N₀·e^(−λt). | Đ
+b) Tia γ: T = ln 2/λ. | S
+c) Tia α: hạt nhân không bền tự phát phân rã, phát tia phóng xạ. | S
+d) Độ phóng xạ: H = λ·N, đơn vị Bq. | Đ
+E: Sửa lại – Tia γ: sóng điện từ, đâm xuyên rất mạnh; Tia α: hạt nhân ⁴He, ion hóa mạnh, đâm xuyên yếu.
+Q: sa | Mẫu chất phóng xạ có khối lượng 64 g, chu kì bán rã 10 ngày. Sau 20 ngày còn lại bao nhiêu gam?
+ANS: 16
+E: 64/2 mũ 2 = 16.
+Q: sa | Mẫu chất phóng xạ có khối lượng 64 g, chu kì bán rã 5 ngày. Sau 15 ngày còn lại bao nhiêu gam?
+ANS: 8
+E: 64/2 mũ 3 = 8.
+
 ### Bài 24. Công nghiệp hạt nhân
+// @soan
+> Từ điện hạt nhân, xạ trị ung thư đến chiếu xạ thực phẩm.
+MT: Nắm được: nhà máy điện hạt nhân; ứng dụng khác, an toàn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nhà máy điện hạt nhân
+- Ưu: năng lượng lớn, ít phát thải CO₂. Hạn chế: **chất thải phóng xạ**, nguy cơ sự cố.
+HINH: 12-khtn/vlb24-1.svg | Nguyên tắc hoạt động của nhà máy điện hạt nhân.
+LT: 2. Ứng dụng khác, an toàn
+- Biển cảnh báo phóng xạ: ba cánh **đen trên nền vàng**.
+LT: 3. Ghi nhớ nhanh
+- **Nhà máy điện hạt nhân**: dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát.
+- **Thanh điều khiển**: hấp thụ neutron để điều khiển phản ứng (cadmi, bo).
+- **Y học**: xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET).
+- **Nông nghiệp**: chiếu xạ bảo quản, tạo giống đột biến.
+- **An toàn phóng xạ**: giảm thời gian, tăng khoảng cách, che chắn.
+HINH: 12-khtn/vlb24-2.svg | Tóm tắt bằng hình: Nhà máy điện hạt nhân, Thanh điều khiển, Y học, Nông nghiệp, An toàn phóng xạ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhà máy điện hạt nhân”? Nêu một ví dụ.
+B: Nhớ lại: Nhà máy điện hạt nhân – dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát.
+KQ: Nhà máy điện hạt nhân: dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát.
+GN: Nhà máy điện hạt nhân: dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát.
+GN: Thanh điều khiển: hấp thụ neutron để điều khiển phản ứng (cadmi, bo).
+GN: Y học: xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET).
+Q: mc | Vai trò của thanh điều khiển là
+A) tăng số neutron
+B) hấp thụ neutron *
+C) làm mát lò
+D) tạo ra uranium
+E: Giữ phản ứng ở mức ổn định.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nông nghiệp | chiếu xạ bảo quản, tạo giống đột biến
+2) Thanh điều khiển | hấp thụ neutron để điều khiển phản ứng (cadmi, bo)
+3) An toàn phóng xạ | giảm thời gian, tăng khoảng cách, che chắn
+4) Nhà máy điện hạt nhân | dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát
+5) Y học | xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET)
+E: Nông nghiệp – chiếu xạ bảo quản, tạo giống đột biến; Thanh điều khiển – hấp thụ neutron để điều khiển phản ứng (cadmi, bo); An toàn phóng xạ – giảm thời gian, tăng khoảng cách, che chắn; Nhà máy điện hạt nhân – dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát; Y học – xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET).
+Q: tf | Đúng hay sai?
+a) An toàn phóng xạ: xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET). | S
+b) Nhà máy điện hạt nhân: hấp thụ neutron để điều khiển phản ứng (cadmi, bo). | S
+c) Y học: xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET). | Đ
+d) Nông nghiệp: chiếu xạ bảo quản, tạo giống đột biến. | Đ
+E: Sửa lại – An toàn phóng xạ: giảm thời gian, tăng khoảng cách, che chắn; Nhà máy điện hạt nhân: dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát.
+Q: sa | Ba nguyên tắc an toàn: giảm thời gian tiếp xúc, tăng khoảng cách và sử dụng vật … Điền từ.
+ANS: che chắn
+E: Chì, bê tông.
+Q: ord | Sắp xếp theo đúng thứ tự – Nguyên tắc hoạt động của nhà máy điện hạt nhân:
+1) Phản ứng phân hạch tỏa nhiệt trong lò
+2) Nhiệt làm nước thành hơi áp suất cao
+3) Hơi làm quay tua-bin
+4) Tua-bin làm quay máy phát điện
+E: Nhiệt – cơ – điện.
+
 ### Bài 25. Bài tập về vật lí hạt nhân
+// @soan
+> Tổng hợp bài tập về vật lí hạt nhân.
+MT: Hệ thống hóa kiến thức: cấu trúc hạt nhân; phản ứng hạt nhân và năng lượng liên kết; hiện tượng phóng xạ; công nghiệp hạt nhân.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Cấu trúc hạt nhân
+- **Thí nghiệm Rutherford**: hạt α bắn vào lá vàng: phát hiện hạt nhân.
+- **Hạt nhân**: gồm Z proton và N neutron (nucleon), A = Z + N.
+- **Kí hiệu**: X với A ở trên, Z ở dưới.
+- **Đồng vị**: cùng Z, khác N.
+- **Bán kính hạt nhân**: R ≈ 1,2·10⁻¹⁵·A^(1/3) m.
+HINH: 12-khtn/vlb25-1.svg | Tóm tắt bằng hình: Thí nghiệm Rutherford, Hạt nhân, Kí hiệu, Đồng vị, Bán kính hạt nhân, Khối lượng.
+LT: 2. Phản ứng hạt nhân và năng lượng liên kết
+- **Phản ứng hạt nhân**: quá trình biến đổi hạt nhân, bảo toàn Z và A.
+- **Hệ thức Einstein**: E = m·c².
+- **Độ hụt khối**: Δm = Z·m_p + N·m_n − m_X.
+- **Năng lượng liên kết**: W_lk = Δm·c².
+- **Năng lượng liên kết riêng**: W_lk/A: càng lớn hạt nhân càng bền.
+HINH: 12-khtn/vlb25-2.svg | Tóm tắt bằng hình: Phản ứng hạt nhân, Hệ thức Einstein, Độ hụt khối, Năng lượng liên kết, Năng lượng liên kết riêng, Phân hạch, nhiệt hạch.
+LT: 3. Hiện tượng phóng xạ
+- **Phóng xạ**: hạt nhân không bền tự phát phân rã, phát tia phóng xạ.
+- **Tia α**: hạt nhân ⁴He, ion hóa mạnh, đâm xuyên yếu.
+- **Tia β**: electron (β⁻) hoặc positron (β⁺).
+- **Tia γ**: sóng điện từ, đâm xuyên rất mạnh.
+- **Định luật phóng xạ**: N = N₀·2^(−t/T) = N₀·e^(−λt).
+HINH: 12-khtn/vlb25-3.svg | Tóm tắt bằng hình: Phóng xạ, Tia α, Tia β, Tia γ, Định luật phóng xạ, Chu kì bán rã.
+LT: 4. Công nghiệp hạt nhân
+- **Nhà máy điện hạt nhân**: dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát.
+- **Thanh điều khiển**: hấp thụ neutron để điều khiển phản ứng (cadmi, bo).
+- **Y học**: xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET).
+- **Nông nghiệp**: chiếu xạ bảo quản, tạo giống đột biến.
+- **An toàn phóng xạ**: giảm thời gian, tăng khoảng cách, che chắn.
+DB: Dạng 1. Cấu trúc hạt nhân
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Phản ứng hạt nhân và năng lượng liên kết
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Hiện tượng phóng xạ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Công nghiệp hạt nhân
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Hạt nhân ²³⁵U (Z = 92) có bao nhiêu neutron?
+B: N = 235 − 92.
+KQ: 143.
+VD: Hạt nhân He (A = 4) có Δm = 0,0304 amu. Tính W_lk và W_lk riêng.
+B: 0,0304·931,5 ≈ 28,3 MeV; 28,3/4.
+KQ: 28,3 MeV; ≈ 7,1 MeV/nucleon.
+VD: Chất phóng xạ có T = 8 ngày, ban đầu 100 g. Sau 24 ngày còn bao nhiêu?
+B: 24/8 = 3 chu kì: 100/8.
+KQ: 12,5 g.
+GN: Thí nghiệm Rutherford: hạt α bắn vào lá vàng: phát hiện hạt nhân.
+GN: Phản ứng hạt nhân: quá trình biến đổi hạt nhân, bảo toàn Z và A.
+GN: Phóng xạ: hạt nhân không bền tự phát phân rã, phát tia phóng xạ.
+GN: Nhà máy điện hạt nhân: dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát.
+Q: mc | Hai hạt nhân đồng vị có cùng
+A) số proton *
+B) số neutron
+C) số nucleon
+D) khối lượng
+E: Cùng Z.
+Q: tf | Đúng hay sai?
+a) Năng lượng liên kết: W_lk = Δm·c². | Đ
+b) Năng lượng liên kết riêng: W_lk = Δm·c². | S
+c) Phản ứng hạt nhân: hạt nhân nặng vỡ; hai hạt nhẹ kết hợp – đều tỏa năng lượng. | S
+d) Phân hạch, nhiệt hạch: hạt nhân nặng vỡ; hai hạt nhẹ kết hợp – đều tỏa năng lượng. | Đ
+E: Sửa lại – Năng lượng liên kết riêng: W_lk/A: càng lớn hạt nhân càng bền; Phản ứng hạt nhân: quá trình biến đổi hạt nhân, bảo toàn Z và A.
+Q: sa | Mẫu chất phóng xạ có khối lượng 64 g, chu kì bán rã 10 ngày. Sau 20 ngày còn lại bao nhiêu gam?
+ANS: 16
+E: 64/2 mũ 2 = 16.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nông nghiệp | chiếu xạ bảo quản, tạo giống đột biến
+2) Thanh điều khiển | hấp thụ neutron để điều khiển phản ứng (cadmi, bo)
+3) An toàn phóng xạ | giảm thời gian, tăng khoảng cách, che chắn
+4) Nhà máy điện hạt nhân | dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát
+5) Y học | xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET)
+E: Nông nghiệp – chiếu xạ bảo quản, tạo giống đột biến; Thanh điều khiển – hấp thụ neutron để điều khiển phản ứng (cadmi, bo); An toàn phóng xạ – giảm thời gian, tăng khoảng cách, che chắn; Nhà máy điện hạt nhân – dùng nhiệt từ phản ứng phân hạch dây chuyền có kiểm soát; Y học – xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET).
+Q: mc | Nguồn năng lượng của Mặt Trời là phản ứng
+A) phân hạch
+B) tổng hợp hạt nhân (nhiệt hạch) *
+C) cháy hydrogen với oxygen
+D) phóng xạ α
+E: Hydrogen thành helium.
+Q: sa | Hạt nhân có 34 nucleon, năng lượng liên kết riêng 7 MeV/nucleon. Tính năng lượng liên kết (MeV).
+ANS: 238
+E: 34 · 7 = 238.
+Q: ord | Sắp xếp theo đúng thứ tự – Nguyên tắc hoạt động của nhà máy điện hạt nhân:
+1) Phản ứng phân hạch tỏa nhiệt trong lò
+2) Nhiệt làm nước thành hơi áp suất cao
+3) Hơi làm quay tua-bin
+4) Tua-bin làm quay máy phát điện
+E: Nhiệt – cơ – điện.
+Q: mc | Vai trò của thanh điều khiển là
+A) tăng số neutron
+B) hấp thụ neutron *
+C) làm mát lò
+D) tạo ra uranium
+E: Giữ phản ứng ở mức ổn định.
+Q: tf | Đúng hay sai?
+a) Bán kính hạt nhân: R ≈ 1,2·10⁻¹⁵·A^(1/3) m. | Đ
+b) Hạt nhân: R ≈ 1,2·10⁻¹⁵·A^(1/3) m. | S
+c) Đồng vị: cùng Z, khác N. | Đ
+d) Thí nghiệm Rutherford: gồm Z proton và N neutron (nucleon), A = Z + N. | S
+E: Sửa lại – Hạt nhân: gồm Z proton và N neutron (nucleon), A = Z + N; Thí nghiệm Rutherford: hạt α bắn vào lá vàng: phát hiện hạt nhân.
+
 # 12 | khtn | Hóa học 12
 ## Chương 1. Ester – Lipid
 ### Bài 1. Ester – Lipid
+// @soan
+> Mùi chuối, mùi dứa, dầu ăn, bơ: cùng thuộc họ ester và lipid.
+MT: Nắm được: ester; lipid – chất béo.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Ester
+- Nhiệt độ sôi **thấp hơn** acid, alcohol cùng phân tử khối vì không có liên kết hydrogen giữa các phân tử.
+LT: 2. Lipid – chất béo
+- Acid béo: palmitic C₁₅H₃₁COOH, stearic C₁₇H₃₅COOH, oleic C₁₇H₃₃COOH.
+LT: 3. Ghi nhớ nhanh
+- **Ester**: thay –OH của nhóm –COOH bằng –OR': RCOOR'.
+- **Danh pháp**: tên gốc R' + tên gốc acid (đuôi ate): ethyl acetate.
+- **Thủy phân trong acid**: thuận nghịch, tạo acid và alcohol.
+- **Xà phòng hóa**: thủy phân trong kiềm, một chiều.
+- **Chất béo**: triester của glycerol với acid béo.
+- **Hydrogen hóa**: chuyển dầu lỏng thành chất béo rắn.
+- **Acid béo omega-3, omega-6**: tốt cho tim mạch.
+HINH: 12-khtn/hhb1-1.svg | Tóm tắt bằng hình: Ester, Danh pháp, Thủy phân trong acid, Xà phòng hóa, Chất béo, Hydrogen hóa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Xà phòng hóa 8,8 g ethyl acetate (M = 88) bằng NaOH dư. Tính khối lượng muối (M = 82).
+B: 0,1 mol CH₃COONa.
+KQ: 8,2 g.
+GN: Ester: thay –OH của nhóm –COOH bằng –OR': RCOOR'.
+GN: Danh pháp: tên gốc R' + tên gốc acid (đuôi ate): ethyl acetate.
+GN: Thủy phân trong acid: thuận nghịch, tạo acid và alcohol.
+Q: mc | CH₃COOCH₃ có tên là
+A) ethyl acetate
+B) methyl formate
+C) ethyl formate
+D) methyl acetate *
+E: Gốc CH₃ và acid acetic.
+Q: mc | Thủy phân chất béo luôn thu được
+A) ethanol
+B) glucose
+C) methanol
+D) glycerol *
+E: C₃H₅(OH)₃.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Acid béo omega-3, omega-6 | tốt cho tim mạch
+2) Thủy phân trong acid | thuận nghịch, tạo acid và alcohol
+3) Ester | thay –OH của nhóm –COOH bằng –OR': RCOOR'
+4) Xà phòng hóa | thủy phân trong kiềm, một chiều
+5) Danh pháp | tên gốc R' + tên gốc acid (đuôi ate): ethyl acetate
+E: Acid béo omega-3, omega-6 – tốt cho tim mạch; Thủy phân trong acid – thuận nghịch, tạo acid và alcohol; Ester – thay –OH của nhóm –COOH bằng –OR': RCOOR'; Xà phòng hóa – thủy phân trong kiềm, một chiều; Danh pháp – tên gốc R' + tên gốc acid (đuôi ate): ethyl acetate.
+Q: tf | Đúng hay sai?
+a) Hydrogen hóa: chuyển dầu lỏng thành chất béo rắn. | Đ
+b) Danh pháp: tên gốc R' + tên gốc acid (đuôi ate): ethyl acetate. | Đ
+c) Acid béo omega-3, omega-6: thủy phân trong kiềm, một chiều. | S
+d) Ester: triester của glycerol với acid béo. | S
+E: Sửa lại – Acid béo omega-3, omega-6: tốt cho tim mạch; Ester: thay –OH của nhóm –COOH bằng –OR': RCOOR'.
+Q: sa | C₄H₈O₂ có bao nhiêu đồng phân ester?
+ANS: 4
+E: HCOOC₃H₇ (2), CH₃COOC₂H₅, C₂H₅COOCH₃.
+
 ### Bài 2. Xà phòng và chất giặt rửa
+// @soan
+> Một đầu yêu nước, một đầu yêu dầu: bí quyết làm sạch của xà phòng.
+MT: Nắm được: khái niệm, cấu tạo; sản xuất và sử dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, cấu tạo
+- Đuôi kị nước thâm nhập vết bẩn dầu mỡ, đầu ưa nước kéo ra nước.
+HINH: 12-khtn/hhb2-1.svg | Các bước nấu xà phòng.
+LT: 2. Sản xuất và sử dụng
+- Từ **chất béo** (xà phòng) hoặc **dầu mỏ**.
+LT: 3. Ghi nhớ nhanh
+- **Xà phòng**: hỗn hợp muối sodium (potassium) của acid béo và phụ gia.
+- **Chất giặt rửa tổng hợp**: muối sodium alkylsulfate, alkylbenzene sulfonate….
+- **Cấu tạo**: đầu ưa nước và đuôi kị nước.
+- **Nước cứng**: xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng.
+- **Chất giặt rửa tự nhiên**: bồ kết, bồ hòn.
+HINH: 12-khtn/hhb2-2.svg | Tóm tắt bằng hình: Xà phòng, Chất giặt rửa tổng hợp, Cấu tạo, Nước cứng, Chất giặt rửa tự nhiên.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Xà phòng”? Nêu một ví dụ.
+B: Nhớ lại: Xà phòng – hỗn hợp muối sodium (potassium) của acid béo và phụ gia.
+KQ: Xà phòng: hỗn hợp muối sodium (potassium) của acid béo và phụ gia.
+GN: Xà phòng: hỗn hợp muối sodium (potassium) của acid béo và phụ gia.
+GN: Chất giặt rửa tổng hợp: muối sodium alkylsulfate, alkylbenzene sulfonate….
+GN: Cấu tạo: đầu ưa nước và đuôi kị nước.
+Q: mc | Giặt bằng xà phòng trong nước cứng kém hiệu quả vì
+A) nước quá lạnh
+B) xà phòng bay hơi
+C) tạo kết tủa với Ca²⁺, Mg²⁺ *
+D) nước có acid
+E: (C₁₇H₃₅COO)₂Ca không tan.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chất giặt rửa tự nhiên | bồ kết, bồ hòn
+2) Nước cứng | xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng
+3) Xà phòng | hỗn hợp muối sodium (potassium) của acid béo và phụ gia
+4) Chất giặt rửa tổng hợp | muối sodium alkylsulfate, alkylbenzene sulfonate…
+5) Cấu tạo | đầu ưa nước và đuôi kị nước
+E: Chất giặt rửa tự nhiên – bồ kết, bồ hòn; Nước cứng – xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng; Xà phòng – hỗn hợp muối sodium (potassium) của acid béo và phụ gia; Chất giặt rửa tổng hợp – muối sodium alkylsulfate, alkylbenzene sulfonate…; Cấu tạo – đầu ưa nước và đuôi kị nước.
+Q: tf | Đúng hay sai?
+a) Chất giặt rửa tự nhiên: xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng. | S
+b) Chất giặt rửa tổng hợp: muối sodium alkylsulfate, alkylbenzene sulfonate…. | Đ
+c) Xà phòng: hỗn hợp muối sodium (potassium) của acid béo và phụ gia. | Đ
+d) Nước cứng: bồ kết, bồ hòn. | S
+E: Sửa lại – Chất giặt rửa tự nhiên: bồ kết, bồ hòn; Nước cứng: xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng.
+Q: sa | Phần nào của phân tử xà phòng hòa tan trong dầu mỡ: đầu ưa nước hay đuôi kị nước?
+ANS: đuôi kị nước
+E: Gốc hydrocarbon dài.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước nấu xà phòng:
+1) Đun chất béo với dung dịch NaOH, khuấy đều
+2) Thêm dung dịch NaCl bão hòa
+3) Để nguội, xà phòng nổi lên trên
+4) Vớt, ép khuôn
+E: NaCl làm xà phòng tách ra.
+
 ### Bài 3. Ôn tập chương 1
+// @soan
+> Hệ thống ester, lipid, xà phòng.
+MT: Hệ thống hóa kiến thức: ester – Lipid; xà phòng và chất giặt rửa.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Ester – Lipid
+- **Ester**: thay –OH của nhóm –COOH bằng –OR': RCOOR'.
+- **Danh pháp**: tên gốc R' + tên gốc acid (đuôi ate): ethyl acetate.
+- **Thủy phân trong acid**: thuận nghịch, tạo acid và alcohol.
+- **Xà phòng hóa**: thủy phân trong kiềm, một chiều.
+- **Chất béo**: triester của glycerol với acid béo.
+HINH: 12-khtn/hhb3-1.svg | Tóm tắt bằng hình: Ester, Danh pháp, Thủy phân trong acid, Xà phòng hóa, Chất béo, Hydrogen hóa.
+LT: 2. Xà phòng và chất giặt rửa
+- **Xà phòng**: hỗn hợp muối sodium (potassium) của acid béo và phụ gia.
+- **Chất giặt rửa tổng hợp**: muối sodium alkylsulfate, alkylbenzene sulfonate….
+- **Cấu tạo**: đầu ưa nước và đuôi kị nước.
+- **Nước cứng**: xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng.
+- **Chất giặt rửa tự nhiên**: bồ kết, bồ hòn.
+HINH: 12-khtn/hhb3-2.svg | Tóm tắt bằng hình: Xà phòng, Chất giặt rửa tổng hợp, Cấu tạo, Nước cứng, Chất giặt rửa tự nhiên.
+DB: Dạng 1. Ester – Lipid
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Xà phòng và chất giặt rửa
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Xà phòng hóa 8,8 g ethyl acetate (M = 88) bằng NaOH dư. Tính khối lượng muối (M = 82).
+B: 0,1 mol CH₃COONa.
+KQ: 8,2 g.
+VD: Em hiểu thế nào về “Xà phòng”? Nêu một ví dụ.
+B: Nhớ lại: Xà phòng – hỗn hợp muối sodium (potassium) của acid béo và phụ gia.
+KQ: Xà phòng: hỗn hợp muối sodium (potassium) của acid béo và phụ gia.
+GN: Ester: thay –OH của nhóm –COOH bằng –OR': RCOOR'.
+GN: Xà phòng: hỗn hợp muối sodium (potassium) của acid béo và phụ gia.
+Q: mc | Thủy phân chất béo luôn thu được
+A) ethanol
+B) glucose
+C) methanol
+D) glycerol *
+E: C₃H₅(OH)₃.
+Q: tf | Đúng hay sai?
+a) Chất giặt rửa tự nhiên: xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng. | S
+b) Chất giặt rửa tổng hợp: muối sodium alkylsulfate, alkylbenzene sulfonate…. | Đ
+c) Xà phòng: hỗn hợp muối sodium (potassium) của acid béo và phụ gia. | Đ
+d) Nước cứng: bồ kết, bồ hòn. | S
+E: Sửa lại – Chất giặt rửa tự nhiên: bồ kết, bồ hòn; Nước cứng: xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng.
+Q: sa | C₄H₈O₂ có bao nhiêu đồng phân ester?
+ANS: 4
+E: HCOOC₃H₇ (2), CH₃COOC₂H₅, C₂H₅COOCH₃.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chất giặt rửa tự nhiên | bồ kết, bồ hòn
+2) Nước cứng | xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng
+3) Xà phòng | hỗn hợp muối sodium (potassium) của acid béo và phụ gia
+4) Chất giặt rửa tổng hợp | muối sodium alkylsulfate, alkylbenzene sulfonate…
+5) Cấu tạo | đầu ưa nước và đuôi kị nước
+E: Chất giặt rửa tự nhiên – bồ kết, bồ hòn; Nước cứng – xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng; Xà phòng – hỗn hợp muối sodium (potassium) của acid béo và phụ gia; Chất giặt rửa tổng hợp – muối sodium alkylsulfate, alkylbenzene sulfonate…; Cấu tạo – đầu ưa nước và đuôi kị nước.
+Q: mc | CH₃COOCH₃ có tên là
+A) ethyl acetate
+B) methyl formate
+C) ethyl formate
+D) methyl acetate *
+E: Gốc CH₃ và acid acetic.
+Q: sa | Phần nào của phân tử xà phòng hòa tan trong dầu mỡ: đầu ưa nước hay đuôi kị nước?
+ANS: đuôi kị nước
+E: Gốc hydrocarbon dài.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước nấu xà phòng:
+1) Đun chất béo với dung dịch NaOH, khuấy đều
+2) Thêm dung dịch NaCl bão hòa
+3) Để nguội, xà phòng nổi lên trên
+4) Vớt, ép khuôn
+E: NaCl làm xà phòng tách ra.
+Q: mc | Giặt bằng xà phòng trong nước cứng kém hiệu quả vì
+A) nước quá lạnh
+B) xà phòng bay hơi
+C) tạo kết tủa với Ca²⁺, Mg²⁺ *
+D) nước có acid
+E: (C₁₇H₃₅COO)₂Ca không tan.
+Q: tf | Đúng hay sai?
+a) Hydrogen hóa: chuyển dầu lỏng thành chất béo rắn. | Đ
+b) Danh pháp: tên gốc R' + tên gốc acid (đuôi ate): ethyl acetate. | Đ
+c) Acid béo omega-3, omega-6: thủy phân trong kiềm, một chiều. | S
+d) Ester: triester của glycerol với acid béo. | S
+E: Sửa lại – Acid béo omega-3, omega-6: tốt cho tim mạch; Ester: thay –OH của nhóm –COOH bằng –OR': RCOOR'.
+
 ## Chương 2. Carbohydrate
 ### Bài 4. Giới thiệu về carbohydrate. Glucose và fructose
+// @soan
+> Glucose – “nhiên liệu” của não; fructose – đường ngọt nhất trong mật ong.
+MT: Nắm được: khái niệm, trạng thái tự nhiên; tính chất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, trạng thái tự nhiên
+- Máu người có khoảng **0,1%** glucose.
+LT: 2. Tính chất
+- Phân biệt glucose và fructose bằng **nước bromine**.
+LT: 3. Ghi nhớ nhanh
+- **Carbohydrate**: hợp chất hữu cơ tạp chức, Cₙ(H₂O)ₘ.
+- **Phân loại**: monosaccharide, disaccharide, polysaccharide.
+- **Glucose**: C₆H₁₂O₆, có nhóm –CHO, nhiều nhóm –OH; dạng vòng α, β.
+- **Fructose**: đồng phân của glucose, có nhóm C=O; chuyển hóa thành glucose trong kiềm.
+- **Tính chất polyalcohol**: hòa tan Cu(OH)₂ ở nhiệt độ thường: xanh lam.
+- **Tính chất aldehyde**: tráng bạc, làm mất màu nước bromine (glucose).
+- **Lên men**: tạo ethanol + CO₂ hoặc lactic acid.
+HINH: 12-khtn/hhb4-1.svg | Tóm tắt bằng hình: Carbohydrate, Phân loại, Glucose, Fructose, Tính chất polyalcohol, Tính chất aldehyde.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Lên men 18 kg glucose (H = 80%) thu được bao nhiêu kg ethanol?
+B: 180 kg → 92 kg; 18·92/180·0,8.
+KQ: 7,36 kg.
+GN: Carbohydrate: hợp chất hữu cơ tạp chức, Cₙ(H₂O)ₘ.
+GN: Phân loại: monosaccharide, disaccharide, polysaccharide.
+GN: Glucose: C₆H₁₂O₆, có nhóm –CHO, nhiều nhóm –OH; dạng vòng α, β.
+Q: mc | Chất làm mất màu nước bromine là
+A) fructose
+B) saccharose
+C) cellulose
+D) glucose *
+E: Có nhóm –CHO.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lên men | tạo ethanol + CO₂ hoặc lactic acid
+2) Fructose | đồng phân của glucose, có nhóm C=O; chuyển hóa thành glucose trong kiềm
+3) Glucose | C₆H₁₂O₆, có nhóm –CHO, nhiều nhóm –OH; dạng vòng α, β
+4) Tính chất aldehyde | tráng bạc, làm mất màu nước bromine (glucose)
+5) Phân loại | monosaccharide, disaccharide, polysaccharide
+E: Lên men – tạo ethanol + CO₂ hoặc lactic acid; Fructose – đồng phân của glucose, có nhóm C=O; chuyển hóa thành glucose trong kiềm; Glucose – C₆H₁₂O₆, có nhóm –CHO, nhiều nhóm –OH; dạng vòng α, β; Tính chất aldehyde – tráng bạc, làm mất màu nước bromine (glucose); Phân loại – monosaccharide, disaccharide, polysaccharide.
+Q: tf | Đúng hay sai?
+a) Glucose: C₆H₁₂O₆, có nhóm –CHO, nhiều nhóm –OH; dạng vòng α, β. | Đ
+b) Fructose: hợp chất hữu cơ tạp chức, Cₙ(H₂O)ₘ. | S
+c) Carbohydrate: C₆H₁₂O₆, có nhóm –CHO, nhiều nhóm –OH; dạng vòng α, β. | S
+d) Tính chất polyalcohol: hòa tan Cu(OH)₂ ở nhiệt độ thường: xanh lam. | Đ
+E: Sửa lại – Fructose: đồng phân của glucose, có nhóm C=O; chuyển hóa thành glucose trong kiềm; Carbohydrate: hợp chất hữu cơ tạp chức, Cₙ(H₂O)ₘ.
+Q: sa | 0,05 mol glucose tráng bạc hoàn toàn thu được bao nhiêu gam Ag (M = 108)?
+ANS: 10,8
+E: 0,1·108.
+
 ### Bài 5. Saccharose và maltose
+// @soan
+> Đường mía, mạch nha: hai loại đường đôi quen thuộc.
+MT: Nắm được: saccharose; maltose.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Saccharose
+- Hòa tan Cu(OH)₂ tạo dung dịch **xanh lam**.
+LT: 2. Maltose
+- Có trong **mạch nha**, tạo ra khi thủy phân tinh bột.
+LT: 3. Ghi nhớ nhanh
+- **Saccharose**: C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside.
+- **Maltose**: C₁₂H₂₂O₁₁: hai gốc glucose nối α-1,4-glycoside.
+- **Saccharose không tráng bạc**: không mở vòng được.
+- **Maltose tráng bạc**: còn nhóm –OH hemiacetal, mở vòng được.
+- **Thủy phân**: saccharose → glucose + fructose; maltose → 2 glucose.
+HINH: 12-khtn/hhb5-1.svg | Tóm tắt bằng hình: Saccharose, Maltose, Saccharose không tráng bạc, Maltose tráng bạc, Thủy phân.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Saccharose”? Nêu một ví dụ.
+B: Nhớ lại: Saccharose – C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside.
+KQ: Saccharose: C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside.
+GN: Saccharose: C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside.
+GN: Maltose: C₁₂H₂₂O₁₁: hai gốc glucose nối α-1,4-glycoside.
+GN: Saccharose không tráng bạc: không mở vòng được.
+Q: mc | Chất không tham gia phản ứng tráng bạc là
+A) maltose
+B) glucose
+C) fructose
+D) saccharose *
+E: Không có nhóm –CHO, –OH hemiacetal.
+Q: mc | Thủy phân hoàn toàn maltose thu được
+A) glucose và fructose
+B) glucose *
+C) fructose
+D) galactose
+E: Hai gốc glucose.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Saccharose | C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside
+2) Thủy phân | saccharose → glucose + fructose; maltose → 2 glucose
+3) Maltose | C₁₂H₂₂O₁₁: hai gốc glucose nối α-1,4-glycoside
+4) Maltose tráng bạc | còn nhóm –OH hemiacetal, mở vòng được
+5) Saccharose không tráng bạc | không mở vòng được
+E: Saccharose – C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside; Thủy phân – saccharose → glucose + fructose; maltose → 2 glucose; Maltose – C₁₂H₂₂O₁₁: hai gốc glucose nối α-1,4-glycoside; Maltose tráng bạc – còn nhóm –OH hemiacetal, mở vòng được; Saccharose không tráng bạc – không mở vòng được.
+Q: tf | Đúng hay sai?
+a) Maltose: còn nhóm –OH hemiacetal, mở vòng được. | S
+b) Saccharose không tráng bạc: không mở vòng được. | Đ
+c) Maltose tráng bạc: còn nhóm –OH hemiacetal, mở vòng được. | Đ
+d) Thủy phân: C₁₂H₂₂O₁₁: hai gốc glucose nối α-1,4-glycoside. | S
+E: Sửa lại – Maltose: C₁₂H₂₂O₁₁: hai gốc glucose nối α-1,4-glycoside; Thủy phân: saccharose → glucose + fructose; maltose → 2 glucose.
+Q: sa | Thủy phân hoàn toàn 34,2 g saccharose (M = 342) thu được bao nhiêu gam glucose (M = 180)?
+ANS: 18
+E: 0,1 mol.
+
 ### Bài 6. Tinh bột và cellulose
+// @soan
+> Cùng công thức (C₆H₁₀O₅)ₙ nhưng một thứ là cơm, một thứ là giấy.
+MT: Nắm được: tinh bột; cellulose.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tinh bột
+- Tạo thành từ **quang hợp**; trong cơ thể: tinh bột → dextrin → maltose → glucose.
+LT: 2. Cellulose
+- Sản xuất giấy, tơ visco, tơ acetate.
+LT: 3. Ghi nhớ nhanh
+- **Tinh bột**: amylose (không nhánh) và amylopectin (phân nhánh).
+- **Cellulose**: các gốc β-glucose nối β-1,4-glycoside, mạch không nhánh.
+- **Tinh bột + I₂**: màu xanh tím.
+- **Cellulose + HNO₃**: cellulose trinitrate: thuốc súng không khói.
+- **Cellulose tan trong**: nước Schweizer [Cu(NH₃)₄](OH)₂.
+- **Thủy phân**: đều tạo glucose.
+HINH: 12-khtn/hhb6-1.svg | Tóm tắt bằng hình: Tinh bột, Cellulose, Tinh bột + I₂, Cellulose + HNO₃, Cellulose tan trong, Thủy phân.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tinh bột”? Nêu một ví dụ.
+B: Nhớ lại: Tinh bột – amylose (không nhánh) và amylopectin (phân nhánh).
+KQ: Tinh bột: amylose (không nhánh) và amylopectin (phân nhánh).
+GN: Tinh bột: amylose (không nhánh) và amylopectin (phân nhánh).
+GN: Cellulose: các gốc β-glucose nối β-1,4-glycoside, mạch không nhánh.
+GN: Tinh bột + I₂: màu xanh tím.
+Q: mc | Amylopectin khác amylose ở chỗ
+A) không có glucose
+B) tan trong nước lạnh
+C) có nitrogen
+D) có mạch phân nhánh *
+E: Có thêm liên kết α-1,6.
+Q: mc | Dùng thuốc thử nào nhận biết hồ tinh bột?
+A) dung dịch iodine *
+B) quỳ tím
+C) NaOH
+D) nước bromine
+E: Màu xanh tím.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thủy phân | đều tạo glucose
+2) Tinh bột + I₂ | màu xanh tím
+3) Cellulose | các gốc β-glucose nối β-1,4-glycoside, mạch không nhánh
+4) Cellulose + HNO₃ | cellulose trinitrate: thuốc súng không khói
+5) Cellulose tan trong | nước Schweizer [Cu(NH₃)₄](OH)₂
+E: Thủy phân – đều tạo glucose; Tinh bột + I₂ – màu xanh tím; Cellulose – các gốc β-glucose nối β-1,4-glycoside, mạch không nhánh; Cellulose + HNO₃ – cellulose trinitrate: thuốc súng không khói; Cellulose tan trong – nước Schweizer [Cu(NH₃)₄](OH)₂.
+Q: tf | Đúng hay sai?
+a) Cellulose tan trong: amylose (không nhánh) và amylopectin (phân nhánh). | S
+b) Tinh bột + I₂: màu xanh tím. | Đ
+c) Thủy phân: màu xanh tím. | S
+d) Tinh bột: amylose (không nhánh) và amylopectin (phân nhánh). | Đ
+E: Sửa lại – Cellulose tan trong: nước Schweizer [Cu(NH₃)₄](OH)₂; Thủy phân: đều tạo glucose.
+Q: sa | Mỗi mắt xích cellulose có bao nhiêu nhóm –OH?
+ANS: 3
+E: [C₆H₇O₂(OH)₃]ₙ.
+
 ### Bài 7. Ôn tập chương 2
+// @soan
+> Hệ thống kiến thức carbohydrate.
+MT: Hệ thống hóa kiến thức: giới thiệu về carbohydrate. Glucose và fructose; saccharose và maltose; tinh bột và cellulose.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Giới thiệu về carbohydrate. Glucose và fructose
+- **Carbohydrate**: hợp chất hữu cơ tạp chức, Cₙ(H₂O)ₘ.
+- **Phân loại**: monosaccharide, disaccharide, polysaccharide.
+- **Glucose**: C₆H₁₂O₆, có nhóm –CHO, nhiều nhóm –OH; dạng vòng α, β.
+- **Fructose**: đồng phân của glucose, có nhóm C=O; chuyển hóa thành glucose trong kiềm.
+- **Tính chất polyalcohol**: hòa tan Cu(OH)₂ ở nhiệt độ thường: xanh lam.
+HINH: 12-khtn/hhb7-1.svg | Tóm tắt bằng hình: Carbohydrate, Phân loại, Glucose, Fructose, Tính chất polyalcohol, Tính chất aldehyde.
+LT: 2. Saccharose và maltose
+- **Saccharose**: C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside.
+- **Maltose**: C₁₂H₂₂O₁₁: hai gốc glucose nối α-1,4-glycoside.
+- **Saccharose không tráng bạc**: không mở vòng được.
+- **Maltose tráng bạc**: còn nhóm –OH hemiacetal, mở vòng được.
+- **Thủy phân**: saccharose → glucose + fructose; maltose → 2 glucose.
+HINH: 12-khtn/hhb7-2.svg | Tóm tắt bằng hình: Saccharose, Maltose, Saccharose không tráng bạc, Maltose tráng bạc, Thủy phân.
+LT: 3. Tinh bột và cellulose
+- **Tinh bột**: amylose (không nhánh) và amylopectin (phân nhánh).
+- **Cellulose**: các gốc β-glucose nối β-1,4-glycoside, mạch không nhánh.
+- **Tinh bột + I₂**: màu xanh tím.
+- **Cellulose + HNO₃**: cellulose trinitrate: thuốc súng không khói.
+- **Cellulose tan trong**: nước Schweizer [Cu(NH₃)₄](OH)₂.
+HINH: 12-khtn/hhb7-3.svg | Tóm tắt bằng hình: Tinh bột, Cellulose, Tinh bột + I₂, Cellulose + HNO₃, Cellulose tan trong, Thủy phân.
+DB: Dạng 1. Giới thiệu về carbohydrate. Glucose và fructose
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Saccharose và maltose
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Tinh bột và cellulose
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Lên men 18 kg glucose (H = 80%) thu được bao nhiêu kg ethanol?
+B: 180 kg → 92 kg; 18·92/180·0,8.
+KQ: 7,36 kg.
+VD: Em hiểu thế nào về “Saccharose”? Nêu một ví dụ.
+B: Nhớ lại: Saccharose – C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside.
+KQ: Saccharose: C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside.
+VD: Em hiểu thế nào về “Tinh bột”? Nêu một ví dụ.
+B: Nhớ lại: Tinh bột – amylose (không nhánh) và amylopectin (phân nhánh).
+KQ: Tinh bột: amylose (không nhánh) và amylopectin (phân nhánh).
+GN: Carbohydrate: hợp chất hữu cơ tạp chức, Cₙ(H₂O)ₘ.
+GN: Saccharose: C₁₂H₂₂O₁₁: gốc glucose và gốc fructose nối qua α-1,2-glycoside.
+GN: Tinh bột: amylose (không nhánh) và amylopectin (phân nhánh).
+Q: mc | Chất làm mất màu nước bromine là
+A) fructose
+B) saccharose
+C) cellulose
+D) glucose *
+E: Có nhóm –CHO.
+Q: tf | Đúng hay sai?
+a) Maltose: còn nhóm –OH hemiacetal, mở vòng được. | S
+b) Saccharose không tráng bạc: không mở vòng được. | Đ
+c) Maltose tráng bạc: còn nhóm –OH hemiacetal, mở vòng được. | Đ
+d) Thủy phân: C₁₂H₂₂O₁₁: hai gốc glucose nối α-1,4-glycoside. | S
+E: Sửa lại – Maltose: C₁₂H₂₂O₁₁: hai gốc glucose nối α-1,4-glycoside; Thủy phân: saccharose → glucose + fructose; maltose → 2 glucose.
+Q: sa | Mỗi mắt xích cellulose có bao nhiêu nhóm –OH?
+ANS: 3
+E: [C₆H₇O₂(OH)₃]ₙ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lên men | tạo ethanol + CO₂ hoặc lactic acid
+2) Fructose | đồng phân của glucose, có nhóm C=O; chuyển hóa thành glucose trong kiềm
+3) Glucose | C₆H₁₂O₆, có nhóm –CHO, nhiều nhóm –OH; dạng vòng α, β
+4) Tính chất aldehyde | tráng bạc, làm mất màu nước bromine (glucose)
+5) Phân loại | monosaccharide, disaccharide, polysaccharide
+E: Lên men – tạo ethanol + CO₂ hoặc lactic acid; Fructose – đồng phân của glucose, có nhóm C=O; chuyển hóa thành glucose trong kiềm; Glucose – C₆H₁₂O₆, có nhóm –CHO, nhiều nhóm –OH; dạng vòng α, β; Tính chất aldehyde – tráng bạc, làm mất màu nước bromine (glucose); Phân loại – monosaccharide, disaccharide, polysaccharide.
+Q: mc | Thủy phân hoàn toàn maltose thu được
+A) glucose và fructose
+B) glucose *
+C) fructose
+D) galactose
+E: Hai gốc glucose.
+Q: sa | 0,05 mol glucose tráng bạc hoàn toàn thu được bao nhiêu gam Ag (M = 108)?
+ANS: 10,8
+E: 0,1·108.
+Q: mc | Chất không tham gia phản ứng tráng bạc là
+A) maltose
+B) glucose
+C) fructose
+D) saccharose *
+E: Không có nhóm –CHO, –OH hemiacetal.
+Q: tf | Đúng hay sai?
+a) Cellulose tan trong: amylose (không nhánh) và amylopectin (phân nhánh). | S
+b) Tinh bột + I₂: màu xanh tím. | Đ
+c) Thủy phân: màu xanh tím. | S
+d) Tinh bột: amylose (không nhánh) và amylopectin (phân nhánh). | Đ
+E: Sửa lại – Cellulose tan trong: nước Schweizer [Cu(NH₃)₄](OH)₂; Thủy phân: đều tạo glucose.
+Q: sa | Thủy phân hoàn toàn 34,2 g saccharose (M = 342) thu được bao nhiêu gam glucose (M = 180)?
+ANS: 18
+E: 0,1 mol.
+
 ## Chương 3. Hợp chất chứa nitrogen
 ### Bài 8. Amine
+// @soan
+> Mùi tanh của cá do amine gây ra – vì thế người ta rửa cá bằng giấm.
+MT: Nắm được: khái niệm, danh pháp, tính chất vật lí; tính chất hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, danh pháp, tính chất vật lí
+- Methylamine, ethylamine: chất khí, mùi khai, tan nhiều trong nước.
+HINH: 12-khtn/hhb8-1.svg | Sắp xếp theo tính base tăng dần.
+LT: 2. Tính chất hóa học
+- Tính base: **amine béo > NH₃ > aniline**.
+LT: 3. Ghi nhớ nhanh
+- **Amine**: thay H trong NH₃ bằng gốc hydrocarbon.
+- **Bậc amine**: số gốc hydrocarbon liên kết với N.
+- **Tính base**: CH₃NH₂ làm xanh quỳ tím; aniline không làm đổi màu.
+- **Với acid**: tạo muối: RNH₂ + HCl → RNH₃Cl.
+- **Aniline + nước bromine**: kết tủa trắng.
+- **Với HNO₂**: amine bậc I giải phóng N₂; aniline tạo muối diazonium.
+HINH: 12-khtn/hhb8-2.svg | Tóm tắt bằng hình: Amine, Bậc amine, Tính base, Với acid, Aniline + nước bromine, Với HNO₂.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao dùng giấm khử mùi tanh của cá?
+B: Mùi tanh do amine (trimethylamine).
+B: Amine tác dụng với acetic acid tạo muối dễ tan.
+KQ: Rửa trôi được muối.
+GN: Amine: thay H trong NH₃ bằng gốc hydrocarbon.
+GN: Bậc amine: số gốc hydrocarbon liên kết với N.
+GN: Tính base: CH₃NH₂ làm xanh quỳ tím; aniline không làm đổi màu.
+Q: mc | Chất làm quỳ tím ẩm hóa xanh là
+A) C₆H₅NH₂
+B) CH₃NH₂ *
+C) CH₃COOH
+D) C₂H₅OH
+E: Tính base mạnh hơn NH₃.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Với HNO₂ | amine bậc I giải phóng N₂; aniline tạo muối diazonium
+2) Tính base | CH₃NH₂ làm xanh quỳ tím; aniline không làm đổi màu
+3) Aniline + nước bromine | kết tủa trắng
+4) Với acid | tạo muối: RNH₂ + HCl → RNH₃Cl
+5) Bậc amine | số gốc hydrocarbon liên kết với N
+E: Với HNO₂ – amine bậc I giải phóng N₂; aniline tạo muối diazonium; Tính base – CH₃NH₂ làm xanh quỳ tím; aniline không làm đổi màu; Aniline + nước bromine – kết tủa trắng; Với acid – tạo muối: RNH₂ + HCl → RNH₃Cl; Bậc amine – số gốc hydrocarbon liên kết với N.
+Q: tf | Đúng hay sai?
+a) Bậc amine: số gốc hydrocarbon liên kết với N. | Đ
+b) Amine: amine bậc I giải phóng N₂; aniline tạo muối diazonium. | S
+c) Aniline + nước bromine: kết tủa trắng. | Đ
+d) Với acid: số gốc hydrocarbon liên kết với N. | S
+E: Sửa lại – Amine: thay H trong NH₃ bằng gốc hydrocarbon; Với acid: tạo muối: RNH₂ + HCl → RNH₃Cl.
+Q: sa | C₃H₉N có bao nhiêu đồng phân amine?
+ANS: 4
+E: 2 bậc I, 1 bậc II, 1 bậc III.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp theo tính base tăng dần:
+1) C₆H₅NH₂
+2) NH₃
+3) CH₃NH₂
+E: Ảnh hưởng của gốc hydrocarbon.
+
 ### Bài 9. Amino acid và peptide
+// @soan
+> 20 loại amino acid ghép lại như chữ cái viết nên mọi protein.
+MT: Nắm được: amino acid; peptide.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Amino acid
+- Phản ứng **trùng ngưng** ε-aminocaproic acid tạo nylon-6. Bột ngọt: monosodium glutamate.
+LT: 2. Peptide
+- Thủy phân hoàn toàn tạo **α-amino acid**.
+LT: 3. Ghi nhớ nhanh
+- **Amino acid**: phân tử chứa đồng thời –NH₂ và –COOH.
+- **Dạng tồn tại**: ion lưỡng cực, chất rắn kết tinh, dễ tan trong nước.
+- **Tính lưỡng tính**: tác dụng với cả acid và base.
+- **Glycine, alanine, valine**: H₂NCH₂COOH, CH₃CH(NH₂)COOH, (CH₃)₂CHCH(NH₂)COOH.
+- **Glutamic acid, lysine**: làm quỳ tím hóa đỏ; hóa xanh.
+- **Peptide**: 2 – 50 gốc α-amino acid nối bằng liên kết peptide –CO–NH–.
+- **Phản ứng màu biuret**: peptide có từ 2 liên kết peptide tạo màu tím với Cu(OH)₂.
+HINH: 12-khtn/hhb9-1.svg | Tóm tắt bằng hình: Amino acid, Dạng tồn tại, Tính lưỡng tính, Glycine, alanine, valine, Glutamic acid, lysine, Peptide.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Amino acid”? Nêu một ví dụ.
+B: Nhớ lại: Amino acid – phân tử chứa đồng thời –NH₂ và –COOH.
+KQ: Amino acid: phân tử chứa đồng thời –NH₂ và –COOH.
+GN: Amino acid: phân tử chứa đồng thời –NH₂ và –COOH.
+GN: Dạng tồn tại: ion lưỡng cực, chất rắn kết tinh, dễ tan trong nước.
+GN: Tính lưỡng tính: tác dụng với cả acid và base.
+Q: mc | Dung dịch làm quỳ tím hóa xanh là
+A) glycine
+B) lysine *
+C) glutamic acid
+D) alanine
+E: Có 2 nhóm –NH₂, 1 nhóm –COOH.
+Q: mc | Gly-Ala là
+A) tripeptide
+B) amino acid
+C) dipeptide *
+D) protein
+E: Hai gốc amino acid.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Glycine, alanine, valine | H₂NCH₂COOH, CH₃CH(NH₂)COOH, (CH₃)₂CHCH(NH₂)COOH
+2) Amino acid | phân tử chứa đồng thời –NH₂ và –COOH
+3) Phản ứng màu biuret | peptide có từ 2 liên kết peptide tạo màu tím với Cu(OH)₂
+4) Glutamic acid, lysine | làm quỳ tím hóa đỏ; hóa xanh
+5) Dạng tồn tại | ion lưỡng cực, chất rắn kết tinh, dễ tan trong nước
+E: Glycine, alanine, valine – H₂NCH₂COOH, CH₃CH(NH₂)COOH, (CH₃)₂CHCH(NH₂)COOH; Amino acid – phân tử chứa đồng thời –NH₂ và –COOH; Phản ứng màu biuret – peptide có từ 2 liên kết peptide tạo màu tím với Cu(OH)₂; Glutamic acid, lysine – làm quỳ tím hóa đỏ; hóa xanh; Dạng tồn tại – ion lưỡng cực, chất rắn kết tinh, dễ tan trong nước.
+Q: tf | Đúng hay sai?
+a) Glutamic acid, lysine: tác dụng với cả acid và base. | S
+b) Tính lưỡng tính: phân tử chứa đồng thời –NH₂ và –COOH. | S
+c) Peptide: 2 – 50 gốc α-amino acid nối bằng liên kết peptide –CO–NH–. | Đ
+d) Phản ứng màu biuret: peptide có từ 2 liên kết peptide tạo màu tím với Cu(OH)₂. | Đ
+E: Sửa lại – Glutamic acid, lysine: làm quỳ tím hóa đỏ; hóa xanh; Tính lưỡng tính: tác dụng với cả acid và base.
+Q: sa | Từ glycine và alanine có thể tạo tối đa bao nhiêu dipeptide?
+ANS: 4
+E: Gly-Gly, Ala-Ala, Gly-Ala, Ala-Gly.
+Q: sa | Thủy phân hoàn toàn 1 mol tripeptide cần bao nhiêu mol H₂O?
+ANS: 2
+E: Hai liên kết peptide.
+
 ### Bài 10. Protein và enzyme
+// @soan
+> Trứng luộc đông lại, tóc uốn được, enzyme tiêu hóa thức ăn: tất cả là protein.
+MT: Nắm được: protein; enzyme.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Protein
+- Thủy phân bởi acid, base, enzyme → peptide → α-amino acid.
+LT: 2. Enzyme
+- Tốc độ phản ứng nhanh gấp **10⁹ – 10¹¹** lần xúc tác hóa học.
+LT: 3. Ghi nhớ nhanh
+- **Protein**: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu.
+- **Phân loại**: protein đơn giản và protein phức tạp.
+- **Đông tụ**: do nhiệt, acid, base, muối kim loại nặng.
+- **Phản ứng màu**: biuret: tím; với HNO₃ đặc: vàng.
+- **Enzyme**: hầu hết là protein, xúc tác sinh học có tính chọn lọc cao.
+HINH: 12-khtn/hhb10-1.svg | Tóm tắt bằng hình: Protein, Phân loại, Đông tụ, Phản ứng màu, Enzyme.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Protein”? Nêu một ví dụ.
+B: Nhớ lại: Protein – polypeptide có phân tử khối từ vài chục nghìn đến vài triệu.
+KQ: Protein: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu.
+GN: Protein: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu.
+GN: Phân loại: protein đơn giản và protein phức tạp.
+GN: Đông tụ: do nhiệt, acid, base, muối kim loại nặng.
+Q: mc | Nhỏ HNO₃ đặc vào lòng trắng trứng thấy
+A) màu tím
+B) kết tủa màu vàng *
+C) màu xanh
+D) không hiện tượng
+E: Phản ứng nitro hóa vòng thơm.
+Q: mc | Người bị ngộ độc kim loại nặng có thể uống sữa vì
+A) protein tạo kết tủa với ion kim loại *
+B) sữa ngọt
+C) sữa có nước
+D) sữa có đường
+E: Đông tụ protein, sau đó cần đến cơ sở y tế.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Enzyme | hầu hết là protein, xúc tác sinh học có tính chọn lọc cao
+2) Đông tụ | do nhiệt, acid, base, muối kim loại nặng
+3) Protein | polypeptide có phân tử khối từ vài chục nghìn đến vài triệu
+4) Phản ứng màu | biuret: tím; với HNO₃ đặc: vàng
+5) Phân loại | protein đơn giản và protein phức tạp
+E: Enzyme – hầu hết là protein, xúc tác sinh học có tính chọn lọc cao; Đông tụ – do nhiệt, acid, base, muối kim loại nặng; Protein – polypeptide có phân tử khối từ vài chục nghìn đến vài triệu; Phản ứng màu – biuret: tím; với HNO₃ đặc: vàng; Phân loại – protein đơn giản và protein phức tạp.
+Q: tf | Đúng hay sai?
+a) Enzyme: hầu hết là protein, xúc tác sinh học có tính chọn lọc cao. | Đ
+b) Đông tụ: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu. | S
+c) Protein: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu. | Đ
+d) Phân loại: hầu hết là protein, xúc tác sinh học có tính chọn lọc cao. | S
+E: Sửa lại – Đông tụ: do nhiệt, acid, base, muối kim loại nặng; Phân loại: protein đơn giản và protein phức tạp.
+Q: sa | Phản ứng màu biuret của protein cho màu gì?
+ANS: tím
+E: Phức của Cu²⁺.
+
 ### Bài 11. Ôn tập chương 3
+// @soan
+> Hệ thống hợp chất chứa nitrogen.
+MT: Hệ thống hóa kiến thức: amine; amino acid và peptide; protein và enzyme.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Amine
+- **Amine**: thay H trong NH₃ bằng gốc hydrocarbon.
+- **Bậc amine**: số gốc hydrocarbon liên kết với N.
+- **Tính base**: CH₃NH₂ làm xanh quỳ tím; aniline không làm đổi màu.
+- **Với acid**: tạo muối: RNH₂ + HCl → RNH₃Cl.
+- **Aniline + nước bromine**: kết tủa trắng.
+HINH: 12-khtn/hhb11-1.svg | Tóm tắt bằng hình: Amine, Bậc amine, Tính base, Với acid, Aniline + nước bromine, Với HNO₂.
+LT: 2. Amino acid và peptide
+- **Amino acid**: phân tử chứa đồng thời –NH₂ và –COOH.
+- **Dạng tồn tại**: ion lưỡng cực, chất rắn kết tinh, dễ tan trong nước.
+- **Tính lưỡng tính**: tác dụng với cả acid và base.
+- **Glycine, alanine, valine**: H₂NCH₂COOH, CH₃CH(NH₂)COOH, (CH₃)₂CHCH(NH₂)COOH.
+- **Glutamic acid, lysine**: làm quỳ tím hóa đỏ; hóa xanh.
+HINH: 12-khtn/hhb11-2.svg | Tóm tắt bằng hình: Amino acid, Dạng tồn tại, Tính lưỡng tính, Glycine, alanine, valine, Glutamic acid, lysine, Peptide.
+LT: 3. Protein và enzyme
+- **Protein**: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu.
+- **Phân loại**: protein đơn giản và protein phức tạp.
+- **Đông tụ**: do nhiệt, acid, base, muối kim loại nặng.
+- **Phản ứng màu**: biuret: tím; với HNO₃ đặc: vàng.
+- **Enzyme**: hầu hết là protein, xúc tác sinh học có tính chọn lọc cao.
+HINH: 12-khtn/hhb11-3.svg | Tóm tắt bằng hình: Protein, Phân loại, Đông tụ, Phản ứng màu, Enzyme.
+DB: Dạng 1. Amine
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Amino acid và peptide
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Protein và enzyme
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Vì sao dùng giấm khử mùi tanh của cá?
+B: Mùi tanh do amine (trimethylamine).
+B: Amine tác dụng với acetic acid tạo muối dễ tan.
+KQ: Rửa trôi được muối.
+VD: Em hiểu thế nào về “Amino acid”? Nêu một ví dụ.
+B: Nhớ lại: Amino acid – phân tử chứa đồng thời –NH₂ và –COOH.
+KQ: Amino acid: phân tử chứa đồng thời –NH₂ và –COOH.
+VD: Em hiểu thế nào về “Protein”? Nêu một ví dụ.
+B: Nhớ lại: Protein – polypeptide có phân tử khối từ vài chục nghìn đến vài triệu.
+KQ: Protein: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu.
+GN: Amine: thay H trong NH₃ bằng gốc hydrocarbon.
+GN: Amino acid: phân tử chứa đồng thời –NH₂ và –COOH.
+GN: Protein: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu.
+Q: mc | Chất làm quỳ tím ẩm hóa xanh là
+A) C₆H₅NH₂
+B) CH₃NH₂ *
+C) CH₃COOH
+D) C₂H₅OH
+E: Tính base mạnh hơn NH₃.
+Q: tf | Đúng hay sai?
+a) Glutamic acid, lysine: tác dụng với cả acid và base. | S
+b) Tính lưỡng tính: phân tử chứa đồng thời –NH₂ và –COOH. | S
+c) Peptide: 2 – 50 gốc α-amino acid nối bằng liên kết peptide –CO–NH–. | Đ
+d) Phản ứng màu biuret: peptide có từ 2 liên kết peptide tạo màu tím với Cu(OH)₂. | Đ
+E: Sửa lại – Glutamic acid, lysine: làm quỳ tím hóa đỏ; hóa xanh; Tính lưỡng tính: tác dụng với cả acid và base.
+Q: sa | Phản ứng màu biuret của protein cho màu gì?
+ANS: tím
+E: Phức của Cu²⁺.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Với HNO₂ | amine bậc I giải phóng N₂; aniline tạo muối diazonium
+2) Tính base | CH₃NH₂ làm xanh quỳ tím; aniline không làm đổi màu
+3) Aniline + nước bromine | kết tủa trắng
+4) Với acid | tạo muối: RNH₂ + HCl → RNH₃Cl
+5) Bậc amine | số gốc hydrocarbon liên kết với N
+E: Với HNO₂ – amine bậc I giải phóng N₂; aniline tạo muối diazonium; Tính base – CH₃NH₂ làm xanh quỳ tím; aniline không làm đổi màu; Aniline + nước bromine – kết tủa trắng; Với acid – tạo muối: RNH₂ + HCl → RNH₃Cl; Bậc amine – số gốc hydrocarbon liên kết với N.
+Q: mc | Gly-Ala là
+A) tripeptide
+B) amino acid
+C) dipeptide *
+D) protein
+E: Hai gốc amino acid.
+Q: sa | C₃H₉N có bao nhiêu đồng phân amine?
+ANS: 4
+E: 2 bậc I, 1 bậc II, 1 bậc III.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp theo tính base tăng dần:
+1) C₆H₅NH₂
+2) NH₃
+3) CH₃NH₂
+E: Ảnh hưởng của gốc hydrocarbon.
+Q: mc | Dung dịch làm quỳ tím hóa xanh là
+A) glycine
+B) lysine *
+C) glutamic acid
+D) alanine
+E: Có 2 nhóm –NH₂, 1 nhóm –COOH.
+Q: tf | Đúng hay sai?
+a) Enzyme: hầu hết là protein, xúc tác sinh học có tính chọn lọc cao. | Đ
+b) Đông tụ: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu. | S
+c) Protein: polypeptide có phân tử khối từ vài chục nghìn đến vài triệu. | Đ
+d) Phân loại: hầu hết là protein, xúc tác sinh học có tính chọn lọc cao. | S
+E: Sửa lại – Đông tụ: do nhiệt, acid, base, muối kim loại nặng; Phân loại: protein đơn giản và protein phức tạp.
+
 ## Chương 4. Polymer
 ### Bài 12. Đại cương về polymer
+// @soan
+> Nối hàng nghìn phân tử nhỏ thành một chuỗi khổng lồ: đó là polymer.
+MT: Nắm được: khái niệm, tính chất vật lí; điều chế.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, tính chất vật lí
+- **Nhiệt dẻo** (PE, PP) nóng chảy khi đun, tái chế được; **nhiệt rắn** (PPF) không nóng chảy.
+LT: 2. Điều chế
+- Hệ số polymer hóa n = M/M(mắt xích).
+LT: 3. Ghi nhớ nhanh
+- **Polymer**: phân tử khối lớn, nhiều mắt xích liên kết với nhau.
+- **Trùng hợp**: monomer có liên kết bội hoặc vòng kém bền, không tách phân tử nhỏ.
+- **Trùng ngưng**: monomer có ít nhất hai nhóm chức, tách phân tử nhỏ (H₂O).
+- **Phân loại**: thiên nhiên, tổng hợp, bán tổng hợp (visco, acetate).
+- **Mạch polymer**: không nhánh, phân nhánh, mạng không gian.
+- **Phản ứng**: cắt mạch, tăng mạch (lưu hóa cao su), giữ nguyên mạch.
+HINH: 12-khtn/hhb12-1.svg | Tóm tắt bằng hình: Polymer, Trùng hợp, Trùng ngưng, Phân loại, Mạch polymer, Phản ứng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Polymer”? Nêu một ví dụ.
+B: Nhớ lại: Polymer – phân tử khối lớn, nhiều mắt xích liên kết với nhau.
+KQ: Polymer: phân tử khối lớn, nhiều mắt xích liên kết với nhau.
+GN: Polymer: phân tử khối lớn, nhiều mắt xích liên kết với nhau.
+GN: Trùng hợp: monomer có liên kết bội hoặc vòng kém bền, không tách phân tử nhỏ.
+GN: Trùng ngưng: monomer có ít nhất hai nhóm chức, tách phân tử nhỏ (H₂O).
+Q: mc | Polymer điều chế bằng phản ứng trùng ngưng là
+A) PE
+B) PVC
+C) PP
+D) nylon-6,6 *
+E: Hexamethylenediamine và adipic acid.
+Q: mc | Polymer bán tổng hợp là
+A) tơ tằm
+B) PE
+C) tơ visco *
+D) nylon-6
+E: Từ cellulose.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phản ứng | cắt mạch, tăng mạch (lưu hóa cao su), giữ nguyên mạch
+2) Phân loại | thiên nhiên, tổng hợp, bán tổng hợp (visco, acetate)
+3) Mạch polymer | không nhánh, phân nhánh, mạng không gian
+4) Polymer | phân tử khối lớn, nhiều mắt xích liên kết với nhau
+5) Trùng ngưng | monomer có ít nhất hai nhóm chức, tách phân tử nhỏ (H₂O)
+E: Phản ứng – cắt mạch, tăng mạch (lưu hóa cao su), giữ nguyên mạch; Phân loại – thiên nhiên, tổng hợp, bán tổng hợp (visco, acetate); Mạch polymer – không nhánh, phân nhánh, mạng không gian; Polymer – phân tử khối lớn, nhiều mắt xích liên kết với nhau; Trùng ngưng – monomer có ít nhất hai nhóm chức, tách phân tử nhỏ (H₂O).
+Q: tf | Đúng hay sai?
+a) Trùng ngưng: monomer có ít nhất hai nhóm chức, tách phân tử nhỏ (H₂O). | Đ
+b) Phân loại: thiên nhiên, tổng hợp, bán tổng hợp (visco, acetate). | Đ
+c) Polymer: thiên nhiên, tổng hợp, bán tổng hợp (visco, acetate). | S
+d) Mạch polymer: monomer có ít nhất hai nhóm chức, tách phân tử nhỏ (H₂O). | S
+E: Sửa lại – Polymer: phân tử khối lớn, nhiều mắt xích liên kết với nhau; Mạch polymer: không nhánh, phân nhánh, mạng không gian.
+Q: sa | Polymer có mắt xích khối lượng 28 amu, hệ số polymer hóa 1 000. Tính phân tử khối.
+ANS: 28 000
+E: 1 000 · 28 = 28 000.
+Q: sa | Polymer có mắt xích khối lượng 104 amu, hệ số polymer hóa 1 000. Tính phân tử khối.
+ANS: 104 000
+E: 1 000 · 104 = 104 000.
+
 ### Bài 13. Vật liệu polymer
+// @soan
+> Chất dẻo, tơ, cao su, keo dán, composite: vật liệu của thế kỉ.
+MT: Nắm được: chất dẻo, composite; tơ, cao su, keo dán.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chất dẻo, composite
+- PMMA: thủy tinh hữu cơ (plexiglas).
+LT: 2. Tơ, cao su, keo dán
+- Lưu hóa cao su bằng **sulfur** tạo cầu nối –S–S– tăng độ bền, đàn hồi.
+LT: 3. Ghi nhớ nhanh
+- **Chất dẻo**: PE, PP, PVC, PS, PMMA, PPF.
+- **Tơ**: thiên nhiên: bông, len, tơ tằm; tổng hợp: nylon, capron, nitron.
+- **Cao su**: thiên nhiên (polyisoprene), tổng hợp: buna, buna-S, buna-N.
+- **Composite**: vật liệu nền (polymer) và vật liệu cốt (sợi, bột).
+- **Keo dán**: kết dính hai vật liệu mà không làm biến đổi bản chất.
+- **Rác thải nhựa**: giảm dùng, tái chế, nhựa phân hủy sinh học.
+HINH: 12-khtn/hhb13-1.svg | Tóm tắt bằng hình: Chất dẻo, Tơ, Cao su, Composite, Keo dán, Rác thải nhựa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chất dẻo”? Nêu một ví dụ.
+B: Nhớ lại: Chất dẻo – PE, PP, PVC, PS, PMMA, PPF.
+KQ: Chất dẻo: PE, PP, PVC, PS, PMMA, PPF.
+GN: Chất dẻo: PE, PP, PVC, PS, PMMA, PPF.
+GN: Tơ: thiên nhiên: bông, len, tơ tằm; tổng hợp: nylon, capron, nitron.
+GN: Cao su: thiên nhiên (polyisoprene), tổng hợp: buna, buna-S, buna-N.
+Q: mc | Cao su buna được trùng hợp từ
+A) CH₂=CH₂
+B) CH₂=CH–CH=CH₂ *
+C) CH₂=CHCl
+D) CH₂=CH–CN
+E: Buta-1,3-diene.
+Q: mc | Không nên giặt quần áo len, tơ tằm bằng xà phòng có độ kiềm cao vì
+A) bị phai màu do nước
+B) tan trong nước
+C) bị cháy
+D) bị thủy phân trong môi trường kiềm *
+E: Có liên kết –CO–NH–.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Keo dán | kết dính hai vật liệu mà không làm biến đổi bản chất
+2) Chất dẻo | PE, PP, PVC, PS, PMMA, PPF
+3) Cao su | thiên nhiên (polyisoprene), tổng hợp: buna, buna-S, buna-N
+4) Tơ | thiên nhiên: bông, len, tơ tằm; tổng hợp: nylon, capron, nitron
+5) Rác thải nhựa | giảm dùng, tái chế, nhựa phân hủy sinh học
+E: Keo dán – kết dính hai vật liệu mà không làm biến đổi bản chất; Chất dẻo – PE, PP, PVC, PS, PMMA, PPF; Cao su – thiên nhiên (polyisoprene), tổng hợp: buna, buna-S, buna-N; Tơ – thiên nhiên: bông, len, tơ tằm; tổng hợp: nylon, capron, nitron; Rác thải nhựa – giảm dùng, tái chế, nhựa phân hủy sinh học.
+Q: tf | Đúng hay sai?
+a) Rác thải nhựa: giảm dùng, tái chế, nhựa phân hủy sinh học. | Đ
+b) Keo dán: PE, PP, PVC, PS, PMMA, PPF. | S
+c) Chất dẻo: PE, PP, PVC, PS, PMMA, PPF. | Đ
+d) Composite: thiên nhiên: bông, len, tơ tằm; tổng hợp: nylon, capron, nitron. | S
+E: Sửa lại – Keo dán: kết dính hai vật liệu mà không làm biến đổi bản chất; Composite: vật liệu nền (polymer) và vật liệu cốt (sợi, bột).
+Q: sa | Tơ nitron (olon) trùng hợp từ chất có tên acrylo…? Điền phần còn thiếu.
+ANS: nitrile || nitrin
+E: CH₂=CH–CN.
+
 ### Bài 14. Ôn tập chương 4
+// @soan
+> Hệ thống kiến thức về polymer.
+MT: Hệ thống hóa kiến thức: đại cương về polymer; vật liệu polymer.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Đại cương về polymer
+- **Polymer**: phân tử khối lớn, nhiều mắt xích liên kết với nhau.
+- **Trùng hợp**: monomer có liên kết bội hoặc vòng kém bền, không tách phân tử nhỏ.
+- **Trùng ngưng**: monomer có ít nhất hai nhóm chức, tách phân tử nhỏ (H₂O).
+- **Phân loại**: thiên nhiên, tổng hợp, bán tổng hợp (visco, acetate).
+- **Mạch polymer**: không nhánh, phân nhánh, mạng không gian.
+HINH: 12-khtn/hhb14-1.svg | Tóm tắt bằng hình: Polymer, Trùng hợp, Trùng ngưng, Phân loại, Mạch polymer, Phản ứng.
+LT: 2. Vật liệu polymer
+- **Chất dẻo**: PE, PP, PVC, PS, PMMA, PPF.
+- **Tơ**: thiên nhiên: bông, len, tơ tằm; tổng hợp: nylon, capron, nitron.
+- **Cao su**: thiên nhiên (polyisoprene), tổng hợp: buna, buna-S, buna-N.
+- **Composite**: vật liệu nền (polymer) và vật liệu cốt (sợi, bột).
+- **Keo dán**: kết dính hai vật liệu mà không làm biến đổi bản chất.
+HINH: 12-khtn/hhb14-2.svg | Tóm tắt bằng hình: Chất dẻo, Tơ, Cao su, Composite, Keo dán, Rác thải nhựa.
+DB: Dạng 1. Đại cương về polymer
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vật liệu polymer
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Polymer”? Nêu một ví dụ.
+B: Nhớ lại: Polymer – phân tử khối lớn, nhiều mắt xích liên kết với nhau.
+KQ: Polymer: phân tử khối lớn, nhiều mắt xích liên kết với nhau.
+VD: Em hiểu thế nào về “Chất dẻo”? Nêu một ví dụ.
+B: Nhớ lại: Chất dẻo – PE, PP, PVC, PS, PMMA, PPF.
+KQ: Chất dẻo: PE, PP, PVC, PS, PMMA, PPF.
+GN: Polymer: phân tử khối lớn, nhiều mắt xích liên kết với nhau.
+GN: Chất dẻo: PE, PP, PVC, PS, PMMA, PPF.
+Q: mc | Polymer điều chế bằng phản ứng trùng ngưng là
+A) PE
+B) PVC
+C) PP
+D) nylon-6,6 *
+E: Hexamethylenediamine và adipic acid.
+Q: tf | Đúng hay sai?
+a) Rác thải nhựa: giảm dùng, tái chế, nhựa phân hủy sinh học. | Đ
+b) Keo dán: PE, PP, PVC, PS, PMMA, PPF. | S
+c) Chất dẻo: PE, PP, PVC, PS, PMMA, PPF. | Đ
+d) Composite: thiên nhiên: bông, len, tơ tằm; tổng hợp: nylon, capron, nitron. | S
+E: Sửa lại – Keo dán: kết dính hai vật liệu mà không làm biến đổi bản chất; Composite: vật liệu nền (polymer) và vật liệu cốt (sợi, bột).
+Q: sa | Polymer có mắt xích khối lượng 104 amu, hệ số polymer hóa 1 000. Tính phân tử khối.
+ANS: 104 000
+E: 1 000 · 104 = 104 000.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Keo dán | kết dính hai vật liệu mà không làm biến đổi bản chất
+2) Chất dẻo | PE, PP, PVC, PS, PMMA, PPF
+3) Cao su | thiên nhiên (polyisoprene), tổng hợp: buna, buna-S, buna-N
+4) Tơ | thiên nhiên: bông, len, tơ tằm; tổng hợp: nylon, capron, nitron
+5) Rác thải nhựa | giảm dùng, tái chế, nhựa phân hủy sinh học
+E: Keo dán – kết dính hai vật liệu mà không làm biến đổi bản chất; Chất dẻo – PE, PP, PVC, PS, PMMA, PPF; Cao su – thiên nhiên (polyisoprene), tổng hợp: buna, buna-S, buna-N; Tơ – thiên nhiên: bông, len, tơ tằm; tổng hợp: nylon, capron, nitron; Rác thải nhựa – giảm dùng, tái chế, nhựa phân hủy sinh học.
+Q: mc | Polymer bán tổng hợp là
+A) tơ tằm
+B) PE
+C) tơ visco *
+D) nylon-6
+E: Từ cellulose.
+Q: sa | Tơ nitron (olon) trùng hợp từ chất có tên acrylo…? Điền phần còn thiếu.
+ANS: nitrile || nitrin
+E: CH₂=CH–CN.
+Q: mc | Cao su buna được trùng hợp từ
+A) CH₂=CH₂
+B) CH₂=CH–CH=CH₂ *
+C) CH₂=CHCl
+D) CH₂=CH–CN
+E: Buta-1,3-diene.
+Q: tf | Đúng hay sai?
+a) Trùng ngưng: monomer có ít nhất hai nhóm chức, tách phân tử nhỏ (H₂O). | Đ
+b) Phân loại: thiên nhiên, tổng hợp, bán tổng hợp (visco, acetate). | Đ
+c) Polymer: thiên nhiên, tổng hợp, bán tổng hợp (visco, acetate). | S
+d) Mạch polymer: monomer có ít nhất hai nhóm chức, tách phân tử nhỏ (H₂O). | S
+E: Sửa lại – Polymer: phân tử khối lớn, nhiều mắt xích liên kết với nhau; Mạch polymer: không nhánh, phân nhánh, mạng không gian.
+Q: sa | Polymer có mắt xích khối lượng 28 amu, hệ số polymer hóa 1 000. Tính phân tử khối.
+ANS: 28 000
+E: 1 000 · 28 = 28 000.
+
 ## Chương 5. Pin điện và điện phân
 ### Bài 15. Thế điện cực và nguồn điện hóa học
+// @soan
+> Hai thanh kim loại cắm vào quả chanh cũng thắp sáng được đèn LED.
+MT: Nắm được: thế điện cực chuẩn; nguồn điện hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Thế điện cực chuẩn
+- Quy ước E°(2H⁺/H₂) = **0,00 V**. E°(Zn²⁺/Zn) = −0,76 V; E°(Cu²⁺/Cu) = +0,34 V.
+LT: 2. Nguồn điện hóa học
+- Pin Zn – Cu: Zn → Zn²⁺ + 2e; Cu²⁺ + 2e → Cu.
+LT: 3. Ghi nhớ nhanh
+- **Cặp oxi hóa – khử**: Mⁿ⁺/M: dạng oxi hóa và dạng khử của cùng kim loại.
+- **Thế điện cực chuẩn E°**: càng lớn: tính oxi hóa của Mⁿ⁺ càng mạnh, tính khử của M càng yếu.
+- **Pin Galvani**: hóa năng → điện năng; anode (−) oxi hóa, cathode (+) khử.
+- **Sức điện động chuẩn**: E°(pin) = E°(cathode) − E°(anode).
+- **Quy tắc α**: chất oxi hóa mạnh + chất khử mạnh → chất oxi hóa yếu + chất khử yếu.
+- **Nguồn điện khác**: acquy, pin nhiên liệu, pin mặt trời.
+HINH: 12-khtn/hhb15-1.svg | Tóm tắt bằng hình: Cặp oxi hóa – khử, Thế điện cực chuẩn E°, Pin Galvani, Sức điện động chuẩn, Quy tắc α, Nguồn điện khác.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính sức điện động chuẩn của pin Zn – Cu.
+B: 0,34 − (−0,76).
+KQ: 1,10 V.
+GN: Cặp oxi hóa – khử: Mⁿ⁺/M: dạng oxi hóa và dạng khử của cùng kim loại.
+GN: Thế điện cực chuẩn E°: càng lớn: tính oxi hóa của Mⁿ⁺ càng mạnh, tính khử của M càng yếu.
+GN: Pin Galvani: hóa năng → điện năng; anode (−) oxi hóa, cathode (+) khử.
+Q: mc | Trong pin Galvani, tại anode xảy ra
+A) quá trình khử
+B) quá trình oxi hóa *
+C) không phản ứng
+D) phản ứng acid – base
+E: Chất khử nhường electron.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thế điện cực chuẩn E° | càng lớn: tính oxi hóa của Mⁿ⁺ càng mạnh, tính khử của M càng yếu
+2) Quy tắc α | chất oxi hóa mạnh + chất khử mạnh → chất oxi hóa yếu + chất khử yếu
+3) Sức điện động chuẩn | E°(pin) = E°(cathode) − E°(anode)
+4) Nguồn điện khác | acquy, pin nhiên liệu, pin mặt trời
+5) Cặp oxi hóa – khử | Mⁿ⁺/M: dạng oxi hóa và dạng khử của cùng kim loại
+E: Thế điện cực chuẩn E° – càng lớn: tính oxi hóa của Mⁿ⁺ càng mạnh, tính khử của M càng yếu; Quy tắc α – chất oxi hóa mạnh + chất khử mạnh → chất oxi hóa yếu + chất khử yếu; Sức điện động chuẩn – E°(pin) = E°(cathode) − E°(anode); Nguồn điện khác – acquy, pin nhiên liệu, pin mặt trời; Cặp oxi hóa – khử – Mⁿ⁺/M: dạng oxi hóa và dạng khử của cùng kim loại.
+Q: tf | Đúng hay sai?
+a) Sức điện động chuẩn: E°(pin) = E°(cathode) − E°(anode). | Đ
+b) Pin Galvani: acquy, pin nhiên liệu, pin mặt trời. | S
+c) Quy tắc α: Mⁿ⁺/M: dạng oxi hóa và dạng khử của cùng kim loại. | S
+d) Nguồn điện khác: acquy, pin nhiên liệu, pin mặt trời. | Đ
+E: Sửa lại – Pin Galvani: hóa năng → điện năng; anode (−) oxi hóa, cathode (+) khử; Quy tắc α: chất oxi hóa mạnh + chất khử mạnh → chất oxi hóa yếu + chất khử yếu.
+Q: sa | E°(Ag⁺/Ag) = 0,80 V, E°(Cu²⁺/Cu) = 0,34 V. Tính E° của pin Cu – Ag (V).
+ANS: 0,46
+E: 0,80 − 0,34.
+
 ### Bài 16. Điện phân
+// @soan
+> Mạ vàng, luyện nhôm, tạo khí chlorine: dòng điện buộc phản ứng xảy ra.
+MT: Nắm được: nguyên tắc; ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nguyên tắc
+- Ở cathode (dung dịch): ưu tiên khử ion có tính oxi hóa **mạnh hơn** (Ag⁺ > Cu²⁺ > H⁺ > Fe²⁺ > … > H₂O; ion K⁺, Na⁺, Mg²⁺, Al³⁺ không bị khử).
+LT: 2. Ứng dụng
+- Sản xuất nhôm: điện phân Al₂O₃ nóng chảy trong **cryolite**.
+LT: 3. Ghi nhớ nhanh
+- **Điện phân**: điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện.
+- **Cathode (−)**: quá trình khử: cation nhận electron.
+- **Anode (+)**: quá trình oxi hóa: anion nhường electron.
+- **Điện phân NaCl có màng ngăn**: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂.
+- **Định luật Faraday**: m = A·I·t/(n·F), F = 96 500 C/mol.
+- **Ứng dụng**: sản xuất Al, Na, tinh chế Cu, mạ điện.
+HINH: 12-khtn/hhb16-1.svg | Tóm tắt bằng hình: Điện phân, Cathode (−), Anode (+), Điện phân NaCl có màng ngăn, Định luật Faraday, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Điện phân CuSO₄ với I = 5 A trong 1 930 s. Tính khối lượng Cu (M = 64).
+B: m = 64·5·1 930/(2·96 500).
+KQ: 3,2 g.
+GN: Điện phân: điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện.
+GN: Cathode (−): quá trình khử: cation nhận electron.
+GN: Anode (+): quá trình oxi hóa: anion nhường electron.
+Q: mc | Điện phân dung dịch CuSO₄ (điện cực trơ), ở anode thu được khí
+A) H₂
+B) SO₂
+C) O₂ *
+D) Cl₂
+E: H₂O bị oxi hóa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Điện phân NaCl có màng ngăn | 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂
+2) Điện phân | điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện
+3) Anode (+) | quá trình oxi hóa: anion nhường electron
+4) Ứng dụng | sản xuất Al, Na, tinh chế Cu, mạ điện
+5) Định luật Faraday | m = A·I·t/(n·F), F = 96 500 C/mol
+E: Điện phân NaCl có màng ngăn – 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂; Điện phân – điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện; Anode (+) – quá trình oxi hóa: anion nhường electron; Ứng dụng – sản xuất Al, Na, tinh chế Cu, mạ điện; Định luật Faraday – m = A·I·t/(n·F), F = 96 500 C/mol.
+Q: tf | Đúng hay sai?
+a) Điện phân NaCl có màng ngăn: sản xuất Al, Na, tinh chế Cu, mạ điện. | S
+b) Điện phân: m = A·I·t/(n·F), F = 96 500 C/mol. | S
+c) Anode (+): quá trình oxi hóa: anion nhường electron. | Đ
+d) Cathode (−): quá trình khử: cation nhận electron. | Đ
+E: Sửa lại – Điện phân NaCl có màng ngăn: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂; Điện phân: điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện.
+Q: sa | Điện phân NaCl nóng chảy, ở cathode thu được kim loại nào?
+ANS: Na || sodium || natri
+E: Na⁺ + e → Na.
+
 ### Bài 17. Ôn tập chương 5
+// @soan
+> Hệ thống pin điện và điện phân.
+MT: Hệ thống hóa kiến thức: thế điện cực và nguồn điện hóa học; điện phân.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Thế điện cực và nguồn điện hóa học
+- **Cặp oxi hóa – khử**: Mⁿ⁺/M: dạng oxi hóa và dạng khử của cùng kim loại.
+- **Thế điện cực chuẩn E°**: càng lớn: tính oxi hóa của Mⁿ⁺ càng mạnh, tính khử của M càng yếu.
+- **Pin Galvani**: hóa năng → điện năng; anode (−) oxi hóa, cathode (+) khử.
+- **Sức điện động chuẩn**: E°(pin) = E°(cathode) − E°(anode).
+- **Quy tắc α**: chất oxi hóa mạnh + chất khử mạnh → chất oxi hóa yếu + chất khử yếu.
+HINH: 12-khtn/hhb17-1.svg | Tóm tắt bằng hình: Cặp oxi hóa – khử, Thế điện cực chuẩn E°, Pin Galvani, Sức điện động chuẩn, Quy tắc α, Nguồn điện khác.
+LT: 2. Điện phân
+- **Điện phân**: điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện.
+- **Cathode (−)**: quá trình khử: cation nhận electron.
+- **Anode (+)**: quá trình oxi hóa: anion nhường electron.
+- **Điện phân NaCl có màng ngăn**: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂.
+- **Định luật Faraday**: m = A·I·t/(n·F), F = 96 500 C/mol.
+HINH: 12-khtn/hhb17-2.svg | Tóm tắt bằng hình: Điện phân, Cathode (−), Anode (+), Điện phân NaCl có màng ngăn, Định luật Faraday, Ứng dụng.
+DB: Dạng 1. Thế điện cực và nguồn điện hóa học
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Điện phân
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Tính sức điện động chuẩn của pin Zn – Cu.
+B: 0,34 − (−0,76).
+KQ: 1,10 V.
+VD: Điện phân CuSO₄ với I = 5 A trong 1 930 s. Tính khối lượng Cu (M = 64).
+B: m = 64·5·1 930/(2·96 500).
+KQ: 3,2 g.
+GN: Cặp oxi hóa – khử: Mⁿ⁺/M: dạng oxi hóa và dạng khử của cùng kim loại.
+GN: Điện phân: điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện.
+Q: mc | Trong pin Galvani, tại anode xảy ra
+A) quá trình khử
+B) quá trình oxi hóa *
+C) không phản ứng
+D) phản ứng acid – base
+E: Chất khử nhường electron.
+Q: tf | Đúng hay sai?
+a) Điện phân NaCl có màng ngăn: sản xuất Al, Na, tinh chế Cu, mạ điện. | S
+b) Điện phân: m = A·I·t/(n·F), F = 96 500 C/mol. | S
+c) Anode (+): quá trình oxi hóa: anion nhường electron. | Đ
+d) Cathode (−): quá trình khử: cation nhận electron. | Đ
+E: Sửa lại – Điện phân NaCl có màng ngăn: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂; Điện phân: điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện.
+Q: sa | E°(Ag⁺/Ag) = 0,80 V, E°(Cu²⁺/Cu) = 0,34 V. Tính E° của pin Cu – Ag (V).
+ANS: 0,46
+E: 0,80 − 0,34.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Điện phân NaCl có màng ngăn | 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂
+2) Điện phân | điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện
+3) Anode (+) | quá trình oxi hóa: anion nhường electron
+4) Ứng dụng | sản xuất Al, Na, tinh chế Cu, mạ điện
+5) Định luật Faraday | m = A·I·t/(n·F), F = 96 500 C/mol
+E: Điện phân NaCl có màng ngăn – 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂; Điện phân – điện năng → hóa năng; phản ứng xảy ra dưới tác dụng của dòng điện; Anode (+) – quá trình oxi hóa: anion nhường electron; Ứng dụng – sản xuất Al, Na, tinh chế Cu, mạ điện; Định luật Faraday – m = A·I·t/(n·F), F = 96 500 C/mol.
+Q: mc | Điện phân dung dịch CuSO₄ (điện cực trơ), ở anode thu được khí
+A) H₂
+B) SO₂
+C) O₂ *
+D) Cl₂
+E: H₂O bị oxi hóa.
+Q: sa | Điện phân NaCl nóng chảy, ở cathode thu được kim loại nào?
+ANS: Na || sodium || natri
+E: Na⁺ + e → Na.
+Q: tf | Đúng hay sai?
+a) Sức điện động chuẩn: E°(pin) = E°(cathode) − E°(anode). | Đ
+b) Pin Galvani: acquy, pin nhiên liệu, pin mặt trời. | S
+c) Quy tắc α: Mⁿ⁺/M: dạng oxi hóa và dạng khử của cùng kim loại. | S
+d) Nguồn điện khác: acquy, pin nhiên liệu, pin mặt trời. | Đ
+E: Sửa lại – Pin Galvani: hóa năng → điện năng; anode (−) oxi hóa, cathode (+) khử; Quy tắc α: chất oxi hóa mạnh + chất khử mạnh → chất oxi hóa yếu + chất khử yếu.
+
 ## Chương 6. Đại cương về kim loại
 ### Bài 18. Cấu tạo và liên kết trong tinh thể kim loại
+// @soan
+> Biển electron tự do “dán” các ion dương lại thành kim loại rắn chắc.
+MT: Nắm được: đặc điểm cấu tạo nguyên tử kim loại; tinh thể và liên kết kim loại.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đặc điểm cấu tạo nguyên tử kim loại
+- Ở cùng chu kì, kim loại có bán kính **lớn hơn**, độ âm điện **nhỏ hơn** phi kim.
+LT: 2. Tinh thể và liên kết kim loại
+- Khác liên kết cộng hóa trị (dùng chung cặp electron) và liên kết ion.
+LT: 3. Ghi nhớ nhanh
+- **Vị trí kim loại**: nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B.
+- **Cấu tạo**: thường có 1, 2, 3 electron hóa trị; bán kính lớn.
+- **Tinh thể kim loại**: ion dương ở nút mạng, electron hóa trị chuyển động tự do.
+- **Liên kết kim loại**: lực hút giữa electron tự do và các ion dương.
+- **Cấu trúc tinh thể**: lập phương tâm khối, tâm diện, lục phương.
+HINH: 12-khtn/hhb18-1.svg | Tóm tắt bằng hình: Vị trí kim loại, Cấu tạo, Tinh thể kim loại, Liên kết kim loại, Cấu trúc tinh thể.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Vị trí kim loại”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí kim loại – nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B.
+KQ: Vị trí kim loại: nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B.
+GN: Vị trí kim loại: nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B.
+GN: Cấu tạo: thường có 1, 2, 3 electron hóa trị; bán kính lớn.
+GN: Tinh thể kim loại: ion dương ở nút mạng, electron hóa trị chuyển động tự do.
+Q: mc | Liên kết kim loại hình thành do
+A) cặp electron dùng chung
+B) lực hút giữa cation và anion
+C) lực hút giữa electron tự do và ion dương *
+D) liên kết hydrogen
+E: Electron chuyển động trong toàn mạng.
+Q: mc | Kim loại có cấu hình [Ne]3s¹ là
+A) Mg
+B) Na *
+C) Al
+D) K
+E: Z = 11.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cấu tạo | thường có 1, 2, 3 electron hóa trị; bán kính lớn
+2) Liên kết kim loại | lực hút giữa electron tự do và các ion dương
+3) Cấu trúc tinh thể | lập phương tâm khối, tâm diện, lục phương
+4) Tinh thể kim loại | ion dương ở nút mạng, electron hóa trị chuyển động tự do
+5) Vị trí kim loại | nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B
+E: Cấu tạo – thường có 1, 2, 3 electron hóa trị; bán kính lớn; Liên kết kim loại – lực hút giữa electron tự do và các ion dương; Cấu trúc tinh thể – lập phương tâm khối, tâm diện, lục phương; Tinh thể kim loại – ion dương ở nút mạng, electron hóa trị chuyển động tự do; Vị trí kim loại – nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B.
+Q: tf | Đúng hay sai?
+a) Cấu tạo: thường có 1, 2, 3 electron hóa trị; bán kính lớn. | Đ
+b) Tinh thể kim loại: lực hút giữa electron tự do và các ion dương. | S
+c) Vị trí kim loại: nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B. | Đ
+d) Cấu trúc tinh thể: nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B. | S
+E: Sửa lại – Tinh thể kim loại: ion dương ở nút mạng, electron hóa trị chuyển động tự do; Cấu trúc tinh thể: lập phương tâm khối, tâm diện, lục phương.
+Q: sa | Nguyên tử Al có bao nhiêu electron hóa trị?
+ANS: 3
+E: 3s² 3p¹.
+
 ### Bài 19. Tính chất vật lí và tính chất hóa học của kim loại
+// @soan
+> Kim loại dẫn điện, dẻo, sáng – và luôn “hào phóng” cho electron.
+MT: Nắm được: tính chất vật lí; tính chất hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tính chất vật lí
+- Nhiệt độ tăng, độ dẫn điện của kim loại **giảm**.
+LT: 2. Tính chất hóa học
+- E°(Mⁿ⁺/M) < 0: đẩy được H₂ khỏi acid loãng. E° < −0,414 V: có thể tác dụng với **nước** (nếu không có lớp oxide bảo vệ).
+LT: 3. Ghi nhớ nhanh
+- **Tính chất vật lí chung**: dẻo, dẫn điện, dẫn nhiệt, ánh kim do electron tự do.
+- **Đặc biệt**: Hg lỏng; W khó nóng chảy nhất; Cr cứng nhất; Ag dẫn điện tốt nhất; Au dẻo nhất.
+- **Tính khử**: M → Mⁿ⁺ + ne.
+- **Với phi kim**: tạo oxide, chloride, sulfide.
+- **Với nước, acid, muối**: theo thế điện cực chuẩn.
+HINH: 12-khtn/hhb19-1.svg | Tóm tắt bằng hình: Tính chất vật lí chung, Đặc biệt, Tính khử, Với phi kim, Với nước, acid, muối.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cho 2,4 g Mg vào dung dịch H₂SO₄ loãng dư. Tính thể tích H₂ (đkc).
+B: 0,1 mol·24,79.
+KQ: 2,479 lít.
+GN: Tính chất vật lí chung: dẻo, dẫn điện, dẫn nhiệt, ánh kim do electron tự do.
+GN: Đặc biệt: Hg lỏng; W khó nóng chảy nhất; Cr cứng nhất; Ag dẫn điện tốt nhất; Au dẻo nhất.
+GN: Tính khử: M → Mⁿ⁺ + ne.
+Q: mc | Kim loại không tác dụng với H₂SO₄ loãng là
+A) Cu *
+B) Zn
+C) Fe
+D) Al
+E: E° > 0.
+Q: mc | Kim loại có nhiệt độ nóng chảy cao nhất là
+A) Fe
+B) Cr
+C) W *
+D) Os
+E: 3 422°C, làm dây tóc.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đặc biệt | Hg lỏng; W khó nóng chảy nhất; Cr cứng nhất; Ag dẫn điện tốt nhất; Au dẻo nhất
+2) Với nước, acid, muối | theo thế điện cực chuẩn
+3) Với phi kim | tạo oxide, chloride, sulfide
+4) Tính chất vật lí chung | dẻo, dẫn điện, dẫn nhiệt, ánh kim do electron tự do
+5) Tính khử | M → Mⁿ⁺ + ne
+E: Đặc biệt – Hg lỏng; W khó nóng chảy nhất; Cr cứng nhất; Ag dẫn điện tốt nhất; Au dẻo nhất; Với nước, acid, muối – theo thế điện cực chuẩn; Với phi kim – tạo oxide, chloride, sulfide; Tính chất vật lí chung – dẻo, dẫn điện, dẫn nhiệt, ánh kim do electron tự do; Tính khử – M → Mⁿ⁺ + ne.
+Q: tf | Đúng hay sai?
+a) Với nước, acid, muối: Hg lỏng; W khó nóng chảy nhất; Cr cứng nhất; Ag dẫn điện tốt nhất; Au dẻo nhất. | S
+b) Tính khử: M → Mⁿ⁺ + ne. | Đ
+c) Đặc biệt: theo thế điện cực chuẩn. | S
+d) Với phi kim: tạo oxide, chloride, sulfide. | Đ
+E: Sửa lại – Với nước, acid, muối: theo thế điện cực chuẩn; Đặc biệt: Hg lỏng; W khó nóng chảy nhất; Cr cứng nhất; Ag dẫn điện tốt nhất; Au dẻo nhất.
+Q: sa | Ngâm lá Zn trong 0,1 mol CuSO₄ đến phản ứng hoàn toàn (Zn dư). Khối lượng lá kẽm giảm bao nhiêu gam (Zn = 65, Cu = 64)?
+ANS: 0,1
+E: 0,1·(65 − 64).
+
 ### Bài 20. Kim loại trong tự nhiên và phương pháp tách kim loại
+// @soan
+> Vàng nằm ngay trong cát sông, còn nhôm phải tốn rất nhiều điện mới lấy ra được.
+MT: Nắm được: trạng thái tự nhiên; phương pháp tách, tái chế.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Trạng thái tự nhiên
+- Quặng: hematite Fe₂O₃, magnetite Fe₃O₄, bauxite Al₂O₃·2H₂O, pyrite FeS₂.
+LT: 2. Phương pháp tách, tái chế
+- Tái chế nhôm chỉ tốn khoảng **5%** năng lượng so với sản xuất từ quặng.
+LT: 3. Ghi nhớ nhanh
+- **Trong tự nhiên**: chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất.
+- **Nguyên tắc tách kim loại**: khử ion kim loại: Mⁿ⁺ + ne → M.
+- **Nhiệt luyện**: kim loại hoạt động trung bình, yếu: dùng C, CO, Al.
+- **Thủy luyện**: kim loại yếu: Zn + CuSO₄.
+- **Điện phân nóng chảy**: kim loại mạnh: Na, Ca, Mg, Al.
+- **Tái chế**: tiết kiệm năng lượng, tài nguyên.
+HINH: 12-khtn/hhb20-1.svg | Tóm tắt bằng hình: Trong tự nhiên, Nguyên tắc tách kim loại, Nhiệt luyện, Thủy luyện, Điện phân nóng chảy, Tái chế.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Trong tự nhiên”? Nêu một ví dụ.
+B: Nhớ lại: Trong tự nhiên – chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất.
+KQ: Trong tự nhiên: chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất.
+GN: Trong tự nhiên: chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất.
+GN: Nguyên tắc tách kim loại: khử ion kim loại: Mⁿ⁺ + ne → M.
+GN: Nhiệt luyện: kim loại hoạt động trung bình, yếu: dùng C, CO, Al.
+Q: mc | Kim loại được tách bằng điện phân nóng chảy là
+A) Fe
+B) Cu
+C) Ag
+D) Na *
+E: Kim loại hoạt động mạnh.
+Q: mc | Quặng dùng sản xuất nhôm là
+A) bauxite *
+B) hematite
+C) pyrite
+D) dolomite
+E: Chứa Al₂O₃.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trong tự nhiên | chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất
+2) Thủy luyện | kim loại yếu: Zn + CuSO₄
+3) Điện phân nóng chảy | kim loại mạnh: Na, Ca, Mg, Al
+4) Nguyên tắc tách kim loại | khử ion kim loại: Mⁿ⁺ + ne → M
+5) Tái chế | tiết kiệm năng lượng, tài nguyên
+E: Trong tự nhiên – chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất; Thủy luyện – kim loại yếu: Zn + CuSO₄; Điện phân nóng chảy – kim loại mạnh: Na, Ca, Mg, Al; Nguyên tắc tách kim loại – khử ion kim loại: Mⁿ⁺ + ne → M; Tái chế – tiết kiệm năng lượng, tài nguyên.
+Q: tf | Đúng hay sai?
+a) Trong tự nhiên: kim loại yếu: Zn + CuSO₄. | S
+b) Nhiệt luyện: kim loại hoạt động trung bình, yếu: dùng C, CO, Al. | Đ
+c) Thủy luyện: kim loại yếu: Zn + CuSO₄. | Đ
+d) Nguyên tắc tách kim loại: tiết kiệm năng lượng, tài nguyên. | S
+E: Sửa lại – Trong tự nhiên: chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất; Nguyên tắc tách kim loại: khử ion kim loại: Mⁿ⁺ + ne → M.
+Q: sa | Khử 16 g Fe₂O₃ (M = 160) bằng CO dư thu được bao nhiêu gam Fe?
+ANS: 11,2
+E: 0,2·56.
+
 ### Bài 21. Hợp kim
+// @soan
+> Pha thêm một chút nguyên tố khác, sắt mềm thành thép cứng, nhôm mềm thành vỏ máy bay.
+MT: Nắm được: khái niệm, tính chất; một số hợp kim quan trọng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, tính chất
+- Tính chất **hóa học** tương tự các đơn chất thành phần.
+LT: 2. Một số hợp kim quan trọng
+- Hợp kim Sn – Pb dễ nóng chảy: thiếc hàn.
+LT: 3. Ghi nhớ nhanh
+- **Hợp kim**: vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác.
+- **Tính chất**: cứng hơn, nhiệt độ nóng chảy thường thấp hơn, dẫn điện kém hơn kim loại thành phần.
+- **Gang**: 2 – 5% C; thép: dưới 2% C.
+- **Duralumin**: Al – Cu – Mn – Mg: nhẹ, bền.
+- **Thép không gỉ**: Fe – Cr – Ni: chống ăn mòn.
+- **Vàng tây**: Au – Cu – Ag.
+HINH: 12-khtn/hhb21-1.svg | Tóm tắt bằng hình: Hợp kim, Tính chất, Gang, Duralumin, Thép không gỉ, Vàng tây.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Hợp kim”? Nêu một ví dụ.
+B: Nhớ lại: Hợp kim – vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác.
+KQ: Hợp kim: vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác.
+GN: Hợp kim: vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác.
+GN: Tính chất: cứng hơn, nhiệt độ nóng chảy thường thấp hơn, dẫn điện kém hơn kim loại thành phần.
+GN: Gang: 2 – 5% C; thép: dưới 2% C.
+Q: mc | Hợp kim dùng chế tạo thân máy bay là
+A) gang
+B) thiếc hàn
+C) duralumin *
+D) đồng thau
+E: Nhẹ và bền.
+Q: mc | So với kim loại nguyên chất, hợp kim thường
+A) mềm hơn
+B) dẫn điện tốt hơn
+C) cứng hơn *
+D) nóng chảy cao hơn
+E: Cấu trúc mạng bị thay đổi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thép không gỉ | Fe – Cr – Ni: chống ăn mòn
+2) Hợp kim | vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác
+3) Gang | 2 – 5% C; thép: dưới 2% C
+4) Tính chất | cứng hơn, nhiệt độ nóng chảy thường thấp hơn, dẫn điện kém hơn kim loại thành phần
+5) Duralumin | Al – Cu – Mn – Mg: nhẹ, bền
+E: Thép không gỉ – Fe – Cr – Ni: chống ăn mòn; Hợp kim – vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác; Gang – 2 – 5% C; thép: dưới 2% C; Tính chất – cứng hơn, nhiệt độ nóng chảy thường thấp hơn, dẫn điện kém hơn kim loại thành phần; Duralumin – Al – Cu – Mn – Mg: nhẹ, bền.
+Q: tf | Đúng hay sai?
+a) Duralumin: vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác. | S
+b) Thép không gỉ: Fe – Cr – Ni: chống ăn mòn. | Đ
+c) Hợp kim: vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác. | Đ
+d) Vàng tây: cứng hơn, nhiệt độ nóng chảy thường thấp hơn, dẫn điện kém hơn kim loại thành phần. | S
+E: Sửa lại – Duralumin: Al – Cu – Mn – Mg: nhẹ, bền; Vàng tây: Au – Cu – Ag.
+Q: sa | Vàng 18K chứa bao nhiêu phần trăm khối lượng vàng?
+ANS: 75
+E: 18/24.
+
 ### Bài 22. Sự ăn mòn kim loại
+// @soan
+> Mỗi năm gỉ sét “ăn” mất hàng chục triệu tấn thép trên thế giới.
+MT: Nắm được: khái niệm, các dạng ăn mòn; chống ăn mòn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, các dạng ăn mòn
+- Trong cặp Fe – C (gang, thép) ở không khí ẩm, **Fe là anode** bị ăn mòn.
+LT: 2. Chống ăn mòn
+- Kim loại **hoạt động hơn** bị ăn mòn trước (vật hi sinh).
+LT: 3. Ghi nhớ nhanh
+- **Ăn mòn kim loại**: sự phá hủy kim loại do tác dụng của môi trường.
+- **Ăn mòn hóa học**: kim loại nhường electron trực tiếp cho chất oxi hóa, không tạo dòng điện.
+- **Ăn mòn điện hóa**: hai điện cực khác nhau tiếp xúc, cùng trong dung dịch điện li, phát sinh dòng điện.
+- **Gỉ sắt**: Fe₂O₃·nH₂O.
+- **Chống ăn mòn**: phủ bề mặt (sơn, mạ), bảo vệ điện hóa (gắn Zn vào vỏ tàu thép).
+HINH: 12-khtn/hhb22-1.svg | Tóm tắt bằng hình: Ăn mòn kim loại, Ăn mòn hóa học, Ăn mòn điện hóa, Gỉ sắt, Chống ăn mòn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao gắn tấm kẽm vào vỏ tàu biển bằng thép?
+B: Zn có E° nhỏ hơn Fe nên là anode, bị ăn mòn trước.
+KQ: Vỏ tàu được bảo vệ.
+GN: Ăn mòn kim loại: sự phá hủy kim loại do tác dụng của môi trường.
+GN: Ăn mòn hóa học: kim loại nhường electron trực tiếp cho chất oxi hóa, không tạo dòng điện.
+GN: Ăn mòn điện hóa: hai điện cực khác nhau tiếp xúc, cùng trong dung dịch điện li, phát sinh dòng điện.
+Q: mc | Trường hợp xảy ra ăn mòn điện hóa là
+A) đốt sắt trong O₂
+B) để gang trong không khí ẩm *
+C) Cu tác dụng với Cl₂
+D) Na tác dụng với nước
+E: Có hai điện cực Fe – C.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ăn mòn hóa học | kim loại nhường electron trực tiếp cho chất oxi hóa, không tạo dòng điện
+2) Ăn mòn điện hóa | hai điện cực khác nhau tiếp xúc, cùng trong dung dịch điện li, phát sinh dòng điện
+3) Chống ăn mòn | phủ bề mặt (sơn, mạ), bảo vệ điện hóa (gắn Zn vào vỏ tàu thép)
+4) Gỉ sắt | Fe₂O₃·nH₂O
+5) Ăn mòn kim loại | sự phá hủy kim loại do tác dụng của môi trường
+E: Ăn mòn hóa học – kim loại nhường electron trực tiếp cho chất oxi hóa, không tạo dòng điện; Ăn mòn điện hóa – hai điện cực khác nhau tiếp xúc, cùng trong dung dịch điện li, phát sinh dòng điện; Chống ăn mòn – phủ bề mặt (sơn, mạ), bảo vệ điện hóa (gắn Zn vào vỏ tàu thép); Gỉ sắt – Fe₂O₃·nH₂O; Ăn mòn kim loại – sự phá hủy kim loại do tác dụng của môi trường.
+Q: tf | Đúng hay sai?
+a) Gỉ sắt: hai điện cực khác nhau tiếp xúc, cùng trong dung dịch điện li, phát sinh dòng điện. | S
+b) Ăn mòn hóa học: kim loại nhường electron trực tiếp cho chất oxi hóa, không tạo dòng điện. | Đ
+c) Ăn mòn kim loại: sự phá hủy kim loại do tác dụng của môi trường. | Đ
+d) Ăn mòn điện hóa: sự phá hủy kim loại do tác dụng của môi trường. | S
+E: Sửa lại – Gỉ sắt: Fe₂O₃·nH₂O; Ăn mòn điện hóa: hai điện cực khác nhau tiếp xúc, cùng trong dung dịch điện li, phát sinh dòng điện.
+Q: sa | Sắt tráng thiếc (sắt tây) bị xước sâu, kim loại nào bị ăn mòn nhanh hơn?
+ANS: sắt || Fe
+E: Fe hoạt động hơn Sn.
+
 ### Bài 23. Ôn tập chương 6
+// @soan
+> Hệ thống đại cương về kim loại.
+MT: Hệ thống hóa kiến thức: cấu tạo và liên kết trong tinh thể kim loại; tính chất vật lí và tính chất hóa học của kim loại; kim loại trong tự nhiên và phương pháp tách kim loại; hợp kim; sự ăn mòn kim loại.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Cấu tạo và liên kết trong tinh thể kim loại
+- **Vị trí kim loại**: nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B.
+- **Cấu tạo**: thường có 1, 2, 3 electron hóa trị; bán kính lớn.
+- **Tinh thể kim loại**: ion dương ở nút mạng, electron hóa trị chuyển động tự do.
+- **Liên kết kim loại**: lực hút giữa electron tự do và các ion dương.
+- **Cấu trúc tinh thể**: lập phương tâm khối, tâm diện, lục phương.
+HINH: 12-khtn/hhb23-1.svg | Tóm tắt bằng hình: Vị trí kim loại, Cấu tạo, Tinh thể kim loại, Liên kết kim loại, Cấu trúc tinh thể.
+LT: 2. Tính chất vật lí và tính chất hóa học của kim loại
+- **Tính chất vật lí chung**: dẻo, dẫn điện, dẫn nhiệt, ánh kim do electron tự do.
+- **Đặc biệt**: Hg lỏng; W khó nóng chảy nhất; Cr cứng nhất; Ag dẫn điện tốt nhất; Au dẻo nhất.
+- **Tính khử**: M → Mⁿ⁺ + ne.
+- **Với phi kim**: tạo oxide, chloride, sulfide.
+- **Với nước, acid, muối**: theo thế điện cực chuẩn.
+HINH: 12-khtn/hhb23-2.svg | Tóm tắt bằng hình: Tính chất vật lí chung, Đặc biệt, Tính khử, Với phi kim, Với nước, acid, muối.
+LT: 3. Kim loại trong tự nhiên và phương pháp tách kim loại
+- **Trong tự nhiên**: chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất.
+- **Nguyên tắc tách kim loại**: khử ion kim loại: Mⁿ⁺ + ne → M.
+- **Nhiệt luyện**: kim loại hoạt động trung bình, yếu: dùng C, CO, Al.
+- **Thủy luyện**: kim loại yếu: Zn + CuSO₄.
+- **Điện phân nóng chảy**: kim loại mạnh: Na, Ca, Mg, Al.
+HINH: 12-khtn/hhb23-3.svg | Tóm tắt bằng hình: Trong tự nhiên, Nguyên tắc tách kim loại, Nhiệt luyện, Thủy luyện, Điện phân nóng chảy, Tái chế.
+LT: 4. Hợp kim
+- **Hợp kim**: vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác.
+- **Tính chất**: cứng hơn, nhiệt độ nóng chảy thường thấp hơn, dẫn điện kém hơn kim loại thành phần.
+- **Gang**: 2 – 5% C; thép: dưới 2% C.
+- **Duralumin**: Al – Cu – Mn – Mg: nhẹ, bền.
+- **Thép không gỉ**: Fe – Cr – Ni: chống ăn mòn.
+LT: 5. Sự ăn mòn kim loại
+- **Ăn mòn kim loại**: sự phá hủy kim loại do tác dụng của môi trường.
+- **Ăn mòn hóa học**: kim loại nhường electron trực tiếp cho chất oxi hóa, không tạo dòng điện.
+- **Ăn mòn điện hóa**: hai điện cực khác nhau tiếp xúc, cùng trong dung dịch điện li, phát sinh dòng điện.
+- **Gỉ sắt**: Fe₂O₃·nH₂O.
+- **Chống ăn mòn**: phủ bề mặt (sơn, mạ), bảo vệ điện hóa (gắn Zn vào vỏ tàu thép).
+DB: Dạng 1. Cấu tạo và liên kết trong tinh thể kim loại
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Tính chất vật lí và tính chất hóa học của kim loại
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Kim loại trong tự nhiên và phương pháp tách kim loại
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Hợp kim
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Vị trí kim loại”? Nêu một ví dụ.
+B: Nhớ lại: Vị trí kim loại – nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B.
+KQ: Vị trí kim loại: nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B.
+VD: Cho 2,4 g Mg vào dung dịch H₂SO₄ loãng dư. Tính thể tích H₂ (đkc).
+B: 0,1 mol·24,79.
+KQ: 2,479 lít.
+VD: Em hiểu thế nào về “Trong tự nhiên”? Nêu một ví dụ.
+B: Nhớ lại: Trong tự nhiên – chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất.
+KQ: Trong tự nhiên: chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất.
+GN: Vị trí kim loại: nhóm IA (trừ H), IIA, IIIA (trừ B), một phần IVA – VIA, các nhóm B.
+GN: Tính chất vật lí chung: dẻo, dẫn điện, dẫn nhiệt, ánh kim do electron tự do.
+GN: Trong tự nhiên: chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất.
+GN: Hợp kim: vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác.
+Q: mc | Liên kết kim loại hình thành do
+A) cặp electron dùng chung
+B) lực hút giữa cation và anion
+C) lực hút giữa electron tự do và ion dương *
+D) liên kết hydrogen
+E: Electron chuyển động trong toàn mạng.
+Q: tf | Đúng hay sai?
+a) Với nước, acid, muối: Hg lỏng; W khó nóng chảy nhất; Cr cứng nhất; Ag dẫn điện tốt nhất; Au dẻo nhất. | S
+b) Tính khử: M → Mⁿ⁺ + ne. | Đ
+c) Đặc biệt: theo thế điện cực chuẩn. | S
+d) Với phi kim: tạo oxide, chloride, sulfide. | Đ
+E: Sửa lại – Với nước, acid, muối: theo thế điện cực chuẩn; Đặc biệt: Hg lỏng; W khó nóng chảy nhất; Cr cứng nhất; Ag dẫn điện tốt nhất; Au dẻo nhất.
+Q: sa | Khử 16 g Fe₂O₃ (M = 160) bằng CO dư thu được bao nhiêu gam Fe?
+ANS: 11,2
+E: 0,2·56.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thép không gỉ | Fe – Cr – Ni: chống ăn mòn
+2) Hợp kim | vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác
+3) Gang | 2 – 5% C; thép: dưới 2% C
+4) Tính chất | cứng hơn, nhiệt độ nóng chảy thường thấp hơn, dẫn điện kém hơn kim loại thành phần
+5) Duralumin | Al – Cu – Mn – Mg: nhẹ, bền
+E: Thép không gỉ – Fe – Cr – Ni: chống ăn mòn; Hợp kim – vật liệu kim loại chứa kim loại cơ bản và một số kim loại, phi kim khác; Gang – 2 – 5% C; thép: dưới 2% C; Tính chất – cứng hơn, nhiệt độ nóng chảy thường thấp hơn, dẫn điện kém hơn kim loại thành phần; Duralumin – Al – Cu – Mn – Mg: nhẹ, bền.
+Q: mc | Trường hợp xảy ra ăn mòn điện hóa là
+A) đốt sắt trong O₂
+B) để gang trong không khí ẩm *
+C) Cu tác dụng với Cl₂
+D) Na tác dụng với nước
+E: Có hai điện cực Fe – C.
+Q: sa | Nguyên tử Al có bao nhiêu electron hóa trị?
+ANS: 3
+E: 3s² 3p¹.
+Q: mc | Kim loại không tác dụng với H₂SO₄ loãng là
+A) Cu *
+B) Zn
+C) Fe
+D) Al
+E: E° > 0.
+Q: tf | Đúng hay sai?
+a) Trong tự nhiên: kim loại yếu: Zn + CuSO₄. | S
+b) Nhiệt luyện: kim loại hoạt động trung bình, yếu: dùng C, CO, Al. | Đ
+c) Thủy luyện: kim loại yếu: Zn + CuSO₄. | Đ
+d) Nguyên tắc tách kim loại: tiết kiệm năng lượng, tài nguyên. | S
+E: Sửa lại – Trong tự nhiên: chủ yếu ở dạng hợp chất: bauxite, hematite, dolomite; Au, Ag, Pt dạng đơn chất; Nguyên tắc tách kim loại: khử ion kim loại: Mⁿ⁺ + ne → M.
+Q: sa | Vàng 18K chứa bao nhiêu phần trăm khối lượng vàng?
+ANS: 75
+E: 18/24.
+
 ## Chương 7. Nguyên tố nhóm IA và nhóm IIA
 ### Bài 24. Nguyên tố nhóm IA
+// @soan
+> Cắt được bằng dao, nổi trên nước và bốc cháy: kim loại kiềm thật kì lạ!
+MT: Nắm được: đơn chất; hợp chất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đơn chất
+- Từ Li đến Cs, mức độ phản ứng với nước **tăng dần**.
+LT: 2. Hợp chất
+- Muối của kim loại kiềm hầu hết **dễ tan**. 2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O.
+LT: 3. Ghi nhớ nhanh
+- **Nhóm IA**: Li, Na, K, Rb, Cs, Fr: ns¹.
+- **Tính chất vật lí**: mềm, nhẹ, nhiệt độ nóng chảy thấp.
+- **Tính khử rất mạnh**: 2Na + 2H₂O → 2NaOH + H₂.
+- **Bảo quản**: trong dầu hỏa.
+- **Màu ngọn lửa**: Li đỏ tía, Na vàng, K tím nhạt.
+- **Hợp chất**: NaOH, Na₂CO₃ (soda), NaHCO₃ (baking soda).
+- **Phương pháp Solvay**: sản xuất soda từ NaCl, CO₂, NH₃.
+HINH: 12-khtn/hhb24-1.svg | Tóm tắt bằng hình: Nhóm IA, Tính chất vật lí, Tính khử rất mạnh, Bảo quản, Màu ngọn lửa, Hợp chất.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhóm IA”? Nêu một ví dụ.
+B: Nhớ lại: Nhóm IA – Li, Na, K, Rb, Cs, Fr: ns¹.
+KQ: Nhóm IA: Li, Na, K, Rb, Cs, Fr: ns¹.
+GN: Nhóm IA: Li, Na, K, Rb, Cs, Fr: ns¹.
+GN: Tính chất vật lí: mềm, nhẹ, nhiệt độ nóng chảy thấp.
+GN: Tính khử rất mạnh: 2Na + 2H₂O → 2NaOH + H₂.
+Q: mc | Để bảo quản Na người ta ngâm trong
+A) nước
+B) cồn
+C) dầu hỏa *
+D) giấm
+E: Tránh tiếp xúc nước, oxygen.
+Q: mc | Đốt hợp chất của Na, ngọn lửa có màu
+A) tím
+B) vàng *
+C) đỏ tía
+D) lục
+E: Đặc trưng của Na⁺.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhóm IA | Li, Na, K, Rb, Cs, Fr: ns¹
+2) Phương pháp Solvay | sản xuất soda từ NaCl, CO₂, NH₃
+3) Bảo quản | trong dầu hỏa
+4) Tính chất vật lí | mềm, nhẹ, nhiệt độ nóng chảy thấp
+5) Tính khử rất mạnh | 2Na + 2H₂O → 2NaOH + H₂
+E: Nhóm IA – Li, Na, K, Rb, Cs, Fr: ns¹; Phương pháp Solvay – sản xuất soda từ NaCl, CO₂, NH₃; Bảo quản – trong dầu hỏa; Tính chất vật lí – mềm, nhẹ, nhiệt độ nóng chảy thấp; Tính khử rất mạnh – 2Na + 2H₂O → 2NaOH + H₂.
+Q: tf | Đúng hay sai?
+a) Nhóm IA: Li, Na, K, Rb, Cs, Fr: ns¹. | Đ
+b) Phương pháp Solvay: trong dầu hỏa. | S
+c) Bảo quản: Li, Na, K, Rb, Cs, Fr: ns¹. | S
+d) Tính khử rất mạnh: 2Na + 2H₂O → 2NaOH + H₂. | Đ
+E: Sửa lại – Phương pháp Solvay: sản xuất soda từ NaCl, CO₂, NH₃; Bảo quản: trong dầu hỏa.
+Q: sa | Cho 2,3 g Na (M = 23) vào nước dư thu được bao nhiêu mol H₂?
+ANS: 0,05
+E: 0,1/2.
+
 ### Bài 25. Nguyên tố nhóm IIA
+// @soan
+> Cặn trắng trong ấm nước, thạch nhũ trong hang động: câu chuyện của calcium.
+MT: Nắm được: đơn chất và hợp chất; nước cứng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đơn chất và hợp chất
+- Độ tan: hydroxide **tăng** từ Mg đến Ba; muối sulfate **giảm** từ Mg đến Ba.
+LT: 2. Nước cứng
+- **Tạm thời** (HCO₃⁻), **vĩnh cửu** (Cl⁻, SO₄²⁻), **toàn phần**. Tác hại: đóng cặn nồi hơi, tốn xà phòng.
+LT: 3. Ghi nhớ nhanh
+- **Nhóm IIA**: Be, Mg, Ca, Sr, Ba: ns².
+- **Với nước**: Ca, Sr, Ba tác dụng ở nhiệt độ thường; Mg khi đun nóng; Be không.
+- **Màu ngọn lửa**: Ca đỏ cam, Sr đỏ son, Ba lục.
+- **Muối carbonate**: kém bền nhiệt: CaCO₃ → CaO + CO₂.
+- **Nước cứng**: chứa nhiều Ca²⁺, Mg²⁺.
+- **Làm mềm nước cứng**: đun sôi, dùng Ca(OH)₂, Na₂CO₃, Na₃PO₄, trao đổi ion.
+HINH: 12-khtn/hhb25-1.svg | Tóm tắt bằng hình: Nhóm IIA, Với nước, Màu ngọn lửa, Muối carbonate, Nước cứng, Làm mềm nước cứng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Giải thích sự tạo thành thạch nhũ.
+B: CaCO₃ + CO₂ + H₂O ⇌ Ca(HCO₃)₂.
+B: Khi nước nhỏ giọt, CO₂ thoát ra, CaCO₃ kết tủa.
+KQ: Chiều nghịch tạo thạch nhũ.
+GN: Nhóm IIA: Be, Mg, Ca, Sr, Ba: ns².
+GN: Với nước: Ca, Sr, Ba tác dụng ở nhiệt độ thường; Mg khi đun nóng; Be không.
+GN: Màu ngọn lửa: Ca đỏ cam, Sr đỏ son, Ba lục.
+Q: mc | Chất làm mềm được nước cứng vĩnh cửu là
+A) Na₂CO₃ *
+B) NaCl
+C) HCl
+D) chỉ đun sôi
+E: Kết tủa Ca²⁺, Mg²⁺.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Muối carbonate | kém bền nhiệt: CaCO₃ → CaO + CO₂
+2) Màu ngọn lửa | Ca đỏ cam, Sr đỏ son, Ba lục
+3) Với nước | Ca, Sr, Ba tác dụng ở nhiệt độ thường; Mg khi đun nóng; Be không
+4) Nhóm IIA | Be, Mg, Ca, Sr, Ba: ns²
+5) Nước cứng | chứa nhiều Ca²⁺, Mg²⁺
+E: Muối carbonate – kém bền nhiệt: CaCO₃ → CaO + CO₂; Màu ngọn lửa – Ca đỏ cam, Sr đỏ son, Ba lục; Với nước – Ca, Sr, Ba tác dụng ở nhiệt độ thường; Mg khi đun nóng; Be không; Nhóm IIA – Be, Mg, Ca, Sr, Ba: ns²; Nước cứng – chứa nhiều Ca²⁺, Mg²⁺.
+Q: tf | Đúng hay sai?
+a) Nhóm IIA: Be, Mg, Ca, Sr, Ba: ns². | Đ
+b) Màu ngọn lửa: đun sôi, dùng Ca(OH)₂, Na₂CO₃, Na₃PO₄, trao đổi ion. | S
+c) Làm mềm nước cứng: kém bền nhiệt: CaCO₃ → CaO + CO₂. | S
+d) Muối carbonate: kém bền nhiệt: CaCO₃ → CaO + CO₂. | Đ
+E: Sửa lại – Màu ngọn lửa: Ca đỏ cam, Sr đỏ son, Ba lục; Làm mềm nước cứng: đun sôi, dùng Ca(OH)₂, Na₂CO₃, Na₃PO₄, trao đổi ion.
+Q: sa | Đun sôi làm mềm được loại nước cứng nào: tạm thời hay vĩnh cửu?
+ANS: tạm thời
+E: Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O.
+
 ### Bài 26. Ôn tập chương 7
+// @soan
+> Hệ thống nguyên tố nhóm IA, IIA.
+MT: Hệ thống hóa kiến thức: nguyên tố nhóm IA; nguyên tố nhóm IIA.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Nguyên tố nhóm IA
+- **Nhóm IA**: Li, Na, K, Rb, Cs, Fr: ns¹.
+- **Tính chất vật lí**: mềm, nhẹ, nhiệt độ nóng chảy thấp.
+- **Tính khử rất mạnh**: 2Na + 2H₂O → 2NaOH + H₂.
+- **Bảo quản**: trong dầu hỏa.
+- **Màu ngọn lửa**: Li đỏ tía, Na vàng, K tím nhạt.
+HINH: 12-khtn/hhb26-1.svg | Tóm tắt bằng hình: Nhóm IA, Tính chất vật lí, Tính khử rất mạnh, Bảo quản, Màu ngọn lửa, Hợp chất.
+LT: 2. Nguyên tố nhóm IIA
+- **Nhóm IIA**: Be, Mg, Ca, Sr, Ba: ns².
+- **Với nước**: Ca, Sr, Ba tác dụng ở nhiệt độ thường; Mg khi đun nóng; Be không.
+- **Màu ngọn lửa**: Ca đỏ cam, Sr đỏ son, Ba lục.
+- **Muối carbonate**: kém bền nhiệt: CaCO₃ → CaO + CO₂.
+- **Nước cứng**: chứa nhiều Ca²⁺, Mg²⁺.
+HINH: 12-khtn/hhb26-2.svg | Tóm tắt bằng hình: Nhóm IIA, Với nước, Màu ngọn lửa, Muối carbonate, Nước cứng, Làm mềm nước cứng.
+DB: Dạng 1. Nguyên tố nhóm IA
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Nguyên tố nhóm IIA
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Nhóm IA”? Nêu một ví dụ.
+B: Nhớ lại: Nhóm IA – Li, Na, K, Rb, Cs, Fr: ns¹.
+KQ: Nhóm IA: Li, Na, K, Rb, Cs, Fr: ns¹.
+VD: Giải thích sự tạo thành thạch nhũ.
+B: CaCO₃ + CO₂ + H₂O ⇌ Ca(HCO₃)₂.
+B: Khi nước nhỏ giọt, CO₂ thoát ra, CaCO₃ kết tủa.
+KQ: Chiều nghịch tạo thạch nhũ.
+GN: Nhóm IA: Li, Na, K, Rb, Cs, Fr: ns¹.
+GN: Nhóm IIA: Be, Mg, Ca, Sr, Ba: ns².
+Q: mc | Đốt hợp chất của Na, ngọn lửa có màu
+A) tím
+B) vàng *
+C) đỏ tía
+D) lục
+E: Đặc trưng của Na⁺.
+Q: tf | Đúng hay sai?
+a) Nhóm IIA: Be, Mg, Ca, Sr, Ba: ns². | Đ
+b) Màu ngọn lửa: đun sôi, dùng Ca(OH)₂, Na₂CO₃, Na₃PO₄, trao đổi ion. | S
+c) Làm mềm nước cứng: kém bền nhiệt: CaCO₃ → CaO + CO₂. | S
+d) Muối carbonate: kém bền nhiệt: CaCO₃ → CaO + CO₂. | Đ
+E: Sửa lại – Màu ngọn lửa: Ca đỏ cam, Sr đỏ son, Ba lục; Làm mềm nước cứng: đun sôi, dùng Ca(OH)₂, Na₂CO₃, Na₃PO₄, trao đổi ion.
+Q: sa | Cho 2,3 g Na (M = 23) vào nước dư thu được bao nhiêu mol H₂?
+ANS: 0,05
+E: 0,1/2.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Muối carbonate | kém bền nhiệt: CaCO₃ → CaO + CO₂
+2) Màu ngọn lửa | Ca đỏ cam, Sr đỏ son, Ba lục
+3) Với nước | Ca, Sr, Ba tác dụng ở nhiệt độ thường; Mg khi đun nóng; Be không
+4) Nhóm IIA | Be, Mg, Ca, Sr, Ba: ns²
+5) Nước cứng | chứa nhiều Ca²⁺, Mg²⁺
+E: Muối carbonate – kém bền nhiệt: CaCO₃ → CaO + CO₂; Màu ngọn lửa – Ca đỏ cam, Sr đỏ son, Ba lục; Với nước – Ca, Sr, Ba tác dụng ở nhiệt độ thường; Mg khi đun nóng; Be không; Nhóm IIA – Be, Mg, Ca, Sr, Ba: ns²; Nước cứng – chứa nhiều Ca²⁺, Mg²⁺.
+Q: mc | Để bảo quản Na người ta ngâm trong
+A) nước
+B) cồn
+C) dầu hỏa *
+D) giấm
+E: Tránh tiếp xúc nước, oxygen.
+Q: sa | Đun sôi làm mềm được loại nước cứng nào: tạm thời hay vĩnh cửu?
+ANS: tạm thời
+E: Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O.
+Q: mc | Chất làm mềm được nước cứng vĩnh cửu là
+A) Na₂CO₃ *
+B) NaCl
+C) HCl
+D) chỉ đun sôi
+E: Kết tủa Ca²⁺, Mg²⁺.
+Q: tf | Đúng hay sai?
+a) Nhóm IA: Li, Na, K, Rb, Cs, Fr: ns¹. | Đ
+b) Phương pháp Solvay: trong dầu hỏa. | S
+c) Bảo quản: Li, Na, K, Rb, Cs, Fr: ns¹. | S
+d) Tính khử rất mạnh: 2Na + 2H₂O → 2NaOH + H₂. | Đ
+E: Sửa lại – Phương pháp Solvay: sản xuất soda từ NaCl, CO₂, NH₃; Bảo quản: trong dầu hỏa.
+
 ## Chương 8. Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất
 ### Bài 27. Đại cương về kim loại chuyển tiếp dãy thứ nhất
+// @soan
+> Sắt, đồng, chromium: những kim loại nhiều “sắc màu” và nhiều số oxi hóa.
+MT: Nắm được: đơn chất; hợp chất và chuẩn độ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đơn chất
+- Cr mạ chống gỉ; Ti trong hàng không, y tế.
+LT: 2. Hợp chất và chuẩn độ
+- 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O.
+LT: 3. Ghi nhớ nhanh
+- **Dãy thứ nhất**: từ Sc (Z = 21) đến Cu (Z = 29), electron điền vào phân lớp 3d.
+- **Tính chất vật lí**: cứng, khó nóng chảy, khối lượng riêng lớn.
+- **Nhiều số oxi hóa**: Fe: +2, +3; Cu: +1, +2; Mn: +2, +4, +7; Cr: +2, +3, +6.
+- **Ion có màu**: Cu²⁺ xanh, Fe³⁺ vàng nâu, MnO₄⁻ tím, Cr₂O₇²⁻ da cam.
+- **Chuẩn độ Fe²⁺**: bằng KMnO₄ trong H₂SO₄ loãng.
+- **Nhận biết ion**: dùng OH⁻: Cu(OH)₂ xanh lam, Fe(OH)₂ trắng xanh, Fe(OH)₃ nâu đỏ.
+HINH: 12-khtn/hhb27-1.svg | Tóm tắt bằng hình: Dãy thứ nhất, Tính chất vật lí, Nhiều số oxi hóa, Ion có màu, Chuẩn độ Fe²⁺, Nhận biết ion.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Chuẩn độ 10 mL dung dịch FeSO₄ hết 8 mL KMnO₄ 0,02 M. Tính C(FeSO₄).
+B: n(Fe²⁺) = 5·0,008·0,02 = 8·10⁻⁴ mol.
+KQ: 0,08 M.
+GN: Dãy thứ nhất: từ Sc (Z = 21) đến Cu (Z = 29), electron điền vào phân lớp 3d.
+GN: Tính chất vật lí: cứng, khó nóng chảy, khối lượng riêng lớn.
+GN: Nhiều số oxi hóa: Fe: +2, +3; Cu: +1, +2; Mn: +2, +4, +7; Cr: +2, +3, +6.
+Q: mc | Kết tủa màu nâu đỏ là
+A) Fe(OH)₂
+B) Cu(OH)₂
+C) Fe(OH)₃ *
+D) Al(OH)₃
+E: Fe³⁺ + 3OH⁻.
+Q: mc | Cấu hình electron của Cu (Z = 29) là
+A) [Ar]3d¹⁰4s¹ *
+B) [Ar]3d⁹4s²
+C) [Ar]3d⁸4s²
+D) [Ar]4s²4p⁹
+E: Phân lớp 3d¹⁰ bão hòa bền hơn nên 1 electron 4s chuyển sang 3d.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhận biết ion | dùng OH⁻: Cu(OH)₂ xanh lam, Fe(OH)₂ trắng xanh, Fe(OH)₃ nâu đỏ
+2) Nhiều số oxi hóa | Fe: +2, +3; Cu: +1, +2; Mn: +2, +4, +7; Cr: +2, +3, +6
+3) Tính chất vật lí | cứng, khó nóng chảy, khối lượng riêng lớn
+4) Chuẩn độ Fe²⁺ | bằng KMnO₄ trong H₂SO₄ loãng
+5) Dãy thứ nhất | từ Sc (Z = 21) đến Cu (Z = 29), electron điền vào phân lớp 3d
+E: Nhận biết ion – dùng OH⁻: Cu(OH)₂ xanh lam, Fe(OH)₂ trắng xanh, Fe(OH)₃ nâu đỏ; Nhiều số oxi hóa – Fe: +2, +3; Cu: +1, +2; Mn: +2, +4, +7; Cr: +2, +3, +6; Tính chất vật lí – cứng, khó nóng chảy, khối lượng riêng lớn; Chuẩn độ Fe²⁺ – bằng KMnO₄ trong H₂SO₄ loãng; Dãy thứ nhất – từ Sc (Z = 21) đến Cu (Z = 29), electron điền vào phân lớp 3d.
+Q: tf | Đúng hay sai?
+a) Nhận biết ion: bằng KMnO₄ trong H₂SO₄ loãng. | S
+b) Chuẩn độ Fe²⁺: bằng KMnO₄ trong H₂SO₄ loãng. | Đ
+c) Tính chất vật lí: Fe: +2, +3; Cu: +1, +2; Mn: +2, +4, +7; Cr: +2, +3, +6. | S
+d) Nhiều số oxi hóa: Fe: +2, +3; Cu: +1, +2; Mn: +2, +4, +7; Cr: +2, +3, +6. | Đ
+E: Sửa lại – Nhận biết ion: dùng OH⁻: Cu(OH)₂ xanh lam, Fe(OH)₂ trắng xanh, Fe(OH)₃ nâu đỏ; Tính chất vật lí: cứng, khó nóng chảy, khối lượng riêng lớn.
+Q: sa | Số oxi hóa cao nhất của Mn là +n. Tìm n.
+ANS: 7
+E: KMnO₄.
+
 ### Bài 28. Sơ lược về phức chất
+// @soan
+> Hồng cầu đỏ, lá cây xanh: nhờ phức chất của sắt và magnesium.
+MT: Nắm được: khái niệm; liên kết và cấu tạo.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- [Cu(NH₃)₄]²⁺, [Ag(NH₃)₂]⁺, [Fe(CN)₆]⁴⁻.
+LT: 2. Liên kết và cấu tạo
+- Phối tử cho **cặp electron** vào AO trống của nguyên tử trung tâm.
+LT: 3. Ghi nhớ nhanh
+- **Phức chất**: nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận.
+- **Nguyên tử trung tâm**: cation hoặc nguyên tử kim loại, có orbital trống.
+- **Phối tử**: anion hoặc phân tử còn cặp electron chưa liên kết: NH₃, H₂O, Cl⁻, CN⁻.
+- **Số phối trí**: số liên kết σ giữa phối tử và nguyên tử trung tâm, thường 4 hoặc 6.
+- **Dạng hình học**: tứ diện, vuông phẳng, bát diện.
+HINH: 12-khtn/hhb28-1.svg | Tóm tắt bằng hình: Phức chất, Nguyên tử trung tâm, Phối tử, Số phối trí, Dạng hình học.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Phức chất”? Nêu một ví dụ.
+B: Nhớ lại: Phức chất – nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận.
+KQ: Phức chất: nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận.
+GN: Phức chất: nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận.
+GN: Nguyên tử trung tâm: cation hoặc nguyên tử kim loại, có orbital trống.
+GN: Phối tử: anion hoặc phân tử còn cặp electron chưa liên kết: NH₃, H₂O, Cl⁻, CN⁻.
+Q: mc | Trong [Cu(NH₃)₄]²⁺, phối tử là
+A) Cu²⁺
+B) N
+C) NH₃ *
+D) H
+E: NH₃ có cặp electron tự do.
+Q: mc | Phức chất có 6 phối tử đơn giản thường có dạng
+A) tứ diện
+B) bát diện *
+C) vuông phẳng
+D) đường thẳng
+E: [Fe(H₂O)₆]²⁺.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phức chất | nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận
+2) Nguyên tử trung tâm | cation hoặc nguyên tử kim loại, có orbital trống
+3) Dạng hình học | tứ diện, vuông phẳng, bát diện
+4) Phối tử | anion hoặc phân tử còn cặp electron chưa liên kết: NH₃, H₂O, Cl⁻, CN⁻
+5) Số phối trí | số liên kết σ giữa phối tử và nguyên tử trung tâm, thường 4 hoặc 6
+E: Phức chất – nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận; Nguyên tử trung tâm – cation hoặc nguyên tử kim loại, có orbital trống; Dạng hình học – tứ diện, vuông phẳng, bát diện; Phối tử – anion hoặc phân tử còn cặp electron chưa liên kết: NH₃, H₂O, Cl⁻, CN⁻; Số phối trí – số liên kết σ giữa phối tử và nguyên tử trung tâm, thường 4 hoặc 6.
+Q: tf | Đúng hay sai?
+a) Số phối trí: số liên kết σ giữa phối tử và nguyên tử trung tâm, thường 4 hoặc 6. | Đ
+b) Phối tử: cation hoặc nguyên tử kim loại, có orbital trống. | S
+c) Nguyên tử trung tâm: cation hoặc nguyên tử kim loại, có orbital trống. | Đ
+d) Dạng hình học: anion hoặc phân tử còn cặp electron chưa liên kết: NH₃, H₂O, Cl⁻, CN⁻. | S
+E: Sửa lại – Phối tử: anion hoặc phân tử còn cặp electron chưa liên kết: NH₃, H₂O, Cl⁻, CN⁻; Dạng hình học: tứ diện, vuông phẳng, bát diện.
+Q: sa | Điện tích của ion phức [CuCl₄] với Cu²⁺ và 4 Cl⁻ là −n. Tìm n.
+ANS: 2
+E: 2 − 4 = −2.
+
 ### Bài 29. Một số tính chất và ứng dụng của phức chất
+// @soan
+> Nhỏ ammonia vào dung dịch xanh lam nhạt, màu xanh thẫm tuyệt đẹp hiện ra.
+MT: Nắm được: tính chất; ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tính chất
+- CuSO₄ khan màu **trắng**, khi hút ẩm chuyển **xanh** do tạo phức aqua.
+LT: 2. Ứng dụng
+- Y học, công nghiệp (xúc tác), phân tích, tách vàng.
+LT: 3. Ghi nhớ nhanh
+- **Dấu hiệu tạo phức chất**: kết tủa, hòa tan kết tủa, đổi màu.
+- **Phức aqua**: [Cu(H₂O)₆]²⁺ màu xanh.
+- **Thay thế phối tử**: [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O.
+- **Y học**: cisplatin chữa ung thư.
+- **Sinh học**: hemoglobin chứa Fe, chlorophyll chứa Mg, vitamin B12 chứa Co.
+HINH: 12-khtn/hhb29-1.svg | Tóm tắt bằng hình: Dấu hiệu tạo phức chất, Phức aqua, Thay thế phối tử, Y học, Sinh học.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Nhỏ từ từ NH₃ vào dung dịch CuSO₄ đến dư. Nêu hiện tượng.
+B: Ban đầu có kết tủa xanh nhạt Cu(OH)₂.
+B: Sau đó kết tủa tan do tạo phức.
+KQ: Dung dịch xanh lam thẫm.
+GN: Dấu hiệu tạo phức chất: kết tủa, hòa tan kết tủa, đổi màu.
+GN: Phức aqua: [Cu(H₂O)₆]²⁺ màu xanh.
+GN: Thay thế phối tử: [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O.
+Q: mc | Kim loại trung tâm trong hemoglobin là
+A) Mg
+B) Co
+C) Fe *
+D) Cu
+E: Vận chuyển oxygen.
+Q: mc | AgCl tan trong dung dịch NH₃ do tạo
+A) [Ag(NH₃)₂]⁺ *
+B) AgOH
+C) Ag₂O
+D) AgNO₃
+E: Phức chất tan.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Y học | cisplatin chữa ung thư
+2) Phức aqua | [Cu(H₂O)₆]²⁺ màu xanh
+3) Sinh học | hemoglobin chứa Fe, chlorophyll chứa Mg, vitamin B12 chứa Co
+4) Thay thế phối tử | [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O
+5) Dấu hiệu tạo phức chất | kết tủa, hòa tan kết tủa, đổi màu
+E: Y học – cisplatin chữa ung thư; Phức aqua – [Cu(H₂O)₆]²⁺ màu xanh; Sinh học – hemoglobin chứa Fe, chlorophyll chứa Mg, vitamin B12 chứa Co; Thay thế phối tử – [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O; Dấu hiệu tạo phức chất – kết tủa, hòa tan kết tủa, đổi màu.
+Q: tf | Đúng hay sai?
+a) Dấu hiệu tạo phức chất: [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O. | S
+b) Y học: hemoglobin chứa Fe, chlorophyll chứa Mg, vitamin B12 chứa Co. | S
+c) Thay thế phối tử: [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O. | Đ
+d) Sinh học: hemoglobin chứa Fe, chlorophyll chứa Mg, vitamin B12 chứa Co. | Đ
+E: Sửa lại – Dấu hiệu tạo phức chất: kết tủa, hòa tan kết tủa, đổi màu; Y học: cisplatin chữa ung thư.
+Q: sa | Kim loại trung tâm trong chlorophyll (diệp lục) là gì?
+ANS: Mg || magnesium || magie
+E: Giúp cây quang hợp.
+
 ### Bài 30. Ôn tập chương 8
+// @soan
+> Hệ thống kim loại chuyển tiếp và phức chất.
+MT: Hệ thống hóa kiến thức: đại cương về kim loại chuyển tiếp dãy thứ nhất; sơ lược về phức chất; một số tính chất và ứng dụng của phức chất.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Đại cương về kim loại chuyển tiếp dãy thứ nhất
+- **Dãy thứ nhất**: từ Sc (Z = 21) đến Cu (Z = 29), electron điền vào phân lớp 3d.
+- **Tính chất vật lí**: cứng, khó nóng chảy, khối lượng riêng lớn.
+- **Nhiều số oxi hóa**: Fe: +2, +3; Cu: +1, +2; Mn: +2, +4, +7; Cr: +2, +3, +6.
+- **Ion có màu**: Cu²⁺ xanh, Fe³⁺ vàng nâu, MnO₄⁻ tím, Cr₂O₇²⁻ da cam.
+- **Chuẩn độ Fe²⁺**: bằng KMnO₄ trong H₂SO₄ loãng.
+HINH: 12-khtn/hhb30-1.svg | Tóm tắt bằng hình: Dãy thứ nhất, Tính chất vật lí, Nhiều số oxi hóa, Ion có màu, Chuẩn độ Fe²⁺, Nhận biết ion.
+LT: 2. Sơ lược về phức chất
+- **Phức chất**: nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận.
+- **Nguyên tử trung tâm**: cation hoặc nguyên tử kim loại, có orbital trống.
+- **Phối tử**: anion hoặc phân tử còn cặp electron chưa liên kết: NH₃, H₂O, Cl⁻, CN⁻.
+- **Số phối trí**: số liên kết σ giữa phối tử và nguyên tử trung tâm, thường 4 hoặc 6.
+- **Dạng hình học**: tứ diện, vuông phẳng, bát diện.
+HINH: 12-khtn/hhb30-2.svg | Tóm tắt bằng hình: Phức chất, Nguyên tử trung tâm, Phối tử, Số phối trí, Dạng hình học.
+LT: 3. Một số tính chất và ứng dụng của phức chất
+- **Dấu hiệu tạo phức chất**: kết tủa, hòa tan kết tủa, đổi màu.
+- **Phức aqua**: [Cu(H₂O)₆]²⁺ màu xanh.
+- **Thay thế phối tử**: [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O.
+- **Y học**: cisplatin chữa ung thư.
+- **Sinh học**: hemoglobin chứa Fe, chlorophyll chứa Mg, vitamin B12 chứa Co.
+HINH: 12-khtn/hhb30-3.svg | Tóm tắt bằng hình: Dấu hiệu tạo phức chất, Phức aqua, Thay thế phối tử, Y học, Sinh học.
+DB: Dạng 1. Đại cương về kim loại chuyển tiếp dãy thứ nhất
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Sơ lược về phức chất
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Một số tính chất và ứng dụng của phức chất
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Chuẩn độ 10 mL dung dịch FeSO₄ hết 8 mL KMnO₄ 0,02 M. Tính C(FeSO₄).
+B: n(Fe²⁺) = 5·0,008·0,02 = 8·10⁻⁴ mol.
+KQ: 0,08 M.
+VD: Em hiểu thế nào về “Phức chất”? Nêu một ví dụ.
+B: Nhớ lại: Phức chất – nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận.
+KQ: Phức chất: nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận.
+VD: Nhỏ từ từ NH₃ vào dung dịch CuSO₄ đến dư. Nêu hiện tượng.
+B: Ban đầu có kết tủa xanh nhạt Cu(OH)₂.
+B: Sau đó kết tủa tan do tạo phức.
+KQ: Dung dịch xanh lam thẫm.
+GN: Dãy thứ nhất: từ Sc (Z = 21) đến Cu (Z = 29), electron điền vào phân lớp 3d.
+GN: Phức chất: nguyên tử trung tâm liên kết với các phối tử bằng liên kết cho – nhận.
+GN: Dấu hiệu tạo phức chất: kết tủa, hòa tan kết tủa, đổi màu.
+Q: mc | Kết tủa màu nâu đỏ là
+A) Fe(OH)₂
+B) Cu(OH)₂
+C) Fe(OH)₃ *
+D) Al(OH)₃
+E: Fe³⁺ + 3OH⁻.
+Q: tf | Đúng hay sai?
+a) Số phối trí: số liên kết σ giữa phối tử và nguyên tử trung tâm, thường 4 hoặc 6. | Đ
+b) Phối tử: cation hoặc nguyên tử kim loại, có orbital trống. | S
+c) Nguyên tử trung tâm: cation hoặc nguyên tử kim loại, có orbital trống. | Đ
+d) Dạng hình học: anion hoặc phân tử còn cặp electron chưa liên kết: NH₃, H₂O, Cl⁻, CN⁻. | S
+E: Sửa lại – Phối tử: anion hoặc phân tử còn cặp electron chưa liên kết: NH₃, H₂O, Cl⁻, CN⁻; Dạng hình học: tứ diện, vuông phẳng, bát diện.
+Q: sa | Kim loại trung tâm trong chlorophyll (diệp lục) là gì?
+ANS: Mg || magnesium || magie
+E: Giúp cây quang hợp.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhận biết ion | dùng OH⁻: Cu(OH)₂ xanh lam, Fe(OH)₂ trắng xanh, Fe(OH)₃ nâu đỏ
+2) Nhiều số oxi hóa | Fe: +2, +3; Cu: +1, +2; Mn: +2, +4, +7; Cr: +2, +3, +6
+3) Tính chất vật lí | cứng, khó nóng chảy, khối lượng riêng lớn
+4) Chuẩn độ Fe²⁺ | bằng KMnO₄ trong H₂SO₄ loãng
+5) Dãy thứ nhất | từ Sc (Z = 21) đến Cu (Z = 29), electron điền vào phân lớp 3d
+E: Nhận biết ion – dùng OH⁻: Cu(OH)₂ xanh lam, Fe(OH)₂ trắng xanh, Fe(OH)₃ nâu đỏ; Nhiều số oxi hóa – Fe: +2, +3; Cu: +1, +2; Mn: +2, +4, +7; Cr: +2, +3, +6; Tính chất vật lí – cứng, khó nóng chảy, khối lượng riêng lớn; Chuẩn độ Fe²⁺ – bằng KMnO₄ trong H₂SO₄ loãng; Dãy thứ nhất – từ Sc (Z = 21) đến Cu (Z = 29), electron điền vào phân lớp 3d.
+Q: mc | Trong [Cu(NH₃)₄]²⁺, phối tử là
+A) Cu²⁺
+B) N
+C) NH₃ *
+D) H
+E: NH₃ có cặp electron tự do.
+Q: sa | Số oxi hóa cao nhất của Mn là +n. Tìm n.
+ANS: 7
+E: KMnO₄.
+Q: mc | Cấu hình electron của Cu (Z = 29) là
+A) [Ar]3d¹⁰4s¹ *
+B) [Ar]3d⁹4s²
+C) [Ar]3d⁸4s²
+D) [Ar]4s²4p⁹
+E: Phân lớp 3d¹⁰ bão hòa bền hơn nên 1 electron 4s chuyển sang 3d.
+Q: tf | Đúng hay sai?
+a) Dấu hiệu tạo phức chất: [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O. | S
+b) Y học: hemoglobin chứa Fe, chlorophyll chứa Mg, vitamin B12 chứa Co. | S
+c) Thay thế phối tử: [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O. | Đ
+d) Sinh học: hemoglobin chứa Fe, chlorophyll chứa Mg, vitamin B12 chứa Co. | Đ
+E: Sửa lại – Dấu hiệu tạo phức chất: kết tủa, hòa tan kết tủa, đổi màu; Y học: cisplatin chữa ung thư.
+Q: sa | Điện tích của ion phức [CuCl₄] với Cu²⁺ và 4 Cl⁻ là −n. Tìm n.
+ANS: 2
+E: 2 − 4 = −2.

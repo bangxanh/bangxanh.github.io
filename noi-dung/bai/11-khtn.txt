@@ -70,33 +70,1546 @@ TC: Tính đúng tần số f ≈ 0,67 Hz | 1
 TC: Tính đúng quãng đường 48 cm | 1
 
 ### Bài 2. Mô tả dao động điều hòa
+// @soan
+> Biên độ, chu kì, tần số, pha: bốn “từ khóa” mô tả mọi dao động điều hòa.
+MT: Nắm được: các đại lượng đặc trưng; pha ban đầu, độ lệch pha.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các đại lượng đặc trưng
+- x = A·cos(ωt + φ): **A** biên độ, **φ** pha ban đầu. Một chu kì đi quãng đường **4A**.
+HINH: 11-khtn/vlb2-1.svg | Đồ thị li độ – thời gian: A = 3 cm, T = 2 s.
+LT: 2. Pha ban đầu, độ lệch pha
+- Hai dao động cùng tần số: Δφ = 0 **cùng pha**; Δφ = π **ngược pha**; Δφ = π/2 **vuông pha**.
+LT: 3. Ghi nhớ nhanh
+- **Chu kì T**: thời gian thực hiện một dao động toàn phần.
+- **Tần số f**: số dao động trong một giây: f = 1/T.
+- **Tần số góc ω**: ω = 2π/T = 2πf (rad/s).
+- **Pha dao động**: ωt + φ, xác định trạng thái dao động.
+- **Độ lệch pha**: Δφ = 2π·Δt/T.
+- **Liên hệ với chuyển động tròn đều**: dao động điều hòa là hình chiếu của chuyển động tròn đều lên một đường kính.
+HINH: 11-khtn/vlb2-2.svg | Tóm tắt bằng hình: Chu kì T, Tần số f, Tần số góc ω, Pha dao động, Độ lệch pha, Liên hệ với chuyển động tròn đều.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vật dao động x = 5cos(4πt + π/3) (cm). Xác định A, T, f, pha ban đầu.
+B: ω = 4π ⇒ T = 0,5 s, f = 2 Hz.
+KQ: A = 5 cm; T = 0,5 s; f = 2 Hz; φ = π/3.
+GN: Chu kì T: thời gian thực hiện một dao động toàn phần.
+GN: Tần số f: số dao động trong một giây: f = 1/T.
+GN: Tần số góc ω: ω = 2π/T = 2πf (rad/s).
+Q: mc | Vật dao động điều hòa đổi chiều chuyển động khi
+A) qua vị trí cân bằng
+B) x = A/2
+C) ở vị trí biên *
+D) pha bằng 0 ở mọi thời điểm
+E: Vận tốc bằng 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Pha dao động | ωt + φ, xác định trạng thái dao động
+2) Tần số f | số dao động trong một giây: f = 1/T
+3) Chu kì T | thời gian thực hiện một dao động toàn phần
+4) Liên hệ với chuyển động tròn đều | dao động điều hòa là hình chiếu của chuyển động tròn đều lên một đường kính
+5) Độ lệch pha | Δφ = 2π·Δt/T
+E: Pha dao động – ωt + φ, xác định trạng thái dao động; Tần số f – số dao động trong một giây: f = 1/T; Chu kì T – thời gian thực hiện một dao động toàn phần; Liên hệ với chuyển động tròn đều – dao động điều hòa là hình chiếu của chuyển động tròn đều lên một đường kính; Độ lệch pha – Δφ = 2π·Δt/T.
+Q: tf | Đúng hay sai?
+a) Pha dao động: ωt + φ, xác định trạng thái dao động. | Đ
+b) Tần số góc ω: ω = 2π/T = 2πf (rad/s). | Đ
+c) Tần số f: ω = 2π/T = 2πf (rad/s). | S
+d) Liên hệ với chuyển động tròn đều: ω = 2π/T = 2πf (rad/s). | S
+E: Sửa lại – Tần số f: số dao động trong một giây: f = 1/T; Liên hệ với chuyển động tròn đều: dao động điều hòa là hình chiếu của chuyển động tròn đều lên một đường kính.
+Q: sa | Vật thực hiện 30 dao động toàn phần trong 15 s. Tính tần số (Hz).
+ANS: 2
+E: 30/15 = 2.
+Q: sa | Vật thực hiện 60 dao động toàn phần trong 20 s. Tính tần số (Hz).
+ANS: 3
+E: 60/20 = 3.
+Q: sa | Vật dao động điều hòa biên độ 6 cm. Quãng đường đi trong một chu kì là bao nhiêu xăng-ti-mét?
+ANS: 24
+E: 4A.
+
 ### Bài 3. Vận tốc, gia tốc trong dao động điều hòa
+// @soan
+> Ở vị trí cân bằng vật nhanh nhất, ở biên gia tốc lại lớn nhất.
+MT: Nắm được: vận tốc; gia tốc.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vận tốc
+- Đồ thị v – t là đường **hình sin**, cùng chu kì với li độ.
+LT: 2. Gia tốc
+- Gia tốc luôn hướng về **vị trí cân bằng**, tỉ lệ với li độ.
+LT: 3. Ghi nhớ nhanh
+- **Vận tốc**: v = −ωA·sin(ωt + φ), cực đại v_max = ωA.
+- **Gia tốc**: a = −ω²·x, cực đại a_max = ω²A.
+- **Tại vị trí cân bằng**: tốc độ cực đại, gia tốc bằng 0.
+- **Tại biên**: vận tốc bằng 0, gia tốc có độ lớn cực đại.
+- **Pha**: v sớm pha π/2 so với x, a ngược pha với x.
+- **Hệ thức độc lập**: A² = x² + v²/ω².
+HINH: 11-khtn/vlb3-1.svg | Tóm tắt bằng hình: Vận tốc, Gia tốc, Tại vị trí cân bằng, Tại biên, Pha, Hệ thức độc lập.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vật dao động A = 5 cm, ω = 10 rad/s. Tính tốc độ khi x = 3 cm.
+B: v = ω√(A² − x²) = 10·√(25 − 9).
+KQ: 40 cm/s.
+GN: Vận tốc: v = −ωA·sin(ωt + φ), cực đại v_max = ωA.
+GN: Gia tốc: a = −ω²·x, cực đại a_max = ω²A.
+GN: Tại vị trí cân bằng: tốc độ cực đại, gia tốc bằng 0.
+Q: mc | Gia tốc của vật dao động điều hòa bằng 0 khi vật ở
+A) biên dương
+B) biên âm
+C) vị trí cân bằng *
+D) x = A/2
+E: a = −ω²x.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vận tốc | v = −ωA·sin(ωt + φ), cực đại v_max = ωA
+2) Pha | v sớm pha π/2 so với x, a ngược pha với x
+3) Tại biên | vận tốc bằng 0, gia tốc có độ lớn cực đại
+4) Tại vị trí cân bằng | tốc độ cực đại, gia tốc bằng 0
+5) Gia tốc | a = −ω²·x, cực đại a_max = ω²A
+E: Vận tốc – v = −ωA·sin(ωt + φ), cực đại v_max = ωA; Pha – v sớm pha π/2 so với x, a ngược pha với x; Tại biên – vận tốc bằng 0, gia tốc có độ lớn cực đại; Tại vị trí cân bằng – tốc độ cực đại, gia tốc bằng 0; Gia tốc – a = −ω²·x, cực đại a_max = ω²A.
+Q: tf | Đúng hay sai?
+a) Tại biên: tốc độ cực đại, gia tốc bằng 0. | S
+b) Hệ thức độc lập: a = −ω²·x, cực đại a_max = ω²A. | S
+c) Tại vị trí cân bằng: tốc độ cực đại, gia tốc bằng 0. | Đ
+d) Gia tốc: a = −ω²·x, cực đại a_max = ω²A. | Đ
+E: Sửa lại – Tại biên: vận tốc bằng 0, gia tốc có độ lớn cực đại; Hệ thức độc lập: A² = x² + v²/ω².
+Q: sa | Vật dao động điều hòa biên độ 4 cm, tần số góc 4 rad/s. Tính tốc độ cực đại (cm/s).
+ANS: 16
+E: ωA = 4 · 4 = 16.
+Q: sa | Vật dao động điều hòa biên độ 6 cm, tần số góc 7 rad/s. Tính gia tốc cực đại (cm/s²).
+ANS: 294
+E: ω²A = 49 · 6 = 294.
+
 ### Bài 4. Bài tập về dao động điều hòa
+// @soan
+> Từ phương trình đến đồ thị, từ đồ thị về phương trình: luyện thành thạo hai chiều.
+MT: Nắm được: các dạng bài; viết phương trình.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các dạng bài
+- Xác định đại lượng từ **phương trình**, từ **đồ thị**; viết phương trình dao động.
+HINH: 11-khtn/vlb4-1.svg | Các bước viết phương trình dao động điều hòa.
+LT: 2. Viết phương trình
+- Tìm A, ω, rồi φ từ điều kiện **t = 0**.
+LT: 3. Ghi nhớ nhanh
+- **Đọc phương trình**: so sánh với x = A·cos(ωt + φ).
+- **Đọc đồ thị**: biên độ là giá trị lớn nhất, T là khoảng thời gian lặp lại.
+- **Tìm φ**: dùng x₀ = A·cos φ và dấu của v₀.
+- **v₀ > 0**: thì φ < 0.
+- **v₀ < 0**: thì φ > 0.
+HINH: 11-khtn/vlb4-2.svg | Tóm tắt bằng hình: Đọc phương trình, Đọc đồ thị, Tìm φ, v₀ > 0, v₀ < 0.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vật dao động A = 4 cm, T = 2 s, lúc t = 0 qua vị trí cân bằng theo chiều dương. Viết phương trình.
+B: ω = π; cos φ = 0, v₀ > 0 ⇒ φ = −π/2.
+KQ: x = 4cos(πt − π/2) (cm).
+GN: Đọc phương trình: so sánh với x = A·cos(ωt + φ).
+GN: Đọc đồ thị: biên độ là giá trị lớn nhất, T là khoảng thời gian lặp lại.
+GN: Tìm φ: dùng x₀ = A·cos φ và dấu của v₀.
+Q: mc | Lúc t = 0 vật ở biên dương. Pha ban đầu là
+A) π
+B) π/2
+C) 0 *
+D) −π/2
+E: x₀ = A ⇒ cos φ = 1.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đọc phương trình | so sánh với x = A·cos(ωt + φ)
+2) v₀ < 0 | thì φ > 0
+3) Đọc đồ thị | biên độ là giá trị lớn nhất, T là khoảng thời gian lặp lại
+4) v₀ > 0 | thì φ < 0
+5) Tìm φ | dùng x₀ = A·cos φ và dấu của v₀
+E: Đọc phương trình – so sánh với x = A·cos(ωt + φ); v₀ < 0 – thì φ > 0; Đọc đồ thị – biên độ là giá trị lớn nhất, T là khoảng thời gian lặp lại; v₀ > 0 – thì φ < 0; Tìm φ – dùng x₀ = A·cos φ và dấu của v₀.
+Q: tf | Đúng hay sai?
+a) Đọc đồ thị: thì φ < 0. | S
+b) v₀ < 0: thì φ > 0. | Đ
+c) v₀ > 0: thì φ < 0. | Đ
+d) Tìm φ: thì φ < 0. | S
+E: Sửa lại – Đọc đồ thị: biên độ là giá trị lớn nhất, T là khoảng thời gian lặp lại; Tìm φ: dùng x₀ = A·cos φ và dấu của v₀.
+Q: sa | Vật dao động điều hòa trên đoạn thẳng dài 18 cm. Tính biên độ (cm).
+ANS: 9
+E: Quỹ đạo dài 2A nên A = 9.
+Q: sa | Vật dao động điều hòa trên đoạn thẳng dài 8 cm. Tính biên độ (cm).
+ANS: 4
+E: Quỹ đạo dài 2A nên A = 4.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước viết phương trình dao động điều hòa:
+1) Xác định biên độ A
+2) Tính tần số góc ω từ T hoặc f
+3) Tìm φ từ x₀ và chiều chuyển động lúc t = 0
+4) Viết x = A·cos(ωt + φ)
+E: A – ω – φ.
+
 ### Bài 5. Động năng. Thế năng. Sự chuyển hóa năng lượng trong dao động điều hòa
+// @soan
+> Con lắc đung đưa: động năng và thế năng thay nhau tăng giảm.
+MT: Nắm được: động năng, thế năng, cơ năng; con lắc lò xo và con lắc đơn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Động năng, thế năng, cơ năng
+- Cơ năng tỉ lệ với **bình phương biên độ**.
+LT: 2. Con lắc lò xo và con lắc đơn
+- **T = 2π√(m/k)**; **T = 2π√(l/g)** (không phụ thuộc khối lượng).
+LT: 3. Ghi nhớ nhanh
+- **Động năng**: W_đ = ½·m·v².
+- **Thế năng**: W_t = ½·m·ω²·x².
+- **Cơ năng**: W = ½·m·ω²·A² không đổi (bỏ qua ma sát).
+- **Con lắc lò xo**: ω = √(k/m), W = ½·k·A².
+- **Con lắc đơn**: T = 2π√(l/g) với góc nhỏ.
+- **Chuyển hóa**: từ biên về cân bằng: thế năng thành động năng.
+HINH: 11-khtn/vlb5-1.svg | Tóm tắt bằng hình: Động năng, Thế năng, Cơ năng, Con lắc lò xo, Con lắc đơn, Chuyển hóa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Con lắc lò xo k = 100 N/m, A = 5 cm. Tính cơ năng.
+B: W = ½·100·0,05².
+KQ: 0,125 J.
+GN: Động năng: W_đ = ½·m·v².
+GN: Thế năng: W_t = ½·m·ω²·x².
+GN: Cơ năng: W = ½·m·ω²·A² không đổi (bỏ qua ma sát).
+Q: mc | Chiều dài con lắc đơn tăng 4 lần thì chu kì
+A) tăng 4 lần
+B) giảm 2 lần
+C) tăng 2 lần *
+D) không đổi
+E: T tỉ lệ √l.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cơ năng | W = ½·m·ω²·A² không đổi (bỏ qua ma sát)
+2) Động năng | W_đ = ½·m·v²
+3) Con lắc đơn | T = 2π√(l/g) với góc nhỏ
+4) Con lắc lò xo | ω = √(k/m), W = ½·k·A²
+5) Chuyển hóa | từ biên về cân bằng: thế năng thành động năng
+E: Cơ năng – W = ½·m·ω²·A² không đổi (bỏ qua ma sát); Động năng – W_đ = ½·m·v²; Con lắc đơn – T = 2π√(l/g) với góc nhỏ; Con lắc lò xo – ω = √(k/m), W = ½·k·A²; Chuyển hóa – từ biên về cân bằng: thế năng thành động năng.
+Q: tf | Đúng hay sai?
+a) Cơ năng: ω = √(k/m), W = ½·k·A². | S
+b) Động năng: T = 2π√(l/g) với góc nhỏ. | S
+c) Con lắc lò xo: ω = √(k/m), W = ½·k·A². | Đ
+d) Con lắc đơn: T = 2π√(l/g) với góc nhỏ. | Đ
+E: Sửa lại – Cơ năng: W = ½·m·ω²·A² không đổi (bỏ qua ma sát); Động năng: W_đ = ½·m·v².
+Q: sa | Con lắc lò xo có k = 200 N/m, biên độ 10 cm. Tính cơ năng (J).
+ANS: 1
+E: ½ · 200 · 0,1² = 1.
+Q: sa | Con lắc lò xo có k = 100 N/m, biên độ 2 cm. Tính cơ năng (J).
+ANS: 0,02
+E: ½ · 100 · 0,02² = 0,02.
+Q: sa | Khi động năng bằng 3 lần thế năng thì ∣x∣ = A/n. Tìm n.
+ANS: 2
+E: W = 4W_t ⇒ x² = A²/4.
+
 ### Bài 6. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng
+// @soan
+> Đoàn quân đi đều có thể làm sập cầu! Cộng hưởng đáng sợ mà cũng hữu ích.
+MT: Nắm được: dao động tắt dần, dao động cưỡng bức; hiện tượng cộng hưởng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dao động tắt dần, dao động cưỡng bức
+- Biên độ dao động cưỡng bức phụ thuộc **biên độ ngoại lực, lực cản, độ chênh lệch f và f₀**.
+LT: 2. Hiện tượng cộng hưởng
+- Lực cản càng **nhỏ**, cộng hưởng càng **rõ nét**.
+LT: 3. Ghi nhớ nhanh
+- **Dao động tắt dần**: biên độ giảm dần theo thời gian do lực cản.
+- **Dao động cưỡng bức**: chịu tác dụng của ngoại lực tuần hoàn, tần số bằng tần số ngoại lực.
+- **Cộng hưởng**: biên độ cưỡng bức cực đại khi f = f₀.
+- **Ứng dụng tắt dần**: bộ giảm xóc ô tô, cửa tự khép.
+- **Lợi và hại của cộng hưởng**: hộp đàn, lò vi sóng; sập cầu, nứt nhà.
+HINH: 11-khtn/vlb6-1.svg | Tóm tắt bằng hình: Dao động tắt dần, Dao động cưỡng bức, Cộng hưởng, Ứng dụng tắt dần, Lợi và hại của cộng hưởng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Người gánh nước, mỗi bước 45 cm, nước trong xô có chu kì dao động riêng 0,3 s. Đi với tốc độ nào nước sánh mạnh nhất?
+B: Cộng hưởng khi thời gian mỗi bước bằng 0,3 s: v = 0,45/0,3.
+KQ: 1,5 m/s.
+GN: Dao động tắt dần: biên độ giảm dần theo thời gian do lực cản.
+GN: Dao động cưỡng bức: chịu tác dụng của ngoại lực tuần hoàn, tần số bằng tần số ngoại lực.
+GN: Cộng hưởng: biên độ cưỡng bức cực đại khi f = f₀.
+Q: mc | Bộ giảm xóc của ô tô ứng dụng
+A) dao động tắt dần *
+B) cộng hưởng
+C) dao động điều hòa
+D) dao động duy trì
+E: Dập tắt dao động nhanh.
+Q: mc | Biên độ dao động cưỡng bức lớn nhất khi
+A) tần số ngoại lực rất lớn
+B) lực cản rất lớn
+C) tần số ngoại lực bằng tần số riêng của hệ *
+D) ngoại lực bằng 0
+E: Điều kiện cộng hưởng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ứng dụng tắt dần | bộ giảm xóc ô tô, cửa tự khép
+2) Cộng hưởng | biên độ cưỡng bức cực đại khi f = f₀
+3) Lợi và hại của cộng hưởng | hộp đàn, lò vi sóng; sập cầu, nứt nhà
+4) Dao động tắt dần | biên độ giảm dần theo thời gian do lực cản
+5) Dao động cưỡng bức | chịu tác dụng của ngoại lực tuần hoàn, tần số bằng tần số ngoại lực
+E: Ứng dụng tắt dần – bộ giảm xóc ô tô, cửa tự khép; Cộng hưởng – biên độ cưỡng bức cực đại khi f = f₀; Lợi và hại của cộng hưởng – hộp đàn, lò vi sóng; sập cầu, nứt nhà; Dao động tắt dần – biên độ giảm dần theo thời gian do lực cản; Dao động cưỡng bức – chịu tác dụng của ngoại lực tuần hoàn, tần số bằng tần số ngoại lực.
+Q: tf | Đúng hay sai?
+a) Dao động tắt dần: biên độ giảm dần theo thời gian do lực cản. | Đ
+b) Ứng dụng tắt dần: hộp đàn, lò vi sóng; sập cầu, nứt nhà. | S
+c) Cộng hưởng: biên độ cưỡng bức cực đại khi f = f₀. | Đ
+d) Lợi và hại của cộng hưởng: biên độ giảm dần theo thời gian do lực cản. | S
+E: Sửa lại – Ứng dụng tắt dần: bộ giảm xóc ô tô, cửa tự khép; Lợi và hại của cộng hưởng: hộp đàn, lò vi sóng; sập cầu, nứt nhà.
+Q: sa | Hệ có tần số riêng 5 Hz chịu ngoại lực tần số 3 Hz. Hệ dao động với tần số bao nhiêu héc?
+ANS: 3
+E: Bằng tần số ngoại lực.
+
 ### Bài 7. Bài tập về sự chuyển hóa năng lượng trong dao động điều hòa
+// @soan
+> Luyện tập sự chuyển hóa năng lượng trong dao động điều hòa.
+MT: Hệ thống hóa kiến thức: vận tốc, gia tốc trong dao động điều hòa; bài tập về dao động điều hòa; động năng. Thế năng. Sự chuyển hóa năng lượng trong dao động điều hòa; dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Vận tốc, gia tốc trong dao động điều hòa
+- **Vận tốc**: v = −ωA·sin(ωt + φ), cực đại v_max = ωA.
+- **Gia tốc**: a = −ω²·x, cực đại a_max = ω²A.
+- **Tại vị trí cân bằng**: tốc độ cực đại, gia tốc bằng 0.
+- **Tại biên**: vận tốc bằng 0, gia tốc có độ lớn cực đại.
+- **Pha**: v sớm pha π/2 so với x, a ngược pha với x.
+HINH: 11-khtn/vlb7-1.svg | Tóm tắt bằng hình: Vận tốc, Gia tốc, Tại vị trí cân bằng, Tại biên, Pha, Hệ thức độc lập.
+LT: 2. Bài tập về dao động điều hòa
+- **Đọc phương trình**: so sánh với x = A·cos(ωt + φ).
+- **Đọc đồ thị**: biên độ là giá trị lớn nhất, T là khoảng thời gian lặp lại.
+- **Tìm φ**: dùng x₀ = A·cos φ và dấu của v₀.
+- **v₀ > 0**: thì φ < 0.
+- **v₀ < 0**: thì φ > 0.
+HINH: 11-khtn/vlb7-2.svg | Tóm tắt bằng hình: Đọc phương trình, Đọc đồ thị, Tìm φ, v₀ > 0, v₀ < 0.
+LT: 3. Động năng. Thế năng. Sự chuyển hóa năng lượng trong dao động điều hòa
+- **Động năng**: W_đ = ½·m·v².
+- **Thế năng**: W_t = ½·m·ω²·x².
+- **Cơ năng**: W = ½·m·ω²·A² không đổi (bỏ qua ma sát).
+- **Con lắc lò xo**: ω = √(k/m), W = ½·k·A².
+- **Con lắc đơn**: T = 2π√(l/g) với góc nhỏ.
+HINH: 11-khtn/vlb7-3.svg | Tóm tắt bằng hình: Động năng, Thế năng, Cơ năng, Con lắc lò xo, Con lắc đơn, Chuyển hóa.
+LT: 4. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng
+- **Dao động tắt dần**: biên độ giảm dần theo thời gian do lực cản.
+- **Dao động cưỡng bức**: chịu tác dụng của ngoại lực tuần hoàn, tần số bằng tần số ngoại lực.
+- **Cộng hưởng**: biên độ cưỡng bức cực đại khi f = f₀.
+- **Ứng dụng tắt dần**: bộ giảm xóc ô tô, cửa tự khép.
+- **Lợi và hại của cộng hưởng**: hộp đàn, lò vi sóng; sập cầu, nứt nhà.
+DB: Dạng 1. Vận tốc, gia tốc trong dao động điều hòa
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Bài tập về dao động điều hòa
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Động năng. Thế năng. Sự chuyển hóa năng lượng trong dao động điều hòa
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Vật dao động A = 5 cm, ω = 10 rad/s. Tính tốc độ khi x = 3 cm.
+B: v = ω√(A² − x²) = 10·√(25 − 9).
+KQ: 40 cm/s.
+VD: Vật dao động A = 4 cm, T = 2 s, lúc t = 0 qua vị trí cân bằng theo chiều dương. Viết phương trình.
+B: ω = π; cos φ = 0, v₀ > 0 ⇒ φ = −π/2.
+KQ: x = 4cos(πt − π/2) (cm).
+VD: Con lắc lò xo k = 100 N/m, A = 5 cm. Tính cơ năng.
+B: W = ½·100·0,05².
+KQ: 0,125 J.
+GN: Vận tốc: v = −ωA·sin(ωt + φ), cực đại v_max = ωA.
+GN: Đọc phương trình: so sánh với x = A·cos(ωt + φ).
+GN: Động năng: W_đ = ½·m·v².
+GN: Dao động tắt dần: biên độ giảm dần theo thời gian do lực cản.
+Q: mc | Gia tốc của vật dao động điều hòa bằng 0 khi vật ở
+A) biên dương
+B) biên âm
+C) vị trí cân bằng *
+D) x = A/2
+E: a = −ω²x.
+Q: tf | Đúng hay sai?
+a) Đọc đồ thị: thì φ < 0. | S
+b) v₀ < 0: thì φ > 0. | Đ
+c) v₀ > 0: thì φ < 0. | Đ
+d) Tìm φ: thì φ < 0. | S
+E: Sửa lại – Đọc đồ thị: biên độ là giá trị lớn nhất, T là khoảng thời gian lặp lại; Tìm φ: dùng x₀ = A·cos φ và dấu của v₀.
+Q: sa | Khi động năng bằng 3 lần thế năng thì ∣x∣ = A/n. Tìm n.
+ANS: 2
+E: W = 4W_t ⇒ x² = A²/4.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ứng dụng tắt dần | bộ giảm xóc ô tô, cửa tự khép
+2) Cộng hưởng | biên độ cưỡng bức cực đại khi f = f₀
+3) Lợi và hại của cộng hưởng | hộp đàn, lò vi sóng; sập cầu, nứt nhà
+4) Dao động tắt dần | biên độ giảm dần theo thời gian do lực cản
+5) Dao động cưỡng bức | chịu tác dụng của ngoại lực tuần hoàn, tần số bằng tần số ngoại lực
+E: Ứng dụng tắt dần – bộ giảm xóc ô tô, cửa tự khép; Cộng hưởng – biên độ cưỡng bức cực đại khi f = f₀; Lợi và hại của cộng hưởng – hộp đàn, lò vi sóng; sập cầu, nứt nhà; Dao động tắt dần – biên độ giảm dần theo thời gian do lực cản; Dao động cưỡng bức – chịu tác dụng của ngoại lực tuần hoàn, tần số bằng tần số ngoại lực.
+Q: mc | Lúc t = 0 vật ở biên dương. Pha ban đầu là
+A) π
+B) π/2
+C) 0 *
+D) −π/2
+E: x₀ = A ⇒ cos φ = 1.
+Q: sa | Vật dao động điều hòa trên đoạn thẳng dài 8 cm. Tính biên độ (cm).
+ANS: 4
+E: Quỹ đạo dài 2A nên A = 4.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước viết phương trình dao động điều hòa:
+1) Xác định biên độ A
+2) Tính tần số góc ω từ T hoặc f
+3) Tìm φ từ x₀ và chiều chuyển động lúc t = 0
+4) Viết x = A·cos(ωt + φ)
+E: A – ω – φ.
+Q: mc | Bộ giảm xóc của ô tô ứng dụng
+A) dao động tắt dần *
+B) cộng hưởng
+C) dao động điều hòa
+D) dao động duy trì
+E: Dập tắt dao động nhanh.
+Q: tf | Đúng hay sai?
+a) Tại biên: tốc độ cực đại, gia tốc bằng 0. | S
+b) Hệ thức độc lập: a = −ω²·x, cực đại a_max = ω²A. | S
+c) Tại vị trí cân bằng: tốc độ cực đại, gia tốc bằng 0. | Đ
+d) Gia tốc: a = −ω²·x, cực đại a_max = ω²A. | Đ
+E: Sửa lại – Tại biên: vận tốc bằng 0, gia tốc có độ lớn cực đại; Hệ thức độc lập: A² = x² + v²/ω².
+
 ## Chương II. Sóng
 ### Bài 8. Mô tả sóng
+// @soan
+> Ném hòn đá xuống ao, gợn sóng lan xa nhưng chiếc lá trên mặt nước chỉ nhấp nhô tại chỗ.
+MT: Nắm được: giải thích sự tạo thành sóng; các đại lượng đặc trưng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Giải thích sự tạo thành sóng
+- Các phần tử dao động **tại chỗ**, không truyền đi theo sóng.
+LT: 2. Các đại lượng đặc trưng
+- Khoảng cách giữa hai đỉnh sóng liên tiếp bằng **λ**.
+LT: 3. Ghi nhớ nhanh
+- **Sóng**: sự lan truyền dao động trong môi trường.
+- **Biên độ sóng**: độ lệch lớn nhất của phần tử khỏi vị trí cân bằng.
+- **Bước sóng λ**: quãng đường sóng truyền trong một chu kì.
+- **Tốc độ truyền sóng**: v = λ/T = λ·f.
+- **Cường độ sóng**: I = P/S (W/m²).
+- **Phương trình sóng**: u = A·cos(2πt/T − 2πx/λ).
+HINH: 11-khtn/vlb8-1.svg | Tóm tắt bằng hình: Sóng, Biên độ sóng, Bước sóng λ, Tốc độ truyền sóng, Cường độ sóng, Phương trình sóng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Sóng có f = 10 Hz, v = 5 m/s. Tính λ.
+B: λ = v/f.
+KQ: 0,5 m.
+GN: Sóng: sự lan truyền dao động trong môi trường.
+GN: Biên độ sóng: độ lệch lớn nhất của phần tử khỏi vị trí cân bằng.
+GN: Bước sóng λ: quãng đường sóng truyền trong một chu kì.
+Q: mc | Đại lượng không đổi khi sóng truyền từ môi trường này sang môi trường khác là
+A) bước sóng
+B) tần số *
+C) tốc độ
+D) biên độ
+E: Do nguồn quyết định.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tốc độ truyền sóng | v = λ/T = λ·f
+2) Cường độ sóng | I = P/S (W/m²)
+3) Phương trình sóng | u = A·cos(2πt/T − 2πx/λ)
+4) Biên độ sóng | độ lệch lớn nhất của phần tử khỏi vị trí cân bằng
+5) Sóng | sự lan truyền dao động trong môi trường
+E: Tốc độ truyền sóng – v = λ/T = λ·f; Cường độ sóng – I = P/S (W/m²); Phương trình sóng – u = A·cos(2πt/T − 2πx/λ); Biên độ sóng – độ lệch lớn nhất của phần tử khỏi vị trí cân bằng; Sóng – sự lan truyền dao động trong môi trường.
+Q: tf | Đúng hay sai?
+a) Cường độ sóng: I = P/S (W/m²). | Đ
+b) Biên độ sóng: độ lệch lớn nhất của phần tử khỏi vị trí cân bằng. | Đ
+c) Tốc độ truyền sóng: độ lệch lớn nhất của phần tử khỏi vị trí cân bằng. | S
+d) Bước sóng λ: u = A·cos(2πt/T − 2πx/λ). | S
+E: Sửa lại – Tốc độ truyền sóng: v = λ/T = λ·f; Bước sóng λ: quãng đường sóng truyền trong một chu kì.
+Q: sa | Sóng có bước sóng 4 m, tần số 20 Hz. Tính tốc độ truyền sóng (m/s).
+ANS: 80
+E: v = 4 · 20 = 80.
+Q: sa | Sóng có bước sóng 6 m, tần số 20 Hz. Tính tốc độ truyền sóng (m/s).
+ANS: 120
+E: v = 6 · 20 = 120.
+Q: sa | Khoảng cách giữa 5 đỉnh sóng liên tiếp là 20 cm. Tính bước sóng (cm).
+ANS: 5
+E: 4λ = 20.
+
 ### Bài 9. Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ
+// @soan
+> Sóng trên dây đàn lắc ngang, âm thanh nén – giãn dọc theo phương truyền.
+MT: Nắm được: sóng ngang, sóng dọc; sự truyền năng lượng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sóng ngang, sóng dọc
+- Sóng cơ **không** truyền được trong chân không.
+LT: 2. Sự truyền năng lượng
+- Sóng thần, sóng địa chấn có năng lượng rất lớn. Âm nghe được: **16 Hz – 20 000 Hz**.
+LT: 3. Ghi nhớ nhanh
+- **Sóng ngang**: phương dao động vuông góc với phương truyền sóng.
+- **Sóng dọc**: phương dao động trùng với phương truyền sóng.
+- **Ví dụ sóng ngang**: sóng trên mặt nước, trên sợi dây.
+- **Ví dụ sóng dọc**: sóng âm, sóng trên lò xo bị nén.
+- **Truyền năng lượng**: sóng mang năng lượng đi xa.
+- **Độ cao, độ to của âm**: gắn với tần số, biên độ (mức cường độ âm).
+HINH: 11-khtn/vlb9-1.svg | Tóm tắt bằng hình: Sóng ngang, Sóng dọc, Ví dụ sóng ngang, Ví dụ sóng dọc, Truyền năng lượng, Độ cao, độ to của âm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Sóng ngang”? Nêu một ví dụ.
+B: Nhớ lại: Sóng ngang – phương dao động vuông góc với phương truyền sóng.
+KQ: Sóng ngang: phương dao động vuông góc với phương truyền sóng.
+GN: Sóng ngang: phương dao động vuông góc với phương truyền sóng.
+GN: Sóng dọc: phương dao động trùng với phương truyền sóng.
+GN: Ví dụ sóng ngang: sóng trên mặt nước, trên sợi dây.
+Q: mc | Sóng âm trong không khí là
+A) sóng dọc *
+B) sóng ngang
+C) sóng điện từ
+D) không phải sóng
+E: Các lớp không khí nén, giãn.
+Q: mc | Sóng siêu âm có tần số
+A) nhỏ hơn 16 Hz
+B) từ 16 Hz đến 20 000 Hz
+C) lớn hơn 20 000 Hz *
+D) bằng 0
+E: Tai người không nghe được.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Truyền năng lượng | sóng mang năng lượng đi xa
+2) Ví dụ sóng ngang | sóng trên mặt nước, trên sợi dây
+3) Sóng dọc | phương dao động trùng với phương truyền sóng
+4) Độ cao, độ to của âm | gắn với tần số, biên độ (mức cường độ âm)
+5) Ví dụ sóng dọc | sóng âm, sóng trên lò xo bị nén
+E: Truyền năng lượng – sóng mang năng lượng đi xa; Ví dụ sóng ngang – sóng trên mặt nước, trên sợi dây; Sóng dọc – phương dao động trùng với phương truyền sóng; Độ cao, độ to của âm – gắn với tần số, biên độ (mức cường độ âm); Ví dụ sóng dọc – sóng âm, sóng trên lò xo bị nén.
+Q: tf | Đúng hay sai?
+a) Sóng dọc: sóng trên mặt nước, trên sợi dây. | S
+b) Độ cao, độ to của âm: gắn với tần số, biên độ (mức cường độ âm). | Đ
+c) Ví dụ sóng ngang: sóng trên mặt nước, trên sợi dây. | Đ
+d) Sóng ngang: sóng trên mặt nước, trên sợi dây. | S
+E: Sửa lại – Sóng dọc: phương dao động trùng với phương truyền sóng; Sóng ngang: phương dao động vuông góc với phương truyền sóng.
+Q: sa | Sóng cơ có truyền được trong chân không không? (có/không)
+ANS: không
+E: Cần môi trường vật chất.
+
 ### Bài 10. Thực hành: Đo tần số của sóng âm
+// @soan
+> Dao động kí điện tử “vẽ” âm thanh thành hình trên màn hình.
+MT: Nắm được: dụng cụ; tiến hành.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dụng cụ
+- Âm thoa, búa cao su, micro, bộ khuếch đại, dao động kí.
+HINH: 11-khtn/vlb10-1.svg | Đo tần số âm thoa bằng dao động kí.
+LT: 2. Tiến hành
+- Điều chỉnh để có hình **ổn định**, đọc T, tính f, lặp lại và tính sai số.
+LT: 3. Ghi nhớ nhanh
+- **Âm thoa**: phát âm có tần số xác định.
+- **Micro**: biến dao động âm thành tín hiệu điện.
+- **Dao động kí**: hiển thị tín hiệu theo thời gian.
+- **Đọc chu kì**: số độ chia ngang nhân thang thời gian.
+- **Tính tần số**: f = 1/T.
+HINH: 11-khtn/vlb10-2.svg | Tóm tắt bằng hình: Âm thoa, Micro, Dao động kí, Đọc chu kì, Tính tần số.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Một chu kì chiếm 4 độ chia, mỗi độ chia 0,5 ms. Tính f.
+B: T = 2 ms.
+KQ: 500 Hz.
+GN: Âm thoa: phát âm có tần số xác định.
+GN: Micro: biến dao động âm thành tín hiệu điện.
+GN: Dao động kí: hiển thị tín hiệu theo thời gian.
+Q: mc | Thiết bị biến sóng âm thành tín hiệu điện là
+A) loa
+B) âm thoa
+C) dao động kí
+D) micro *
+E: Loa làm ngược lại.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Dao động kí | hiển thị tín hiệu theo thời gian
+2) Âm thoa | phát âm có tần số xác định
+3) Tính tần số | f = 1/T
+4) Micro | biến dao động âm thành tín hiệu điện
+5) Đọc chu kì | số độ chia ngang nhân thang thời gian
+E: Dao động kí – hiển thị tín hiệu theo thời gian; Âm thoa – phát âm có tần số xác định; Tính tần số – f = 1/T; Micro – biến dao động âm thành tín hiệu điện; Đọc chu kì – số độ chia ngang nhân thang thời gian.
+Q: tf | Đúng hay sai?
+a) Micro: biến dao động âm thành tín hiệu điện. | Đ
+b) Tính tần số: hiển thị tín hiệu theo thời gian. | S
+c) Đọc chu kì: biến dao động âm thành tín hiệu điện. | S
+d) Âm thoa: phát âm có tần số xác định. | Đ
+E: Sửa lại – Tính tần số: f = 1/T; Đọc chu kì: số độ chia ngang nhân thang thời gian.
+Q: sa | Trên màn hình dao động kí, một chu kì chiếm 2 độ chia, thang thời gian 1 ms/độ chia. Tính tần số (Hz).
+ANS: 500
+E: T = 2 ms; f = 1 000/2 = 500.
+Q: sa | Trên màn hình dao động kí, một chu kì chiếm 5 độ chia, thang thời gian 2 ms/độ chia. Tính tần số (Hz).
+ANS: 100
+E: T = 10 ms; f = 1 000/10 = 100.
+Q: ord | Sắp xếp theo đúng thứ tự – Đo tần số âm thoa bằng dao động kí:
+1) Nối micro với bộ khuếch đại và dao động kí
+2) Gõ âm thoa, đưa lại gần micro
+3) Điều chỉnh để tín hiệu ổn định trên màn hình
+4) Đọc chu kì T và tính f = 1/T
+E: Lặp lại nhiều lần.
+
 ### Bài 11. Sóng điện từ
+// @soan
+> Wifi, lò vi sóng, tia X, ánh sáng: cùng một họ sóng điện từ.
+MT: Nắm được: sóng điện từ; thang sóng điện từ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sóng điện từ
+- λ = c/f.
+HINH: 11-khtn/vlb11-1.svg | Sắp xếp theo bước sóng giảm dần.
+LT: 2. Thang sóng điện từ
+- Hồng ngoại: tác dụng **nhiệt**, điều khiển từ xa. Tử ngoại: **diệt khuẩn**. Tia X: **chụp X-quang**. Gamma: xạ trị.
+LT: 3. Ghi nhớ nhanh
+- **Sóng điện từ**: điện từ trường lan truyền trong không gian.
+- **Tốc độ trong chân không**: c = 3·10⁸ m/s.
+- **Tính chất**: sóng ngang, truyền được trong chân không, phản xạ, khúc xạ, giao thoa.
+- **Thang sóng**: vô tuyến, vi sóng, hồng ngoại, khả kiến, tử ngoại, tia X, tia gamma.
+- **Ánh sáng khả kiến**: bước sóng khoảng 0,38 – 0,76 µm.
+HINH: 11-khtn/vlb11-2.svg | Tóm tắt bằng hình: Sóng điện từ, Tốc độ trong chân không, Tính chất, Thang sóng, Ánh sáng khả kiến.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đài FM phát tần số 100 MHz. Tính bước sóng.
+B: λ = 3·10⁸/10⁸.
+KQ: 3 m.
+GN: Sóng điện từ: điện từ trường lan truyền trong không gian.
+GN: Tốc độ trong chân không: c = 3·10⁸ m/s.
+GN: Tính chất: sóng ngang, truyền được trong chân không, phản xạ, khúc xạ, giao thoa.
+Q: mc | Bức xạ dùng trong điều khiển tivi là
+A) tử ngoại
+B) tia X
+C) hồng ngoại *
+D) tia gamma
+E: Đèn LED hồng ngoại.
+Q: mc | Tia nào có khả năng đâm xuyên mạnh, dùng chụp ảnh xương?
+A) Tia X *
+B) Hồng ngoại
+C) Sóng vô tuyến
+D) Ánh sáng đỏ
+E: Bước sóng rất ngắn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ánh sáng khả kiến | bước sóng khoảng 0,38 – 0,76 µm
+2) Thang sóng | vô tuyến, vi sóng, hồng ngoại, khả kiến, tử ngoại, tia X, tia gamma
+3) Tốc độ trong chân không | c = 3·10⁸ m/s
+4) Tính chất | sóng ngang, truyền được trong chân không, phản xạ, khúc xạ, giao thoa
+5) Sóng điện từ | điện từ trường lan truyền trong không gian
+E: Ánh sáng khả kiến – bước sóng khoảng 0,38 – 0,76 µm; Thang sóng – vô tuyến, vi sóng, hồng ngoại, khả kiến, tử ngoại, tia X, tia gamma; Tốc độ trong chân không – c = 3·10⁸ m/s; Tính chất – sóng ngang, truyền được trong chân không, phản xạ, khúc xạ, giao thoa; Sóng điện từ – điện từ trường lan truyền trong không gian.
+Q: tf | Đúng hay sai?
+a) Ánh sáng khả kiến: sóng ngang, truyền được trong chân không, phản xạ, khúc xạ, giao thoa. | S
+b) Sóng điện từ: c = 3·10⁸ m/s. | S
+c) Tính chất: sóng ngang, truyền được trong chân không, phản xạ, khúc xạ, giao thoa. | Đ
+d) Tốc độ trong chân không: c = 3·10⁸ m/s. | Đ
+E: Sửa lại – Ánh sáng khả kiến: bước sóng khoảng 0,38 – 0,76 µm; Sóng điện từ: điện từ trường lan truyền trong không gian.
+Q: sa | Sóng có λ = 0,5 m trong chân không có tần số bao nhiêu MHz?
+ANS: 600
+E: 3·10⁸/0,5 = 6·10⁸ Hz.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp theo bước sóng giảm dần:
+1) Sóng vô tuyến
+2) Hồng ngoại
+3) Ánh sáng nhìn thấy
+4) Tử ngoại
+5) Tia X
+6) Tia gamma
+E: Bước sóng giảm, tần số tăng.
+
 ### Bài 12. Giao thoa sóng
+// @soan
+> Hai nguồn sóng gặp nhau: chỗ dao động mạnh, chỗ đứng yên. Ánh sáng cũng vậy!
+MT: Nắm được: giao thoa của hai sóng mặt nước; thí nghiệm Young về giao thoa ánh sáng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Giao thoa của hai sóng mặt nước
+- (Hai nguồn cùng pha) Các đường cực đại, cực tiểu là những đường **hypebol**.
+LT: 2. Thí nghiệm Young về giao thoa ánh sáng
+- Vân sáng: **x_s = k·i**; vân tối: **x_t = (k + ½)·i**.
+LT: 3. Ghi nhớ nhanh
+- **Giao thoa**: hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định.
+- **Nguồn kết hợp**: cùng tần số, độ lệch pha không đổi.
+- **Cực đại**: d₂ − d₁ = k·λ.
+- **Cực tiểu**: d₂ − d₁ = (k + ½)·λ.
+- **Khoảng vân**: i = λ·D/a.
+- **Ý nghĩa thí nghiệm Young**: chứng tỏ ánh sáng có tính chất sóng.
+HINH: 11-khtn/vlb12-1.svg | Tóm tắt bằng hình: Giao thoa, Nguồn kết hợp, Cực đại, Cực tiểu, Khoảng vân, Ý nghĩa thí nghiệm Young.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Young: a = 1 mm, D = 2 m, λ = 0,6 µm. Tính i và vị trí vân sáng bậc 3.
+B: i = 0,6·10⁻⁶·2/10⁻³ = 1,2 mm.
+B: x₃ = 3,6 mm.
+KQ: 1,2 mm; 3,6 mm.
+GN: Giao thoa: hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định.
+GN: Nguồn kết hợp: cùng tần số, độ lệch pha không đổi.
+GN: Cực đại: d₂ − d₁ = k·λ.
+Q: mc | Khoảng vân tăng khi
+A) tăng a
+B) giảm λ
+C) giảm D
+D) tăng D *
+E: i = λD/a.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Giao thoa | hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định
+2) Cực tiểu | d₂ − d₁ = (k + ½)·λ
+3) Nguồn kết hợp | cùng tần số, độ lệch pha không đổi
+4) Khoảng vân | i = λ·D/a
+5) Ý nghĩa thí nghiệm Young | chứng tỏ ánh sáng có tính chất sóng
+E: Giao thoa – hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định; Cực tiểu – d₂ − d₁ = (k + ½)·λ; Nguồn kết hợp – cùng tần số, độ lệch pha không đổi; Khoảng vân – i = λ·D/a; Ý nghĩa thí nghiệm Young – chứng tỏ ánh sáng có tính chất sóng.
+Q: tf | Đúng hay sai?
+a) Cực đại: d₂ − d₁ = k·λ. | Đ
+b) Giao thoa: d₂ − d₁ = (k + ½)·λ. | S
+c) Cực tiểu: d₂ − d₁ = k·λ. | S
+d) Khoảng vân: i = λ·D/a. | Đ
+E: Sửa lại – Giao thoa: hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định; Cực tiểu: d₂ − d₁ = (k + ½)·λ.
+Q: sa | Thí nghiệm Young: λ = 0,5 µm, D = 2 m, a = 1 mm. Tính khoảng vân (mm).
+ANS: 1
+E: i = 0,5 · 2/1 = 1.
+Q: sa | Thí nghiệm Young: λ = 0,5 µm, D = 3 m, a = 2 mm. Tính khoảng vân (mm).
+ANS: 0,75
+E: i = 0,5 · 3/2 = 0,75.
+Q: sa | Khoảng cách giữa 6 vân sáng liên tiếp là 5 mm. Tính khoảng vân (mm).
+ANS: 1
+E: 5i = 5.
+
 ### Bài 13. Sóng dừng
+// @soan
+> Dây đàn guitar rung thành những “bụng” và “nút” đứng yên: đó là sóng dừng.
+MT: Nắm được: sự tạo thành sóng dừng; điều kiện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự tạo thành sóng dừng
+- Tại đầu **cố định**, sóng phản xạ **ngược pha** với sóng tới; đầu **tự do**: cùng pha.
+LT: 2. Điều kiện
+- n là số **bụng sóng** (hai đầu cố định), số nút = n + 1.
+LT: 3. Ghi nhớ nhanh
+- **Sóng dừng**: sóng tới và sóng phản xạ giao thoa, tạo nút và bụng cố định.
+- **Nút**: điểm luôn đứng yên.
+- **Bụng**: điểm dao động với biên độ lớn nhất.
+- **Hai đầu cố định**: l = n·λ/2.
+- **Một đầu cố định, một đầu tự do**: l = (2n + 1)·λ/4.
+- **Khoảng cách**: hai nút liên tiếp λ/2, nút – bụng liền kề λ/4.
+HINH: 11-khtn/vlb13-1.svg | Tóm tắt bằng hình: Sóng dừng, Nút, Bụng, Hai đầu cố định, Một đầu cố định, một đầu tự do, Khoảng cách.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Dây dài 1,2 m hai đầu cố định có 3 bụng, f = 50 Hz. Tính λ, v.
+B: 1,2 = 3λ/2 ⇒ λ = 0,8 m; v = 0,8·50.
+KQ: 0,8 m; 40 m/s.
+GN: Sóng dừng: sóng tới và sóng phản xạ giao thoa, tạo nút và bụng cố định.
+GN: Nút: điểm luôn đứng yên.
+GN: Bụng: điểm dao động với biên độ lớn nhất.
+Q: mc | Khoảng cách giữa hai bụng sóng liên tiếp là
+A) λ
+B) λ/2 *
+C) λ/4
+D) 2λ
+E: Bằng khoảng cách hai nút liên tiếp.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bụng | điểm dao động với biên độ lớn nhất
+2) Hai đầu cố định | l = n·λ/2
+3) Khoảng cách | hai nút liên tiếp λ/2, nút – bụng liền kề λ/4
+4) Sóng dừng | sóng tới và sóng phản xạ giao thoa, tạo nút và bụng cố định
+5) Một đầu cố định, một đầu tự do | l = (2n + 1)·λ/4
+E: Bụng – điểm dao động với biên độ lớn nhất; Hai đầu cố định – l = n·λ/2; Khoảng cách – hai nút liên tiếp λ/2, nút – bụng liền kề λ/4; Sóng dừng – sóng tới và sóng phản xạ giao thoa, tạo nút và bụng cố định; Một đầu cố định, một đầu tự do – l = (2n + 1)·λ/4.
+Q: tf | Đúng hay sai?
+a) Một đầu cố định, một đầu tự do: điểm luôn đứng yên. | S
+b) Hai đầu cố định: l = n·λ/2. | Đ
+c) Sóng dừng: l = (2n + 1)·λ/4. | S
+d) Khoảng cách: hai nút liên tiếp λ/2, nút – bụng liền kề λ/4. | Đ
+E: Sửa lại – Một đầu cố định, một đầu tự do: l = (2n + 1)·λ/4; Sóng dừng: sóng tới và sóng phản xạ giao thoa, tạo nút và bụng cố định.
+Q: sa | Dây hai đầu cố định dài 40 cm có sóng dừng với 4 bụng sóng. Tính bước sóng (cm).
+ANS: 20
+E: λ = 2 · 40/4 = 20.
+Q: sa | Dây hai đầu cố định dài 100 cm có sóng dừng với 5 bụng sóng. Tính bước sóng (cm).
+ANS: 40
+E: λ = 2 · 100/5 = 40.
+
 ### Bài 14. Bài tập về sóng
+// @soan
+> Tổng hợp bài tập về sóng.
+MT: Hệ thống hóa kiến thức: mô tả sóng; sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ; sóng điện từ; giao thoa sóng; sóng dừng.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Mô tả sóng
+- **Sóng**: sự lan truyền dao động trong môi trường.
+- **Biên độ sóng**: độ lệch lớn nhất của phần tử khỏi vị trí cân bằng.
+- **Bước sóng λ**: quãng đường sóng truyền trong một chu kì.
+- **Tốc độ truyền sóng**: v = λ/T = λ·f.
+- **Cường độ sóng**: I = P/S (W/m²).
+HINH: 11-khtn/vlb14-1.svg | Tóm tắt bằng hình: Sóng, Biên độ sóng, Bước sóng λ, Tốc độ truyền sóng, Cường độ sóng, Phương trình sóng.
+LT: 2. Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ
+- **Sóng ngang**: phương dao động vuông góc với phương truyền sóng.
+- **Sóng dọc**: phương dao động trùng với phương truyền sóng.
+- **Ví dụ sóng ngang**: sóng trên mặt nước, trên sợi dây.
+- **Ví dụ sóng dọc**: sóng âm, sóng trên lò xo bị nén.
+- **Truyền năng lượng**: sóng mang năng lượng đi xa.
+HINH: 11-khtn/vlb14-2.svg | Tóm tắt bằng hình: Sóng ngang, Sóng dọc, Ví dụ sóng ngang, Ví dụ sóng dọc, Truyền năng lượng, Độ cao, độ to của âm.
+LT: 3. Sóng điện từ
+- **Sóng điện từ**: điện từ trường lan truyền trong không gian.
+- **Tốc độ trong chân không**: c = 3·10⁸ m/s.
+- **Tính chất**: sóng ngang, truyền được trong chân không, phản xạ, khúc xạ, giao thoa.
+- **Thang sóng**: vô tuyến, vi sóng, hồng ngoại, khả kiến, tử ngoại, tia X, tia gamma.
+- **Ánh sáng khả kiến**: bước sóng khoảng 0,38 – 0,76 µm.
+HINH: 11-khtn/vlb14-3.svg | Tóm tắt bằng hình: Sóng điện từ, Tốc độ trong chân không, Tính chất, Thang sóng, Ánh sáng khả kiến.
+LT: 4. Giao thoa sóng
+- **Giao thoa**: hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định.
+- **Nguồn kết hợp**: cùng tần số, độ lệch pha không đổi.
+- **Cực đại**: d₂ − d₁ = k·λ.
+- **Cực tiểu**: d₂ − d₁ = (k + ½)·λ.
+- **Khoảng vân**: i = λ·D/a.
+LT: 5. Sóng dừng
+- **Sóng dừng**: sóng tới và sóng phản xạ giao thoa, tạo nút và bụng cố định.
+- **Nút**: điểm luôn đứng yên.
+- **Bụng**: điểm dao động với biên độ lớn nhất.
+- **Hai đầu cố định**: l = n·λ/2.
+- **Một đầu cố định, một đầu tự do**: l = (2n + 1)·λ/4.
+DB: Dạng 1. Mô tả sóng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Sóng điện từ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Giao thoa sóng
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Sóng có f = 10 Hz, v = 5 m/s. Tính λ.
+B: λ = v/f.
+KQ: 0,5 m.
+VD: Em hiểu thế nào về “Sóng ngang”? Nêu một ví dụ.
+B: Nhớ lại: Sóng ngang – phương dao động vuông góc với phương truyền sóng.
+KQ: Sóng ngang: phương dao động vuông góc với phương truyền sóng.
+VD: Đài FM phát tần số 100 MHz. Tính bước sóng.
+B: λ = 3·10⁸/10⁸.
+KQ: 3 m.
+GN: Sóng: sự lan truyền dao động trong môi trường.
+GN: Sóng ngang: phương dao động vuông góc với phương truyền sóng.
+GN: Sóng điện từ: điện từ trường lan truyền trong không gian.
+GN: Giao thoa: hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định.
+Q: mc | Đại lượng không đổi khi sóng truyền từ môi trường này sang môi trường khác là
+A) bước sóng
+B) tần số *
+C) tốc độ
+D) biên độ
+E: Do nguồn quyết định.
+Q: tf | Đúng hay sai?
+a) Sóng dọc: sóng trên mặt nước, trên sợi dây. | S
+b) Độ cao, độ to của âm: gắn với tần số, biên độ (mức cường độ âm). | Đ
+c) Ví dụ sóng ngang: sóng trên mặt nước, trên sợi dây. | Đ
+d) Sóng ngang: sóng trên mặt nước, trên sợi dây. | S
+E: Sửa lại – Sóng dọc: phương dao động trùng với phương truyền sóng; Sóng ngang: phương dao động vuông góc với phương truyền sóng.
+Q: sa | Sóng có λ = 0,5 m trong chân không có tần số bao nhiêu MHz?
+ANS: 600
+E: 3·10⁸/0,5 = 6·10⁸ Hz.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Giao thoa | hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định
+2) Cực tiểu | d₂ − d₁ = (k + ½)·λ
+3) Nguồn kết hợp | cùng tần số, độ lệch pha không đổi
+4) Khoảng vân | i = λ·D/a
+5) Ý nghĩa thí nghiệm Young | chứng tỏ ánh sáng có tính chất sóng
+E: Giao thoa – hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định; Cực tiểu – d₂ − d₁ = (k + ½)·λ; Nguồn kết hợp – cùng tần số, độ lệch pha không đổi; Khoảng vân – i = λ·D/a; Ý nghĩa thí nghiệm Young – chứng tỏ ánh sáng có tính chất sóng.
+Q: mc | Khoảng cách giữa hai bụng sóng liên tiếp là
+A) λ
+B) λ/2 *
+C) λ/4
+D) 2λ
+E: Bằng khoảng cách hai nút liên tiếp.
+Q: sa | Sóng có bước sóng 4 m, tần số 20 Hz. Tính tốc độ truyền sóng (m/s).
+ANS: 80
+E: v = 4 · 20 = 80.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp theo bước sóng giảm dần:
+1) Sóng vô tuyến
+2) Hồng ngoại
+3) Ánh sáng nhìn thấy
+4) Tử ngoại
+5) Tia X
+6) Tia gamma
+E: Bước sóng giảm, tần số tăng.
+Q: mc | Tia nào có khả năng đâm xuyên mạnh, dùng chụp ảnh xương?
+A) Tia X *
+B) Hồng ngoại
+C) Sóng vô tuyến
+D) Ánh sáng đỏ
+E: Bước sóng rất ngắn.
+Q: tf | Đúng hay sai?
+a) Cực đại: d₂ − d₁ = k·λ. | Đ
+b) Giao thoa: d₂ − d₁ = (k + ½)·λ. | S
+c) Cực tiểu: d₂ − d₁ = k·λ. | S
+d) Khoảng vân: i = λ·D/a. | Đ
+E: Sửa lại – Giao thoa: hai sóng kết hợp gặp nhau tạo các điểm tăng cường hoặc triệt tiêu ổn định; Cực tiểu: d₂ − d₁ = (k + ½)·λ.
+
 ### Bài 15. Thực hành: Đo tốc độ truyền âm
+// @soan
+> Đo tốc độ âm thanh chỉ với một ống cộng hưởng, một âm thoa và đôi tai.
+MT: Nắm được: dụng cụ, phương án; xử lí kết quả.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dụng cụ, phương án
+- Ống cộng hưởng có pít-tông di chuyển, loa (âm thoa) tần số f đã biết.
+HINH: 11-khtn/vlb15-1.svg | Đo tốc độ truyền âm.
+LT: 2. Xử lí kết quả
+- Tính v̄, Δv; so sánh với giá trị tham khảo.
+LT: 3. Ghi nhớ nhanh
+- **Nguyên tắc**: tạo sóng dừng trong ống khí, âm nghe to nhất khi cộng hưởng.
+- **Đo**: vị trí pít-tông l₁, l₂ ở hai lần âm to nhất liên tiếp.
+- **Bước sóng**: λ = 2(l₂ − l₁).
+- **Tốc độ**: v = λ·f = 2(l₂ − l₁)·f.
+- **Tham khảo**: tốc độ âm trong không khí khoảng 340 m/s.
+HINH: 11-khtn/vlb15-2.svg | Tóm tắt bằng hình: Nguyên tắc, Đo, Bước sóng, Tốc độ, Tham khảo.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: f = 500 Hz, l₁ = 17 cm, l₂ = 51 cm. Tính v.
+B: λ = 2·34 = 68 cm; v = 0,68·500.
+KQ: 340 m/s.
+GN: Nguyên tắc: tạo sóng dừng trong ống khí, âm nghe to nhất khi cộng hưởng.
+GN: Đo: vị trí pít-tông l₁, l₂ ở hai lần âm to nhất liên tiếp.
+GN: Bước sóng: λ = 2(l₂ − l₁).
+Q: mc | Khoảng cách giữa hai vị trí cộng hưởng liên tiếp bằng
+A) λ
+B) λ/4
+C) 2λ
+D) λ/2 *
+E: Hai lần sóng dừng liên tiếp.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đo | vị trí pít-tông l₁, l₂ ở hai lần âm to nhất liên tiếp
+2) Nguyên tắc | tạo sóng dừng trong ống khí, âm nghe to nhất khi cộng hưởng
+3) Tốc độ | v = λ·f = 2(l₂ − l₁)·f
+4) Tham khảo | tốc độ âm trong không khí khoảng 340 m/s
+5) Bước sóng | λ = 2(l₂ − l₁)
+E: Đo – vị trí pít-tông l₁, l₂ ở hai lần âm to nhất liên tiếp; Nguyên tắc – tạo sóng dừng trong ống khí, âm nghe to nhất khi cộng hưởng; Tốc độ – v = λ·f = 2(l₂ − l₁)·f; Tham khảo – tốc độ âm trong không khí khoảng 340 m/s; Bước sóng – λ = 2(l₂ − l₁).
+Q: tf | Đúng hay sai?
+a) Nguyên tắc: tạo sóng dừng trong ống khí, âm nghe to nhất khi cộng hưởng. | Đ
+b) Bước sóng: tốc độ âm trong không khí khoảng 340 m/s. | S
+c) Tham khảo: tốc độ âm trong không khí khoảng 340 m/s. | Đ
+d) Đo: v = λ·f = 2(l₂ − l₁)·f. | S
+E: Sửa lại – Bước sóng: λ = 2(l₂ − l₁); Đo: vị trí pít-tông l₁, l₂ ở hai lần âm to nhất liên tiếp.
+Q: sa | Hai vị trí âm to nhất liên tiếp cách nhau 42 cm, f = 1 000 Hz. Tính tốc độ truyền âm (m/s).
+ANS: 840
+E: v = 2 · 0,42 · 1 000 = 840.
+Q: ord | Sắp xếp theo đúng thứ tự – Đo tốc độ truyền âm:
+1) Đặt loa phát tần số f gần miệng ống
+2) Dịch pít-tông đến khi nghe âm to nhất lần đầu, ghi l₁
+3) Dịch tiếp đến khi nghe âm to nhất lần hai, ghi l₂
+4) Tính v = 2(l₂ − l₁)·f
+E: Lặp lại 3 lần.
+
 ## Chương III. Điện trường
 ### Bài 16. Lực tương tác giữa hai điện tích
+// @soan
+> Giấy vụn bay lên bám vào thước nhựa: lực điện mạnh đến mức thắng cả trọng lực.
+MT: Nắm được: lực hút và lực đẩy giữa các điện tích; định luật Coulomb.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Lực hút và lực đẩy giữa các điện tích
+- Nhiễm điện do **cọ xát, tiếp xúc, hưởng ứng**.
+LT: 2. Định luật Coulomb
+- Lực có phương nằm trên **đường nối** hai điện tích; tỉ lệ nghịch với **bình phương** khoảng cách.
+LT: 3. Ghi nhớ nhanh
+- **Điện tích điểm**: vật tích điện có kích thước rất nhỏ so với khoảng cách.
+- **Định luật Coulomb**: F = k·∣q₁q₂∣/r², k = 9·10⁹ N·m²/C².
+- **Cùng dấu**: đẩy nhau.
+- **Trái dấu**: hút nhau.
+- **Trong điện môi**: lực giảm ε lần.
+- **Điện tích nguyên tố**: e = 1,6·10⁻¹⁹ C.
+HINH: 11-khtn/vlb16-1.svg | Tóm tắt bằng hình: Điện tích điểm, Định luật Coulomb, Cùng dấu, Trái dấu, Trong điện môi, Điện tích nguyên tố.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: q₁ = q₂ = 10⁻⁶ C đặt cách nhau 0,3 m trong chân không. Tính lực.
+B: F = 9·10⁹·10⁻¹²/0,09.
+KQ: 0,1 N.
+GN: Điện tích điểm: vật tích điện có kích thước rất nhỏ so với khoảng cách.
+GN: Định luật Coulomb: F = k·∣q₁q₂∣/r², k = 9·10⁹ N·m²/C².
+GN: Cùng dấu: đẩy nhau.
+Q: mc | Khoảng cách tăng 2 lần thì lực Coulomb
+A) giảm 2 lần
+B) tăng 4 lần
+C) giảm 4 lần *
+D) không đổi
+E: F ~ 1/r².
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trái dấu | hút nhau
+2) Định luật Coulomb | F = k·∣q₁q₂∣/r², k = 9·10⁹ N·m²/C²
+3) Cùng dấu | đẩy nhau
+4) Điện tích nguyên tố | e = 1,6·10⁻¹⁹ C
+5) Điện tích điểm | vật tích điện có kích thước rất nhỏ so với khoảng cách
+E: Trái dấu – hút nhau; Định luật Coulomb – F = k·∣q₁q₂∣/r², k = 9·10⁹ N·m²/C²; Cùng dấu – đẩy nhau; Điện tích nguyên tố – e = 1,6·10⁻¹⁹ C; Điện tích điểm – vật tích điện có kích thước rất nhỏ so với khoảng cách.
+Q: tf | Đúng hay sai?
+a) Điện tích nguyên tố: đẩy nhau. | S
+b) Định luật Coulomb: đẩy nhau. | S
+c) Trái dấu: hút nhau. | Đ
+d) Trong điện môi: lực giảm ε lần. | Đ
+E: Sửa lại – Điện tích nguyên tố: e = 1,6·10⁻¹⁹ C; Định luật Coulomb: F = k·∣q₁q₂∣/r², k = 9·10⁹ N·m²/C².
+Q: sa | Khoảng cách giữa hai điện tích điểm giảm 4 lần thì lực tương tác tăng bao nhiêu lần?
+ANS: 16
+E: 4² = 16.
+Q: sa | Hai điện tích đẩy nhau với lực 12 N trong chân không. Đặt vào điện môi ε = 3 (cùng khoảng cách), lực là bao nhiêu niutơn?
+ANS: 4
+E: 12/3.
+
 ### Bài 17. Khái niệm điện trường
+// @soan
+> Quanh mỗi điện tích có một “vùng ảnh hưởng” vô hình: điện trường.
+MT: Nắm được: cường độ điện trường; điện phổ, đường sức điện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cường độ điện trường
+- Lực tác dụng lên điện tích q: **F⃗ = q·E⃗**; q > 0 cùng chiều, q < 0 ngược chiều.
+LT: 2. Điện phổ, đường sức điện
+- Nơi đường sức **mau** thì điện trường **mạnh**.
+LT: 3. Ghi nhớ nhanh
+- **Điện trường**: môi trường vật chất bao quanh điện tích, truyền tương tác điện.
+- **Cường độ điện trường**: E⃗ = F⃗/q (V/m).
+- **Của điện tích điểm**: E = k·∣Q∣/r².
+- **Hướng**: ra xa điện tích dương, hướng về điện tích âm.
+- **Đường sức điện**: đi ra từ điện tích dương, đi vào điện tích âm, không cắt nhau.
+- **Chồng chất**: E⃗ = E⃗₁ + E⃗₂ + ….
+HINH: 11-khtn/vlb17-1.svg | Tóm tắt bằng hình: Điện trường, Cường độ điện trường, Của điện tích điểm, Hướng, Đường sức điện, Chồng chất.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính E do Q = 4·10⁻⁸ C gây ra tại điểm cách 0,3 m.
+B: E = 9·10⁹·4·10⁻⁸/0,09.
+KQ: 4 000 V/m.
+GN: Điện trường: môi trường vật chất bao quanh điện tích, truyền tương tác điện.
+GN: Cường độ điện trường: E⃗ = F⃗/q (V/m).
+GN: Của điện tích điểm: E = k·∣Q∣/r².
+Q: mc | Đường sức điện của điện tích dương đứng cô lập
+A) hướng về điện tích
+B) là đường tròn
+C) hướng ra xa điện tích *
+D) là đường khép kín
+E: Đi ra từ điện tích dương.
+Q: mc | Đơn vị cường độ điện trường là
+A) V/m *
+B) V·m
+C) C
+D) J
+E: Cũng bằng N/C.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cường độ điện trường | E⃗ = F⃗/q (V/m)
+2) Điện trường | môi trường vật chất bao quanh điện tích, truyền tương tác điện
+3) Chồng chất | E⃗ = E⃗₁ + E⃗₂ + …
+4) Đường sức điện | đi ra từ điện tích dương, đi vào điện tích âm, không cắt nhau
+5) Hướng | ra xa điện tích dương, hướng về điện tích âm
+E: Cường độ điện trường – E⃗ = F⃗/q (V/m); Điện trường – môi trường vật chất bao quanh điện tích, truyền tương tác điện; Chồng chất – E⃗ = E⃗₁ + E⃗₂ + …; Đường sức điện – đi ra từ điện tích dương, đi vào điện tích âm, không cắt nhau; Hướng – ra xa điện tích dương, hướng về điện tích âm.
+Q: tf | Đúng hay sai?
+a) Hướng: môi trường vật chất bao quanh điện tích, truyền tương tác điện. | S
+b) Của điện tích điểm: E⃗ = F⃗/q (V/m). | S
+c) Điện trường: môi trường vật chất bao quanh điện tích, truyền tương tác điện. | Đ
+d) Chồng chất: E⃗ = E⃗₁ + E⃗₂ + …. | Đ
+E: Sửa lại – Hướng: ra xa điện tích dương, hướng về điện tích âm; Của điện tích điểm: E = k·∣Q∣/r².
+Q: sa | Điện tích 2·10⁻⁶ C đặt tại nơi có E = 5·10⁴ V/m chịu lực bao nhiêu niutơn?
+ANS: 0,1
+E: F = qE.
+
 ### Bài 18. Điện trường đều
+// @soan
+> Giữa hai bản kim loại song song, điện trường đều như những hàng cây thẳng tắp.
+MT: Nắm được: khái niệm, công thức; tác dụng lên điện tích chuyển động.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, công thức
+- **E = U/d** (d: khoảng cách hai bản).
+LT: 2. Tác dụng lên điện tích chuyển động
+- Tương tự chuyển động **ném ngang** trong trọng trường.
+LT: 3. Ghi nhớ nhanh
+- **Điện trường đều**: E⃗ như nhau tại mọi điểm, đường sức song song, cách đều.
+- **Giữa hai bản phẳng**: E = U/d.
+- **Điện tích trong điện trường đều**: chịu lực không đổi F = qE.
+- **Bay vuông góc đường sức**: quỹ đạo là đường parabol.
+- **Ứng dụng**: máy lọc bụi tĩnh điện, ống phóng điện tử.
+HINH: 11-khtn/vlb18-1.svg | Tóm tắt bằng hình: Điện trường đều, Giữa hai bản phẳng, Điện tích trong điện trường đều, Bay vuông góc đường sức, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hai bản cách nhau 2 cm, U = 100 V. Tính E.
+B: E = 100/0,02.
+KQ: 5 000 V/m.
+GN: Điện trường đều: E⃗ như nhau tại mọi điểm, đường sức song song, cách đều.
+GN: Giữa hai bản phẳng: E = U/d.
+GN: Điện tích trong điện trường đều: chịu lực không đổi F = qE.
+Q: mc | Điện tích dương thả nhẹ trong điện trường đều sẽ
+A) chuyển động nhanh dần theo chiều đường sức *
+B) đứng yên
+C) chuyển động ngược chiều đường sức
+D) chuyển động tròn
+E: Lực cùng chiều E⃗.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bay vuông góc đường sức | quỹ đạo là đường parabol
+2) Điện trường đều | E⃗ như nhau tại mọi điểm, đường sức song song, cách đều
+3) Ứng dụng | máy lọc bụi tĩnh điện, ống phóng điện tử
+4) Điện tích trong điện trường đều | chịu lực không đổi F = qE
+5) Giữa hai bản phẳng | E = U/d
+E: Bay vuông góc đường sức – quỹ đạo là đường parabol; Điện trường đều – E⃗ như nhau tại mọi điểm, đường sức song song, cách đều; Ứng dụng – máy lọc bụi tĩnh điện, ống phóng điện tử; Điện tích trong điện trường đều – chịu lực không đổi F = qE; Giữa hai bản phẳng – E = U/d.
+Q: tf | Đúng hay sai?
+a) Bay vuông góc đường sức: quỹ đạo là đường parabol. | Đ
+b) Ứng dụng: E⃗ như nhau tại mọi điểm, đường sức song song, cách đều. | S
+c) Giữa hai bản phẳng: E = U/d. | Đ
+d) Điện tích trong điện trường đều: máy lọc bụi tĩnh điện, ống phóng điện tử. | S
+E: Sửa lại – Ứng dụng: máy lọc bụi tĩnh điện, ống phóng điện tử; Điện tích trong điện trường đều: chịu lực không đổi F = qE.
+Q: sa | Hai bản kim loại song song cách nhau 4 cm, hiệu điện thế 400 V. Tính cường độ điện trường (V/m).
+ANS: 10000
+E: 400/0,04 = 10000.
+Q: sa | Hai bản kim loại song song cách nhau 5 cm, hiệu điện thế 50 V. Tính cường độ điện trường (V/m).
+ANS: 1000
+E: 50/0,05 = 1000.
+Q: sa | Khí cụ lọc bụi trong ống khói nhà máy dùng loại trường nào?
+ANS: điện trường
+E: Hạt bụi nhiễm điện bị hút về bản cực.
+
 ### Bài 19. Thế năng điện
+// @soan
+> Giống như nước trên cao có thế năng, điện tích trong điện trường cũng vậy.
+MT: Nắm được: công của lực điện; thế năng của điện tích trong điện trường.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Công của lực điện
+- d > 0 khi điểm cuối ở phía **cùng chiều** đường sức so với điểm đầu.
+LT: 2. Thế năng của điện tích trong điện trường
+- Đặc trưng cho khả năng **sinh công** của điện trường.
+LT: 3. Ghi nhớ nhanh
+- **Công của lực điện**: A = q·E·d (d: hình chiếu của đường đi lên phương đường sức).
+- **Tính chất thế**: không phụ thuộc hình dạng đường đi, chỉ phụ thuộc điểm đầu và cuối.
+- **Thế năng điện**: W_M = A(M→∞) = q·V_M.
+- **Liên hệ**: A_MN = W_M − W_N.
+- **Đường kín**: công bằng 0.
+HINH: 11-khtn/vlb19-1.svg | Tóm tắt bằng hình: Công của lực điện, Tính chất thế, Thế năng điện, Liên hệ, Đường kín.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: q = 10⁻⁸ C di chuyển 10 cm dọc đường sức, E = 1 000 V/m. Tính công.
+B: A = 10⁻⁸·1 000·0,1.
+KQ: 10⁻⁶ J.
+GN: Công của lực điện: A = q·E·d (d: hình chiếu của đường đi lên phương đường sức).
+GN: Tính chất thế: không phụ thuộc hình dạng đường đi, chỉ phụ thuộc điểm đầu và cuối.
+GN: Thế năng điện: W_M = A(M→∞) = q·V_M.
+Q: mc | Công của lực điện khi điện tích đi theo đường cong kín bằng
+A) qE
+B) 2qEd
+C) tùy đường đi
+D) 0 *
+E: Lực điện là lực thế.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thế năng điện | W_M = A(M→∞) = q·V_M
+2) Liên hệ | A_MN = W_M − W_N
+3) Tính chất thế | không phụ thuộc hình dạng đường đi, chỉ phụ thuộc điểm đầu và cuối
+4) Công của lực điện | A = q·E·d (d: hình chiếu của đường đi lên phương đường sức)
+5) Đường kín | công bằng 0
+E: Thế năng điện – W_M = A(M→∞) = q·V_M; Liên hệ – A_MN = W_M − W_N; Tính chất thế – không phụ thuộc hình dạng đường đi, chỉ phụ thuộc điểm đầu và cuối; Công của lực điện – A = q·E·d (d: hình chiếu của đường đi lên phương đường sức); Đường kín – công bằng 0.
+Q: tf | Đúng hay sai?
+a) Công của lực điện: A_MN = W_M − W_N. | S
+b) Tính chất thế: không phụ thuộc hình dạng đường đi, chỉ phụ thuộc điểm đầu và cuối. | Đ
+c) Liên hệ: không phụ thuộc hình dạng đường đi, chỉ phụ thuộc điểm đầu và cuối. | S
+d) Đường kín: công bằng 0. | Đ
+E: Sửa lại – Công của lực điện: A = q·E·d (d: hình chiếu của đường đi lên phương đường sức); Liên hệ: A_MN = W_M − W_N.
+Q: sa | W_M = 5 J, W_N = 2 J. Công của lực điện khi điện tích đi từ M đến N là bao nhiêu jun?
+ANS: 3
+E: W_M − W_N.
+
 ### Bài 20. Điện thế
+// @soan
+> “Mức cao” của điện: chênh lệch điện thế đẩy các điện tích chuyển động.
+MT: Nắm được: điện thế; hiệu điện thế.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Điện thế
+- Đại lượng **đại số**, đặc trưng cho điện trường về phương diện tạo ra thế năng.
+LT: 2. Hiệu điện thế
+- U_MN = −U_NM. **A = q·U**.
+LT: 3. Ghi nhớ nhanh
+- **Điện thế**: V_M = A(M→∞)/q (vôn).
+- **Hiệu điện thế**: U_MN = V_M − V_N = A_MN/q.
+- **Liên hệ E và U**: E = U_MN/d (điện trường đều).
+- **Electronvolt**: 1 eV = 1,6·10⁻¹⁹ J.
+- **Mốc điện thế**: thường chọn ở vô cực hoặc mặt đất.
+HINH: 11-khtn/vlb20-1.svg | Tóm tắt bằng hình: Điện thế, Hiệu điện thế, Liên hệ E và U, Electronvolt, Mốc điện thế.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: U_MN = 50 V. Tính công của lực điện khi q = 2·10⁻⁶ C đi từ M đến N.
+B: A = 2·10⁻⁶·50.
+KQ: 10⁻⁴ J.
+GN: Điện thế: V_M = A(M→∞)/q (vôn).
+GN: Hiệu điện thế: U_MN = V_M − V_N = A_MN/q.
+GN: Liên hệ E và U: E = U_MN/d (điện trường đều).
+Q: mc | Dọc theo chiều đường sức điện, điện thế
+A) tăng dần
+B) không đổi
+C) giảm dần *
+D) bằng 0
+E: Từ nơi điện thế cao đến thấp.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hiệu điện thế | U_MN = V_M − V_N = A_MN/q
+2) Electronvolt | 1 eV = 1,6·10⁻¹⁹ J
+3) Liên hệ E và U | E = U_MN/d (điện trường đều)
+4) Mốc điện thế | thường chọn ở vô cực hoặc mặt đất
+5) Điện thế | V_M = A(M→∞)/q (vôn)
+E: Hiệu điện thế – U_MN = V_M − V_N = A_MN/q; Electronvolt – 1 eV = 1,6·10⁻¹⁹ J; Liên hệ E và U – E = U_MN/d (điện trường đều); Mốc điện thế – thường chọn ở vô cực hoặc mặt đất; Điện thế – V_M = A(M→∞)/q (vôn).
+Q: tf | Đúng hay sai?
+a) Điện thế: 1 eV = 1,6·10⁻¹⁹ J. | S
+b) Hiệu điện thế: U_MN = V_M − V_N = A_MN/q. | Đ
+c) Liên hệ E và U: E = U_MN/d (điện trường đều). | Đ
+d) Electronvolt: U_MN = V_M − V_N = A_MN/q. | S
+E: Sửa lại – Điện thế: V_M = A(M→∞)/q (vôn); Electronvolt: 1 eV = 1,6·10⁻¹⁹ J.
+Q: sa | Điện thế tại M là 43 V, tại N là 11 V. Tính U_MN (V).
+ANS: 32
+E: 43 − 11 = 32.
+Q: sa | Điện thế tại M là 56 V, tại N là 28 V. Tính U_MN (V).
+ANS: 28
+E: 56 − 28 = 28.
+
 ### Bài 21. Tụ điện
+// @soan
+> Đèn flash máy ảnh lóe sáng nhờ tụ điện phóng điện trong tích tắc.
+MT: Nắm được: tụ điện, điện dung; ghép tụ và năng lượng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tụ điện, điện dung
+- 1 µF = 10⁻⁶ F; 1 nF = 10⁻⁹ F; 1 pF = 10⁻¹² F.
+LT: 2. Ghép tụ và năng lượng
+- Trên vỏ tụ ghi **điện dung** và **hiệu điện thế giới hạn**.
+LT: 3. Ghi nhớ nhanh
+- **Tụ điện**: hai vật dẫn đặt gần nhau, ngăn cách bởi lớp cách điện.
+- **Điện dung**: C = Q/U, đơn vị fara (F).
+- **Ghép song song**: C = C₁ + C₂; U bằng nhau.
+- **Ghép nối tiếp**: 1/C = 1/C₁ + 1/C₂; Q bằng nhau.
+- **Năng lượng**: W = ½·Q·U = ½·C·U².
+- **Ứng dụng**: đèn flash, lọc nguồn, máy khử rung tim.
+HINH: 11-khtn/vlb21-1.svg | Tóm tắt bằng hình: Tụ điện, Điện dung, Ghép song song, Ghép nối tiếp, Năng lượng, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tụ 20 µF nối vào 100 V. Tính Q và W.
+B: Q = 20·10⁻⁶·100 = 2·10⁻³ C.
+B: W = ½·20·10⁻⁶·10⁴.
+KQ: 2 mC; 0,1 J.
+GN: Tụ điện: hai vật dẫn đặt gần nhau, ngăn cách bởi lớp cách điện.
+GN: Điện dung: C = Q/U, đơn vị fara (F).
+GN: Ghép song song: C = C₁ + C₂; U bằng nhau.
+Q: mc | Điện dung của tụ điện
+A) không phụ thuộc vào U và Q *
+B) tăng khi U tăng
+C) giảm khi Q tăng
+D) bằng 0 khi U = 0
+E: Phụ thuộc cấu tạo tụ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Điện dung | C = Q/U, đơn vị fara (F)
+2) Năng lượng | W = ½·Q·U = ½·C·U²
+3) Ứng dụng | đèn flash, lọc nguồn, máy khử rung tim
+4) Ghép nối tiếp | 1/C = 1/C₁ + 1/C₂; Q bằng nhau
+5) Ghép song song | C = C₁ + C₂; U bằng nhau
+E: Điện dung – C = Q/U, đơn vị fara (F); Năng lượng – W = ½·Q·U = ½·C·U²; Ứng dụng – đèn flash, lọc nguồn, máy khử rung tim; Ghép nối tiếp – 1/C = 1/C₁ + 1/C₂; Q bằng nhau; Ghép song song – C = C₁ + C₂; U bằng nhau.
+Q: tf | Đúng hay sai?
+a) Ghép nối tiếp: W = ½·Q·U = ½·C·U². | S
+b) Tụ điện: hai vật dẫn đặt gần nhau, ngăn cách bởi lớp cách điện. | Đ
+c) Năng lượng: W = ½·Q·U = ½·C·U². | Đ
+d) Ghép song song: W = ½·Q·U = ½·C·U². | S
+E: Sửa lại – Ghép nối tiếp: 1/C = 1/C₁ + 1/C₂; Q bằng nhau; Ghép song song: C = C₁ + C₂; U bằng nhau.
+Q: sa | Hai tụ 6 µF và 3 µF ghép song song. Tính điện dung bộ tụ (µF).
+ANS: 9
+E: 6 + 3 = 9.
+Q: sa | Hai tụ 3 µF và 6 µF ghép nối tiếp. Tính điện dung bộ tụ (µF).
+ANS: 2
+E: 18/9 = 2.
+
 ## Chương IV. Dòng điện. Mạch điện
 ### Bài 22. Cường độ dòng điện
+// @soan
+> Dòng electron trong dây dẫn đi chậm như rùa, nhưng đèn vẫn sáng ngay lập tức!
+MT: Nắm được: cường độ dòng điện; liên hệ với mật độ và tốc độ hạt mang điện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cường độ dòng điện
+- Đặc trưng cho độ mạnh, yếu của dòng điện. 1 C = lượng điện tích qua tiết diện trong 1 s khi I = 1 A.
+LT: 2. Liên hệ với mật độ và tốc độ hạt mang điện
+- **I = Snve** (n: mật độ hạt, v: tốc độ trôi).
+LT: 3. Ghi nhớ nhanh
+- **Cường độ dòng điện**: I = Δq/Δt.
+- **Đơn vị**: ampe (A), 1 A = 1 C/s.
+- **Quy ước chiều**: chiều chuyển động của điện tích dương.
+- **Trong dây kim loại**: I = S·n·v·e.
+- **Electron tự do**: chuyển động ngược chiều dòng điện.
+HINH: 11-khtn/vlb22-1.svg | Tóm tắt bằng hình: Cường độ dòng điện, Đơn vị, Quy ước chiều, Trong dây kim loại, Electron tự do.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Trong 2 phút có 60 C chạy qua dây dẫn. Tính I.
+B: I = 60/120.
+KQ: 0,5 A.
+GN: Cường độ dòng điện: I = Δq/Δt.
+GN: Đơn vị: ampe (A), 1 A = 1 C/s.
+GN: Quy ước chiều: chiều chuyển động của điện tích dương.
+Q: mc | Dòng điện trong kim loại là dòng chuyển dời có hướng của
+A) ion dương
+B) electron tự do *
+C) ion âm
+D) proton
+E: Electron tự do.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Quy ước chiều | chiều chuyển động của điện tích dương
+2) Cường độ dòng điện | I = Δq/Δt
+3) Đơn vị | ampe (A), 1 A = 1 C/s
+4) Electron tự do | chuyển động ngược chiều dòng điện
+5) Trong dây kim loại | I = S·n·v·e
+E: Quy ước chiều – chiều chuyển động của điện tích dương; Cường độ dòng điện – I = Δq/Δt; Đơn vị – ampe (A), 1 A = 1 C/s; Electron tự do – chuyển động ngược chiều dòng điện; Trong dây kim loại – I = S·n·v·e.
+Q: tf | Đúng hay sai?
+a) Cường độ dòng điện: I = Δq/Δt. | Đ
+b) Electron tự do: I = S·n·v·e. | S
+c) Quy ước chiều: chuyển động ngược chiều dòng điện. | S
+d) Trong dây kim loại: I = S·n·v·e. | Đ
+E: Sửa lại – Electron tự do: chuyển động ngược chiều dòng điện; Quy ước chiều: chiều chuyển động của điện tích dương.
+Q: sa | Dòng điện 2 A chạy trong 20 s. Tính điện lượng chuyển qua tiết diện dây (C).
+ANS: 40
+E: q = 2 · 20 = 40.
+Q: sa | Dòng điện 2 A chạy trong 60 s. Tính điện lượng chuyển qua tiết diện dây (C).
+ANS: 120
+E: q = 2 · 60 = 120.
+
 ### Bài 23. Điện trở. Định luật Ohm
+// @soan
+> Dây dẫn “cản trở” dòng điện: cản ít thì sáng, cản nhiều thì nóng.
+MT: Nắm được: điện trở, định luật Ohm; ảnh hưởng của nhiệt độ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Điện trở, định luật Ohm
+- Nguyên nhân: electron va chạm với các **ion dương** ở nút mạng.
+LT: 2. Ảnh hưởng của nhiệt độ
+- R = R₀[1 + α(t − t₀)].
+LT: 3. Ghi nhớ nhanh
+- **Điện trở**: R = U/I (Ω).
+- **Định luật Ohm**: I = U/R.
+- **Điện trở của dây**: R = ρ·l/S.
+- **Đường đặc trưng vôn – ampe**: đường thẳng qua gốc với vật dẫn kim loại ở nhiệt độ không đổi.
+- **Nhiệt độ**: điện trở kim loại tăng khi nhiệt độ tăng.
+- **Nhiệt điện trở NTC**: điện trở giảm khi nhiệt độ tăng.
+HINH: 11-khtn/vlb23-1.svg | Tóm tắt bằng hình: Điện trở, Định luật Ohm, Điện trở của dây, Đường đặc trưng vôn – ampe, Nhiệt độ, Nhiệt điện trở NTC.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Dây đồng dài 100 m, S = 1 mm², ρ = 1,7·10⁻⁸ Ω·m. Tính R.
+B: R = 1,7·10⁻⁸·100/10⁻⁶.
+KQ: 1,7 Ω.
+GN: Điện trở: R = U/I (Ω).
+GN: Định luật Ohm: I = U/R.
+GN: Điện trở của dây: R = ρ·l/S.
+Q: mc | Dây dẫn dài gấp đôi, tiết diện gấp đôi (cùng chất) thì điện trở
+A) tăng 2 lần
+B) tăng 4 lần
+C) giảm 2 lần
+D) không đổi *
+E: R = ρl/S.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Điện trở | R = U/I (Ω)
+2) Nhiệt điện trở NTC | điện trở giảm khi nhiệt độ tăng
+3) Nhiệt độ | điện trở kim loại tăng khi nhiệt độ tăng
+4) Đường đặc trưng vôn – ampe | đường thẳng qua gốc với vật dẫn kim loại ở nhiệt độ không đổi
+5) Định luật Ohm | I = U/R
+E: Điện trở – R = U/I (Ω); Nhiệt điện trở NTC – điện trở giảm khi nhiệt độ tăng; Nhiệt độ – điện trở kim loại tăng khi nhiệt độ tăng; Đường đặc trưng vôn – ampe – đường thẳng qua gốc với vật dẫn kim loại ở nhiệt độ không đổi; Định luật Ohm – I = U/R.
+Q: tf | Đúng hay sai?
+a) Nhiệt độ: I = U/R. | S
+b) Định luật Ohm: I = U/R. | Đ
+c) Nhiệt điện trở NTC: R = ρ·l/S. | S
+d) Điện trở của dây: R = ρ·l/S. | Đ
+E: Sửa lại – Nhiệt độ: điện trở kim loại tăng khi nhiệt độ tăng; Nhiệt điện trở NTC: điện trở giảm khi nhiệt độ tăng.
+Q: sa | Đặt hiệu điện thế 28 V vào điện trở 7 Ω. Tính cường độ dòng điện (A).
+ANS: 4
+E: 28/7 = 4.
+Q: sa | Đặt hiệu điện thế 60 V vào điện trở 30 Ω. Tính cường độ dòng điện (A).
+ANS: 2
+E: 60/30 = 2.
+
 ### Bài 24. Nguồn điện
+// @soan
+> Bên trong viên pin cũng có điện trở – vì thế pin nóng lên khi dùng nhiều.
+MT: Nắm được: nguồn điện, suất điện động; ảnh hưởng của điện trở trong.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nguồn điện, suất điện động
+- **Lực lạ** bên trong nguồn duy trì hiệu điện thế.
+LT: 2. Ảnh hưởng của điện trở trong
+- U = ξ khi mạch **hở** (I = 0).
+LT: 3. Ghi nhớ nhanh
+- **Suất điện động**: ξ = A/q, đặc trưng cho khả năng sinh công của nguồn (V).
+- **Điện trở trong r**: cản trở dòng điện bên trong nguồn.
+- **Hiệu điện thế hai cực**: U = ξ − I·r.
+- **Định luật Ohm toàn mạch**: I = ξ/(R + r).
+- **Đoản mạch**: R ≈ 0: I = ξ/r rất lớn, nguy hiểm.
+HINH: 11-khtn/vlb24-1.svg | Tóm tắt bằng hình: Suất điện động, Điện trở trong r, Hiệu điện thế hai cực, Định luật Ohm toàn mạch, Đoản mạch.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Nguồn ξ = 12 V, r = 1 Ω nối R = 5 Ω. Tính I và U.
+B: I = 12/6 = 2 A; U = 12 − 2.
+KQ: 2 A; 10 V.
+GN: Suất điện động: ξ = A/q, đặc trưng cho khả năng sinh công của nguồn (V).
+GN: Điện trở trong r: cản trở dòng điện bên trong nguồn.
+GN: Hiệu điện thế hai cực: U = ξ − I·r.
+Q: mc | Khi mạch ngoài hở, số chỉ vôn kế nối vào hai cực nguồn bằng
+A) 0
+B) suất điện động *
+C) I·r
+D) ξ/2
+E: I = 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Điện trở trong r | cản trở dòng điện bên trong nguồn
+2) Định luật Ohm toàn mạch | I = ξ/(R + r)
+3) Hiệu điện thế hai cực | U = ξ − I·r
+4) Đoản mạch | R ≈ 0: I = ξ/r rất lớn, nguy hiểm
+5) Suất điện động | ξ = A/q, đặc trưng cho khả năng sinh công của nguồn (V)
+E: Điện trở trong r – cản trở dòng điện bên trong nguồn; Định luật Ohm toàn mạch – I = ξ/(R + r); Hiệu điện thế hai cực – U = ξ − I·r; Đoản mạch – R ≈ 0: I = ξ/r rất lớn, nguy hiểm; Suất điện động – ξ = A/q, đặc trưng cho khả năng sinh công của nguồn (V).
+Q: tf | Đúng hay sai?
+a) Định luật Ohm toàn mạch: I = ξ/(R + r). | Đ
+b) Đoản mạch: R ≈ 0: I = ξ/r rất lớn, nguy hiểm. | Đ
+c) Điện trở trong r: R ≈ 0: I = ξ/r rất lớn, nguy hiểm. | S
+d) Hiệu điện thế hai cực: cản trở dòng điện bên trong nguồn. | S
+E: Sửa lại – Điện trở trong r: cản trở dòng điện bên trong nguồn; Hiệu điện thế hai cực: U = ξ − I·r.
+Q: sa | Nguồn điện ξ = 36 V, r = 1 Ω nối với điện trở R = 8 Ω. Tính cường độ dòng điện (A).
+ANS: 4
+E: 36/(8 + 1) = 4.
+Q: sa | Nguồn điện ξ = 12 V, r = 3 Ω nối với điện trở R = 9 Ω. Tính cường độ dòng điện (A).
+ANS: 1
+E: 12/(9 + 3) = 1.
+
 ### Bài 25. Năng lượng và công suất điện
+// @soan
+> Đọc hóa đơn điện, bạn đang đọc “công của dòng điện” đấy!
+MT: Nắm được: năng lượng điện, công suất điện; năng lượng và công suất của nguồn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Năng lượng điện, công suất điện
+- 1 kWh = **3,6·10⁶ J**.
+LT: 2. Năng lượng và công suất của nguồn
+- ξI = UI + rI².
+LT: 3. Ghi nhớ nhanh
+- **Năng lượng điện**: A = U·I·t.
+- **Công suất điện**: P = U·I = I²·R = U²/R.
+- **Nhiệt lượng tỏa ra**: Q = R·I²·t.
+- **Công suất của nguồn**: P_ng = ξ·I.
+- **Hiệu suất của nguồn**: H = U/ξ = R/(R + r).
+HINH: 11-khtn/vlb25-1.svg | Tóm tắt bằng hình: Năng lượng điện, Công suất điện, Nhiệt lượng tỏa ra, Công suất của nguồn, Hiệu suất của nguồn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Ấm điện 220 V – 1 000 W đun nước 10 phút. Tính điện năng tiêu thụ.
+B: A = 1 000·600.
+KQ: 6·10⁵ J ≈ 0,167 kWh.
+GN: Năng lượng điện: A = U·I·t.
+GN: Công suất điện: P = U·I = I²·R = U²/R.
+GN: Nhiệt lượng tỏa ra: Q = R·I²·t.
+Q: mc | Đơn vị đo điện năng tiêu thụ trên công tơ là
+A) W
+B) kWh *
+C) V
+D) A
+E: Số điện.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Công suất điện | P = U·I = I²·R = U²/R
+2) Năng lượng điện | A = U·I·t
+3) Hiệu suất của nguồn | H = U/ξ = R/(R + r)
+4) Nhiệt lượng tỏa ra | Q = R·I²·t
+5) Công suất của nguồn | P_ng = ξ·I
+E: Công suất điện – P = U·I = I²·R = U²/R; Năng lượng điện – A = U·I·t; Hiệu suất của nguồn – H = U/ξ = R/(R + r); Nhiệt lượng tỏa ra – Q = R·I²·t; Công suất của nguồn – P_ng = ξ·I.
+Q: tf | Đúng hay sai?
+a) Hiệu suất của nguồn: H = U/ξ = R/(R + r). | Đ
+b) Năng lượng điện: A = U·I·t. | Đ
+c) Công suất điện: P_ng = ξ·I. | S
+d) Nhiệt lượng tỏa ra: A = U·I·t. | S
+E: Sửa lại – Công suất điện: P = U·I = I²·R = U²/R; Nhiệt lượng tỏa ra: Q = R·I²·t.
+Q: sa | Dòng điện 1 A chạy qua điện trở 9 Ω. Tính công suất tỏa nhiệt (W).
+ANS: 9
+E: 1 · 9 = 9.
+Q: sa | Dòng điện 4 A chạy qua điện trở 4 Ω. Tính công suất tỏa nhiệt (W).
+ANS: 64
+E: 16 · 4 = 64.
+Q: sa | Nguồn ξ = 6 V, r = 1 Ω, R = 5 Ω. Tính hiệu suất của nguồn (%), làm tròn đến hàng đơn vị.
+ANS: 83
+E: 5/6 ≈ 83%.
+
 ### Bài 26. Thực hành: Đo suất điện động và điện trở trong của pin điện hóa
+// @soan
+> Viên pin ghi 1,5 V nhưng pin cũ thì sao? Tự đo để biết pin còn “khỏe” không.
+MT: Nắm được: phương án thí nghiệm; xử lí số liệu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phương án thí nghiệm
+- Thay đổi biến trở để có nhiều cặp **(I; U)**.
+HINH: 11-khtn/vlb26-1.svg | Đo suất điện động và điện trở trong của pin.
+LT: 2. Xử lí số liệu
+- Vẽ đồ thị, kéo dài cắt trục tung tại **ξ**; độ dốc cho **r**.
+LT: 3. Ghi nhớ nhanh
+- **Cơ sở**: U = ξ − I·r.
+- **Dụng cụ**: biến trở, ampe kế, vôn kế, pin, công tắc.
+- **Đồ thị U – I**: đường thẳng dốc xuống.
+- **Suất điện động**: giao điểm của đồ thị với trục U.
+- **Điện trở trong**: r = ∣ΔU/ΔI∣.
+- **Pin cũ**: điện trở trong tăng mạnh.
+HINH: 11-khtn/vlb26-2.svg | Tóm tắt bằng hình: Cơ sở, Dụng cụ, Đồ thị U – I, Suất điện động, Điện trở trong, Pin cũ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đo được U₁ = 1,4 V khi I₁ = 0,2 A; U₂ = 1,2 V khi I₂ = 0,6 A. Tính ξ, r.
+B: r = (1,4 − 1,2)/(0,6 − 0,2) = 0,5 Ω.
+B: ξ = 1,4 + 0,2·0,5.
+KQ: 1,5 V; 0,5 Ω.
+GN: Cơ sở: U = ξ − I·r.
+GN: Dụng cụ: biến trở, ampe kế, vôn kế, pin, công tắc.
+GN: Đồ thị U – I: đường thẳng dốc xuống.
+Q: mc | Đồ thị U theo I của mạch kín cắt trục U tại điểm có giá trị bằng
+A) suất điện động *
+B) điện trở trong
+C) dòng đoản mạch
+D) 0
+E: I = 0 thì U = ξ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cơ sở | U = ξ − I·r
+2) Suất điện động | giao điểm của đồ thị với trục U
+3) Đồ thị U – I | đường thẳng dốc xuống
+4) Điện trở trong | r = ∣ΔU/ΔI∣
+5) Pin cũ | điện trở trong tăng mạnh
+E: Cơ sở – U = ξ − I·r; Suất điện động – giao điểm của đồ thị với trục U; Đồ thị U – I – đường thẳng dốc xuống; Điện trở trong – r = ∣ΔU/ΔI∣; Pin cũ – điện trở trong tăng mạnh.
+Q: tf | Đúng hay sai?
+a) Điện trở trong: r = ∣ΔU/ΔI∣. | Đ
+b) Cơ sở: r = ∣ΔU/ΔI∣. | S
+c) Đồ thị U – I: giao điểm của đồ thị với trục U. | S
+d) Dụng cụ: biến trở, ampe kế, vôn kế, pin, công tắc. | Đ
+E: Sửa lại – Cơ sở: U = ξ − I·r; Đồ thị U – I: đường thẳng dốc xuống.
+Q: sa | U = 9 − 2I (V). Điện trở trong của nguồn là bao nhiêu ôm?
+ANS: 2
+E: So sánh với U = ξ − Ir.
+Q: ord | Sắp xếp theo đúng thứ tự – Đo suất điện động và điện trở trong của pin:
+1) Mắc mạch điện gồm pin, công tắc, biến trở, ampe kế, vôn kế
+2) Đóng công tắc, ghi U và I
+3) Thay đổi biến trở, ghi các cặp số liệu
+4) Vẽ đồ thị U theo I, xác định ξ và r
+E: Ngắt công tắc sau mỗi lần đo.
+
 # 11 | khtn | Hóa học 11
 ## Chương 1. Cân bằng hóa học
 ### Bài 1. Khái niệm về cân bằng hóa học
@@ -172,31 +1685,1571 @@ TC: Thay vào K_C, giải đúng x = 0,8 | 1
 TC: Kết luận đúng nồng độ các chất | 1
 
 ### Bài 2. Cân bằng trong dung dịch nước
+// @soan
+> Nước cất hầu như không dẫn điện, nhưng thêm chút muối là bóng đèn sáng ngay.
+MT: Nắm được: sự điện li, thuyết acid – base; pH và chuẩn độ, thủy phân ion.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sự điện li, thuyết acid – base
+- HCO₃⁻, H₂O là chất **lưỡng tính** (vừa cho vừa nhận H⁺).
+LT: 2. pH và chuẩn độ, thủy phân ion
+- Al³⁺, Fe³⁺ thủy phân tạo môi trường **acid**; CO₃²⁻ tạo môi trường **base**.
+LT: 3. Ghi nhớ nhanh
+- **Sự điện li**: quá trình phân li các chất trong nước tạo thành ion.
+- **Chất điện li mạnh**: phân li hoàn toàn: HCl, NaOH, muối tan.
+- **Chất điện li yếu**: phân li một phần: CH₃COOH, HF, H₂O.
+- **Thuyết Brønsted – Lowry**: acid cho H⁺, base nhận H⁺.
+- **pH**: pH = −log[H⁺], [H⁺] = 10^(−pH).
+- **Tích số ion của nước**: [H⁺][OH⁻] = 10⁻¹⁴ (25°C).
+- **Chuẩn độ**: xác định nồng độ bằng dung dịch đã biết nồng độ, dùng chất chỉ thị.
+HINH: 11-khtn/hhb2-1.svg | Tóm tắt bằng hình: Sự điện li, Chất điện li mạnh, Chất điện li yếu, Thuyết Brønsted – Lowry, pH, Tích số ion của nước.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính pH của HCl 0,01 M và NaOH 0,01 M.
+B: [H⁺] = 10⁻² ⇒ pH = 2.
+B: [OH⁻] = 10⁻² ⇒ [H⁺] = 10⁻¹² ⇒ pH = 12.
+KQ: 2 và 12.
+GN: Sự điện li: quá trình phân li các chất trong nước tạo thành ion.
+GN: Chất điện li mạnh: phân li hoàn toàn: HCl, NaOH, muối tan.
+GN: Chất điện li yếu: phân li một phần: CH₃COOH, HF, H₂O.
+Q: mc | Dung dịch nào có pH > 7?
+A) Na₂CO₃ *
+B) NaCl
+C) NH₄Cl
+D) HCl
+E: CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chất điện li yếu | phân li một phần: CH₃COOH, HF, H₂O
+2) Chất điện li mạnh | phân li hoàn toàn: HCl, NaOH, muối tan
+3) Thuyết Brønsted – Lowry | acid cho H⁺, base nhận H⁺
+4) Chuẩn độ | xác định nồng độ bằng dung dịch đã biết nồng độ, dùng chất chỉ thị
+5) Tích số ion của nước | [H⁺][OH⁻] = 10⁻¹⁴ (25°C)
+E: Chất điện li yếu – phân li một phần: CH₃COOH, HF, H₂O; Chất điện li mạnh – phân li hoàn toàn: HCl, NaOH, muối tan; Thuyết Brønsted – Lowry – acid cho H⁺, base nhận H⁺; Chuẩn độ – xác định nồng độ bằng dung dịch đã biết nồng độ, dùng chất chỉ thị; Tích số ion của nước – [H⁺][OH⁻] = 10⁻¹⁴ (25°C).
+Q: tf | Đúng hay sai?
+a) Sự điện li: pH = −log[H⁺], [H⁺] = 10^(−pH). | S
+b) Tích số ion của nước: [H⁺][OH⁻] = 10⁻¹⁴ (25°C). | Đ
+c) Chuẩn độ: phân li một phần: CH₃COOH, HF, H₂O. | S
+d) Thuyết Brønsted – Lowry: acid cho H⁺, base nhận H⁺. | Đ
+E: Sửa lại – Sự điện li: quá trình phân li các chất trong nước tạo thành ion; Chuẩn độ: xác định nồng độ bằng dung dịch đã biết nồng độ, dùng chất chỉ thị.
+Q: sa | Chuẩn độ 40 mL dung dịch HCl hết 48 mL dung dịch NaOH 0,1 M. Tính nồng độ HCl (M).
+ANS: 0,12
+E: C = 0,1 · 48/40 = 0,12.
+Q: sa | Chất chỉ thị phenolphthalein chuyển từ không màu sang màu gì khi dư NaOH?
+ANS: hồng
+E: pH từ 8,3 đến 10.
+
 ### Bài 3. Ôn tập chương 1
+// @soan
+> Củng cố kiến thức về cân bằng trong dung dịch.
+MT: Hệ thống hóa kiến thức: cân bằng trong dung dịch nước.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Cân bằng trong dung dịch nước
+- **Sự điện li**: quá trình phân li các chất trong nước tạo thành ion.
+- **Chất điện li mạnh**: phân li hoàn toàn: HCl, NaOH, muối tan.
+- **Chất điện li yếu**: phân li một phần: CH₃COOH, HF, H₂O.
+- **Thuyết Brønsted – Lowry**: acid cho H⁺, base nhận H⁺.
+- **pH**: pH = −log[H⁺], [H⁺] = 10^(−pH).
+HINH: 11-khtn/hhb3-1.svg | Tóm tắt bằng hình: Sự điện li, Chất điện li mạnh, Chất điện li yếu, Thuyết Brønsted – Lowry, pH, Tích số ion của nước.
+DB: Dạng 1. Cân bằng trong dung dịch nước
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Tính pH của HCl 0,01 M và NaOH 0,01 M.
+B: [H⁺] = 10⁻² ⇒ pH = 2.
+B: [OH⁻] = 10⁻² ⇒ [H⁺] = 10⁻¹² ⇒ pH = 12.
+KQ: 2 và 12.
+GN: Sự điện li: quá trình phân li các chất trong nước tạo thành ion.
+Q: mc | Dung dịch nào có pH > 7?
+A) Na₂CO₃ *
+B) NaCl
+C) NH₄Cl
+D) HCl
+E: CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻.
+Q: tf | Đúng hay sai?
+a) Sự điện li: pH = −log[H⁺], [H⁺] = 10^(−pH). | S
+b) Tích số ion của nước: [H⁺][OH⁻] = 10⁻¹⁴ (25°C). | Đ
+c) Chuẩn độ: phân li một phần: CH₃COOH, HF, H₂O. | S
+d) Thuyết Brønsted – Lowry: acid cho H⁺, base nhận H⁺. | Đ
+E: Sửa lại – Sự điện li: quá trình phân li các chất trong nước tạo thành ion; Chuẩn độ: xác định nồng độ bằng dung dịch đã biết nồng độ, dùng chất chỉ thị.
+Q: sa | Chuẩn độ 40 mL dung dịch HCl hết 48 mL dung dịch NaOH 0,1 M. Tính nồng độ HCl (M).
+ANS: 0,12
+E: C = 0,1 · 48/40 = 0,12.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chất điện li yếu | phân li một phần: CH₃COOH, HF, H₂O
+2) Chất điện li mạnh | phân li hoàn toàn: HCl, NaOH, muối tan
+3) Thuyết Brønsted – Lowry | acid cho H⁺, base nhận H⁺
+4) Chuẩn độ | xác định nồng độ bằng dung dịch đã biết nồng độ, dùng chất chỉ thị
+5) Tích số ion của nước | [H⁺][OH⁻] = 10⁻¹⁴ (25°C)
+E: Chất điện li yếu – phân li một phần: CH₃COOH, HF, H₂O; Chất điện li mạnh – phân li hoàn toàn: HCl, NaOH, muối tan; Thuyết Brønsted – Lowry – acid cho H⁺, base nhận H⁺; Chuẩn độ – xác định nồng độ bằng dung dịch đã biết nồng độ, dùng chất chỉ thị; Tích số ion của nước – [H⁺][OH⁻] = 10⁻¹⁴ (25°C).
+Q: sa | Chất chỉ thị phenolphthalein chuyển từ không màu sang màu gì khi dư NaOH?
+ANS: hồng
+E: pH từ 8,3 đến 10.
+
 ## Chương 2. Nitrogen và sulfur
 ### Bài 4. Nitrogen
+// @soan
+> Khí nitrogen chiếm 78% không khí nhưng lại “lười” phản ứng. Vì sao?
+MT: Nắm được: trạng thái tự nhiên, cấu tạo; tính chất hóa học và ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Trạng thái tự nhiên, cấu tạo
+- Ở điều kiện thường khá **trơ** về mặt hóa học.
+LT: 2. Tính chất hóa học và ứng dụng
+- Khi có sấm sét: N₂ → NO → NO₂ → HNO₃ theo mưa cung cấp **đạm** cho đất.
+LT: 3. Ghi nhớ nhanh
+- **Cấu tạo**: N≡N, liên kết ba rất bền (945 kJ/mol).
+- **Tính chất vật lí**: khí không màu, không mùi, ít tan, không duy trì sự cháy.
+- **Tính oxi hóa**: N₂ + 3H₂ ⇌ 2NH₃ (t°, p, xt).
+- **Tính khử**: N₂ + O₂ ⇌ 2NO (khoảng 3 000°C hoặc tia lửa điện).
+- **Ứng dụng**: tổng hợp ammonia, bảo quản mẫu vật bằng nitrogen lỏng, khí trơ.
+HINH: 11-khtn/hhb4-1.svg | Tóm tắt bằng hình: Cấu tạo, Tính chất vật lí, Tính oxi hóa, Tính khử, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao gói bim bim thường bơm khí nitrogen?
+B: N₂ trơ, ngăn oxygen làm hỏng thực phẩm.
+KQ: Bảo quản và chống vỡ vụn.
+GN: Cấu tạo: N≡N, liên kết ba rất bền (945 kJ/mol).
+GN: Tính chất vật lí: khí không màu, không mùi, ít tan, không duy trì sự cháy.
+GN: Tính oxi hóa: N₂ + 3H₂ ⇌ 2NH₃ (t°, p, xt).
+Q: mc | Nitrogen trơ ở nhiệt độ thường vì
+A) là phi kim yếu
+B) tan nhiều trong nước
+C) có liên kết ba bền *
+D) có màu
+E: Năng lượng liên kết rất lớn.
+Q: mc | Trong phản ứng N₂ + 3H₂ ⇌ 2NH₃, nitrogen là
+A) chất oxi hóa *
+B) chất khử
+C) chất xúc tác
+D) môi trường
+E: Số oxi hóa từ 0 xuống −3.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ứng dụng | tổng hợp ammonia, bảo quản mẫu vật bằng nitrogen lỏng, khí trơ
+2) Tính oxi hóa | N₂ + 3H₂ ⇌ 2NH₃ (t°, p, xt)
+3) Tính khử | N₂ + O₂ ⇌ 2NO (khoảng 3 000°C hoặc tia lửa điện)
+4) Tính chất vật lí | khí không màu, không mùi, ít tan, không duy trì sự cháy
+5) Cấu tạo | N≡N, liên kết ba rất bền (945 kJ/mol)
+E: Ứng dụng – tổng hợp ammonia, bảo quản mẫu vật bằng nitrogen lỏng, khí trơ; Tính oxi hóa – N₂ + 3H₂ ⇌ 2NH₃ (t°, p, xt); Tính khử – N₂ + O₂ ⇌ 2NO (khoảng 3 000°C hoặc tia lửa điện); Tính chất vật lí – khí không màu, không mùi, ít tan, không duy trì sự cháy; Cấu tạo – N≡N, liên kết ba rất bền (945 kJ/mol).
+Q: tf | Đúng hay sai?
+a) Ứng dụng: tổng hợp ammonia, bảo quản mẫu vật bằng nitrogen lỏng, khí trơ. | Đ
+b) Cấu tạo: tổng hợp ammonia, bảo quản mẫu vật bằng nitrogen lỏng, khí trơ. | S
+c) Tính chất vật lí: khí không màu, không mùi, ít tan, không duy trì sự cháy. | Đ
+d) Tính oxi hóa: N≡N, liên kết ba rất bền (945 kJ/mol). | S
+E: Sửa lại – Cấu tạo: N≡N, liên kết ba rất bền (945 kJ/mol); Tính oxi hóa: N₂ + 3H₂ ⇌ 2NH₃ (t°, p, xt).
+Q: sa | Nitrogen chiếm khoảng bao nhiêu phần trăm thể tích không khí?
+ANS: 78
+E: Khoảng 78%.
+
 ### Bài 5. Ammonia. Muối ammonium
+// @soan
+> Mùi khai đặc trưng của ammonia: khó chịu nhưng nuôi sống cả thế giới nhờ phân đạm.
+MT: Nắm được: ammonia; muối ammonium.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Ammonia
+- NH₃ + HCl → NH₄Cl (khói trắng). Phân tử có **liên kết hydrogen** với nước.
+LT: 2. Muối ammonium
+- Nhận biết NH₄⁺: đun với kiềm có khí **mùi khai**, làm xanh quỳ ẩm.
+LT: 3. Ghi nhớ nhanh
+- **Ammonia NH₃**: phân tử hình chóp tam giác, còn một cặp electron tự do.
+- **Tính chất vật lí**: khí không màu, mùi khai, tan rất nhiều trong nước.
+- **Tính base**: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻; tác dụng với acid tạo muối.
+- **Tính khử**: 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt, t°).
+- **Quá trình Haber**: N₂ + 3H₂ ⇌ 2NH₃, 400 – 500°C, 200 bar, Fe.
+- **Muối ammonium**: dễ tan, kém bền nhiệt; tác dụng với kiềm giải phóng NH₃.
+HINH: 11-khtn/hhb5-1.svg | Tóm tắt bằng hình: Ammonia NH₃, Tính chất vật lí, Tính base, Tính khử, Quá trình Haber, Muối ammonium.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Nhận biết dung dịch NH₄Cl và NaCl.
+B: Cho tác dụng với NaOH, đun nhẹ.
+KQ: NH₄Cl có khí mùi khai: NH₄⁺ + OH⁻ → NH₃ + H₂O.
+GN: Ammonia NH₃: phân tử hình chóp tam giác, còn một cặp electron tự do.
+GN: Tính chất vật lí: khí không màu, mùi khai, tan rất nhiều trong nước.
+GN: Tính base: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻; tác dụng với acid tạo muối.
+Q: mc | Khí NH₃ làm quỳ tím ẩm chuyển
+A) đỏ
+B) mất màu
+C) không đổi
+D) xanh *
+E: Có tính base.
+Q: mc | Để tăng hiệu suất tổng hợp NH₃ cần
+A) giảm áp suất
+B) tăng áp suất *
+C) tăng nhiệt độ thật cao
+D) bớt H₂
+E: Phản ứng thuận làm giảm số mol khí.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Muối ammonium | dễ tan, kém bền nhiệt; tác dụng với kiềm giải phóng NH₃
+2) Quá trình Haber | N₂ + 3H₂ ⇌ 2NH₃, 400 – 500°C, 200 bar, Fe
+3) Tính base | NH₃ + H₂O ⇌ NH₄⁺ + OH⁻; tác dụng với acid tạo muối
+4) Tính khử | 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt, t°)
+5) Ammonia NH₃ | phân tử hình chóp tam giác, còn một cặp electron tự do
+E: Muối ammonium – dễ tan, kém bền nhiệt; tác dụng với kiềm giải phóng NH₃; Quá trình Haber – N₂ + 3H₂ ⇌ 2NH₃, 400 – 500°C, 200 bar, Fe; Tính base – NH₃ + H₂O ⇌ NH₄⁺ + OH⁻; tác dụng với acid tạo muối; Tính khử – 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt, t°); Ammonia NH₃ – phân tử hình chóp tam giác, còn một cặp electron tự do.
+Q: tf | Đúng hay sai?
+a) Quá trình Haber: N₂ + 3H₂ ⇌ 2NH₃, 400 – 500°C, 200 bar, Fe. | Đ
+b) Tính khử: 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt, t°). | Đ
+c) Tính base: khí không màu, mùi khai, tan rất nhiều trong nước. | S
+d) Muối ammonium: N₂ + 3H₂ ⇌ 2NH₃, 400 – 500°C, 200 bar, Fe. | S
+E: Sửa lại – Tính base: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻; tác dụng với acid tạo muối; Muối ammonium: dễ tan, kém bền nhiệt; tác dụng với kiềm giải phóng NH₃.
+Q: sa | Tổng hợp từ 1 mol N₂ và 3 mol H₂, hiệu suất 25% thu được bao nhiêu mol NH₃?
+ANS: 0,5
+E: 2·25%.
+
 ### Bài 6. Một số hợp chất của nitrogen với oxygen
+// @soan
+> Mưa acid, tảo nở hoa: mặt trái của các hợp chất nitrogen với oxygen.
+MT: Nắm được: các oxide của nitrogen, mưa acid; nitric acid và hiện tượng phú dưỡng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các oxide của nitrogen, mưa acid
+- Tác hại: phá hủy công trình, chết cây, chua đất.
+LT: 2. Nitric acid và hiện tượng phú dưỡng
+- Cu + 4HNO₃(đặc) → Cu(NO₃)₂ + 2NO₂ + 2H₂O.
+LT: 3. Ghi nhớ nhanh
+- **Các oxide NOₓ**: NO, NO₂ sinh từ động cơ, sấm sét, nhà máy.
+- **Mưa acid**: do SO₂, NOₓ tạo H₂SO₄, HNO₃; pH < 5,6.
+- **Nitric acid HNO₃**: acid mạnh, tính oxi hóa mạnh.
+- **Với kim loại**: tác dụng hầu hết kim loại (trừ Au, Pt), không giải phóng H₂.
+- **Thụ động**: Al, Fe, Cr không tan trong HNO₃ đặc, nguội.
+- **Phú dưỡng**: nước dư N, P làm tảo phát triển mạnh, thiếu oxygen.
+HINH: 11-khtn/hhb6-1.svg | Tóm tắt bằng hình: Các oxide NOₓ, Mưa acid, Nitric acid HNO₃, Với kim loại, Thụ động, Phú dưỡng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao có thể dùng thùng nhôm chở HNO₃ đặc, nguội?
+B: Bề mặt nhôm tạo lớp oxide bền bảo vệ.
+KQ: Nhôm bị thụ động hóa.
+GN: Các oxide NOₓ: NO, NO₂ sinh từ động cơ, sấm sét, nhà máy.
+GN: Mưa acid: do SO₂, NOₓ tạo H₂SO₄, HNO₃; pH < 5,6.
+GN: Nitric acid HNO₃: acid mạnh, tính oxi hóa mạnh.
+Q: mc | Khí màu nâu đỏ sinh ra khi Cu tác dụng với HNO₃ đặc là
+A) NO
+B) N₂
+C) NH₃
+D) NO₂ *
+E: NO₂ độc, mùi hắc.
+Q: mc | Nguyên nhân chính gây phú dưỡng là nước thải chứa nhiều
+A) N và P *
+B) Fe và Cu
+C) NaCl
+D) CO₂
+E: Dinh dưỡng cho tảo.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Với kim loại | tác dụng hầu hết kim loại (trừ Au, Pt), không giải phóng H₂
+2) Các oxide NOₓ | NO, NO₂ sinh từ động cơ, sấm sét, nhà máy
+3) Phú dưỡng | nước dư N, P làm tảo phát triển mạnh, thiếu oxygen
+4) Thụ động | Al, Fe, Cr không tan trong HNO₃ đặc, nguội
+5) Mưa acid | do SO₂, NOₓ tạo H₂SO₄, HNO₃; pH < 5,6
+E: Với kim loại – tác dụng hầu hết kim loại (trừ Au, Pt), không giải phóng H₂; Các oxide NOₓ – NO, NO₂ sinh từ động cơ, sấm sét, nhà máy; Phú dưỡng – nước dư N, P làm tảo phát triển mạnh, thiếu oxygen; Thụ động – Al, Fe, Cr không tan trong HNO₃ đặc, nguội; Mưa acid – do SO₂, NOₓ tạo H₂SO₄, HNO₃; pH < 5,6.
+Q: tf | Đúng hay sai?
+a) Nitric acid HNO₃: acid mạnh, tính oxi hóa mạnh. | Đ
+b) Phú dưỡng: Al, Fe, Cr không tan trong HNO₃ đặc, nguội. | S
+c) Mưa acid: tác dụng hầu hết kim loại (trừ Au, Pt), không giải phóng H₂. | S
+d) Các oxide NOₓ: NO, NO₂ sinh từ động cơ, sấm sét, nhà máy. | Đ
+E: Sửa lại – Phú dưỡng: nước dư N, P làm tảo phát triển mạnh, thiếu oxygen; Mưa acid: do SO₂, NOₓ tạo H₂SO₄, HNO₃; pH < 5,6.
+Q: sa | Số oxi hóa của N trong HNO₃ là +n. Tìm n.
+ANS: 5
+E: 1 + n − 6 = 0.
+
 ### Bài 7. Sulfur và sulfur dioxide
+// @soan
+> Lưu huỳnh vàng tươi ở miệng núi lửa, khi cháy tỏa ra khí hắc khó thở.
+MT: Nắm được: sulfur; sulfur dioxide.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sulfur
+- Dùng rắc lên **thủy ngân** rơi vãi. Lưu hóa cao su, sản xuất diêm.
+LT: 2. Sulfur dioxide
+- SO₂ + 2H₂S → 3S + 2H₂O (oxi hóa); 2SO₂ + O₂ ⇌ 2SO₃ (khử).
+LT: 3. Ghi nhớ nhanh
+- **Sulfur**: chất rắn màu vàng, không tan trong nước, S₈.
+- **Tính oxi hóa**: với kim loại, H₂: Fe + S → FeS; Hg + S → HgS (ở nhiệt độ thường).
+- **Tính khử**: với O₂, F₂: S + O₂ → SO₂.
+- **SO₂**: khí không màu, mùi hắc, độc; oxide acid.
+- **SO₂ vừa khử vừa oxi hóa**: tẩy trắng, sản xuất H₂SO₄.
+- **Giảm phát thải SO₂**: hấp thụ bằng vôi, dùng nhiên liệu ít lưu huỳnh.
+HINH: 11-khtn/hhb7-1.svg | Tóm tắt bằng hình: Sulfur, Tính oxi hóa, Tính khử, SO₂, SO₂ vừa khử vừa oxi hóa, Giảm phát thải SO₂.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Sulfur”? Nêu một ví dụ.
+B: Nhớ lại: Sulfur – chất rắn màu vàng, không tan trong nước, S₈.
+KQ: Sulfur: chất rắn màu vàng, không tan trong nước, S₈.
+GN: Sulfur: chất rắn màu vàng, không tan trong nước, S₈.
+GN: Tính oxi hóa: với kim loại, H₂: Fe + S → FeS; Hg + S → HgS (ở nhiệt độ thường).
+GN: Tính khử: với O₂, F₂: S + O₂ → SO₂.
+Q: mc | Thủy ngân rơi vãi nên rắc
+A) muối ăn
+B) cát
+C) bột sulfur *
+D) vôi
+E: Hg + S → HgS.
+Q: mc | SO₂ là oxide
+A) acid *
+B) base
+C) lưỡng tính
+D) trung tính
+E: Tác dụng với kiềm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) SO₂ vừa khử vừa oxi hóa | tẩy trắng, sản xuất H₂SO₄
+2) Sulfur | chất rắn màu vàng, không tan trong nước, S₈
+3) SO₂ | khí không màu, mùi hắc, độc; oxide acid
+4) Tính oxi hóa | với kim loại, H₂: Fe + S → FeS; Hg + S → HgS (ở nhiệt độ thường)
+5) Tính khử | với O₂, F₂: S + O₂ → SO₂
+E: SO₂ vừa khử vừa oxi hóa – tẩy trắng, sản xuất H₂SO₄; Sulfur – chất rắn màu vàng, không tan trong nước, S₈; SO₂ – khí không màu, mùi hắc, độc; oxide acid; Tính oxi hóa – với kim loại, H₂: Fe + S → FeS; Hg + S → HgS (ở nhiệt độ thường); Tính khử – với O₂, F₂: S + O₂ → SO₂.
+Q: tf | Đúng hay sai?
+a) SO₂ vừa khử vừa oxi hóa: chất rắn màu vàng, không tan trong nước, S₈. | S
+b) Tính khử: với O₂, F₂: S + O₂ → SO₂. | Đ
+c) Giảm phát thải SO₂: tẩy trắng, sản xuất H₂SO₄. | S
+d) SO₂: khí không màu, mùi hắc, độc; oxide acid. | Đ
+E: Sửa lại – SO₂ vừa khử vừa oxi hóa: tẩy trắng, sản xuất H₂SO₄; Giảm phát thải SO₂: hấp thụ bằng vôi, dùng nhiên liệu ít lưu huỳnh.
+Q: sa | Đốt cháy 3,2 g S (M = 32) thu được bao nhiêu mol SO₂?
+ANS: 0,1
+E: 3,2/32.
+
 ### Bài 8. Sulfuric acid và muối sulfate
+// @soan
+> “Acid của mọi ngành công nghiệp”: hàng trăm triệu tấn mỗi năm.
+MT: Nắm được: sulfuric acid; muối sulfate.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Sulfuric acid
+- Cu + 2H₂SO₄(đặc, nóng) → CuSO₄ + SO₂ + 2H₂O. C₁₂H₂₂O₁₁ bị **hóa than**.
+HINH: 11-khtn/hhb8-1.svg | Sản xuất H₂SO₄ bằng phương pháp tiếp xúc.
+LT: 2. Muối sulfate
+- Phân (NH₄)₂SO₄, thạch cao CaSO₄, BaSO₄ (chụp X-quang), MgSO₄.
+LT: 3. Ghi nhớ nhanh
+- **H₂SO₄**: chất lỏng sánh như dầu, tan vô hạn trong nước, tỏa nhiều nhiệt.
+- **H₂SO₄ loãng**: tính acid mạnh.
+- **H₂SO₄ đặc**: tính oxi hóa mạnh, tính háo nước.
+- **Pha loãng**: rót từ từ acid vào nước.
+- **Sản xuất (tiếp xúc)**: S hoặc FeS₂ → SO₂ → SO₃ → oleum → H₂SO₄.
+- **Nhận biết SO₄²⁻**: dùng Ba²⁺: BaSO₄ trắng, không tan trong acid.
+HINH: 11-khtn/hhb8-2.svg | Tóm tắt bằng hình: H₂SO₄, H₂SO₄ loãng, H₂SO₄ đặc, Pha loãng, Sản xuất (tiếp xúc), Nhận biết SO₄²⁻.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “H₂SO₄”? Nêu một ví dụ.
+B: Nhớ lại: H₂SO₄ – chất lỏng sánh như dầu, tan vô hạn trong nước, tỏa nhiều nhiệt.
+KQ: H₂SO₄: chất lỏng sánh như dầu, tan vô hạn trong nước, tỏa nhiều nhiệt.
+GN: H₂SO₄: chất lỏng sánh như dầu, tan vô hạn trong nước, tỏa nhiều nhiệt.
+GN: H₂SO₄ loãng: tính acid mạnh.
+GN: H₂SO₄ đặc: tính oxi hóa mạnh, tính háo nước.
+Q: mc | Sơ cứu khi bị H₂SO₄ đặc bắn vào da, trước hết cần
+A) bôi NaOH
+B) rửa ngay dưới vòi nước mát nhiều lần *
+C) băng kín lại
+D) bôi kem đánh răng
+E: Loại bỏ acid càng nhanh càng tốt.
+Q: mc | Kim loại bị thụ động trong H₂SO₄ đặc, nguội là
+A) Cu
+B) Zn
+C) Fe *
+D) Mg
+E: Al, Fe, Cr.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhận biết SO₄²⁻ | dùng Ba²⁺: BaSO₄ trắng, không tan trong acid
+2) H₂SO₄ | chất lỏng sánh như dầu, tan vô hạn trong nước, tỏa nhiều nhiệt
+3) H₂SO₄ loãng | tính acid mạnh
+4) H₂SO₄ đặc | tính oxi hóa mạnh, tính háo nước
+5) Pha loãng | rót từ từ acid vào nước
+E: Nhận biết SO₄²⁻ – dùng Ba²⁺: BaSO₄ trắng, không tan trong acid; H₂SO₄ – chất lỏng sánh như dầu, tan vô hạn trong nước, tỏa nhiều nhiệt; H₂SO₄ loãng – tính acid mạnh; H₂SO₄ đặc – tính oxi hóa mạnh, tính háo nước; Pha loãng – rót từ từ acid vào nước.
+Q: tf | Đúng hay sai?
+a) Sản xuất (tiếp xúc): S hoặc FeS₂ → SO₂ → SO₃ → oleum → H₂SO₄. | Đ
+b) H₂SO₄ loãng: rót từ từ acid vào nước. | S
+c) Nhận biết SO₄²⁻: tính oxi hóa mạnh, tính háo nước. | S
+d) H₂SO₄: chất lỏng sánh như dầu, tan vô hạn trong nước, tỏa nhiều nhiệt. | Đ
+E: Sửa lại – H₂SO₄ loãng: tính acid mạnh; Nhận biết SO₄²⁻: dùng Ba²⁺: BaSO₄ trắng, không tan trong acid.
+Q: sa | Cho 0,1 mol BaCl₂ vào Na₂SO₄ dư thu được bao nhiêu gam BaSO₄ (M = 233)?
+ANS: 23,3
+E: 0,1·233.
+Q: ord | Sắp xếp theo đúng thứ tự – Sản xuất H₂SO₄ bằng phương pháp tiếp xúc:
+1) Đốt sulfur hoặc quặng pyrite tạo SO₂
+2) Oxi hóa SO₂ thành SO₃ (V₂O₅, 450°C)
+3) Hấp thụ SO₃ bằng H₂SO₄ đặc tạo oleum
+4) Pha loãng oleum bằng nước
+E: Ba giai đoạn chính.
+
 ### Bài 9. Ôn tập chương 2
+// @soan
+> Hệ thống kiến thức về nitrogen và sulfur.
+MT: Hệ thống hóa kiến thức: nitrogen; ammonia. Muối ammonium; một số hợp chất của nitrogen với oxygen; sulfur và sulfur dioxide; sulfuric acid và muối sulfate.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Nitrogen
+- **Cấu tạo**: N≡N, liên kết ba rất bền (945 kJ/mol).
+- **Tính chất vật lí**: khí không màu, không mùi, ít tan, không duy trì sự cháy.
+- **Tính oxi hóa**: N₂ + 3H₂ ⇌ 2NH₃ (t°, p, xt).
+- **Tính khử**: N₂ + O₂ ⇌ 2NO (khoảng 3 000°C hoặc tia lửa điện).
+- **Ứng dụng**: tổng hợp ammonia, bảo quản mẫu vật bằng nitrogen lỏng, khí trơ.
+HINH: 11-khtn/hhb9-1.svg | Tóm tắt bằng hình: Cấu tạo, Tính chất vật lí, Tính oxi hóa, Tính khử, Ứng dụng.
+LT: 2. Ammonia. Muối ammonium
+- **Ammonia NH₃**: phân tử hình chóp tam giác, còn một cặp electron tự do.
+- **Tính chất vật lí**: khí không màu, mùi khai, tan rất nhiều trong nước.
+- **Tính base**: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻; tác dụng với acid tạo muối.
+- **Tính khử**: 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt, t°).
+- **Quá trình Haber**: N₂ + 3H₂ ⇌ 2NH₃, 400 – 500°C, 200 bar, Fe.
+HINH: 11-khtn/hhb9-2.svg | Tóm tắt bằng hình: Ammonia NH₃, Tính chất vật lí, Tính base, Tính khử, Quá trình Haber, Muối ammonium.
+LT: 3. Một số hợp chất của nitrogen với oxygen
+- **Các oxide NOₓ**: NO, NO₂ sinh từ động cơ, sấm sét, nhà máy.
+- **Mưa acid**: do SO₂, NOₓ tạo H₂SO₄, HNO₃; pH < 5,6.
+- **Nitric acid HNO₃**: acid mạnh, tính oxi hóa mạnh.
+- **Với kim loại**: tác dụng hầu hết kim loại (trừ Au, Pt), không giải phóng H₂.
+- **Thụ động**: Al, Fe, Cr không tan trong HNO₃ đặc, nguội.
+HINH: 11-khtn/hhb9-3.svg | Tóm tắt bằng hình: Các oxide NOₓ, Mưa acid, Nitric acid HNO₃, Với kim loại, Thụ động, Phú dưỡng.
+LT: 4. Sulfur và sulfur dioxide
+- **Sulfur**: chất rắn màu vàng, không tan trong nước, S₈.
+- **Tính oxi hóa**: với kim loại, H₂: Fe + S → FeS; Hg + S → HgS (ở nhiệt độ thường).
+- **Tính khử**: với O₂, F₂: S + O₂ → SO₂.
+- **SO₂**: khí không màu, mùi hắc, độc; oxide acid.
+- **SO₂ vừa khử vừa oxi hóa**: tẩy trắng, sản xuất H₂SO₄.
+LT: 5. Sulfuric acid và muối sulfate
+- **H₂SO₄**: chất lỏng sánh như dầu, tan vô hạn trong nước, tỏa nhiều nhiệt.
+- **H₂SO₄ loãng**: tính acid mạnh.
+- **H₂SO₄ đặc**: tính oxi hóa mạnh, tính háo nước.
+- **Pha loãng**: rót từ từ acid vào nước.
+- **Sản xuất (tiếp xúc)**: S hoặc FeS₂ → SO₂ → SO₃ → oleum → H₂SO₄.
+DB: Dạng 1. Nitrogen
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Ammonia. Muối ammonium
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Một số hợp chất của nitrogen với oxygen
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Sulfur và sulfur dioxide
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Vì sao gói bim bim thường bơm khí nitrogen?
+B: N₂ trơ, ngăn oxygen làm hỏng thực phẩm.
+KQ: Bảo quản và chống vỡ vụn.
+VD: Nhận biết dung dịch NH₄Cl và NaCl.
+B: Cho tác dụng với NaOH, đun nhẹ.
+KQ: NH₄Cl có khí mùi khai: NH₄⁺ + OH⁻ → NH₃ + H₂O.
+VD: Vì sao có thể dùng thùng nhôm chở HNO₃ đặc, nguội?
+B: Bề mặt nhôm tạo lớp oxide bền bảo vệ.
+KQ: Nhôm bị thụ động hóa.
+GN: Cấu tạo: N≡N, liên kết ba rất bền (945 kJ/mol).
+GN: Ammonia NH₃: phân tử hình chóp tam giác, còn một cặp electron tự do.
+GN: Các oxide NOₓ: NO, NO₂ sinh từ động cơ, sấm sét, nhà máy.
+GN: Sulfur: chất rắn màu vàng, không tan trong nước, S₈.
+Q: mc | Trong phản ứng N₂ + 3H₂ ⇌ 2NH₃, nitrogen là
+A) chất oxi hóa *
+B) chất khử
+C) chất xúc tác
+D) môi trường
+E: Số oxi hóa từ 0 xuống −3.
+Q: tf | Đúng hay sai?
+a) Quá trình Haber: N₂ + 3H₂ ⇌ 2NH₃, 400 – 500°C, 200 bar, Fe. | Đ
+b) Tính khử: 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt, t°). | Đ
+c) Tính base: khí không màu, mùi khai, tan rất nhiều trong nước. | S
+d) Muối ammonium: N₂ + 3H₂ ⇌ 2NH₃, 400 – 500°C, 200 bar, Fe. | S
+E: Sửa lại – Tính base: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻; tác dụng với acid tạo muối; Muối ammonium: dễ tan, kém bền nhiệt; tác dụng với kiềm giải phóng NH₃.
+Q: sa | Số oxi hóa của N trong HNO₃ là +n. Tìm n.
+ANS: 5
+E: 1 + n − 6 = 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) SO₂ vừa khử vừa oxi hóa | tẩy trắng, sản xuất H₂SO₄
+2) Sulfur | chất rắn màu vàng, không tan trong nước, S₈
+3) SO₂ | khí không màu, mùi hắc, độc; oxide acid
+4) Tính oxi hóa | với kim loại, H₂: Fe + S → FeS; Hg + S → HgS (ở nhiệt độ thường)
+5) Tính khử | với O₂, F₂: S + O₂ → SO₂
+E: SO₂ vừa khử vừa oxi hóa – tẩy trắng, sản xuất H₂SO₄; Sulfur – chất rắn màu vàng, không tan trong nước, S₈; SO₂ – khí không màu, mùi hắc, độc; oxide acid; Tính oxi hóa – với kim loại, H₂: Fe + S → FeS; Hg + S → HgS (ở nhiệt độ thường); Tính khử – với O₂, F₂: S + O₂ → SO₂.
+Q: mc | Sơ cứu khi bị H₂SO₄ đặc bắn vào da, trước hết cần
+A) bôi NaOH
+B) rửa ngay dưới vòi nước mát nhiều lần *
+C) băng kín lại
+D) bôi kem đánh răng
+E: Loại bỏ acid càng nhanh càng tốt.
+Q: sa | Nitrogen chiếm khoảng bao nhiêu phần trăm thể tích không khí?
+ANS: 78
+E: Khoảng 78%.
+Q: ord | Sắp xếp theo đúng thứ tự – Sản xuất H₂SO₄ bằng phương pháp tiếp xúc:
+1) Đốt sulfur hoặc quặng pyrite tạo SO₂
+2) Oxi hóa SO₂ thành SO₃ (V₂O₅, 450°C)
+3) Hấp thụ SO₃ bằng H₂SO₄ đặc tạo oleum
+4) Pha loãng oleum bằng nước
+E: Ba giai đoạn chính.
+Q: mc | Khí màu nâu đỏ sinh ra khi Cu tác dụng với HNO₃ đặc là
+A) NO
+B) N₂
+C) NH₃
+D) NO₂ *
+E: NO₂ độc, mùi hắc.
+Q: tf | Đúng hay sai?
+a) SO₂ vừa khử vừa oxi hóa: chất rắn màu vàng, không tan trong nước, S₈. | S
+b) Tính khử: với O₂, F₂: S + O₂ → SO₂. | Đ
+c) Giảm phát thải SO₂: tẩy trắng, sản xuất H₂SO₄. | S
+d) SO₂: khí không màu, mùi hắc, độc; oxide acid. | Đ
+E: Sửa lại – SO₂ vừa khử vừa oxi hóa: tẩy trắng, sản xuất H₂SO₄; Giảm phát thải SO₂: hấp thụ bằng vôi, dùng nhiên liệu ít lưu huỳnh.
+
 ## Chương 3. Đại cương về hóa học hữu cơ
 ### Bài 10. Hợp chất hữu cơ và hóa học hữu cơ
+// @soan
+> Từ dầu mỏ đến thuốc men: hơn 100 triệu hợp chất hữu cơ đã được biết.
+MT: Nắm được: khái niệm, đặc điểm chung; phân loại, nhóm chức, phổ IR.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, đặc điểm chung
+- **Hóa học hữu cơ** nghiên cứu các hợp chất hữu cơ.
+LT: 2. Phân loại, nhóm chức, phổ IR
+- O–H alcohol: 3 600 – 3 300 cm⁻¹; C=O: 1 780 – 1 650 cm⁻¹.
+LT: 3. Ghi nhớ nhanh
+- **Hợp chất hữu cơ**: hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…).
+- **Đặc điểm**: liên kết chủ yếu cộng hóa trị, nhiệt độ nóng chảy, sôi thấp, dễ cháy.
+- **Phản ứng**: thường chậm, theo nhiều hướng, tạo hỗn hợp sản phẩm.
+- **Phân loại**: hydrocarbon và dẫn xuất của hydrocarbon.
+- **Nhóm chức**: –OH, –CHO, –COOH, –NH₂… gây ra tính chất đặc trưng.
+- **Phổ hồng ngoại IR**: nhận biết nhóm chức qua số sóng hấp thụ.
+HINH: 11-khtn/hhb10-1.svg | Tóm tắt bằng hình: Hợp chất hữu cơ, Đặc điểm, Phản ứng, Phân loại, Nhóm chức, Phổ hồng ngoại IR.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Hợp chất hữu cơ”? Nêu một ví dụ.
+B: Nhớ lại: Hợp chất hữu cơ – hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…).
+KQ: Hợp chất hữu cơ: hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…).
+GN: Hợp chất hữu cơ: hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…).
+GN: Đặc điểm: liên kết chủ yếu cộng hóa trị, nhiệt độ nóng chảy, sôi thấp, dễ cháy.
+GN: Phản ứng: thường chậm, theo nhiều hướng, tạo hỗn hợp sản phẩm.
+Q: mc | Chất nào là dẫn xuất của hydrocarbon?
+A) C₂H₂
+B) C₆H₆
+C) CH₃COOH *
+D) C₃H₈
+E: Có thêm oxygen.
+Q: mc | Nhóm chức carboxyl là
+A) –OH
+B) –CHO
+C) –COOH *
+D) –NH₂
+E: Có trong carboxylic acid.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhóm chức | –OH, –CHO, –COOH, –NH₂… gây ra tính chất đặc trưng
+2) Hợp chất hữu cơ | hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…)
+3) Phản ứng | thường chậm, theo nhiều hướng, tạo hỗn hợp sản phẩm
+4) Phân loại | hydrocarbon và dẫn xuất của hydrocarbon
+5) Phổ hồng ngoại IR | nhận biết nhóm chức qua số sóng hấp thụ
+E: Nhóm chức – –OH, –CHO, –COOH, –NH₂… gây ra tính chất đặc trưng; Hợp chất hữu cơ – hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…); Phản ứng – thường chậm, theo nhiều hướng, tạo hỗn hợp sản phẩm; Phân loại – hydrocarbon và dẫn xuất của hydrocarbon; Phổ hồng ngoại IR – nhận biết nhóm chức qua số sóng hấp thụ.
+Q: tf | Đúng hay sai?
+a) Phản ứng: thường chậm, theo nhiều hướng, tạo hỗn hợp sản phẩm. | Đ
+b) Phổ hồng ngoại IR: nhận biết nhóm chức qua số sóng hấp thụ. | Đ
+c) Đặc điểm: nhận biết nhóm chức qua số sóng hấp thụ. | S
+d) Phân loại: thường chậm, theo nhiều hướng, tạo hỗn hợp sản phẩm. | S
+E: Sửa lại – Đặc điểm: liên kết chủ yếu cộng hóa trị, nhiệt độ nóng chảy, sôi thấp, dễ cháy; Phân loại: hydrocarbon và dẫn xuất của hydrocarbon.
+Q: sa | Phương pháp phổ nào giúp phát hiện nhóm chức: phổ khối lượng hay phổ hồng ngoại?
+ANS: hồng ngoại || phổ hồng ngoại || IR
+E: Dựa vào các peak hấp thụ đặc trưng.
+
 ### Bài 11. Phương pháp tách biệt và tinh chế hợp chất hữu cơ
+// @soan
+> Tách tinh dầu sả, tinh chế đường: những kĩ thuật cổ xưa mà hiện đại.
+MT: Nắm được: chưng cất, chiết; kết tinh, sắc kí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chưng cất, chiết
+- Rượu nấu truyền thống dùng **chưng cất**; ngâm thuốc bắc bằng rượu là **chiết lỏng – rắn**.
+HINH: 11-khtn/hhb11-1.svg | Các bước kết tinh.
+LT: 2. Kết tinh, sắc kí
+- Làm **đường phèn** từ đường kính là kết tinh.
+LT: 3. Ghi nhớ nhanh
+- **Chưng cất**: tách các chất lỏng có nhiệt độ sôi khác nhau.
+- **Chiết**: tách nhờ độ tan khác nhau trong hai dung môi không trộn lẫn.
+- **Kết tinh**: tách, tinh chế chất rắn nhờ độ tan khác nhau theo nhiệt độ.
+- **Sắc kí cột**: tách nhờ khả năng hấp phụ, hòa tan khác nhau giữa pha động và pha tĩnh.
+- **Chưng cất lôi cuốn hơi nước**: tách tinh dầu.
+HINH: 11-khtn/hhb11-2.svg | Tóm tắt bằng hình: Chưng cất, Chiết, Kết tinh, Sắc kí cột, Chưng cất lôi cuốn hơi nước.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chưng cất”? Nêu một ví dụ.
+B: Nhớ lại: Chưng cất – tách các chất lỏng có nhiệt độ sôi khác nhau.
+KQ: Chưng cất: tách các chất lỏng có nhiệt độ sôi khác nhau.
+GN: Chưng cất: tách các chất lỏng có nhiệt độ sôi khác nhau.
+GN: Chiết: tách nhờ độ tan khác nhau trong hai dung môi không trộn lẫn.
+GN: Kết tinh: tách, tinh chế chất rắn nhờ độ tan khác nhau theo nhiệt độ.
+Q: mc | Tách tinh dầu bưởi thường dùng
+A) kết tinh
+B) lọc
+C) chưng cất lôi cuốn hơi nước *
+D) cô cạn
+E: Tinh dầu không tan trong nước, dễ bay hơi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chiết | tách nhờ độ tan khác nhau trong hai dung môi không trộn lẫn
+2) Sắc kí cột | tách nhờ khả năng hấp phụ, hòa tan khác nhau giữa pha động và pha tĩnh
+3) Chưng cất | tách các chất lỏng có nhiệt độ sôi khác nhau
+4) Chưng cất lôi cuốn hơi nước | tách tinh dầu
+5) Kết tinh | tách, tinh chế chất rắn nhờ độ tan khác nhau theo nhiệt độ
+E: Chiết – tách nhờ độ tan khác nhau trong hai dung môi không trộn lẫn; Sắc kí cột – tách nhờ khả năng hấp phụ, hòa tan khác nhau giữa pha động và pha tĩnh; Chưng cất – tách các chất lỏng có nhiệt độ sôi khác nhau; Chưng cất lôi cuốn hơi nước – tách tinh dầu; Kết tinh – tách, tinh chế chất rắn nhờ độ tan khác nhau theo nhiệt độ.
+Q: tf | Đúng hay sai?
+a) Chiết: tách nhờ độ tan khác nhau trong hai dung môi không trộn lẫn. | Đ
+b) Chưng cất lôi cuốn hơi nước: tách tinh dầu. | Đ
+c) Kết tinh: tách nhờ khả năng hấp phụ, hòa tan khác nhau giữa pha động và pha tĩnh. | S
+d) Chưng cất: tách nhờ độ tan khác nhau trong hai dung môi không trộn lẫn. | S
+E: Sửa lại – Kết tinh: tách, tinh chế chất rắn nhờ độ tan khác nhau theo nhiệt độ; Chưng cất: tách các chất lỏng có nhiệt độ sôi khác nhau.
+Q: sa | Ethanol sôi ở 78°C, nước sôi ở 100°C. Khi chưng cất, chất nào thoát ra trước?
+ANS: ethanol || ethylic alcohol
+E: Nhiệt độ sôi thấp hơn.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước kết tinh:
+1) Hòa tan chất rắn trong dung môi nóng
+2) Lọc nóng loại tạp chất không tan
+3) Làm lạnh để chất rắn kết tinh
+4) Lọc, rửa và làm khô tinh thể
+E: Hòa tan – lọc nóng – làm lạnh – lọc.
+
 ### Bài 12. Công thức phân tử hợp chất hữu cơ
+// @soan
+> Từ phần trăm khối lượng các nguyên tố, ta “giải mã” được công thức phân tử.
+MT: Nắm được: khái niệm; lập công thức phân tử.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- C₂H₄O₂ có công thức đơn giản nhất **CH₂O**.
+HINH: 11-khtn/hhb12-1.svg | Lập công thức phân tử.
+LT: 2. Lập công thức phân tử
+- (CₚH_qO_r)ₙ = M ⇒ tìm n.
+LT: 3. Ghi nhớ nhanh
+- **Công thức phân tử**: cho biết số nguyên tử mỗi nguyên tố trong phân tử.
+- **Công thức đơn giản nhất**: tỉ lệ tối giản số nguyên tử các nguyên tố.
+- **Phổ khối lượng MS**: peak ion phân tử [M⁺] có m/z lớn nhất cho biết phân tử khối.
+- **Thiết lập**: x : y : z = %C/12 : %H/1 : %O/16.
+HINH: 11-khtn/hhb12-2.svg | Tóm tắt bằng hình: Công thức phân tử, Công thức đơn giản nhất, Phổ khối lượng MS, Thiết lập.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Chất X có 40% C, 6,67% H, 53,33% O, M = 60. Tìm công thức phân tử.
+B: 40/12 : 6,67/1 : 53,33/16 = 3,33 : 6,67 : 3,33 = 1 : 2 : 1 ⇒ CH₂O.
+B: 30n = 60 ⇒ n = 2.
+KQ: C₂H₄O₂.
+GN: Công thức phân tử: cho biết số nguyên tử mỗi nguyên tố trong phân tử.
+GN: Công thức đơn giản nhất: tỉ lệ tối giản số nguyên tử các nguyên tố.
+GN: Phổ khối lượng MS: peak ion phân tử [M⁺] có m/z lớn nhất cho biết phân tử khối.
+Q: mc | Công thức đơn giản nhất của C₆H₁₂O₆ là
+A) C₂H₄O₂
+B) C₃H₆O₃
+C) C₆H₁₂O₆
+D) CH₂O *
+E: Chia cho 6.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Thiết lập | x : y : z = %C/12 : %H/1 : %O/16
+2) Phổ khối lượng MS | peak ion phân tử [M⁺] có m/z lớn nhất cho biết phân tử khối
+3) Công thức phân tử | cho biết số nguyên tử mỗi nguyên tố trong phân tử
+4) Công thức đơn giản nhất | tỉ lệ tối giản số nguyên tử các nguyên tố
+E: Thiết lập – x : y : z = %C/12 : %H/1 : %O/16; Phổ khối lượng MS – peak ion phân tử [M⁺] có m/z lớn nhất cho biết phân tử khối; Công thức phân tử – cho biết số nguyên tử mỗi nguyên tố trong phân tử; Công thức đơn giản nhất – tỉ lệ tối giản số nguyên tử các nguyên tố.
+Q: tf | Đúng hay sai?
+a) Phổ khối lượng MS: peak ion phân tử [M⁺] có m/z lớn nhất cho biết phân tử khối. | Đ
+b) Thiết lập: cho biết số nguyên tử mỗi nguyên tố trong phân tử. | S
+c) Công thức phân tử: cho biết số nguyên tử mỗi nguyên tố trong phân tử. | Đ
+d) Công thức đơn giản nhất: cho biết số nguyên tử mỗi nguyên tố trong phân tử. | S
+E: Sửa lại – Thiết lập: x : y : z = %C/12 : %H/1 : %O/16; Công thức đơn giản nhất: tỉ lệ tối giản số nguyên tử các nguyên tố.
+Q: sa | Hợp chất có công thức đơn giản nhất CH₂O, phân tử khối 180. Phân tử có bao nhiêu nguyên tử carbon?
+ANS: 6
+E: 180/30 = 6.
+Q: ord | Sắp xếp theo đúng thứ tự – Lập công thức phân tử:
+1) Xác định phần trăm khối lượng các nguyên tố
+2) Lập tỉ lệ x : y : z, suy ra công thức đơn giản nhất
+3) Xác định phân tử khối (phổ MS)
+4) Tìm n và viết công thức phân tử
+E: Bốn bước.
+
 ### Bài 13. Cấu tạo hóa học hợp chất hữu cơ
+// @soan
+> Cùng công thức C₂H₆O nhưng một chất là cồn, một chất là khí ether gây mê.
+MT: Nắm được: thuyết cấu tạo, công thức cấu tạo; đồng phân, đồng đẳng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Thuyết cấu tạo, công thức cấu tạo
+- Carbon hóa trị **4**, tạo mạch hở, mạch vòng.
+LT: 2. Đồng phân, đồng đẳng
+- CH₃CH₂OH và CH₃OCH₃ là đồng phân **loại nhóm chức**.
+LT: 3. Ghi nhớ nhanh
+- **Thuyết cấu tạo hóa học**: các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định.
+- **Công thức cấu tạo**: đầy đủ, thu gọn, khung phân tử.
+- **Đồng phân**: cùng công thức phân tử, khác công thức cấu tạo.
+- **Đồng đẳng**: hơn kém nhau một hay nhiều nhóm CH₂, tính chất tương tự.
+- **Loại đồng phân cấu tạo**: mạch carbon, vị trí, loại nhóm chức.
+HINH: 11-khtn/hhb13-1.svg | Tóm tắt bằng hình: Thuyết cấu tạo hóa học, Công thức cấu tạo, Đồng phân, Đồng đẳng, Loại đồng phân cấu tạo.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Thuyết cấu tạo hóa học”? Nêu một ví dụ.
+B: Nhớ lại: Thuyết cấu tạo hóa học – các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định.
+KQ: Thuyết cấu tạo hóa học: các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định.
+GN: Thuyết cấu tạo hóa học: các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định.
+GN: Công thức cấu tạo: đầy đủ, thu gọn, khung phân tử.
+GN: Đồng phân: cùng công thức phân tử, khác công thức cấu tạo.
+Q: mc | C₄H₁₀ có bao nhiêu đồng phân cấu tạo?
+A) 2 *
+B) 1
+C) 3
+D) 4
+E: Butane và 2-methylpropane.
+Q: mc | Cặp chất nào là đồng đẳng của nhau?
+A) CH₃OH và CH₃OCH₃
+B) CH₃OH và C₂H₅OH *
+C) C₂H₄ và C₂H₆
+D) C₂H₅OH và CH₃OCH₃
+E: Hơn kém một CH₂.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đồng phân | cùng công thức phân tử, khác công thức cấu tạo
+2) Thuyết cấu tạo hóa học | các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định
+3) Loại đồng phân cấu tạo | mạch carbon, vị trí, loại nhóm chức
+4) Đồng đẳng | hơn kém nhau một hay nhiều nhóm CH₂, tính chất tương tự
+5) Công thức cấu tạo | đầy đủ, thu gọn, khung phân tử
+E: Đồng phân – cùng công thức phân tử, khác công thức cấu tạo; Thuyết cấu tạo hóa học – các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định; Loại đồng phân cấu tạo – mạch carbon, vị trí, loại nhóm chức; Đồng đẳng – hơn kém nhau một hay nhiều nhóm CH₂, tính chất tương tự; Công thức cấu tạo – đầy đủ, thu gọn, khung phân tử.
+Q: tf | Đúng hay sai?
+a) Thuyết cấu tạo hóa học: mạch carbon, vị trí, loại nhóm chức. | S
+b) Loại đồng phân cấu tạo: mạch carbon, vị trí, loại nhóm chức. | Đ
+c) Đồng đẳng: hơn kém nhau một hay nhiều nhóm CH₂, tính chất tương tự. | Đ
+d) Công thức cấu tạo: cùng công thức phân tử, khác công thức cấu tạo. | S
+E: Sửa lại – Thuyết cấu tạo hóa học: các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định; Công thức cấu tạo: đầy đủ, thu gọn, khung phân tử.
+Q: sa | C₅H₁₂ có bao nhiêu đồng phân cấu tạo?
+ANS: 3
+E: Pentane, isopentane, neopentane.
+
 ### Bài 14. Ôn tập chương 3
+// @soan
+> Hệ thống đại cương hóa học hữu cơ.
+MT: Hệ thống hóa kiến thức: hợp chất hữu cơ và hóa học hữu cơ; phương pháp tách biệt và tinh chế hợp chất hữu cơ; công thức phân tử hợp chất hữu cơ; cấu tạo hóa học hợp chất hữu cơ.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Hợp chất hữu cơ và hóa học hữu cơ
+- **Hợp chất hữu cơ**: hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…).
+- **Đặc điểm**: liên kết chủ yếu cộng hóa trị, nhiệt độ nóng chảy, sôi thấp, dễ cháy.
+- **Phản ứng**: thường chậm, theo nhiều hướng, tạo hỗn hợp sản phẩm.
+- **Phân loại**: hydrocarbon và dẫn xuất của hydrocarbon.
+- **Nhóm chức**: –OH, –CHO, –COOH, –NH₂… gây ra tính chất đặc trưng.
+HINH: 11-khtn/hhb14-1.svg | Tóm tắt bằng hình: Hợp chất hữu cơ, Đặc điểm, Phản ứng, Phân loại, Nhóm chức, Phổ hồng ngoại IR.
+LT: 2. Phương pháp tách biệt và tinh chế hợp chất hữu cơ
+- **Chưng cất**: tách các chất lỏng có nhiệt độ sôi khác nhau.
+- **Chiết**: tách nhờ độ tan khác nhau trong hai dung môi không trộn lẫn.
+- **Kết tinh**: tách, tinh chế chất rắn nhờ độ tan khác nhau theo nhiệt độ.
+- **Sắc kí cột**: tách nhờ khả năng hấp phụ, hòa tan khác nhau giữa pha động và pha tĩnh.
+- **Chưng cất lôi cuốn hơi nước**: tách tinh dầu.
+HINH: 11-khtn/hhb14-2.svg | Tóm tắt bằng hình: Chưng cất, Chiết, Kết tinh, Sắc kí cột, Chưng cất lôi cuốn hơi nước.
+LT: 3. Công thức phân tử hợp chất hữu cơ
+- **Công thức phân tử**: cho biết số nguyên tử mỗi nguyên tố trong phân tử.
+- **Công thức đơn giản nhất**: tỉ lệ tối giản số nguyên tử các nguyên tố.
+- **Phổ khối lượng MS**: peak ion phân tử [M⁺] có m/z lớn nhất cho biết phân tử khối.
+- **Thiết lập**: x : y : z = %C/12 : %H/1 : %O/16.
+HINH: 11-khtn/hhb14-3.svg | Tóm tắt bằng hình: Công thức phân tử, Công thức đơn giản nhất, Phổ khối lượng MS, Thiết lập.
+LT: 4. Cấu tạo hóa học hợp chất hữu cơ
+- **Thuyết cấu tạo hóa học**: các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định.
+- **Công thức cấu tạo**: đầy đủ, thu gọn, khung phân tử.
+- **Đồng phân**: cùng công thức phân tử, khác công thức cấu tạo.
+- **Đồng đẳng**: hơn kém nhau một hay nhiều nhóm CH₂, tính chất tương tự.
+- **Loại đồng phân cấu tạo**: mạch carbon, vị trí, loại nhóm chức.
+DB: Dạng 1. Hợp chất hữu cơ và hóa học hữu cơ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Phương pháp tách biệt và tinh chế hợp chất hữu cơ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Công thức phân tử hợp chất hữu cơ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 4. Cấu tạo hóa học hợp chất hữu cơ
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Hợp chất hữu cơ”? Nêu một ví dụ.
+B: Nhớ lại: Hợp chất hữu cơ – hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…).
+KQ: Hợp chất hữu cơ: hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…).
+VD: Em hiểu thế nào về “Chưng cất”? Nêu một ví dụ.
+B: Nhớ lại: Chưng cất – tách các chất lỏng có nhiệt độ sôi khác nhau.
+KQ: Chưng cất: tách các chất lỏng có nhiệt độ sôi khác nhau.
+VD: Chất X có 40% C, 6,67% H, 53,33% O, M = 60. Tìm công thức phân tử.
+B: 40/12 : 6,67/1 : 53,33/16 = 3,33 : 6,67 : 3,33 = 1 : 2 : 1 ⇒ CH₂O.
+B: 30n = 60 ⇒ n = 2.
+KQ: C₂H₄O₂.
+GN: Hợp chất hữu cơ: hợp chất của carbon (trừ CO, CO₂, muối carbonate, cyanide, carbide…).
+GN: Chưng cất: tách các chất lỏng có nhiệt độ sôi khác nhau.
+GN: Công thức phân tử: cho biết số nguyên tử mỗi nguyên tố trong phân tử.
+GN: Thuyết cấu tạo hóa học: các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định.
+Q: mc | Chất nào là dẫn xuất của hydrocarbon?
+A) C₂H₂
+B) C₆H₆
+C) CH₃COOH *
+D) C₃H₈
+E: Có thêm oxygen.
+Q: tf | Đúng hay sai?
+a) Chiết: tách nhờ độ tan khác nhau trong hai dung môi không trộn lẫn. | Đ
+b) Chưng cất lôi cuốn hơi nước: tách tinh dầu. | Đ
+c) Kết tinh: tách nhờ khả năng hấp phụ, hòa tan khác nhau giữa pha động và pha tĩnh. | S
+d) Chưng cất: tách nhờ độ tan khác nhau trong hai dung môi không trộn lẫn. | S
+E: Sửa lại – Kết tinh: tách, tinh chế chất rắn nhờ độ tan khác nhau theo nhiệt độ; Chưng cất: tách các chất lỏng có nhiệt độ sôi khác nhau.
+Q: sa | Hợp chất có công thức đơn giản nhất CH₂O, phân tử khối 180. Phân tử có bao nhiêu nguyên tử carbon?
+ANS: 6
+E: 180/30 = 6.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đồng phân | cùng công thức phân tử, khác công thức cấu tạo
+2) Thuyết cấu tạo hóa học | các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định
+3) Loại đồng phân cấu tạo | mạch carbon, vị trí, loại nhóm chức
+4) Đồng đẳng | hơn kém nhau một hay nhiều nhóm CH₂, tính chất tương tự
+5) Công thức cấu tạo | đầy đủ, thu gọn, khung phân tử
+E: Đồng phân – cùng công thức phân tử, khác công thức cấu tạo; Thuyết cấu tạo hóa học – các nguyên tử liên kết theo đúng hóa trị và thứ tự nhất định; Loại đồng phân cấu tạo – mạch carbon, vị trí, loại nhóm chức; Đồng đẳng – hơn kém nhau một hay nhiều nhóm CH₂, tính chất tương tự; Công thức cấu tạo – đầy đủ, thu gọn, khung phân tử.
+Q: mc | Nhóm chức carboxyl là
+A) –OH
+B) –CHO
+C) –COOH *
+D) –NH₂
+E: Có trong carboxylic acid.
+Q: sa | Ethanol sôi ở 78°C, nước sôi ở 100°C. Khi chưng cất, chất nào thoát ra trước?
+ANS: ethanol || ethylic alcohol
+E: Nhiệt độ sôi thấp hơn.
+Q: ord | Sắp xếp theo đúng thứ tự – Lập công thức phân tử:
+1) Xác định phần trăm khối lượng các nguyên tố
+2) Lập tỉ lệ x : y : z, suy ra công thức đơn giản nhất
+3) Xác định phân tử khối (phổ MS)
+4) Tìm n và viết công thức phân tử
+E: Bốn bước.
+Q: mc | Cặp chất nào là đồng đẳng của nhau?
+A) CH₃OH và CH₃OCH₃
+B) CH₃OH và C₂H₅OH *
+C) C₂H₄ và C₂H₆
+D) C₂H₅OH và CH₃OCH₃
+E: Hơn kém một CH₂.
+Q: tf | Đúng hay sai?
+a) Phản ứng: thường chậm, theo nhiều hướng, tạo hỗn hợp sản phẩm. | Đ
+b) Phổ hồng ngoại IR: nhận biết nhóm chức qua số sóng hấp thụ. | Đ
+c) Đặc điểm: nhận biết nhóm chức qua số sóng hấp thụ. | S
+d) Phân loại: thường chậm, theo nhiều hướng, tạo hỗn hợp sản phẩm. | S
+E: Sửa lại – Đặc điểm: liên kết chủ yếu cộng hóa trị, nhiệt độ nóng chảy, sôi thấp, dễ cháy; Phân loại: hydrocarbon và dẫn xuất của hydrocarbon.
+
 ## Chương 4. Hydrocarbon
 ### Bài 15. Alkane
+// @soan
+> Gas, xăng, dầu diesel, sáp nến: cùng một dãy đồng đẳng alkane.
+MT: Nắm được: khái niệm, danh pháp; tính chất hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, danh pháp
+- Bốn chất đầu là chất **khí**: methane, ethane, propane, butane.
+LT: 2. Tính chất hóa học
+- Ưu tiên thế H ở carbon **bậc cao hơn** (bromine chọn lọc hơn chlorine).
+LT: 3. Ghi nhớ nhanh
+- **Alkane**: hydrocarbon no, mạch hở, CₙH₂ₙ₊₂.
+- **Danh pháp**: phần gốc + ane; mạch nhánh: số chỉ vị trí – tên nhánh – tên mạch chính.
+- **Phản ứng thế halogen**: CH₄ + Cl₂ → CH₃Cl + HCl (ánh sáng).
+- **Cracking, reforming**: bẻ gãy mạch, sắp xếp lại mạch.
+- **Phản ứng cháy**: CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → nCO₂ + (n + 1)H₂O.
+HINH: 11-khtn/hhb15-1.svg | Tóm tắt bằng hình: Alkane, Danh pháp, Phản ứng thế halogen, Cracking, reforming, Phản ứng cháy.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Gọi tên (CH₃)₂CH–CH₂–CH₃.
+B: Mạch chính 4C, nhánh CH₃ ở vị trí 2.
+KQ: 2-methylbutane.
+GN: Alkane: hydrocarbon no, mạch hở, CₙH₂ₙ₊₂.
+GN: Danh pháp: phần gốc + ane; mạch nhánh: số chỉ vị trí – tên nhánh – tên mạch chính.
+GN: Phản ứng thế halogen: CH₄ + Cl₂ → CH₃Cl + HCl (ánh sáng).
+Q: mc | Phản ứng đặc trưng của alkane là
+A) cộng
+B) trùng hợp
+C) tráng bạc
+D) thế *
+E: Chỉ có liên kết đơn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Danh pháp | phần gốc + ane; mạch nhánh: số chỉ vị trí – tên nhánh – tên mạch chính
+2) Phản ứng cháy | CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → nCO₂ + (n + 1)H₂O
+3) Alkane | hydrocarbon no, mạch hở, CₙH₂ₙ₊₂
+4) Cracking, reforming | bẻ gãy mạch, sắp xếp lại mạch
+5) Phản ứng thế halogen | CH₄ + Cl₂ → CH₃Cl + HCl (ánh sáng)
+E: Danh pháp – phần gốc + ane; mạch nhánh: số chỉ vị trí – tên nhánh – tên mạch chính; Phản ứng cháy – CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → nCO₂ + (n + 1)H₂O; Alkane – hydrocarbon no, mạch hở, CₙH₂ₙ₊₂; Cracking, reforming – bẻ gãy mạch, sắp xếp lại mạch; Phản ứng thế halogen – CH₄ + Cl₂ → CH₃Cl + HCl (ánh sáng).
+Q: tf | Đúng hay sai?
+a) Danh pháp: CH₄ + Cl₂ → CH₃Cl + HCl (ánh sáng). | S
+b) Phản ứng cháy: CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → nCO₂ + (n + 1)H₂O. | Đ
+c) Alkane: hydrocarbon no, mạch hở, CₙH₂ₙ₊₂. | Đ
+d) Phản ứng thế halogen: bẻ gãy mạch, sắp xếp lại mạch. | S
+E: Sửa lại – Danh pháp: phần gốc + ane; mạch nhánh: số chỉ vị trí – tên nhánh – tên mạch chính; Phản ứng thế halogen: CH₄ + Cl₂ → CH₃Cl + HCl (ánh sáng).
+Q: sa | Đốt cháy hoàn toàn 1 mol C5H12 cần bao nhiêu mol O₂?
+ANS: 8
+E: (3n + 1)/2 với n = 5: 8.
+Q: sa | Đốt alkane thu được 0,3 mol CO₂ và 0,4 mol H₂O. Alkane có mấy nguyên tử C?
+ANS: 3
+E: n = 0,3/(0,4 − 0,3).
+
 ### Bài 16. Hydrocarbon không no
+// @soan
+> Ethylene giúp quả chín, acetylene hàn cắt kim loại: sức mạnh của liên kết π.
+MT: Nắm được: khái niệm, đồng phân, danh pháp; tính chất hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, đồng phân, danh pháp
+- Ethene, propene, but-1-ene; ethyne (acetylene), propyne.
+LT: 2. Tính chất hóa học
+- **Markovnikov**: H cộng vào C có **nhiều H hơn**, X vào C ít H hơn. Trùng hợp tạo PE, PP.
+LT: 3. Ghi nhớ nhanh
+- **Alkene**: một liên kết đôi C=C, CₙH₂ₙ (n ≥ 2).
+- **Alkyne**: một liên kết ba C≡C, CₙH₂ₙ₋₂ (n ≥ 2).
+- **Phản ứng cộng**: H₂, Br₂, HX, H₂O; theo quy tắc Markovnikov.
+- **Đồng phân hình học**: cis – trans của alkene.
+- **Alk-1-yne**: tạo kết tủa với AgNO₃/NH₃.
+- **Oxi hóa bởi KMnO₄**: làm mất màu tím, tạo MnO₂ nâu đen.
+HINH: 11-khtn/hhb16-1.svg | Tóm tắt bằng hình: Alkene, Alkyne, Phản ứng cộng, Đồng phân hình học, Alk-1-yne, Oxi hóa bởi KMnO₄.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Viết sản phẩm chính: CH₃–CH=CH₂ + HBr.
+B: H cộng vào CH₂, Br vào CH.
+KQ: CH₃–CHBr–CH₃.
+GN: Alkene: một liên kết đôi C=C, CₙH₂ₙ (n ≥ 2).
+GN: Alkyne: một liên kết ba C≡C, CₙH₂ₙ₋₂ (n ≥ 2).
+GN: Phản ứng cộng: H₂, Br₂, HX, H₂O; theo quy tắc Markovnikov.
+Q: mc | Chất tạo kết tủa vàng nhạt với AgNO₃/NH₃ là
+A) CH₂=CH₂
+B) CH≡CH *
+C) CH₃–CH₃
+D) CH₃–C≡C–CH₃
+E: Có H liên kết với C≡C đầu mạch.
+Q: mc | Chất có đồng phân hình học là
+A) CH₂=CH–CH₃
+B) CH₂=CH₂
+C) CH₃–CH=CH–CH₃ *
+D) (CH₃)₂C=CH₂
+E: Mỗi C nối đôi có hai nhóm khác nhau.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phản ứng cộng | H₂, Br₂, HX, H₂O; theo quy tắc Markovnikov
+2) Alk-1-yne | tạo kết tủa với AgNO₃/NH₃
+3) Đồng phân hình học | cis – trans của alkene
+4) Alkene | một liên kết đôi C=C, CₙH₂ₙ (n ≥ 2)
+5) Oxi hóa bởi KMnO₄ | làm mất màu tím, tạo MnO₂ nâu đen
+E: Phản ứng cộng – H₂, Br₂, HX, H₂O; theo quy tắc Markovnikov; Alk-1-yne – tạo kết tủa với AgNO₃/NH₃; Đồng phân hình học – cis – trans của alkene; Alkene – một liên kết đôi C=C, CₙH₂ₙ (n ≥ 2); Oxi hóa bởi KMnO₄ – làm mất màu tím, tạo MnO₂ nâu đen.
+Q: tf | Đúng hay sai?
+a) Alkyne: một liên kết đôi C=C, CₙH₂ₙ (n ≥ 2). | S
+b) Phản ứng cộng: H₂, Br₂, HX, H₂O; theo quy tắc Markovnikov. | Đ
+c) Oxi hóa bởi KMnO₄: làm mất màu tím, tạo MnO₂ nâu đen. | Đ
+d) Đồng phân hình học: một liên kết ba C≡C, CₙH₂ₙ₋₂ (n ≥ 2). | S
+E: Sửa lại – Alkyne: một liên kết ba C≡C, CₙH₂ₙ₋₂ (n ≥ 2); Đồng phân hình học: cis – trans của alkene.
+Q: sa | 0,1 mol C₂H₂ phản ứng tối đa với bao nhiêu mol Br₂?
+ANS: 0,2
+E: Hai liên kết π.
+
 ### Bài 17. Arene (Hydrocarbon thơm)
+// @soan
+> Vòng benzene sáu cạnh – Kekulé kể rằng ông mơ thấy con rắn tự cắn đuôi.
+MT: Nắm được: khái niệm, cấu tạo, danh pháp; tính chất, ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, cấu tạo, danh pháp
+- Dễ **thế**, khó **cộng**, bền với chất oxi hóa.
+LT: 2. Tính chất, ứng dụng
+- Styrene → polystyrene. Benzene **độc**, có thể gây ung thư.
+LT: 3. Ghi nhớ nhanh
+- **Benzene C₆H₆**: vòng lục giác đều, 6 electron π giải tỏa đều.
+- **Dãy đồng đẳng**: CₙH₂ₙ₋₆ (n ≥ 6): toluene, xylene.
+- **Phản ứng thế**: với Br₂ (FeBr₃), HNO₃ (H₂SO₄ đặc).
+- **Quy tắc thế**: nhóm alkyl định hướng ortho, para.
+- **Phản ứng cộng**: với H₂ (Ni, t°), Cl₂ (ánh sáng).
+- **Toluene**: bị KMnO₄ oxi hóa khi đun nóng, benzene thì không.
+HINH: 11-khtn/hhb17-1.svg | Tóm tắt bằng hình: Benzene C₆H₆, Dãy đồng đẳng, Phản ứng thế, Quy tắc thế, Phản ứng cộng, Toluene.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Benzene C₆H₆”? Nêu một ví dụ.
+B: Nhớ lại: Benzene C₆H₆ – vòng lục giác đều, 6 electron π giải tỏa đều.
+KQ: Benzene C₆H₆: vòng lục giác đều, 6 electron π giải tỏa đều.
+GN: Benzene C₆H₆: vòng lục giác đều, 6 electron π giải tỏa đều.
+GN: Dãy đồng đẳng: CₙH₂ₙ₋₆ (n ≥ 6): toluene, xylene.
+GN: Phản ứng thế: với Br₂ (FeBr₃), HNO₃ (H₂SO₄ đặc).
+Q: mc | Phân biệt benzene và toluene dùng
+A) nước bromine
+B) NaOH
+C) quỳ tím
+D) dung dịch KMnO₄ đun nóng *
+E: Toluene làm mất màu.
+Q: mc | Nitro hóa benzene thu được
+A) C₆H₅NH₂
+B) C₆H₅NO₂ *
+C) C₆H₁₂
+D) C₆H₅OH
+E: Nitrobenzene.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phản ứng cộng | với H₂ (Ni, t°), Cl₂ (ánh sáng)
+2) Benzene C₆H₆ | vòng lục giác đều, 6 electron π giải tỏa đều
+3) Phản ứng thế | với Br₂ (FeBr₃), HNO₃ (H₂SO₄ đặc)
+4) Toluene | bị KMnO₄ oxi hóa khi đun nóng, benzene thì không
+5) Dãy đồng đẳng | CₙH₂ₙ₋₆ (n ≥ 6): toluene, xylene
+E: Phản ứng cộng – với H₂ (Ni, t°), Cl₂ (ánh sáng); Benzene C₆H₆ – vòng lục giác đều, 6 electron π giải tỏa đều; Phản ứng thế – với Br₂ (FeBr₃), HNO₃ (H₂SO₄ đặc); Toluene – bị KMnO₄ oxi hóa khi đun nóng, benzene thì không; Dãy đồng đẳng – CₙH₂ₙ₋₆ (n ≥ 6): toluene, xylene.
+Q: tf | Đúng hay sai?
+a) Dãy đồng đẳng: CₙH₂ₙ₋₆ (n ≥ 6): toluene, xylene. | Đ
+b) Phản ứng cộng: với Br₂ (FeBr₃), HNO₃ (H₂SO₄ đặc). | S
+c) Quy tắc thế: vòng lục giác đều, 6 electron π giải tỏa đều. | S
+d) Toluene: bị KMnO₄ oxi hóa khi đun nóng, benzene thì không. | Đ
+E: Sửa lại – Phản ứng cộng: với H₂ (Ni, t°), Cl₂ (ánh sáng); Quy tắc thế: nhóm alkyl định hướng ortho, para.
+Q: sa | Phân tử khối của toluene C₇H₈ là bao nhiêu?
+ANS: 92
+E: 7·12 + 8.
+
 ### Bài 18. Ôn tập chương 4
+// @soan
+> Hệ thống kiến thức về hydrocarbon.
+MT: Hệ thống hóa kiến thức: alkane; hydrocarbon không no; arene (Hydrocarbon thơm).
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Alkane
+- **Alkane**: hydrocarbon no, mạch hở, CₙH₂ₙ₊₂.
+- **Danh pháp**: phần gốc + ane; mạch nhánh: số chỉ vị trí – tên nhánh – tên mạch chính.
+- **Phản ứng thế halogen**: CH₄ + Cl₂ → CH₃Cl + HCl (ánh sáng).
+- **Cracking, reforming**: bẻ gãy mạch, sắp xếp lại mạch.
+- **Phản ứng cháy**: CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → nCO₂ + (n + 1)H₂O.
+HINH: 11-khtn/hhb18-1.svg | Tóm tắt bằng hình: Alkane, Danh pháp, Phản ứng thế halogen, Cracking, reforming, Phản ứng cháy.
+LT: 2. Hydrocarbon không no
+- **Alkene**: một liên kết đôi C=C, CₙH₂ₙ (n ≥ 2).
+- **Alkyne**: một liên kết ba C≡C, CₙH₂ₙ₋₂ (n ≥ 2).
+- **Phản ứng cộng**: H₂, Br₂, HX, H₂O; theo quy tắc Markovnikov.
+- **Đồng phân hình học**: cis – trans của alkene.
+- **Alk-1-yne**: tạo kết tủa với AgNO₃/NH₃.
+HINH: 11-khtn/hhb18-2.svg | Tóm tắt bằng hình: Alkene, Alkyne, Phản ứng cộng, Đồng phân hình học, Alk-1-yne, Oxi hóa bởi KMnO₄.
+LT: 3. Arene (Hydrocarbon thơm)
+- **Benzene C₆H₆**: vòng lục giác đều, 6 electron π giải tỏa đều.
+- **Dãy đồng đẳng**: CₙH₂ₙ₋₆ (n ≥ 6): toluene, xylene.
+- **Phản ứng thế**: với Br₂ (FeBr₃), HNO₃ (H₂SO₄ đặc).
+- **Quy tắc thế**: nhóm alkyl định hướng ortho, para.
+- **Phản ứng cộng**: với H₂ (Ni, t°), Cl₂ (ánh sáng).
+HINH: 11-khtn/hhb18-3.svg | Tóm tắt bằng hình: Benzene C₆H₆, Dãy đồng đẳng, Phản ứng thế, Quy tắc thế, Phản ứng cộng, Toluene.
+DB: Dạng 1. Alkane
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Hydrocarbon không no
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Arene (Hydrocarbon thơm)
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Gọi tên (CH₃)₂CH–CH₂–CH₃.
+B: Mạch chính 4C, nhánh CH₃ ở vị trí 2.
+KQ: 2-methylbutane.
+VD: Viết sản phẩm chính: CH₃–CH=CH₂ + HBr.
+B: H cộng vào CH₂, Br vào CH.
+KQ: CH₃–CHBr–CH₃.
+VD: Em hiểu thế nào về “Benzene C₆H₆”? Nêu một ví dụ.
+B: Nhớ lại: Benzene C₆H₆ – vòng lục giác đều, 6 electron π giải tỏa đều.
+KQ: Benzene C₆H₆: vòng lục giác đều, 6 electron π giải tỏa đều.
+GN: Alkane: hydrocarbon no, mạch hở, CₙH₂ₙ₊₂.
+GN: Alkene: một liên kết đôi C=C, CₙH₂ₙ (n ≥ 2).
+GN: Benzene C₆H₆: vòng lục giác đều, 6 electron π giải tỏa đều.
+Q: mc | Phản ứng đặc trưng của alkane là
+A) cộng
+B) trùng hợp
+C) tráng bạc
+D) thế *
+E: Chỉ có liên kết đơn.
+Q: tf | Đúng hay sai?
+a) Alkyne: một liên kết đôi C=C, CₙH₂ₙ (n ≥ 2). | S
+b) Phản ứng cộng: H₂, Br₂, HX, H₂O; theo quy tắc Markovnikov. | Đ
+c) Oxi hóa bởi KMnO₄: làm mất màu tím, tạo MnO₂ nâu đen. | Đ
+d) Đồng phân hình học: một liên kết ba C≡C, CₙH₂ₙ₋₂ (n ≥ 2). | S
+E: Sửa lại – Alkyne: một liên kết ba C≡C, CₙH₂ₙ₋₂ (n ≥ 2); Đồng phân hình học: cis – trans của alkene.
+Q: sa | Phân tử khối của toluene C₇H₈ là bao nhiêu?
+ANS: 92
+E: 7·12 + 8.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Danh pháp | phần gốc + ane; mạch nhánh: số chỉ vị trí – tên nhánh – tên mạch chính
+2) Phản ứng cháy | CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → nCO₂ + (n + 1)H₂O
+3) Alkane | hydrocarbon no, mạch hở, CₙH₂ₙ₊₂
+4) Cracking, reforming | bẻ gãy mạch, sắp xếp lại mạch
+5) Phản ứng thế halogen | CH₄ + Cl₂ → CH₃Cl + HCl (ánh sáng)
+E: Danh pháp – phần gốc + ane; mạch nhánh: số chỉ vị trí – tên nhánh – tên mạch chính; Phản ứng cháy – CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → nCO₂ + (n + 1)H₂O; Alkane – hydrocarbon no, mạch hở, CₙH₂ₙ₊₂; Cracking, reforming – bẻ gãy mạch, sắp xếp lại mạch; Phản ứng thế halogen – CH₄ + Cl₂ → CH₃Cl + HCl (ánh sáng).
+Q: mc | Chất có đồng phân hình học là
+A) CH₂=CH–CH₃
+B) CH₂=CH₂
+C) CH₃–CH=CH–CH₃ *
+D) (CH₃)₂C=CH₂
+E: Mỗi C nối đôi có hai nhóm khác nhau.
+Q: sa | Đốt alkane thu được 0,3 mol CO₂ và 0,4 mol H₂O. Alkane có mấy nguyên tử C?
+ANS: 3
+E: n = 0,3/(0,4 − 0,3).
+Q: mc | Chất tạo kết tủa vàng nhạt với AgNO₃/NH₃ là
+A) CH₂=CH₂
+B) CH≡CH *
+C) CH₃–CH₃
+D) CH₃–C≡C–CH₃
+E: Có H liên kết với C≡C đầu mạch.
+Q: tf | Đúng hay sai?
+a) Dãy đồng đẳng: CₙH₂ₙ₋₆ (n ≥ 6): toluene, xylene. | Đ
+b) Phản ứng cộng: với Br₂ (FeBr₃), HNO₃ (H₂SO₄ đặc). | S
+c) Quy tắc thế: vòng lục giác đều, 6 electron π giải tỏa đều. | S
+d) Toluene: bị KMnO₄ oxi hóa khi đun nóng, benzene thì không. | Đ
+E: Sửa lại – Phản ứng cộng: với H₂ (Ni, t°), Cl₂ (ánh sáng); Quy tắc thế: nhóm alkyl định hướng ortho, para.
+Q: sa | Đốt cháy hoàn toàn 1 mol C5H12 cần bao nhiêu mol O₂?
+ANS: 8
+E: (3n + 1)/2 với n = 5: 8.
+
 ## Chương 5. Dẫn xuất halogen – Alcohol – Phenol
 ### Bài 19. Dẫn xuất halogen
+// @soan
+> Chất làm lạnh, thuốc trừ sâu, chảo chống dính: đều từ dẫn xuất halogen.
+MT: Nắm được: khái niệm, tính chất; ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, tính chất
+- Không tan trong nước, tan trong dung môi hữu cơ.
+LT: 2. Ứng dụng
+- HFC, HFO thay thế CFC.
+LT: 3. Ghi nhớ nhanh
+- **Dẫn xuất halogen**: thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br.
+- **Phản ứng thế**: C₂H₅Br + NaOH → C₂H₅OH + NaBr.
+- **Phản ứng tách**: C₂H₅Br + KOH (ethanol, t°) → C₂H₄ + KBr + H₂O.
+- **Quy tắc Zaitsev**: ưu tiên tách H ở C bên cạnh có bậc cao hơn.
+- **CFC**: phá hủy tầng ozone.
+- **Ứng dụng**: PVC, Teflon, dung môi, thuốc.
+HINH: 11-khtn/hhb19-1.svg | Tóm tắt bằng hình: Dẫn xuất halogen, Phản ứng thế, Phản ứng tách, Quy tắc Zaitsev, CFC, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Dẫn xuất halogen”? Nêu một ví dụ.
+B: Nhớ lại: Dẫn xuất halogen – thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br.
+KQ: Dẫn xuất halogen: thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br.
+GN: Dẫn xuất halogen: thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br.
+GN: Phản ứng thế: C₂H₅Br + NaOH → C₂H₅OH + NaBr.
+GN: Phản ứng tách: C₂H₅Br + KOH (ethanol, t°) → C₂H₄ + KBr + H₂O.
+Q: mc | Đun C₂H₅Br với dung dịch NaOH thu được
+A) C₂H₄
+B) C₂H₅OH *
+C) C₂H₆
+D) CH₃CHO
+E: Phản ứng thế.
+Q: mc | Chất gây suy giảm tầng ozone là
+A) CO₂
+B) N₂
+C) C₂H₅OH
+D) CFC (CF₂Cl₂) *
+E: Giải phóng nguyên tử Cl.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phản ứng tách | C₂H₅Br + KOH (ethanol, t°) → C₂H₄ + KBr + H₂O
+2) CFC | phá hủy tầng ozone
+3) Dẫn xuất halogen | thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br
+4) Quy tắc Zaitsev | ưu tiên tách H ở C bên cạnh có bậc cao hơn
+5) Phản ứng thế | C₂H₅Br + NaOH → C₂H₅OH + NaBr
+E: Phản ứng tách – C₂H₅Br + KOH (ethanol, t°) → C₂H₄ + KBr + H₂O; CFC – phá hủy tầng ozone; Dẫn xuất halogen – thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br; Quy tắc Zaitsev – ưu tiên tách H ở C bên cạnh có bậc cao hơn; Phản ứng thế – C₂H₅Br + NaOH → C₂H₅OH + NaBr.
+Q: tf | Đúng hay sai?
+a) Quy tắc Zaitsev: ưu tiên tách H ở C bên cạnh có bậc cao hơn. | Đ
+b) Ứng dụng: phá hủy tầng ozone. | S
+c) Phản ứng tách: C₂H₅Br + KOH (ethanol, t°) → C₂H₄ + KBr + H₂O. | Đ
+d) Dẫn xuất halogen: C₂H₅Br + KOH (ethanol, t°) → C₂H₄ + KBr + H₂O. | S
+E: Sửa lại – Ứng dụng: PVC, Teflon, dung môi, thuốc; Dẫn xuất halogen: thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br.
+Q: sa | Sản phẩm chính khi tách HBr từ 2-bromobutane là but-n-ene. Tìm n.
+ANS: 2
+E: Quy tắc Zaitsev.
+
 ### Bài 20. Alcohol
+// @soan
+> Cồn sát khuẩn, chất chống đông, glycerol trong mĩ phẩm đều là alcohol.
+MT: Nắm được: khái niệm, danh pháp, tính chất vật lí; tính chất hóa học, điều chế.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, danh pháp, tính chất vật lí
+- Methanol, ethanol, propan-1-ol, glycerol C₃H₅(OH)₃.
+LT: 2. Tính chất hóa học, điều chế
+- C₂H₅OH → C₂H₄ + H₂O (H₂SO₄ đặc, 170°C); → ether (140°C).
+LT: 3. Ghi nhớ nhanh
+- **Alcohol**: nhóm –OH liên kết với nguyên tử carbon no.
+- **Bậc alcohol**: bằng bậc của carbon mang nhóm –OH.
+- **Nhiệt độ sôi cao, tan nhiều trong nước**: nhờ liên kết hydrogen.
+- **Phản ứng thế H của –OH**: với Na giải phóng H₂.
+- **Oxi hóa**: bậc I → aldehyde, bậc II → ketone (CuO, t°).
+- **Alcohol đa chức có –OH kề nhau**: hòa tan Cu(OH)₂ tạo dung dịch xanh lam.
+- **Methanol**: rất độc, gây mù, tử vong.
+HINH: 11-khtn/hhb20-1.svg | Tóm tắt bằng hình: Alcohol, Bậc alcohol, Nhiệt độ sôi cao, tan nhiều trong nước, Phản ứng thế H của –OH, Oxi hóa, Alcohol đa chức có –OH kề nhau.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Phân biệt ethanol và glycerol.
+B: Cho tác dụng với Cu(OH)₂.
+KQ: Glycerol hòa tan Cu(OH)₂ tạo dung dịch xanh lam.
+GN: Alcohol: nhóm –OH liên kết với nguyên tử carbon no.
+GN: Bậc alcohol: bằng bậc của carbon mang nhóm –OH.
+GN: Nhiệt độ sôi cao, tan nhiều trong nước: nhờ liên kết hydrogen.
+Q: mc | Oxi hóa CH₃–CHOH–CH₃ bằng CuO thu được
+A) CH₃CH₂CHO
+B) CH₃COCH₃ *
+C) CH₃COOH
+D) C₃H₆
+E: Alcohol bậc II tạo ketone.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Alcohol đa chức có –OH kề nhau | hòa tan Cu(OH)₂ tạo dung dịch xanh lam
+2) Methanol | rất độc, gây mù, tử vong
+3) Oxi hóa | bậc I → aldehyde, bậc II → ketone (CuO, t°)
+4) Nhiệt độ sôi cao, tan nhiều trong nước | nhờ liên kết hydrogen
+5) Bậc alcohol | bằng bậc của carbon mang nhóm –OH
+E: Alcohol đa chức có –OH kề nhau – hòa tan Cu(OH)₂ tạo dung dịch xanh lam; Methanol – rất độc, gây mù, tử vong; Oxi hóa – bậc I → aldehyde, bậc II → ketone (CuO, t°); Nhiệt độ sôi cao, tan nhiều trong nước – nhờ liên kết hydrogen; Bậc alcohol – bằng bậc của carbon mang nhóm –OH.
+Q: tf | Đúng hay sai?
+a) Nhiệt độ sôi cao, tan nhiều trong nước: bậc I → aldehyde, bậc II → ketone (CuO, t°). | S
+b) Alcohol đa chức có –OH kề nhau: hòa tan Cu(OH)₂ tạo dung dịch xanh lam. | Đ
+c) Methanol: rất độc, gây mù, tử vong. | Đ
+d) Oxi hóa: rất độc, gây mù, tử vong. | S
+E: Sửa lại – Nhiệt độ sôi cao, tan nhiều trong nước: nhờ liên kết hydrogen; Oxi hóa: bậc I → aldehyde, bậc II → ketone (CuO, t°).
+Q: sa | Cho 4,6 g C₂H₅OH (M = 46) tác dụng với Na dư thu được bao nhiêu mol H₂?
+ANS: 0,05
+E: 0,1/2.
+
 ### Bài 21. Phenol
+// @soan
+> Từng dùng để sát trùng vết mổ đầu tiên, phenol cũng là chất độc nguy hiểm.
+MT: Nắm được: khái niệm, tính chất vật lí; tính chất hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, tính chất vật lí
+- C₆H₅OH; đồng đẳng cresol.
+LT: 2. Tính chất hóa học
+- C₆H₅OH + NaOH → C₆H₅ONa + H₂O; C₆H₅ONa + CO₂ + H₂O → C₆H₅OH + NaHCO₃.
+LT: 3. Ghi nhớ nhanh
+- **Phenol**: nhóm –OH liên kết trực tiếp với carbon của vòng benzene.
+- **Tính chất vật lí**: chất rắn không màu, ít tan trong nước lạnh, độc, gây bỏng.
+- **Tính acid yếu**: tác dụng với NaOH, Na₂CO₃; không làm đổi màu quỳ tím.
+- **Phản ứng thế ở vòng**: với nước bromine tạo kết tủa trắng.
+- **Ứng dụng**: nhựa phenol formaldehyde, thuốc, phẩm nhuộm.
+HINH: 11-khtn/hhb21-1.svg | Tóm tắt bằng hình: Phenol, Tính chất vật lí, Tính acid yếu, Phản ứng thế ở vòng, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Phenol”? Nêu một ví dụ.
+B: Nhớ lại: Phenol – nhóm –OH liên kết trực tiếp với carbon của vòng benzene.
+KQ: Phenol: nhóm –OH liên kết trực tiếp với carbon của vòng benzene.
+GN: Phenol: nhóm –OH liên kết trực tiếp với carbon của vòng benzene.
+GN: Tính chất vật lí: chất rắn không màu, ít tan trong nước lạnh, độc, gây bỏng.
+GN: Tính acid yếu: tác dụng với NaOH, Na₂CO₃; không làm đổi màu quỳ tím.
+Q: mc | Phenol tác dụng với nước bromine tạo
+A) dung dịch xanh lam
+B) khí H₂
+C) kết tủa vàng
+D) kết tủa trắng *
+E: 2,4,6-tribromophenol.
+Q: mc | Phenol tác dụng được với NaOH còn ethanol thì không, chứng tỏ
+A) phenol là base
+B) ethanol là acid mạnh
+C) phenol có tính acid mạnh hơn ethanol *
+D) phenol tan tốt
+E: Ảnh hưởng của vòng benzene.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tính chất vật lí | chất rắn không màu, ít tan trong nước lạnh, độc, gây bỏng
+2) Tính acid yếu | tác dụng với NaOH, Na₂CO₃; không làm đổi màu quỳ tím
+3) Phản ứng thế ở vòng | với nước bromine tạo kết tủa trắng
+4) Phenol | nhóm –OH liên kết trực tiếp với carbon của vòng benzene
+5) Ứng dụng | nhựa phenol formaldehyde, thuốc, phẩm nhuộm
+E: Tính chất vật lí – chất rắn không màu, ít tan trong nước lạnh, độc, gây bỏng; Tính acid yếu – tác dụng với NaOH, Na₂CO₃; không làm đổi màu quỳ tím; Phản ứng thế ở vòng – với nước bromine tạo kết tủa trắng; Phenol – nhóm –OH liên kết trực tiếp với carbon của vòng benzene; Ứng dụng – nhựa phenol formaldehyde, thuốc, phẩm nhuộm.
+Q: tf | Đúng hay sai?
+a) Phản ứng thế ở vòng: nhựa phenol formaldehyde, thuốc, phẩm nhuộm. | S
+b) Tính chất vật lí: nhựa phenol formaldehyde, thuốc, phẩm nhuộm. | S
+c) Tính acid yếu: tác dụng với NaOH, Na₂CO₃; không làm đổi màu quỳ tím. | Đ
+d) Ứng dụng: nhựa phenol formaldehyde, thuốc, phẩm nhuộm. | Đ
+E: Sửa lại – Phản ứng thế ở vòng: với nước bromine tạo kết tủa trắng; Tính chất vật lí: chất rắn không màu, ít tan trong nước lạnh, độc, gây bỏng.
+Q: sa | 1 mol phenol phản ứng tối đa với bao nhiêu mol Br₂ (nước bromine)?
+ANS: 3
+E: Thế ở vị trí 2, 4, 6.
+
 ### Bài 22. Ôn tập chương 5
+// @soan
+> Hệ thống dẫn xuất halogen, alcohol, phenol.
+MT: Hệ thống hóa kiến thức: dẫn xuất halogen; alcohol; phenol.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Dẫn xuất halogen
+- **Dẫn xuất halogen**: thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br.
+- **Phản ứng thế**: C₂H₅Br + NaOH → C₂H₅OH + NaBr.
+- **Phản ứng tách**: C₂H₅Br + KOH (ethanol, t°) → C₂H₄ + KBr + H₂O.
+- **Quy tắc Zaitsev**: ưu tiên tách H ở C bên cạnh có bậc cao hơn.
+- **CFC**: phá hủy tầng ozone.
+HINH: 11-khtn/hhb22-1.svg | Tóm tắt bằng hình: Dẫn xuất halogen, Phản ứng thế, Phản ứng tách, Quy tắc Zaitsev, CFC, Ứng dụng.
+LT: 2. Alcohol
+- **Alcohol**: nhóm –OH liên kết với nguyên tử carbon no.
+- **Bậc alcohol**: bằng bậc của carbon mang nhóm –OH.
+- **Nhiệt độ sôi cao, tan nhiều trong nước**: nhờ liên kết hydrogen.
+- **Phản ứng thế H của –OH**: với Na giải phóng H₂.
+- **Oxi hóa**: bậc I → aldehyde, bậc II → ketone (CuO, t°).
+HINH: 11-khtn/hhb22-2.svg | Tóm tắt bằng hình: Alcohol, Bậc alcohol, Nhiệt độ sôi cao, tan nhiều trong nước, Phản ứng thế H của –OH, Oxi hóa, Alcohol đa chức có –OH kề nhau.
+LT: 3. Phenol
+- **Phenol**: nhóm –OH liên kết trực tiếp với carbon của vòng benzene.
+- **Tính chất vật lí**: chất rắn không màu, ít tan trong nước lạnh, độc, gây bỏng.
+- **Tính acid yếu**: tác dụng với NaOH, Na₂CO₃; không làm đổi màu quỳ tím.
+- **Phản ứng thế ở vòng**: với nước bromine tạo kết tủa trắng.
+- **Ứng dụng**: nhựa phenol formaldehyde, thuốc, phẩm nhuộm.
+HINH: 11-khtn/hhb22-3.svg | Tóm tắt bằng hình: Phenol, Tính chất vật lí, Tính acid yếu, Phản ứng thế ở vòng, Ứng dụng.
+DB: Dạng 1. Dẫn xuất halogen
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Alcohol
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 3. Phenol
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Em hiểu thế nào về “Dẫn xuất halogen”? Nêu một ví dụ.
+B: Nhớ lại: Dẫn xuất halogen – thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br.
+KQ: Dẫn xuất halogen: thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br.
+VD: Phân biệt ethanol và glycerol.
+B: Cho tác dụng với Cu(OH)₂.
+KQ: Glycerol hòa tan Cu(OH)₂ tạo dung dịch xanh lam.
+VD: Em hiểu thế nào về “Phenol”? Nêu một ví dụ.
+B: Nhớ lại: Phenol – nhóm –OH liên kết trực tiếp với carbon của vòng benzene.
+KQ: Phenol: nhóm –OH liên kết trực tiếp với carbon của vòng benzene.
+GN: Dẫn xuất halogen: thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br.
+GN: Alcohol: nhóm –OH liên kết với nguyên tử carbon no.
+GN: Phenol: nhóm –OH liên kết trực tiếp với carbon của vòng benzene.
+Q: mc | Chất gây suy giảm tầng ozone là
+A) CO₂
+B) N₂
+C) C₂H₅OH
+D) CFC (CF₂Cl₂) *
+E: Giải phóng nguyên tử Cl.
+Q: tf | Đúng hay sai?
+a) Nhiệt độ sôi cao, tan nhiều trong nước: bậc I → aldehyde, bậc II → ketone (CuO, t°). | S
+b) Alcohol đa chức có –OH kề nhau: hòa tan Cu(OH)₂ tạo dung dịch xanh lam. | Đ
+c) Methanol: rất độc, gây mù, tử vong. | Đ
+d) Oxi hóa: rất độc, gây mù, tử vong. | S
+E: Sửa lại – Nhiệt độ sôi cao, tan nhiều trong nước: nhờ liên kết hydrogen; Oxi hóa: bậc I → aldehyde, bậc II → ketone (CuO, t°).
+Q: sa | 1 mol phenol phản ứng tối đa với bao nhiêu mol Br₂ (nước bromine)?
+ANS: 3
+E: Thế ở vị trí 2, 4, 6.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phản ứng tách | C₂H₅Br + KOH (ethanol, t°) → C₂H₄ + KBr + H₂O
+2) CFC | phá hủy tầng ozone
+3) Dẫn xuất halogen | thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br
+4) Quy tắc Zaitsev | ưu tiên tách H ở C bên cạnh có bậc cao hơn
+5) Phản ứng thế | C₂H₅Br + NaOH → C₂H₅OH + NaBr
+E: Phản ứng tách – C₂H₅Br + KOH (ethanol, t°) → C₂H₄ + KBr + H₂O; CFC – phá hủy tầng ozone; Dẫn xuất halogen – thay H trong hydrocarbon bằng halogen: CH₃Cl, C₂H₅Br; Quy tắc Zaitsev – ưu tiên tách H ở C bên cạnh có bậc cao hơn; Phản ứng thế – C₂H₅Br + NaOH → C₂H₅OH + NaBr.
+Q: mc | Oxi hóa CH₃–CHOH–CH₃ bằng CuO thu được
+A) CH₃CH₂CHO
+B) CH₃COCH₃ *
+C) CH₃COOH
+D) C₃H₆
+E: Alcohol bậc II tạo ketone.
+Q: sa | Sản phẩm chính khi tách HBr từ 2-bromobutane là but-n-ene. Tìm n.
+ANS: 2
+E: Quy tắc Zaitsev.
+Q: mc | Đun C₂H₅Br với dung dịch NaOH thu được
+A) C₂H₄
+B) C₂H₅OH *
+C) C₂H₆
+D) CH₃CHO
+E: Phản ứng thế.
+Q: tf | Đúng hay sai?
+a) Phản ứng thế ở vòng: nhựa phenol formaldehyde, thuốc, phẩm nhuộm. | S
+b) Tính chất vật lí: nhựa phenol formaldehyde, thuốc, phẩm nhuộm. | S
+c) Tính acid yếu: tác dụng với NaOH, Na₂CO₃; không làm đổi màu quỳ tím. | Đ
+d) Ứng dụng: nhựa phenol formaldehyde, thuốc, phẩm nhuộm. | Đ
+E: Sửa lại – Phản ứng thế ở vòng: với nước bromine tạo kết tủa trắng; Tính chất vật lí: chất rắn không màu, ít tan trong nước lạnh, độc, gây bỏng.
+Q: sa | Cho 4,6 g C₂H₅OH (M = 46) tác dụng với Na dư thu được bao nhiêu mol H₂?
+ANS: 0,05
+E: 0,1/2.
+
 ## Chương 6. Hợp chất carbonyl – Carboxylic acid
 ### Bài 23. Hợp chất carbonyl
+// @soan
+> Mùi quế, mùi vani, nước rửa móng tay: thế giới của nhóm C=O.
+MT: Nắm được: khái niệm, danh pháp; tính chất hóa học, ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, danh pháp
+- HCHO methanal; CH₃CHO ethanal; CH₃COCH₃ propanone.
+LT: 2. Tính chất hóa học, ứng dụng
+- CH₃CHO + 2[Ag(NH₃)₂]OH → CH₃COONH₄ + 2Ag + 3NH₃ + H₂O.
+LT: 3. Ghi nhớ nhanh
+- **Hợp chất carbonyl**: chứa nhóm C=O: aldehyde (–CHO), ketone (C–CO–C).
+- **Phản ứng khử**: với NaBH₄: aldehyde → alcohol bậc I; ketone → alcohol bậc II.
+- **Oxi hóa aldehyde**: thuốc thử Tollens tạo Ag; Cu(OH)₂/OH⁻ tạo Cu₂O đỏ gạch.
+- **Phản ứng tạo iodoform**: hợp chất có nhóm CH₃CO–.
+- **Formaldehyde**: dung dịch formalin 37 – 40%, ngâm xác, độc.
+- **Acetone**: dung môi hòa tan sơn.
+HINH: 11-khtn/hhb23-1.svg | Tóm tắt bằng hình: Hợp chất carbonyl, Phản ứng khử, Oxi hóa aldehyde, Phản ứng tạo iodoform, Formaldehyde, Acetone.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Phân biệt CH₃CHO và CH₃COCH₃.
+B: Dùng thuốc thử Tollens.
+KQ: CH₃CHO tạo lớp bạc sáng.
+GN: Hợp chất carbonyl: chứa nhóm C=O: aldehyde (–CHO), ketone (C–CO–C).
+GN: Phản ứng khử: với NaBH₄: aldehyde → alcohol bậc I; ketone → alcohol bậc II.
+GN: Oxi hóa aldehyde: thuốc thử Tollens tạo Ag; Cu(OH)₂/OH⁻ tạo Cu₂O đỏ gạch.
+Q: mc | Chất tham gia phản ứng tráng bạc là
+A) HCHO *
+B) CH₃COCH₃
+C) C₂H₅OH
+D) CH₃COOH
+E: Aldehyde.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phản ứng tạo iodoform | hợp chất có nhóm CH₃CO–
+2) Oxi hóa aldehyde | thuốc thử Tollens tạo Ag; Cu(OH)₂/OH⁻ tạo Cu₂O đỏ gạch
+3) Hợp chất carbonyl | chứa nhóm C=O: aldehyde (–CHO), ketone (C–CO–C)
+4) Acetone | dung môi hòa tan sơn
+5) Formaldehyde | dung dịch formalin 37 – 40%, ngâm xác, độc
+E: Phản ứng tạo iodoform – hợp chất có nhóm CH₃CO–; Oxi hóa aldehyde – thuốc thử Tollens tạo Ag; Cu(OH)₂/OH⁻ tạo Cu₂O đỏ gạch; Hợp chất carbonyl – chứa nhóm C=O: aldehyde (–CHO), ketone (C–CO–C); Acetone – dung môi hòa tan sơn; Formaldehyde – dung dịch formalin 37 – 40%, ngâm xác, độc.
+Q: tf | Đúng hay sai?
+a) Hợp chất carbonyl: chứa nhóm C=O: aldehyde (–CHO), ketone (C–CO–C). | Đ
+b) Phản ứng khử: hợp chất có nhóm CH₃CO–. | S
+c) Phản ứng tạo iodoform: hợp chất có nhóm CH₃CO–. | Đ
+d) Oxi hóa aldehyde: hợp chất có nhóm CH₃CO–. | S
+E: Sửa lại – Phản ứng khử: với NaBH₄: aldehyde → alcohol bậc I; ketone → alcohol bậc II; Oxi hóa aldehyde: thuốc thử Tollens tạo Ag; Cu(OH)₂/OH⁻ tạo Cu₂O đỏ gạch.
+Q: sa | 0,1 mol CH₃CHO tráng bạc hoàn toàn tạo bao nhiêu mol Ag?
+ANS: 0,2
+E: Mỗi nhóm –CHO tạo 2 Ag.
+
 ### Bài 24. Carboxylic acid
+// @soan
+> Vị chua của me, chanh, sữa chua, và nọc kiến đều là carboxylic acid.
+MT: Nắm được: khái niệm, danh pháp; tính chất hóa học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm, danh pháp
+- HCOOH methanoic; CH₃COOH ethanoic; no, đơn chức, mạch hở: CₙH₂ₙO₂.
+HINH: 11-khtn/hhb24-1.svg | Sắp xếp theo nhiệt độ sôi tăng dần.
+LT: 2. Tính chất hóa học
+- 2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + CO₂ + H₂O.
+LT: 3. Ghi nhớ nhanh
+- **Carboxylic acid**: nhóm –COOH liên kết với gốc hydrocarbon hoặc H.
+- **Nhiệt độ sôi**: cao hơn alcohol tương ứng nhờ liên kết hydrogen dạng dimer.
+- **Tính acid yếu**: làm đỏ quỳ tím, tác dụng với kim loại, base, muối carbonate.
+- **Ester hóa**: RCOOH + R'OH ⇌ RCOOR' + H₂O (H₂SO₄ đặc).
+- **Điều chế**: lên men giấm, oxi hóa alkane.
+- **Tên thường**: formic (kiến), acetic (giấm), citric (chanh).
+HINH: 11-khtn/hhb24-2.svg | Tóm tắt bằng hình: Carboxylic acid, Nhiệt độ sôi, Tính acid yếu, Ester hóa, Điều chế, Tên thường.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đun 6 g CH₃COOH với C₂H₅OH dư (H = 60%) thu được bao nhiêu gam ester (M = 88)?
+B: n acid = 0,1 mol; n ester = 0,06 mol.
+B: 0,06·88.
+KQ: 5,28 g.
+GN: Carboxylic acid: nhóm –COOH liên kết với gốc hydrocarbon hoặc H.
+GN: Nhiệt độ sôi: cao hơn alcohol tương ứng nhờ liên kết hydrogen dạng dimer.
+GN: Tính acid yếu: làm đỏ quỳ tím, tác dụng với kim loại, base, muối carbonate.
+Q: mc | Chất làm quỳ tím hóa đỏ là
+A) C₂H₅OH
+B) HCOOH *
+C) C₆H₅OH
+D) CH₃CHO
+E: Carboxylic acid.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhiệt độ sôi | cao hơn alcohol tương ứng nhờ liên kết hydrogen dạng dimer
+2) Tính acid yếu | làm đỏ quỳ tím, tác dụng với kim loại, base, muối carbonate
+3) Điều chế | lên men giấm, oxi hóa alkane
+4) Carboxylic acid | nhóm –COOH liên kết với gốc hydrocarbon hoặc H
+5) Tên thường | formic (kiến), acetic (giấm), citric (chanh)
+E: Nhiệt độ sôi – cao hơn alcohol tương ứng nhờ liên kết hydrogen dạng dimer; Tính acid yếu – làm đỏ quỳ tím, tác dụng với kim loại, base, muối carbonate; Điều chế – lên men giấm, oxi hóa alkane; Carboxylic acid – nhóm –COOH liên kết với gốc hydrocarbon hoặc H; Tên thường – formic (kiến), acetic (giấm), citric (chanh).
+Q: tf | Đúng hay sai?
+a) Tên thường: lên men giấm, oxi hóa alkane. | S
+b) Điều chế: RCOOH + R'OH ⇌ RCOOR' + H₂O (H₂SO₄ đặc). | S
+c) Tính acid yếu: làm đỏ quỳ tím, tác dụng với kim loại, base, muối carbonate. | Đ
+d) Ester hóa: RCOOH + R'OH ⇌ RCOOR' + H₂O (H₂SO₄ đặc). | Đ
+E: Sửa lại – Tên thường: formic (kiến), acetic (giấm), citric (chanh); Điều chế: lên men giấm, oxi hóa alkane.
+Q: sa | 0,2 mol CH₃COOH tác dụng với Na₂CO₃ dư tạo bao nhiêu mol CO₂?
+ANS: 0,1
+E: 2 acid tạo 1 CO₂.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp theo nhiệt độ sôi tăng dần:
+1) C₂H₆
+2) CH₃CHO
+3) C₂H₅OH
+4) CH₃COOH
+E: Alkane < aldehyde < alcohol < acid.
+
 ### Bài 25. Ôn tập chương 6
+// @soan
+> Hệ thống hợp chất carbonyl và carboxylic acid.
+MT: Hệ thống hóa kiến thức: hợp chất carbonyl; carboxylic acid.
+MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
+LT: 1. Hợp chất carbonyl
+- **Hợp chất carbonyl**: chứa nhóm C=O: aldehyde (–CHO), ketone (C–CO–C).
+- **Phản ứng khử**: với NaBH₄: aldehyde → alcohol bậc I; ketone → alcohol bậc II.
+- **Oxi hóa aldehyde**: thuốc thử Tollens tạo Ag; Cu(OH)₂/OH⁻ tạo Cu₂O đỏ gạch.
+- **Phản ứng tạo iodoform**: hợp chất có nhóm CH₃CO–.
+- **Formaldehyde**: dung dịch formalin 37 – 40%, ngâm xác, độc.
+HINH: 11-khtn/hhb25-1.svg | Tóm tắt bằng hình: Hợp chất carbonyl, Phản ứng khử, Oxi hóa aldehyde, Phản ứng tạo iodoform, Formaldehyde, Acetone.
+LT: 2. Carboxylic acid
+- **Carboxylic acid**: nhóm –COOH liên kết với gốc hydrocarbon hoặc H.
+- **Nhiệt độ sôi**: cao hơn alcohol tương ứng nhờ liên kết hydrogen dạng dimer.
+- **Tính acid yếu**: làm đỏ quỳ tím, tác dụng với kim loại, base, muối carbonate.
+- **Ester hóa**: RCOOH + R'OH ⇌ RCOOR' + H₂O (H₂SO₄ đặc).
+- **Điều chế**: lên men giấm, oxi hóa alkane.
+HINH: 11-khtn/hhb25-2.svg | Tóm tắt bằng hình: Carboxylic acid, Nhiệt độ sôi, Tính acid yếu, Ester hóa, Điều chế, Tên thường.
+DB: Dạng 1. Hợp chất carbonyl
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Carboxylic acid
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+VD: Phân biệt CH₃CHO và CH₃COCH₃.
+B: Dùng thuốc thử Tollens.
+KQ: CH₃CHO tạo lớp bạc sáng.
+VD: Đun 6 g CH₃COOH với C₂H₅OH dư (H = 60%) thu được bao nhiêu gam ester (M = 88)?
+B: n acid = 0,1 mol; n ester = 0,06 mol.
+B: 0,06·88.
+KQ: 5,28 g.
+GN: Hợp chất carbonyl: chứa nhóm C=O: aldehyde (–CHO), ketone (C–CO–C).
+GN: Carboxylic acid: nhóm –COOH liên kết với gốc hydrocarbon hoặc H.
+Q: mc | Chất tham gia phản ứng tráng bạc là
+A) HCHO *
+B) CH₃COCH₃
+C) C₂H₅OH
+D) CH₃COOH
+E: Aldehyde.
+Q: tf | Đúng hay sai?
+a) Tên thường: lên men giấm, oxi hóa alkane. | S
+b) Điều chế: RCOOH + R'OH ⇌ RCOOR' + H₂O (H₂SO₄ đặc). | S
+c) Tính acid yếu: làm đỏ quỳ tím, tác dụng với kim loại, base, muối carbonate. | Đ
+d) Ester hóa: RCOOH + R'OH ⇌ RCOOR' + H₂O (H₂SO₄ đặc). | Đ
+E: Sửa lại – Tên thường: formic (kiến), acetic (giấm), citric (chanh); Điều chế: lên men giấm, oxi hóa alkane.
+Q: sa | 0,1 mol CH₃CHO tráng bạc hoàn toàn tạo bao nhiêu mol Ag?
+ANS: 0,2
+E: Mỗi nhóm –CHO tạo 2 Ag.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhiệt độ sôi | cao hơn alcohol tương ứng nhờ liên kết hydrogen dạng dimer
+2) Tính acid yếu | làm đỏ quỳ tím, tác dụng với kim loại, base, muối carbonate
+3) Điều chế | lên men giấm, oxi hóa alkane
+4) Carboxylic acid | nhóm –COOH liên kết với gốc hydrocarbon hoặc H
+5) Tên thường | formic (kiến), acetic (giấm), citric (chanh)
+E: Nhiệt độ sôi – cao hơn alcohol tương ứng nhờ liên kết hydrogen dạng dimer; Tính acid yếu – làm đỏ quỳ tím, tác dụng với kim loại, base, muối carbonate; Điều chế – lên men giấm, oxi hóa alkane; Carboxylic acid – nhóm –COOH liên kết với gốc hydrocarbon hoặc H; Tên thường – formic (kiến), acetic (giấm), citric (chanh).
+Q: mc | Chất làm quỳ tím hóa đỏ là
+A) C₂H₅OH
+B) HCOOH *
+C) C₆H₅OH
+D) CH₃CHO
+E: Carboxylic acid.
+Q: sa | 0,2 mol CH₃COOH tác dụng với Na₂CO₃ dư tạo bao nhiêu mol CO₂?
+ANS: 0,1
+E: 2 acid tạo 1 CO₂.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp theo nhiệt độ sôi tăng dần:
+1) C₂H₆
+2) CH₃CHO
+3) C₂H₅OH
+4) CH₃COOH
+E: Alkane < aldehyde < alcohol < acid.
+Q: tf | Đúng hay sai?
+a) Hợp chất carbonyl: chứa nhóm C=O: aldehyde (–CHO), ketone (C–CO–C). | Đ
+b) Phản ứng khử: hợp chất có nhóm CH₃CO–. | S
+c) Phản ứng tạo iodoform: hợp chất có nhóm CH₃CO–. | Đ
+d) Oxi hóa aldehyde: hợp chất có nhóm CH₃CO–. | S
+E: Sửa lại – Phản ứng khử: với NaBH₄: aldehyde → alcohol bậc I; ketone → alcohol bậc II; Oxi hóa aldehyde: thuốc thử Tollens tạo Ag; Cu(OH)₂/OH⁻ tạo Cu₂O đỏ gạch.

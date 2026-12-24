@@ -1,0 +1,274 @@
+F 10-khtn|Vật lí 10
+B 1|Từ chiếc la bàn đến vệ tinh, từ bóng đèn đến lò phản ứng hạt nhân: vật lí ở khắp nơi.
+K Đối tượng nghiên cứu~các dạng vận động của vật chất và năng lượng~⚛️;Mục tiêu~khám phá quy luật tổng quát nhất chi phối sự vận động của vật chất, năng lượng~🎯;Phương pháp thực nghiệm~dùng thí nghiệm để kiểm tra giả thuyết, phát hiện quy luật~🧪;Phương pháp mô hình~dùng mô hình vật chất, lí thuyết, toán học để tìm hiểu đối tượng~🌐;Ảnh hưởng của vật lí~thúc đẩy bốn cuộc cách mạng công nghiệp~🏭
+L Đối tượng, mục tiêu của vật lí::Vật lí là môn khoa học tự nhiên nghiên cứu **vật chất, năng lượng** và sự vận động của chúng.//Quá trình phát triển: tiền vật lí → vật lí **cổ điển** → vật lí **hiện đại**.
+L Phương pháp nghiên cứu::**Phương pháp thực nghiệm** (Galilei) và **phương pháp mô hình**.
+O Các bước của phương pháp thực nghiệm:|Xác định vấn đề cần nghiên cứu;Quan sát, thu thập thông tin;Đưa ra dự đoán;Thí nghiệm kiểm tra dự đoán;Kết luận|Nếu dự đoán sai thì đưa ra dự đoán mới.
+M Quả địa cầu trong phòng học là loại mô hình|vật chất;lí thuyết;toán học;không phải mô hình|Vật thu nhỏ của Trái Đất.
+M Nhà bác học được coi là ông tổ của phương pháp thực nghiệm trong vật lí là|Galilei;Aristotle;Einstein;Ampère|Thí nghiệm về sự rơi.
+S Cuộc cách mạng công nghiệp lần thứ nhất gắn với sự ra đời của máy gì?|máy hơi nước / động cơ hơi nước|James Watt cải tiến năm 1765.
+B 2|Phòng thí nghiệm có điện cao thế, tia laser, nhiệt độ cao: an toàn là trên hết.
+K Đọc hướng dẫn~trước khi sử dụng thiết bị thí nghiệm~📖;Kiểm tra điện áp~đúng định mức, tắt công tắc trước khi cắm, tháo~🔌;Kính, găng tay~khi làm việc với vật nóng, tia laser, hóa chất~🥽;Biển cảnh báo~tam giác vàng viền đen: cảnh báo nguy hiểm~⚠️;Khi có cháy do điện~ngắt nguồn điện, không dùng nước dập lửa~🧯
+L Sử dụng các thiết bị thí nghiệm::Kiểm tra kí hiệu DC (một chiều), AC (xoay chiều), “+”, “−”, giới hạn đo. Không **nhìn trực tiếp vào tia laser**.
+L Quy tắc an toàn::Chỉ làm thí nghiệm khi **giáo viên cho phép**; sắp xếp gọn gàng; bỏ chất thải đúng nơi quy định.
+O Khi thấy bạn bị điện giật trong phòng thực hành:|Ngắt ngay nguồn điện;Dùng vật cách điện tách nạn nhân khỏi nguồn điện nếu chưa ngắt được;Gọi giáo viên, gọi 115;Hô hấp nhân tạo nếu nạn nhân ngừng thở|Không chạm trực tiếp vào nạn nhân khi chưa ngắt điện.
+M Kí hiệu “AC” trên thiết bị có nghĩa là|dòng điện xoay chiều;dòng điện một chiều;cực dương;nối đất|DC là dòng một chiều.
+M Đám cháy do chập điện không được dập bằng|nước;bình CO₂;cát khô;bình bột|Nước dẫn điện, gây điện giật.
+S Chùm tia nào không được nhìn trực tiếp vì gây hại mắt: tia laser hay ánh sáng phản xạ từ giấy trắng?|tia laser / laser|Tia laser có năng lượng tập trung cao.
+B 3|Đo 5 lần cho 5 kết quả khác nhau, vậy giá trị nào mới đúng?
+K Phép đo trực tiếp~đọc kết quả ngay trên dụng cụ đo~📏;Phép đo gián tiếp~tính qua công thức từ các đại lượng đo trực tiếp~🧮;Sai số hệ thống~do dụng cụ, có tính quy luật, lặp lại~⚙️;Sai số ngẫu nhiên~do thao tác, điều kiện môi trường; giảm bằng cách đo nhiều lần~🎲;Sai số tỉ đối~δA = ΔA/Ā·100%~💯;Ghi kết quả~A = Ā ± ΔA~✍️
+L Các loại sai số::Giá trị trung bình **Ā = (A₁ + … + Aₙ)/n**; sai số tuyệt đối trung bình cộng thêm sai số dụng cụ: **ΔA = ΔĀ + ΔA_dc** (ΔA_dc thường bằng **nửa** độ chia nhỏ nhất).
+L Sai số của phép đo gián tiếp::Tổng, hiệu: cộng **sai số tuyệt đối**. Tích, thương: cộng **sai số tỉ đối**.
+V Đo s = 1,20 ± 0,02 (m), t = 2,00 ± 0,04 (s). Tính v và sai số.|v = 0,60 m/s; δv = 0,02/1,20 + 0,04/2,00 ≈ 1,67% + 2% = 3,67%.//Δv = 0,60·3,67% ≈ 0,02.|v = 0,60 ± 0,02 (m/s).|abs((.02/1.2+.04/2)*.6-.022)<1e-3
+Y 2|a:190..210 ; b:190..210 ; c:190..210 ; ?(a+b+c)%3==0 and len({a,b,c})==3|Ba lần đo chiều dài được {a/10}; {b/10}; {c/10} (cm). Tính giá trị trung bình (cm).|(a+b+c)/30|({a/10} + {b/10} + {c/10})/3 = {(a+b+c)/30}.
+M Thước có độ chia nhỏ nhất 1 mm thì sai số dụng cụ thường lấy là|0,5 mm;1 mm;2 mm;0,1 mm|Nửa độ chia nhỏ nhất.
+S Phép đo có Ā = 50 cm, ΔA = 0,5 cm. Tính sai số tỉ đối (%).|1|0,5/50 = 1%.|.5/50==.01
+B 4|Đi một vòng quanh hồ rồi về chỗ cũ: quãng đường thì dài mà độ dịch chuyển bằng 0!
+K Quãng đường s~độ dài đường đi, luôn không âm~🛣️;Độ dịch chuyển d⃗~vectơ nối vị trí đầu với vị trí cuối~➡️;Chất điểm~vật có kích thước rất nhỏ so với độ dài đường đi~⏺️;Hệ quy chiếu~hệ tọa độ gắn với vật mốc và đồng hồ đo thời gian~🧭;Khi nào d = s~chuyển động thẳng và không đổi chiều~🟰
+L Vị trí của vật chuyển động::Xác định nhờ **hệ tọa độ** gắn với vật làm mốc; thêm mốc thời gian và đồng hồ ta có **hệ quy chiếu**.
+L Độ dịch chuyển và quãng đường::Độ dịch chuyển cho biết **khoảng cách và hướng** thay đổi vị trí. Tổng hợp độ dịch chuyển theo **quy tắc cộng vectơ**.
+D hh('A130,200 B450,200 C450,50','AB BC AC',g='ABC',dam='AC',t='4 km (đông)@290,225;3 km (bắc)@520,130;d = 5 km@265,115')|Đi 4 km về phía đông rồi 3 km về phía bắc: s = 7 km, d = 5 km.
+V Người đi 6 km về phía đông rồi 8 km về phía bắc. Tính s và d.|s = 6 + 8 = 14 km.//d = √(36 + 64) = 10 km.|14 km; 10 km (hướng đông – bắc).|36+64==100
+Y 2|a:3..20 ; b:2..19 ; ?a>b|Một xe đi {a} km về phía bắc rồi quay lại đi {b} km về phía nam. Tính độ lớn độ dịch chuyển (km).|a-b|d = {a} − {b} = {a-b} (km), hướng bắc.
+M Vật bơi từ đầu này sang đầu kia bể 50 m rồi quay về chỗ cũ. Khi đó|s = 100 m, d = 0;s = 0, d = 100 m;s = d = 100 m;s = d = 0|Vị trí cuối trùng vị trí đầu.
+S Tàu hỏa dài 200 m đi từ Hà Nội đến Vinh có thể coi là chất điểm không? (có/không)|có|Kích thước rất nhỏ so với quãng đường khoảng 300 km.
+B 5|Đồng hồ xe chỉ 60 km/h – đó là tốc độ hay vận tốc?
+K Tốc độ trung bình~v = s/t~🏁;Tốc độ tức thời~tốc độ tại một thời điểm, hiện trên tốc kế~⏱️;Vận tốc trung bình~v⃗ = d⃗/t, là đại lượng vectơ~➡️;Tổng hợp vận tốc~v⃗₁₃ = v⃗₁₂ + v⃗₂₃~➕;Vận tốc tức thời~vận tốc trung bình tính trong khoảng thời gian rất nhỏ~🔍
+L Tốc độ::Đại lượng **vô hướng**, cho biết chuyển động nhanh hay chậm. 1 m/s = **3,6 km/h**.
+L Vận tốc::Đại lượng **vectơ**, cho biết nhanh hay chậm và **hướng**. Công thức cộng vận tốc: **v⃗₁₃ = v⃗₁₂ + v⃗₂₃**.
+V Thuyền chạy 14 km/h so với nước, nước chảy 4 km/h. Tính vận tốc thuyền so với bờ khi xuôi và ngược dòng.|Xuôi dòng: 14 + 4 = 18. Ngược dòng: 14 − 4 = 10.|18 km/h; 10 km/h.
+Y 1|v:5,10,15,20,25,30|Đổi {v} m/s sang km/h.|v*18/5|{v} · 3,6 = {v*18//5} (km/h).
+Y 1|a:12..30 ; b:2..8|Ca nô chạy {a} km/h so với nước, nước chảy {b} km/h. Tính tốc độ ca nô so với bờ khi ngược dòng (km/h).|a-b|{a} − {b} = {a-b}.
+M Số chỉ của tốc kế trên xe máy là|tốc độ tức thời;tốc độ trung bình;vận tốc trung bình;quãng đường|Tại thời điểm quan sát.
+S Người đi 3 km về phía đông rồi 4 km về phía bắc trong 1 giờ. Tính độ lớn vận tốc trung bình (km/h).|5|d = 5 km, t = 1 h.
+B 6|Làm sao đo được tốc độ của viên bi lăn chỉ trong một phần trăm giây?
+K Đồng hồ đo thời gian hiện số~đo chính xác đến 0,001 s~⏲️;Cổng quang điện~cảm biến nhận biết vật chắn đi qua~🚪;Tốc độ trung bình~v = s/t giữa hai cổng quang~📏;Tốc độ tức thời~v = d/t với d là đường kính viên bi, t là thời gian chắn cổng quang~🎯;Bấm giây~đơn giản, rẻ nhưng sai số lớn do phản xạ người bấm~👆
+L Dụng cụ::Máng nghiêng, viên bi, thước, **đồng hồ hiện số**, **hai cổng quang điện**.
+L Cách đo::MODE **A ↔ B**: đo thời gian giữa hai cổng (tốc độ trung bình). MODE **A hoặc B**: đo thời gian chắn một cổng (tốc độ tức thời).
+O Đo tốc độ trung bình của viên bi trên máng:|Nối hai cổng quang với đồng hồ, chọn MODE A ↔ B;Đo quãng đường s giữa hai cổng;Thả viên bi, đọc thời gian t;Tính v = s/t, lặp lại nhiều lần|Lấy giá trị trung bình và tính sai số.
+V Viên bi đường kính 2,0 cm chắn cổng quang trong 0,025 s. Tính tốc độ tức thời.|v = 0,020/0,025.|0,8 m/s.|abs(.02/.025-.8)<1e-9
+Y 2|s:20,30,40,50,60 ; t:2,4,5,8|Khoảng cách giữa hai cổng quang là {s} cm, đồng hồ chỉ {t/10} s. Tính tốc độ trung bình (m/s).|s/t/10|v = {s/100}/{t/10} = {s/t/10} (m/s).
+M Để đo tốc độ tức thời của viên bi, quãng đường dùng trong công thức là|đường kính viên bi;khoảng cách hai cổng quang;chiều dài máng;chu vi viên bi|Thời gian chắn sáng ứng với đường kính.
+B 7|Chỉ nhìn đồ thị cũng biết ai chạy nhanh hơn, ai đang đứng yên, ai quay lại.
+K Đồ thị d – t~biểu diễn sự phụ thuộc của độ dịch chuyển vào thời gian~📈;Đường thẳng xiên~vật chuyển động thẳng đều~↗️;Độ dốc~bằng vận tốc: v = Δd/Δt~📐;Đường nằm ngang~vật đứng yên~➖;Dốc xuống~vật chuyển động theo chiều âm~↘️
+L Chuyển động thẳng đều::**d = v·t** (gốc tọa độ, gốc thời gian tại lúc xuất phát).
+D hh('O110,200 x560,200 y110,15 A230,80 B350,80 C470,200','Ox Oy OA AB BC',dam='OA AB BC',t='2 h@230,222;4 h@350,222;6 h@470,222;80 km@72,85')|Vật đi 80 km trong 2 giờ đầu, nghỉ 2 giờ, rồi quay về trong 2 giờ.
+L Vận tốc và đồ thị::Vận tốc có giá trị bằng **hệ số góc (độ dốc)** của đường biểu diễn.
+V Dựa vào đồ thị trên, tính vận tốc trong từng giai đoạn.|0 – 2 h: 80/2 = 40 km/h.//2 – 4 h: 0.//4 – 6 h: −80/2 = −40 km/h.|40 km/h; 0; −40 km/h.
+Y 2|v:5..60 ; t:2..6|Đồ thị d – t là đoạn thẳng đi qua gốc O và điểm (t = {t} h; d = {v*t} km). Tính vận tốc (km/h).|v|{v*t}/{t} = {v} (km/h).
+M Đồ thị d – t của vật đứng yên là|đường thẳng song song với trục thời gian;đường thẳng dốc lên;đường thẳng dốc xuống;đường cong|d không đổi.
+S Trên đồ thị d – t, đường biểu diễn càng dốc thì vật chuyển động càng nhanh hay chậm?|nhanh|Độ dốc bằng vận tốc.
+B 8|Xe đua tăng tốc từ 0 lên 100 km/h chỉ trong 3 giây: đại lượng nào diễn tả điều đó?
+K Chuyển động biến đổi~vận tốc thay đổi theo thời gian~🔄;Gia tốc a⃗~a⃗ = Δv⃗/Δt, đơn vị m/s²~🚀;Nhanh dần~a⃗ cùng chiều v⃗ (a·v > 0)~⏩;Chậm dần~a⃗ ngược chiều v⃗ (a·v < 0)~⏪;Ý nghĩa~cho biết vận tốc thay đổi nhanh hay chậm~📊
+L Gia tốc::**a = (v − v₀)/Δt**. Gia tốc là đại lượng **vectơ**.
+L Dấu của gia tốc::Chọn chiều dương là chiều chuyển động: a > 0 nhanh dần, a < 0 chậm dần.
+V Ô tô tăng tốc từ 5 m/s lên 25 m/s trong 8 s. Tính gia tốc.|a = (25 − 5)/8.|2,5 m/s².|(25-5)/8==2.5
+Y 2|u:0..10 ; a:1..5 ; t:2..10|Một vật đang chuyển động với vận tốc {u} m/s thì tăng tốc, sau {t} s đạt {u+a*t} m/s. Tính gia tốc (m/s²).|a|({u+a*t} − {u})/{t} = {a}.
+Y 1|v:10,12,15,18,20 ; t:2,3,4,5 ; ?v%t==0|Xe đang chạy {v} m/s thì hãm phanh, dừng lại sau {t} s. Tính gia tốc (m/s²).|-v//t|(0 − {v})/{t} = {-v//t}.
+M Vật chuyển động chậm dần khi|a⃗ ngược chiều v⃗;a⃗ cùng chiều v⃗;a⃗ = 0⃗;a > 0 trong mọi trường hợp|Tích a·v < 0.
+B 10|Thả rơi chiếc lông chim và viên bi trong chân không: chúng chạm đất cùng lúc!
+K Rơi tự do~chuyển động chỉ dưới tác dụng của trọng lực~⬇️;Phương, chiều~thẳng đứng, từ trên xuống~📏;Gia tốc rơi tự do g~khoảng 9,8 m/s², như nhau với mọi vật tại cùng một nơi~🌍;Vận tốc~v = g·t~⏱️;Quãng đường~s = ½·g·t²~📐;Liên hệ~v² = 2·g·s~🔗
+L Sự rơi trong không khí và sự rơi tự do::Vật rơi nhanh chậm khác nhau do **lực cản không khí**. Khi lực cản **không đáng kể** so với trọng lượng, coi là rơi tự do.
+L Đặc điểm và công thức::Là chuyển động **thẳng nhanh dần đều** với v₀ = 0, a = g.
+V Vật rơi tự do từ độ cao 45 m (g = 10 m/s²). Tính thời gian rơi và vận tốc chạm đất.|t = √(2h/g) = √9 = 3 s.//v = gt = 30 m/s.|3 s; 30 m/s.|sqrt(2*45/10)==3
+Y 2|t:1..8|Vật rơi tự do trong {t} s (g = 10 m/s²). Tính quãng đường rơi (m).|5*t*t|½ · 10 · {t*t} = {5*t*t}.
+Y 1|t:1..9|Tính vận tốc (m/s) của vật rơi tự do sau {t} s (g = 10 m/s²).|10*t|v = 10 · {t} = {10*t}.
+M Vật nào có thể coi là rơi tự do trong không khí?|Viên bi thép thả từ độ cao 2 m;Chiếc lá rụng;Tờ giấy phẳng;Người nhảy dù đã mở dù|Lực cản rất nhỏ so với trọng lượng.
+S Vật rơi tự do, quãng đường đi được trong giây thứ hai là bao nhiêu mét (g = 10 m/s²)?|15|s₂ − s₁ = 20 − 5 = 15.
+B 11|Chỉ với một trụ thép rơi và hai cổng quang, bạn đo được sức hút của Trái Đất.
+K Trụ thép~vật rơi, lực cản không khí nhỏ~🔩;Cổng quang điện E~dừng đồng hồ khi vật đi qua~🚪;Nam châm điện N~giữ và thả vật~🧲;Công thức~g = 2s/t²~🧮;Giảm sai số~đo nhiều lần, thay đổi s, chỉnh giá đỡ thẳng đứng~✅
+L Thiết kế phương án::Vật rơi tự do không vận tốc đầu: **g = 2s/t²**. Đo s bằng thước, đo t bằng đồng hồ hiện số.
+L Xử lí kết quả::Lập bảng, tính **ḡ** và **Δg**; δg = δs + 2δt.
+O Đo gia tốc rơi tự do:|Lắp giá đỡ thẳng đứng, nối nam châm và cổng quang với đồng hồ;Đặt trụ thép tiếp xúc nam châm, đo quãng đường s;Ngắt nam châm cho vật rơi, đọc thời gian t;Tính g = 2s/t² rồi lấy trung bình|Đo lại với nhiều giá trị s.
+V Đo được s = 0,800 m, t = 0,404 s. Tính g.|g = 2·0,8/0,404².|≈ 9,80 m/s².|abs(1.6/.404**2-9.80)<.01
+M Để giảm ảnh hưởng của lực cản không khí nên chọn vật|nhỏ, nặng;to, nhẹ;dạng tấm phẳng;xốp|Lực cản nhỏ so với trọng lượng.
+S Vì g = 2s/t² nên δg = δs + k·δt. Tìm k.|2|Lũy thừa bậc 2 của t.
+B 12|Quả bóng rổ, viên đạn pháo, dòng nước phun: đường cong tuyệt đẹp gọi là parabol.
+K Phân tích chuyển động~thành hai thành phần độc lập: theo Ox và Oy~✂️;Ném ngang – theo Ox~chuyển động thẳng đều: x = v₀·t~➡️;Ném ngang – theo Oy~rơi tự do: y = ½·g·t²~⬇️;Thời gian rơi~t = √(2h/g), không phụ thuộc v₀~⏱️;Tầm xa ném ngang~L = v₀·√(2h/g)~🎯;Ném xiên~tầm xa lớn nhất khi góc ném 45° (bỏ qua lực cản, cùng độ cao)~📐
+L Chuyển động ném ngang::Quỹ đạo là một nhánh **parabol**.
+D dothi([('-x**2/8+5' if True else '','quỹ đạo ném ngang','lam')],0,8,0,6,[(0,5,''),(2,4.5,''),(4,3,''),(6,.5,'')])|Theo phương ngang vật đi đều, theo phương thẳng đứng vật rơi nhanh dần.
+L Chuyển động ném xiên::Vận tốc đầu v₀, góc α: tầm cao **H = v₀²sin²α/(2g)**; tầm xa **L = v₀²sin 2α/g**.
+V Ném ngang vật từ độ cao 20 m với v₀ = 15 m/s (g = 10 m/s²). Tính thời gian rơi và tầm xa.|t = √(40/10) = 2 s.//L = 15·2 = 30 m.|2 s; 30 m.|sqrt(4)*15==30
+Y 2|t:1..5 ; v:5..30|Một vật được ném ngang với tốc độ {v} m/s từ độ cao {5*t*t} m (g = 10 m/s²). Tính tầm xa (m).|v*t|t = √(2 · {5*t*t}/10) = {t} s; L = {v} · {t} = {v*t}.
+M Từ cùng độ cao, một viên bi thả rơi, một viên bi ném ngang cùng lúc. Bỏ qua lực cản thì|hai viên chạm đất cùng lúc;viên thả rơi chạm trước;viên ném ngang chạm trước;tùy khối lượng|Thời gian rơi chỉ phụ thuộc h và g.
+S Với cùng tốc độ ném xiên từ mặt đất, góc nào cho tầm xa lớn nhất (độ)?|45|sin 2α = 1.
+B 13|Chiếc đèn treo bằng hai sợi dây đứng yên vì các lực tác dụng lên nó cân bằng.
+K Tổng hợp lực~thay các lực tác dụng đồng thời bằng một lực có tác dụng giống hệt~➕;Quy tắc hình bình hành~hợp lực là đường chéo của hình bình hành tạo bởi hai lực đồng quy~▱;Phân tích lực~thay một lực bằng hai lực thành phần~✂️;Điều kiện cân bằng~F⃗₁ + F⃗₂ + … = 0⃗~⚖️;Độ lớn hợp lực~∣F₁ − F₂∣ ≤ F ≤ F₁ + F₂~📏
+L Tổng hợp lực đồng quy::**F² = F₁² + F₂² + 2F₁F₂cos α** (α là góc giữa hai lực).
+D hh('O150,180 A420,180 B230,60 C500,60','OA OB OC AC- BC-',dam='OC',t='F₁@300,205;F₂@170,110;F@330,108')|Hợp lực F là đường chéo của hình bình hành có hai cạnh là F₁ và F₂.
+L Phân tích lực, cân bằng lực::Trên mặt phẳng nghiêng góc α, trọng lực phân tích thành **P_x = P·sin α** (dọc dốc) và **P_y = P·cos α** (ép vào mặt dốc).
+V Hai lực vuông góc F₁ = 9 N, F₂ = 12 N. Tính hợp lực.|F = √(81 + 144).|15 N.|81+144==225
+Y 1|t:0,1,2 ; k:1..5 ; a:=[3,5,8][t]*k ; b:=[4,12,15][t]*k|Hai lực vuông góc với nhau có độ lớn {a} N và {b} N. Tính độ lớn hợp lực (N).|[5,13,17][t]*k|√({a*a} + {b*b}) = {[5,13,17][t]*k}.
+M Hợp lực của hai lực 6 N và 8 N không thể có độ lớn|15 N;14 N;2 N;10 N|2 ≤ F ≤ 14.
+S Vật nặng P = 20 N trên mặt phẳng nghiêng 30°. Tính thành phần trọng lực dọc theo mặt nghiêng (N).|10|20·sin 30° = 10.
+B 14|Xe phanh gấp, người ngả về phía trước. Quán tính đấy!
+K Định luật 1 Newton~hợp lực bằng 0 thì vật giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều~📜;Quán tính~tính chất bảo toàn trạng thái đứng yên hay chuyển động~🚌;Lực~không phải nguyên nhân duy trì chuyển động mà làm thay đổi vận tốc~💡;Dây an toàn~giữ người lại khi xe dừng đột ngột~🎗️
+L Lực và chuyển động::Aristotle cho rằng cần lực để duy trì chuyển động; **Galilei** chứng tỏ điều ngược lại nhờ thí nghiệm máng nghiêng.
+L Định luật 1 Newton và quán tính::Định luật 1 còn gọi là **định luật quán tính**.
+V Vì sao cán búa bị lỏng, người ta gõ mạnh đuôi cán xuống nền?|Cán dừng lại đột ngột, đầu búa tiếp tục chuyển động xuống do quán tính.|Đầu búa ăn sâu vào cán.
+M Khi xe rẽ trái đột ngột, hành khách bị nghiêng về phía|bên phải;bên trái;phía trước;phía sau|Theo quán tính giữ hướng cũ.
+M Vật đang chuyển động mà các lực tác dụng mất đi thì vật|chuyển động thẳng đều;dừng ngay;chậm dần rồi dừng;đổi hướng|Định luật 1 Newton.
+S Đại lượng nào đặc trưng cho mức quán tính của vật?|khối lượng|Khối lượng lớn thì khó thay đổi vận tốc.
+B 15|Cùng một lực đẩy, xe hàng nặng tăng tốc chậm hơn xe rỗng.
+K Định luật 2 Newton~a⃗ = F⃗/m~⚡;Hướng của gia tốc~cùng hướng với lực (hợp lực)~➡️;Khối lượng~đại lượng vô hướng, dương, cộng được, đặc trưng cho mức quán tính~⚖️;Đơn vị lực~1 N = 1 kg·m/s²~🔢
+L Định luật 2 Newton::Gia tốc **tỉ lệ thuận** với lực, **tỉ lệ nghịch** với khối lượng: **F⃗ = m·a⃗** (F⃗ là hợp lực).
+L Khối lượng và quán tính::Vật có khối lượng càng **lớn** thì mức quán tính càng **lớn**.
+V Xe 1 000 kg chịu lực kéo 3 000 N và lực cản 1 000 N. Tính gia tốc.|a = (3 000 − 1 000)/1 000.|2 m/s².|(3000-1000)/1000==2
+Y 2|m:2..20 ; a:1..6|Vật khối lượng {m} kg chịu hợp lực {m*a} N. Tính gia tốc (m/s²).|a|{m*a}/{m} = {a}.
+Y 1|m:2..20 ; a:1..6|Cần hợp lực bao nhiêu niutơn để vật {m} kg có gia tốc {a} m/s²?|m*a|F = {m} · {a} = {m*a} (N).
+M Nếu lực tăng 2 lần, khối lượng giảm 2 lần thì gia tốc|tăng 4 lần;không đổi;tăng 2 lần;giảm 4 lần|a = F/m.
+S Vật 2 kg đang đứng yên chịu lực 10 N. Sau 3 s đạt vận tốc bao nhiêu (m/s)?|15|a = 5; v = 15.
+B 16|Đấm vào tường, tay đau. Vì tường cũng “đấm” lại bạn với lực bằng đúng như thế!
+K Định luật 3 Newton~A tác dụng lên B lực F⃗ thì B tác dụng lên A lực cùng giá, cùng độ lớn, ngược chiều~🤜;Lực và phản lực~luôn xuất hiện thành cặp, đồng thời~👯;Đặt vào hai vật khác nhau~nên không cân bằng nhau~⚖️;Cùng loại~lực là lực hấp dẫn thì phản lực cũng là lực hấp dẫn~🔗;Ứng dụng~đi bộ, bơi, tên lửa phóng~🚀
+L Định luật 3 Newton::**F⃗_AB = −F⃗_BA**.
+L Đặc điểm của lực và phản lực::Phân biệt với **cặp lực cân bằng**: cặp lực cân bằng cùng đặt vào **một vật**.
+V Vì sao khi chèo thuyền ta quạt mái chèo về phía sau mà thuyền tiến lên?|Mái chèo đẩy nước về phía sau.//Nước đẩy lại mái chèo về phía trước.|Nhờ phản lực của nước.
+M Cặp lực và phản lực trong định luật 3 Newton|tác dụng vào hai vật khác nhau;tác dụng vào cùng một vật;có độ lớn khác nhau;cùng chiều|Không cân bằng nhau.
+M Ngựa kéo xe với lực 500 N thì xe kéo lại ngựa lực|500 N;nhỏ hơn 500 N;lớn hơn 500 N;0 N|Bằng nhau về độ lớn.
+S Quyển sách nằm yên trên bàn. Phản lực của trọng lực tác dụng lên sách đặt vào vật nào?|Trái Đất|Sách hút Trái Đất.
+B 17|Dây treo, dây kéo, sức hút của Trái Đất: những lực gặp mỗi ngày.
+K Trọng lực P⃗~lực hấp dẫn do Trái Đất tác dụng lên vật~🌍;Trọng lượng~độ lớn của trọng lực: P = m·g~⚖️;Trọng tâm~điểm đặt của trọng lực~📍;Lực căng dây T⃗~xuất hiện khi dây bị kéo, ngược chiều với lực kéo~🪢;Phân biệt~khối lượng (kg) không đổi, trọng lượng (N) thay đổi theo g~🔁
+L Trọng lực::Phương **thẳng đứng**, chiều hướng về tâm Trái Đất. **P⃗ = m·g⃗**.
+L Lực căng::Lực căng đặt vào vật, có phương **trùng với sợi dây**, hướng về phần giữa sợi dây. Vật treo đứng yên: **T = P**.
+V Đèn nặng 2 kg treo bằng một sợi dây (g = 9,8 m/s²). Tính lực căng.|Đèn cân bằng: T = P = 2·9,8.|19,6 N.|abs(2*9.8-19.6)<1e-9
+Y 2|m:2..60|Tính trọng lượng (N) của vật có khối lượng {m} kg (g = 10 m/s²).|10*m|P = {m} · 10 = {10*m}.
+M Lên Mặt Trăng, đại lượng nào của nhà du hành không đổi?|khối lượng;trọng lượng;trọng lực;cả ba|g trên Mặt Trăng nhỏ hơn 6 lần.
+S Hai dây treo thẳng đứng song song, cùng giữ một vật nặng 100 N, lực căng hai dây bằng nhau. Mỗi dây chịu lực bao nhiêu niutơn?|50|100/2 = 50.
+B 18|Không có ma sát, em không thể bước đi, xe không thể phanh.
+K Ma sát nghỉ~xuất hiện khi vật có xu hướng trượt nhưng chưa trượt~🧍;Ma sát trượt~F_mst = μ·N~🛷;Hệ số ma sát trượt μ~phụ thuộc vật liệu và tình trạng bề mặt tiếp xúc~📊;Không phụ thuộc~diện tích tiếp xúc và tốc độ trượt~❌;Ma sát lăn~nhỏ hơn nhiều so với ma sát trượt~⚙️
+L Lực ma sát nghỉ::Luôn cân bằng với ngoại lực song song mặt tiếp xúc, có **giá trị cực đại**; vật trượt khi ngoại lực vượt giá trị đó.
+L Lực ma sát trượt::**F_mst = μN**, ngược hướng chuyển động. Có lợi: phanh xe, đi lại; có hại: mòn máy, sinh nhiệt.
+V Kéo thùng 50 kg trượt đều trên sàn nằm ngang, μ = 0,2, g = 10 m/s². Tính lực kéo ngang.|N = P = 500 N; F = F_mst = 0,2·500.|100 N.|abs(.2*500-100)<1e-9
+Y 2|m:5,10,20,30,40 ; u:1,2,3,4,5|Vật {m} kg trượt trên mặt sàn nằm ngang, hệ số ma sát trượt {u/10} (g = 10 m/s²). Tính lực ma sát trượt (N).|m*u|N = {10*m} N; F = {u/10} · {10*m} = {m*u}.
+M Hệ số ma sát trượt phụ thuộc vào|vật liệu và tình trạng bề mặt;diện tích tiếp xúc;tốc độ;trọng lượng|Đặc trưng của cặp bề mặt.
+S Đi trên sàn vừa lau ướt dễ ngã vì lực ma sát tăng hay giảm?|giảm|Bề mặt trơn.
+B 19|Cá có thân thuôn, máy bay có cánh cong: tất cả để giảm lực cản, tăng lực nâng.
+K Lực cản của chất lưu~ngược hướng chuyển động của vật trong chất lỏng, chất khí~🌊;Phụ thuộc~hình dạng, kích thước và tốc độ của vật~📊;Dạng khí động học~giảm lực cản: tàu ngầm, xe đua~🏎️;Lực nâng~chất lưu nâng vật chuyển động hoặc đứng yên trong nó: máy bay, khinh khí cầu~✈️;Người nhảy dù~đạt tốc độ giới hạn khi lực cản cân bằng trọng lực~🪂
+L Lực cản của chất lưu::Càng **nhanh**, diện tích cản càng **lớn** thì lực cản càng lớn.
+L Lực nâng của chất lưu::Cánh máy bay cong phía trên tạo **chênh lệch áp suất** nâng máy bay.
+M Vận động viên đua xe đạp cúi rạp người để|giảm lực cản không khí;tăng trọng lượng;tăng ma sát;nhìn rõ đường|Giảm diện tích cản.
+M Khi người nhảy dù rơi đều thì|lực cản cân bằng với trọng lực;không còn trọng lực;lực cản bằng 0;gia tốc bằng g|Hợp lực bằng 0.
+S Khinh khí cầu bay lên nhờ lực nào của không khí?|lực nâng / lực đẩy / lực đẩy Archimedes|Không khí nóng nhẹ hơn không khí xung quanh.
+V Vì sao mùa hè đi thuyền buồm ngược gió rất khó?|Gió tạo lực cản lớn lên cánh buồm, thân thuyền.|Phải đi chéo góc (đi vát) để tận dụng lực nâng của gió.
+B 20|Vẽ lực – chọn trục – viết định luật 2 – giải: bốn bước cho mọi bài toán động lực học.
+K Bước 1~chọn vật khảo sát, vẽ các lực tác dụng~1️⃣;Bước 2~chọn hệ trục tọa độ, chiều dương thường là chiều chuyển động~2️⃣;Bước 3~viết phương trình định luật 2 Newton theo Ox, Oy~3️⃣;Bước 4~giải phương trình, kết hợp công thức động học~4️⃣;Mặt phẳng nghiêng~a = g(sin α − μ·cos α) khi trượt xuống~⛷️
+L Bài toán thuận và nghịch::**Thuận**: biết lực, tìm chuyển động (a, v, s). **Nghịch**: biết chuyển động, tìm lực.
+L Phương pháp::Ox: ΣF_x = m·a; Oy: ΣF_y = 0.
+O Các bước giải bài toán động lực học:|Vẽ hình, biểu diễn các lực;Chọn hệ trục tọa độ;Áp dụng định luật 2 Newton, chiếu lên các trục;Giải và biện luận kết quả|Theo trình tự trong SGK.
+V Kéo thùng 20 kg bằng lực ngang 90 N, μ = 0,3, g = 10 m/s². Tính gia tốc.|N = 200 N, F_mst = 60 N.//a = (90 − 60)/20.|1,5 m/s².|(90-.3*200)/20==1.5
+V Vật trượt không ma sát từ đỉnh dốc nghiêng 30° dài 10 m (g = 10). Tính tốc độ ở chân dốc.|a = g·sin 30° = 5 m/s².//v² = 2·5·10 = 100.|10 m/s.
+Y 2|m:2,4,5,10 ; a:1..4 ; u:1,2,3 ; F:=m*a+u*m|Vật {m} kg được kéo bằng lực ngang {F} N trên sàn có hệ số ma sát trượt {u/10} (g = 10 m/s²). Tính gia tốc (m/s²).|a|F_mst = {u*m} N; a = ({F} − {u*m})/{m} = {a}.
+M Vật trượt đều trên mặt phẳng nằm ngang thì|lực kéo bằng lực ma sát trượt;lực kéo lớn hơn lực ma sát;không có ma sát;gia tốc bằng g|Hợp lực bằng 0.
+B 21|Cờ-lê dài vặn ốc nhẹ hơn; cầu bập bênh thăng bằng khi hai bên “hợp lí”.
+K Moment lực~M = F·d, đơn vị N·m~🔧;Cánh tay đòn d~khoảng cách từ trục quay đến giá của lực~📏;Quy tắc moment~tổng moment làm vật quay cùng chiều kim đồng hồ bằng tổng moment theo chiều ngược lại~⚖️;Ngẫu lực~hai lực song song, ngược chiều, cùng độ lớn: M = F·d~🎡;Điều kiện cân bằng của vật rắn~hợp lực bằng 0 và tổng moment đối với một điểm bất kì bằng 0~✅
+L Moment lực, moment ngẫu lực::Moment đặc trưng cho **tác dụng làm quay** của lực. Vô lăng, tua-vít chịu tác dụng của **ngẫu lực**.
+L Quy tắc moment và cân bằng của vật rắn::**F₁d₁ = F₂d₂** với vật có trục quay cố định.
+V Lực 40 N vuông góc với cờ-lê dài 25 cm. Tính moment.|M = 40·0,25.|10 N·m.|40*.25==10
+Y 2|a:2..9 ; k:2..5 ; P:10,20,40,60 ; ?P*a%k==0|Thanh nhẹ có trục quay ở O. Vật nặng {P} N treo cách O {a*k*5} cm. Cần lực vuông góc bao nhiêu niutơn đặt cách O {a*k*k*5} cm ở phía bên kia để thanh cân bằng?|PS(P,k)|{P} · {a*k*5} = F · {a*k*k*5} ⇒ F = {PS(P,k)}.
+M Đơn vị của moment lực là|N·m;N/m;N;J/s|Lực nhân cánh tay đòn.
+S Ngẫu lực gồm hai lực 5 N, khoảng cách giữa hai giá 0,2 m. Tính moment ngẫu lực (N·m).|1|5·0,2 = 1.
+B 22|Tự tay kiểm chứng quy tắc hình bình hành và quy tắc hợp lực song song.
+K Lực kế, dây cao su~kéo hai lực đồng quy, đánh dấu vị trí nút buộc~🪢;Bảng từ~gắn lực kế, vẽ phương các lực~📋;Kiểm chứng~so sánh hợp lực vẽ theo hình bình hành với lực kế đo một mình~⚖️;Hợp lực song song cùng chiều~F = F₁ + F₂, F₁/F₂ = d₂/d₁~➕
+L Tổng hợp hai lực đồng quy::Kéo dây cao su đến O bằng hai lực kế, rồi bằng **một** lực kế cũng đến O: lực đó là **hợp lực**.
+L Tổng hợp hai lực song song cùng chiều::Treo quả cân ở hai điểm A, B của thanh, tìm điểm O treo tổng khối lượng để thanh có **cùng vị trí**.
+O Thí nghiệm tổng hợp hai lực đồng quy:|Buộc dây cao su, móc hai lực kế kéo nút đến điểm O;Đánh dấu O, phương và độ lớn hai lực;Dùng một lực kế kéo nút đến đúng O, ghi độ lớn và phương;Vẽ hình bình hành và so sánh|Nếu trùng khớp trong phạm vi sai số thì quy tắc đúng.
+V Hai lực song song cùng chiều F₁ = 6 N, F₂ = 4 N, giá cách nhau 50 cm. Xác định hợp lực.|F = 10 N; d₁/d₂ = F₂/F₁ = 4/6; d₁ + d₂ = 50.//d₁ = 20 cm, d₂ = 30 cm.|10 N, cách giá F₁ 20 cm.|6*20==4*30
+M Hợp lực của hai lực song song cùng chiều có độ lớn|F₁ + F₂;F₁ − F₂;√(F₁² + F₂²);F₁·F₂|Cùng chiều nên cộng độ lớn.
+S Hai lực song song cùng chiều bằng nhau, giá cách nhau 40 cm. Giá của hợp lực cách mỗi lực bao nhiêu xăng-ti-mét?|20|Chia đều.
+B 23|Xách túi đi ngang có mỏi tay nhưng trọng lực lại không sinh công. Lạ chưa?
+K Năng lượng~tồn tại ở nhiều dạng, chuyển hóa và truyền được, luôn bảo toàn~♻️;Công~A = F·s·cos α~🛒;Công phát động~0° ≤ α < 90°: A > 0~➕;Công cản~90° < α ≤ 180°: A < 0~➖;Không sinh công~α = 90°: A = 0~0️⃣;Đơn vị~joule: 1 J = 1 N·m~🔢
+L Năng lượng::Định luật **bảo toàn năng lượng**: năng lượng không tự sinh ra hoặc mất đi, chỉ chuyển hóa hoặc truyền từ vật này sang vật khác.
+L Công cơ học::**A = Fs·cos α** với α là góc giữa lực và hướng dịch chuyển. Công là số đo **phần năng lượng được truyền hoặc chuyển hóa**.
+V Kéo thùng bằng lực 100 N hợp phương ngang 60° đi 10 m. Tính công.|A = 100·10·cos 60°.|500 J.
+Y 2|F:20,40,50,100,200 ; s:2..20|Lực kéo {F} N cùng hướng chuyển động làm vật đi được {s} m. Tính công của lực (J).|F*s|{F} · {s} = {F*s}.
+M Trọng lực không thực hiện công khi vật|chuyển động trên mặt phẳng ngang;rơi tự do;trượt xuống dốc;được ném lên cao|Trọng lực vuông góc với độ dịch chuyển.
+M Công của lực ma sát trượt có giá trị|âm;dương;bằng 0;tùy chiều dương|Ngược hướng chuyển động, α = 180°.
+S Lực 50 N hợp với hướng chuyển động góc 60°, vật đi 4 m. Tính công (J).|100|50·4·0,5 = 100.
+B 24|Hai người cùng khuân gạch lên tầng 3, ai xong trước thì “khỏe” hơn.
+K Công suất~P = A/t~⏱️;Liên hệ với lực, tốc độ~P = F·v (lực cùng hướng vận tốc)~🏎️;Đơn vị~watt (W): 1 W = 1 J/s~🔢;Bội số~1 kW = 1 000 W; 1 MW = 10⁶ W; 1 HP = 746 W~📈;Hộp số xe~đi số nhỏ (v nhỏ) để có lực kéo lớn khi lên dốc~⚙️
+L Khái niệm và công thức::Công suất đặc trưng cho **tốc độ sinh công**.
+L Liên hệ giữa công suất với lực và tốc độ::**P = F·v**: cùng công suất, muốn F lớn thì v phải nhỏ.
+V Động cơ 50 kW kéo ô tô chạy đều 25 m/s. Tính lực kéo.|F = P/v = 50 000/25.|2 000 N.|50000/25==2000
+Y 2|A:10,20,30,60 ; t:2,4,5,10 ; ?A*1000%t==0|Máy thực hiện công {A} kJ trong {t} s. Tính công suất (W).|A*1000//t|{A*1000}/{t} = {A*1000//t}.
+M Khi lên dốc, người lái xe chuyển về số nhỏ để|giảm tốc độ, tăng lực kéo;tăng tốc độ;giảm lực kéo;tiết kiệm phanh|P = F·v.
+S Nâng vật 100 kg lên cao 6 m trong 20 s (g = 10 m/s²). Tính công suất (W).|300|1 000·6/20 = 300.|1000*6/20==300
+B 25|Búa máy trên cao, cung đã giương: năng lượng đang chờ được giải phóng.
+K Động năng~W_đ = ½·m·v²~🏃;Thế năng trọng trường~W_t = m·g·h~🏔️;Liên hệ động năng và công~A = ½·m·v² − ½·m·v₀²~🔗;Liên hệ thế năng và công~công của trọng lực bằng độ giảm thế năng~⬇️;Phụ thuộc mốc~động năng phụ thuộc hệ quy chiếu, thế năng phụ thuộc mốc thế năng~📍
+L Động năng::**Độ biến thiên động năng bằng công của hợp lực** tác dụng lên vật.
+L Thế năng::Lực thế (trọng lực): công **không phụ thuộc dạng đường đi**, chỉ phụ thuộc hiệu độ cao.
+V Ô tô 1 000 kg đang chạy 20 m/s thì hãm phanh, dừng sau 50 m. Tính lực hãm.|−F·50 = 0 − ½·1 000·400 = −200 000.|F = 4 000 N.|200000/50==4000
+Y 1|m:2,4,6,10 ; v:2..12|Tính động năng (J) của vật {m} kg chuyển động với tốc độ {v} m/s.|m*v*v//2|½ · {m} · {v*v} = {m*v*v//2}.
+Y 1|m:1..20 ; h:2..20|Tính thế năng (J) của vật {m} kg ở độ cao {h} m so với mốc mặt đất (g = 10 m/s²).|10*m*h|{m} · 10 · {h} = {10*m*h}.
+M Khi tốc độ tăng 3 lần thì động năng tăng|9 lần;3 lần;6 lần;27 lần|Tỉ lệ v².
+B 26|Tàu lượn siêu tốc không có động cơ mà vẫn chạy vun vút.
+K Cơ năng~W = W_đ + W_t~➕;Định luật bảo toàn cơ năng~vật chỉ chịu tác dụng của trọng lực thì cơ năng không đổi~⚖️;Chuyển hóa~động năng giảm bao nhiêu thì thế năng tăng bấy nhiêu~🔁;Khi có ma sát~độ biến thiên cơ năng bằng công của lực cản, ma sát~🔥;Con lắc đơn~tại vị trí thấp nhất động năng lớn nhất~⏬
+L Sự chuyển hóa giữa động năng và thế năng::Vật rơi: W_t → W_đ. Vật ném lên: W_đ → W_t.
+L Định luật bảo toàn cơ năng::**½mv₁² + mgh₁ = ½mv₂² + mgh₂** (chỉ chịu tác dụng của lực thế).
+V Ném vật thẳng đứng lên với v₀ = 20 m/s (g = 10). Tính độ cao cực đại và độ cao tại đó W_đ = W_t.|½v₀² = gh_max ⇒ h_max = 400/20 = 20 m.//W_t = W/2 ⇒ h = 10 m.|20 m; 10 m.|400/20==20
+Y 2|v:10,20,30,40|Vật được ném thẳng đứng lên cao với tốc độ {v} m/s từ mặt đất (g = 10 m/s², bỏ qua lực cản). Tính độ cao cực đại (m).|v*v//20|h = v²/(2g) = {v*v}/20 = {v*v//20}.
+M Trong quá trình vật rơi tự do|cơ năng không đổi;cơ năng tăng;động năng giảm;thế năng không đổi|Chỉ chịu tác dụng của trọng lực.
+S Vật rơi tự do từ độ cao 5 m (g = 10 m/s²). Tốc độ ngay trước khi chạm đất (m/s)?|10|v = √(2·10·5).
+B 27|Không có động cơ nào biến 100% nhiên liệu thành năng lượng có ích.
+K Năng lượng có ích~phần năng lượng dùng đúng mục đích~✅;Năng lượng hao phí~phần chuyển thành dạng không mong muốn: nhiệt, âm~🔥;Hiệu suất~H = W_ci/W_tp·100% = P_ci/P_tp·100%~💯;Giá trị~luôn nhỏ hơn 100%~📉;Động cơ xăng~hiệu suất khoảng 20 – 30%~🚗;Động cơ điện~hiệu suất có thể trên 90%~⚡
+L Năng lượng có ích, năng lượng hao phí::Trong quạt điện: cơ năng làm quay cánh là có ích, nhiệt tỏa ra là hao phí.
+L Hiệu suất::**H = (năng lượng có ích/năng lượng toàn phần)·100%**.
+V Máy bơm công suất 1,5 kW bơm 900 kg nước lên cao 10 m trong 75 s (g = 10). Tính hiệu suất.|A_ci = 900·10·10 = 90 000 J; A_tp = 1 500·75 = 112 500 J.//H = 90 000/112 500.|80%.|90000/112500==.8
+Y 2|h:20,25,40,50,60,75,80,90 ; W:200,400,1000,2000|Động cơ nhận năng lượng {W} J, hiệu suất {h}%. Tính năng lượng có ích (J).|W*h//100|{W} · {h}% = {W*h//100}.
+M Hiệu suất của một động cơ thực luôn|nhỏ hơn 100%;bằng 100%;lớn hơn 100%;bằng 0|Luôn có hao phí.
+S Bóng đèn nhận 100 J điện năng, phát ra 90 J năng lượng ánh sáng. Tính hiệu suất phát sáng (%).|90|90/100.
+B 28|Bắt quả bóng tennis thì dễ, bắt quả tạ cùng tốc độ thì không. Động lượng giải thích.
+K Động lượng~p⃗ = m·v⃗, đơn vị kg·m/s~🎾;Hướng~cùng hướng với vận tốc~➡️;Xung lượng của lực~F⃗·Δt, đơn vị N·s~👊;Liên hệ~F⃗·Δt = Δp⃗~🔗;Giảm chấn~kéo dài thời gian va chạm để giảm lực: đệm, mũ bảo hiểm~🛡️
+L Động lượng::Đặc trưng cho khả năng **truyền chuyển động** khi tương tác.
+L Xung lượng của lực::**Độ biến thiên động lượng bằng xung lượng của lực** (dạng tổng quát của định luật 2 Newton).
+V Quả bóng 0,5 kg bay 10 m/s đập vuông góc vào tường bật lại 10 m/s trong 0,02 s. Tính lực trung bình.|∣Δp∣ = 0,5·(10 + 10) = 10 kg·m/s.//F = 10/0,02.|500 N.|abs(10/.02-500)<1e-9
+Y 2|m:2..50 ; v:2..20|Tính độ lớn động lượng (kg·m/s) của vật {m} kg chuyển động với tốc độ {v} m/s.|m*v|{m} · {v} = {m*v}.
+M Nhảy từ trên cao xuống nên khuỵu gối để|kéo dài thời gian va chạm, giảm lực;tăng động lượng;giảm khối lượng;tăng lực|F = Δp/Δt.
+S Lực 20 N tác dụng lên vật trong 0,5 s. Tính xung lượng của lực (N·s).|10|20·0,5.
+B 29|Súng giật, tên lửa bay, hai viên bi va chạm: tổng động lượng không đổi.
+K Hệ kín~không có ngoại lực hoặc các ngoại lực cân bằng~📦;Định luật bảo toàn động lượng~tổng động lượng của hệ kín không đổi~⚖️;Va chạm đàn hồi~động lượng và động năng đều bảo toàn~🎱;Va chạm mềm~hai vật dính vào nhau, động năng giảm~🤝;Chuyển động bằng phản lực~tên lửa phụt khí về sau để tiến lên~🚀
+L Định luật bảo toàn động lượng::**m₁v⃗₁ + m₂v⃗₂ = m₁v⃗₁' + m₂v⃗₂'**.
+L Va chạm mềm và va chạm đàn hồi::Va chạm mềm: **v = (m₁v₁ + m₂v₂)/(m₁ + m₂)**.
+V Xe A 2 kg chạy 3 m/s va chạm mềm với xe B 1 kg đứng yên. Tính vận tốc sau va chạm.|v = 2·3/(2 + 1).|2 m/s.|6/3==2
+Y 2|m:1..5 ; n:1..5 ; v:1..6|Vật {m} kg chuyển động {v*(m+n)} m/s va chạm mềm với vật {n} kg đứng yên. Tính tốc độ hai vật sau va chạm (m/s).|m*v|{m} · {v*(m+n)}/({m} + {n}) = {m*v}.
+M Đại lượng nào luôn bảo toàn trong va chạm của hệ kín?|động lượng;động năng;vận tốc mỗi vật;cơ năng|Động năng chỉ bảo toàn khi va chạm đàn hồi.
+S Súng 4 kg bắn viên đạn 0,01 kg với tốc độ 800 m/s. Tính tốc độ giật lùi của súng (m/s).|2|0,01·800/4 = 2.|abs(.01*800/4-2)<1e-9
+B 30|Đệm khí loại bỏ ma sát, giúp ta kiểm chứng định luật bảo toàn động lượng.
+K Đệm khí~tạo lớp không khí mỏng, giảm ma sát gần như bằng 0~💨;Xe trượt có tấm chắn sáng~đo tốc độ khi qua cổng quang~🚙;Công thức tốc độ~v = d/t (d là bề rộng tấm chắn)~🧮;Kiểm chứng~so sánh tổng động lượng trước và sau va chạm~⚖️
+L Thí nghiệm::Đo khối lượng hai xe bằng cân; đo thời gian chắn sáng **trước và sau** va chạm.
+L Xử lí số liệu::Tính p trước, p sau, so sánh trong phạm vi **sai số**. Chú ý **dấu** của vận tốc theo chiều dương đã chọn.
+O Các bước tiến hành thí nghiệm va chạm:|Cân khối lượng hai xe;Chỉnh đệm khí nằm ngang, bật bơm khí;Đẩy xe 1 va chạm xe 2 đứng yên, ghi thời gian qua các cổng quang;Tính vận tốc, động lượng trước và sau va chạm|Lặp lại nhiều lần.
+V Tấm chắn rộng 10 mm qua cổng quang trong 0,020 s, xe 0,2 kg. Tính động lượng.|v = 0,010/0,020 = 0,5 m/s; p = 0,2·0,5.|0,1 kg·m/s.|abs(.2*.5-.1)<1e-9
+M Dùng đệm khí nhằm|giảm ma sát;tăng khối lượng;tăng tốc độ;làm mát xe|Để hệ gần đúng là hệ kín.
+S Trước va chạm p = 0,120 kg·m/s, sau va chạm 0,117 kg·m/s. Độ sai khác bao nhiêu phần trăm?|2,5|0,003/0,120 = 2,5%.|abs(.003/.12-.025)<1e-9
+B 31|Kim đồng hồ, cánh quạt, đu quay: mọi điểm đều quay với tốc độ góc như nhau.
+K Radian~góc ở tâm chắn cung dài bằng bán kính; 180° = π rad~📐;Tốc độ góc~ω = Δθ/Δt, đơn vị rad/s~🌀;Tốc độ dài~v = ω·r~➡️;Chu kì T~thời gian quay một vòng: T = 2π/ω~⏱️;Tần số f~số vòng quay trong 1 giây: f = 1/T (Hz)~🔢;Vectơ vận tốc~tiếp tuyến với quỹ đạo, luôn đổi hướng~↗️
+L Chuyển động tròn đều::Quỹ đạo tròn, tốc độ **không đổi**, vận tốc **đổi hướng** liên tục.
+L Tốc độ góc, chu kì, tần số::**ω = 2π/T = 2πf**; **v = ωr**; độ dài cung s = θ·r.
+V Cánh quạt dài 0,5 m quay 2 vòng/giây. Tính ω và tốc độ dài ở đầu cánh.|ω = 2π·2 = 4π rad/s.//v = 4π·0,5 = 2π ≈ 6,28 m/s.|4π rad/s; 6,28 m/s.
+Y 2|w:2..20 ; r:2..10|Vật chuyển động tròn đều bán kính {r} m với tốc độ góc {w} rad/s. Tính tốc độ dài (m/s).|w*r|{w} · {r} = {w*r}.
+M Kim phút của đồng hồ có chu kì|60 phút;60 giây;12 giờ;24 giờ|Quay hết một vòng trong 1 giờ.
+S Đổi 60° ra radian: π/k. Tìm k.|3|60·π/180 = π/3.
+B 32|Xe rẽ nhanh dễ bị văng, đường đua luôn nghiêng ở khúc cua.
+K Gia tốc hướng tâm~a = v²/r = ω²·r, luôn hướng vào tâm~🎯;Lực hướng tâm~F = m·v²/r = m·ω²·r~🪢;Bản chất~không phải loại lực mới, là hợp lực (căng dây, ma sát, hấp dẫn) hướng vào tâm~💡;Đường nghiêng ở khúc cua~phản lực góp phần tạo lực hướng tâm~🏎️;Vệ tinh~lực hấp dẫn đóng vai trò lực hướng tâm~🛰️
+L Gia tốc hướng tâm::Đặc trưng cho sự **thay đổi hướng** của vận tốc.
+L Lực hướng tâm::Khi ma sát nghỉ không đủ cung cấp lực hướng tâm, xe bị **trượt (văng)** ra ngoài khúc cua.
+V Ô tô 1 000 kg qua khúc cua bán kính 50 m với 10 m/s. Tính lực hướng tâm.|F = 1 000·100/50.|2 000 N.|1000*100/50==2000
+Y 2|m:1..10 ; v:2..10 ; r:2,4,5,10 ; ?m*v*v%r==0|Vật {m} kg chuyển động tròn đều bán kính {r} m với tốc độ {v} m/s. Tính độ lớn lực hướng tâm (N).|m*v*v//r|{m} · {v*v}/{r} = {m*v*v//r}.
+M Nếu tốc độ tăng 2 lần (r không đổi) thì lực hướng tâm tăng|4 lần;2 lần;8 lần;không đổi|Tỉ lệ với v².
+M Lực đóng vai trò lực hướng tâm giữ Mặt Trăng quay quanh Trái Đất là|lực hấp dẫn;lực ma sát;lực căng;lực đàn hồi|Trái Đất hút Mặt Trăng.
+B 33|Kéo lò xo giãn ra, buông tay nó trở lại. Nhưng kéo quá mạnh thì sao?
+K Biến dạng đàn hồi~vật lấy lại hình dạng khi thôi tác dụng lực~🌀;Giới hạn đàn hồi~vượt qua thì vật không trở lại hình dạng ban đầu~⚠️;Định luật Hooke~F_đh = k·∣Δl∣~📏;Độ cứng k~đơn vị N/m, đặc trưng cho lò xo~🔩;Biến dạng kéo, nén~chiều dài tăng, chiều dài giảm~↔️
+L Biến dạng kéo và biến dạng nén::Hai lực cùng phương, ngược chiều tác dụng vào hai đầu vật.
+L Lực đàn hồi, định luật Hooke::Trong **giới hạn đàn hồi**, độ lớn lực đàn hồi **tỉ lệ thuận** với độ biến dạng.
+V Lò xo dài tự nhiên 20 cm, treo vật 2 N dài 22 cm. Tính k và chiều dài khi treo vật 5 N.|k = 2/0,02 = 100 N/m.//Δl = 5/100 = 0,05 m.|100 N/m; 25 cm.|abs(2/.02-100)<1e-9
+Y 2|k:50,100,200,400 ; x:1..9|Lò xo có độ cứng {k} N/m bị giãn {x} cm. Tính lực đàn hồi (N).|k*x/100|{k} · {x/100} = {k*x/100}.
+M Đồ thị lực đàn hồi theo độ biến dạng (trong giới hạn đàn hồi) là|đường thẳng đi qua gốc tọa độ;parabol;đường tròn;đường nằm ngang|F tỉ lệ thuận với Δl.
+S Lò xo giãn 4 cm khi treo vật 1 kg (g = 10 m/s²). Tính độ cứng (N/m).|250|10/0,04.|abs(10/.04-250)<1e-9
+B 34|Thợ lặn càng xuống sâu càng bị “ép” mạnh. Tính áp suất ấy thế nào?
+K Khối lượng riêng~ρ = m/V, đơn vị kg/m³~⚖️;Áp suất~p = F/S, đơn vị Pa~📐;Áp suất chất lỏng ở độ sâu h~p = pₐ + ρ·g·h~🌊;Chênh lệch áp suất~Δp = ρ·g·Δh~📏;Cùng độ sâu~áp suất như nhau theo mọi hướng~🔄
+L Khối lượng riêng, áp lực và áp suất::Chất lỏng tác dụng áp lực lên **đáy bình, thành bình** và mọi điểm trong nó.
+L Áp suất của chất lỏng::**p = pₐ + ρgh** (pₐ là áp suất khí quyển, ≈ 1,013·10⁵ Pa).
+V Tính áp suất do nước biển (ρ = 1 030 kg/m³, g = 10) gây ra ở độ sâu 20 m (không kể khí quyển).|1 030·10·20.|206 000 Pa.|1030*10*20==206000
+Y 2|h:2..30|Tính độ chênh lệch áp suất (Pa) giữa hai điểm trong nước cách nhau {h} m theo phương thẳng đứng (ρ = 1 000 kg/m³, g = 10 m/s²).|10000*h|1 000 · 10 · {h} = {10000*h}.
+M Áp suất chất lỏng không phụ thuộc vào|hình dạng bình chứa;độ sâu;khối lượng riêng;gia tốc trọng trường|p = pₐ + ρgh.
+S Vật 270 g có thể tích 100 cm³. Tính khối lượng riêng (g/cm³).|2,7|270/100.|270/100==2.7

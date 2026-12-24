@@ -1,0 +1,131 @@
+F 10-khtn|Hóa học 10
+B 2|Vì sao cùng là carbon mà có loại dùng để xác định tuổi cổ vật? Đó là nhờ đồng vị.
+K Nguyên tố hóa học~tập hợp các nguyên tử có cùng số proton (cùng điện tích hạt nhân)~⚛️;Số hiệu nguyên tử Z~bằng số proton, bằng số electron~🔢;Số khối A~A = Z + N~➕;Đồng vị~các nguyên tử cùng Z, khác số neutron~👯;Nguyên tử khối trung bình~Ā = (A₁·x₁ + A₂·x₂ + …)/100~🧮
+L Nguyên tố hóa học, kí hiệu nguyên tử::Kí hiệu nguyên tử gồm X, **A** (trên), **Z** (dưới). Ví dụ Na: Z = 11, A = 23 ⇒ 11 p, 11 e, 12 n.
+L Đồng vị, nguyên tử khối::Hydrogen có ba đồng vị: ¹H, ²H, ³H. Nguyên tử khối coi bằng **số khối**.
+V Chlorine có ³⁵Cl (75,77%) và ³⁷Cl (24,23%). Tính nguyên tử khối trung bình.|(35·75,77 + 37·24,23)/100.|≈ 35,48.|abs((35*75.77+37*24.23)/100-35.4846)<1e-3
+Y 2|Z:6..35 ; d:0..9|Nguyên tử có {Z} proton và {Z+d} neutron. Tính số khối A.|2*Z+d|A = {Z} + {Z+d} = {2*Z+d}.
+M Hai nguyên tử nào là đồng vị của nhau?|Z = 6, A = 12 và Z = 6, A = 14;Z = 6, A = 14 và Z = 7, A = 14;Z = 8, A = 16 và Z = 9, A = 19;Z = 11, A = 23 và Z = 12, A = 24|Cùng Z, khác A.
+S Đồng có ⁶³Cu (73%) và ⁶⁵Cu (27%). Tính nguyên tử khối trung bình.|63,54|63·0,73 + 65·0,27.|abs(63*.73+65*.27-63.54)<1e-9
+B 3|Electron không chạy theo quỹ đạo tròn mà “ẩn hiện” trong những đám mây.
+K Orbital nguyên tử (AO)~khu vực có xác suất tìm thấy electron lớn nhất (khoảng 90%)~☁️;Lớp electron~K, L, M, N… ứng với n = 1, 2, 3, 4…~🧅;Phân lớp~s (1 AO), p (3 AO), d (5 AO), f (7 AO)~📚;Số electron tối đa~phân lớp s 2, p 6, d 10, f 14; lớp n tối đa 2n²~🔢;Thứ tự năng lượng~1s 2s 2p 3s 3p 4s 3d 4p 5s…~📈;Quy tắc Hund~phân bố electron sao cho số electron độc thân là tối đa~🪑
+L Mô hình nguyên tử hiện đại, orbital::AO s hình **cầu**, AO p hình **số tám nổi**. Nguyên lí Pauli: mỗi AO chứa **tối đa 2 electron** có chiều tự quay ngược nhau.
+L Cấu hình electron::Lớp ngoài cùng 1, 2, 3 electron: thường là **kim loại**; 5, 6, 7: thường là **phi kim**; 8 (He: 2): **khí hiếm**.
+O Các bước viết cấu hình electron nguyên tử:|Xác định số electron của nguyên tử;Điền electron vào các phân lớp theo thứ tự mức năng lượng tăng dần;Sắp xếp lại theo thứ tự lớp electron|Ví dụ Fe: điền 4s trước 3d, viết 3d trước 4s.
+V Viết cấu hình electron của Fe (Z = 26).|Thứ tự năng lượng: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶.//Sắp xếp theo lớp.|1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s².
+M Lớp M (n = 3) chứa tối đa bao nhiêu electron?|18;8;32;2|2·3² = 18.
+M Nguyên tử có cấu hình 1s² 2s² 2p⁶ 3s² 3p⁵ là|Cl (Z = 17);S (Z = 16);Ar (Z = 18);P (Z = 15)|Tổng 17 electron.
+S Nguyên tử nitrogen (Z = 7) có bao nhiêu electron độc thân?|3|2p³: ba electron ở ba AO.
+R 4|2,3|Hệ thống kiến thức về nguyên tử, đồng vị và cấu hình electron.
+B 5|Mendeleev sắp xếp các nguyên tố như chơi bài và để trống ô cho nguyên tố chưa ai tìm ra.
+K Nguyên tắc sắp xếp~theo chiều tăng dần điện tích hạt nhân~📋;Chu kì~các nguyên tố có cùng số lớp electron, 7 chu kì~➡️;Nhóm~các nguyên tố có cấu hình electron tương tự, tính chất gần giống nhau~⬇️;Nhóm A~số thứ tự nhóm bằng số electron lớp ngoài cùng~🅰️;Khối nguyên tố~s, p (nhóm A); d, f (nhóm B)~🧱;Ô nguyên tố~số thứ tự ô bằng Z~🔲
+L Cấu tạo bảng tuần hoàn::Chu kì 1, 2, 3 là **chu kì nhỏ**; 4, 5, 6, 7 là **chu kì lớn**. Có 8 nhóm A và 8 nhóm B (18 cột).
+L Phân loại::Theo cấu hình: s, p, d, f. Theo tính chất: **kim loại, phi kim, khí hiếm**.
+V X có cấu hình 1s² 2s² 2p⁶ 3s² 3p⁴. Xác định vị trí.|Z = 16: ô 16; 3 lớp: chu kì 3; 6 electron ngoài cùng: nhóm VIA.|Ô 16, chu kì 3, nhóm VIA (S).
+M Nguyên tố thuộc chu kì 4 có số lớp electron là|4;8;2;18|Số chu kì bằng số lớp.
+M Nguyên tố Mg (Z = 12) thuộc nhóm|IIA;IIB;IVA;IIIA|3s².
+S Bảng tuần hoàn hiện nay có bao nhiêu nguyên tố?|118|Nguyên tố 118 là oganesson.
+B 6|Vì sao Na phản ứng dữ dội với nước còn Mg thì chậm? Hãy nhìn vị trí của chúng.
+K Bán kính nguyên tử~giảm theo chu kì (trái sang phải), tăng theo nhóm A (trên xuống)~📏;Độ âm điện~tăng theo chu kì, giảm theo nhóm A; F lớn nhất (3,98)~🧲;Tính kim loại~giảm theo chu kì, tăng theo nhóm A~🔩;Tính phi kim~tăng theo chu kì, giảm theo nhóm A~💨;Nguyên nhân~sự biến đổi điện tích hạt nhân và số lớp electron~💡
+L Bán kính nguyên tử, độ âm điện::Trong chu kì, số lớp không đổi, điện tích hạt nhân tăng nên hút electron **mạnh hơn**.
+L Tính kim loại, tính phi kim::Kim loại mạnh nhất (bền): **Cs**; phi kim mạnh nhất: **F**.
+V So sánh bán kính của Na (Z = 11), Mg (Z = 12), K (Z = 19).|Na, Mg cùng chu kì 3: Na > Mg.//Na, K cùng nhóm IA: K > Na.|K > Na > Mg.
+M Nguyên tố có độ âm điện lớn nhất là|F;O;Cl;Cs|Độ âm điện 3,98.
+O Sắp xếp theo chiều tính kim loại giảm dần:|K;Na;Mg;Al|Theo nhóm và chu kì.
+S Trong nhóm VIIA, đi từ F đến I, tính phi kim tăng hay giảm?|giảm|Bán kính tăng.
+B 7|Từ Na₂O tan trong nước tạo base mạnh đến Cl₂O₇ tạo acid rất mạnh.
+K Hóa trị cao nhất với oxygen~tăng từ I đến VII theo chu kì, bằng số thứ tự nhóm A~📈;Tính base của oxide, hydroxide~giảm dần theo chu kì~🔵;Tính acid của oxide, hydroxide~tăng dần theo chu kì~🔴;Al₂O₃, Al(OH)₃~có tính lưỡng tính~⚖️;HClO₄~acid rất mạnh~💥
+L Thành phần của oxide, hydroxide::Chu kì 3: Na₂O, MgO, Al₂O₃, SiO₂, P₂O₅, SO₃, Cl₂O₇ – NaOH, Mg(OH)₂, Al(OH)₃, H₂SiO₃, H₃PO₄, H₂SO₄, HClO₄.
+L Tính acid – base::Oxide của kim loại điển hình tác dụng với nước tạo **base**; oxide cao nhất của phi kim tạo **acid**.
+V X thuộc nhóm VA. Viết công thức oxide cao nhất.|Hóa trị cao nhất với oxygen là V.|X₂O₅.
+O Sắp xếp theo chiều tính base giảm dần:|NaOH;Mg(OH)₂;Al(OH)₃|Trong một chu kì tính base giảm.
+M Oxide nào tác dụng với nước tạo dung dịch làm quỳ tím hóa đỏ?|SO₃;Na₂O;CaO;K₂O|Tạo H₂SO₄.
+M Hydroxide có tính lưỡng tính là|Al(OH)₃;NaOH;Mg(OH)₂;H₂SO₄|Tan trong cả acid và kiềm.
+S Nguyên tố R có oxide cao nhất RO₃, thuộc nhóm mấy A? (ghi số)|6 / VI|Hóa trị VI.
+B 8|Biết vị trí là đoán được tính chất: bảng tuần hoàn là “bản đồ” của hóa học.
+K Định luật tuần hoàn~tính chất của các nguyên tố, đơn chất, hợp chất biến đổi tuần hoàn theo chiều tăng điện tích hạt nhân~🔁;Vị trí → cấu tạo~ô cho biết Z, chu kì cho biết số lớp, nhóm A cho biết electron ngoài cùng~🗺️;Cấu tạo → tính chất~số electron ngoài cùng quyết định tính kim loại, phi kim~🔗;Dự đoán~so sánh với các nguyên tố lân cận~🔮
+L Định luật tuần hoàn::Phát biểu hiện đại dựa vào **điện tích hạt nhân**, không phải nguyên tử khối.
+L Ý nghĩa của bảng tuần hoàn::Mối quan hệ **vị trí ↔ cấu tạo ↔ tính chất**.
+V Nguyên tố K ở ô 19, chu kì 4, nhóm IA. Dự đoán tính chất.|Cấu hình [Ar]4s¹, dễ nhường 1 electron.|Kim loại điển hình; oxide K₂O, hydroxide KOH có tính base mạnh.
+M Nguyên tố ở ô 17, chu kì 3, nhóm VIIA là|Cl, phi kim mạnh;Na, kim loại;Ar, khí hiếm;S, phi kim|7 electron ngoài cùng.
+S Nguyên tố thuộc chu kì 3, nhóm IIA có số hiệu nguyên tử bằng bao nhiêu?|12|1s² 2s² 2p⁶ 3s².
+R 9|5,6,7,8|Hệ thống kiến thức về bảng tuần hoàn và định luật tuần hoàn.
+B 10|Các nguyên tử “thèm” có 8 electron ngoài cùng như khí hiếm.
+K Liên kết hóa học~sự kết hợp giữa các nguyên tử tạo phân tử hay tinh thể bền vững hơn~🔗;Quy tắc octet~nguyên tử có xu hướng đạt lớp ngoài cùng 8 electron như khí hiếm (He: 2)~8️⃣;Nhường electron~kim loại: Na → Na⁺ + e~➕;Nhận electron~phi kim: Cl + e → Cl⁻~➖;Góp chung electron~hai phi kim: H₂, Cl₂, HCl~🤝
+L Khái niệm liên kết hóa học::Khi tạo liên kết, năng lượng của hệ **giảm**.
+L Quy tắc octet::Có **ngoại lệ**: BF₃, PCl₅, SF₆, NO…
+V Dùng quy tắc octet giải thích sự hình thành Mg²⁺.|Mg: [Ne]3s², nhường 2 electron.|Mg → Mg²⁺ + 2e, đạt cấu hình bền của Ne.
+M Nguyên tử oxygen (Z = 8) có xu hướng|nhận 2 electron;nhường 2 electron;nhận 1 electron;nhường 6 electron|2s² 2p⁴ thiếu 2 electron.
+S Nguyên tử Al (Z = 13) nhường bao nhiêu electron để đạt octet?|3|[Ne]3s² 3p¹.
+B 11|Hạt muối ăn là tinh thể của hàng tỉ tỉ ion Na⁺ và Cl⁻ xếp đều đặn.
+K Ion~phần tử mang điện: cation (+), anion (−)~⚡;Liên kết ion~lực hút tĩnh điện giữa các ion mang điện tích trái dấu~🧲;Hình thành~kim loại điển hình với phi kim điển hình~🧂;Tính chất~rắn, cứng, giòn, nhiệt độ nóng chảy cao~🧊;Dẫn điện~khi tan trong nước hoặc nóng chảy~🔌
+L Sự tạo thành ion và liên kết ion::Na → Na⁺ + e; Cl + e → Cl⁻; Na⁺ + Cl⁻ → **NaCl**.
+L Tinh thể ion::Trong tinh thể NaCl, mỗi ion được bao quanh bởi **6 ion trái dấu**.
+V Trình bày sự hình thành CaCl₂.|Ca → Ca²⁺ + 2e; 2Cl + 2e → 2Cl⁻.|Ca²⁺ + 2Cl⁻ → CaCl₂.
+M Chất có liên kết ion là|KBr;HCl;H₂O;Cl₂|Kim loại điển hình và phi kim điển hình.
+M NaCl rắn không dẫn điện vì|các ion không di chuyển tự do;không có ion;có electron tự do;có màu trắng|Các ion ở nút mạng cố định.
+S Ion S²⁻ có tổng số electron là bao nhiêu (Z = 16)?|18|16 + 2.
+B 12|Dùng chung electron: cách phi kim “kết bạn” với nhau.
+K Liên kết cộng hóa trị~tạo bởi một hay nhiều cặp electron dùng chung~🤝;Liên kết đơn, đôi, ba~1, 2, 3 cặp electron dùng chung~🔗;Không phân cực~cặp electron chung không lệch: 0 ≤ Δχ < 0,4~⚖️;Phân cực~cặp electron lệch về nguyên tử có độ âm điện lớn: 0,4 ≤ Δχ < 1,7~↪️;Liên kết cho – nhận~cặp electron chung do một nguyên tử đóng góp~➡️;Liên kết σ và π~σ: xen phủ trục; π: xen phủ bên~🧬
+L Sự hình thành liên kết cộng hóa trị::H–H, Cl–Cl, O=O, **N≡N**. Công thức Lewis biểu diễn cả cặp electron chưa liên kết.
+L Độ âm điện, năng lượng liên kết::Δχ ≥ 1,7 thường là liên kết ion. Năng lượng liên kết càng **lớn**, liên kết càng **bền**.
+V Xác định loại liên kết trong HCl (H 2,20; Cl 3,16).|Δχ = 0,96.|Cộng hóa trị phân cực.|abs(3.16-2.20-.96)<1e-9
+M Phân tử N₂ có|1 liên kết σ và 2 liên kết π;3 liên kết σ;2 liên kết σ và 1 liên kết π;1 liên kết σ|Liên kết ba.
+M Phân tử nào có liên kết cộng hóa trị không phân cực?|Cl₂;HCl;H₂O;NH₃|Hai nguyên tử giống nhau.
+S Phân tử C₂H₄ có bao nhiêu liên kết σ?|5|4 C–H và 1 C–C.
+B 13|Nhện nước đi trên mặt hồ, nước đá nổi trên nước: nhờ liên kết hydrogen.
+K Liên kết hydrogen~giữa H (gắn với F, O, N) và cặp electron của F, O, N khác~💧;Ảnh hưởng~làm tăng nhiệt độ sôi, độ tan trong nước~🌡️;Tương tác van der Waals~tương tác tĩnh điện lưỡng cực – lưỡng cực giữa các phân tử~🧲;Phụ thuộc~khối lượng, kích thước phân tử tăng thì tương tác van der Waals tăng~📈;Độ mạnh~yếu hơn nhiều so với liên kết cộng hóa trị, ion~⚖️
+L Liên kết hydrogen::Biểu diễn bằng dấu **ba chấm**: H–O···H–O. H₂O, NH₃, HF, C₂H₅OH có liên kết hydrogen liên phân tử.
+L Tương tác van der Waals::Giải thích vì sao từ F₂ đến I₂ nhiệt độ sôi **tăng dần**.
+V Vì sao H₂O (M = 18) sôi ở 100°C còn H₂S (M = 34) sôi ở −60°C?|Nước có liên kết hydrogen liên phân tử mạnh, H₂S gần như không có.|Cần nhiều năng lượng hơn để tách các phân tử nước.
+M Chất nào tạo được liên kết hydrogen liên phân tử?|C₂H₅OH;CH₄;HCl;H₂S|Có H gắn với O.
+O Sắp xếp theo nhiệt độ sôi tăng dần:|F₂;Cl₂;Br₂;I₂|Tương tác van der Waals tăng.
+S Ở 0°C, nước đá nổi hay chìm trong nước lỏng?|nổi|Cấu trúc rỗng nhờ liên kết hydrogen.
+R 14|10,11,12,13|Hệ thống các loại liên kết hóa học.
+B 15|Sắt gỉ, đốt cháy, quang hợp, pin điện: đều là phản ứng oxi hóa – khử.
+K Số oxi hóa~điện tích quy ước của nguyên tử trong phân tử khi coi mọi liên kết là ion~🔢;Chất khử~chất nhường electron, số oxi hóa tăng~➖;Chất oxi hóa~chất nhận electron, số oxi hóa giảm~➕;Sự oxi hóa~quá trình nhường electron~📤;Sự khử~quá trình nhận electron~📥;Thăng bằng electron~tổng số electron nhường bằng tổng số electron nhận~⚖️
+L Số oxi hóa::Đơn chất: 0; H: +1; O: **−2** (trừ H₂O₂, OF₂); tổng số oxi hóa trong phân tử bằng 0, trong ion bằng điện tích ion.
+L Phản ứng oxi hóa – khử::“**Khử cho – O nhận**”: chất khử cho electron, chất oxi hóa nhận electron.
+O Lập phương trình theo phương pháp thăng bằng electron:|Xác định số oxi hóa, tìm chất khử, chất oxi hóa;Viết quá trình oxi hóa và quá trình khử;Nhân hệ số để số electron nhường bằng số electron nhận;Đặt hệ số vào phương trình, cân bằng các nguyên tố còn lại|Bốn bước.
+V Cân bằng: Cu + HNO₃ → Cu(NO₃)₂ + NO + H₂O.|Cu⁰ → Cu⁺² + 2e (×3); N⁺⁵ + 3e → N⁺² (×2).|3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O.|8==6+2 and 24==18+2+4
+M Số oxi hóa của S trong H₂SO₄ là|+6;+4;−2;+2|2 + x − 8 = 0.
+M Trong phản ứng 2Na + Cl₂ → 2NaCl, chất khử là|Na;Cl₂;NaCl;không có|Na nhường electron.
+S Số oxi hóa của Mn trong KMnO₄ là +n. Tìm n.|7|1 + n − 8 = 0.
+S Trong phản ứng Fe₂O₃ + 3CO → 2Fe + 3CO₂, mỗi nguyên tử Fe nhận bao nhiêu electron?|3|Fe⁺³ → Fe⁰.
+R 16|15|Củng cố số oxi hóa và cách cân bằng phản ứng oxi hóa – khử.
+B 17|Túi chườm nóng, túi chườm lạnh: phản ứng hóa học tỏa hoặc thu nhiệt.
+K Phản ứng tỏa nhiệt~giải phóng năng lượng dưới dạng nhiệt, ΔᵣH < 0~🔥;Phản ứng thu nhiệt~hấp thụ năng lượng dưới dạng nhiệt, ΔᵣH > 0~🧊;Điều kiện chuẩn~1 bar, 1 mol/L, thường ở 25°C (298 K)~📏;Enthalpy tạo thành chuẩn~của đơn chất bền bằng 0~0️⃣;Tính theo ΔfH~ΔᵣH° = ΣΔfH°(sản phẩm) − ΣΔfH°(chất đầu)~🧮;Tính theo năng lượng liên kết~ΔᵣH° = ΣE_b(chất đầu) − ΣE_b(sản phẩm)~🔗
+L Phản ứng tỏa nhiệt, thu nhiệt::Đốt than, trung hòa: **tỏa nhiệt**. Nung đá vôi: **thu nhiệt**.
+L Tính biến thiên enthalpy::Dùng **nhiệt tạo thành** hoặc **năng lượng liên kết** (chất khí).
+V Tính ΔᵣH° của CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), biết ΔfH° (kJ/mol): CH₄ −74,6; CO₂ −393,5; H₂O −285,8.|= [−393,5 + 2(−285,8)] − (−74,6).|−890,5 kJ (tỏa nhiệt).|abs((-393.5-2*285.8)+74.6+890.5)<1e-6
+V Tính ΔᵣH° của H₂ + Cl₂ → 2HCl, biết E_b: H–H 436; Cl–Cl 243; H–Cl 432 (kJ/mol).|= (436 + 243) − 2·432.|−185 kJ.|436+243-864==-185
+M Phản ứng có ΔᵣH > 0 là phản ứng|thu nhiệt;tỏa nhiệt;không có nhiệt;luôn tự xảy ra|Hấp thụ nhiệt.
+M Enthalpy tạo thành chuẩn của O₂(g) bằng|0;−285,8;100;−393,5|Đơn chất bền.
+Y 1|a:100..400 ; b:50..99|Phản ứng A → B có ΔfH°(A) = −{b} kJ/mol, ΔfH°(B) = −{a} kJ/mol. Tính ΔᵣH° (kJ).|b-a|−{a} − (−{b}) = {b-a}.
+R 18|17|Củng cố biến thiên enthalpy của phản ứng.
+B 19|Pháo hoa nổ trong tích tắc, sắt gỉ mất hàng tháng. Đo nhanh chậm thế nào?
+K Tốc độ trung bình~v = −ΔC(A)/(a·Δt) = ΔC(B)/(b·Δt)~⏱️;Định luật tác dụng khối lượng~v = k·C_Aᵃ·C_Bᵇ (phản ứng đơn giản)~📜;Hệ số nhiệt độ Van’t Hoff γ~nhiệt độ tăng 10°C tốc độ tăng 2 – 4 lần~🌡️;Các yếu tố ảnh hưởng~nồng độ, áp suất, diện tích bề mặt, nhiệt độ, chất xúc tác~📊;Chất xúc tác~làm giảm năng lượng hoạt hóa~⚙️
+L Tốc độ phản ứng::Đơn vị thường dùng **mol/(L·s)**.
+L Các yếu tố ảnh hưởng::**v₂/v₁ = γ^((t₂ − t₁)/10)**. Áp suất chỉ ảnh hưởng phản ứng có **chất khí**.
+V γ = 2. Tăng nhiệt độ từ 20°C lên 50°C, tốc độ tăng mấy lần?|2^((50 − 20)/10) = 2³.|8 lần.
+Y 2|g:2,3 ; n:2,3,4|Phản ứng có hệ số nhiệt độ {g}. Khi nhiệt độ tăng thêm {n*10}°C, tốc độ phản ứng tăng bao nhiêu lần?|g**n|{g} mũ {n} = {g**n}.
+M Phản ứng đơn giản 2NO + O₂ → 2NO₂: tăng nồng độ NO gấp đôi thì tốc độ tăng|4 lần;2 lần;8 lần;không đổi|v = k·C²(NO)·C(O₂).
+S Nồng độ chất A giảm từ 0,50 M xuống 0,30 M trong 40 s (hệ số của A là 1). Tính tốc độ trung bình (mol/(L·s)).|0,005|0,20/40.|abs(.2/40-.005)<1e-12
+R 20|19|Củng cố tốc độ phản ứng và các yếu tố ảnh hưởng.
+B 21|Fluorine trong kem đánh răng, chlorine trong nước máy, iodine trong muối ăn.
+K Nhóm halogen~F, Cl, Br, I (nhóm VIIA), 7 electron ngoài cùng, ns² np⁵~7️⃣;Tính chất vật lí~F₂ lục nhạt, Cl₂ vàng lục, Br₂ nâu đỏ (lỏng), I₂ đen tím (rắn)~🎨;Tính oxi hóa~giảm dần từ F₂ đến I₂~📉;Halogen mạnh đẩy halogen yếu~Cl₂ + 2NaBr → 2NaCl + Br₂~🔄;Nước Javel~2NaOH + Cl₂ → NaCl + NaClO + H₂O~🧴;Ứng dụng~khử trùng, chất dẻo, dược phẩm~🏥
+L Trạng thái tự nhiên, tính chất vật lí::Từ F₂ đến I₂: màu **đậm dần**, nhiệt độ nóng chảy, sôi **tăng dần**.
+L Tính chất hóa học::Với kim loại: 2Fe + 3Cl₂ → 2FeCl₃; với hydrogen: H₂ + Cl₂ → 2HCl; với nước: Cl₂ + H₂O ⇌ HCl + HClO.
+V Sục khí Cl₂ vào dung dịch NaBr thấy gì? Viết phương trình.|Cl₂ có tính oxi hóa mạnh hơn Br₂.|Dung dịch chuyển vàng nâu: Cl₂ + 2NaBr → 2NaCl + Br₂.
+M Halogen ở thể lỏng trong điều kiện thường là|Br₂;Cl₂;F₂;I₂|Bromine nâu đỏ.
+M Tính tẩy màu của nước chlorine do|HClO;HCl;Cl⁻;H₂|HClO có tính oxi hóa mạnh.
+S Trong hợp chất, fluorine luôn có số oxi hóa bằng bao nhiêu?|−1|Độ âm điện lớn nhất.
+B 22|Dịch vị dạ dày chứa hydrochloric acid. Vậy các hydrogen halide có gì đặc biệt?
+K Hydrogen halide~HF, HCl, HBr, HI: khí không màu, tan nhiều trong nước~💨;Tính acid~tăng dần từ HF đến HI~📈;HF~ăn mòn thủy tinh: SiO₂ + 4HF → SiF₄ + 2H₂O~🍶;Nhận biết ion halide~dùng AgNO₃: AgCl trắng, AgBr vàng nhạt, AgI vàng~🔍;Tính khử của ion halide~tăng từ Cl⁻ đến I⁻~📊;NaCl~điều chế NaOH, Cl₂, nước muối sinh lí 0,9%~🧂
+L Hydrogen halide và hydrohalic acid::HF có nhiệt độ sôi cao bất thường do **liên kết hydrogen**.
+L Muối halide::AgNO₃ + NaCl → **AgCl**↓ + NaNO₃; F⁻ không tạo kết tủa.
+V Phân biệt hai dung dịch NaCl và NaBr.|Nhỏ dung dịch AgNO₃ vào từng mẫu.|Kết tủa trắng: NaCl; kết tủa vàng nhạt: NaBr.
+M Acid nào dùng để khắc chữ lên thủy tinh?|HF;HCl;HBr;HI|Hòa tan SiO₂.
+O Sắp xếp theo tính acid tăng dần:|HF;HCl;HBr;HI|Năng lượng liên kết H–X giảm.
+S Cho 0,1 mol NaCl tác dụng với AgNO₃ dư thu được bao nhiêu gam AgCl (M = 143,5)?|14,35|0,1·143,5.|abs(.1*143.5-14.35)<1e-9
+R 23|21,22|Hệ thống kiến thức nhóm halogen.
