@@ -6,6 +6,7 @@ O đề|b1;b2;b3|giải thích ; V đề|bước//bước|kết luận ; W tên 
 R số|số nguồn,số nguồn|giới thiệu : bài ôn tập ghép từ các bài nguồn. Trong M, S…: dấu ";" ngăn phương án (dùng "；" nếu cần dấu chấm phẩy thật)."""
 import sys, re, glob
 from ve_sudia import *
+from ve_sinh import *
 from ve_toan import *
 import khung
 R = khung.R

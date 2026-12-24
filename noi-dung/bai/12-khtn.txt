@@ -3598,3 +3598,1920 @@ E: Sửa lại – Dấu hiệu tạo phức chất: kết tủa, hòa tan kết
 Q: sa | Điện tích của ion phức [CuCl₄] với Cu²⁺ và 4 Cl⁻ là −n. Tìm n.
 ANS: 2
 E: 2 − 4 = −2.
+
+# 12 | khtn | Sinh học 12
+## Di truyền phân tử
+### Bài 1. DNA và cơ chế tái bản DNA
+// @soan
+> Chiếc thang xoắn kép mang toàn bộ bản thiết kế của sự sống.
+MT: Nắm được: cấu trúc; tái bản DNA.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cấu trúc
+- Mỗi chu kì xoắn dài **3,4 nm** gồm **10 cặp nucleotide**; đường kính 2 nm
+HINH: 12-khtn/shb1-1.svg | Hai mạch DNA liên kết theo nguyên tắc bổ sung
+LT: 2. Tái bản DNA
+- Mạch dẫn đầu tổng hợp **liên tục**; mạch ra chậm tổng hợp **gián đoạn** (đoạn Okazaki)
+LT: 3. Ghi nhớ nhanh
+- **DNA**: chuỗi xoắn kép gồm hai mạch polynucleotide ngược chiều.
+- **Nucleotide**: đường deoxyribose + phosphate + base A, T, G, C.
+- **Nguyên tắc bổ sung**: A – T (2 liên kết H), G – C (3 liên kết H).
+- **Tái bản DNA**: bán bảo tồn, theo nguyên tắc bổ sung, pha S.
+- **Enzyme**: helicase tháo xoắn, primase tạo mồi, DNA polymerase tổng hợp 5' → 3', ligase nối.
+- **Chức năng**: mang, bảo quản, truyền thông tin di truyền.
+HINH: 12-khtn/shb1-2.svg | Tóm tắt bằng hình: DNA, Nucleotide, Nguyên tắc bổ sung, Tái bản DNA, Enzyme, Chức năng.
+DB: Dạng 1. Bài toán về cấu trúc DNA
+- N = 2A + 2G; A = T, G = C
+- Chiều dài L = N : 2 × 0,34 (nm)
+- Số liên kết hydrogen H = 2A + 3G
+- %A + %G = 50%
+DB: Dạng 2. Bài toán tái bản
+- Sau k lần tái bản: số phân tử DNA = 2^k
+- Số nucleotide môi trường cung cấp = N(2^k − 1)
+VD: Một gene có 2 400 nucleotide, A chiếm 20%. Tính số nucleotide mỗi loại, chiều dài và số liên kết hydrogen.
+B: A = T = 20% · 2 400 = 480.
+B: G = C = 30% · 2 400 = 720.
+B: L = 1 200 · 0,34 = 408 (nm).
+B: H = 2 · 480 + 3 · 720 = 3 120.
+KQ: A = T = 480; G = C = 720; L = 408 nm; H = 3 120.
+GN: DNA: chuỗi xoắn kép gồm hai mạch polynucleotide ngược chiều.
+GN: Nucleotide: đường deoxyribose + phosphate + base A, T, G, C.
+GN: Nguyên tắc bổ sung: A – T (2 liên kết H), G – C (3 liên kết H).
+Q: mc | Enzyme tổng hợp mạch DNA mới theo chiều
+A) 3' → 5'
+B) cả hai chiều
+C) 5' → 3' *
+D) ngẫu nhiên
+E: DNA polymerase.
+Q: mc | Nguyên tắc bán bảo tồn nghĩa là mỗi DNA con
+A) gồm hai mạch mới
+B) gồm hai mạch cũ
+C) có một mạch cũ và một mạch mới *
+D) chỉ có một mạch
+E: Thí nghiệm Meselson – Stahl.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) DNA | chuỗi xoắn kép gồm hai mạch polynucleotide ngược chiều
+2) Nucleotide | đường deoxyribose + phosphate + base A, T, G, C
+3) Chức năng | mang, bảo quản, truyền thông tin di truyền
+4) Tái bản DNA | bán bảo tồn, theo nguyên tắc bổ sung, pha S
+5) Nguyên tắc bổ sung | A – T (2 liên kết H), G – C (3 liên kết H)
+E: DNA – chuỗi xoắn kép gồm hai mạch polynucleotide ngược chiều; Nucleotide – đường deoxyribose + phosphate + base A, T, G, C; Chức năng – mang, bảo quản, truyền thông tin di truyền; Tái bản DNA – bán bảo tồn, theo nguyên tắc bổ sung, pha S; Nguyên tắc bổ sung – A – T (2 liên kết H), G – C (3 liên kết H).
+Q: tf | Đúng hay sai?
+a) Nguyên tắc bổ sung: đường deoxyribose + phosphate + base A, T, G, C. | S
+b) Enzyme: helicase tháo xoắn, primase tạo mồi, DNA polymerase tổng hợp 5' → 3', ligase nối. | Đ
+c) Nucleotide: đường deoxyribose + phosphate + base A, T, G, C. | Đ
+d) Tái bản DNA: A – T (2 liên kết H), G – C (3 liên kết H). | S
+E: Sửa lại – Nguyên tắc bổ sung: A – T (2 liên kết H), G – C (3 liên kết H); Tái bản DNA: bán bảo tồn, theo nguyên tắc bổ sung, pha S.
+Q: sa | Một gene có 400 nucleotide loại A và 600 nucleotide loại G. Gene có bao nhiêu liên kết hydrogen?
+ANS: 2 600
+E: H = 2A + 3G = 2 · 400 + 3 · 600 = 2 600.
+Q: sa | Một gene có 400 nucleotide loại A và 800 nucleotide loại G. Gene có bao nhiêu liên kết hydrogen?
+ANS: 3 200
+E: H = 2A + 3G = 2 · 400 + 3 · 800 = 3 200.
+Q: sa | Có 2 phân tử DNA tái bản 4 lần liên tiếp. Số phân tử DNA con tạo thành là bao nhiêu?
+ANS: 32
+E: 2 · 2^4 = 32.
+Q: sa | Đoạn DNA ngắn được tổng hợp gián đoạn trên mạch ra chậm gọi là đoạn gì?
+ANS: Okazaki
+E: Được nối bởi ligase.
+
+### Bài 2. Gene, quá trình truyền đạt thông tin di truyền và hệ gene
+// @soan
+> Từ DNA đến protein: bản thảo, bản sao và công trường ribosome.
+MT: Nắm được: codon mở đầu, kết thúc; mối quan hệ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Codon mở đầu, kết thúc
+- **AUG** (methionine); **UAA, UAG, UGA** kết thúc
+HINH: 12-khtn/shb2-1.svg | Phiên mã: mRNA được tổng hợp bổ sung với mạch khuôn
+HINH: 12-khtn/shb2-2.svg | Sắp xếp quá trình dịch mã.
+LT: 2. Mối quan hệ
+- **DNA → RNA → protein → tính trạng**; phiên mã ngược ở retrovirus
+LT: 3. Ghi nhớ nhanh
+- **Gene**: đoạn DNA mang thông tin mã hóa một chuỗi polypeptide hoặc RNA.
+- **Mã di truyền**: mã bộ ba: 64 codon, 61 mã hóa amino acid, 3 mã kết thúc.
+- **Tính chất**: phổ biến, đặc hiệu, thoái hóa, liên tục.
+- **Phiên mã**: tổng hợp RNA từ mạch khuôn 3' → 5'.
+- **Dịch mã**: ribosome đọc mRNA 5' → 3', tạo chuỗi polypeptide.
+- **Hệ gene**: toàn bộ thông tin di truyền của cơ thể.
+HINH: 12-khtn/shb2-3.svg | Tóm tắt bằng hình: Gene, Mã di truyền, Tính chất, Phiên mã, Dịch mã, Hệ gene.
+DB: Dạng 1. Bài toán mã di truyền
+- Số codon trên mRNA = số nucleotide mRNA : 3
+- Số amino acid chuỗi hoàn chỉnh = N : 6 − 2 (gene không phân mảnh)
+VD: Viết trình tự mRNA phiên mã từ mạch khuôn 3'–TAC GGA TCA–5'.
+B: A → U, T → A, G → C, C → G.
+B: Chiều 5' → 3'.
+KQ: 5'–AUG CCU AGU–3'.
+GN: Gene: đoạn DNA mang thông tin mã hóa một chuỗi polypeptide hoặc RNA.
+GN: Mã di truyền: mã bộ ba: 64 codon, 61 mã hóa amino acid, 3 mã kết thúc.
+GN: Tính chất: phổ biến, đặc hiệu, thoái hóa, liên tục.
+Q: mc | Số codon mã hóa amino acid là
+A) 64
+B) 20
+C) 3
+D) 61 *
+E: 3 codon kết thúc.
+Q: mc | Một amino acid có thể được mã hóa bởi nhiều codon thể hiện tính
+A) thoái hóa *
+B) phổ biến
+C) đặc hiệu
+D) liên tục
+E: Ví dụ leucine có 6 codon.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mã di truyền | mã bộ ba: 64 codon, 61 mã hóa amino acid, 3 mã kết thúc
+2) Tính chất | phổ biến, đặc hiệu, thoái hóa, liên tục
+3) Dịch mã | ribosome đọc mRNA 5' → 3', tạo chuỗi polypeptide
+4) Hệ gene | toàn bộ thông tin di truyền của cơ thể
+5) Phiên mã | tổng hợp RNA từ mạch khuôn 3' → 5'
+E: Mã di truyền – mã bộ ba: 64 codon, 61 mã hóa amino acid, 3 mã kết thúc; Tính chất – phổ biến, đặc hiệu, thoái hóa, liên tục; Dịch mã – ribosome đọc mRNA 5' → 3', tạo chuỗi polypeptide; Hệ gene – toàn bộ thông tin di truyền của cơ thể; Phiên mã – tổng hợp RNA từ mạch khuôn 3' → 5'.
+Q: tf | Đúng hay sai?
+a) Phiên mã: toàn bộ thông tin di truyền của cơ thể. | S
+b) Mã di truyền: mã bộ ba: 64 codon, 61 mã hóa amino acid, 3 mã kết thúc. | Đ
+c) Tính chất: phổ biến, đặc hiệu, thoái hóa, liên tục. | Đ
+d) Hệ gene: tổng hợp RNA từ mạch khuôn 3' → 5'. | S
+E: Sửa lại – Phiên mã: tổng hợp RNA từ mạch khuôn 3' → 5'; Hệ gene: toàn bộ thông tin di truyền của cơ thể.
+Q: sa | Một gene của vi khuẩn có 3 000 nucleotide mã hóa chuỗi polypeptide. Chuỗi polypeptide hoàn chỉnh có bao nhiêu amino acid?
+ANS: 498
+E: 3 000 : 6 − 2 = 498 (trừ mã mở đầu và mã kết thúc).
+Q: sa | Codon mở đầu trên mRNA là gì?
+ANS: AUG
+E: Mã hóa methionine (fMet ở vi khuẩn).
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp quá trình dịch mã:
+1) Tiểu đơn vị nhỏ của ribosome gắn với mRNA, tRNA mở đầu vào codon AUG
+2) Tiểu đơn vị lớn gắn vào tạo ribosome hoàn chỉnh
+3) tRNA mang amino acid tiếp theo, tạo liên kết peptide
+4) Ribosome dịch chuyển từng codon
+5) Gặp codon kết thúc, giải phóng chuỗi polypeptide
+E: Mở đầu – kéo dài – kết thúc.
+
+### Bài 3. Điều hòa biểu hiện gene
+// @soan
+> Gene không bật tất cả cùng lúc: tế bào biết tiết kiệm.
+MT: Nắm được: khi không có lactose; khi có lactose.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khi không có lactose
+- Protein ức chế gắn vào **operator** → không phiên mã
+HINH: 12-khtn/shb3-1.svg | Operon Lac khi môi trường không có lactose
+HINH: 12-khtn/shb3-2.svg | Sắp xếp hoạt động của operon Lac khi có lactose.
+LT: 2. Khi có lactose
+- Lactose (allolactose) gắn protein ức chế → **phiên mã** gene cấu trúc
+HINH: 12-khtn/shb3-3.svg | Operon Lac khi môi trường có lactose
+LT: 3. Ghi nhớ nhanh
+- **Điều hòa biểu hiện gene**: kiểm soát lượng sản phẩm của gene.
+- **Operon Lac**: mô hình của Jacob và Monod ở E. coli.
+- **Thành phần**: promoter (P), operator (O), nhóm gene lacZ, lacY, lacA.
+- **Gene điều hòa lacI**: tạo protein ức chế, nằm ngoài operon.
+- **Lactose**: chất cảm ứng, làm bất hoạt protein ức chế.
+- **Ý nghĩa**: tiết kiệm năng lượng, thích nghi; ứng dụng y học, công nghệ.
+HINH: 12-khtn/shb3-4.svg | Tóm tắt bằng hình: Điều hòa biểu hiện gene, Operon Lac, Thành phần, Gene điều hòa lacI, Lactose, Ý nghĩa.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Điều hòa biểu hiện gene”? Nêu một ví dụ.
+B: Nhớ lại: Điều hòa biểu hiện gene – kiểm soát lượng sản phẩm của gene.
+KQ: Điều hòa biểu hiện gene: kiểm soát lượng sản phẩm của gene.
+GN: Điều hòa biểu hiện gene: kiểm soát lượng sản phẩm của gene.
+GN: Operon Lac: mô hình của Jacob và Monod ở E. coli.
+GN: Thành phần: promoter (P), operator (O), nhóm gene lacZ, lacY, lacA.
+Q: mc | Trong operon Lac, protein ức chế gắn vào
+A) promoter
+B) operator *
+C) gene lacZ
+D) ribosome
+E: Ngăn phiên mã.
+Q: mc | Gene điều hòa lacI
+A) chỉ hoạt động khi có lactose
+B) nằm trong operon
+C) luôn được phiên mã, tạo protein ức chế *
+D) mã hóa enzyme phân giải lactose
+E: Biểu hiện thường xuyên.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Operon Lac | mô hình của Jacob và Monod ở E. coli
+2) Thành phần | promoter (P), operator (O), nhóm gene lacZ, lacY, lacA
+3) Ý nghĩa | tiết kiệm năng lượng, thích nghi; ứng dụng y học, công nghệ
+4) Điều hòa biểu hiện gene | kiểm soát lượng sản phẩm của gene
+5) Gene điều hòa lacI | tạo protein ức chế, nằm ngoài operon
+E: Operon Lac – mô hình của Jacob và Monod ở E. coli; Thành phần – promoter (P), operator (O), nhóm gene lacZ, lacY, lacA; Ý nghĩa – tiết kiệm năng lượng, thích nghi; ứng dụng y học, công nghệ; Điều hòa biểu hiện gene – kiểm soát lượng sản phẩm của gene; Gene điều hòa lacI – tạo protein ức chế, nằm ngoài operon.
+Q: tf | Về operon Lac:
+a) Operon gồm promoter, operator và các gene cấu trúc | Đ
+b) Khi có lactose, protein ức chế bị bất hoạt | Đ
+c) Gene lacI là thành phần của operon | S
+d) Vùng promoter là nơi RNA polymerase bám | Đ
+E: lacI nằm ngoài operon.
+Q: sa | Ai là hai nhà khoa học đề xuất mô hình operon Lac? (Jacob và …)
+ANS: Monod
+E: Giải Nobel 1965.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp hoạt động của operon Lac khi có lactose:
+1) Lactose vào tế bào
+2) Gắn với protein ức chế làm thay đổi cấu hình
+3) Protein ức chế không gắn được operator
+4) RNA polymerase phiên mã các gene cấu trúc
+5) Dịch mã tạo enzyme phân giải lactose
+E: Khi hết lactose, operon ngừng hoạt động.
+
+### Bài 4. Đột biến gene
+// @soan
+> Một chữ cái sai trong hàng tỉ chữ có thể đổi cả câu chuyện.
+MT: Nắm được: mức độ ảnh hưởng; ví dụ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Mức độ ảnh hưởng
+- Thay thế: đồng nghĩa, sai nghĩa, vô nghĩa; thêm, mất một cặp: **dịch khung đọc**
+LT: 2. Ví dụ
+- Bệnh hồng cầu hình liềm: thay thế **A–T bằng T–A**, glutamic acid → valine
+LT: 3. Ghi nhớ nhanh
+- **Đột biến gene**: biến đổi cấu trúc gene, thường liên quan một cặp nucleotide (đột biến điểm).
+- **Dạng**: thay thế, thêm, mất cặp nucleotide.
+- **Nguyên nhân**: sai sót tái bản; tác nhân vật lí (UV), hóa học (5-BU), sinh học (virus).
+- **Hậu quả**: đa số trung tính hoặc có hại; phụ thuộc tổ hợp gene, môi trường.
+- **Vai trò**: nguồn nguyên liệu sơ cấp của tiến hóa, chọn giống.
+HINH: 12-khtn/shb4-1.svg | Tóm tắt bằng hình: Đột biến gene, Dạng, Nguyên nhân, Hậu quả, Vai trò.
+DB: Dạng 1. Nhận dạng đột biến điểm qua số liên kết hydrogen
+- Chiều dài không đổi → thay thế
+- Mất cặp A–T: H giảm 2; mất cặp G–C: H giảm 3
+- Thay A–T bằng G–C: H tăng 1; ngược lại: H giảm 1
+VD: Gene có 3 000 nucleotide, 3 900 liên kết hydrogen, đột biến thành gene có chiều dài không đổi và 3 901 liên kết hydrogen. Xác định dạng đột biến.
+B: Chiều dài không đổi → thay thế.
+B: H tăng 1 → thay cặp A–T bằng G–C.
+KQ: Đột biến thay thế một cặp A–T bằng một cặp G–C.
+GN: Đột biến gene: biến đổi cấu trúc gene, thường liên quan một cặp nucleotide (đột biến điểm).
+GN: Dạng: thay thế, thêm, mất cặp nucleotide.
+GN: Nguyên nhân: sai sót tái bản; tác nhân vật lí (UV), hóa học (5-BU), sinh học (virus).
+Q: mc | Đột biến làm thay đổi toàn bộ khung đọc từ vị trí đột biến là
+A) thay thế một cặp
+B) đột biến đồng nghĩa
+C) không đột biến nào
+D) thêm hoặc mất một cặp nucleotide *
+E: Dịch khung.
+Q: mc | Bệnh hồng cầu hình liềm do đột biến
+A) mất một cặp
+B) thêm ba cặp
+C) thay thế một cặp nucleotide *
+D) mất đoạn nhiễm sắc thể
+E: Ở gene beta-globin.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đột biến gene | biến đổi cấu trúc gene, thường liên quan một cặp nucleotide (đột biến điểm)
+2) Nguyên nhân | sai sót tái bản; tác nhân vật lí (UV), hóa học (5-BU), sinh học (virus)
+3) Dạng | thay thế, thêm, mất cặp nucleotide
+4) Hậu quả | đa số trung tính hoặc có hại; phụ thuộc tổ hợp gene, môi trường
+5) Vai trò | nguồn nguyên liệu sơ cấp của tiến hóa, chọn giống
+E: Đột biến gene – biến đổi cấu trúc gene, thường liên quan một cặp nucleotide (đột biến điểm); Nguyên nhân – sai sót tái bản; tác nhân vật lí (UV), hóa học (5-BU), sinh học (virus); Dạng – thay thế, thêm, mất cặp nucleotide; Hậu quả – đa số trung tính hoặc có hại; phụ thuộc tổ hợp gene, môi trường; Vai trò – nguồn nguyên liệu sơ cấp của tiến hóa, chọn giống.
+Q: tf | Về đột biến gene:
+a) Đột biến gene có thể có lợi, có hại hoặc trung tính | Đ
+b) Tia UV có thể gây đột biến gene | Đ
+c) Đột biến gene luôn biểu hiện ra kiểu hình | S
+d) Đột biến gene là nguồn nguyên liệu sơ cấp của tiến hóa | Đ
+E: Đột biến gene lặn ở trạng thái dị hợp chưa biểu hiện.
+Q: sa | Đột biến điểm liên quan đến bao nhiêu cặp nucleotide?
+ANS: một || 1
+E: Thay thế, thêm hoặc mất một cặp.
+
+### Bài 5. Công nghệ di truyền
+// @soan
+> Cắt, nối, chuyển gene: viết lại công thức của sự sống có trách nhiệm.
+MT: Nắm được: quy trình tạo DNA tái tổ hợp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quy trình tạo DNA tái tổ hợp
+- **Tạo DNA tái tổ hợp → đưa vào tế bào nhận → phân lập dòng tế bào chứa DNA tái tổ hợp**
+HINH: 12-khtn/shb5-1.svg | Sắp xếp quy trình sản xuất insulin người nhờ vi khuẩn.
+LT: 2. Ghi nhớ nhanh
+- **DNA tái tổ hợp**: cắt bằng enzyme giới hạn, nối bằng ligase.
+- **Vector**: plasmid, virus mang gene.
+- **Tế bào nhận**: E. coli, nấm men.
+- **Sinh vật biến đổi gene (GMO)**: insulin người, cừu cho protein, lúa vàng.
+- **Chỉnh sửa gene**: CRISPR/Cas9.
+- **An toàn sinh học**: đạo đức, ghi nhãn, quản lí.
+HINH: 12-khtn/shb5-2.svg | Tóm tắt bằng hình: DNA tái tổ hợp, Vector, Tế bào nhận, Sinh vật biến đổi gene (GMO), Chỉnh sửa gene, An toàn sinh học.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao phải dùng cùng một loại enzyme giới hạn để cắt gene cần chuyển và plasmid?
+B: Mỗi enzyme tạo loại đầu dính đặc trưng.
+B: Đầu dính bổ sung thì mới bắt cặp được.
+KQ: Để gene và plasmid nối được với nhau.
+GN: DNA tái tổ hợp: cắt bằng enzyme giới hạn, nối bằng ligase.
+GN: Vector: plasmid, virus mang gene.
+GN: Tế bào nhận: E. coli, nấm men.
+Q: mc | Enzyme dùng để cắt DNA tại vị trí xác định là
+A) enzyme giới hạn (restrictase) *
+B) ligase
+C) DNA polymerase
+D) helicase
+E: Tạo đầu dính.
+Q: mc | Vector thường dùng nhất để chuyển gene vào vi khuẩn là
+A) ribosome
+B) tRNA
+C) plasmid *
+D) nhân tế bào
+E: DNA vòng nhỏ, tự tái bản.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vector | plasmid, virus mang gene
+2) An toàn sinh học | đạo đức, ghi nhãn, quản lí
+3) Tế bào nhận | E. coli, nấm men
+4) Chỉnh sửa gene | CRISPR/Cas9
+5) Sinh vật biến đổi gene (GMO) | insulin người, cừu cho protein, lúa vàng
+E: Vector – plasmid, virus mang gene; An toàn sinh học – đạo đức, ghi nhãn, quản lí; Tế bào nhận – E. coli, nấm men; Chỉnh sửa gene – CRISPR/Cas9; Sinh vật biến đổi gene (GMO) – insulin người, cừu cho protein, lúa vàng.
+Q: tf | Đúng hay sai?
+a) An toàn sinh học: đạo đức, ghi nhãn, quản lí. | Đ
+b) Chỉnh sửa gene: plasmid, virus mang gene. | S
+c) DNA tái tổ hợp: cắt bằng enzyme giới hạn, nối bằng ligase. | Đ
+d) Sinh vật biến đổi gene (GMO): cắt bằng enzyme giới hạn, nối bằng ligase. | S
+E: Sửa lại – Chỉnh sửa gene: CRISPR/Cas9; Sinh vật biến đổi gene (GMO): insulin người, cừu cho protein, lúa vàng.
+Q: sa | Loại lúa biến đổi gene giàu beta-carotene thường gọi là gì? (lúa …)
+ANS: vàng || lúa vàng
+E: Phòng thiếu vitamin A.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp quy trình sản xuất insulin người nhờ vi khuẩn:
+1) Tách gene insulin người và plasmid
+2) Cắt bằng cùng một loại enzyme giới hạn
+3) Nối gene với plasmid bằng ligase
+4) Chuyển plasmid tái tổ hợp vào E. coli
+5) Nuôi cấy, tách chiết insulin
+E: Công nghệ DNA tái tổ hợp.
+
+### Bài 6. Thực hành: Tách chiết DNA
+// @soan
+> Nhìn thấy DNA bằng mắt thường chỉ với chuối, muối, nước rửa chén và cồn lạnh.
+MT: Nắm được: nguyên lí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nguyên lí
+- DNA **không tan trong cồn lạnh** nên kết tủa thành sợi trắng đục
+HINH: 12-khtn/shb6-1.svg | Sắp xếp các bước tách chiết DNA.
+LT: 2. Ghi nhớ nhanh
+- **Nguyên liệu**: chuối, dâu tây, gan gà.
+- **Nước rửa chén**: phá màng tế bào, màng nhân.
+- **Muối ăn**: giúp DNA kết tụ.
+- **Nước cốt dứa**: enzyme phân giải protein.
+- **Cồn ethanol lạnh**: kết tủa DNA.
+HINH: 12-khtn/shb6-2.svg | Tóm tắt bằng hình: Nguyên liệu, Nước rửa chén, Muối ăn, Nước cốt dứa, Cồn ethanol lạnh.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nguyên liệu”? Nêu một ví dụ.
+B: Nhớ lại: Nguyên liệu – chuối, dâu tây, gan gà.
+KQ: Nguyên liệu: chuối, dâu tây, gan gà.
+GN: Nguyên liệu: chuối, dâu tây, gan gà.
+GN: Nước rửa chén: phá màng tế bào, màng nhân.
+GN: Muối ăn: giúp DNA kết tụ.
+Q: mc | Vai trò của nước rửa chén là
+A) kết tủa DNA
+B) phân giải DNA
+C) nhuộm màu
+D) phá vỡ màng lipid của tế bào và nhân *
+E: Chất tẩy rửa hòa tan lipid.
+Q: mc | Thêm nước cốt dứa để
+A) phân giải protein *
+B) tạo mùi thơm
+C) phá màng tế bào
+D) làm lạnh
+E: Chứa enzyme bromelain.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nước rửa chén | phá màng tế bào, màng nhân
+2) Nước cốt dứa | enzyme phân giải protein
+3) Nguyên liệu | chuối, dâu tây, gan gà
+4) Cồn ethanol lạnh | kết tủa DNA
+5) Muối ăn | giúp DNA kết tụ
+E: Nước rửa chén – phá màng tế bào, màng nhân; Nước cốt dứa – enzyme phân giải protein; Nguyên liệu – chuối, dâu tây, gan gà; Cồn ethanol lạnh – kết tủa DNA; Muối ăn – giúp DNA kết tụ.
+Q: tf | Đúng hay sai?
+a) Nước cốt dứa: enzyme phân giải protein. | Đ
+b) Nguyên liệu: chuối, dâu tây, gan gà. | Đ
+c) Muối ăn: phá màng tế bào, màng nhân. | S
+d) Nước rửa chén: chuối, dâu tây, gan gà. | S
+E: Sửa lại – Muối ăn: giúp DNA kết tụ; Nước rửa chén: phá màng tế bào, màng nhân.
+Q: sa | DNA kết tủa có màu gì? (trắng … hay xanh)
+ANS: trắng || trắng đục
+E: Dạng sợi.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước tách chiết DNA:
+1) Nghiền mẫu với nước
+2) Thêm nước rửa chén, muối, khuấy nhẹ
+3) Lọc lấy dịch
+4) Thêm ít nước cốt dứa, để vài phút
+5) Rót cồn lạnh men theo thành ống, quan sát sợi trắng
+E: DNA ở lớp phân cách.
+
+## Di truyền nhiễm sắc thể
+### Bài 7. Cấu trúc và chức năng của nhiễm sắc thể
+// @soan
+> 46 nhiễm sắc thể gói gọn hai mét DNA trong một nhân tế bào.
+MT: Nắm được: cấu trúc hiển vi, siêu hiển vi; nST và sự vận động của gene.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cấu trúc hiển vi, siêu hiển vi
+- NST nhìn rõ nhất ở **kì giữa** của nguyên phân
+HINH: 12-khtn/shb7-1.svg | Bộ nhiễm sắc thể 2n = 8 gồm 4 cặp tương đồng
+HINH: 12-khtn/shb7-2.svg | Sắp xếp các mức cấu trúc của nhiễm sắc thể.
+LT: 2. NST và sự vận động của gene
+- Gene nằm trên NST; sự **phân li, tổ hợp** của NST là cơ sở của quy luật di truyền
+LT: 3. Ghi nhớ nhanh
+- **Nhiễm sắc thể**: DNA + protein histone.
+- **Nucleosome**: 8 histone + khoảng 146 cặp nucleotide.
+- **Mức xoắn**: sợi cơ bản 11 nm → 30 nm → 300 nm → chromatid 700 nm.
+- **Hình thái**: tâm động, đầu mút, trình tự khởi đầu tái bản.
+- **Bộ NST lưỡng bội**: 2n: người 46, ruồi giấm 8, đậu Hà Lan 14.
+- **Chức năng**: mang gene, phân chia đều vật chất di truyền.
+HINH: 12-khtn/shb7-3.svg | Tóm tắt bằng hình: Nhiễm sắc thể, Nucleosome, Mức xoắn, Hình thái, Bộ NST lưỡng bội, Chức năng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Nhiễm sắc thể”? Nêu một ví dụ.
+B: Nhớ lại: Nhiễm sắc thể – DNA + protein histone.
+KQ: Nhiễm sắc thể: DNA + protein histone.
+GN: Nhiễm sắc thể: DNA + protein histone.
+GN: Nucleosome: 8 histone + khoảng 146 cặp nucleotide.
+GN: Mức xoắn: sợi cơ bản 11 nm → 30 nm → 300 nm → chromatid 700 nm.
+Q: mc | Đơn vị cấu trúc cơ bản của nhiễm sắc thể là
+A) nucleosome *
+B) nucleotide
+C) ribosome
+D) codon
+E: DNA quấn quanh histone.
+Q: mc | Bộ nhiễm sắc thể 2n của người có số lượng là
+A) 48
+B) 23
+C) 46 *
+D) 44
+E: Gồm 22 cặp thường và 1 cặp giới tính.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hình thái | tâm động, đầu mút, trình tự khởi đầu tái bản
+2) Nucleosome | 8 histone + khoảng 146 cặp nucleotide
+3) Nhiễm sắc thể | DNA + protein histone
+4) Chức năng | mang gene, phân chia đều vật chất di truyền
+5) Bộ NST lưỡng bội | 2n: người 46, ruồi giấm 8, đậu Hà Lan 14
+E: Hình thái – tâm động, đầu mút, trình tự khởi đầu tái bản; Nucleosome – 8 histone + khoảng 146 cặp nucleotide; Nhiễm sắc thể – DNA + protein histone; Chức năng – mang gene, phân chia đều vật chất di truyền; Bộ NST lưỡng bội – 2n: người 46, ruồi giấm 8, đậu Hà Lan 14.
+Q: tf | Đúng hay sai?
+a) Chức năng: mang gene, phân chia đều vật chất di truyền. | Đ
+b) Nucleosome: DNA + protein histone. | S
+c) Bộ NST lưỡng bội: tâm động, đầu mút, trình tự khởi đầu tái bản. | S
+d) Hình thái: tâm động, đầu mút, trình tự khởi đầu tái bản. | Đ
+E: Sửa lại – Nucleosome: 8 histone + khoảng 146 cặp nucleotide; Bộ NST lưỡng bội: 2n: người 46, ruồi giấm 8, đậu Hà Lan 14.
+Q: sa | Tế bào sinh dưỡng của ruồi giấm có bao nhiêu nhiễm sắc thể?
+ANS: 8
+E: 2n = 8.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các mức cấu trúc của nhiễm sắc thể:
+1) DNA quấn quanh histone thành nucleosome
+2) Sợi cơ bản 11 nm
+3) Sợi 30 nm
+4) Sợi 300 nm
+5) Chromatid 700 nm
+E: Đường kính tăng dần.
+
+### Bài 8. Đột biến nhiễm sắc thể
+// @soan
+> Thừa một nhiễm sắc thể số 21, cả cuộc đời thay đổi.
+MT: Nắm được: cơ chế lệch bội; cơ chế đa bội.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ chế lệch bội
+- NST **không phân li** trong giảm phân hoặc nguyên phân → giao tử n + 1, n − 1
+HINH: 12-khtn/shb8-1.svg | Minh họa thể ba (2n + 1), ví dụ hội chứng Down
+LT: 2. Cơ chế đa bội
+- Tự đa bội: NST cùng loài tăng; **dị đa bội**: lai xa kèm đa bội hóa
+LT: 3. Ghi nhớ nhanh
+- **Đột biến cấu trúc**: mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn.
+- **Thể lệch bội**: 2n ± 1: thể ba, thể một.
+- **Thể đa bội**: 3n, 4n: tự đa bội, dị đa bội.
+- **Hội chứng Down**: thể ba nhiễm sắc thể 21 (47 NST).
+- **Turner, Klinefelter**: XO (45), XXY (47).
+- **Ứng dụng**: dưa hấu không hạt (3n), cây trồng đa bội năng suất cao.
+HINH: 12-khtn/shb8-2.svg | Tóm tắt bằng hình: Đột biến cấu trúc, Thể lệch bội, Thể đa bội, Hội chứng Down, Turner, Klinefelter, Ứng dụng.
+DB: Dạng 1. Tính số nhiễm sắc thể
+- Thể một: 2n − 1; thể ba: 2n + 1
+- Thể tam bội 3n; tứ bội 4n
+- Số loại thể ba đơn = n
+VD: Cà độc dược 2n = 24. Tính số NST ở thể ba, thể một, thể tam bội, tứ bội.
+B: Thể ba: 25; thể một: 23.
+B: n = 12: tam bội 36; tứ bội 48.
+KQ: 25; 23; 36; 48.
+GN: Đột biến cấu trúc: mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn.
+GN: Thể lệch bội: 2n ± 1: thể ba, thể một.
+GN: Thể đa bội: 3n, 4n: tự đa bội, dị đa bội.
+Q: mc | Người mắc hội chứng Down có bao nhiêu nhiễm sắc thể trong tế bào sinh dưỡng?
+A) 47 *
+B) 46
+C) 45
+D) 48
+E: Ba chiếc số 21.
+Q: mc | Dạng đột biến cấu trúc thường gây hậu quả nặng nhất, làm mất vật chất di truyền là
+A) đảo đoạn
+B) lặp đoạn
+C) chuyển đoạn tương hỗ
+D) mất đoạn *
+E: Mất gene.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đột biến cấu trúc | mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn
+2) Thể lệch bội | 2n ± 1: thể ba, thể một
+3) Ứng dụng | dưa hấu không hạt (3n), cây trồng đa bội năng suất cao
+4) Thể đa bội | 3n, 4n: tự đa bội, dị đa bội
+5) Turner, Klinefelter | XO (45), XXY (47)
+E: Đột biến cấu trúc – mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn; Thể lệch bội – 2n ± 1: thể ba, thể một; Ứng dụng – dưa hấu không hạt (3n), cây trồng đa bội năng suất cao; Thể đa bội – 3n, 4n: tự đa bội, dị đa bội; Turner, Klinefelter – XO (45), XXY (47).
+Q: tf | Đúng hay sai?
+a) Đột biến cấu trúc: 2n ± 1: thể ba, thể một. | S
+b) Turner, Klinefelter: XO (45), XXY (47). | Đ
+c) Ứng dụng: thể ba nhiễm sắc thể 21 (47 NST). | S
+d) Hội chứng Down: thể ba nhiễm sắc thể 21 (47 NST). | Đ
+E: Sửa lại – Đột biến cấu trúc: mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn; Ứng dụng: dưa hấu không hạt (3n), cây trồng đa bội năng suất cao.
+Q: sa | Loài có bộ nhiễm sắc thể 2n = 14. Thể lệch bội 2n + (−1) có bao nhiêu nhiễm sắc thể?
+ANS: 13
+E: 14 + (−1) = 13.
+Q: sa | Loài có bộ nhiễm sắc thể 2n = 20. Thể lệch bội 2n + (−1) có bao nhiêu nhiễm sắc thể?
+ANS: 19
+E: 20 + (−1) = 19.
+Q: sa | Loài thực vật có 2n = 20. Thể đa bội 3n có bao nhiêu nhiễm sắc thể?
+ANS: 30
+E: n = 10; 3 · 10 = 30.
+Q: sa | Dưa hấu không hạt thường là thể mấy n?
+ANS: 3n || 3 || tam bội
+E: Khó tạo giao tử bình thường.
+
+### Bài 9. Thực hành: Quan sát một số dạng đột biến nhiễm sắc thể
+// @soan
+> Qua kính hiển vi, đếm nhiễm sắc thể và tìm điều khác thường.
+MT: Nắm được: mục đích.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Mục đích
+- Nhận biết **thể đột biến số lượng, cấu trúc**
+HINH: 12-khtn/shb9-1.svg | Sắp xếp các bước quan sát tiêu bản nhiễm sắc thể.
+LT: 2. Ghi nhớ nhanh
+- **Mẫu vật**: tiêu bản cố định NST người, hành tây, tinh hoàn châu chấu.
+- **Kĩ thuật**: quan sát bội giác 10× rồi 40×.
+- **Đếm NST**: đếm nhiều tế bào ở kì giữa.
+- **Karyotype**: ảnh chụp sắp xếp cặp tương đồng theo kích thước.
+HINH: 12-khtn/shb9-2.svg | Tóm tắt bằng hình: Mẫu vật, Kĩ thuật, Đếm NST, Karyotype.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đếm tế bào của một người được 47 NST, có 3 chiếc số 21. Kết luận gì?
+B: Thừa một NST số 21.
+B: Thể ba (2n + 1).
+KQ: Người đó mắc hội chứng Down.
+GN: Mẫu vật: tiêu bản cố định NST người, hành tây, tinh hoàn châu chấu.
+GN: Kĩ thuật: quan sát bội giác 10× rồi 40×.
+GN: Đếm NST: đếm nhiều tế bào ở kì giữa.
+Q: mc | Để quan sát rõ hình thái NST, chọn tế bào ở
+A) kì giữa *
+B) kì đầu
+C) kì cuối
+D) pha G₁
+E: NST co xoắn cực đại.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mẫu vật | tiêu bản cố định NST người, hành tây, tinh hoàn châu chấu
+2) Karyotype | ảnh chụp sắp xếp cặp tương đồng theo kích thước
+3) Kĩ thuật | quan sát bội giác 10× rồi 40×
+4) Đếm NST | đếm nhiều tế bào ở kì giữa
+E: Mẫu vật – tiêu bản cố định NST người, hành tây, tinh hoàn châu chấu; Karyotype – ảnh chụp sắp xếp cặp tương đồng theo kích thước; Kĩ thuật – quan sát bội giác 10× rồi 40×; Đếm NST – đếm nhiều tế bào ở kì giữa.
+Q: tf | Đúng hay sai?
+a) Đếm NST: quan sát bội giác 10× rồi 40×. | S
+b) Kĩ thuật: quan sát bội giác 10× rồi 40×. | Đ
+c) Mẫu vật: tiêu bản cố định NST người, hành tây, tinh hoàn châu chấu. | Đ
+d) Karyotype: quan sát bội giác 10× rồi 40×. | S
+E: Sửa lại – Đếm NST: đếm nhiều tế bào ở kì giữa; Karyotype: ảnh chụp sắp xếp cặp tương đồng theo kích thước.
+Q: sa | Ảnh chụp bộ nhiễm sắc thể được sắp xếp theo cặp gọi là gì? (karyo…)
+ANS: type || karyotype || nhiễm sắc đồ
+E: Dùng chẩn đoán.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước quan sát tiêu bản nhiễm sắc thể:
+1) Đặt tiêu bản, chỉnh ánh sáng
+2) Quan sát vật kính 10×, tìm tế bào ở kì giữa
+3) Chuyển sang vật kính 40×
+4) Đếm số NST, vẽ hình
+5) So sánh với bộ NST bình thường
+E: Từ bội giác nhỏ đến lớn.
+
+## Quy luật di truyền
+### Bài 10. Học thuyết di truyền của Mendel
+// @soan
+> Từ 29 nghìn cây đậu, một thầy tu tìm ra luật của di truyền.
+MT: Nắm được: phương pháp của Mendel; cơ sở tế bào học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phương pháp của Mendel
+- **Phân tích con lai**: dòng thuần → lai → thống kê → giả thuyết → kiểm nghiệm
+HINH: 12-khtn/shb10-1.svg | Khung Punnett phép lai Aa × Aa: kiểu gene 1 : 2 : 1, kiểu hình 3 : 1
+LT: 2. Cơ sở tế bào học
+- Sự phân li, tổ hợp tự do của **nhiễm sắc thể** trong giảm phân, thụ tinh
+LT: 3. Ghi nhớ nhanh
+- **Quy luật phân li**: mỗi tính trạng do một cặp allele, phân li đồng đều khi giảm phân.
+- **Quy luật phân li độc lập**: các cặp allele trên các cặp NST khác nhau phân li độc lập.
+- **Phép lai một tính trạng**: F₂: 3 trội : 1 lặn.
+- **Lai phân tích**: lai với cá thể lặn, F_a 1 : 1 nếu dị hợp.
+- **Lai hai tính trạng**: F₂: 9 : 3 : 3 : 1.
+- **Tỉ lệ kiểu gene**: F₂: 1AA : 2Aa : 1aa.
+HINH: 12-khtn/shb10-2.svg | Tóm tắt bằng hình: Quy luật phân li, Quy luật phân li độc lập, Phép lai một tính trạng, Lai phân tích, Lai hai tính trạng, Tỉ lệ kiểu gene.
+DB: Dạng 1. Xác định tỉ lệ phép lai nhiều cặp gene phân li độc lập
+- Tách từng cặp gene
+- Tính tỉ lệ từng cặp
+- Nhân các xác suất với nhau
+DB: Dạng 2. Số loại giao tử, kiểu gene
+- Cơ thể dị hợp n cặp: 2^n loại giao tử
+- Tự thụ: 3^n loại kiểu gene, 2^n loại kiểu hình (trội hoàn toàn)
+VD: Phép lai AaBb × AaBb (trội hoàn toàn). Tính tỉ lệ cây A–bb và xác suất cây AABB.
+B: A–: 3/4; bb: 1/4 → A–bb = 3/16.
+B: AA: 1/4; BB: 1/4 → AABB = 1/16.
+KQ: A–bb = 3/16; AABB = 1/16.
+GN: Quy luật phân li: mỗi tính trạng do một cặp allele, phân li đồng đều khi giảm phân.
+GN: Quy luật phân li độc lập: các cặp allele trên các cặp NST khác nhau phân li độc lập.
+GN: Phép lai một tính trạng: F₂: 3 trội : 1 lặn.
+Q: mc | Phép lai Aa × aa cho tỉ lệ kiểu gene đời con là
+A) 3 : 1
+B) 1 Aa : 1 aa *
+C) 1 : 2 : 1
+D) 100% Aa
+E: Lai phân tích.
+Q: mc | Điều kiện nghiệm đúng của quy luật phân li độc lập là
+A) các cặp gene nằm trên các cặp NST khác nhau *
+B) các gene nằm trên cùng một NST
+C) gene nằm ngoài nhân
+D) gene liên kết giới tính
+E: Phân li và tổ hợp độc lập.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Quy luật phân li | mỗi tính trạng do một cặp allele, phân li đồng đều khi giảm phân
+2) Quy luật phân li độc lập | các cặp allele trên các cặp NST khác nhau phân li độc lập
+3) Tỉ lệ kiểu gene | F₂: 1AA : 2Aa : 1aa
+4) Phép lai một tính trạng | F₂: 3 trội : 1 lặn
+5) Lai hai tính trạng | F₂: 9 : 3 : 3 : 1
+E: Quy luật phân li – mỗi tính trạng do một cặp allele, phân li đồng đều khi giảm phân; Quy luật phân li độc lập – các cặp allele trên các cặp NST khác nhau phân li độc lập; Tỉ lệ kiểu gene – F₂: 1AA : 2Aa : 1aa; Phép lai một tính trạng – F₂: 3 trội : 1 lặn; Lai hai tính trạng – F₂: 9 : 3 : 3 : 1.
+Q: tf | Đúng hay sai?
+a) Quy luật phân li: lai với cá thể lặn, F_a 1 : 1 nếu dị hợp. | S
+b) Lai hai tính trạng: F₂: 9 : 3 : 3 : 1. | Đ
+c) Phép lai một tính trạng: mỗi tính trạng do một cặp allele, phân li đồng đều khi giảm phân. | S
+d) Tỉ lệ kiểu gene: F₂: 1AA : 2Aa : 1aa. | Đ
+E: Sửa lại – Quy luật phân li: mỗi tính trạng do một cặp allele, phân li đồng đều khi giảm phân; Phép lai một tính trạng: F₂: 3 trội : 1 lặn.
+Q: sa | Cơ thể dị hợp 3 cặp gene phân li độc lập giảm phân cho tối đa bao nhiêu loại giao tử?
+ANS: 8
+E: 2^3 = 8.
+Q: sa | Lai Aa × Aa được 240 cây con. Theo lí thuyết có bao nhiêu cây mang kiểu hình lặn?
+ANS: 60
+E: 240 · 1/4 = 60 (cây).
+Q: sa | Tỉ lệ kiểu hình F₂ khi lai hai cặp tính trạng phân li độc lập, trội hoàn toàn là 9 : 3 : 3 : … ?
+ANS: 1
+E: 9 : 3 : 3 : 1.
+
+### Bài 11. Mở rộng học thuyết Mendel
+// @soan
+> Không phải lúc nào trội cũng lấn át lặn, và một tính trạng có thể do nhiều gene quyết định.
+MT: Nắm được: tương tác giữa các allele; tương tác giữa các gene không allele.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tương tác giữa các allele
+- Trội hoàn toàn, trội không hoàn toàn, **đồng trội**
+LT: 2. Tương tác giữa các gene không allele
+- F₂ là **biến thể** của 9 : 3 : 3 : 1
+HINH: 12-khtn/shb11-1.svg | Di truyền nhóm máu hệ ABO
+LT: 3. Ghi nhớ nhanh
+- **Trội không hoàn toàn**: Aa có kiểu hình trung gian: hoa hồng; F₂ 1 : 2 : 1.
+- **Đồng trội**: cả hai allele cùng biểu hiện: nhóm máu AB.
+- **Đa allele**: gene nhóm máu I^A, I^B, i.
+- **Tương tác bổ sung**: 9 : 7, 9 : 6 : 1.
+- **Tương tác át chế**: 12 : 3 : 1, 13 : 3.
+- **Tương tác cộng gộp**: nhiều gene cùng góp phần: màu da, chiều cao; 15 : 1.
+- **Tính đa hiệu**: một gene ảnh hưởng nhiều tính trạng.
+HINH: 12-khtn/shb11-2.svg | Tóm tắt bằng hình: Trội không hoàn toàn, Đồng trội, Đa allele, Tương tác bổ sung, Tương tác át chế, Tương tác cộng gộp.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Bố nhóm máu A (Iᴬi), mẹ nhóm máu B (Iᴮi). Xác suất sinh con nhóm máu O là bao nhiêu?
+B: Giao tử bố: 1/2 Iᴬ, 1/2 i; mẹ: 1/2 Iᴮ, 1/2 i.
+B: Con ii: 1/2 · 1/2 = 1/4.
+KQ: 25%.
+GN: Trội không hoàn toàn: Aa có kiểu hình trung gian: hoa hồng; F₂ 1 : 2 : 1.
+GN: Đồng trội: cả hai allele cùng biểu hiện: nhóm máu AB.
+GN: Đa allele: gene nhóm máu I^A, I^B, i.
+Q: mc | F₂ có tỉ lệ 9 đỏ : 7 trắng. Tính trạng di truyền theo quy luật
+A) phân li
+B) tương tác bổ sung *
+C) liên kết gene
+D) di truyền ngoài nhân
+E: Biến thể của 9 : 3 : 3 : 1.
+Q: mc | Nhóm máu AB là ví dụ của
+A) trội hoàn toàn
+B) trội không hoàn toàn
+C) tương tác át chế
+D) đồng trội *
+E: Cả Iᴬ và Iᴮ đều biểu hiện.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đa allele | gene nhóm máu I^A, I^B, i
+2) Đồng trội | cả hai allele cùng biểu hiện: nhóm máu AB
+3) Tương tác bổ sung | 9 : 7, 9 : 6 : 1
+4) Tương tác át chế | 12 : 3 : 1, 13 : 3
+5) Trội không hoàn toàn | Aa có kiểu hình trung gian: hoa hồng; F₂ 1 : 2 : 1
+E: Đa allele – gene nhóm máu I^A, I^B, i; Đồng trội – cả hai allele cùng biểu hiện: nhóm máu AB; Tương tác bổ sung – 9 : 7, 9 : 6 : 1; Tương tác át chế – 12 : 3 : 1, 13 : 3; Trội không hoàn toàn – Aa có kiểu hình trung gian: hoa hồng; F₂ 1 : 2 : 1.
+Q: tf | Phép lai hoa đỏ (AA) với hoa trắng (aa) cho F₁ toàn hoa hồng:
+a) A trội không hoàn toàn so với a | Đ
+b) F₂ có tỉ lệ 1 đỏ : 2 hồng : 1 trắng | Đ
+c) Cây hoa hồng có kiểu gene AA | S
+d) Lai hoa hồng với hoa trắng cho 1 hồng : 1 trắng | Đ
+E: Hoa hồng có kiểu gene Aa.
+Q: sa | Hai người cùng nhóm máu O sinh con chỉ có nhóm máu gì?
+ANS: O
+E: ii × ii → ii.
+
+### Bài 12. Di truyền giới tính và di truyền liên kết với giới tính
+// @soan
+> Vì sao bệnh mù màu thường gặp ở nam giới?
+MT: Nắm được: di truyền giới tính; dấu hiệu nhận biết.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Di truyền giới tính
+- Tỉ lệ đực : cái xấp xỉ **1 : 1**
+LT: 2. Dấu hiệu nhận biết
+- Tỉ lệ kiểu hình **khác nhau ở hai giới**; lai thuận nghịch cho kết quả khác nhau
+HINH: 12-khtn/shb12-1.svg | Phép lai XᴬY × XᴬXᵃ: 25% con trai bệnh trong tổng số con
+LT: 3. Ghi nhớ nhanh
+- **Nhiễm sắc thể giới tính**: người, thú: XX – XY; chim, bướm: ZW – ZZ; châu chấu: XX – XO.
+- **Gene trên X không có allele trên Y**: di truyền chéo, biểu hiện nhiều ở nam (giới dị giao tử).
+- **Gene trên Y không có allele trên X**: di truyền thẳng: bố → con trai.
+- **Bệnh ở người**: mù màu, máu khó đông (gene lặn trên X).
+- **Ứng dụng**: phân biệt sớm giới tính tằm, gà.
+HINH: 12-khtn/shb12-2.svg | Tóm tắt bằng hình: Nhiễm sắc thể giới tính, Gene trên X không có allele trên Y, Gene trên Y không có allele trên X, Bệnh ở người, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Bố bình thường (XᴬY), mẹ mang gene bệnh (XᴬXᵃ) mù màu. Xác suất con trai (trong số con trai) bị bệnh?
+B: Con trai nhận Y từ bố, nhận X từ mẹ.
+B: 1/2 Xᴬ, 1/2 Xᵃ.
+KQ: 50% số con trai bị mù màu.
+GN: Nhiễm sắc thể giới tính: người, thú: XX – XY; chim, bướm: ZW – ZZ; châu chấu: XX – XO.
+GN: Gene trên X không có allele trên Y: di truyền chéo, biểu hiện nhiều ở nam (giới dị giao tử).
+GN: Gene trên Y không có allele trên X: di truyền thẳng: bố → con trai.
+Q: mc | Bệnh máu khó đông do gene lặn trên X. Bố bị bệnh, mẹ bình thường không mang gene bệnh thì
+A) tất cả con gái mang gene bệnh nhưng bình thường, con trai bình thường *
+B) con trai bị bệnh
+C) 100% con bị bệnh
+D) con gái bị bệnh
+E: Con trai nhận Y từ bố.
+Q: mc | Tính trạng do gene trên vùng không tương đồng của Y quy định
+A) chỉ truyền cho con gái
+B) truyền chéo
+C) chỉ truyền cho con trai *
+D) truyền theo dòng mẹ
+E: Di truyền thẳng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Gene trên X không có allele trên Y | di truyền chéo, biểu hiện nhiều ở nam (giới dị giao tử)
+2) Bệnh ở người | mù màu, máu khó đông (gene lặn trên X)
+3) Gene trên Y không có allele trên X | di truyền thẳng: bố → con trai
+4) Ứng dụng | phân biệt sớm giới tính tằm, gà
+5) Nhiễm sắc thể giới tính | người, thú: XX – XY; chim, bướm: ZW – ZZ; châu chấu: XX – XO
+E: Gene trên X không có allele trên Y – di truyền chéo, biểu hiện nhiều ở nam (giới dị giao tử); Bệnh ở người – mù màu, máu khó đông (gene lặn trên X); Gene trên Y không có allele trên X – di truyền thẳng: bố → con trai; Ứng dụng – phân biệt sớm giới tính tằm, gà; Nhiễm sắc thể giới tính – người, thú: XX – XY; chim, bướm: ZW – ZZ; châu chấu: XX – XO.
+Q: tf | Về di truyền liên kết với X (gene lặn gây bệnh):
+a) Con trai bị bệnh nhận allele bệnh từ mẹ | Đ
+b) Bệnh gặp nhiều ở nam hơn nữ | Đ
+c) Bố bị bệnh truyền allele bệnh cho con trai | S
+d) Mẹ bình thường vẫn có thể mang allele bệnh | Đ
+E: Bố truyền X cho con gái, truyền Y cho con trai.
+Q: sa | Ở gà, cặp nhiễm sắc thể giới tính ZZ là gà trống hay gà mái?
+ANS: gà trống || trống
+E: Gà mái ZW.
+
+### Bài 13. Liên kết gene và hoán vị gene
+// @soan
+> Gene trên cùng nhiễm sắc thể như hành khách cùng toa, đôi khi đổi chỗ.
+MT: Nắm được: liên kết gene hoàn toàn; hoán vị gene.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Liên kết gene hoàn toàn
+- Hạn chế biến dị, giữ **tính trạng tốt đi cùng nhau**
+LT: 2. Hoán vị gene
+- Tăng **biến dị tổ hợp**; f = số giao tử hoán vị : tổng số giao tử · 100%
+LT: 3. Ghi nhớ nhanh
+- **Liên kết gene**: các gene trên cùng NST phân li cùng nhau.
+- **Nhóm gene liên kết**: số nhóm bằng n.
+- **Hoán vị gene**: trao đổi chéo ở kì đầu giảm phân I.
+- **Tần số hoán vị f**: tổng tỉ lệ giao tử hoán vị, không quá 50%.
+- **Bản đồ di truyền**: 1% hoán vị = 1 cM.
+- **Morgan**: nghiên cứu trên ruồi giấm.
+HINH: 12-khtn/shb13-1.svg | Tóm tắt bằng hình: Liên kết gene, Nhóm gene liên kết, Hoán vị gene, Tần số hoán vị f, Bản đồ di truyền, Morgan.
+DB: Dạng 1. Tính tần số hoán vị từ phép lai phân tích
+- f = số cá thể kiểu hình tái tổ hợp : tổng số cá thể · 100%
+- Giao tử liên kết: (1 − f) : 2 mỗi loại; giao tử hoán vị: f : 2 mỗi loại
+VD: Ruồi cái F₁ thân xám, cánh dài lai phân tích được 965 xám dài, 944 đen cụt, 206 xám cụt, 185 đen dài. Tính tần số hoán vị.
+B: Số tái tổ hợp: 206 + 185 = 391.
+B: Tổng: 965 + 944 + 206 + 185 = 2 300.
+B: f = 391 : 2 300 · 100 = 17 (%).
+KQ: f = 17% → hai gene cách nhau 17 cM.
+GN: Liên kết gene: các gene trên cùng NST phân li cùng nhau.
+GN: Nhóm gene liên kết: số nhóm bằng n.
+GN: Hoán vị gene: trao đổi chéo ở kì đầu giảm phân I.
+Q: mc | Tần số hoán vị gene tối đa là
+A) 100%
+B) 25%
+C) 10%
+D) 50% *
+E: Khi mọi tế bào đều trao đổi chéo.
+Q: mc | Số nhóm gene liên kết ở ruồi giấm (2n = 8) là
+A) 8
+B) 4 *
+C) 2
+D) 16
+E: Bằng n.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hoán vị gene | trao đổi chéo ở kì đầu giảm phân I
+2) Morgan | nghiên cứu trên ruồi giấm
+3) Liên kết gene | các gene trên cùng NST phân li cùng nhau
+4) Nhóm gene liên kết | số nhóm bằng n
+5) Tần số hoán vị f | tổng tỉ lệ giao tử hoán vị, không quá 50%
+E: Hoán vị gene – trao đổi chéo ở kì đầu giảm phân I; Morgan – nghiên cứu trên ruồi giấm; Liên kết gene – các gene trên cùng NST phân li cùng nhau; Nhóm gene liên kết – số nhóm bằng n; Tần số hoán vị f – tổng tỉ lệ giao tử hoán vị, không quá 50%.
+Q: tf | Đúng hay sai?
+a) Nhóm gene liên kết: số nhóm bằng n. | Đ
+b) Tần số hoán vị f: trao đổi chéo ở kì đầu giảm phân I. | S
+c) Bản đồ di truyền: tổng tỉ lệ giao tử hoán vị, không quá 50%. | S
+d) Morgan: nghiên cứu trên ruồi giấm. | Đ
+E: Sửa lại – Tần số hoán vị f: tổng tỉ lệ giao tử hoán vị, không quá 50%; Bản đồ di truyền: 1% hoán vị = 1 cM.
+Q: sa | Cơ thể có kiểu gene AB/ab với tần số hoán vị 40%. Tỉ lệ giao tử Ab là bao nhiêu phần trăm?
+ANS: 20
+E: Giao tử hoán vị Ab = aB = 40 : 2 = 20 (%).
+Q: sa | Cơ thể có kiểu gene AB/ab với tần số hoán vị 30%. Tỉ lệ giao tử Ab là bao nhiêu phần trăm?
+ANS: 15
+E: Giao tử hoán vị Ab = aB = 30 : 2 = 15 (%).
+Q: sa | Lai phân tích thu được 450 cây cao đỏ, 450 cây thấp trắng, 50 cây cao trắng, 50 cây thấp đỏ. Tần số hoán vị gene là bao nhiêu phần trăm?
+ANS: 10
+E: (50 + 50) : 1 000 · 100 = 10 (%).
+Q: sa | Khoảng cách 1% tần số hoán vị trên bản đồ di truyền tương ứng bao nhiêu centimorgan?
+ANS: 1 || 1 cM
+E: Đơn vị cM.
+
+### Bài 14. Di truyền gene ngoài nhân
+// @soan
+> Có những gene không nằm trong nhân, chỉ mẹ mới truyền cho con.
+MT: Nắm được: cơ chế; phân biệt với liên kết giới tính.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ chế
+- Hợp tử nhận **tế bào chất từ trứng**
+LT: 2. Phân biệt với liên kết giới tính
+- Ngoài nhân: con **luôn giống mẹ** ở cả hai giới
+LT: 3. Ghi nhớ nhanh
+- **Gene ngoài nhân**: gene trong ti thể, lục lạp.
+- **Người phát hiện**: Correns, trên cây hoa phấn.
+- **Đặc điểm**: di truyền theo dòng mẹ; lai thuận nghịch khác nhau, con giống mẹ.
+- **Nguyên nhân**: trứng cung cấp hầu hết tế bào chất.
+- **Ứng dụng**: xác định quan hệ huyết thống dòng mẹ, giống bất dục đực.
+HINH: 12-khtn/shb14-1.svg | Tóm tắt bằng hình: Gene ngoài nhân, Người phát hiện, Đặc điểm, Nguyên nhân, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Lai thuận: ♀ lá đốm × ♂ lá xanh → con 100% lá đốm. Lai nghịch: ♀ lá xanh × ♂ lá đốm → 100% lá xanh. Kết luận?
+B: Kết quả hai phép lai khác nhau.
+B: Con luôn giống mẹ ở cả hai giới.
+KQ: Gene quy định màu lá nằm trong tế bào chất (lục lạp).
+GN: Gene ngoài nhân: gene trong ti thể, lục lạp.
+GN: Người phát hiện: Correns, trên cây hoa phấn.
+GN: Đặc điểm: di truyền theo dòng mẹ; lai thuận nghịch khác nhau, con giống mẹ.
+Q: mc | Đặc điểm của di truyền gene ngoài nhân là
+A) con giống bố
+B) tỉ lệ 3 : 1
+C) chỉ biểu hiện ở con trai
+D) con mang kiểu hình giống mẹ *
+E: Tế bào chất từ trứng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ứng dụng | xác định quan hệ huyết thống dòng mẹ, giống bất dục đực
+2) Đặc điểm | di truyền theo dòng mẹ; lai thuận nghịch khác nhau, con giống mẹ
+3) Người phát hiện | Correns, trên cây hoa phấn
+4) Nguyên nhân | trứng cung cấp hầu hết tế bào chất
+5) Gene ngoài nhân | gene trong ti thể, lục lạp
+E: Ứng dụng – xác định quan hệ huyết thống dòng mẹ, giống bất dục đực; Đặc điểm – di truyền theo dòng mẹ; lai thuận nghịch khác nhau, con giống mẹ; Người phát hiện – Correns, trên cây hoa phấn; Nguyên nhân – trứng cung cấp hầu hết tế bào chất; Gene ngoài nhân – gene trong ti thể, lục lạp.
+Q: tf | Đúng hay sai?
+a) Ứng dụng: xác định quan hệ huyết thống dòng mẹ, giống bất dục đực. | Đ
+b) Người phát hiện: di truyền theo dòng mẹ; lai thuận nghịch khác nhau, con giống mẹ. | S
+c) Nguyên nhân: Correns, trên cây hoa phấn. | S
+d) Gene ngoài nhân: gene trong ti thể, lục lạp. | Đ
+E: Sửa lại – Người phát hiện: Correns, trên cây hoa phấn; Nguyên nhân: trứng cung cấp hầu hết tế bào chất.
+Q: sa | Bào quan nào ở động vật chứa DNA di truyền theo dòng mẹ?
+ANS: ti thể
+E: DNA ti thể dùng để truy nguồn gốc theo mẹ.
+
+### Bài 15. Tương tác giữa kiểu gene với môi trường và thành tựu chọn giống
+// @soan
+> Cùng một giống lúa, ruộng này 5 tấn, ruộng kia 7 tấn: vì sao?
+MT: Nắm được: giống – kĩ thuật – năng suất; chọn giống bằng lai hữu tính.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Giống – kĩ thuật – năng suất
+- **Kiểu gene** quy định giới hạn; **môi trường, kĩ thuật** quyết định năng suất cụ thể
+LT: 2. Chọn giống bằng lai hữu tính
+- Tạo **dòng thuần, ưu thế lai** (F₁ mạnh nhất, giảm dần qua các thế hệ)
+LT: 3. Ghi nhớ nhanh
+- **Kiểu hình**: tương tác giữa kiểu gene và môi trường.
+- **Thường biến (sự mềm dẻo kiểu hình)**: thay đổi kiểu hình do môi trường, không di truyền.
+- **Mức phản ứng**: tập hợp kiểu hình của một kiểu gene ở các môi trường khác nhau.
+- **Tính trạng số lượng**: mức phản ứng rộng: năng suất, khối lượng.
+- **Tính trạng chất lượng**: mức phản ứng hẹp: tỉ lệ bơ, màu hoa.
+- **Thành tựu chọn giống**: lúa ST25, ngô lai, lợn lai.
+HINH: 12-khtn/shb15-1.svg | Tóm tắt bằng hình: Kiểu hình, Thường biến (sự mềm dẻo kiểu hình), Mức phản ứng, Tính trạng số lượng, Tính trạng chất lượng, Thành tựu chọn giống.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hoa cẩm tú cầu cùng kiểu gene có màu khác nhau ở đất chua và đất kiềm. Giải thích.
+B: pH đất ảnh hưởng đến sắc tố.
+B: Kiểu gene không đổi.
+KQ: Thường biến: kiểu hình thay đổi theo môi trường.
+GN: Kiểu hình: tương tác giữa kiểu gene và môi trường.
+GN: Thường biến (sự mềm dẻo kiểu hình): thay đổi kiểu hình do môi trường, không di truyền.
+GN: Mức phản ứng: tập hợp kiểu hình của một kiểu gene ở các môi trường khác nhau.
+Q: mc | Mức phản ứng do yếu tố nào quy định?
+A) Môi trường
+B) Kĩ thuật chăm sóc
+C) Kiểu gene *
+D) Khí hậu
+E: Di truyền được.
+Q: mc | Vì sao không dùng con lai F₁ làm giống?
+A) F₁ yếu
+B) F₁ không sinh sản
+C) F₁ giống bố mẹ
+D) Ưu thế lai giảm dần ở thế hệ sau do phân li, xuất hiện đồng hợp lặn *
+E: Chỉ dùng F₁ để thu sản phẩm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Kiểu hình | tương tác giữa kiểu gene và môi trường
+2) Tính trạng số lượng | mức phản ứng rộng: năng suất, khối lượng
+3) Thành tựu chọn giống | lúa ST25, ngô lai, lợn lai
+4) Mức phản ứng | tập hợp kiểu hình của một kiểu gene ở các môi trường khác nhau
+5) Thường biến (sự mềm dẻo kiểu hình) | thay đổi kiểu hình do môi trường, không di truyền
+E: Kiểu hình – tương tác giữa kiểu gene và môi trường; Tính trạng số lượng – mức phản ứng rộng: năng suất, khối lượng; Thành tựu chọn giống – lúa ST25, ngô lai, lợn lai; Mức phản ứng – tập hợp kiểu hình của một kiểu gene ở các môi trường khác nhau; Thường biến (sự mềm dẻo kiểu hình) – thay đổi kiểu hình do môi trường, không di truyền.
+Q: tf | Đúng hay sai?
+a) Kiểu hình: tập hợp kiểu hình của một kiểu gene ở các môi trường khác nhau. | S
+b) Thành tựu chọn giống: lúa ST25, ngô lai, lợn lai. | Đ
+c) Thường biến (sự mềm dẻo kiểu hình): lúa ST25, ngô lai, lợn lai. | S
+d) Tính trạng chất lượng: mức phản ứng hẹp: tỉ lệ bơ, màu hoa. | Đ
+E: Sửa lại – Kiểu hình: tương tác giữa kiểu gene và môi trường; Thường biến (sự mềm dẻo kiểu hình): thay đổi kiểu hình do môi trường, không di truyền.
+Q: sa | Biến đổi kiểu hình do môi trường, không di truyền gọi là gì?
+ANS: thường biến || sự mềm dẻo kiểu hình
+E: Không làm thay đổi kiểu gene.
+
+## Di truyền quần thể và di truyền học người
+### Bài 16. Di truyền quần thể
+// @soan
+> Một phương trình đơn giản nói hộ sự ổn định của cả quần thể.
+MT: Nắm được: quần thể tự thụ phấn; định luật Hardy – Weinberg.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quần thể tự thụ phấn
+- Sau n thế hệ, tỉ lệ dị hợp = **h : 2ⁿ**
+LT: 2. Định luật Hardy – Weinberg
+- Trong điều kiện nhất định, tần số allele và kiểu gene **không đổi** qua các thế hệ
+LT: 3. Ghi nhớ nhanh
+- **Quần thể**: nhóm cá thể cùng loài, giao phối với nhau.
+- **Vốn gene**: tập hợp mọi allele.
+- **Tần số allele**: p(A) = d + h/2; q(a) = r + h/2.
+- **Tự thụ, giao phối gần**: tăng đồng hợp, giảm dị hợp.
+- **Hardy – Weinberg**: p² AA + 2pq Aa + q² aa = 1.
+- **Điều kiện**: quần thể lớn, ngẫu phối, không đột biến, chọn lọc, di nhập gene.
+HINH: 12-khtn/shb16-1.svg | Tóm tắt bằng hình: Quần thể, Vốn gene, Tần số allele, Tự thụ, giao phối gần, Hardy – Weinberg, Điều kiện.
+DB: Dạng 1. Bài toán cân bằng di truyền
+- Từ tỉ lệ kiểu hình lặn q² → q = √(q²)
+- p = 1 − q
+- Tính 2pq, p²
+VD: Trong một quần thể cân bằng, 4% cá thể có kiểu hình lặn (aa). Tính tỉ lệ cá thể dị hợp.
+B: q² = 0,04 → q = 0,2; p = 0,8.
+B: 2pq = 2 · 0,8 · 0,2 = 0,32.
+KQ: 32%.
+VD: Quần thể tự thụ phấn ban đầu 100% Aa. Sau 3 thế hệ, tỉ lệ các kiểu gene là bao nhiêu?
+B: Aa = 1 : 2³ = 1/8 = 12,5%.
+B: AA = aa = (1 − 1/8) : 2 = 43,75%.
+KQ: 43,75% AA : 12,5% Aa : 43,75% aa.
+GN: Quần thể: nhóm cá thể cùng loài, giao phối với nhau.
+GN: Vốn gene: tập hợp mọi allele.
+GN: Tần số allele: p(A) = d + h/2; q(a) = r + h/2.
+Q: mc | Quần thể nào đang ở trạng thái cân bằng Hardy – Weinberg?
+A) 0,5 AA : 0,5 aa
+B) 0,36 AA : 0,48 Aa : 0,16 aa *
+C) 0,4 AA : 0,4 Aa : 0,2 aa
+D) 100% Aa
+E: p = 0,6; q = 0,4: 0,36 – 0,48 – 0,16.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vốn gene | tập hợp mọi allele
+2) Hardy – Weinberg | p² AA + 2pq Aa + q² aa = 1
+3) Tự thụ, giao phối gần | tăng đồng hợp, giảm dị hợp
+4) Điều kiện | quần thể lớn, ngẫu phối, không đột biến, chọn lọc, di nhập gene
+5) Quần thể | nhóm cá thể cùng loài, giao phối với nhau
+E: Vốn gene – tập hợp mọi allele; Hardy – Weinberg – p² AA + 2pq Aa + q² aa = 1; Tự thụ, giao phối gần – tăng đồng hợp, giảm dị hợp; Điều kiện – quần thể lớn, ngẫu phối, không đột biến, chọn lọc, di nhập gene; Quần thể – nhóm cá thể cùng loài, giao phối với nhau.
+Q: tf | Đúng hay sai?
+a) Tần số allele: p(A) = d + h/2; q(a) = r + h/2. | Đ
+b) Vốn gene: tập hợp mọi allele. | Đ
+c) Hardy – Weinberg: quần thể lớn, ngẫu phối, không đột biến, chọn lọc, di nhập gene. | S
+d) Điều kiện: tập hợp mọi allele. | S
+E: Sửa lại – Hardy – Weinberg: p² AA + 2pq Aa + q² aa = 1; Điều kiện: quần thể lớn, ngẫu phối, không đột biến, chọn lọc, di nhập gene.
+Q: sa | Quần thể cân bằng di truyền có tỉ lệ kiểu hình lặn aa là 4%. Tần số allele a là bao nhiêu (viết số thập phân)?
+ANS: 0,2
+E: q² = 0,04 → q = 0,2.
+Q: sa | Quần thể cân bằng di truyền có tỉ lệ kiểu hình lặn aa là 9%. Tần số allele a là bao nhiêu (viết số thập phân)?
+ANS: 0,3
+E: q² = 0,09 → q = 0,3.
+Q: sa | Quần thể cân bằng có tần số allele a bằng 0,5. Tỉ lệ kiểu gene Aa là bao nhiêu phần trăm?
+ANS: 50
+E: 2pq = 2 · 0,5 · 0,5 = 0,5 = 50%.
+Q: sa | Ở quần thể tự thụ phấn, qua các thế hệ tỉ lệ kiểu gene dị hợp tăng hay giảm?
+ANS: giảm
+E: Giảm một nửa mỗi thế hệ.
+
+### Bài 17. Di truyền học người và di truyền y học
+// @soan
+> Đọc phả hệ để hiểu gia đình, đọc gene để phòng bệnh.
+MT: Nắm được: nhận dạng quy luật qua phả hệ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nhận dạng quy luật qua phả hệ
+- Bố mẹ bình thường sinh con bệnh → **bệnh lặn**; bệnh gặp cả nam, nữ, con gái bệnh có bố bình thường → gene **trên NST thường**
+LT: 2. Ghi nhớ nhanh
+- **Nghiên cứu phả hệ**: theo dõi tính trạng qua các thế hệ.
+- **Nghiên cứu trẻ đồng sinh**: vai trò gene và môi trường.
+- **Nghiên cứu tế bào, phân tử**: karyotype, giải trình tự gene.
+- **Bệnh di truyền phân tử**: phenylketonuria (PKU), bạch tạng.
+- **Di truyền y học tư vấn**: dự đoán, lời khuyên trước sinh.
+- **Liệu pháp gene**: chỉnh sửa, thay thế gene bệnh.
+HINH: 12-khtn/shb17-1.svg | Tóm tắt bằng hình: Nghiên cứu phả hệ, Nghiên cứu trẻ đồng sinh, Nghiên cứu tế bào, phân tử, Bệnh di truyền phân tử, Di truyền y học tư vấn, Liệu pháp gene.
+DB: Dạng 1. Tính xác suất sinh con bệnh (gene lặn trên NST thường)
+- Xác định kiểu gene bố mẹ qua phả hệ
+- Xác suất bố mẹ mang gene bệnh
+- Nhân với xác suất sinh con aa (1/4)
+VD: Bệnh bạch tạng do gene lặn a. Hai vợ chồng bình thường, đều có em gái bị bệnh, bố mẹ họ bình thường. Xác suất sinh con đầu lòng bị bệnh?
+B: Bố mẹ mỗi bên: Aa × Aa → người bình thường có xác suất mang Aa là 2/3.
+B: Cả hai Aa: 2/3 · 2/3 = 4/9.
+B: Con aa: 4/9 · 1/4 = 1/9.
+KQ: 1/9 (khoảng 11,1%).
+GN: Nghiên cứu phả hệ: theo dõi tính trạng qua các thế hệ.
+GN: Nghiên cứu trẻ đồng sinh: vai trò gene và môi trường.
+GN: Nghiên cứu tế bào, phân tử: karyotype, giải trình tự gene.
+Q: mc | Bệnh bạch tạng do gene lặn trên
+A) X
+B) Y
+C) ti thể
+D) nhiễm sắc thể thường *
+E: Gặp ở cả nam và nữ.
+Q: mc | Phương pháp nào giúp phát hiện sớm hội chứng Down ở thai nhi?
+A) Đo chiều cao mẹ
+B) Thử nhóm máu bố
+C) Xem phả hệ duy nhất
+D) Xét nghiệm trước sinh, phân tích NST *
+E: Sàng lọc, chọc dò dịch ối.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nghiên cứu phả hệ | theo dõi tính trạng qua các thế hệ
+2) Liệu pháp gene | chỉnh sửa, thay thế gene bệnh
+3) Nghiên cứu trẻ đồng sinh | vai trò gene và môi trường
+4) Di truyền y học tư vấn | dự đoán, lời khuyên trước sinh
+5) Bệnh di truyền phân tử | phenylketonuria (PKU), bạch tạng
+E: Nghiên cứu phả hệ – theo dõi tính trạng qua các thế hệ; Liệu pháp gene – chỉnh sửa, thay thế gene bệnh; Nghiên cứu trẻ đồng sinh – vai trò gene và môi trường; Di truyền y học tư vấn – dự đoán, lời khuyên trước sinh; Bệnh di truyền phân tử – phenylketonuria (PKU), bạch tạng.
+Q: tf | Đúng hay sai?
+a) Di truyền y học tư vấn: dự đoán, lời khuyên trước sinh. | Đ
+b) Nghiên cứu trẻ đồng sinh: chỉnh sửa, thay thế gene bệnh. | S
+c) Nghiên cứu tế bào, phân tử: vai trò gene và môi trường. | S
+d) Liệu pháp gene: chỉnh sửa, thay thế gene bệnh. | Đ
+E: Sửa lại – Nghiên cứu trẻ đồng sinh: vai trò gene và môi trường; Nghiên cứu tế bào, phân tử: karyotype, giải trình tự gene.
+Q: sa | Sơ đồ ghi lại sự di truyền một tính trạng qua các thế hệ trong gia đình gọi là gì?
+ANS: phả hệ || sơ đồ phả hệ
+E: Công cụ quan trọng của di truyền người.
+
+## Tiến hóa
+### Bài 18. Các bằng chứng tiến hóa
+// @soan
+> Cánh dơi, tay người, vây cá voi: cùng một bộ xương, nhiều câu chuyện.
+MT: Nắm được: ý nghĩa.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Ý nghĩa
+- Các loài có **nguồn gốc chung**; bằng chứng phân tử cho độ chính xác cao
+LT: 2. Ghi nhớ nhanh
+- **Hóa thạch**: di tích sinh vật trong lớp đất đá.
+- **Cơ quan tương đồng**: cùng nguồn gốc, chức năng có thể khác: tay người – cánh dơi.
+- **Cơ quan tương tự**: khác nguồn gốc, cùng chức năng: cánh bướm – cánh chim.
+- **Cơ quan thoái hóa**: ruột thừa, xương cụt.
+- **Bằng chứng tế bào**: mọi sinh vật cấu tạo từ tế bào.
+- **Bằng chứng phân tử**: mã di truyền chung, DNA người và tinh tinh giống khoảng 98%.
+HINH: 12-khtn/shb18-1.svg | Tóm tắt bằng hình: Hóa thạch, Cơ quan tương đồng, Cơ quan tương tự, Cơ quan thoái hóa, Bằng chứng tế bào, Bằng chứng phân tử.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao cánh dơi và cánh chim vừa có thể xem là tương đồng, vừa khác cánh bướm?
+B: Cánh dơi, cánh chim đều là chi trước của động vật có xương sống.
+B: Cánh bướm là phần phát triển của lớp vỏ ngoài.
+KQ: Cánh bướm là cơ quan tương tự với cánh chim, cánh dơi.
+GN: Hóa thạch: di tích sinh vật trong lớp đất đá.
+GN: Cơ quan tương đồng: cùng nguồn gốc, chức năng có thể khác: tay người – cánh dơi.
+GN: Cơ quan tương tự: khác nguồn gốc, cùng chức năng: cánh bướm – cánh chim.
+Q: mc | Cặp cơ quan tương đồng là
+A) cánh bướm và cánh chim
+B) mang tôm và mang cá
+C) gai xương rồng và gai hoa hồng
+D) tay người và vây cá voi *
+E: Cùng nguồn gốc chi trước.
+Q: mc | Loài có họ hàng gần nhất với người (theo DNA) là
+A) khỉ
+B) tinh tinh *
+C) vượn
+D) chuột
+E: Sai khác khoảng 1 – 2%.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cơ quan tương tự | khác nguồn gốc, cùng chức năng: cánh bướm – cánh chim
+2) Cơ quan tương đồng | cùng nguồn gốc, chức năng có thể khác: tay người – cánh dơi
+3) Hóa thạch | di tích sinh vật trong lớp đất đá
+4) Bằng chứng phân tử | mã di truyền chung, DNA người và tinh tinh giống khoảng 98%
+5) Bằng chứng tế bào | mọi sinh vật cấu tạo từ tế bào
+E: Cơ quan tương tự – khác nguồn gốc, cùng chức năng: cánh bướm – cánh chim; Cơ quan tương đồng – cùng nguồn gốc, chức năng có thể khác: tay người – cánh dơi; Hóa thạch – di tích sinh vật trong lớp đất đá; Bằng chứng phân tử – mã di truyền chung, DNA người và tinh tinh giống khoảng 98%; Bằng chứng tế bào – mọi sinh vật cấu tạo từ tế bào.
+Q: tf | Đúng hay sai?
+a) Cơ quan thoái hóa: ruột thừa, xương cụt. | Đ
+b) Cơ quan tương tự: khác nguồn gốc, cùng chức năng: cánh bướm – cánh chim. | Đ
+c) Bằng chứng phân tử: cùng nguồn gốc, chức năng có thể khác: tay người – cánh dơi. | S
+d) Bằng chứng tế bào: khác nguồn gốc, cùng chức năng: cánh bướm – cánh chim. | S
+E: Sửa lại – Bằng chứng phân tử: mã di truyền chung, DNA người và tinh tinh giống khoảng 98%; Bằng chứng tế bào: mọi sinh vật cấu tạo từ tế bào.
+Q: sa | Ruột thừa ở người được coi là cơ quan gì? (cơ quan thoái …)
+ANS: hóa || thoái hóa || hoá
+E: Dấu vết của manh tràng ở động vật ăn cỏ.
+
+### Bài 19. Quan niệm của Darwin về chọn lọc tự nhiên và hình thành loài
+// @soan
+> Một chuyến đi vòng quanh thế giới thay đổi cách ta hiểu sự sống.
+MT: Nắm được: nội dung học thuyết; đóng góp và hạn chế.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nội dung học thuyết
+- Loài biến đổi từ **tổ tiên chung** qua chọn lọc tự nhiên
+HINH: 12-khtn/shb19-1.svg | Sắp xếp lập luận về chọn lọc tự nhiên của Darwin.
+LT: 2. Đóng góp và hạn chế
+- Giải thích thích nghi, nguồn gốc loài; chưa biết **nguyên nhân biến dị, cơ chế di truyền**
+LT: 3. Ghi nhớ nhanh
+- **Biến dị cá thể**: sai khác giữa các cá thể trong loài.
+- **Chọn lọc tự nhiên**: sự phân hóa khả năng sống sót, sinh sản.
+- **Đấu tranh sinh tồn**: sinh ra nhiều hơn số sống được.
+- **Chọn lọc nhân tạo**: con người chọn giống theo nhu cầu.
+- **Kết quả**: quần thể mang đặc điểm thích nghi; hình thành loài.
+HINH: 12-khtn/shb19-2.svg | Tóm tắt bằng hình: Biến dị cá thể, Chọn lọc tự nhiên, Đấu tranh sinh tồn, Chọn lọc nhân tạo, Kết quả.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Biến dị cá thể”? Nêu một ví dụ.
+B: Nhớ lại: Biến dị cá thể – sai khác giữa các cá thể trong loài.
+KQ: Biến dị cá thể: sai khác giữa các cá thể trong loài.
+GN: Biến dị cá thể: sai khác giữa các cá thể trong loài.
+GN: Chọn lọc tự nhiên: sự phân hóa khả năng sống sót, sinh sản.
+GN: Đấu tranh sinh tồn: sinh ra nhiều hơn số sống được.
+Q: mc | Theo Darwin, đối tượng của chọn lọc tự nhiên là
+A) quần thể
+B) cá thể *
+C) loài
+D) hệ sinh thái
+E: Kết quả là quần thể thích nghi.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chọn lọc tự nhiên | sự phân hóa khả năng sống sót, sinh sản
+2) Kết quả | quần thể mang đặc điểm thích nghi; hình thành loài
+3) Chọn lọc nhân tạo | con người chọn giống theo nhu cầu
+4) Biến dị cá thể | sai khác giữa các cá thể trong loài
+5) Đấu tranh sinh tồn | sinh ra nhiều hơn số sống được
+E: Chọn lọc tự nhiên – sự phân hóa khả năng sống sót, sinh sản; Kết quả – quần thể mang đặc điểm thích nghi; hình thành loài; Chọn lọc nhân tạo – con người chọn giống theo nhu cầu; Biến dị cá thể – sai khác giữa các cá thể trong loài; Đấu tranh sinh tồn – sinh ra nhiều hơn số sống được.
+Q: tf | Đúng hay sai?
+a) Đấu tranh sinh tồn: sinh ra nhiều hơn số sống được. | Đ
+b) Biến dị cá thể: sinh ra nhiều hơn số sống được. | S
+c) Chọn lọc nhân tạo: con người chọn giống theo nhu cầu. | Đ
+d) Chọn lọc tự nhiên: quần thể mang đặc điểm thích nghi; hình thành loài. | S
+E: Sửa lại – Biến dị cá thể: sai khác giữa các cá thể trong loài; Chọn lọc tự nhiên: sự phân hóa khả năng sống sót, sinh sản.
+Q: sa | Tác phẩm nổi tiếng nhất của Darwin (1859) là “Nguồn gốc các …”?
+ANS: loài
+E: Xuất bản năm 1859.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp lập luận về chọn lọc tự nhiên của Darwin:
+1) Cá thể trong quần thể có biến dị
+2) Sinh vật sinh ra nhiều con hơn mức môi trường nuôi được
+3) Cá thể có biến dị có lợi sống sót, sinh sản nhiều hơn
+4) Biến dị có lợi được tích lũy qua các thế hệ
+E: Dẫn đến thích nghi và hình thành loài.
+
+### Bài 20. Học thuyết tiến hóa tổng hợp hiện đại
+// @soan
+> Tiến hóa được đo bằng sự thay đổi tần số allele trong quần thể.
+MT: Nắm được: nhân tố tiến hóa; hình thành đặc điểm thích nghi.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nhân tố tiến hóa
+- Chọn lọc tự nhiên tác động **trực tiếp lên kiểu hình**, gián tiếp lên kiểu gene
+HINH: 12-khtn/shb20-1.svg | So sánh các nhân tố tiến hóa
+LT: 2. Hình thành đặc điểm thích nghi
+- Ví dụ vi khuẩn kháng thuốc: **đột biến → chọn lọc → tăng tần số** gene kháng
+LT: 3. Ghi nhớ nhanh
+- **Tiến hóa nhỏ**: biến đổi tần số allele, thành phần kiểu gene của quần thể.
+- **Đột biến**: nguồn nguyên liệu sơ cấp, thay đổi rất chậm.
+- **Dòng gene (di – nhập gene)**: thay đổi do cá thể, giao tử di chuyển.
+- **Giao phối không ngẫu nhiên**: tăng đồng hợp, không đổi tần số allele.
+- **Phiêu bạt di truyền**: thay đổi ngẫu nhiên, mạnh ở quần thể nhỏ.
+- **Chọn lọc tự nhiên**: nhân tố định hướng tiến hóa.
+HINH: 12-khtn/shb20-2.svg | Tóm tắt bằng hình: Tiến hóa nhỏ, Đột biến, Dòng gene (di – nhập gene), Giao phối không ngẫu nhiên, Phiêu bạt di truyền, Chọn lọc tự nhiên.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Vì sao dùng kháng sinh tùy tiện làm vi khuẩn kháng thuốc nhiều hơn?
+B: Trong quần thể có sẵn vi khuẩn mang gene kháng thuốc.
+B: Kháng sinh diệt vi khuẩn mẫn cảm, vi khuẩn kháng sống sót, sinh sản nhanh.
+KQ: Kháng sinh là tác nhân chọn lọc, làm tăng tần số gene kháng.
+GN: Tiến hóa nhỏ: biến đổi tần số allele, thành phần kiểu gene của quần thể.
+GN: Đột biến: nguồn nguyên liệu sơ cấp, thay đổi rất chậm.
+GN: Dòng gene (di – nhập gene): thay đổi do cá thể, giao tử di chuyển.
+Q: mc | Nhân tố tiến hóa có hướng là
+A) chọn lọc tự nhiên *
+B) đột biến
+C) phiêu bạt di truyền
+D) dòng gene
+E: Định hướng quá trình tiến hóa.
+Q: mc | Nhân tố không làm thay đổi tần số allele là
+A) đột biến
+B) giao phối không ngẫu nhiên *
+C) chọn lọc tự nhiên
+D) dòng gene
+E: Chỉ đổi tần số kiểu gene.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Dòng gene (di – nhập gene) | thay đổi do cá thể, giao tử di chuyển
+2) Phiêu bạt di truyền | thay đổi ngẫu nhiên, mạnh ở quần thể nhỏ
+3) Đột biến | nguồn nguyên liệu sơ cấp, thay đổi rất chậm
+4) Giao phối không ngẫu nhiên | tăng đồng hợp, không đổi tần số allele
+5) Chọn lọc tự nhiên | nhân tố định hướng tiến hóa
+E: Dòng gene (di – nhập gene) – thay đổi do cá thể, giao tử di chuyển; Phiêu bạt di truyền – thay đổi ngẫu nhiên, mạnh ở quần thể nhỏ; Đột biến – nguồn nguyên liệu sơ cấp, thay đổi rất chậm; Giao phối không ngẫu nhiên – tăng đồng hợp, không đổi tần số allele; Chọn lọc tự nhiên – nhân tố định hướng tiến hóa.
+Q: tf | Đúng hay sai?
+a) Tiến hóa nhỏ: nhân tố định hướng tiến hóa. | S
+b) Đột biến: nguồn nguyên liệu sơ cấp, thay đổi rất chậm. | Đ
+c) Chọn lọc tự nhiên: nguồn nguyên liệu sơ cấp, thay đổi rất chậm. | S
+d) Giao phối không ngẫu nhiên: tăng đồng hợp, không đổi tần số allele. | Đ
+E: Sửa lại – Tiến hóa nhỏ: biến đổi tần số allele, thành phần kiểu gene của quần thể; Chọn lọc tự nhiên: nhân tố định hướng tiến hóa.
+Q: sa | Hiện tượng tần số allele thay đổi ngẫu nhiên do thiên tai làm quần thể giảm mạnh gọi là hiệu ứng gì? (hiệu ứng thắt cổ …)
+ANS: chai || thắt cổ chai || cổ chai
+E: Dạng phiêu bạt di truyền.
+
+### Bài 21. Loài và quá trình hình thành loài
+// @soan
+> Khi nào hai nhóm sinh vật trở thành hai loài?
+MT: Nắm được: cơ chế hình thành loài.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cơ chế hình thành loài
+- Cách li địa lí → **khác biệt vốn gene** → **cách li sinh sản** → loài mới
+HINH: 12-khtn/shb21-1.svg | Sắp xếp quá trình hình thành loài khác khu vực địa lí.
+LT: 2. Ghi nhớ nhanh
+- **Khái niệm loài sinh học**: nhóm quần thể giao phối tạo đời con hữu thụ, cách li sinh sản với nhóm khác.
+- **Cách li trước hợp tử**: nơi ở, tập tính, mùa vụ, cơ học, giao tử.
+- **Cách li sau hợp tử**: con lai chết, bất thụ: con la.
+- **Hình thành loài khác khu**: cách li địa lí ngăn dòng gene.
+- **Hình thành loài cùng khu**: lai xa và đa bội hóa, cách li sinh thái, tập tính.
+HINH: 12-khtn/shb21-2.svg | Tóm tắt bằng hình: Khái niệm loài sinh học, Cách li trước hợp tử, Cách li sau hợp tử, Hình thành loài khác khu, Hình thành loài cùng khu.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Khái niệm loài sinh học”? Nêu một ví dụ.
+B: Nhớ lại: Khái niệm loài sinh học – nhóm quần thể giao phối tạo đời con hữu thụ, cách li sinh sản với nhóm khác.
+KQ: Khái niệm loài sinh học: nhóm quần thể giao phối tạo đời con hữu thụ, cách li sinh sản với nhóm khác.
+GN: Khái niệm loài sinh học: nhóm quần thể giao phối tạo đời con hữu thụ, cách li sinh sản với nhóm khác.
+GN: Cách li trước hợp tử: nơi ở, tập tính, mùa vụ, cơ học, giao tử.
+GN: Cách li sau hợp tử: con lai chết, bất thụ: con la.
+Q: mc | Con la bất thụ là dạng cách li
+A) nơi ở
+B) tập tính
+C) mùa vụ
+D) sau hợp tử *
+E: Con lai giữa ngựa và lừa.
+Q: mc | Lúa mì hiện nay hình thành bằng con đường
+A) cách li địa lí
+B) lai xa kèm đa bội hóa *
+C) cách li tập tính
+D) đột biến gene
+E: Dị đa bội.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hình thành loài cùng khu | lai xa và đa bội hóa, cách li sinh thái, tập tính
+2) Hình thành loài khác khu | cách li địa lí ngăn dòng gene
+3) Cách li trước hợp tử | nơi ở, tập tính, mùa vụ, cơ học, giao tử
+4) Khái niệm loài sinh học | nhóm quần thể giao phối tạo đời con hữu thụ, cách li sinh sản với nhóm khác
+5) Cách li sau hợp tử | con lai chết, bất thụ: con la
+E: Hình thành loài cùng khu – lai xa và đa bội hóa, cách li sinh thái, tập tính; Hình thành loài khác khu – cách li địa lí ngăn dòng gene; Cách li trước hợp tử – nơi ở, tập tính, mùa vụ, cơ học, giao tử; Khái niệm loài sinh học – nhóm quần thể giao phối tạo đời con hữu thụ, cách li sinh sản với nhóm khác; Cách li sau hợp tử – con lai chết, bất thụ: con la.
+Q: tf | Đúng hay sai?
+a) Hình thành loài khác khu: nhóm quần thể giao phối tạo đời con hữu thụ, cách li sinh sản với nhóm khác. | S
+b) Hình thành loài cùng khu: nơi ở, tập tính, mùa vụ, cơ học, giao tử. | S
+c) Khái niệm loài sinh học: nhóm quần thể giao phối tạo đời con hữu thụ, cách li sinh sản với nhóm khác. | Đ
+d) Cách li sau hợp tử: con lai chết, bất thụ: con la. | Đ
+E: Sửa lại – Hình thành loài khác khu: cách li địa lí ngăn dòng gene; Hình thành loài cùng khu: lai xa và đa bội hóa, cách li sinh thái, tập tính.
+Q: sa | Tiêu chuẩn quan trọng nhất phân biệt hai loài sinh sản hữu tính là cách li gì?
+ANS: sinh sản || cách li sinh sản
+E: Không giao phối hoặc con lai bất thụ.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp quá trình hình thành loài khác khu vực địa lí:
+1) Quần thể gốc bị chia cắt bởi chướng ngại địa lí
+2) Các nhân tố tiến hóa tác động khác nhau
+3) Vốn gene khác biệt dần
+4) Xuất hiện cách li sinh sản
+5) Hình thành loài mới
+E: Thường diễn ra chậm.
+
+### Bài 22. Tiến hóa lớn và quá trình phát sinh chủng loại
+// @soan
+> 3,8 tỉ năm lịch sử, từ tế bào đơn độc đến loài người.
+MT: Nắm được: quá trình phát sinh sự sống; phát sinh loài người.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quá trình phát sinh sự sống
+- Ba giai đoạn: **hóa học → tiền sinh học → sinh học**
+HINH: 12-khtn/shb22-1.svg | Một số mốc tiến hóa của sự sống (số liệu gần đúng)
+HINH: 12-khtn/shb22-2.svg | Sắp xếp các đại địa chất theo thời gian.
+LT: 2. Phát sinh loài người
+- Từ tổ tiên chung với tinh tinh; **Homo habilis → H. erectus → H. sapiens** (nguồn gốc châu Phi)
+LT: 3. Ghi nhớ nhanh
+- **Tiến hóa hóa học**: chất vô cơ → chất hữu cơ → đại phân tử.
+- **Tiến hóa tiền sinh học**: hình thành protobiont (tiền tế bào).
+- **Tiến hóa sinh học**: từ tế bào đầu tiên đến ngày nay.
+- **Các đại địa chất**: Thái cổ, Nguyên sinh, Cổ sinh, Trung sinh, Tân sinh.
+- **Trung sinh**: thời đại bò sát, khủng long.
+- **Tân sinh**: chim, thú, thực vật có hoa; loài người xuất hiện.
+- **Cây phát sinh chủng loại**: quan hệ họ hàng.
+HINH: 12-khtn/shb22-3.svg | Tóm tắt bằng hình: Tiến hóa hóa học, Tiến hóa tiền sinh học, Tiến hóa sinh học, Các đại địa chất, Trung sinh, Tân sinh.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Tiến hóa hóa học”? Nêu một ví dụ.
+B: Nhớ lại: Tiến hóa hóa học – chất vô cơ → chất hữu cơ → đại phân tử.
+KQ: Tiến hóa hóa học: chất vô cơ → chất hữu cơ → đại phân tử.
+GN: Tiến hóa hóa học: chất vô cơ → chất hữu cơ → đại phân tử.
+GN: Tiến hóa tiền sinh học: hình thành protobiont (tiền tế bào).
+GN: Tiến hóa sinh học: từ tế bào đầu tiên đến ngày nay.
+Q: mc | Loài người (Homo sapiens) xuất hiện đầu tiên ở
+A) châu Phi *
+B) châu Âu
+C) châu Mỹ
+D) châu Úc
+E: Thuyết “ra đi từ châu Phi”.
+Q: mc | Khủng long thịnh hành ở đại
+A) Cổ sinh
+B) Tân sinh
+C) Nguyên sinh
+D) Trung sinh *
+E: Kỉ Jura, Phấn trắng.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trung sinh | thời đại bò sát, khủng long
+2) Các đại địa chất | Thái cổ, Nguyên sinh, Cổ sinh, Trung sinh, Tân sinh
+3) Tiến hóa hóa học | chất vô cơ → chất hữu cơ → đại phân tử
+4) Cây phát sinh chủng loại | quan hệ họ hàng
+5) Tiến hóa tiền sinh học | hình thành protobiont (tiền tế bào)
+E: Trung sinh – thời đại bò sát, khủng long; Các đại địa chất – Thái cổ, Nguyên sinh, Cổ sinh, Trung sinh, Tân sinh; Tiến hóa hóa học – chất vô cơ → chất hữu cơ → đại phân tử; Cây phát sinh chủng loại – quan hệ họ hàng; Tiến hóa tiền sinh học – hình thành protobiont (tiền tế bào).
+Q: tf | Đúng hay sai?
+a) Các đại địa chất: Thái cổ, Nguyên sinh, Cổ sinh, Trung sinh, Tân sinh. | Đ
+b) Tiến hóa sinh học: chất vô cơ → chất hữu cơ → đại phân tử. | S
+c) Tiến hóa hóa học: chất vô cơ → chất hữu cơ → đại phân tử. | Đ
+d) Cây phát sinh chủng loại: từ tế bào đầu tiên đến ngày nay. | S
+E: Sửa lại – Tiến hóa sinh học: từ tế bào đầu tiên đến ngày nay; Cây phát sinh chủng loại: quan hệ họ hàng.
+Q: sa | Giai đoạn đầu tiên của quá trình phát sinh sự sống là tiến hóa gì?
+ANS: hóa học || hoá học || tiến hóa hóa học
+E: Thí nghiệm Miller – Urey minh họa.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các đại địa chất theo thời gian:
+1) Đại Thái cổ
+2) Đại Nguyên sinh
+3) Đại Cổ sinh
+4) Đại Trung sinh
+5) Đại Tân sinh
+E: Từ cổ đến hiện đại.
+
+## Sinh thái học
+### Bài 23. Môi trường và các nhân tố sinh thái
+// @soan
+> Cá rô phi chết khi nước dưới 5,6 °C: mỗi loài có “vùng thoải mái” của riêng mình.
+MT: Nắm được: quy luật tác động; thích nghi.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quy luật tác động
+- **Giới hạn sinh thái**, tác động tổng hợp, tác động không đồng đều
+HINH: 12-khtn/shb23-1.svg | Giới hạn sinh thái về nhiệt độ của cá rô phi ở Việt Nam
+LT: 2. Thích nghi
+- Cây ưa sáng – ưa bóng; động vật **hằng nhiệt – biến nhiệt**; quy tắc Bergmann, Allen
+LT: 3. Ghi nhớ nhanh
+- **Môi trường sống**: đất, nước, trên cạn, sinh vật.
+- **Nhân tố vô sinh**: ánh sáng, nhiệt độ, độ ẩm, pH.
+- **Nhân tố hữu sinh**: quan hệ giữa các sinh vật, con người.
+- **Giới hạn sinh thái**: khoảng giá trị mà sinh vật tồn tại, phát triển.
+- **Khoảng thuận lợi, khoảng chống chịu**: trong giới hạn sinh thái.
+- **Ổ sinh thái**: tập hợp giới hạn sinh thái của loài.
+HINH: 12-khtn/shb23-2.svg | Tóm tắt bằng hình: Môi trường sống, Nhân tố vô sinh, Nhân tố hữu sinh, Giới hạn sinh thái, Khoảng thuận lợi, khoảng chống chịu, Ổ sinh thái.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Môi trường sống”? Nêu một ví dụ.
+B: Nhớ lại: Môi trường sống – đất, nước, trên cạn, sinh vật.
+KQ: Môi trường sống: đất, nước, trên cạn, sinh vật.
+GN: Môi trường sống: đất, nước, trên cạn, sinh vật.
+GN: Nhân tố vô sinh: ánh sáng, nhiệt độ, độ ẩm, pH.
+GN: Nhân tố hữu sinh: quan hệ giữa các sinh vật, con người.
+Q: mc | Khoảng nhiệt độ 5,6 °C – 42 °C ở cá rô phi được gọi là
+A) khoảng thuận lợi
+B) ổ sinh thái
+C) giới hạn sinh thái *
+D) điểm gây chết
+E: Khoảng thuận lợi 20 – 35 °C.
+Q: mc | Hai loài có ổ sinh thái trùng nhau nhiều sẽ
+A) cạnh tranh gay gắt *
+B) hợp tác
+C) không ảnh hưởng
+D) cộng sinh
+E: Cùng nguồn sống.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nhân tố hữu sinh | quan hệ giữa các sinh vật, con người
+2) Môi trường sống | đất, nước, trên cạn, sinh vật
+3) Khoảng thuận lợi, khoảng chống chịu | trong giới hạn sinh thái
+4) Ổ sinh thái | tập hợp giới hạn sinh thái của loài
+5) Nhân tố vô sinh | ánh sáng, nhiệt độ, độ ẩm, pH
+E: Nhân tố hữu sinh – quan hệ giữa các sinh vật, con người; Môi trường sống – đất, nước, trên cạn, sinh vật; Khoảng thuận lợi, khoảng chống chịu – trong giới hạn sinh thái; Ổ sinh thái – tập hợp giới hạn sinh thái của loài; Nhân tố vô sinh – ánh sáng, nhiệt độ, độ ẩm, pH.
+Q: tf | Đúng hay sai?
+a) Khoảng thuận lợi, khoảng chống chịu: trong giới hạn sinh thái. | Đ
+b) Nhân tố vô sinh: quan hệ giữa các sinh vật, con người. | S
+c) Nhân tố hữu sinh: quan hệ giữa các sinh vật, con người. | Đ
+d) Giới hạn sinh thái: tập hợp giới hạn sinh thái của loài. | S
+E: Sửa lại – Nhân tố vô sinh: ánh sáng, nhiệt độ, độ ẩm, pH; Giới hạn sinh thái: khoảng giá trị mà sinh vật tồn tại, phát triển.
+Q: sa | Động vật có thân nhiệt ổn định, không phụ thuộc nhiệt độ môi trường gọi là động vật gì?
+ANS: hằng nhiệt
+E: Chim, thú.
+
+### Bài 24. Sinh thái học quần thể
+// @soan
+> Đàn cá, rừng thông, bầy voi: quần thể có “tuổi”, có “tốc độ lớn” riêng.
+MT: Nắm được: kích thước quần thể; mật độ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Kích thước quần thể
+- Nt = N₀ + (sinh − tử) + (nhập cư − xuất cư)
+HINH: 12-khtn/shb24-1.svg | Hai kiểu tăng trưởng của quần thể (trục ngang: thời gian, trục đứng: số lượng)
+LT: 2. Mật độ
+- Đặc trưng **cơ bản nhất**: ảnh hưởng mức sử dụng nguồn sống, sinh sản, tử vong
+LT: 3. Ghi nhớ nhanh
+- **Quần thể**: nhóm cá thể cùng loài, cùng không gian, thời gian, sinh con hữu thụ.
+- **Quan hệ hỗ trợ**: hiệu quả nhóm.
+- **Quan hệ cạnh tranh**: khi mật độ cao.
+- **Đặc trưng**: mật độ, tỉ lệ giới tính, nhóm tuổi, phân bố, kích thước.
+- **Tăng trưởng chữ J**: môi trường không giới hạn.
+- **Tăng trưởng chữ S**: môi trường có giới hạn, đạt sức chứa K.
+- **Biến động số lượng**: theo chu kì và không theo chu kì.
+HINH: 12-khtn/shb24-2.svg | Tóm tắt bằng hình: Quần thể, Quan hệ hỗ trợ, Quan hệ cạnh tranh, Đặc trưng, Tăng trưởng chữ J, Tăng trưởng chữ S.
+DB: Dạng 1. Tính mật độ, kích thước
+- Mật độ = số cá thể : diện tích (thể tích)
+- Số cá thể = mật độ × diện tích
+VD: Hồ 5 ha có 4 000 con cá chép. Tính mật độ.
+B: 4 000 : 5 = 800 (con/ha).
+KQ: 800 con/ha.
+GN: Quần thể: nhóm cá thể cùng loài, cùng không gian, thời gian, sinh con hữu thụ.
+GN: Quan hệ hỗ trợ: hiệu quả nhóm.
+GN: Quan hệ cạnh tranh: khi mật độ cao.
+Q: mc | Kiểu phân bố phổ biến nhất của quần thể tự nhiên là
+A) đồng đều
+B) theo nhóm *
+C) ngẫu nhiên
+D) rời rạc
+E: Điều kiện sống phân bố không đều.
+Q: mc | Tăng trưởng thực tế của quần thể có đường cong hình
+A) chữ J
+B) đường thẳng
+C) chữ S *
+D) chữ U
+E: Do môi trường có giới hạn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tăng trưởng chữ J | môi trường không giới hạn
+2) Quan hệ cạnh tranh | khi mật độ cao
+3) Quan hệ hỗ trợ | hiệu quả nhóm
+4) Biến động số lượng | theo chu kì và không theo chu kì
+5) Đặc trưng | mật độ, tỉ lệ giới tính, nhóm tuổi, phân bố, kích thước
+E: Tăng trưởng chữ J – môi trường không giới hạn; Quan hệ cạnh tranh – khi mật độ cao; Quan hệ hỗ trợ – hiệu quả nhóm; Biến động số lượng – theo chu kì và không theo chu kì; Đặc trưng – mật độ, tỉ lệ giới tính, nhóm tuổi, phân bố, kích thước.
+Q: tf | Đúng hay sai?
+a) Biến động số lượng: môi trường không giới hạn. | S
+b) Tăng trưởng chữ S: môi trường có giới hạn, đạt sức chứa K. | Đ
+c) Quan hệ hỗ trợ: hiệu quả nhóm. | Đ
+d) Quần thể: khi mật độ cao. | S
+E: Sửa lại – Biến động số lượng: theo chu kì và không theo chu kì; Quần thể: nhóm cá thể cùng loài, cùng không gian, thời gian, sinh con hữu thụ.
+Q: sa | Quần thể có 800 cá thể. Trong năm có 100 con sinh ra, 40 con chết, 10 con nhập cư, 5 con xuất cư. Cuối năm quần thể có bao nhiêu cá thể?
+ANS: 865
+E: 800 + 100 − 40 + 10 − 5 = 865.
+Q: sa | Đặc trưng cơ bản nhất của quần thể là gì?
+ANS: mật độ || mật độ cá thể
+E: Ảnh hưởng đến nhiều đặc trưng khác.
+
+### Bài 25. Thực hành: Xác định một số đặc trưng cơ bản của quần thể
+// @soan
+> Đánh dấu, thả ra, bắt lại: đếm cả một hồ cá mà không cần tát cạn.
+MT: Nắm được: kí hiệu trong công thức.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Kí hiệu trong công thức
+- M: số con đánh dấu lần 1; C: số con bắt lần 2; R: số con có dấu trong lần 2
+HINH: 12-khtn/shb25-1.svg | Sắp xếp các bước phương pháp đánh dấu – bắt lại.
+LT: 2. Ghi nhớ nhanh
+- **Ô tiêu chuẩn**: đếm trong ô mẫu, suy rộng.
+- **Bắt – đánh dấu – thả – bắt lại**: ước tính kích thước quần thể động vật.
+- **Công thức**: N = M · C : R.
+- **Đặc trưng khác**: tỉ lệ giới tính, nhóm tuổi.
+HINH: 12-khtn/shb25-2.svg | Tóm tắt bằng hình: Ô tiêu chuẩn, Bắt – đánh dấu – thả – bắt lại, Công thức, Đặc trưng khác.
+DB: Dạng 1. Ước lượng kích thước quần thể
+- Phương pháp ô: mật độ trung bình các ô × tổng diện tích
+- Phương pháp đánh dấu: N = M · C : R
+VD: Bắt 60 con cá, đánh dấu và thả. Lần sau bắt 80 con, có 12 con mang dấu. Ước tính số cá trong hồ.
+B: N = 60 · 80 : 12 = 400 (con).
+KQ: Khoảng 400 con.
+GN: Ô tiêu chuẩn: đếm trong ô mẫu, suy rộng.
+GN: Bắt – đánh dấu – thả – bắt lại: ước tính kích thước quần thể động vật.
+GN: Công thức: N = M · C : R.
+Q: mc | Phương pháp ô tiêu chuẩn thích hợp với
+A) chim di cư
+B) thực vật, động vật ít di chuyển *
+C) cá biển
+D) thú lớn
+E: Đếm trong ô.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ô tiêu chuẩn | đếm trong ô mẫu, suy rộng
+2) Công thức | N = M · C : R
+3) Bắt – đánh dấu – thả – bắt lại | ước tính kích thước quần thể động vật
+4) Đặc trưng khác | tỉ lệ giới tính, nhóm tuổi
+E: Ô tiêu chuẩn – đếm trong ô mẫu, suy rộng; Công thức – N = M · C : R; Bắt – đánh dấu – thả – bắt lại – ước tính kích thước quần thể động vật; Đặc trưng khác – tỉ lệ giới tính, nhóm tuổi.
+Q: tf | Đúng hay sai?
+a) Công thức: tỉ lệ giới tính, nhóm tuổi. | S
+b) Ô tiêu chuẩn: đếm trong ô mẫu, suy rộng. | Đ
+c) Bắt – đánh dấu – thả – bắt lại: ước tính kích thước quần thể động vật. | Đ
+d) Đặc trưng khác: đếm trong ô mẫu, suy rộng. | S
+E: Sửa lại – Công thức: N = M · C : R; Đặc trưng khác: tỉ lệ giới tính, nhóm tuổi.
+Q: sa | Đánh dấu 60 con cá rồi thả. Lần sau bắt 64 con, trong đó có 8 con mang dấu. Kích thước quần thể ước tính là bao nhiêu con?
+ANS: 480
+E: 60 · 64 : 8 = 480 (con).
+Q: sa | Đánh dấu 100 con cá rồi thả. Lần sau bắt 96 con, trong đó có 12 con mang dấu. Kích thước quần thể ước tính là bao nhiêu con?
+ANS: 800
+E: 100 · 96 : 12 = 800 (con).
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các bước phương pháp đánh dấu – bắt lại:
+1) Bắt một số cá thể
+2) Đánh dấu và thả trở lại
+3) Chờ các cá thể phân bố đều
+4) Bắt mẫu lần hai
+5) Đếm số có dấu, tính N
+E: Ước lượng kích thước quần thể.
+
+### Bài 26. Quần xã sinh vật
+// @soan
+> Trong một khu rừng, có loài làm vua, có loài làm trụ cột, có loài làm bạn.
+MT: Nắm được: cấu trúc quần xã; khống chế sinh học.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cấu trúc quần xã
+- Phân tầng **thẳng đứng** và phân bố **theo chiều ngang**
+HINH: 12-khtn/shb26-1.svg | Các mối quan hệ giữa các loài
+LT: 2. Khống chế sinh học
+- Dùng **thiên địch**: ong mắt đỏ diệt sâu đục thân
+LT: 3. Ghi nhớ nhanh
+- **Quần xã**: tập hợp quần thể các loài khác nhau trong một không gian.
+- **Đa dạng loài**: số loài và số cá thể mỗi loài.
+- **Loài ưu thế**: vai trò quan trọng do số lượng nhiều, sinh khối lớn.
+- **Loài chủ chốt**: kiểm soát cấu trúc quần xã.
+- **Loài đặc trưng**: chỉ có ở một quần xã: tràm U Minh.
+- **Quan hệ hỗ trợ**: cộng sinh, hợp tác, hội sinh.
+- **Quan hệ đối kháng**: cạnh tranh, kí sinh, ức chế, vật ăn thịt.
+HINH: 12-khtn/shb26-2.svg | Tóm tắt bằng hình: Quần xã, Đa dạng loài, Loài ưu thế, Loài chủ chốt, Loài đặc trưng, Quan hệ hỗ trợ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Quần xã”? Nêu một ví dụ.
+B: Nhớ lại: Quần xã – tập hợp quần thể các loài khác nhau trong một không gian.
+KQ: Quần xã: tập hợp quần thể các loài khác nhau trong một không gian.
+GN: Quần xã: tập hợp quần thể các loài khác nhau trong một không gian.
+GN: Đa dạng loài: số loài và số cá thể mỗi loài.
+GN: Loài ưu thế: vai trò quan trọng do số lượng nhiều, sinh khối lớn.
+Q: mc | Quan hệ giữa phong lan sống bám trên cây gỗ và cây gỗ là
+A) kí sinh
+B) cộng sinh
+C) cạnh tranh
+D) hội sinh *
+E: Cây gỗ không lợi, không hại.
+Q: mc | Ong mắt đỏ được dùng để
+A) diệt trứng sâu hại (khống chế sinh học) *
+B) thụ phấn
+C) lấy mật
+D) làm thức ăn
+E: Biện pháp đấu tranh sinh học.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đa dạng loài | số loài và số cá thể mỗi loài
+2) Loài chủ chốt | kiểm soát cấu trúc quần xã
+3) Quan hệ đối kháng | cạnh tranh, kí sinh, ức chế, vật ăn thịt
+4) Loài đặc trưng | chỉ có ở một quần xã: tràm U Minh
+5) Quần xã | tập hợp quần thể các loài khác nhau trong một không gian
+E: Đa dạng loài – số loài và số cá thể mỗi loài; Loài chủ chốt – kiểm soát cấu trúc quần xã; Quan hệ đối kháng – cạnh tranh, kí sinh, ức chế, vật ăn thịt; Loài đặc trưng – chỉ có ở một quần xã: tràm U Minh; Quần xã – tập hợp quần thể các loài khác nhau trong một không gian.
+Q: tf | Về quan hệ giữa các loài:
+a) Cộng sinh có lợi cho cả hai loài và bắt buộc | Đ
+b) Kí sinh có lợi cho cả hai loài | S
+c) Trong hội sinh một loài không lợi, không hại | Đ
+d) Khống chế sinh học làm số lượng loài dao động quanh mức cân bằng | Đ
+E: Kí sinh có hại cho loài chủ.
+Q: sa | Loài chỉ có ở một quần xã nhất định gọi là loài gì?
+ANS: đặc trưng || loài đặc trưng
+E: Ví dụ cá cóc Tam Đảo.
+
+### Bài 27. Diễn thế sinh thái
+// @soan
+> Từ mặt đất trống đến khu rừng già: thiên nhiên tự viết lại chính mình.
+MT: Nắm được: các giai đoạn; ý nghĩa thực tiễn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các giai đoạn
+- **Tiên phong → trung gian → đỉnh cực** (hoặc suy thoái)
+HINH: 12-khtn/shb27-1.svg | Sắp xếp diễn thế nguyên sinh trên đảo núi lửa.
+LT: 2. Ý nghĩa thực tiễn
+- Dự đoán, **phục hồi rừng**, khai thác hợp lí tài nguyên
+LT: 3. Ghi nhớ nhanh
+- **Diễn thế sinh thái**: biến đổi tuần tự của quần xã qua các giai đoạn.
+- **Diễn thế nguyên sinh**: từ nơi chưa có sinh vật: đảo núi lửa.
+- **Diễn thế thứ sinh**: từ nơi đã có quần xã bị hủy hoại: rừng cháy.
+- **Quần xã đỉnh cực**: tương đối ổn định.
+- **Nguyên nhân**: bên ngoài (thiên tai), bên trong (cạnh tranh), con người.
+HINH: 12-khtn/shb27-2.svg | Tóm tắt bằng hình: Diễn thế sinh thái, Diễn thế nguyên sinh, Diễn thế thứ sinh, Quần xã đỉnh cực, Nguyên nhân.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Diễn thế sinh thái”? Nêu một ví dụ.
+B: Nhớ lại: Diễn thế sinh thái – biến đổi tuần tự của quần xã qua các giai đoạn.
+KQ: Diễn thế sinh thái: biến đổi tuần tự của quần xã qua các giai đoạn.
+GN: Diễn thế sinh thái: biến đổi tuần tự của quần xã qua các giai đoạn.
+GN: Diễn thế nguyên sinh: từ nơi chưa có sinh vật: đảo núi lửa.
+GN: Diễn thế thứ sinh: từ nơi đã có quần xã bị hủy hoại: rừng cháy.
+Q: mc | Rừng sau khi bị cháy được phục hồi dần là
+A) diễn thế nguyên sinh
+B) biến động chu kì
+C) diễn thế thứ sinh *
+D) cân bằng sinh học
+E: Nền đất, mầm sống còn lại.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Diễn thế thứ sinh | từ nơi đã có quần xã bị hủy hoại: rừng cháy
+2) Nguyên nhân | bên ngoài (thiên tai), bên trong (cạnh tranh), con người
+3) Diễn thế sinh thái | biến đổi tuần tự của quần xã qua các giai đoạn
+4) Diễn thế nguyên sinh | từ nơi chưa có sinh vật: đảo núi lửa
+5) Quần xã đỉnh cực | tương đối ổn định
+E: Diễn thế thứ sinh – từ nơi đã có quần xã bị hủy hoại: rừng cháy; Nguyên nhân – bên ngoài (thiên tai), bên trong (cạnh tranh), con người; Diễn thế sinh thái – biến đổi tuần tự của quần xã qua các giai đoạn; Diễn thế nguyên sinh – từ nơi chưa có sinh vật: đảo núi lửa; Quần xã đỉnh cực – tương đối ổn định.
+Q: tf | Đúng hay sai?
+a) Diễn thế thứ sinh: bên ngoài (thiên tai), bên trong (cạnh tranh), con người. | S
+b) Diễn thế sinh thái: biến đổi tuần tự của quần xã qua các giai đoạn. | Đ
+c) Quần xã đỉnh cực: biến đổi tuần tự của quần xã qua các giai đoạn. | S
+d) Diễn thế nguyên sinh: từ nơi chưa có sinh vật: đảo núi lửa. | Đ
+E: Sửa lại – Diễn thế thứ sinh: từ nơi đã có quần xã bị hủy hoại: rừng cháy; Quần xã đỉnh cực: tương đối ổn định.
+Q: sa | Quần xã đầu tiên đến sống ở vùng đất trống gọi là quần xã gì?
+ANS: tiên phong || quần xã tiên phong
+E: Địa y, rêu…
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp diễn thế nguyên sinh trên đảo núi lửa:
+1) Đất đá trống trơn
+2) Địa y, rêu phát triển (tiên phong)
+3) Cỏ, cây bụi
+4) Cây gỗ ưa sáng
+5) Rừng cây gỗ ổn định (đỉnh cực)
+E: Dần tạo đất và tăng đa dạng.
+
+### Bài 28. Hệ sinh thái
+// @soan
+> Quần xã cộng với môi trường: một cỗ máy sống không ngừng nghỉ.
+MT: Nắm được: các thành phần.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các thành phần
+- Quần xã (**sản xuất – tiêu thụ – phân giải**) và môi trường sống
+HINH: 12-khtn/shb28-1.svg | Các thành phần của hệ sinh thái
+LT: 2. Ghi nhớ nhanh
+- **Hệ sinh thái**: quần xã và môi trường vô sinh, tương đối ổn định.
+- **Thành phần vô sinh**: ánh sáng, khí hậu, đất, nước.
+- **Sinh vật sản xuất**: thực vật, tảo, vi khuẩn quang hợp.
+- **Sinh vật tiêu thụ**: động vật bậc 1, 2, 3.
+- **Sinh vật phân giải**: nấm, vi khuẩn.
+- **Kiểu hệ sinh thái**: tự nhiên và nhân tạo.
+HINH: 12-khtn/shb28-2.svg | Tóm tắt bằng hình: Hệ sinh thái, Thành phần vô sinh, Sinh vật sản xuất, Sinh vật tiêu thụ, Sinh vật phân giải, Kiểu hệ sinh thái.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Hệ sinh thái”? Nêu một ví dụ.
+B: Nhớ lại: Hệ sinh thái – quần xã và môi trường vô sinh, tương đối ổn định.
+KQ: Hệ sinh thái: quần xã và môi trường vô sinh, tương đối ổn định.
+GN: Hệ sinh thái: quần xã và môi trường vô sinh, tương đối ổn định.
+GN: Thành phần vô sinh: ánh sáng, khí hậu, đất, nước.
+GN: Sinh vật sản xuất: thực vật, tảo, vi khuẩn quang hợp.
+Q: mc | Vai trò của sinh vật phân giải là
+A) tổng hợp chất hữu cơ
+B) trả lại chất vô cơ cho môi trường *
+C) ăn thực vật
+D) cung cấp ánh sáng
+E: Khép kín chu trình vật chất.
+Q: mc | Hệ sinh thái nào là nhân tạo?
+A) Rừng nhiệt đới
+B) Ruộng lúa *
+C) Rạn san hô
+D) Đồng cỏ tự nhiên
+E: Do con người tạo ra, cần bổ sung vật chất.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Sinh vật tiêu thụ | động vật bậc 1, 2, 3
+2) Thành phần vô sinh | ánh sáng, khí hậu, đất, nước
+3) Kiểu hệ sinh thái | tự nhiên và nhân tạo
+4) Sinh vật sản xuất | thực vật, tảo, vi khuẩn quang hợp
+5) Hệ sinh thái | quần xã và môi trường vô sinh, tương đối ổn định
+E: Sinh vật tiêu thụ – động vật bậc 1, 2, 3; Thành phần vô sinh – ánh sáng, khí hậu, đất, nước; Kiểu hệ sinh thái – tự nhiên và nhân tạo; Sinh vật sản xuất – thực vật, tảo, vi khuẩn quang hợp; Hệ sinh thái – quần xã và môi trường vô sinh, tương đối ổn định.
+Q: tf | Đúng hay sai?
+a) Thành phần vô sinh: động vật bậc 1, 2, 3. | S
+b) Sinh vật tiêu thụ: động vật bậc 1, 2, 3. | Đ
+c) Sinh vật phân giải: ánh sáng, khí hậu, đất, nước. | S
+d) Kiểu hệ sinh thái: tự nhiên và nhân tạo. | Đ
+E: Sửa lại – Thành phần vô sinh: ánh sáng, khí hậu, đất, nước; Sinh vật phân giải: nấm, vi khuẩn.
+Q: sa | Trong hệ sinh thái, nấm hoại sinh thuộc nhóm sinh vật nào? (sinh vật …)
+ANS: phân giải || sinh vật phân giải
+E: Phân giải xác hữu cơ.
+
+### Bài 29. Trao đổi vật chất và chuyển hóa năng lượng trong hệ sinh thái
+// @soan
+> Năng lượng chảy một chiều, vật chất đi vòng.
+MT: Nắm được: hiệu suất sinh thái.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hiệu suất sinh thái
+- H = năng lượng bậc sau : năng lượng bậc trước · **100%**
+HINH: 12-khtn/shb29-1.svg | Tháp năng lượng với hiệu suất sinh thái 10%
+HINH: 12-khtn/shb29-2.svg | Sắp xếp chuỗi thức ăn từ sinh vật sản xuất.
+LT: 2. Ghi nhớ nhanh
+- **Chuỗi thức ăn**: dãy loài có quan hệ dinh dưỡng.
+- **Lưới thức ăn**: nhiều chuỗi có mắt xích chung.
+- **Bậc dinh dưỡng**: các loài cùng mức năng lượng.
+- **Tháp sinh thái**: số lượng, sinh khối, năng lượng; tháp năng lượng luôn đáy lớn.
+- **Hiệu suất sinh thái**: khoảng 10% truyền lên bậc trên.
+- **Dòng năng lượng**: một chiều, từ ánh sáng, thất thoát qua hô hấp.
+HINH: 12-khtn/shb29-3.svg | Tóm tắt bằng hình: Chuỗi thức ăn, Lưới thức ăn, Bậc dinh dưỡng, Tháp sinh thái, Hiệu suất sinh thái, Dòng năng lượng.
+DB: Dạng 1. Tính hiệu suất sinh thái
+- H = E(n + 1) : E(n) · 100%
+- E(n + 1) = E(n) · H : 100
+VD: Sinh vật sản xuất tích lũy 2 000 000 kcal, tiêu thụ bậc 1: 180 000 kcal, tiêu thụ bậc 2: 18 000 kcal. Tính hiệu suất sinh thái giữa bậc 1 và sản xuất, giữa bậc 2 và bậc 1.
+B: 180 000 : 2 000 000 · 100 = 9 (%).
+B: 18 000 : 180 000 · 100 = 10 (%).
+KQ: 9% và 10%.
+GN: Chuỗi thức ăn: dãy loài có quan hệ dinh dưỡng.
+GN: Lưới thức ăn: nhiều chuỗi có mắt xích chung.
+GN: Bậc dinh dưỡng: các loài cùng mức năng lượng.
+Q: mc | Tháp sinh thái luôn có đáy lớn, đỉnh nhỏ là tháp
+A) số lượng
+B) sinh khối
+C) tuổi
+D) năng lượng *
+E: Vì năng lượng luôn thất thoát.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tháp sinh thái | số lượng, sinh khối, năng lượng; tháp năng lượng luôn đáy lớn
+2) Hiệu suất sinh thái | khoảng 10% truyền lên bậc trên
+3) Lưới thức ăn | nhiều chuỗi có mắt xích chung
+4) Chuỗi thức ăn | dãy loài có quan hệ dinh dưỡng
+5) Dòng năng lượng | một chiều, từ ánh sáng, thất thoát qua hô hấp
+E: Tháp sinh thái – số lượng, sinh khối, năng lượng; tháp năng lượng luôn đáy lớn; Hiệu suất sinh thái – khoảng 10% truyền lên bậc trên; Lưới thức ăn – nhiều chuỗi có mắt xích chung; Chuỗi thức ăn – dãy loài có quan hệ dinh dưỡng; Dòng năng lượng – một chiều, từ ánh sáng, thất thoát qua hô hấp.
+Q: tf | Đúng hay sai?
+a) Chuỗi thức ăn: nhiều chuỗi có mắt xích chung. | S
+b) Bậc dinh dưỡng: dãy loài có quan hệ dinh dưỡng. | S
+c) Tháp sinh thái: số lượng, sinh khối, năng lượng; tháp năng lượng luôn đáy lớn. | Đ
+d) Lưới thức ăn: nhiều chuỗi có mắt xích chung. | Đ
+E: Sửa lại – Chuỗi thức ăn: dãy loài có quan hệ dinh dưỡng; Bậc dinh dưỡng: các loài cùng mức năng lượng.
+Q: sa | Bậc dinh dưỡng thứ nhất có 100 000 kcal, hiệu suất sinh thái 15%. Bậc dinh dưỡng thứ hai có bao nhiêu kcal?
+ANS: 15 000
+E: 100 000 · 15 : 100 = 15 000 (kcal).
+Q: sa | Bậc dinh dưỡng thứ nhất có 50 000 kcal, hiệu suất sinh thái 12%. Bậc dinh dưỡng thứ hai có bao nhiêu kcal?
+ANS: 6 000
+E: 50 000 · 12 : 100 = 6 000 (kcal).
+Q: sa | Trung bình khoảng bao nhiêu phần trăm năng lượng được chuyển lên bậc dinh dưỡng trên?
+ANS: 10
+E: Phần còn lại mất qua hô hấp, chất thải.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp chuỗi thức ăn từ sinh vật sản xuất:
+1) Cỏ
+2) Châu chấu
+3) Ếch
+4) Rắn
+5) Đại bàng
+E: Theo dòng năng lượng.
+
+### Bài 30. Chu trình sinh địa hóa, sinh quyển và khu sinh học
+// @soan
+> Carbon trong hơi thở của bạn hôm nay có thể từng nằm trong một con khủng long.
+MT: Nắm được: tác động của con người; chu trình nitrogen.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tác động của con người
+- Đốt nhiên liệu hóa thạch → tăng **CO₂** → hiệu ứng nhà kính
+HINH: 12-khtn/shb30-1.svg | Chu trình carbon
+LT: 2. Chu trình nitrogen
+- Vi khuẩn **Rhizobium, Azotobacter** cố định N₂; vi khuẩn nitrat hóa chuyển NH₄⁺ thành NO₃⁻
+LT: 3. Ghi nhớ nhanh
+- **Chu trình carbon**: CO₂ → quang hợp → chuỗi thức ăn → hô hấp, đốt cháy.
+- **Chu trình nitrogen**: cố định đạm, nitrat hóa, phản nitrat hóa.
+- **Chu trình nước**: bốc hơi, thoát hơi nước, mưa.
+- **Sinh quyển**: toàn bộ sinh vật và môi trường sống trên Trái Đất.
+- **Khu sinh học trên cạn**: đồng rêu, rừng lá kim, rừng nhiệt đới, sa mạc.
+- **Khu sinh học nước**: nước ngọt, nước mặn, nước lợ.
+HINH: 12-khtn/shb30-2.svg | Tóm tắt bằng hình: Chu trình carbon, Chu trình nitrogen, Chu trình nước, Sinh quyển, Khu sinh học trên cạn, Khu sinh học nước.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Chu trình carbon”? Nêu một ví dụ.
+B: Nhớ lại: Chu trình carbon – CO₂ → quang hợp → chuỗi thức ăn → hô hấp, đốt cháy.
+KQ: Chu trình carbon: CO₂ → quang hợp → chuỗi thức ăn → hô hấp, đốt cháy.
+GN: Chu trình carbon: CO₂ → quang hợp → chuỗi thức ăn → hô hấp, đốt cháy.
+GN: Chu trình nitrogen: cố định đạm, nitrat hóa, phản nitrat hóa.
+GN: Chu trình nước: bốc hơi, thoát hơi nước, mưa.
+Q: mc | Vi khuẩn nốt sần cây họ Đậu có vai trò
+A) cố định N₂ thành dạng cây hấp thụ được *
+B) phản nitrat hóa
+C) gây bệnh
+D) tổng hợp O₂
+E: Bổ sung đạm cho đất.
+Q: mc | Hoạt động làm mất cân bằng chu trình carbon mạnh nhất là
+A) trồng rừng
+B) đốt nhiên liệu hóa thạch *
+C) hô hấp của thực vật
+D) quang hợp
+E: Tăng nhanh CO₂.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Sinh quyển | toàn bộ sinh vật và môi trường sống trên Trái Đất
+2) Chu trình carbon | CO₂ → quang hợp → chuỗi thức ăn → hô hấp, đốt cháy
+3) Chu trình nitrogen | cố định đạm, nitrat hóa, phản nitrat hóa
+4) Khu sinh học nước | nước ngọt, nước mặn, nước lợ
+5) Chu trình nước | bốc hơi, thoát hơi nước, mưa
+E: Sinh quyển – toàn bộ sinh vật và môi trường sống trên Trái Đất; Chu trình carbon – CO₂ → quang hợp → chuỗi thức ăn → hô hấp, đốt cháy; Chu trình nitrogen – cố định đạm, nitrat hóa, phản nitrat hóa; Khu sinh học nước – nước ngọt, nước mặn, nước lợ; Chu trình nước – bốc hơi, thoát hơi nước, mưa.
+Q: tf | Đúng hay sai?
+a) Khu sinh học trên cạn: cố định đạm, nitrat hóa, phản nitrat hóa. | S
+b) Chu trình carbon: CO₂ → quang hợp → chuỗi thức ăn → hô hấp, đốt cháy. | Đ
+c) Chu trình nitrogen: cố định đạm, nitrat hóa, phản nitrat hóa. | Đ
+d) Sinh quyển: cố định đạm, nitrat hóa, phản nitrat hóa. | S
+E: Sửa lại – Khu sinh học trên cạn: đồng rêu, rừng lá kim, rừng nhiệt đới, sa mạc; Sinh quyển: toàn bộ sinh vật và môi trường sống trên Trái Đất.
+Q: sa | Quá trình thực vật lấy CO₂ khỏi khí quyển là gì?
+ANS: quang hợp
+E: Đưa carbon vào chất hữu cơ.
+
+### Bài 31. Sinh thái học phục hồi, bảo tồn và phát triển bền vững
+// @soan
+> Chữa lành thiên nhiên: khôi phục, bảo tồn và sống xanh.
+MT: Nắm được: vì sao phải bảo tồn đa dạng sinh học?; hoạt động của học sinh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vì sao phải bảo tồn đa dạng sinh học?
+- Giá trị **kinh tế, y dược, sinh thái, văn hóa**; tốc độ tuyệt chủng tăng do con người
+LT: 2. Hoạt động của học sinh
+- Phân loại rác, trồng cây, không mua **sản phẩm từ động vật hoang dã**
+LT: 3. Ghi nhớ nhanh
+- **Sinh thái học phục hồi**: cải thiện, khôi phục hệ sinh thái suy thoái.
+- **Phương pháp**: cải tạo sinh học, tăng sinh học.
+- **Bảo tồn tại chỗ**: vườn quốc gia, khu dự trữ.
+- **Bảo tồn chuyển chỗ**: vườn thú, ngân hàng gene.
+- **Phát triển bền vững**: kinh tế – xã hội – môi trường.
+- **Biện pháp**: giảm phát thải, sử dụng hợp lí tài nguyên, giáo dục.
+HINH: 12-khtn/shb31-1.svg | Tóm tắt bằng hình: Sinh thái học phục hồi, Phương pháp, Bảo tồn tại chỗ, Bảo tồn chuyển chỗ, Phát triển bền vững, Biện pháp.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Em hiểu thế nào về “Sinh thái học phục hồi”? Nêu một ví dụ.
+B: Nhớ lại: Sinh thái học phục hồi – cải thiện, khôi phục hệ sinh thái suy thoái.
+KQ: Sinh thái học phục hồi: cải thiện, khôi phục hệ sinh thái suy thoái.
+GN: Sinh thái học phục hồi: cải thiện, khôi phục hệ sinh thái suy thoái.
+GN: Phương pháp: cải tạo sinh học, tăng sinh học.
+GN: Bảo tồn tại chỗ: vườn quốc gia, khu dự trữ.
+Q: mc | Trồng rừng ngập mặn ở vùng đầm tôm bỏ hoang là
+A) bảo tồn chuyển chỗ
+B) phục hồi sinh thái *
+C) khai thác khoáng sản
+D) diễn thế nguyên sinh
+E: Khôi phục hệ sinh thái đã suy thoái.
+Q: mc | Ngân hàng hạt giống là hình thức bảo tồn
+A) chuyển chỗ *
+B) tại chỗ
+C) tự nhiên
+D) nguyên sinh
+E: Lưu giữ nguồn gene.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Sinh thái học phục hồi | cải thiện, khôi phục hệ sinh thái suy thoái
+2) Biện pháp | giảm phát thải, sử dụng hợp lí tài nguyên, giáo dục
+3) Phát triển bền vững | kinh tế – xã hội – môi trường
+4) Bảo tồn tại chỗ | vườn quốc gia, khu dự trữ
+5) Bảo tồn chuyển chỗ | vườn thú, ngân hàng gene
+E: Sinh thái học phục hồi – cải thiện, khôi phục hệ sinh thái suy thoái; Biện pháp – giảm phát thải, sử dụng hợp lí tài nguyên, giáo dục; Phát triển bền vững – kinh tế – xã hội – môi trường; Bảo tồn tại chỗ – vườn quốc gia, khu dự trữ; Bảo tồn chuyển chỗ – vườn thú, ngân hàng gene.
+Q: tf | Đúng hay sai?
+a) Phát triển bền vững: kinh tế – xã hội – môi trường. | Đ
+b) Bảo tồn tại chỗ: cải tạo sinh học, tăng sinh học. | S
+c) Phương pháp: cải thiện, khôi phục hệ sinh thái suy thoái. | S
+d) Biện pháp: giảm phát thải, sử dụng hợp lí tài nguyên, giáo dục. | Đ
+E: Sửa lại – Bảo tồn tại chỗ: vườn quốc gia, khu dự trữ; Phương pháp: cải tạo sinh học, tăng sinh học.
+Q: sa | Ba trụ cột của phát triển bền vững là kinh tế, xã hội và gì?
+ANS: môi trường
+E: Phải hài hòa.
+TL: Đề xuất một dự án nhỏ giúp phục hồi hoặc bảo vệ hệ sinh thái ở địa phương.
+MAU: Nêu vấn đề (đất trống, ao ô nhiễm, rác).
+MAU: Mục tiêu đo được.
+MAU: Các bước thực hiện, người tham gia.
+MAU: Cách đánh giá kết quả.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1

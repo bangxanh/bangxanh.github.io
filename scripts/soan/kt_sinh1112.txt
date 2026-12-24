@@ -1,0 +1,514 @@
+F 11-khtn|Sinh học 11
+B 1|Mỗi hơi thở, mỗi bữa ăn là một phần của dòng vật chất và năng lượng chảy qua cơ thể sống.
+K Trao đổi chất=lấy chất cần thiết, biến đổi, thải chất không cần thiết=🔄;Chuyển hóa năng lượng=biến đổi năng lượng từ dạng này sang dạng khác=⚡;Đồng hóa=tổng hợp chất, tích lũy năng lượng=🧱;Dị hóa=phân giải chất, giải phóng năng lượng=🔥;Tự dưỡng=tự tổng hợp chất hữu cơ từ chất vô cơ: quang tự dưỡng, hóa tự dưỡng=🌱;Dị dưỡng=lấy chất hữu cơ có sẵn=🐇
+L Vai trò::Cung cấp **nguyên liệu, năng lượng** cho sự sống; dấu hiệu đặc trưng: thu nhận – vận chuyển – biến đổi – tổng hợp, tích lũy – phân giải – đào thải – điều hòa
+L Các giai đoạn chuyển hóa năng lượng trong sinh giới::**Tổng hợp** (quang hợp) → **phân giải** (hô hấp) → **huy động** năng lượng (ATP cho hoạt động sống)
+D qtrinh(['Quang năng','Hóa năng trong chất hữu cơ','Hóa năng trong ATP','Hoạt động sống, nhiệt'])|Dòng năng lượng trong sinh giới
+M Sinh vật nào là sinh vật tự dưỡng?|Cây xanh;Nấm;Con người;Giun đất|Quang tự dưỡng nhờ ánh sáng.
+M Giai đoạn chuyển quang năng thành hóa năng trong chất hữu cơ là|tổng hợp;phân giải;huy động năng lượng;đào thải|Nhờ quang hợp.
+S “Đồng tiền năng lượng” của tế bào là phân tử nào?|ATP|Dùng cho mọi hoạt động sống.
+X Về trao đổi chất và chuyển hóa năng lượng:|Đồng hóa tích lũy năng lượng +Đ;Dị hóa giải phóng năng lượng +Đ;Động vật là sinh vật tự dưỡng +S;Hai quá trình gắn bó chặt chẽ với nhau +Đ|Động vật dị dưỡng.
+B 2|Mỗi ngày một cây ngô bốc hơi vài lít nước: để làm gì?
+K Lông hút=nơi hấp thụ nước và ion khoáng ở rễ cây trên cạn=🌱;Hấp thụ nước=thụ động (thẩm thấu)=💧;Hấp thụ khoáng=thụ động và chủ động (cần năng lượng)=🧂;Mạch gỗ=vận chuyển nước, khoáng từ rễ lên lá=⬆️;Mạch rây=vận chuyển chất hữu cơ từ lá đến nơi cần=⬇️;Thoát hơi nước=qua khí khổng (chủ yếu) và cutin=🌬️
+L Ba giai đoạn trao đổi nước::**Hấp thụ ở rễ → vận chuyển ở thân → thoát hơi nước ở lá**; con đường gian bào và tế bào chất
+L Động lực dòng mạch gỗ::**Lực hút** do thoát hơi nước (chủ yếu), **lực đẩy** của rễ, **lực liên kết** giữa các phân tử nước và với thành mạch
+L Dinh dưỡng nitrogen::Cây hấp thụ **NH₄⁺, NO₃⁻**; NO₃⁻ được khử thành NH₄⁺ trong cây; vi khuẩn cố định N₂ ở nốt sần cây họ Đậu
+W Bón phân, tưới nước hợp lí|Đúng loại, đúng liều, đúng lúc, đúng cách//Dựa vào loại cây, pha sinh trưởng, đất, thời tiết//Quan sát dấu hiệu thiếu khoáng ở lá
+V Vì sao khi bón quá nhiều phân, cây bị héo?|Nồng độ chất tan trong đất cao hơn trong tế bào lông hút.//Nước không thẩm thấu vào rễ, thậm chí đi ra.|Cây mất nước, “chết xót”.
+M Con đường thoát hơi nước chủ yếu ở lá là qua|khí khổng;lớp cutin;gân lá;lông hút|Điều chỉnh bằng đóng, mở khí khổng.
+M Động lực chính của dòng mạch gỗ là|lực hút do thoát hơi nước ở lá;lực đẩy của rễ;trọng lực;áp suất khí quyển|Đầu trên của dòng mạch.
+S Hai dạng nitrogen cây hấp thụ được là NH₄⁺ và ion nào?|NO3- / NO₃⁻ / nitrate / nitrat|Từ đất.
+X Về trao đổi nước ở thực vật:|Nước vào lông hút theo cơ chế thẩm thấu +Đ;Mạch rây vận chuyển nước từ rễ lên lá +S;Thoát hơi nước giúp hạ nhiệt độ bề mặt lá +Đ;Khí khổng mở tạo điều kiện CO₂ đi vào lá +Đ|Mạch gỗ vận chuyển nước.
+B 3|Nhìn thấy đường đi của nước trong cây chỉ với một cành hoa và ít màu thực phẩm.
+K Thí nghiệm hút nước=cành hoa trắng cắm vào nước màu=🌼;Thí nghiệm vận chuyển=cắt ngang thân quan sát mạch gỗ nhuộm màu=🔬;Thí nghiệm thoát hơi nước=giấy cobalt chloride chuyển xanh sang hồng=💧;Tưới, bón phân=theo dõi chậu cây đối chứng=🪴
+L Chuẩn bị, tiến hành::Mỗi thí nghiệm có mẫu **đối chứng**; ghi thời gian, hiện tượng
+L Giải thích::Màu xuất hiện ở cánh hoa vì nước theo **mạch gỗ** đi lên
+O Sắp xếp các bước thí nghiệm chứng minh sự vận chuyển nước:|Pha nước màu vào cốc;Cắt vát cành hoa trắng, cắm vào cốc;Để 30 – 60 phút ở nơi thoáng gió;Quan sát màu cánh hoa, cắt ngang thân;Rút ra kết luận|Nước đi lên trong mạch gỗ.
+M Giấy tẩm cobalt chloride khi gặp hơi nước chuyển từ màu|xanh sang hồng;hồng sang xanh;trắng sang đen;vàng sang đỏ|Chứng minh lá thoát hơi nước.
+V Hai mặt lá kẹp giấy cobalt chloride, mặt dưới đổi màu nhanh hơn. Vì sao?|Mặt dưới lá (cây hai lá mầm) có nhiều khí khổng hơn.//Thoát hơi nước nhiều hơn.|Chứng tỏ hơi nước thoát chủ yếu qua khí khổng.
+S Nước màu di chuyển lên cánh hoa theo loại mạch nào?|mạch gỗ / gỗ|Dòng đi lên.
+B 4|Lá cây là nhà máy chạy bằng ánh sáng Mặt Trời, thải ra ô-xi.
+K Phương trình~6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (ánh sáng, diệp lục)~🌞;Pha sáng~ở màng thylakoid, tạo ATP, NADPH, O₂~☀️;Pha tối~ở chất nền (stroma), cố định CO₂ theo chu trình Calvin~🌙;Thực vật C₃~lúa, khoai, đậu; có hô hấp sáng~🌾;Thực vật C₄~ngô, mía; cố định CO₂ hai lần ở hai loại tế bào~🌽;Thực vật CAM~dứa, xương rồng; mở khí khổng ban đêm~🌵
+L Hai pha của quang hợp::Pha sáng **chuyển quang năng thành hóa năng**; O₂ sinh ra từ **quang phân li nước**
+D bang(['Đặc điểm','C₃','C₄','CAM'],[['Chất nhận CO₂ đầu tiên','RuBP','PEP','PEP'],['Sản phẩm đầu tiên','3-PGA (3C)','OAA (4C)','OAA (4C)'],['Thời gian cố định CO₂','ngày','ngày','đêm (lần 1)'],['Năng suất','trung bình','cao','thấp']],rong=[220,130,120,130],co=15)|So sánh thực vật C₃, C₄, CAM
+L Các yếu tố ảnh hưởng::**Ánh sáng** (điểm bù, điểm bão hòa), CO₂, nhiệt độ (25 – 35 °C), nước, khoáng
+L Quang hợp và năng suất::Tăng **diện tích lá, cường độ quang hợp, hệ số kinh tế**
+M O₂ thải ra trong quang hợp có nguồn gốc từ|H₂O;CO₂;C₆H₁₂O₆;diệp lục|Quang phân li nước.
+M Sản phẩm của pha sáng cung cấp cho pha tối là|ATP, NADPH;O₂, H₂O;CO₂, ATP;glucose|Dùng để khử CO₂.
+M Cường độ ánh sáng tại đó cường độ quang hợp bằng cường độ hô hấp gọi là|điểm bù ánh sáng;điểm bão hòa ánh sáng;điểm héo;quang chu kì|Không có tích lũy.
+S Cây ngô thuộc nhóm thực vật C₃, C₄ hay CAM?|C4 / C₄|Năng suất cao ở vùng nhiệt đới.
+Y 1|n:6,12,18,24,30,36|Để tổng hợp {n//6} phân tử glucose, quang hợp cần bao nhiêu phân tử CO₂?|n|6 CO₂ tạo 1 C₆H₁₂O₆ → 6 · {n//6} = {n} (phân tử).
+B 5|Tách màu xanh, màu vàng ẩn trong lá và đếm những bọt khí ô-xi.
+K Tách sắc tố=dùng cồn/acetone, sắc kí giấy=🧪;Diệp lục=xanh lục, tan trong cồn=🟢;Carotenoid=vàng, cam, đỏ=🟠;Thí nghiệm tạo tinh bột=nhỏ iodine: xanh tím=💜;Thí nghiệm thải O₂=rong đuôi chó, tàn đóm bùng cháy=🔥
+L Nguyên tắc::Sắc tố **tan trong dung môi hữu cơ**; mỗi sắc tố di chuyển khác nhau trên giấy sắc kí
+O Sắp xếp thí nghiệm chứng minh quang hợp tạo tinh bột:|Để cây trong tối 2 ngày;Dùng băng giấy đen che một phần lá, chiếu sáng;Đun lá trong cồn cách thủy để tẩy diệp lục;Rửa lá, nhỏ dung dịch iodine;Quan sát phần nào có màu xanh tím|Phần được chiếu sáng có tinh bột.
+M Vì sao phải đun cồn cách thủy?|Cồn dễ cháy;Để cồn đông lại;Để tạo tinh bột;Để lá xanh hơn|Bảo đảm an toàn.
+M Khí thu được từ rong đuôi chó khi chiếu sáng làm tàn đóm|bùng cháy;tắt ngay;không đổi;chuyển xanh|Khí O₂ duy trì sự cháy.
+S Thuốc thử nhận biết tinh bột là dung dịch gì?|iodine / iot / i-ốt / iodine loãng|Cho màu xanh tím.
+B 6|Cây cũng thở, cả ngày lẫn đêm.
+K Phương trình~C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + năng lượng (ATP, nhiệt)~🔥;Đường phân~ở tế bào chất~1️⃣;Oxi hóa pyruvate, chu trình Krebs~ở chất nền ti thể~2️⃣;Chuỗi truyền electron~ở màng trong ti thể, tạo nhiều ATP nhất~3️⃣;Lên men~khi thiếu O₂: tạo rượu hoặc lactic, ít ATP~🍶;Bảo quản nông sản~giảm hô hấp: lạnh, khô, CO₂ cao~🧊
+L Vai trò::Giải phóng năng lượng, tạo **sản phẩm trung gian**, duy trì nhiệt
+L Yếu tố ảnh hưởng::Nhiệt độ, **độ ẩm**, O₂, CO₂
+D bang(['','Quang hợp','Hô hấp'],[['Nơi xảy ra','lục lạp','ti thể, tế bào chất'],['Nguyên liệu','CO₂, H₂O','chất hữu cơ, O₂'],['Sản phẩm','chất hữu cơ, O₂','CO₂, H₂O, ATP'],['Thời gian','khi có ánh sáng','ngày và đêm']],rong=[130,230,230],co=16)|So sánh quang hợp và hô hấp ở thực vật
+M Giai đoạn tạo ra nhiều ATP nhất trong hô hấp hiếu khí là|chuỗi truyền electron;đường phân;chu trình Krebs;oxi hóa pyruvate|Ở màng trong ti thể.
+M Vì sao không nên để nhiều cây xanh trong phòng ngủ đóng kín ban đêm?|Cây hô hấp lấy O₂, thải CO₂;Cây quang hợp mạnh;Cây thải khí độc;Cây hút hết nước|Ban đêm không quang hợp.
+V Vì sao hạt thóc phải phơi khô trước khi cất giữ?|Hàm lượng nước cao làm hô hấp mạnh.//Hô hấp tiêu hao chất hữu cơ, sinh nhiệt, ẩm, nấm mốc phát triển.|Phơi khô giảm cường độ hô hấp, bảo quản được lâu.
+S Quá trình phân giải glucose trong điều kiện không có O₂ gọi là gì?|lên men|Tạo rượu hoặc lactic acid.
+B 7|Hạt nảy mầm tỏa nhiệt, thở ra CO₂: chứng minh bằng một chiếc bình kín.
+K Thí nghiệm tỏa nhiệt=đo nhiệt độ bình hạt nảy mầm=🌡️;Thí nghiệm thải CO₂=nước vôi trong vẩn đục=🥛;Thí nghiệm hút O₂=que diêm tắt trong bình hạt nảy mầm=🕯️;Đối chứng=hạt đã luộc chín=🫘
+L Vì sao dùng hạt nảy mầm?::Hạt nảy mầm **hô hấp mạnh**
+O Sắp xếp thí nghiệm phát hiện CO₂ khi hạt hô hấp:|Cho hạt nảy mầm vào bình, nút kín;Để yên 1 – 2 giờ;Dẫn khí trong bình vào nước vôi trong;Quan sát nước vôi vẩn đục;So sánh với bình hạt đã luộc|Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O.
+M Nước vôi trong vẩn đục chứng tỏ hạt thải ra|CO₂;O₂;N₂;H₂|Tạo CaCO₃ kết tủa.
+M Vai trò của bình chứa hạt đã luộc chín là|đối chứng;cung cấp O₂;tăng nhiệt;tạo CO₂|Hạt chết không hô hấp.
+S Nêu tên khí mà hạt nảy mầm lấy vào làm que diêm tắt.|O2 / O₂ / oxygen / ô-xi / oxi|Hô hấp tiêu thụ O₂.
+B 8|Từ một tế bào nuốt mồi đến ống tiêu hóa dài hàng mét.
+K Quá trình dinh dưỡng=lấy thức ăn – tiêu hóa – hấp thụ – đồng hóa – thải bã=🔁;Tiêu hóa nội bào=trong không bào tiêu hóa: trùng giày=🦠;Tiêu hóa ngoại bào=trong túi tiêu hóa (thủy tức), ống tiêu hóa=🐛;Ống tiêu hóa người=miệng – thực quản – dạ dày – ruột non – ruột già=👤;Ruột non=hấp thụ chủ yếu nhờ lông ruột=🧬;Động vật nhai lại=dạ dày 4 ngăn, vi sinh vật phân giải cellulose=🐄
+L Các hình thức tiêu hóa::Chưa có cơ quan → **túi** → **ống tiêu hóa** (chuyên hóa cao)
+L Dinh dưỡng ở người::Cân đối nhóm chất, vệ sinh an toàn thực phẩm; phòng bệnh dạ dày, béo phì
+O Sắp xếp đường đi của thức ăn trong ống tiêu hóa người:|Khoang miệng;Thực quản;Dạ dày;Ruột non;Ruột già|Tiêu hóa hóa học và hấp thụ chủ yếu ở ruột non.
+M Ở người, chất dinh dưỡng được hấp thụ chủ yếu ở|ruột non;dạ dày;ruột già;miệng|Diện tích bề mặt lớn nhờ nếp gấp, lông ruột.
+M Ưu điểm của ống tiêu hóa so với túi tiêu hóa là|thức ăn đi một chiều, không trộn với chất thải, chuyên hóa cao;đơn giản hơn;chỉ có một lỗ thông;không cần enzyme|Hiệu quả tiêu hóa cao.
+S Dạ dày của trâu, bò có mấy ngăn?|4 / bốn|Dạ cỏ, dạ tổ ong, dạ lá sách, dạ múi khế.
+B 9|Da, mang, ống khí, phổi: bốn “cửa” lấy ô-xi của thế giới động vật.
+K Bề mặt trao đổi khí=rộng, mỏng, ẩm, nhiều mao mạch=🫧;Qua bề mặt cơ thể=giun đất, thủy tức=🪱;Hệ thống ống khí=côn trùng=🦗;Mang=cá, tôm; dòng nước và máu ngược chiều=🐟;Phổi=bò sát, chim, thú; chim có túi khí=🐦;Vệ sinh hô hấp=không hút thuốc, đeo khẩu trang, tập thở=😷
+L Vai trò::Lấy **O₂**, thải **CO₂**, cung cấp năng lượng cho tế bào
+L Bốn hình thức trao đổi khí::**Bề mặt cơ thể – ống khí – mang – phổi**
+M Đặc điểm nào giúp cá xương lấy được trên 80% O₂ trong nước?|Dòng nước chảy ngược chiều dòng máu trong mang;Mang có màu đỏ;Cá bơi nhanh;Nước lạnh|Trao đổi khí hiệu quả.
+M Loài nào hô hấp bằng hệ thống ống khí?|Châu chấu;Giun đất;Cá chép;Ếch|Côn trùng.
+V Vì sao giun đất chết khi bị phơi nắng?|Giun hô hấp qua da ẩm.//Da khô làm O₂, CO₂ không khuếch tán được.|Giun chết vì không trao đổi khí được.
+S Động vật trên cạn có phổi trao đổi khí hiệu quả nhất nhờ hệ thống túi khí là lớp nào?|chim|Không khí giàu O₂ đi qua phổi cả khi hít vào và thở ra.
+B 10|Trái tim đập hơn 100 nghìn lần mỗi ngày mà không cần ai nhắc.
+K Hệ tuần hoàn hở=máu trộn với dịch mô, áp lực thấp: côn trùng=🦐;Hệ tuần hoàn kín=máu chảy trong mạch, áp lực cao: giun đốt, động vật có xương sống=🔴;Tuần hoàn đơn=một vòng: cá=🐟;Tuần hoàn kép=hai vòng: lưỡng cư, bò sát, chim, thú=👤;Tính tự động của tim=nút xoang nhĩ → nút nhĩ thất → bó His → mạng Purkinje=⚡;Huyết áp=tâm thu khoảng 110 – 120, tâm trương 70 – 80 mmHg=🩺
+L Cấu tạo và hoạt động của tim::Chu kì tim người khoảng **0,8 s**: nhĩ co 0,1 s, thất co 0,3 s, dãn chung 0,4 s
+D tim()|Sơ đồ tim bốn ngăn ở người
+L Huyết áp, vận tốc máu::Huyết áp giảm dần từ **động mạch → mao mạch → tĩnh mạch**; vận tốc máu chậm nhất ở **mao mạch**
+L Phòng bệnh tim mạch::Ăn ít muối, mỡ; tập thể dục; không hút thuốc; kiểm tra huyết áp
+W Tính nhịp tim, lưu lượng tim|Nhịp tim (nhịp/phút) = 60 : thời gian một chu kì (s)//Lưu lượng tim = nhịp tim × thể tích tâm thu
+V Chu kì tim 0,8 s, mỗi lần co thất trái đẩy 70 ml máu. Tính lưu lượng tim mỗi phút.|Nhịp tim: 60 : 0,8 = 75 (nhịp/phút).//Lưu lượng: 75 · 70 = 5 250 (ml).|Khoảng 5,25 lít/phút.|60/0.8==75 and 75*70==5250
+M Tim đập tự động nhờ|hệ dẫn truyền tim;dây thần kinh vận động;não;tủy sống|Bắt đầu từ nút xoang nhĩ.
+M Máu chảy chậm nhất trong|mao mạch;động mạch;tĩnh mạch;tim|Tổng tiết diện lớn nhất, thuận lợi trao đổi chất.
+Y 2|n:60,65,70,75,80,90 ; v:60,65,70,75,80|Một người có nhịp tim {n} nhịp/phút, thể tích tâm thu {v} ml. Lưu lượng tim là bao nhiêu ml/phút?|n*v|{n} · {v} = {n*v} (ml/phút).
+S Cá có hệ tuần hoàn đơn hay kép?|đơn|Tim 2 ngăn.
+B 11|Tự đo nhịp tim, huyết áp và xem tim ếch đập ngoài cơ thể.
+K Đo nhịp tim=đếm mạch ở cổ tay trong 1 phút=⌚;Đo huyết áp=huyết áp kế ở cánh tay=🩺;Tính tự động của tim=tim ếch cắt rời vẫn đập trong dung dịch sinh lí=🐸;Trước và sau vận động=nhịp tim, huyết áp tăng=🏃
+L Lưu ý khi đo::Ngồi nghỉ **5 – 10 phút** trước khi đo; tay ngang tim
+O Sắp xếp các bước đo huyết áp:|Ngồi nghỉ 5 – 10 phút;Quấn bao đo quanh cánh tay, ngang tim;Khởi động máy hoặc bơm hơi;Đọc huyết áp tâm thu, tâm trương;Ghi kết quả, đo lại lần hai|Đúng kĩ thuật.
+M Sau khi chạy tại chỗ 2 phút, nhịp tim tăng nhằm|cung cấp đủ O₂ và chất dinh dưỡng cho cơ;làm mát tim;giảm huyết áp;giảm hô hấp|Nhu cầu năng lượng tăng.
+Y 1|a:18,19,20,21,22,23,24,25|Đếm được {a} nhịp mạch trong 15 giây. Nhịp tim là bao nhiêu nhịp/phút?|a*4|{a} · (60 : 15) = {a*4} (nhịp/phút).
+S Tim ếch tách rời vẫn đập một thời gian chứng tỏ tim có tính gì?|tự động / tính tự động|Nhờ hệ dẫn truyền tim.
+B 12|Đội quân bạch cầu bảo vệ cơ thể 24/7.
+K Miễn dịch không đặc hiệu=bẩm sinh: da, niêm mạc, thực bào, viêm, sốt=🛡️;Miễn dịch đặc hiệu=tạo thành khi có kháng nguyên, có trí nhớ=🎯;Miễn dịch dịch thể=tế bào B → kháng thể=🅱️;Miễn dịch qua trung gian tế bào=tế bào T độc tiêu diệt tế bào nhiễm=🆃;Vaccine=tạo trí nhớ miễn dịch=💉;Rối loạn=dị ứng, tự miễn, suy giảm miễn dịch (AIDS)=⚠️
+L Hai tuyến miễn dịch::Không đặc hiệu là **tuyến đầu**; đặc hiệu đáp ứng **mạnh, nhớ lâu**
+D bang(['','Nguyên phát (lần đầu)','Thứ phát (lần sau)'],[['Tốc độ','chậm','nhanh'],['Lượng kháng thể','ít','nhiều'],['Cơ sở','tế bào B, T chưa mẫn cảm','tế bào nhớ']],rong=[140,230,230],co=16)|Đáp ứng miễn dịch nguyên phát và thứ phát
+M Tiêm vaccine giúp cơ thể|tạo tế bào nhớ, kháng thể chủ động;tiêu diệt ngay mầm bệnh;chữa khỏi bệnh;tăng chiều cao|Miễn dịch chủ động nhân tạo.
+M HIV tấn công chủ yếu vào|tế bào T hỗ trợ;hồng cầu;tiểu cầu;tế bào da|Gây suy giảm miễn dịch.
+S Phân tử do tương bào tiết ra, gắn đặc hiệu với kháng nguyên gọi là gì?|kháng thể|Bản chất protein.
+X Về miễn dịch:|Da là hàng rào miễn dịch không đặc hiệu +Đ;Kháng thể do tế bào T độc tạo ra +S;Đáp ứng thứ phát nhanh và mạnh hơn +Đ;Vaccine tạo miễn dịch chủ động +Đ|Kháng thể do tương bào (từ tế bào B) tạo ra.
+B 13|Thận lọc khoảng 180 lít dịch mỗi ngày để giữ môi trường trong ổn định.
+K Bài tiết=thải sản phẩm thừa, độc: CO₂, urea, nước, muối=🚽;Thận=đơn vị là nephron: lọc, tái hấp thu, tiết=🫘;Nội môi=máu, bạch huyết, dịch mô=💧;Cân bằng nội môi=duy trì ổn định: pH 7,35 – 7,45, nhiệt độ, glucose=⚖️;Cơ chế=bộ phận tiếp nhận – điều khiển – thực hiện, liên hệ ngược=🔁;Phòng bệnh thận=uống đủ nước, ăn nhạt, không nhịn tiểu=🥤
+L Quá trình tạo nước tiểu::**Lọc ở cầu thận → tái hấp thu → tiết ở ống thận**
+L Điều hòa glucose máu::Sau ăn: **insulin** làm giảm glucose; khi đói: **glucagon** làm tăng
+D vong([('Glucose máu tăng sau ăn','🍚'),('Tuyến tụy tiết insulin','🩸'),('Gan, cơ tăng hấp thu, tạo glycogen','💪'),('Glucose máu trở về bình thường','✅')],'Cân bằng glucose')|Cơ chế cân bằng nội môi glucose
+M Hormone làm giảm nồng độ glucose trong máu là|insulin;glucagon;adrenaline;thyroxine|Do tuyến tụy tiết.
+M Đơn vị cấu tạo và chức năng của thận là|nephron;neuron;phế nang;lông ruột|Mỗi thận khoảng 1 triệu.
+O Sắp xếp quá trình hình thành nước tiểu:|Lọc máu ở cầu thận;Tái hấp thu ở ống thận;Tiết chất thải ở ống thận;Nước tiểu chính thức vào ống góp;Đưa xuống bàng quang|Từ nephron đến bàng quang.
+S pH máu người bình thường khoảng 7,35 đến bao nhiêu?|7,45 / 7.45|Hơi kiềm.
+B 14|Chạm lửa rụt tay, hoa hướng về mặt trời: sinh vật luôn trả lời thế giới.
+K Cảm ứng=tiếp nhận và phản ứng với kích thích của môi trường=📡;Vai trò=thích nghi, tồn tại, phát triển=🌱;Ở thực vật=chậm, khó thấy, hình thức đơn giản=🌻;Ở động vật=nhanh, đa dạng, nhờ hệ thần kinh=🐾
+L Cơ chế chung::**Thu nhận kích thích → dẫn truyền → phân tích, tổng hợp → trả lời**
+D qtrinh(['Kích thích','Bộ phận tiếp nhận','Dẫn truyền, xử lí','Trả lời'])|Cơ chế cảm ứng
+M Phản ứng nào là cảm ứng?|Trùng giày bơi tránh nước muối;Hòn đá lăn xuống dốc;Nước bốc hơi;Lá khô rơi|Phản ứng của sinh vật.
+S Khả năng tiếp nhận và phản ứng với kích thích gọi là gì?|cảm ứng|Đặc trưng của sự sống.
+B 15|Cây không có não, nhưng ngọn vẫn biết tìm ánh sáng.
+K Hướng động=vận động theo hướng của tác nhân=🧭;Hướng sáng, hướng đất, hướng hóa, hướng nước, hướng tiếp xúc=các kiểu hướng động=🌱;Ứng động=vận động không theo hướng xác định của tác nhân=🌼;Ứng động sinh trưởng=hoa tulip nở theo nhiệt độ=🌷;Ứng động không sinh trưởng=lá trinh nữ cụp, cây bắt mồi=🍃;Auxin=phân bố không đều → cong=🧪
+L Cơ chế hướng sáng của thân::Auxin tập trung ở **phía tối**, tế bào phía tối dài ra → cong về phía sáng
+L Ứng dụng::Trồng cây đúng khoảng cách, làm giàn, tưới rãnh giúp rễ lan
+M Thân cây hướng về phía ánh sáng là|hướng sáng dương;hướng sáng âm;ứng động;hướng nước|Rễ hướng sáng âm.
+M Lá cây trinh nữ cụp khi chạm là|ứng động không sinh trưởng;hướng tiếp xúc;ứng động sinh trưởng;hướng hóa|Do thay đổi sức trương nước.
+S Hormone thực vật chi phối hướng sáng là gì?|auxin|Tập trung ở phía ít ánh sáng.
+B 16|Làm thí nghiệm hướng sáng, hướng đất với hạt đậu và hộp giấy.
+K Hướng sáng=hộp kín khoét lỗ một bên=📦;Hướng đất=đặt cây nằm ngang trong tối=⬇️;Hướng nước=chậu cát có nguồn ẩm một phía=💧;Hướng tiếp xúc=trồng cây có giàn=🪴;Ứng động=chạm lá trinh nữ=🍃
+L Yêu cầu::Có chậu **đối chứng**; chỉ thay đổi một yếu tố
+O Sắp xếp các bước thí nghiệm hướng sáng:|Gieo hạt đậu vào hai chậu;Đặt một chậu trong hộp có lỗ bên, một chậu ngoài sáng;Tưới nước như nhau;Sau 5 – 7 ngày quan sát hướng ngọn;Rút ra kết luận|So sánh với đối chứng.
+M Đặt cây nằm ngang trong tối, sau vài ngày rễ cong|xuống đất;lên trên;về bên phải;không đổi|Hướng đất dương.
+S Chậu cây để ngoài sáng bình thường trong thí nghiệm trên gọi là chậu gì?|đối chứng|Để so sánh.
+B 17|Một tín hiệu thần kinh có thể chạy 100 m mỗi giây.
+K Hệ thần kinh=dạng lưới (thủy tức), chuỗi hạch (giun, côn trùng), dạng ống (có xương sống)=🧠;Điện thế nghỉ=trong màng âm hơn ngoài, khoảng −70 mV=🔋;Điện thế hoạt động=mất phân cực – đảo cực – tái phân cực=⚡;Synapse=diện tiếp xúc giữa các neuron, neuron – cơ quan=🔗;Chất trung gian hóa học=acetylcholine…=🧪;Phản xạ=không điều kiện và có điều kiện=🔔
+L Dẫn truyền xung thần kinh::Sợi có bao myelin truyền **nhảy cóc** nhanh hơn sợi không có bao myelin; qua synapse chỉ **một chiều**
+O Sắp xếp quá trình truyền tin qua synapse hóa học:|Xung thần kinh đến chùy synapse, Ca²⁺ đi vào;Bóng chứa chất trung gian hóa học gắn vào màng trước;Chất trung gian hóa học giải phóng vào khe synapse;Gắn vào thụ thể ở màng sau, xuất hiện điện thế hoạt động|Truyền một chiều.
+L Cung phản xạ::**Thụ thể → neuron cảm giác → trung ương → neuron vận động → cơ quan trả lời**; tránh chất kích thích, ma túy
+D qtrinh(['Thụ thể','Neuron cảm giác','Trung ương','Neuron vận động','Cơ, tuyến'])|Cung phản xạ
+M Hệ thần kinh dạng lưới có ở|thủy tức;giun đốt;cá;chim|Phản ứng toàn thân.
+M Tốc độ truyền xung nhanh nhất trên sợi thần kinh|có bao myelin, đường kính lớn;không có bao myelin;đường kính nhỏ;mọi sợi như nhau|Truyền nhảy cóc qua eo Ranvier.
+X Về phản xạ:|Phản xạ có điều kiện hình thành qua học tập +Đ;Phản xạ không điều kiện dễ mất đi +S;Rụt tay khi chạm lửa là phản xạ không điều kiện +Đ;Chó tiết nước bọt khi nghe chuông (Pavlov) là phản xạ có điều kiện +Đ|Phản xạ không điều kiện bẩm sinh, bền vững.
+S Diện tiếp xúc giữa neuron với tế bào khác gọi là gì?|synapse / xi-náp / xináp|Dẫn truyền tín hiệu hóa học hoặc điện.
+B 18|Nhện dệt lưới từ khi mới sinh, còn cá heo phải học tung bóng.
+K Tập tính=chuỗi phản ứng của động vật trả lời kích thích=🐾;Tập tính bẩm sinh=sinh ra đã có, di truyền=🕸️;Tập tính học được=hình thành trong đời sống=🎓;Các dạng=kiếm ăn, bảo vệ lãnh thổ, sinh sản, di cư, xã hội=🦌;Hình thức học tập=quen nhờn, in vết, điều kiện hóa, giải quyết vấn đề=🧩;Pheromone=tín hiệu hóa học cùng loài=🐜
+L Cơ sở thần kinh::Là chuỗi **phản xạ**: bẩm sinh – không điều kiện; học được – có điều kiện
+L Ứng dụng::Huấn luyện chó nghiệp vụ, **bẫy pheromone** diệt côn trùng, chăn nuôi
+M Vịt con mới nở đi theo vật chuyển động đầu tiên là hình thức học tập|in vết;quen nhờn;điều kiện hóa;giải quyết vấn đề|Lorenz nghiên cứu.
+M Tập tính nào là bẩm sinh?|Nhện chăng lưới;Khỉ làm xiếc;Chó dừng xe khi thấy đèn đỏ;Người đi học đúng giờ|Do gene quy định.
+S Chất hóa học do động vật tiết ra để truyền tin cho cá thể cùng loài gọi là gì?|pheromone / pheromon|Ví dụ kiến đánh dấu đường đi.
+B 19|Lớn lên và thay đổi: hai chuyện khác nhau nhưng luôn song hành.
+K Sinh trưởng=tăng kích thước, khối lượng cơ thể=📏;Phát triển=sinh trưởng, phân hóa tế bào, phát sinh hình thái=🌱;Vòng đời=từ hợp tử đến trưởng thành, sinh sản, chết=🔄;Tuổi thọ=phụ thuộc di truyền và môi trường=⏳;Tuổi thọ người Việt Nam=khoảng 74 – 75 tuổi=👵
+L Mối quan hệ::Sinh trưởng là **cơ sở** của phát triển; phát triển thúc đẩy sinh trưởng
+L Ứng dụng vòng đời::Diệt muỗi ở giai đoạn **bọ gậy (ấu trùng)**: đậy chum, thả cá
+M Hiện tượng nào là phát triển?|Hạt nảy mầm thành cây con;Thân cây to thêm 1 cm;Em bé tăng 1 kg;Lá dài thêm 2 cm|Có phân hóa, phát sinh cơ quan mới.
+S Diệt muỗi hiệu quả nhất ở giai đoạn nào của vòng đời?|ấu trùng / bọ gậy / lăng quăng|Tập trung trong nước.
+B 20|Vòng gỗ kể tuổi cây, hormone ra lệnh nảy mầm, ra hoa.
+K Mô phân sinh=đỉnh, bên (cambium), lóng (cây một lá mầm)=🌱;Sinh trưởng sơ cấp=cao, dài thêm nhờ mô phân sinh đỉnh=⬆️;Sinh trưởng thứ cấp=to ra nhờ mô phân sinh bên=🌳;Hormone kích thích=auxin, gibberellin, cytokinin=🚀;Hormone ức chế=abscisic acid, ethylene=🛑;Phytochrome, quang chu kì=điều khiển ra hoa=🌼
+L Hormone thực vật::Auxin: kéo dài tế bào, ra rễ; **gibberellin**: phá ngủ, thân dài; **cytokinin**: phân chia chồi; **ethylene**: chín quả; **abscisic acid**: ngủ, đóng khí khổng
+D bang(['Hormone','Ứng dụng'],[['Auxin','kích thích cành giâm ra rễ'],['Gibberellin','tăng chiều dài cây lấy sợi, nho không hạt'],['Cytokinin','tạo chồi trong nuôi cấy mô'],['Ethylene','làm quả chín đồng loạt'],['Abscisic acid','ức chế hạt nảy mầm']],rong=[190,400],co=17)|Ứng dụng của hormone thực vật
+L Phát triển ở thực vật có hoa::Cây **ngày dài, ngày ngắn, trung tính**; xuân hóa
+M Hormone làm quả chín là|ethylene;auxin;gibberellin;cytokinin|Để quả chín cạnh quả xanh, quả xanh mau chín.
+M Cây to ra về chiều ngang nhờ|mô phân sinh bên;mô phân sinh đỉnh;mô phân sinh lóng;mô giậu|Tạo vòng gỗ hằng năm.
+S Dựa vào đâu trên mặt cắt ngang thân cây gỗ để đoán tuổi cây?|vòng gỗ / vòng năm|Mỗi năm thường có một vòng.
+V Vì sao thanh long được chiếu đèn ban đêm vào mùa đông?|Thanh long là cây ngày dài (đêm ngắn).//Mùa đông đêm dài, cây khó ra hoa.//Chiếu đèn ngắt đêm dài thành đêm ngắn.|Kích thích ra hoa trái vụ.
+B 21|Bấm một ngọn, mọc nhiều cành: nghề vườn cũng là khoa học.
+K Bấm ngọn=mất ưu thế đỉnh, chồi bên phát triển=✂️;Tỉa cành=tập trung dinh dưỡng, thông thoáng=🌿;Xử lí hormone=auxin nồng độ thích hợp để ra rễ=🧪;Tính tuổi cây=đếm vòng gỗ=🪵
+L Nguyên tắc::Chọn cây khỏe, dụng cụ sắc, sạch; ghi chép **trước và sau** xử lí
+O Sắp xếp các bước giâm cành có xử lí auxin:|Chọn cành bánh tẻ, khỏe;Cắt cành dài 10 – 15 cm, vát 45°;Nhúng gốc cành vào dung dịch auxin loãng;Cắm vào giá thể ẩm;Theo dõi số rễ sau 1 – 2 tuần|So với cành không xử lí.
+M Bấm ngọn áp dụng cho cây|lấy quả, hoa, hạt, rau ăn lá (mướp, đậu);lấy gỗ, lấy sợi;cây dừa;cây cau|Tăng số cành.
+M Tỉa cành áp dụng cho cây|lấy gỗ, lấy sợi;rau muống;mướp;bí|Để thân cao, thẳng.
+S Hiện tượng chồi ngọn ức chế chồi bên gọi là ưu thế gì?|đỉnh / ưu thế đỉnh / ngọn|Do auxin.
+B 22|Sâu thành bướm, nòng nọc thành ếch: hai con đường lớn lên.
+K Không qua biến thái=con non giống trưởng thành: người, gà=👶;Biến thái hoàn toàn=con non khác hẳn, có nhộng: bướm=🦋;Biến thái không hoàn toàn=qua nhiều lần lột xác: châu chấu, ve=🦗;Hormone=GH, thyroxine, testosterone, estrogen, ecdysone, juvenile=🧪;Dậy thì=thay đổi thể chất, tâm lí=🧒
+L Hormone ở động vật có xương sống::**GH** (tuyến yên), **thyroxine** (tuyến giáp, cần iodine), hormone sinh dục
+L Yếu tố ảnh hưởng::Di truyền, **thức ăn, nhiệt độ, ánh sáng**
+D bang(['Kiểu phát triển','Ví dụ','Đặc điểm'],[['Không biến thái','người, chó','con non giống trưởng thành'],['Biến thái hoàn toàn','bướm, ếch','con non khác hẳn'],['Biến thái không hoàn toàn','châu chấu','lột xác nhiều lần']],rong=[230,150,220],co=15)|Ba kiểu phát triển ở động vật
+M Thiếu iodine trong khẩu phần trẻ em có thể gây|chậm lớn, trí tuệ kém;cao quá mức;béo phì;loãng xương|Thiếu nguyên liệu tạo thyroxine.
+M Phát triển của châu chấu là|biến thái không hoàn toàn;biến thái hoàn toàn;không biến thái;sinh sản vô tính|Ấu trùng gần giống trưởng thành, thiếu cánh.
+S Thừa GH ở trẻ em gây bệnh gì? (bệnh khổng …)|lồ / khổng lồ|Tuyến yên tiết quá nhiều GH.
+B 23|Nuôi một chú sâu bướm, xem phép màu của tự nhiên.
+K Mẫu vật=tằm, bướm, ếch, châu chấu=🐛;Quan sát=trứng, ấu trùng, nhộng, trưởng thành=🔬;Ghi chép=thời gian, hình thái, thức ăn=📒;Báo cáo=ảnh, sơ đồ vòng đời=📊
+L Kết quả::Vẽ **sơ đồ vòng đời** và so sánh biến thái hoàn toàn, không hoàn toàn
+D vong([('Trứng','🥚'),('Sâu (ấu trùng)','🐛'),('Nhộng (kén)','🌰'),('Bướm trưởng thành','🦋')],'Vòng đời của bướm')|Biến thái hoàn toàn ở bướm
+O Sắp xếp vòng đời của ếch:|Trứng;Nòng nọc có mang;Nòng nọc mọc chân, đuôi tiêu biến;Ếch con;Ếch trưởng thành|Biến thái hoàn toàn.
+M Giai đoạn phá hoại cây trồng mạnh nhất của bướm là|sâu;nhộng;trứng;bướm|Sâu ăn lá để tích lũy dinh dưỡng.
+S Giai đoạn giữa sâu và bướm trưởng thành gọi là gì?|nhộng|Không ăn, biến đổi mạnh.
+B 24|Vì sao loài không biến mất dù mỗi cá thể đều có tuổi thọ?
+K Sinh sản=tạo cá thể mới, bảo đảm sự tồn tại của loài=🌱;Sinh sản vô tính=không có kết hợp giao tử, con giống mẹ=➗;Sinh sản hữu tính=kết hợp giao tử đực và cái, tạo hợp tử=➕;Vật chất di truyền=truyền từ thế hệ này sang thế hệ sau=🧬
+L So sánh::Vô tính: nhanh, **ít biến dị**; hữu tính: **đa dạng di truyền**, thích nghi tốt
+D bang(['','Vô tính','Hữu tính'],[['Số cá thể tham gia','một','thường là hai'],['Cơ sở tế bào','nguyên phân','giảm phân, thụ tinh'],['Con cháu','giống nhau, giống mẹ','đa dạng'],['Khi môi trường đổi','dễ chết hàng loạt','dễ thích nghi']],rong=[180,210,210],co=16)|So sánh hai hình thức sinh sản
+M Cơ sở tế bào học của sinh sản vô tính là|nguyên phân;giảm phân;thụ tinh;giảm phân và thụ tinh|Con có bộ gene giống mẹ.
+S Sự kết hợp của giao tử đực và giao tử cái gọi là gì?|thụ tinh|Tạo hợp tử.
+B 25|Một hoa có thể thụ tinh hai lần cùng lúc: bí quyết của thực vật có hoa.
+K Sinh sản bào tử=rêu, dương xỉ=🍃;Sinh sản sinh dưỡng=thân củ, thân rễ, lá, rễ củ=🥔;Phương pháp nhân giống=giâm, chiết, ghép, nuôi cấy mô=✂️;Thụ phấn=hạt phấn đến đầu nhụy: tự thụ, giao phấn=🐝;Thụ tinh kép=một tinh tử + trứng → hợp tử (2n), một tinh tử + nhân cực → nội nhũ (3n)=➕;Quả, hạt=bầu nhụy → quả, noãn → hạt=🍎
+L Hình thành giao tử::Hạt phấn (thể giao tử đực), túi phôi (thể giao tử cái)
+O Sắp xếp quá trình sinh sản hữu tính ở thực vật có hoa:|Hình thành hạt phấn, túi phôi;Thụ phấn;Hạt phấn nảy mầm, ống phấn mang tinh tử tới noãn;Thụ tinh kép;Hình thành hạt và quả|Chu trình sinh sản.
+M Thụ tinh kép có ở nhóm thực vật nào?|Thực vật hạt kín;Rêu;Dương xỉ;Hạt trần|Đặc trưng của cây có hoa.
+M Để nhân nhanh giống lan quý, đồng loạt, sạch bệnh, người ta dùng|nuôi cấy mô;chiết cành;gieo hạt;ghép cây|Từ một mẫu mô nhỏ.
+V Vì sao quả không hạt có thể tạo ra bằng xử lí gibberellin, auxin?|Bình thường phôi, nội nhũ tạo auxin kích thích bầu phát triển.//Xử lí hormone thay thế khi chưa thụ tinh.|Bầu phát triển thành quả mà không có hạt.
+S Sau khi thụ tinh, noãn phát triển thành gì?|hạt|Bầu nhụy thành quả.
+B 26|Giâm, chiết, ghép: ba phép nhân cây của người làm vườn.
+K Giâm cành=cắt đoạn thân cắm xuống đất ẩm=🌱;Chiết cành=bóc khoanh vỏ, bọc đất cho ra rễ rồi cắt=🌳;Ghép mắt, ghép cành=lắp mắt giống tốt vào gốc ghép=🔗;Thụ phấn nhân tạo=quét hạt phấn lên đầu nhụy=🖌️
+L Lưu ý khi ghép::Phải cắt bỏ **lá** ở cành ghép để giảm thoát hơi nước, buộc **chặt** để mô liền
+O Sắp xếp các bước chiết cành:|Chọn cành khỏe, bánh tẻ;Bóc khoanh vỏ dài 1 – 2 cm, cạo sạch cambium;Bọc đất ẩm trộn mùn, buộc kín;Chờ ra rễ (1 – 3 tháng);Cắt cành, trồng vào bầu|Kĩ thuật chiết.
+O Sắp xếp các bước thụ phấn nhân tạo cho bí:|Chọn hoa đực mới nở, hoa cái sắp nở;Lấy hạt phấn từ hoa đực;Quét hạt phấn lên đầu nhụy hoa cái;Bao hoa cái, ghi nhãn;Theo dõi đậu quả|Tăng tỉ lệ đậu quả.
+M Vì sao cam, bưởi thường trồng bằng cành chiết?|Mau ra quả, giữ đặc tính tốt của cây mẹ;Có nhiều biến dị;Bộ rễ sâu hơn;Rẻ như hạt|Sinh sản vô tính.
+S Trong ghép cây, cây giữ lại bộ rễ gọi là gì? (gốc …)|ghép / gốc ghép|Cây giống tốt là cành hoặc mắt ghép.
+B 27|Từ trứng đẻ ngoài nước đến đứa trẻ trong bụng mẹ.
+K Vô tính ở động vật=phân đôi, nảy chồi, phân mảnh, trinh sinh=🪸;Hữu tính=giao tử – thụ tinh – phôi – sinh=👶;Thụ tinh ngoài, thụ tinh trong=ở môi trường nước / trong cơ thể cái=🐟;Đẻ trứng, đẻ trứng thai, đẻ con=phôi phát triển ngoài hoặc trong cơ thể mẹ=🥚;Điều hòa sinh sản=GnRH, FSH, LH, testosterone, estrogen, progesterone=🧪;Biện pháp tránh thai=bao cao su, thuốc, dụng cụ tử cung=💊
+L Ưu điểm thụ tinh trong, đẻ con::Tỉ lệ thụ tinh cao, con được **bảo vệ, nuôi dưỡng** tốt
+L Điều hòa sinh trứng::**FSH, LH** kích thích nang trứng chín, rụng; thể vàng tiết progesterone, estrogen
+L Sinh đẻ có kế hoạch::Chăm sóc sức khỏe sinh sản vị thành niên; không phá thai để lựa chọn giới tính
+M Nhân bản vô tính cừu Dolly tạo ra con giống với|con cho nhân tế bào tuyến vú;con cho trứng;con mang thai hộ;cừu đực|Nhân chứa phần lớn vật chất di truyền.
+M Hormone kích thích trứng rụng là|LH;insulin;thyroxine;adrenaline|Do tuyến yên tiết.
+S Hình thức trứng phát triển thành cơ thể mới mà không qua thụ tinh gọi là gì?|trinh sinh / trinh sản|Ví dụ ong đực.
+X Về sinh sản ở động vật:|Thụ tinh trong có hiệu quả cao hơn thụ tinh ngoài +Đ;Thụ tinh ngoài thường xảy ra trong nước +Đ;Ong đực được sinh ra từ trứng đã thụ tinh +S;Thú là động vật đẻ con (trừ một số loài) +Đ|Ong đực từ trứng không thụ tinh (trinh sinh).
+B 28|Khi chạy bộ, tim, phổi, cơ, da, não cùng hành động: cơ thể là một dàn nhạc.
+K Hệ thống mở=trao đổi vật chất, năng lượng với môi trường=🔄;Tự điều chỉnh=cân bằng nội môi nhờ thần kinh, hormone=⚖️;Ở thực vật=quang hợp – hô hấp – trao đổi nước, khoáng liên quan chặt chẽ=🌿;Ở động vật=hệ tiêu hóa, hô hấp, tuần hoàn, bài tiết phối hợp=🫀
+L Cơ thể là một thể thống nhất::Các quá trình **phụ thuộc, hỗ trợ** nhau
+D vong([('Hô hấp lấy O₂','🫁'),('Tuần hoàn vận chuyển','🫀'),('Tế bào tạo ATP','⚡'),('Bài tiết thải CO₂, urea','🫘'),('Tiêu hóa cung cấp dinh dưỡng','🍚')],'Cơ thể thống nhất')|Sự phối hợp giữa các hệ cơ quan
+V Khi chạy nhanh, những thay đổi nào xảy ra và vì sao?|Cơ cần nhiều ATP → tăng hô hấp tế bào.//Nhịp thở, nhịp tim tăng để cung cấp O₂, thải CO₂.//Đổ mồ hôi để tỏa nhiệt.|Nhiều hệ cơ quan phối hợp để duy trì cân bằng.
+M Ví dụ nào thể hiện sự tự điều chỉnh của cơ thể?|Khi nóng, mạch máu dưới da dãn, đổ mồ hôi;Móng tay dài ra;Tóc rụng;Răng sữa thay|Giữ thân nhiệt ổn định.
+S Cơ thể sinh vật luôn trao đổi vật chất với môi trường nên được gọi là hệ thống gì? (hệ thống …)|mở|Hệ thống mở.
+B 29|Bác sĩ, dược sĩ, kĩ sư nông nghiệp, chuyên gia thể thao: Sinh học mở nhiều cánh cửa.
+K Y dược=bác sĩ, điều dưỡng, dược sĩ=👩‍⚕️;Nông nghiệp=kĩ sư trồng trọt, chăn nuôi, thú y=🚜;Thể thao, dinh dưỡng=huấn luyện viên, chuyên gia dinh dưỡng=🏃;Công nghệ sinh học=nuôi cấy mô, vaccine, xét nghiệm=🧬;Triển vọng=nhu cầu tăng, thu nhập ổn định=📈
+L Chọn nghề::Dựa vào **sở thích, năng lực, nhu cầu xã hội**
+T Lập bảng giới thiệu một nghề liên quan đến sinh học cơ thể mà em quan tâm.|Tên nghề, công việc chính.//Kiến thức sinh học cần dùng.//Trường đào tạo, tổ hợp môn.//Vì sao em phù hợp.
+M Ngành trực tiếp ứng dụng kiến thức về dinh dưỡng, tiêu hóa ở người là|dinh dưỡng học;kiến trúc;luật;kế toán|Tư vấn khẩu phần.
+S Người nghiên cứu, điều chế và hướng dẫn sử dụng thuốc gọi là gì?|dược sĩ|Thuộc ngành y dược.
+F 12-khtn|Sinh học 12
+B 1|Chiếc thang xoắn kép mang toàn bộ bản thiết kế của sự sống.
+K DNA=chuỗi xoắn kép gồm hai mạch polynucleotide ngược chiều=🧬;Nucleotide=đường deoxyribose + phosphate + base A, T, G, C=🔤;Nguyên tắc bổ sung~A – T (2 liên kết H), G – C (3 liên kết H)~🔗;Tái bản DNA=bán bảo tồn, theo nguyên tắc bổ sung, pha S=📋;Enzyme=helicase tháo xoắn, primase tạo mồi, DNA polymerase tổng hợp 5' → 3', ligase nối=🔧;Chức năng=mang, bảo quản, truyền thông tin di truyền=💾
+L Cấu trúc::Mỗi chu kì xoắn dài **3,4 nm** gồm **10 cặp nucleotide**; đường kính 2 nm
+D dna('ATGCCTAG')|Hai mạch DNA liên kết theo nguyên tắc bổ sung
+L Tái bản DNA::Mạch dẫn đầu tổng hợp **liên tục**; mạch ra chậm tổng hợp **gián đoạn** (đoạn Okazaki)
+W Bài toán về cấu trúc DNA|N = 2A + 2G; A = T, G = C//Chiều dài L = N : 2 × 0,34 (nm)//Số liên kết hydrogen H = 2A + 3G//%A + %G = 50%
+W Bài toán tái bản|Sau k lần tái bản: số phân tử DNA = 2^k//Số nucleotide môi trường cung cấp = N(2^k − 1)
+V Một gene có 2 400 nucleotide, A chiếm 20%. Tính số nucleotide mỗi loại, chiều dài và số liên kết hydrogen.|A = T = 20% · 2 400 = 480.//G = C = 30% · 2 400 = 720.//L = 1 200 · 0,34 = 408 (nm).//H = 2 · 480 + 3 · 720 = 3 120.|A = T = 480; G = C = 720; L = 408 nm; H = 3 120.|2*480+3*720==3120 and round(1200*0.34)==408
+M Enzyme tổng hợp mạch DNA mới theo chiều|5' → 3';3' → 5';cả hai chiều;ngẫu nhiên|DNA polymerase.
+M Nguyên tắc bán bảo tồn nghĩa là mỗi DNA con|có một mạch cũ và một mạch mới;gồm hai mạch mới;gồm hai mạch cũ;chỉ có một mạch|Thí nghiệm Meselson – Stahl.
+Y 2|a:300,400,480,600,700 ; g:450,500,600,720,800|Một gene có {a} nucleotide loại A và {g} nucleotide loại G. Gene có bao nhiêu liên kết hydrogen?|2*a+3*g|H = 2A + 3G = 2 · {a} + 3 · {g} = {2*a+3*g}.
+Y 1|k:1..6 ; m:1,2,3,5|Có {m} phân tử DNA tái bản {k} lần liên tiếp. Số phân tử DNA con tạo thành là bao nhiêu?|m*2**k|{m} · 2^{k} = {m*2**k}.
+S Đoạn DNA ngắn được tổng hợp gián đoạn trên mạch ra chậm gọi là đoạn gì?|Okazaki|Được nối bởi ligase.
+B 2|Từ DNA đến protein: bản thảo, bản sao và công trường ribosome.
+K Gene=đoạn DNA mang thông tin mã hóa một chuỗi polypeptide hoặc RNA=📖;Mã di truyền=mã bộ ba: 64 codon, 61 mã hóa amino acid, 3 mã kết thúc=🔢;Tính chất=phổ biến, đặc hiệu, thoái hóa, liên tục=📋;Phiên mã=tổng hợp RNA từ mạch khuôn 3' → 5'=✍️;Dịch mã=ribosome đọc mRNA 5' → 3', tạo chuỗi polypeptide=🏭;Hệ gene=toàn bộ thông tin di truyền của cơ thể=💽
+L Codon mở đầu, kết thúc::**AUG** (methionine); **UAA, UAG, UGA** kết thúc
+D dna('TACGGATCA',True)|Phiên mã: mRNA được tổng hợp bổ sung với mạch khuôn
+L Mối quan hệ::**DNA → RNA → protein → tính trạng**; phiên mã ngược ở retrovirus
+O Sắp xếp quá trình dịch mã:|Tiểu đơn vị nhỏ của ribosome gắn với mRNA, tRNA mở đầu vào codon AUG;Tiểu đơn vị lớn gắn vào tạo ribosome hoàn chỉnh;tRNA mang amino acid tiếp theo, tạo liên kết peptide;Ribosome dịch chuyển từng codon;Gặp codon kết thúc, giải phóng chuỗi polypeptide|Mở đầu – kéo dài – kết thúc.
+W Bài toán mã di truyền|Số codon trên mRNA = số nucleotide mRNA : 3//Số amino acid chuỗi hoàn chỉnh = N : 6 − 2 (gene không phân mảnh)
+V Viết trình tự mRNA phiên mã từ mạch khuôn 3'–TAC GGA TCA–5'.|A → U, T → A, G → C, C → G.//Chiều 5' → 3'.|5'–AUG CCU AGU–3'.
+M Số codon mã hóa amino acid là|61;64;20;3|3 codon kết thúc.
+M Một amino acid có thể được mã hóa bởi nhiều codon thể hiện tính|thoái hóa;phổ biến;đặc hiệu;liên tục|Ví dụ leucine có 6 codon.
+Y 1|N:900,1200,1500,1800,2400,3000|Một gene của vi khuẩn có {N} nucleotide mã hóa chuỗi polypeptide. Chuỗi polypeptide hoàn chỉnh có bao nhiêu amino acid?|N//6-2|{N} : 6 − 2 = {N//6-2} (trừ mã mở đầu và mã kết thúc).
+S Codon mở đầu trên mRNA là gì?|AUG|Mã hóa methionine (fMet ở vi khuẩn).
+B 3|Gene không bật tất cả cùng lúc: tế bào biết tiết kiệm.
+K Điều hòa biểu hiện gene=kiểm soát lượng sản phẩm của gene=🎚️;Operon Lac=mô hình của Jacob và Monod ở E. coli=🧫;Thành phần=promoter (P), operator (O), nhóm gene lacZ, lacY, lacA=🧩;Gene điều hòa lacI=tạo protein ức chế, nằm ngoài operon=🔒;Lactose=chất cảm ứng, làm bất hoạt protein ức chế=🥛;Ý nghĩa=tiết kiệm năng lượng, thích nghi; ứng dụng y học, công nghệ=💡
+L Khi không có lactose::Protein ức chế gắn vào **operator** → không phiên mã
+D operon(False)|Operon Lac khi môi trường không có lactose
+L Khi có lactose::Lactose (allolactose) gắn protein ức chế → **phiên mã** gene cấu trúc
+D operon(True)|Operon Lac khi môi trường có lactose
+O Sắp xếp hoạt động của operon Lac khi có lactose:|Lactose vào tế bào;Gắn với protein ức chế làm thay đổi cấu hình;Protein ức chế không gắn được operator;RNA polymerase phiên mã các gene cấu trúc;Dịch mã tạo enzyme phân giải lactose|Khi hết lactose, operon ngừng hoạt động.
+M Trong operon Lac, protein ức chế gắn vào|operator;promoter;gene lacZ;ribosome|Ngăn phiên mã.
+M Gene điều hòa lacI|luôn được phiên mã, tạo protein ức chế;chỉ hoạt động khi có lactose;nằm trong operon;mã hóa enzyme phân giải lactose|Biểu hiện thường xuyên.
+X Về operon Lac:|Operon gồm promoter, operator và các gene cấu trúc +Đ;Khi có lactose, protein ức chế bị bất hoạt +Đ;Gene lacI là thành phần của operon +S;Vùng promoter là nơi RNA polymerase bám +Đ|lacI nằm ngoài operon.
+S Ai là hai nhà khoa học đề xuất mô hình operon Lac? (Jacob và …)|Monod|Giải Nobel 1965.
+B 4|Một chữ cái sai trong hàng tỉ chữ có thể đổi cả câu chuyện.
+K Đột biến gene=biến đổi cấu trúc gene, thường liên quan một cặp nucleotide (đột biến điểm)=🔧;Dạng=thay thế, thêm, mất cặp nucleotide=📋;Nguyên nhân=sai sót tái bản; tác nhân vật lí (UV), hóa học (5-BU), sinh học (virus)=☢️;Hậu quả=đa số trung tính hoặc có hại; phụ thuộc tổ hợp gene, môi trường=⚠️;Vai trò=nguồn nguyên liệu sơ cấp của tiến hóa, chọn giống=🌱
+L Mức độ ảnh hưởng::Thay thế: đồng nghĩa, sai nghĩa, vô nghĩa; thêm, mất một cặp: **dịch khung đọc**
+L Ví dụ::Bệnh hồng cầu hình liềm: thay thế **A–T bằng T–A**, glutamic acid → valine
+W Nhận dạng đột biến điểm qua số liên kết hydrogen|Chiều dài không đổi → thay thế//Mất cặp A–T: H giảm 2; mất cặp G–C: H giảm 3//Thay A–T bằng G–C: H tăng 1; ngược lại: H giảm 1
+V Gene có 3 000 nucleotide, 3 900 liên kết hydrogen, đột biến thành gene có chiều dài không đổi và 3 901 liên kết hydrogen. Xác định dạng đột biến.|Chiều dài không đổi → thay thế.//H tăng 1 → thay cặp A–T bằng G–C.|Đột biến thay thế một cặp A–T bằng một cặp G–C.|3901-3900==1
+M Đột biến làm thay đổi toàn bộ khung đọc từ vị trí đột biến là|thêm hoặc mất một cặp nucleotide;thay thế một cặp;đột biến đồng nghĩa;không đột biến nào|Dịch khung.
+M Bệnh hồng cầu hình liềm do đột biến|thay thế một cặp nucleotide;mất một cặp;thêm ba cặp;mất đoạn nhiễm sắc thể|Ở gene beta-globin.
+X Về đột biến gene:|Đột biến gene có thể có lợi, có hại hoặc trung tính +Đ;Tia UV có thể gây đột biến gene +Đ;Đột biến gene luôn biểu hiện ra kiểu hình +S;Đột biến gene là nguồn nguyên liệu sơ cấp của tiến hóa +Đ|Đột biến gene lặn ở trạng thái dị hợp chưa biểu hiện.
+S Đột biến điểm liên quan đến bao nhiêu cặp nucleotide?|một / 1|Thay thế, thêm hoặc mất một cặp.
+B 5|Cắt, nối, chuyển gene: viết lại công thức của sự sống có trách nhiệm.
+K DNA tái tổ hợp=cắt bằng enzyme giới hạn, nối bằng ligase=✂️;Vector=plasmid, virus mang gene=🚐;Tế bào nhận=E. coli, nấm men=🧫;Sinh vật biến đổi gene (GMO)=insulin người, cừu cho protein, lúa vàng=🌾;Chỉnh sửa gene=CRISPR/Cas9=🎯;An toàn sinh học=đạo đức, ghi nhãn, quản lí=🛡️
+L Quy trình tạo DNA tái tổ hợp::**Tạo DNA tái tổ hợp → đưa vào tế bào nhận → phân lập dòng tế bào chứa DNA tái tổ hợp**
+O Sắp xếp quy trình sản xuất insulin người nhờ vi khuẩn:|Tách gene insulin người và plasmid;Cắt bằng cùng một loại enzyme giới hạn;Nối gene với plasmid bằng ligase;Chuyển plasmid tái tổ hợp vào E. coli;Nuôi cấy, tách chiết insulin|Công nghệ DNA tái tổ hợp.
+M Enzyme dùng để cắt DNA tại vị trí xác định là|enzyme giới hạn (restrictase);ligase;DNA polymerase;helicase|Tạo đầu dính.
+M Vector thường dùng nhất để chuyển gene vào vi khuẩn là|plasmid;ribosome;tRNA;nhân tế bào|DNA vòng nhỏ, tự tái bản.
+S Loại lúa biến đổi gene giàu beta-carotene thường gọi là gì? (lúa …)|vàng / lúa vàng|Phòng thiếu vitamin A.
+V Vì sao phải dùng cùng một loại enzyme giới hạn để cắt gene cần chuyển và plasmid?|Mỗi enzyme tạo loại đầu dính đặc trưng.//Đầu dính bổ sung thì mới bắt cặp được.|Để gene và plasmid nối được với nhau.
+B 6|Nhìn thấy DNA bằng mắt thường chỉ với chuối, muối, nước rửa chén và cồn lạnh.
+K Nguyên liệu=chuối, dâu tây, gan gà=🍓;Nước rửa chén=phá màng tế bào, màng nhân=🧴;Muối ăn=giúp DNA kết tụ=🧂;Nước cốt dứa=enzyme phân giải protein=🍍;Cồn ethanol lạnh=kết tủa DNA=❄️
+L Nguyên lí::DNA **không tan trong cồn lạnh** nên kết tủa thành sợi trắng đục
+O Sắp xếp các bước tách chiết DNA:|Nghiền mẫu với nước;Thêm nước rửa chén, muối, khuấy nhẹ;Lọc lấy dịch;Thêm ít nước cốt dứa, để vài phút;Rót cồn lạnh men theo thành ống, quan sát sợi trắng|DNA ở lớp phân cách.
+M Vai trò của nước rửa chén là|phá vỡ màng lipid của tế bào và nhân;kết tủa DNA;phân giải DNA;nhuộm màu|Chất tẩy rửa hòa tan lipid.
+M Thêm nước cốt dứa để|phân giải protein;tạo mùi thơm;phá màng tế bào;làm lạnh|Chứa enzyme bromelain.
+S DNA kết tủa có màu gì? (trắng … hay xanh)|trắng / trắng đục|Dạng sợi.
+B 7|46 nhiễm sắc thể gói gọn hai mét DNA trong một nhân tế bào.
+K Nhiễm sắc thể=DNA + protein histone=🧬;Nucleosome=8 histone + khoảng 146 cặp nucleotide=🔵;Mức xoắn=sợi cơ bản 11 nm → 30 nm → 300 nm → chromatid 700 nm=🌀;Hình thái=tâm động, đầu mút, trình tự khởi đầu tái bản=✖️;Bộ NST lưỡng bội~2n: người 46, ruồi giấm 8, đậu Hà Lan 14~🔢;Chức năng=mang gene, phân chia đều vật chất di truyền=⚖️
+L Cấu trúc hiển vi, siêu hiển vi::NST nhìn rõ nhất ở **kì giữa** của nguyên phân
+D nst([(2,110,'do'),(2,90,'lam'),(2,70,'xanh'),(2,50,'tim')],['Cặp 1','Cặp 2','Cặp 3','Cặp 4'])|Bộ nhiễm sắc thể 2n = 8 gồm 4 cặp tương đồng
+L NST và sự vận động của gene::Gene nằm trên NST; sự **phân li, tổ hợp** của NST là cơ sở của quy luật di truyền
+M Đơn vị cấu trúc cơ bản của nhiễm sắc thể là|nucleosome;nucleotide;ribosome;codon|DNA quấn quanh histone.
+M Bộ nhiễm sắc thể 2n của người có số lượng là|46;48;23;44|Gồm 22 cặp thường và 1 cặp giới tính.
+S Tế bào sinh dưỡng của ruồi giấm có bao nhiêu nhiễm sắc thể?|8|2n = 8.
+O Sắp xếp các mức cấu trúc của nhiễm sắc thể:|DNA quấn quanh histone thành nucleosome;Sợi cơ bản 11 nm;Sợi 30 nm;Sợi 300 nm;Chromatid 700 nm|Đường kính tăng dần.
+B 8|Thừa một nhiễm sắc thể số 21, cả cuộc đời thay đổi.
+K Đột biến cấu trúc=mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn=✂️;Thể lệch bội~2n ± 1: thể ba, thể một~3️⃣;Thể đa bội~3n, 4n: tự đa bội, dị đa bội~🌾;Hội chứng Down~thể ba nhiễm sắc thể 21 (47 NST)~👶;Turner, Klinefelter~XO (45), XXY (47)~🧍;Ứng dụng~dưa hấu không hạt (3n), cây trồng đa bội năng suất cao~🍉
+L Cơ chế lệch bội::NST **không phân li** trong giảm phân hoặc nguyên phân → giao tử n + 1, n − 1
+D nst([(2,100,'do'),(2,80,'lam'),(3,44,'xanh')],['Cặp 1','Cặp 2','Cặp 21: 3 chiếc'])|Minh họa thể ba (2n + 1), ví dụ hội chứng Down
+L Cơ chế đa bội::Tự đa bội: NST cùng loài tăng; **dị đa bội**: lai xa kèm đa bội hóa
+W Tính số nhiễm sắc thể|Thể một: 2n − 1; thể ba: 2n + 1//Thể tam bội 3n; tứ bội 4n//Số loại thể ba đơn = n
+V Cà độc dược 2n = 24. Tính số NST ở thể ba, thể một, thể tam bội, tứ bội.|Thể ba: 25; thể một: 23.//n = 12: tam bội 36; tứ bội 48.|25; 23; 36; 48.|24+1==25 and 12*3==36 and 12*4==48
+M Người mắc hội chứng Down có bao nhiêu nhiễm sắc thể trong tế bào sinh dưỡng?|47;46;45;48|Ba chiếc số 21.
+M Dạng đột biến cấu trúc thường gây hậu quả nặng nhất, làm mất vật chất di truyền là|mất đoạn;đảo đoạn;lặp đoạn;chuyển đoạn tương hỗ|Mất gene.
+Y 2|n:4,7,10,12,20,24 ; k:1,-1|Loài có bộ nhiễm sắc thể 2n = {2*n}. Thể lệch bội 2n + ({k}) có bao nhiêu nhiễm sắc thể?|2*n+k|{2*n} + ({k}) = {2*n+k}.
+Y 1|n:7,9,10,12,18,24 ; k:3,4,6|Loài thực vật có 2n = {2*n}. Thể đa bội {k}n có bao nhiêu nhiễm sắc thể?|n*k|n = {n}; {k} · {n} = {n*k}.
+S Dưa hấu không hạt thường là thể mấy n?|3n / 3 / tam bội|Khó tạo giao tử bình thường.
+B 9|Qua kính hiển vi, đếm nhiễm sắc thể và tìm điều khác thường.
+K Mẫu vật=tiêu bản cố định NST người, hành tây, tinh hoàn châu chấu=🔬;Kĩ thuật=quan sát bội giác 10× rồi 40×=🔍;Đếm NST=đếm nhiều tế bào ở kì giữa=🔢;Karyotype=ảnh chụp sắp xếp cặp tương đồng theo kích thước=🖼️
+L Mục đích::Nhận biết **thể đột biến số lượng, cấu trúc**
+O Sắp xếp các bước quan sát tiêu bản nhiễm sắc thể:|Đặt tiêu bản, chỉnh ánh sáng;Quan sát vật kính 10×, tìm tế bào ở kì giữa;Chuyển sang vật kính 40×;Đếm số NST, vẽ hình;So sánh với bộ NST bình thường|Từ bội giác nhỏ đến lớn.
+M Để quan sát rõ hình thái NST, chọn tế bào ở|kì giữa;kì đầu;kì cuối;pha G₁|NST co xoắn cực đại.
+V Đếm tế bào của một người được 47 NST, có 3 chiếc số 21. Kết luận gì?|Thừa một NST số 21.//Thể ba (2n + 1).|Người đó mắc hội chứng Down.
+S Ảnh chụp bộ nhiễm sắc thể được sắp xếp theo cặp gọi là gì? (karyo…)|type / karyotype / nhiễm sắc đồ|Dùng chẩn đoán.
+B 10|Từ 29 nghìn cây đậu, một thầy tu tìm ra luật của di truyền.
+K Quy luật phân li=mỗi tính trạng do một cặp allele, phân li đồng đều khi giảm phân=🌸;Quy luật phân li độc lập=các cặp allele trên các cặp NST khác nhau phân li độc lập=🔀;Phép lai một tính trạng~F₂: 3 trội : 1 lặn~3️⃣;Lai phân tích~lai với cá thể lặn, F_a 1 : 1 nếu dị hợp~🔍;Lai hai tính trạng~F₂: 9 : 3 : 3 : 1~9️⃣;Tỉ lệ kiểu gene~F₂: 1AA : 2Aa : 1aa~📊
+L Phương pháp của Mendel::**Phân tích con lai**: dòng thuần → lai → thống kê → giả thuyết → kiểm nghiệm
+D bang(['♂ / ♀','A','a'],[['A','AA','Aa'],['a','Aa','aa']],rong=[140,200,200],co=18)|Khung Punnett phép lai Aa × Aa: kiểu gene 1 : 2 : 1, kiểu hình 3 : 1
+L Cơ sở tế bào học::Sự phân li, tổ hợp tự do của **nhiễm sắc thể** trong giảm phân, thụ tinh
+W Xác định tỉ lệ phép lai nhiều cặp gene phân li độc lập|Tách từng cặp gene//Tính tỉ lệ từng cặp//Nhân các xác suất với nhau
+W Số loại giao tử, kiểu gene|Cơ thể dị hợp n cặp: 2^n loại giao tử//Tự thụ: 3^n loại kiểu gene, 2^n loại kiểu hình (trội hoàn toàn)
+V Phép lai AaBb × AaBb (trội hoàn toàn). Tính tỉ lệ cây A–bb và xác suất cây AABB.|A–: 3/4; bb: 1/4 → A–bb = 3/16.//AA: 1/4; BB: 1/4 → AABB = 1/16.|A–bb = 3/16; AABB = 1/16.|3/4*1/4==3/16
+M Phép lai Aa × aa cho tỉ lệ kiểu gene đời con là|1 Aa : 1 aa;3 : 1;1 : 2 : 1;100% Aa|Lai phân tích.
+M Điều kiện nghiệm đúng của quy luật phân li độc lập là|các cặp gene nằm trên các cặp NST khác nhau;các gene nằm trên cùng một NST;gene nằm ngoài nhân;gene liên kết giới tính|Phân li và tổ hợp độc lập.
+Y 1|n:1,2,3,4,5|Cơ thể dị hợp {n} cặp gene phân li độc lập giảm phân cho tối đa bao nhiêu loại giao tử?|2**n|2^{n} = {2**n}.
+Y 1|k:160,240,320,480,800|Lai Aa × Aa được {k} cây con. Theo lí thuyết có bao nhiêu cây mang kiểu hình lặn?|k//4|{k} · 1/4 = {k//4} (cây).
+S Tỉ lệ kiểu hình F₂ khi lai hai cặp tính trạng phân li độc lập, trội hoàn toàn là 9 : 3 : 3 : … ?|1|9 : 3 : 3 : 1.
+B 11|Không phải lúc nào trội cũng lấn át lặn, và một tính trạng có thể do nhiều gene quyết định.
+K Trội không hoàn toàn~Aa có kiểu hình trung gian: hoa hồng; F₂ 1 : 2 : 1~🌺;Đồng trội~cả hai allele cùng biểu hiện: nhóm máu AB~🩸;Đa allele~gene nhóm máu I^A, I^B, i~🅰️;Tương tác bổ sung~9 : 7, 9 : 6 : 1~🧩;Tương tác át chế~12 : 3 : 1, 13 : 3~🛑;Tương tác cộng gộp~nhiều gene cùng góp phần: màu da, chiều cao; 15 : 1~➕;Tính đa hiệu~một gene ảnh hưởng nhiều tính trạng~🌐
+L Tương tác giữa các allele::Trội hoàn toàn, trội không hoàn toàn, **đồng trội**
+L Tương tác giữa các gene không allele::F₂ là **biến thể** của 9 : 3 : 3 : 1
+D bang(['Nhóm máu','Kiểu gene','Kháng nguyên'],[['A','IᴬIᴬ, Iᴬi','A'],['B','IᴮIᴮ, Iᴮi','B'],['AB','IᴬIᴮ','A và B'],['O','ii','không có']],rong=[150,230,200],co=17)|Di truyền nhóm máu hệ ABO
+V Bố nhóm máu A (Iᴬi), mẹ nhóm máu B (Iᴮi). Xác suất sinh con nhóm máu O là bao nhiêu?|Giao tử bố: 1/2 Iᴬ, 1/2 i; mẹ: 1/2 Iᴮ, 1/2 i.//Con ii: 1/2 · 1/2 = 1/4.|25%.|0.5*0.5==0.25
+M F₂ có tỉ lệ 9 đỏ : 7 trắng. Tính trạng di truyền theo quy luật|tương tác bổ sung;phân li;liên kết gene;di truyền ngoài nhân|Biến thể của 9 : 3 : 3 : 1.
+M Nhóm máu AB là ví dụ của|đồng trội;trội hoàn toàn;trội không hoàn toàn;tương tác át chế|Cả Iᴬ và Iᴮ đều biểu hiện.
+X Phép lai hoa đỏ (AA) với hoa trắng (aa) cho F₁ toàn hoa hồng:|A trội không hoàn toàn so với a +Đ;F₂ có tỉ lệ 1 đỏ : 2 hồng : 1 trắng +Đ;Cây hoa hồng có kiểu gene AA +S;Lai hoa hồng với hoa trắng cho 1 hồng : 1 trắng +Đ|Hoa hồng có kiểu gene Aa.
+S Hai người cùng nhóm máu O sinh con chỉ có nhóm máu gì?|O|ii × ii → ii.
+B 12|Vì sao bệnh mù màu thường gặp ở nam giới?
+K Nhiễm sắc thể giới tính~người, thú: XX – XY; chim, bướm: ZW – ZZ; châu chấu: XX – XO~♂️;Gene trên X không có allele trên Y~di truyền chéo, biểu hiện nhiều ở nam (giới dị giao tử)~❌;Gene trên Y không có allele trên X~di truyền thẳng: bố → con trai~➡️;Bệnh ở người~mù màu, máu khó đông (gene lặn trên X)~🩸;Ứng dụng~phân biệt sớm giới tính tằm, gà~🐥
+L Di truyền giới tính::Tỉ lệ đực : cái xấp xỉ **1 : 1**
+L Dấu hiệu nhận biết::Tỉ lệ kiểu hình **khác nhau ở hai giới**; lai thuận nghịch cho kết quả khác nhau
+D bang(['Bố bình thường / Mẹ mang gene','Xᴬ','Xᵃ'],[['Xᴬ','XᴬXᴬ (nữ thường)','XᴬXᵃ (nữ thường)'],['Y','XᴬY (nam thường)','XᵃY (nam bệnh)']],rong=[240,175,175],co=15)|Phép lai XᴬY × XᴬXᵃ: 25% con trai bệnh trong tổng số con
+V Bố bình thường (XᴬY), mẹ mang gene bệnh (XᴬXᵃ) mù màu. Xác suất con trai (trong số con trai) bị bệnh?|Con trai nhận Y từ bố, nhận X từ mẹ.//1/2 Xᴬ, 1/2 Xᵃ.|50% số con trai bị mù màu.|1/2==0.5
+M Bệnh máu khó đông do gene lặn trên X. Bố bị bệnh, mẹ bình thường không mang gene bệnh thì|tất cả con gái mang gene bệnh nhưng bình thường, con trai bình thường;con trai bị bệnh;100% con bị bệnh;con gái bị bệnh|Con trai nhận Y từ bố.
+M Tính trạng do gene trên vùng không tương đồng của Y quy định|chỉ truyền cho con trai;chỉ truyền cho con gái;truyền chéo;truyền theo dòng mẹ|Di truyền thẳng.
+S Ở gà, cặp nhiễm sắc thể giới tính ZZ là gà trống hay gà mái?|gà trống / trống|Gà mái ZW.
+X Về di truyền liên kết với X (gene lặn gây bệnh):|Con trai bị bệnh nhận allele bệnh từ mẹ +Đ;Bệnh gặp nhiều ở nam hơn nữ +Đ;Bố bị bệnh truyền allele bệnh cho con trai +S;Mẹ bình thường vẫn có thể mang allele bệnh +Đ|Bố truyền X cho con gái, truyền Y cho con trai.
+B 13|Gene trên cùng nhiễm sắc thể như hành khách cùng toa, đôi khi đổi chỗ.
+K Liên kết gene=các gene trên cùng NST phân li cùng nhau=🔗;Nhóm gene liên kết=số nhóm bằng n=🔢;Hoán vị gene=trao đổi chéo ở kì đầu giảm phân I=🔀;Tần số hoán vị f=tổng tỉ lệ giao tử hoán vị, không quá 50%=📊;Bản đồ di truyền~1% hoán vị = 1 cM~🗺️;Morgan=nghiên cứu trên ruồi giấm=🪰
+L Liên kết gene hoàn toàn::Hạn chế biến dị, giữ **tính trạng tốt đi cùng nhau**
+L Hoán vị gene::Tăng **biến dị tổ hợp**; f = số giao tử hoán vị : tổng số giao tử · 100%
+W Tính tần số hoán vị từ phép lai phân tích|f = số cá thể kiểu hình tái tổ hợp : tổng số cá thể · 100%//Giao tử liên kết: (1 − f) : 2 mỗi loại; giao tử hoán vị: f : 2 mỗi loại
+V Ruồi cái F₁ thân xám, cánh dài lai phân tích được 965 xám dài, 944 đen cụt, 206 xám cụt, 185 đen dài. Tính tần số hoán vị.|Số tái tổ hợp: 206 + 185 = 391.//Tổng: 965 + 944 + 206 + 185 = 2 300.//f = 391 : 2 300 · 100 = 17 (%).|f = 17% → hai gene cách nhau 17 cM.|(206+185)*100==17*(965+944+206+185)
+M Tần số hoán vị gene tối đa là|50%;100%;25%;10%|Khi mọi tế bào đều trao đổi chéo.
+M Số nhóm gene liên kết ở ruồi giấm (2n = 8) là|4;8;2;16|Bằng n.
+Y 2|f:10,12,16,18,20,24,30,40|Cơ thể có kiểu gene AB/ab với tần số hoán vị {f}%. Tỉ lệ giao tử Ab là bao nhiêu phần trăm?|f/2|Giao tử hoán vị Ab = aB = {f} : 2 = {f/2} (%).
+Y 1|a:400,450 ; b:40,50,60,100 ; ?2*b*100%(2*a+2*b)==0|Lai phân tích thu được {a} cây cao đỏ, {a} cây thấp trắng, {b} cây cao trắng, {b} cây thấp đỏ. Tần số hoán vị gene là bao nhiêu phần trăm?|2*b*100//(2*a+2*b)|({b} + {b}) : {2*a+2*b} · 100 = {2*b*100//(2*a+2*b)} (%).
+S Khoảng cách 1% tần số hoán vị trên bản đồ di truyền tương ứng bao nhiêu centimorgan?|1 / 1 cM|Đơn vị cM.
+B 14|Có những gene không nằm trong nhân, chỉ mẹ mới truyền cho con.
+K Gene ngoài nhân=gene trong ti thể, lục lạp=🔋;Người phát hiện=Correns, trên cây hoa phấn=🌸;Đặc điểm=di truyền theo dòng mẹ; lai thuận nghịch khác nhau, con giống mẹ=👩;Nguyên nhân=trứng cung cấp hầu hết tế bào chất=🥚;Ứng dụng=xác định quan hệ huyết thống dòng mẹ, giống bất dục đực=🌾
+L Cơ chế::Hợp tử nhận **tế bào chất từ trứng**
+L Phân biệt với liên kết giới tính::Ngoài nhân: con **luôn giống mẹ** ở cả hai giới
+V Lai thuận: ♀ lá đốm × ♂ lá xanh → con 100% lá đốm. Lai nghịch: ♀ lá xanh × ♂ lá đốm → 100% lá xanh. Kết luận?|Kết quả hai phép lai khác nhau.//Con luôn giống mẹ ở cả hai giới.|Gene quy định màu lá nằm trong tế bào chất (lục lạp).
+M Đặc điểm của di truyền gene ngoài nhân là|con mang kiểu hình giống mẹ;con giống bố;tỉ lệ 3 : 1;chỉ biểu hiện ở con trai|Tế bào chất từ trứng.
+S Bào quan nào ở động vật chứa DNA di truyền theo dòng mẹ?|ti thể|DNA ti thể dùng để truy nguồn gốc theo mẹ.
+B 15|Cùng một giống lúa, ruộng này 5 tấn, ruộng kia 7 tấn: vì sao?
+K Kiểu hình=tương tác giữa kiểu gene và môi trường=🔗;Thường biến (sự mềm dẻo kiểu hình)=thay đổi kiểu hình do môi trường, không di truyền=🦎;Mức phản ứng=tập hợp kiểu hình của một kiểu gene ở các môi trường khác nhau=📏;Tính trạng số lượng=mức phản ứng rộng: năng suất, khối lượng=⚖️;Tính trạng chất lượng=mức phản ứng hẹp: tỉ lệ bơ, màu hoa=🥛;Thành tựu chọn giống=lúa ST25, ngô lai, lợn lai=🌾
+L Giống – kĩ thuật – năng suất::**Kiểu gene** quy định giới hạn; **môi trường, kĩ thuật** quyết định năng suất cụ thể
+L Chọn giống bằng lai hữu tính::Tạo **dòng thuần, ưu thế lai** (F₁ mạnh nhất, giảm dần qua các thế hệ)
+V Hoa cẩm tú cầu cùng kiểu gene có màu khác nhau ở đất chua và đất kiềm. Giải thích.|pH đất ảnh hưởng đến sắc tố.//Kiểu gene không đổi.|Thường biến: kiểu hình thay đổi theo môi trường.
+M Mức phản ứng do yếu tố nào quy định?|Kiểu gene;Môi trường;Kĩ thuật chăm sóc;Khí hậu|Di truyền được.
+M Vì sao không dùng con lai F₁ làm giống?|Ưu thế lai giảm dần ở thế hệ sau do phân li, xuất hiện đồng hợp lặn;F₁ yếu;F₁ không sinh sản;F₁ giống bố mẹ|Chỉ dùng F₁ để thu sản phẩm.
+S Biến đổi kiểu hình do môi trường, không di truyền gọi là gì?|thường biến / sự mềm dẻo kiểu hình|Không làm thay đổi kiểu gene.
+B 16|Một phương trình đơn giản nói hộ sự ổn định của cả quần thể.
+K Quần thể=nhóm cá thể cùng loài, giao phối với nhau=👥;Vốn gene=tập hợp mọi allele=💼;Tần số allele~p(A) = d + h/2; q(a) = r + h/2~📊;Tự thụ, giao phối gần=tăng đồng hợp, giảm dị hợp=🔁;Hardy – Weinberg~p² AA + 2pq Aa + q² aa = 1~⚖️;Điều kiện=quần thể lớn, ngẫu phối, không đột biến, chọn lọc, di nhập gene=📋
+L Quần thể tự thụ phấn::Sau n thế hệ, tỉ lệ dị hợp = **h : 2ⁿ**
+L Định luật Hardy – Weinberg::Trong điều kiện nhất định, tần số allele và kiểu gene **không đổi** qua các thế hệ
+W Bài toán cân bằng di truyền|Từ tỉ lệ kiểu hình lặn q² → q = √(q²)//p = 1 − q//Tính 2pq, p²
+V Trong một quần thể cân bằng, 4% cá thể có kiểu hình lặn (aa). Tính tỉ lệ cá thể dị hợp.|q² = 0,04 → q = 0,2; p = 0,8.//2pq = 2 · 0,8 · 0,2 = 0,32.|32%.|round(2*0.8*0.2,2)==0.32
+V Quần thể tự thụ phấn ban đầu 100% Aa. Sau 3 thế hệ, tỉ lệ các kiểu gene là bao nhiêu?|Aa = 1 : 2³ = 1/8 = 12,5%.//AA = aa = (1 − 1/8) : 2 = 43,75%.|43,75% AA : 12,5% Aa : 43,75% aa.|(1-1/8)/2==0.4375
+M Quần thể nào đang ở trạng thái cân bằng Hardy – Weinberg?|0,36 AA : 0,48 Aa : 0,16 aa;0,5 AA : 0,5 aa;0,4 AA : 0,4 Aa : 0,2 aa;100% Aa|p = 0,6; q = 0,4: 0,36 – 0,48 – 0,16.
+Y 2|q:1,2,3,4,5|Quần thể cân bằng di truyền có tỉ lệ kiểu hình lặn aa là {q*q}%. Tần số allele a là bao nhiêu (viết số thập phân)?|q/10|q² = {q*q/100} → q = {q/10}.
+Y 1|q:1,2,3,4,5,6,7|Quần thể cân bằng có tần số allele a bằng {q/10}. Tỉ lệ kiểu gene Aa là bao nhiêu phần trăm?|2*q*(10-q)|2pq = 2 · {(10-q)/10} · {q/10} = {2*q*(10-q)/100} = {2*q*(10-q)}%.
+S Ở quần thể tự thụ phấn, qua các thế hệ tỉ lệ kiểu gene dị hợp tăng hay giảm?|giảm|Giảm một nửa mỗi thế hệ.
+B 17|Đọc phả hệ để hiểu gia đình, đọc gene để phòng bệnh.
+K Nghiên cứu phả hệ=theo dõi tính trạng qua các thế hệ=🌳;Nghiên cứu trẻ đồng sinh=vai trò gene và môi trường=👯;Nghiên cứu tế bào, phân tử=karyotype, giải trình tự gene=🔬;Bệnh di truyền phân tử=phenylketonuria (PKU), bạch tạng=🧪;Di truyền y học tư vấn=dự đoán, lời khuyên trước sinh=👩‍⚕️;Liệu pháp gene=chỉnh sửa, thay thế gene bệnh=🧬
+L Nhận dạng quy luật qua phả hệ::Bố mẹ bình thường sinh con bệnh → **bệnh lặn**; bệnh gặp cả nam, nữ, con gái bệnh có bố bình thường → gene **trên NST thường**
+W Tính xác suất sinh con bệnh (gene lặn trên NST thường)|Xác định kiểu gene bố mẹ qua phả hệ//Xác suất bố mẹ mang gene bệnh//Nhân với xác suất sinh con aa (1/4)
+V Bệnh bạch tạng do gene lặn a. Hai vợ chồng bình thường, đều có em gái bị bệnh, bố mẹ họ bình thường. Xác suất sinh con đầu lòng bị bệnh?|Bố mẹ mỗi bên: Aa × Aa → người bình thường có xác suất mang Aa là 2/3.//Cả hai Aa: 2/3 · 2/3 = 4/9.//Con aa: 4/9 · 1/4 = 1/9.|1/9 (khoảng 11,1%).|abs(2/3*2/3*1/4-1/9)<1e-9
+M Bệnh bạch tạng do gene lặn trên|nhiễm sắc thể thường;X;Y;ti thể|Gặp ở cả nam và nữ.
+M Phương pháp nào giúp phát hiện sớm hội chứng Down ở thai nhi?|Xét nghiệm trước sinh, phân tích NST;Đo chiều cao mẹ;Thử nhóm máu bố;Xem phả hệ duy nhất|Sàng lọc, chọc dò dịch ối.
+S Sơ đồ ghi lại sự di truyền một tính trạng qua các thế hệ trong gia đình gọi là gì?|phả hệ / sơ đồ phả hệ|Công cụ quan trọng của di truyền người.
+B 18|Cánh dơi, tay người, vây cá voi: cùng một bộ xương, nhiều câu chuyện.
+K Hóa thạch=di tích sinh vật trong lớp đất đá=🦴;Cơ quan tương đồng=cùng nguồn gốc, chức năng có thể khác: tay người – cánh dơi=🦇;Cơ quan tương tự=khác nguồn gốc, cùng chức năng: cánh bướm – cánh chim=🦋;Cơ quan thoái hóa=ruột thừa, xương cụt=🧍;Bằng chứng tế bào=mọi sinh vật cấu tạo từ tế bào=🔬;Bằng chứng phân tử=mã di truyền chung, DNA người và tinh tinh giống khoảng 98%=🧬
+L Ý nghĩa::Các loài có **nguồn gốc chung**; bằng chứng phân tử cho độ chính xác cao
+V Vì sao cánh dơi và cánh chim vừa có thể xem là tương đồng, vừa khác cánh bướm?|Cánh dơi, cánh chim đều là chi trước của động vật có xương sống.//Cánh bướm là phần phát triển của lớp vỏ ngoài.|Cánh bướm là cơ quan tương tự với cánh chim, cánh dơi.
+M Cặp cơ quan tương đồng là|tay người và vây cá voi;cánh bướm và cánh chim;mang tôm và mang cá;gai xương rồng và gai hoa hồng|Cùng nguồn gốc chi trước.
+M Loài có họ hàng gần nhất với người (theo DNA) là|tinh tinh;khỉ;vượn;chuột|Sai khác khoảng 1 – 2%.
+S Ruột thừa ở người được coi là cơ quan gì? (cơ quan thoái …)|hóa / thoái hóa / hoá|Dấu vết của manh tràng ở động vật ăn cỏ.
+B 19|Một chuyến đi vòng quanh thế giới thay đổi cách ta hiểu sự sống.
+K Biến dị cá thể=sai khác giữa các cá thể trong loài=👥;Chọn lọc tự nhiên=sự phân hóa khả năng sống sót, sinh sản=🌍;Đấu tranh sinh tồn=sinh ra nhiều hơn số sống được=⚔️;Chọn lọc nhân tạo=con người chọn giống theo nhu cầu=🐕;Kết quả=quần thể mang đặc điểm thích nghi; hình thành loài=🦎
+L Nội dung học thuyết::Loài biến đổi từ **tổ tiên chung** qua chọn lọc tự nhiên
+L Đóng góp và hạn chế::Giải thích thích nghi, nguồn gốc loài; chưa biết **nguyên nhân biến dị, cơ chế di truyền**
+O Sắp xếp lập luận về chọn lọc tự nhiên của Darwin:|Cá thể trong quần thể có biến dị;Sinh vật sinh ra nhiều con hơn mức môi trường nuôi được;Cá thể có biến dị có lợi sống sót, sinh sản nhiều hơn;Biến dị có lợi được tích lũy qua các thế hệ|Dẫn đến thích nghi và hình thành loài.
+M Theo Darwin, đối tượng của chọn lọc tự nhiên là|cá thể;quần thể;loài;hệ sinh thái|Kết quả là quần thể thích nghi.
+S Tác phẩm nổi tiếng nhất của Darwin (1859) là “Nguồn gốc các …”?|loài|Xuất bản năm 1859.
+B 20|Tiến hóa được đo bằng sự thay đổi tần số allele trong quần thể.
+K Tiến hóa nhỏ=biến đổi tần số allele, thành phần kiểu gene của quần thể=📊;Đột biến=nguồn nguyên liệu sơ cấp, thay đổi rất chậm=🧬;Dòng gene (di – nhập gene)=thay đổi do cá thể, giao tử di chuyển=✈️;Giao phối không ngẫu nhiên=tăng đồng hợp, không đổi tần số allele=💞;Phiêu bạt di truyền=thay đổi ngẫu nhiên, mạnh ở quần thể nhỏ=🎲;Chọn lọc tự nhiên=nhân tố định hướng tiến hóa=🧭
+L Nhân tố tiến hóa::Chọn lọc tự nhiên tác động **trực tiếp lên kiểu hình**, gián tiếp lên kiểu gene
+D bang(['Nhân tố','Thay đổi tần số allele','Tính định hướng'],[['Đột biến','có, rất chậm','vô hướng'],['Dòng gene','có','vô hướng'],['Phiêu bạt di truyền','có, ngẫu nhiên','vô hướng'],['Giao phối không ngẫu nhiên','không','–'],['Chọn lọc tự nhiên','có','có hướng']],rong=[240,210,150],co=15)|So sánh các nhân tố tiến hóa
+L Hình thành đặc điểm thích nghi::Ví dụ vi khuẩn kháng thuốc: **đột biến → chọn lọc → tăng tần số** gene kháng
+M Nhân tố tiến hóa có hướng là|chọn lọc tự nhiên;đột biến;phiêu bạt di truyền;dòng gene|Định hướng quá trình tiến hóa.
+M Nhân tố không làm thay đổi tần số allele là|giao phối không ngẫu nhiên;đột biến;chọn lọc tự nhiên;dòng gene|Chỉ đổi tần số kiểu gene.
+V Vì sao dùng kháng sinh tùy tiện làm vi khuẩn kháng thuốc nhiều hơn?|Trong quần thể có sẵn vi khuẩn mang gene kháng thuốc.//Kháng sinh diệt vi khuẩn mẫn cảm, vi khuẩn kháng sống sót, sinh sản nhanh.|Kháng sinh là tác nhân chọn lọc, làm tăng tần số gene kháng.
+S Hiện tượng tần số allele thay đổi ngẫu nhiên do thiên tai làm quần thể giảm mạnh gọi là hiệu ứng gì? (hiệu ứng thắt cổ …)|chai / thắt cổ chai / cổ chai|Dạng phiêu bạt di truyền.
+B 21|Khi nào hai nhóm sinh vật trở thành hai loài?
+K Khái niệm loài sinh học=nhóm quần thể giao phối tạo đời con hữu thụ, cách li sinh sản với nhóm khác=🐾;Cách li trước hợp tử=nơi ở, tập tính, mùa vụ, cơ học, giao tử=🚧;Cách li sau hợp tử=con lai chết, bất thụ: con la=🐴;Hình thành loài khác khu=cách li địa lí ngăn dòng gene=🏝️;Hình thành loài cùng khu=lai xa và đa bội hóa, cách li sinh thái, tập tính=🌾
+L Cơ chế hình thành loài::Cách li địa lí → **khác biệt vốn gene** → **cách li sinh sản** → loài mới
+O Sắp xếp quá trình hình thành loài khác khu vực địa lí:|Quần thể gốc bị chia cắt bởi chướng ngại địa lí;Các nhân tố tiến hóa tác động khác nhau;Vốn gene khác biệt dần;Xuất hiện cách li sinh sản;Hình thành loài mới|Thường diễn ra chậm.
+M Con la bất thụ là dạng cách li|sau hợp tử;nơi ở;tập tính;mùa vụ|Con lai giữa ngựa và lừa.
+M Lúa mì hiện nay hình thành bằng con đường|lai xa kèm đa bội hóa;cách li địa lí;cách li tập tính;đột biến gene|Dị đa bội.
+S Tiêu chuẩn quan trọng nhất phân biệt hai loài sinh sản hữu tính là cách li gì?|sinh sản / cách li sinh sản|Không giao phối hoặc con lai bất thụ.
+B 22|3,8 tỉ năm lịch sử, từ tế bào đơn độc đến loài người.
+K Tiến hóa hóa học=chất vô cơ → chất hữu cơ → đại phân tử=⚗️;Tiến hóa tiền sinh học=hình thành protobiont (tiền tế bào)=🫧;Tiến hóa sinh học=từ tế bào đầu tiên đến ngày nay=🦠;Các đại địa chất=Thái cổ, Nguyên sinh, Cổ sinh, Trung sinh, Tân sinh=🗿;Trung sinh=thời đại bò sát, khủng long=🦕;Tân sinh=chim, thú, thực vật có hoa; loài người xuất hiện=👤;Cây phát sinh chủng loại=quan hệ họ hàng=🌳
+L Quá trình phát sinh sự sống::Ba giai đoạn: **hóa học → tiền sinh học → sinh học**
+D truc([('4,6 tỉ năm','Trái Đất'),('3,5 tỉ năm','sinh vật nhân sơ'),('1,8 tỉ năm','nhân thực'),('540 triệu năm','bùng nổ động vật'),('66 triệu năm','khủng long tuyệt chủng'),('0,3 triệu năm','Homo sapiens')])|Một số mốc tiến hóa của sự sống (số liệu gần đúng)
+L Phát sinh loài người::Từ tổ tiên chung với tinh tinh; **Homo habilis → H. erectus → H. sapiens** (nguồn gốc châu Phi)
+O Sắp xếp các đại địa chất theo thời gian:|Đại Thái cổ;Đại Nguyên sinh;Đại Cổ sinh;Đại Trung sinh;Đại Tân sinh|Từ cổ đến hiện đại.
+M Loài người (Homo sapiens) xuất hiện đầu tiên ở|châu Phi;châu Âu;châu Mỹ;châu Úc|Thuyết “ra đi từ châu Phi”.
+M Khủng long thịnh hành ở đại|Trung sinh;Cổ sinh;Tân sinh;Nguyên sinh|Kỉ Jura, Phấn trắng.
+S Giai đoạn đầu tiên của quá trình phát sinh sự sống là tiến hóa gì?|hóa học / hoá học / tiến hóa hóa học|Thí nghiệm Miller – Urey minh họa.
+B 23|Cá rô phi chết khi nước dưới 5,6 °C: mỗi loài có “vùng thoải mái” của riêng mình.
+K Môi trường sống=đất, nước, trên cạn, sinh vật=🌍;Nhân tố vô sinh=ánh sáng, nhiệt độ, độ ẩm, pH=☀️;Nhân tố hữu sinh=quan hệ giữa các sinh vật, con người=🐾;Giới hạn sinh thái=khoảng giá trị mà sinh vật tồn tại, phát triển=📏;Khoảng thuận lợi, khoảng chống chịu=trong giới hạn sinh thái=🎯;Ổ sinh thái=tập hợp giới hạn sinh thái của loài=🧩
+L Quy luật tác động::**Giới hạn sinh thái**, tác động tổng hợp, tác động không đồng đều
+D qtrinh(['Dưới 5,6 °C: chết','5,6 – 20 °C: chống chịu','20 – 35 °C: thuận lợi','35 – 42 °C: chống chịu','Trên 42 °C: chết'])|Giới hạn sinh thái về nhiệt độ của cá rô phi ở Việt Nam
+L Thích nghi::Cây ưa sáng – ưa bóng; động vật **hằng nhiệt – biến nhiệt**; quy tắc Bergmann, Allen
+M Khoảng nhiệt độ 5,6 °C – 42 °C ở cá rô phi được gọi là|giới hạn sinh thái;khoảng thuận lợi;ổ sinh thái;điểm gây chết|Khoảng thuận lợi 20 – 35 °C.
+M Hai loài có ổ sinh thái trùng nhau nhiều sẽ|cạnh tranh gay gắt;hợp tác;không ảnh hưởng;cộng sinh|Cùng nguồn sống.
+S Động vật có thân nhiệt ổn định, không phụ thuộc nhiệt độ môi trường gọi là động vật gì?|hằng nhiệt|Chim, thú.
+B 24|Đàn cá, rừng thông, bầy voi: quần thể có “tuổi”, có “tốc độ lớn” riêng.
+K Quần thể=nhóm cá thể cùng loài, cùng không gian, thời gian, sinh con hữu thụ=🐟;Quan hệ hỗ trợ=hiệu quả nhóm=🤝;Quan hệ cạnh tranh=khi mật độ cao=⚔️;Đặc trưng=mật độ, tỉ lệ giới tính, nhóm tuổi, phân bố, kích thước=📋;Tăng trưởng chữ J=môi trường không giới hạn=📈;Tăng trưởng chữ S=môi trường có giới hạn, đạt sức chứa K=📊;Biến động số lượng=theo chu kì và không theo chu kì=🔄
+L Kích thước quần thể::Nt = N₀ + (sinh − tử) + (nhập cư − xuất cư)
+D dothi([('6/(1+20*e**(-1.4*x))','chữ S (có giới hạn K)','lam'),('0.3*e**(0.75*x)','chữ J (tiềm năng)','do')],0,8,-1,8,[])|Hai kiểu tăng trưởng của quần thể (trục ngang: thời gian, trục đứng: số lượng)
+L Mật độ::Đặc trưng **cơ bản nhất**: ảnh hưởng mức sử dụng nguồn sống, sinh sản, tử vong
+W Tính mật độ, kích thước|Mật độ = số cá thể : diện tích (thể tích)//Số cá thể = mật độ × diện tích
+V Hồ 5 ha có 4 000 con cá chép. Tính mật độ.|4 000 : 5 = 800 (con/ha).|800 con/ha.|4000/5==800
+M Kiểu phân bố phổ biến nhất của quần thể tự nhiên là|theo nhóm;đồng đều;ngẫu nhiên;rời rạc|Điều kiện sống phân bố không đều.
+M Tăng trưởng thực tế của quần thể có đường cong hình|chữ S;chữ J;đường thẳng;chữ U|Do môi trường có giới hạn.
+Y 1|n:500,800,1000,1200 ; b:100,150,200 ; d:40,60,80 ; i:10,20,30 ; e:5,10,15|Quần thể có {n} cá thể. Trong năm có {b} con sinh ra, {d} con chết, {i} con nhập cư, {e} con xuất cư. Cuối năm quần thể có bao nhiêu cá thể?|n+b-d+i-e|{n} + {b} − {d} + {i} − {e} = {n+b-d+i-e}.
+S Đặc trưng cơ bản nhất của quần thể là gì?|mật độ / mật độ cá thể|Ảnh hưởng đến nhiều đặc trưng khác.
+B 25|Đánh dấu, thả ra, bắt lại: đếm cả một hồ cá mà không cần tát cạn.
+K Ô tiêu chuẩn=đếm trong ô mẫu, suy rộng=🔲;Bắt – đánh dấu – thả – bắt lại=ước tính kích thước quần thể động vật=🏷️;Công thức~N = M · C : R~🧮;Đặc trưng khác=tỉ lệ giới tính, nhóm tuổi=👥
+L Kí hiệu trong công thức::M: số con đánh dấu lần 1; C: số con bắt lần 2; R: số con có dấu trong lần 2
+W Ước lượng kích thước quần thể|Phương pháp ô: mật độ trung bình các ô × tổng diện tích//Phương pháp đánh dấu: N = M · C : R
+V Bắt 60 con cá, đánh dấu và thả. Lần sau bắt 80 con, có 12 con mang dấu. Ước tính số cá trong hồ.|N = 60 · 80 : 12 = 400 (con).|Khoảng 400 con.|60*80/12==400
+O Sắp xếp các bước phương pháp đánh dấu – bắt lại:|Bắt một số cá thể;Đánh dấu và thả trở lại;Chờ các cá thể phân bố đều;Bắt mẫu lần hai;Đếm số có dấu, tính N|Ước lượng kích thước quần thể.
+M Phương pháp ô tiêu chuẩn thích hợp với|thực vật, động vật ít di chuyển;chim di cư;cá biển;thú lớn|Đếm trong ô.
+Y 2|r:5,8,10,12,20 ; m:40,50,60,100 ; k:4,5,6,8|Đánh dấu {m} con cá rồi thả. Lần sau bắt {r*k} con, trong đó có {r} con mang dấu. Kích thước quần thể ước tính là bao nhiêu con?|m*k|{m} · {r*k} : {r} = {m*k} (con).
+B 26|Trong một khu rừng, có loài làm vua, có loài làm trụ cột, có loài làm bạn.
+K Quần xã=tập hợp quần thể các loài khác nhau trong một không gian=🌳;Đa dạng loài=số loài và số cá thể mỗi loài=🌈;Loài ưu thế=vai trò quan trọng do số lượng nhiều, sinh khối lớn=👑;Loài chủ chốt=kiểm soát cấu trúc quần xã=🔑;Loài đặc trưng=chỉ có ở một quần xã: tràm U Minh=🌿;Quan hệ hỗ trợ=cộng sinh, hợp tác, hội sinh=🤝;Quan hệ đối kháng=cạnh tranh, kí sinh, ức chế, vật ăn thịt=⚔️
+L Cấu trúc quần xã::Phân tầng **thẳng đứng** và phân bố **theo chiều ngang**
+D bang(['Quan hệ','Loài 1','Loài 2','Ví dụ'],[['Cộng sinh','+','+','vi khuẩn Rhizobium – cây họ Đậu'],['Hợp tác','+','+','chim sáo – trâu'],['Hội sinh','+','0','phong lan – cây gỗ'],['Kí sinh','+','−','tầm gửi – cây chủ'],['Vật ăn thịt – con mồi','+','−','mèo – chuột']],rong=[180,70,70,280],co=15)|Các mối quan hệ giữa các loài
+L Khống chế sinh học::Dùng **thiên địch**: ong mắt đỏ diệt sâu đục thân
+M Quan hệ giữa phong lan sống bám trên cây gỗ và cây gỗ là|hội sinh;kí sinh;cộng sinh;cạnh tranh|Cây gỗ không lợi, không hại.
+M Ong mắt đỏ được dùng để|diệt trứng sâu hại (khống chế sinh học);thụ phấn;lấy mật;làm thức ăn|Biện pháp đấu tranh sinh học.
+S Loài chỉ có ở một quần xã nhất định gọi là loài gì?|đặc trưng / loài đặc trưng|Ví dụ cá cóc Tam Đảo.
+X Về quan hệ giữa các loài:|Cộng sinh có lợi cho cả hai loài và bắt buộc +Đ;Kí sinh có lợi cho cả hai loài +S;Trong hội sinh một loài không lợi, không hại +Đ;Khống chế sinh học làm số lượng loài dao động quanh mức cân bằng +Đ|Kí sinh có hại cho loài chủ.
+B 27|Từ mặt đất trống đến khu rừng già: thiên nhiên tự viết lại chính mình.
+K Diễn thế sinh thái=biến đổi tuần tự của quần xã qua các giai đoạn=🔄;Diễn thế nguyên sinh=từ nơi chưa có sinh vật: đảo núi lửa=🌋;Diễn thế thứ sinh=từ nơi đã có quần xã bị hủy hoại: rừng cháy=🔥;Quần xã đỉnh cực=tương đối ổn định=🌳;Nguyên nhân=bên ngoài (thiên tai), bên trong (cạnh tranh), con người=⚙️
+L Các giai đoạn::**Tiên phong → trung gian → đỉnh cực** (hoặc suy thoái)
+O Sắp xếp diễn thế nguyên sinh trên đảo núi lửa:|Đất đá trống trơn;Địa y, rêu phát triển (tiên phong);Cỏ, cây bụi;Cây gỗ ưa sáng;Rừng cây gỗ ổn định (đỉnh cực)|Dần tạo đất và tăng đa dạng.
+L Ý nghĩa thực tiễn::Dự đoán, **phục hồi rừng**, khai thác hợp lí tài nguyên
+M Rừng sau khi bị cháy được phục hồi dần là|diễn thế thứ sinh;diễn thế nguyên sinh;biến động chu kì;cân bằng sinh học|Nền đất, mầm sống còn lại.
+S Quần xã đầu tiên đến sống ở vùng đất trống gọi là quần xã gì?|tiên phong / quần xã tiên phong|Địa y, rêu…
+B 28|Quần xã cộng với môi trường: một cỗ máy sống không ngừng nghỉ.
+K Hệ sinh thái=quần xã và môi trường vô sinh, tương đối ổn định=🌏;Thành phần vô sinh=ánh sáng, khí hậu, đất, nước=☀️;Sinh vật sản xuất=thực vật, tảo, vi khuẩn quang hợp=🌾;Sinh vật tiêu thụ=động vật bậc 1, 2, 3=🦊;Sinh vật phân giải=nấm, vi khuẩn=🍄;Kiểu hệ sinh thái=tự nhiên và nhân tạo=🏞️
+L Các thành phần::Quần xã (**sản xuất – tiêu thụ – phân giải**) và môi trường sống
+D vong([('Sinh vật sản xuất','🌿'),('Sinh vật tiêu thụ','🐇'),('Sinh vật phân giải','🍄'),('Chất khoáng, CO₂','🪨')],'Tuần hoàn vật chất')|Các thành phần của hệ sinh thái
+M Vai trò của sinh vật phân giải là|trả lại chất vô cơ cho môi trường;tổng hợp chất hữu cơ;ăn thực vật;cung cấp ánh sáng|Khép kín chu trình vật chất.
+M Hệ sinh thái nào là nhân tạo?|Ruộng lúa;Rừng nhiệt đới;Rạn san hô;Đồng cỏ tự nhiên|Do con người tạo ra, cần bổ sung vật chất.
+S Trong hệ sinh thái, nấm hoại sinh thuộc nhóm sinh vật nào? (sinh vật …)|phân giải / sinh vật phân giải|Phân giải xác hữu cơ.
+B 29|Năng lượng chảy một chiều, vật chất đi vòng.
+K Chuỗi thức ăn=dãy loài có quan hệ dinh dưỡng=🔗;Lưới thức ăn=nhiều chuỗi có mắt xích chung=🕸️;Bậc dinh dưỡng=các loài cùng mức năng lượng=🪜;Tháp sinh thái=số lượng, sinh khối, năng lượng; tháp năng lượng luôn đáy lớn=🔺;Hiệu suất sinh thái=khoảng 10% truyền lên bậc trên=🔟;Dòng năng lượng=một chiều, từ ánh sáng, thất thoát qua hô hấp=☀️
+L Hiệu suất sinh thái::H = năng lượng bậc sau : năng lượng bậc trước · **100%**
+D thapst([('Sinh vật sản xuất','10 000 kcal','🌾'),('Tiêu thụ bậc 1','1 000 kcal (10%)','🦗'),('Tiêu thụ bậc 2','100 kcal','🐸'),('Tiêu thụ bậc 3','10 kcal','🐍')])|Tháp năng lượng với hiệu suất sinh thái 10%
+W Tính hiệu suất sinh thái|H = E(n + 1) : E(n) · 100%//E(n + 1) = E(n) · H : 100
+V Sinh vật sản xuất tích lũy 2 000 000 kcal, tiêu thụ bậc 1: 180 000 kcal, tiêu thụ bậc 2: 18 000 kcal. Tính hiệu suất sinh thái giữa bậc 1 và sản xuất, giữa bậc 2 và bậc 1.|180 000 : 2 000 000 · 100 = 9 (%).//18 000 : 180 000 · 100 = 10 (%).|9% và 10%.|180000/2000000*100==9 and 18000/180000*100==10
+M Tháp sinh thái luôn có đáy lớn, đỉnh nhỏ là tháp|năng lượng;số lượng;sinh khối;tuổi|Vì năng lượng luôn thất thoát.
+O Sắp xếp chuỗi thức ăn từ sinh vật sản xuất:|Cỏ;Châu chấu;Ếch;Rắn;Đại bàng|Theo dòng năng lượng.
+Y 2|e:10000,20000,50000,100000 ; h:8,9,10,12,15|Bậc dinh dưỡng thứ nhất có {e} kcal, hiệu suất sinh thái {h}%. Bậc dinh dưỡng thứ hai có bao nhiêu kcal?|e*h//100|{e} · {h} : 100 = {e*h//100} (kcal).
+S Trung bình khoảng bao nhiêu phần trăm năng lượng được chuyển lên bậc dinh dưỡng trên?|10|Phần còn lại mất qua hô hấp, chất thải.
+B 30|Carbon trong hơi thở của bạn hôm nay có thể từng nằm trong một con khủng long.
+K Chu trình carbon~CO₂ → quang hợp → chuỗi thức ăn → hô hấp, đốt cháy~💨;Chu trình nitrogen~cố định đạm, nitrat hóa, phản nitrat hóa~🌩️;Chu trình nước~bốc hơi, thoát hơi nước, mưa~💧;Sinh quyển~toàn bộ sinh vật và môi trường sống trên Trái Đất~🌍;Khu sinh học trên cạn~đồng rêu, rừng lá kim, rừng nhiệt đới, sa mạc~🌲;Khu sinh học nước~nước ngọt, nước mặn, nước lợ~🌊
+L Tác động của con người::Đốt nhiên liệu hóa thạch → tăng **CO₂** → hiệu ứng nhà kính
+D vong([('CO₂ khí quyển','☁️'),('Quang hợp ở thực vật','🌿'),('Động vật ăn thực vật','🐄'),('Hô hấp, phân giải, đốt cháy','🔥')],'Chu trình carbon')|Chu trình carbon
+L Chu trình nitrogen::Vi khuẩn **Rhizobium, Azotobacter** cố định N₂; vi khuẩn nitrat hóa chuyển NH₄⁺ thành NO₃⁻
+M Vi khuẩn nốt sần cây họ Đậu có vai trò|cố định N₂ thành dạng cây hấp thụ được;phản nitrat hóa;gây bệnh;tổng hợp O₂|Bổ sung đạm cho đất.
+M Hoạt động làm mất cân bằng chu trình carbon mạnh nhất là|đốt nhiên liệu hóa thạch;trồng rừng;hô hấp của thực vật;quang hợp|Tăng nhanh CO₂.
+S Quá trình thực vật lấy CO₂ khỏi khí quyển là gì?|quang hợp|Đưa carbon vào chất hữu cơ.
+B 31|Chữa lành thiên nhiên: khôi phục, bảo tồn và sống xanh.
+K Sinh thái học phục hồi=cải thiện, khôi phục hệ sinh thái suy thoái=🌱;Phương pháp=cải tạo sinh học, tăng sinh học=🧫;Bảo tồn tại chỗ=vườn quốc gia, khu dự trữ=🏞️;Bảo tồn chuyển chỗ=vườn thú, ngân hàng gene=🏦;Phát triển bền vững=kinh tế – xã hội – môi trường=🔺;Biện pháp=giảm phát thải, sử dụng hợp lí tài nguyên, giáo dục=♻️
+L Vì sao phải bảo tồn đa dạng sinh học?::Giá trị **kinh tế, y dược, sinh thái, văn hóa**; tốc độ tuyệt chủng tăng do con người
+L Hoạt động của học sinh::Phân loại rác, trồng cây, không mua **sản phẩm từ động vật hoang dã**
+M Trồng rừng ngập mặn ở vùng đầm tôm bỏ hoang là|phục hồi sinh thái;bảo tồn chuyển chỗ;khai thác khoáng sản;diễn thế nguyên sinh|Khôi phục hệ sinh thái đã suy thoái.
+M Ngân hàng hạt giống là hình thức bảo tồn|chuyển chỗ;tại chỗ;tự nhiên;nguyên sinh|Lưu giữ nguồn gene.
+S Ba trụ cột của phát triển bền vững là kinh tế, xã hội và gì?|môi trường|Phải hài hòa.
+T Đề xuất một dự án nhỏ giúp phục hồi hoặc bảo vệ hệ sinh thái ở địa phương.|Nêu vấn đề (đất trống, ao ô nhiễm, rác).//Mục tiêu đo được.//Các bước thực hiện, người tham gia.//Cách đánh giá kết quả.
