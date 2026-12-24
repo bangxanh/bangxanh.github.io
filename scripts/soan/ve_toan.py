@@ -152,8 +152,8 @@ def bd_quat(ds):
     s = S(640, 250); g = -90; cx, cy, r = 170, 125, 105
     for i, (t, p) in enumerate(ds):
         g2 = g + p * 3.6; a, b = math.radians(g), math.radians(g2); m = (a + b) / 2
-        s.path('M%d %d L%.1f %.1f A%d %d 0 %d 1 %.1f %.1f Z' % (cx, cy, cx + r * math.cos(a), cy + r * math.sin(a), r, r, 1 if p > 50 else 0, cx + r * math.cos(b), cy + r * math.sin(b)), DAM[i % 6], '#fff', 3); p >= 5 and s.chu(cx + r * .62 * math.cos(m), cy + r * .62 * math.sin(m) + 6, '%d%%' % p, 17, '#fff', b=True)
-        s.rect(330, 40 + i * 42, 24, 24, DAM[i % 6], 'none', 5); s.chu(366, 59 + i * 42, '%s: %d%%' % (t, p), 18, a='start'); g = g2
+        s.path('M%d %d L%.1f %.1f A%d %d 0 %d 1 %.1f %.1f Z' % (cx, cy, cx + r * math.cos(a), cy + r * math.sin(a), r, r, 1 if p > 50 else 0, cx + r * math.cos(b), cy + r * math.sin(b)), DAM[i % 6], '#fff', 3); p >= 7 and s.chu(cx + r * .62 * math.cos(m), cy + r * .62 * math.sin(m) + 6, fmt(p) + '%', 17, '#fff', b=True)
+        s.rect(330, 40 + i * 42, 24, 24, DAM[i % 6], 'none', 5); s.chu(366, 59 + i * 42, '%s: %s%%' % (t, fmt(p)), min(18, 480 / len(t)), a='start'); g = g2
     return s
 
 def hinhp(ds, h=200):

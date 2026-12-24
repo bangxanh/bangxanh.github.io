@@ -158,7 +158,9 @@ if (SITE) {
     them(u, ngay(u, JSON.stringify(l)), Array.from(new Set(imgs)).slice(0, 5));
   });
   fs.writeFileSync(path.join(DIR, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + urls.join('\n') + '\n</urlset>\n');
-  fs.writeFileSync(path.join(DIR, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: ' + SITE + 'sitemap.xml\n');
+  /* Bản văn bản thuần: dự phòng khi Google không đọc được sitemap.xml */
+  fs.writeFileSync(path.join(DIR, 'sitemap.txt'), urls.map((x) => x.match(/<loc>(.*?)<\/loc>/)[1]).join('\n') + '\n');
+  fs.writeFileSync(path.join(DIR, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: ' + SITE + 'sitemap.xml\nSitemap: ' + SITE + 'sitemap.txt\n');
   if (process.argv.includes('--luu')) fs.writeFileSync(LM, JSON.stringify(next, null, 0).replace(/\],"/g, '],\n"'));
 }
 /* Trang chủ: chèn mục lục tĩnh cho công cụ tìm kiếm và người tắt JavaScript */

@@ -5,6 +5,7 @@ M câu|đúng;sai;sai;sai|giải thích ; S câu|đáp án / đáp án|giải th
 O đề|b1;b2;b3|giải thích ; V đề|bước//bước|kết luận ; W tên dạng|bước//bước ; T đề|ý//ý ; G ghi nhớ//ghi nhớ
 R số|số nguồn,số nguồn|giới thiệu : bài ôn tập ghép từ các bài nguồn. Trong M, S…: dấu ";" ngăn phương án (dùng "；" nếu cần dấu chấm phẩy thật)."""
 import sys, re, glob
+from ve_sudia import *
 from ve_toan import *
 import khung
 R = khung.R
@@ -201,5 +202,5 @@ if __name__ == '__main__':
             except Exception as e: print('LỖI', d['src'], tep, n, repr(e)); raise
         tong += len(ds)
         if 'thu' in sys.argv: print(tep, sach, len(ds), 'thiếu:', [n + ' ' + t for n, t in ten.items() if n not in ds][:80])
-        else: ghi(tep, ds, sach=sach or None, dung=(lambda s: lambda n: s + 'b' + n)({'Vật lí': 'vl', 'Hóa học': 'hh', 'Sinh học': 'sh', 'Đạo đức': 'dd'}.get(' '.join(sach.split(' ')[:2]), '')))
+        else: ghi(tep, ds, sach=sach or None, dung=(lambda s: lambda n: s + 'b' + n)({'Vật lí': 'vl', 'Hóa học': 'hh', 'Sinh học': 'sh', 'Đạo đức': 'dd', 'Giáo dục': 'gd'}.get(' '.join(sach.split(' ')[:2]), 'ls' if re.match(r'Lịch sử \d', sach) else '')))
     print('tổng', tong, '| phép kiểm bằng máy:', KT[0])

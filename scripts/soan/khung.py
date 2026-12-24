@@ -119,8 +119,10 @@ def gan(n, k=3, lo=0, buoc=(1, 2, 10, 5, 3)):
 
 def khoa(l, dem):
     """khóa của dòng tiêu đề bài: số bài; "t1", "t2"… cho Chủ đề/Chuyên đề không đánh số (theo thứ tự trong tệp); "c2" cho Chuyên đề 2"""
+    if l.startswith('## '): dem[1:] = ['d'] if l.startswith('## Địa lí:') else []   # sách Lịch sử và Địa lí: bài Địa lí đánh số lại từ 1 -> khóa d1, d2…
+    elif l.startswith('# '): dem[1:] = []
     m = re.match(r'^### (?:Bài|Unit|Chủ đề|Tiết) (\S+?)[.:]\s*(.*)$', l)
-    if m: return m.group(1), m.group(2).strip()
+    if m: return ''.join(dem[1:]) + m.group(1), m.group(2).strip()
     m = re.match(r'^### (?:Chủ đề|Chuyên đề)\. (.*)$', l)
     if m: dem[0] += 1; return 't%d' % dem[0], m.group(1).strip()
     m = re.match(r'^### Chuyên đề (\d+)\. (.*)$', l)
