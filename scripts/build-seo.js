@@ -34,7 +34,7 @@ function page(title, desc, body, file, ld) {
   desc = cat(desc, 300);
   const canonical = SITE ? '<link rel="canonical" href="' + SITE + 'hoc/' + (file === 'index.html' ? '' : file) + '">' : '';
   return '<!DOCTYPE html>\n<html lang="vi">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>' + esc(title) + '</title>\n<meta name="description" content="' + esc(desc) + '">\n' + canonical +
-    '\n<meta property="og:title" content="' + esc(title) + '">\n<meta property="og:description" content="' + esc(desc) + '">\n<meta property="og:site_name" content="' + esc(siteName) + '">\n<meta property="og:locale" content="vi_VN">' + (SITE ? '\n<meta property="og:url" content="' + SITE + 'hoc/' + (file === 'index.html' ? '' : file) + '">\n<meta property="og:image" content="' + SITE + 'icon-512.png">' : '') + '\n<meta name="robots" content="index, follow, max-image-preview:large">' + (SITE && ld ? '\n<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c') + '</script>' : '') + '\n<link rel="icon" href="../icon.svg">\n<link rel="stylesheet" href="style.css">\n</head>\n<body>\n<header class="top"><a class="brand" href="../"><span class="mark">BX</span>' + esc(siteName) + '</a><a class="cta" href="../">Mở trang học tập</a></header>\n<main>\n' + body + '\n</main>\n<footer>Học liệu biên soạn theo Chương trình GDPT 2018, sắp xếp theo mạch bài bộ SGK Kết nối tri thức với cuộc sống (bộ sách dùng thống nhất toàn quốc từ năm học 2026–2027). Miễn phí cho mọi học sinh.</footer>\n</body>\n</html>\n';
+    '\n<meta property="og:title" content="' + esc(title) + '">\n<meta property="og:description" content="' + esc(desc) + '">\n<meta property="og:site_name" content="' + esc(siteName) + '">\n<meta property="og:locale" content="vi_VN">' + (SITE ? '\n<meta property="og:url" content="' + SITE + 'hoc/' + (file === 'index.html' ? '' : file) + '">\n<meta property="og:image" content="' + SITE + 'anh-chia-se.png">\n<meta name="twitter:card" content="summary_large_image">' : '') + '\n<meta name="robots" content="index, follow, max-image-preview:large">' + (SITE && ld ? '\n<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c') + '</script>' : '') + '\n<link rel="icon" href="../icon.svg">\n<link rel="stylesheet" href="style.css">\n</head>\n<body>\n<header class="top"><a class="brand" href="../"><span class="mark">BX</span>' + esc(siteName) + '</a><a class="cta" href="../">Mở trang học tập</a></header>\n<main>\n' + body + '\n</main>\n<footer>Học liệu biên soạn theo Chương trình GDPT 2018, sắp xếp theo mạch bài bộ SGK Kết nối tri thức với cuộc sống (bộ sách dùng thống nhất toàn quốc từ năm học 2026–2027). Miễn phí cho mọi học sinh. <a href="' + (file.startsWith('bai/') ? '../../' : '../') + 'gioi-thieu.html">Giới thiệu Bảng Xanh</a> <a href="' + (file.startsWith('bai/') ? '../../' : '../') + 'chinh-sach.html">Chính sách dữ liệu</a></footer>\n</body>\n</html>\n';
 }
 
 const lessonPages = [];
@@ -94,19 +94,26 @@ for (const lv of [['Tiểu học', [1, 2, 3, 4, 5]], ['Trung học cơ sở', [6
   idx += '<section><h2>' + lv[0] + '</h2><div class="grid">' + lv[1].map((g) => '<div class="grade"><h3><a href="lop-' + g + '.html">Lớp ' + g + '</a></h3><ul>' + pages.filter((p) => p.g === g).map((p) => '<li><a href="' + p.file + '">' + esc(short(p.s, g)) + '</a> <small>' + p.chapters + ' chủ đề</small></li>').join('') + '</ul></div>').join('') + '</div></section>\n';
 }
 fs.writeFileSync(path.join(out, 'index.html'), page('Học liệu lớp 1 – 12: tóm tắt kiến thức, trắc nghiệm online | ' + siteName, 'Mục lục học liệu miễn phí lớp 1 – 12: Toán, Ngữ văn, Tiếng Anh, Khoa học tự nhiên, Khoa học xã hội theo SGK Kết nối tri thức; trắc nghiệm online và đề luyện thi tốt nghiệp THPT 2027.', idx, 'index.html'));
-fs.writeFileSync(path.join(out, 'style.css'), `:root{--bg:#f2f5f3;--surface:#fff;--ink:#14211b;--muted:#56675e;--line:#d9e2dc;--board:#1f5640;--chalk:#e8b440;color-scheme:light}
+fs.writeFileSync(path.join(out, 'style.css'), `@font-face{font-family:'Be Vietnam Pro';font-weight:400;font-display:swap;src:url(../fonts/be-vietnam-pro-vietnamese-400-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-weight:400;font-display:swap;src:url(../fonts/be-vietnam-pro-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Be Vietnam Pro';font-weight:700;font-display:swap;src:url(../fonts/be-vietnam-pro-vietnamese-700-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-weight:700;font-display:swap;src:url(../fonts/be-vietnam-pro-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Patrick Hand';font-display:swap;src:url(../fonts/patrick-hand-vietnamese-400-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Patrick Hand';font-display:swap;src:url(../fonts/patrick-hand-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+:root{--bg:#f2f5f3;--surface:#fff;--ink:#14211b;--muted:#56675e;--line:#d9e2dc;--board:#1f5640;--chalk:#e8b440;color-scheme:light}
 @media (prefers-color-scheme:dark){:root{--bg:#0d1511;--surface:#141f19;--ink:#e3ebe6;--muted:#9bb0a4;--line:#283a30;--board:#3f9a73;--chalk:#f0c45a;color-scheme:dark}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
 a{color:var(--board)}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:#1b4a37;color:#fff}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700}.mark{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--chalk);color:#1f5640;font-weight:800;font-size:.85rem}
 .cta{color:#1f5640;background:var(--chalk);padding:7px 14px;border-radius:9px;text-decoration:none;font-weight:700}
-main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{font-size:1.7rem;line-height:1.25;border-left:6px solid var(--c,var(--board));padding-left:12px}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{font:400 clamp(1.8rem,5vw,2.7rem)/1.15 'Patrick Hand','Be Vietnam Pro',cursive;color:#f2cf63;background:#1f5640;border:9px solid #8a5a34;border-bottom-width:15px;border-radius:9px;padding:22px 24px 26px;margin:14px 0 16px;text-wrap:balance}
 h2{margin-top:28px;font-size:1.25rem}h3{font-size:1.05rem;margin:0 0 6px}.vt{position:relative;display:inline-block;line-height:1.15;padding-top:.12em}.vt::before{content:"";position:absolute;left:0;right:.08em;top:.02em;border-top:1.4px solid currentColor}.vt::after{content:"";position:absolute;right:-.04em;top:-.1em;border-left:.32em solid currentColor;border-top:.16em solid transparent;border-bottom:.16em solid transparent;margin-top:.7px}.lead{color:var(--muted)}.crumb{font-size:.9rem;color:var(--muted)}
 article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:12px 0}ul{margin:0;padding-left:1.2em}li{margin:3px 0}
 .note{background:var(--surface);border-left:4px solid var(--chalk);padding:10px 14px;border-radius:0 10px 10px 0}
 .actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--board);color:#fff;text-decoration:none;font-weight:600}.btn.ghost{background:transparent;color:var(--board);border:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.grade{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px}.grade small{color:var(--muted)}
 .more{margin-top:28px}ul.cot{columns:2 300px;column-gap:28px}ul.cot li{break-inside:avoid}ol.lessons li{margin:4px 0}figure{margin:10px 0;text-align:center}figure img{max-width:100%;height:auto;background:#fff;border-radius:10px}figcaption{font-size:.88rem;color:var(--muted)}ol.lessons small{color:var(--muted)}details summary{cursor:pointer;color:var(--board);font-weight:600}footer{max-width:860px;margin:0 auto;padding:0 18px 40px;color:var(--muted);font-size:.85rem}
+h2 a{text-decoration:none}main a{text-underline-offset:3px}.top{position:sticky;top:0;z-index:5}footer a{margin-right:16px}article ol{margin:6px 0;padding-left:1.3em}main section>p{max-width:70ch}
 `);
 /* Trang tĩnh cho từng bài có bài giảng: hoc/bai/<mã bài>.html */
 fs.mkdirSync(path.join(out, 'bai'), { recursive: true });
@@ -145,11 +152,12 @@ function ngay(url, content) {
   const h = require('crypto').createHash('sha1').update(content).digest('hex').slice(0, 10), o = mods[url];
   next[url] = o && o[0] === h ? o : [h, day]; return next[url][1];
 }
+const tinh = require('./trang-tinh.js')(DIR, SITE, { bai: lessonPages.length, cau: lessonPages.reduce((a, p) => a + p.x.l.qs.length, 0) });
 if (SITE) {
   const doc = (f) => fs.readFileSync(path.join(out, f), 'utf8');
   const urls = [];
   const them = (u, m, imgs) => urls.push('  <url><loc>' + SITE + u + '</loc><lastmod>' + m + '</lastmod>' + (imgs || []).map((x) => '<image:image><image:loc>' + SITE + x + '</image:loc></image:image>').join('') + '</url>');
-  them('', day); them('hoc/', ngay('hoc/', doc('index.html')));
+  them('', day); tinh.forEach((f) => them(f, ngay(f, fs.readFileSync(path.join(DIR, f), 'utf8')))); them('hoc/', ngay('hoc/', doc('index.html')));
   hubs.forEach((f) => them('hoc/' + f, ngay('hoc/' + f, doc(f))));
   pages.forEach((p) => them('hoc/' + p.file, ngay('hoc/' + p.file, doc(p.file))));
   lessonPages.forEach((p) => {
@@ -168,7 +176,13 @@ const HOME = path.join(DIR, 'index.html');
 let home = fs.readFileSync(HOME, 'utf8');
 const ml = '<!--MUC-LUC-->' + pages.reduce((a, p) => { (a[p.g] = a[p.g] || []).push('<a href="hoc/' + p.file + '">' + esc(short(p.s, p.g)) + ' ' + p.g + '</a>'); return a; }, []).map((x, g) => '<p><a href="hoc/lop-' + g + '.html"><b>Lớp ' + g + '</b></a>: ' + x.join(' · ') + '</p>').join('') + '<!--/MUC-LUC-->';
 home = home.replace(/<!--MUC-LUC-->([\s\S]*?<!--\/MUC-LUC-->)?/, ml);
-if (process.env.GITHUB_ACTIONS || process.argv.includes('--trang-chu')) fs.writeFileSync(HOME, home);
+if (process.env.GITHUB_ACTIONS || process.argv.includes('--trang-chu')) {
+  /* Đổi địa chỉ mặc định trong trang chủ và config.js sang tên miền đang cài ở GitHub Pages */
+  const CU = 'https://bangxanh.github.io/', mien = (x) => x.replace(/^https?:\/\/|\/$/g, '');
+  const doi = (t) => (SITE && SITE !== CU ? t.split(CU).join(SITE).split('(' + mien(CU) + ')').join('(' + mien(SITE) + ')') : t);
+  fs.writeFileSync(HOME, doi(home));
+  const CF = path.join(DIR, 'config.js'); fs.writeFileSync(CF, doi(fs.readFileSync(CF, 'utf8')));
+}
 /* Trang 404 dẫn về mục lục */
 fs.writeFileSync(path.join(DIR, '404.html'), '<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Không tìm thấy trang | ' + esc(siteName) + '</title><link rel="stylesheet" href="/hoc/style.css"></head><body><main><h1>Không tìm thấy trang này</h1><p>Có thể đường dẫn đã thay đổi. Mời bạn về <a href="/">trang chủ</a> hoặc xem <a href="/hoc/">mục lục tất cả bài học</a>.</p></main></body></html>');
 console.log('Đã tạo ' + pages.length + ' trang học liệu, ' + lessonPages.length + ' trang bài học' + (SITE ? ' + sitemap.xml, robots.txt cho ' + SITE : ''));

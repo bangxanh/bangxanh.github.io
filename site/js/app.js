@@ -94,6 +94,7 @@
       App.user = await App.store.me();
       if (!App.user && App.server) { await becomeGuest(); }
       if (!App.user) return renderAuth(root);
+      if (App.store.mode === 'cloud') App.noiTaiKhoan();
       await startSession(root);
       startSync();
       registerSW();
@@ -107,7 +108,36 @@
     App.user = await App.store.me();
   }
   App.isGuest = function () { return !!(App.user && App.user.role === 'guest'); };
-  App.showAuth = function (tab) { renderAuth(U.$('#app'), tab || 'login'); };
+  App.showAuth = function (tab) { if (App.cloudOn()) { App.S.tab = tab === 'reg' ? 'dangki' : 'dangnhap'; App.go('vaolop'); return; } renderAuth(U.$('#app'), tab || 'login'); };
+  App.cloudOn = function () { return !!(window.BXStore.Cloud && window.BXStore.Cloud.bat() && (window.BX_CONFIG || {}).edition === 'public'); };
+  /* Đổi người học (đăng nhập, đăng xuất) mà không phải tải lại trang */
+  App.doiKho = async function (store, toi) {
+    App.store = store; await store.init(); App.user = await store.me(); App.S.run = null; App.S.learn = {}; App.feed = null;
+    if (store.mode === 'cloud') App.noiTaiKhoan();
+    App.progress = {};
+    try { (await store.list('progress')).forEach(function (p) { App.progress[p.key] = p.id; }); } catch (e) { /* bỏ qua */ }
+    renderShell(U.$('#app')); if (toi) { if (location.hash === '#' + toi) route(); else location.hash = toi; } else route();
+  };
+  App.noiTaiKhoan = function () {
+    var st = App.store;
+    st.onStatus = function (t) { U.$$('[data-dongbo]').forEach(function (el) { el.className = 'mode-pill db-' + t; el.textContent = App.chuDongBo(t); }); };
+    st.onChange = async function () {
+      if (App.store !== st) return;
+      App.user = await st.me(); App.progress = {};
+      (await st.list('progress')).forEach(function (p) { App.progress[p.key] = p.id; });
+      softRefresh('');
+    };
+    st.onHetPhien = async function (e) {
+      if (App.store !== st) return;
+      window.BXStore.Cloud.boPhien();
+      await App.doiKho(new window.BXStore.PublicStore(null), 'home');
+      U.toast(e.message, 'bad');
+    };
+    st.dongBo().catch(function () { /* mất mạng: học tiếp, gửi sau */ });
+  };
+  App.chuDongBo = function (t) { return t === 'dang' ? 'Đang lưu vào tài khoản…' : t === 'matmang' ? 'Mất mạng, sẽ lưu khi có mạng' : t === 'loi' ? 'Chưa lưu được, đang thử lại' : 'Đã lưu vào tài khoản'; };
+  window.addEventListener('online', function () { if (App.store && App.store.dongBo) App.store.dongBo().catch(function () { /* thử lại sau */ }); });
+  setInterval(function () { if (App.store && App.store.dongBo && !document.hidden && (App.store.conChuaGui() || Date.now() - (App._lanDb || 0) > 300000)) { App._lanDb = Date.now(); App.store.dongBo().catch(function () { /* thử lại sau */ }); } }, 60000);
   App.saveGuestGrade = async function (g) { App.user = await App.store.updateMe({ grade: g }); };
   /* Mở thẳng một lớp/môn từ đường liên kết, ví dụ ?lop=12&mon=toan#learn (dùng cho trang tìm kiếm Google) */
   function readDeepLink() {
@@ -127,9 +157,8 @@
   }
 
   /* ---------- Trang đăng nhập / đăng kí ---------- */
-  function brandBlock() {
-    return '<div class="brand"><span class="brand-mark" aria-hidden="true">BX</span><span><b>' + esc(App.settings.siteName || 'Bảng Xanh') + '</b><small>' + esc(App.settings.tagline || '') + '</small></span></div>';
-  }
+  function brandInner() { return '<span class="brand-mark" aria-hidden="true">BX</span><span><b>' + esc(App.settings.siteName || 'Bảng Xanh') + '</b><small>' + esc(App.settings.tagline || '') + '</small></span>'; }
+  function brandBlock() { return '<div class="brand">' + brandInner() + '</div>'; }
   function gradeOptions(sel, withZero) {
     var h = withZero ? '<option value="0"' + (!sel ? ' selected' : '') + '>Tất cả các lớp</option>' : '';
     for (var g = 1; g <= 12; g++) h += '<option value="' + g + '"' + (Number(sel) === g ? ' selected' : '') + '>Lớp ' + g + '</option>';
@@ -138,7 +167,7 @@
   App.gradeOptions = gradeOptions;
   function subjOptions(sel, withAll, g) {
     var h = withAll ? '<option value=""' + (!sel ? ' selected' : '') + '>Tất cả các môn</option>' : '';
-    SUBJ_KEYS.forEach(function (s) { h += '<option value="' + s + '"' + (sel === s ? ' selected' : '') + '>' + esc(g ? subjShort(s, g) + ' – ' + subjLong(s, g) : subjShort(s, 6) + (s === 'van' ? ' / Tiếng Việt' : s === 'khtn' ? ' – Khoa học tự nhiên' : s === 'khxh' ? ' – Khoa học xã hội' : '')) + '</option>'; });
+    SUBJ_KEYS.forEach(function (s) { h += '<option value="' + s + '"' + (sel === s ? ' selected' : '') + '>' + esc(g ? subjShort(s, g) + (subjLong(s, g) === subjShort(s, g) ? '' : ' – ' + subjLong(s, g)) : subjShort(s, 6) + (s === 'van' ? ' / Tiếng Việt' : s === 'khtn' ? ' – Khoa học tự nhiên' : s === 'khxh' ? ' – Khoa học xã hội' : '')) + '</option>'; });
     return h;
   }
   App.subjOptions = subjOptions;
@@ -203,41 +232,51 @@
 
   /* ---------- Khung trang ---------- */
   var NAV = [
-    { id: 'home', label: 'Trang chủ', icon: 'home' },
-    { id: 'learn', label: 'Học liệu', icon: 'book' },
-    { id: 'quiz', label: 'Trắc nghiệm', icon: 'quiz' },
+    { id: 'home', label: 'Trang chủ', icon: 'home', tab: 1 },
+    { id: 'learn', label: 'Học liệu', icon: 'book', tab: 1, short: 'Bài học' },
+    { id: 'quiz', label: 'Luyện tập', icon: 'quiz', tab: 1 },
     { id: 'exams', label: 'Đề thi', icon: 'exam' },
+    { id: 'thanhtich', label: 'Thành tích', icon: 'star', tab: 1 },
+    { id: 'rank', label: 'Xếp hạng tuần', icon: 'trophy', member: true },
     { id: 'docs', label: 'Tài liệu', icon: 'folder' },
     { id: 'tools', label: 'Tiện ích', icon: 'tools' },
-    { id: 'results', label: 'Kết quả', icon: 'chart' },
-    { id: 'rank', label: 'Xếp hạng', icon: 'trophy', member: true },
     { id: 'account', label: 'Tài khoản', icon: 'user' },
+    { id: 'chiase', label: 'Giới thiệu với bạn bè', icon: 'share' },
+    { id: 'quanli', label: 'Quản lí tài khoản', icon: 'shield', ql: true },
     { id: 'admin', label: 'Quản trị', icon: 'shield', admin: true }
   ];
+  function navOk(n) { return (!n.admin || App.isAdmin()) && (!n.ql || (App.user && App.user.admin && App.store.mode === 'cloud')) && (!n.member || !App.isGuest()); }
   function renderShell(root) {
-    var u = App.user;
-    root.innerHTML = '<div class="shell"><aside class="side" id="side">' + brandBlock() +
-      '<nav class="nav" aria-label="Điều hướng chính">' + NAV.filter(function (n) { return (!n.admin || App.isAdmin()) && (!n.member || !App.isGuest()); }).map(function (n) {
+    var u = App.user, g = App.isGuest(), dn = App.server || App.cloudOn();
+    var ten = u.fullname === 'Bạn học' && g ? 'Khách' : u.fullname;
+    root.innerHTML = '<a class="bo-qua" href="#main">Tới nội dung chính</a><div class="shell"><aside class="side" id="side">' + '<a class="brand" href="#home">' + brandInner() + '</a>' +
+      '<nav class="nav" aria-label="Điều hướng chính">' + NAV.filter(navOk).map(function (n) {
         return '<a href="#' + n.id + '" data-nav="' + n.id + '">' + icon(n.icon) + '<span>' + n.label + '</span></a>';
       }).join('') + '</nav>' +
       '<div class="side-foot">' + App.themeButton(true) +
-      '<div class="me"><span class="avatar">' + esc(initials(u.fullname)) + '</span><span class="me-txt"><b>' + esc(u.fullname) + '</b><small>' + (u.role === 'admin' ? 'Quản trị viên' : u.role === 'guest' ? 'Khách · ' + (u.grade ? 'Lớp ' + u.grade : 'chưa chọn lớp') : 'Học sinh · ' + gradeLabel(u.grade)) + '</small></span>' +
-      (App.isGuest() ? (App.server ? '<button class="btn sm primary" id="btn-login">Đăng nhập</button>' : '') : '<button class="icon-btn" id="btn-logout" title="Đăng xuất" aria-label="Đăng xuất">' + icon('logout') + '</button>') + '</div>' +
-      '<div class="mode-pill ' + (App.isGuest() && !App.server ? 'public' : App.store.mode) + '">' + modeText() + '</div></div></aside>' +
+      '<div class="me"><span class="avatar">' + esc(initials(ten)) + '</span><span class="me-txt"><b>' + esc(ten) + '</b><small>' + (u.role === 'admin' ? 'Quản trị viên' : u.grade ? 'Lớp ' + u.grade : 'Chưa chọn lớp') + '</small></span>' +
+      (g ? (dn ? '<button class="btn sm chalk" id="btn-login">Đăng nhập</button>' : '') : '<button class="icon-btn" id="btn-logout" title="Đăng xuất" aria-label="Đăng xuất">' + icon('logout') + '</button>') + '</div>' +
+      (App.store.mode === 'cloud' ? '<div class="mode-pill db-' + App.store.trangThai + '" data-dongbo>' + App.chuDongBo(App.store.trangThai) + '</div>' : g && dn ? '' : '<div class="mode-pill ' + App.store.mode + '">' + modeText() + '</div>') + '</div></aside>' +
       '<div class="side-scrim" id="scrim"></div>' +
-      '<div class="main-wrap"><header class="topbar"><button class="icon-btn" id="btn-menu" aria-label="Mở menu">' + icon('menu') + '</button><span class="topbar-title">' + esc(App.settings.siteName || 'Bảng Xanh') + '</span>' + App.themeButton(false, 'icon-btn') + '</header>' +
+      '<div class="main-wrap"><header class="topbar"><a class="topbar-brand" href="#home">' + brandInner() + '</a>' +
+      '<button class="tim-nut" data-tim>' + icon('search') + '<span>Tìm bài học, ví dụ "nguyên hàm"</span><kbd>/</kbd></button>' +
+      '<div class="topbar-phai"><a class="phan-chip" href="#thanhtich" data-phan hidden></a>' +
+      (g ? (dn ? '<button class="btn sm chalk" data-dn>Đăng nhập</button>' : '') : '<a class="avatar" href="#account" title="' + esc(ten) + '" aria-label="Tài khoản của ' + esc(ten) + '">' + esc(initials(ten)) + '</a>') + '</div></header>' +
       '<div class="update-bar" id="update-bar" hidden></div>' +
-      '<main id="main" class="main" tabindex="-1"></main></div></div>';
+      '<main id="main" class="main" tabindex="-1"></main></div>' +
+      '<nav class="tabbar" aria-label="Điều hướng nhanh">' + NAV.filter(function (n) { return n.tab; }).map(function (n) { return '<a href="#' + n.id + '" data-nav="' + n.id + '">' + icon(n.icon) + '<span>' + (n.short || n.label) + '</span></a>'; }).join('') +
+      '<button id="btn-menu" aria-label="Mở thêm mục khác">' + icon('menu') + '<span>Thêm</span></button></nav></div>';
     var lo = U.$('#btn-logout');
     if (lo) lo.onclick = async function () {
       if (App.S.run && !App.S.run.result && !(await U.confirmBox('Em đang làm bài dở. Đăng xuất sẽ mất bài làm này. Tiếp tục?', 'Đăng xuất', true))) return;
+      if (App.store.mode === 'cloud') { App.dangXuat(); return; }
       await App.store.logout(); App.user = null; App.S.run = null; App.S.adminTab = 'overview';
       if (App.server) { await becomeGuest(); location.hash = 'home'; await startSession(root); } else { location.hash = ''; renderAuth(root); }
     };
-    var li = U.$('#btn-login');
-    if (li) li.onclick = function () { App.showAuth('login'); };
+    U.$$('#btn-login,[data-dn]').forEach(function (x) { x.onclick = function () { App.showAuth('login'); }; });
     U.$('#btn-menu').onclick = function () { document.body.classList.toggle('nav-open'); };
     U.$('#scrim').onclick = function () { document.body.classList.remove('nav-open'); };
+    if (App.capNhatPhan) App.capNhatPhan();
   }
   App.refreshShell = function () { renderShell(U.$('#app')); route(); };
   function modeText() {
@@ -249,7 +288,7 @@
 
   var routeToken = 0;
   /* Trang không có trên thanh điều hướng: #bai/<mã bài>, #in/<loại>/<lớp-môn> */
-  var HIDDEN_ROUTES = { bai: 'learn', 'in': 'docs' };
+  var HIDDEN_ROUTES = { bai: 'learn', 'in': 'docs', results: 'thanhtich', vaolop: 'account', chinhsach: 'account', loisai: 'quiz' };
   async function route(keep) {
     if (!App.user) return;
     keep = keep === true;
@@ -261,8 +300,10 @@
     var navName = HIDDEN_ROUTES[name] || name;
     var item = NAV.find(function (n) { return n.id === navName; });
     if (name === 'login' && App.isGuest() && App.server) { App.showAuth('login'); return; }
-    if (!item || (item.admin && !App.isAdmin()) || (item.member && App.isGuest()) || !App.views[name]) { name = 'home'; }
+    if (name === 'rank' && App.isGuest() && App.cloudOn()) { name = 'vaolop'; App.S.tab = 'dangnhap'; }
+    else if (!item || !navOk(item) || !App.views[name]) { name = 'home'; }
     document.body.classList.remove('nav-open');
+    document.body.setAttribute('data-trang', name);
     if (name !== 'bai' && name !== 'in') document.title = (App.settings.siteName || 'Bảng Xanh') + (name === 'home' ? ' – Học online miễn phí lớp 1 đến lớp 12: bài giảng, bài tập có lời giải' : '');
     U.$$('[data-nav]').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-nav') === (HIDDEN_ROUTES[name] || name)); if (a.classList.contains('on')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     var main = U.$('#main');
@@ -295,68 +336,8 @@
     return Math.ceil((d - new Date()) / 86400000);
   }
   App.daysUntil = daysUntil;
-  App.views.home = async function (main, alive) {
-    var u = App.user, st = App.settings;
-    var res = [], news = [], exams = [];
-    try { var r = await Promise.all([App.store.list('results'), App.store.list('news'), App.store.list('exams')]); res = r[0]; news = r[1]; exams = r[2]; } catch (e) { App.fail(e); }
-    if (!alive()) return;
-    var mine = res.filter(function (x) { return x.owner === u.id; });
-    var avg = mine.length ? mine.reduce(function (a, b) { return a + (b.score || 0); }, 0) / mine.length : null;
-    var g = u.grade || 12;
-    var totalCh = chaptersOf(g);
-    var doneCh = Object.keys(App.progress).filter(function (k) { return k.indexOf(g + '-') === 0; }).length;
-    var streak = streakDays(mine.map(function (x) { return x.at; }));
-    var openExams = exams.filter(function (e) { return e.open !== false; }).sort(function (a, b) { return (Number(b.g) === g) - (Number(a.g) === g); });
-    var guest = App.isGuest();
-    var cd = null;
-    if (g >= 10 || App.isAdmin()) cd = { name: st.examName, days: daysUntil(st.examDate), date: st.examDate };
-    else if (g === 9 && st.exam10Date) cd = { name: st.exam10Name, days: daysUntil(st.exam10Date), date: st.exam10Date };
-    var hour = new Date().getHours();
-    var hello = hour < 11 ? 'Chào buổi sáng' : hour < 14 ? 'Chào buổi trưa' : hour < 18 ? 'Chào buổi chiều' : 'Chào buổi tối';
-    news.sort(function (a, b) { return (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0) || String(b.at).localeCompare(String(a.at)); });
-    var html = '<div class="page">' +
-      '<section class="hero"><div><p class="eyebrow">' + esc(hello) + ' · ' + esc(U.dt(new Date().toISOString())) + '</p><h1>' + (guest && u.fullname === 'Bạn học' ? 'Chào bạn!' : esc(u.fullname)) + '</h1><p class="muted">' + (App.isAdmin() ? 'Quản trị viên · ' + esc(st.siteName) : guest ? 'Học miễn phí, không cần tài khoản' + (u.grade ? ' · Lớp ' + u.grade + ' · ' + levelOf(g) + ' · <button class="linkish" id="chg-grade">Đổi lớp</button>' : '') : 'Học sinh ' + esc(gradeLabel(u.grade)) + ' · ' + levelOf(g)) + '</p>' +
-      '<div class="hero-actions"><a class="btn primary" href="#learn">' + icon('book') + 'Vào học liệu ' + esc(gradeLabel(g)) + '</a><a class="btn ghost" href="#quiz">' + icon('quiz') + 'Luyện trắc nghiệm</a></div></div>' +
-      (cd && cd.days !== null ? '<div class="countdown"><span class="cd-num">' + (cd.days > 0 ? cd.days : 0) + '</span><span class="cd-lab">ngày nữa<br><b>' + esc(cd.name) + '</b><small>' + (cd.date ? 'Dự kiến ' + esc(U.dt(cd.date)) : '') + '</small></span></div>' : '') + '</section>' +
-      (guest && !u.grade ? '<section class="card grade-pick"><h2>Bạn học lớp mấy?</h2><p class="muted">Chọn lớp để trang hiện đúng học liệu, đề thi và từ vựng cho bạn. Có thể đổi lại bất cứ lúc nào.</p>' +
-        LEVELS.map(function (lv) { return '<div class="lv-row"><span class="lv-name">' + lv.name + '</span><div class="chips">' + lv.grades.map(function (x) { return '<button class="chip" data-pickg="' + x + '">Lớp ' + x + '</button>'; }).join('') + '</div></div>'; }).join('') + '</section>' : '') +
-      '<section class="kpis">' +
-      kpi('Bài đã làm', mine.length, 'bài luyện tập và đề thi') +
-      kpi('Điểm trung bình', avg === null ? '–' : U.num(avg, 2), 'thang điểm 10', avg === null ? '' : U.scoreClass(avg)) +
-      kpi('Chủ đề đã học', doneCh + '/' + totalCh, gradeLabel(g)) +
-      kpi('Chuỗi ngày học', streak, streak ? 'ngày liên tiếp' : 'làm một bài hôm nay để bắt đầu') + '</section>' +
-      '<div class="cols"><section class="card"><div class="card-head"><h2>Môn học ' + esc(gradeLabel(g)) + '</h2><a class="linkish" href="#learn">Xem tất cả</a></div><div class="subj-mini">' +
-      SUBJ_KEYS.map(function (s) {
-        var books = (D.curriculum[String(g)] || {})[s] || [];
-        var n = 0, d = 0; books.forEach(function (b, bi) { b.chapters.forEach(function (c, ci) { n++; if (App.progress[chapKey(g, s, bi, ci)]) d++; }); });
-        return '<button class="sm-item" data-subj="' + s + '" style="--c:' + SUBJ_COLOR[s] + '"><span class="sm-name">' + esc(subjShort(s, g)) + '</span><span class="sm-sub">' + esc(subjDesc(s, g)) + '</span><span class="bar"><i style="width:' + (n ? Math.round(d / n * 100) : 0) + '%"></i></span><span class="sm-meta">' + d + '/' + n + ' chủ đề</span></button>';
-      }).join('') + '</div></section>' +
-      '<section class="card"><div class="card-head"><h2>Đề thi đang mở</h2><a class="linkish" href="#exams">Tất cả</a></div>' +
-      (openExams.length ? '<ul class="plain-list">' + openExams.slice(0, 4).map(function (e) {
-        return '<li><a href="#exams" class="pl-row"><span class="dot" style="background:' + (SUBJ_COLOR[e.s] || 'var(--board)') + '"></span><span><b>' + esc(e.title) + '</b><small>' + esc(subjShort(e.s, e.g)) + ' · ' + esc(gradeLabel(e.g)) + ' · ' + e.minutes + ' phút</small></span></a></li>';
-      }).join('') + '</ul>' : '<div class="empty small">Chưa có đề thi nào đang mở cho lớp của em.</div>') + '</section></div>' +
-      '<section class="card"><div class="card-head"><h2>' + icon('bell') + 'Thông báo</h2>' + (App.isAdmin() ? '<a class="linkish" href="#admin" data-admintab="news">Đăng thông báo</a>' : '') + '</div>' +
-      (news.length ? news.slice(0, 5).map(function (n) {
-        return '<article class="news ' + (n.pinned ? 'pinned' : '') + '"><h3>' + (n.pinned ? '<span class="badge">Ghim</span>' : '') + esc(n.title) + '</h3><p class="muted small">' + esc(U.dt(n.at, true)) + '</p><div class="prose">' + fmt(n.body) + '</div></article>';
-      }).join('') : '<div class="empty small">Chưa có thông báo.</div>') + '</section>' +
-      '<section class="card"><div class="card-head"><h2>' + icon('rss') + 'Tin giáo dục mới nhất</h2><a class="linkish" href="#docs" data-doctab="news">Xem thêm</a></div><div id="feed-home"><div class="loading small">Đang tải tin…</div></div></section>' +
-      '<section class="card" id="muc-luc"><div class="card-head"><h2>Tất cả bài học theo lớp và môn</h2><a class="linkish" href="hoc/">Mục lục đầy đủ</a></div><div class="ml-grid">' +
-      [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) {
-        return '<div class="ml-lop"><a class="ml-ten" href="hoc/lop-' + x + '.html">Lớp ' + x + '</a>' + SUBJ_KEYS.filter(function (s) { return ((D.curriculum[String(x)] || {})[s] || []).length; }).map(function (s) {
-          return '<a href="hoc/lop-' + x + '-' + s + '.html">' + esc(subjShort(s, x)) + ' ' + x + '</a>';
-        }).join('') + '</div>';
-      }).join('') + '</div></section>' +
-      (mine.length ? '<section class="card"><div class="card-head"><h2>Điểm các bài gần đây</h2><a class="linkish" href="#results">Chi tiết</a></div>' + U.lineChart(mine.slice().sort(function (a, b) { return String(a.at).localeCompare(String(b.at)); }).slice(-15).map(function (r) { return { v: r.score || 0, label: U.dt(r.at) }; })) + '</section>' : '') +
-      '</div>';
-    main.innerHTML = html;
-    U.$$('[data-subj]', main).forEach(function (b) { b.onclick = function () { App.S.learn = { grade: g, subj: b.getAttribute('data-subj'), book: 0 }; App.go('learn'); }; });
-    U.$$('[data-admintab]', main).forEach(function (a) { a.onclick = function () { App.S.adminTab = a.getAttribute('data-admintab'); }; });
-    U.$$('[data-doctab]', main).forEach(function (a) { a.onclick = function () { App.S.docTab = a.getAttribute('data-doctab'); }; });
-    U.$$('[data-pickg]', main).forEach(function (b) { b.onclick = async function () { await App.saveGuestGrade(Number(b.getAttribute('data-pickg'))); App.S.learn = {}; App.refreshShell(); }; });
-    var cg = U.$('#chg-grade', main);
-    if (cg) cg.onclick = async function () { await App.saveGuestGrade(0); App.refreshShell(); };
-    App.fillFeed(U.$('#feed-home', main), 8);
-  };
+  App.streakDays = streakDays; App.chaptersOf = chaptersOf;
+  /* Trang chủ, tìm kiếm, chia sẻ: js/trang-chu.js · Thành tích, xếp hạng: js/thanh-tich.js · Tài khoản: js/tai-khoan.js */
   /* ---------- Tin giáo dục tự cập nhật ---------- */
   App.getFeed = async function (force) {
     if (!force && App.feed && Date.now() - App.feed._t < 10 * 60 * 1000) return App.feed;
@@ -685,8 +666,9 @@
   function softRefresh(msg) {
     var name = (location.hash || '#home').slice(1) || 'home';
     var busy = document.querySelector('.modal-back') || (App.S.run && !App.S.run.result) || (document.activeElement && /input|textarea|select/i.test(document.activeElement.tagName));
-    if (!busy && ['home', 'learn', 'docs', 'exams'].indexOf(name) >= 0) route(true);
-    U.toast(msg, 'ok');
+    if (!busy && ['home', 'learn', 'docs', 'exams', 'thanhtich', 'results'].indexOf(name) >= 0) route(true);
+    if (App.capNhatPhan) App.capNhatPhan();
+    if (msg) U.toast(msg, 'ok');
   }
   function showUpdateBar() {
     var b = U.$('#update-bar'); if (!b) return;

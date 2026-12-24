@@ -1,0 +1,14 @@
+@import url(app.css);
+@page{size:A4 portrait;margin:0}
+html,body{margin:0;background:#dfe6e1;color:#14211b;font-family:'Be Vietnam Pro',Arial,sans-serif;height:auto}
+.thanh{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:14px;font-size:15px}
+.to{width:210mm;height:297mm;margin:0 auto 24px;background:#fff;display:flex;flex-direction:column;-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:0 10px 40px rgba(0,0,0,.2)}
+.to .bang{margin:0;border-radius:0;padding:14mm 16mm 16mm;border:7mm solid #8a5a34;border-bottom-width:9mm;background:#1f5640;color:#f4f1e6;text-align:center;box-shadow:none}
+.to .ngay{font:400 8mm 'Patrick Hand',cursive;color:#cfe3d8}
+.to h1{font:400 35mm/1.05 'Patrick Hand',cursive;color:#f2cf63;margin:3mm 0 4mm;letter-spacing:0}
+.to .lon{font:400 14mm/1.2 'Patrick Hand',cursive}
+.than{flex:1;display:grid;grid-template-columns:1fr 72mm;gap:12mm;align-items:center;padding:10mm 16mm 12mm}
+.than ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8mm;font-size:5mm;line-height:1.45;color:#40534a} .than li b{display:block;font-size:6.400mm;color:#1f5640}
+.than .qr{display:flex;flex-direction:column;align-items:center;gap:2mm;text-align:center} .than .qr img{width:72mm;height:72mm;border:1.200mm solid #1f5640;border-radius:4mm;padding:3mm;box-sizing:border-box} .than .qr p{font-size:4.600mm;margin:2mm 0 0} .than .qr b{font-size:6.200mm;color:#1f5640}
+@media print{.thanh{display:none!important}html,body{background:#fff}.to{margin:0;box-shadow:none}}
+@media screen and (max-width:800px){.to{transform-origin:top left;transform:scale(.46);margin-bottom:-158mm;margin-left:2vw}}

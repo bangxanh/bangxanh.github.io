@@ -8,7 +8,7 @@
   var COLS = ADMIN_WRITE.concat(['results']).concat(OWN_ONLY);
   var DEFAULT_SETTINGS = {
     siteName: 'Bảng Xanh',
-    tagline: 'Học tập trực tuyến lớp 1 – 12',
+    tagline: 'Học online lớp 1 – 12',
     teacher: '',
     allowRegister: true,
     examName: 'Kỳ thi tốt nghiệp THPT 2027',
@@ -20,6 +20,7 @@
   var CFG = window.BX_CONFIG || {};
   /* Đọc tệp dữ liệu đi kèm trang (bản công khai, bản dùng thử) */
   async function getJson(path) {
+    if (window.BXApp && window.BXApp.json) return window.BXApp.json(path);
     var r = await fetch(path + (path.indexOf('?') < 0 ? '?t=' : '&t=') + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.json();
@@ -329,11 +330,17 @@
   /* ---------------- Khách / bản công khai ----------------
      Ai cũng vào học được, không cần tài khoản. Nội dung chung (học liệu, tài liệu, thông báo, đề thi)
      lấy từ máy chủ (nếu có) hoặc từ tệp data/site-data.json; tiến độ, điểm, ghi chú lưu trên thiết bị. */
-  var PRIVATE = ['results', 'notes', 'todos', 'progress'];
+  var PRIVATE = ['results', 'notes', 'todos', 'progress', 'badges'];
   var PK = 'bangxanh_guest_';
-  function gGet(k, def) { var v = lsGet(PK + k); if (!v) return def; try { return JSON.parse(v); } catch (e) { return def; } }
-  function gSet(k, v) { lsSet(PK + k, JSON.stringify(v)); }
-  function PublicStore(server) { this.mode = server ? 'server' : 'public'; this.guest = true; this.server = server || null; this.site = null; }
+  function gGet(k, def, pk) { var v = lsGet((pk || PK) + k); if (!v) return def; try { return JSON.parse(v); } catch (e) { return def; } }
+  function gSet(k, v, pk) { lsSet((pk || PK) + k, JSON.stringify(v)); }
+  function PublicStore(server) { this.mode = server ? 'server' : 'public'; this.guest = true; this.server = server || null; this.site = null; this.pk = PK; }
+  /* Bộ nhớ máy có hạn: bài làm cũ hơn 150 bài gần nhất chỉ giữ điểm, bỏ chi tiết từng câu; tối đa 3000 bài */
+  function gonBai(rows) {
+    var n = rows.length;
+    if (n > 150) for (var i = 0; i < n - 150; i++) if (rows[i].detail) delete rows[i].detail;
+    return n > 3000 ? rows.slice(-3000) : rows;
+  }
   PublicStore.prototype.init = async function () {
     if (!this.server) await this.reloadSite();
     return { storageOk: storageOk };
@@ -357,7 +364,7 @@
   };
   PublicStore.prototype.logout = async function () { /* khách không có phiên */ };
   PublicStore.prototype.list = async function (col) {
-    if (PRIVATE.indexOf(col) >= 0) return clone(gGet(col, []));
+    if (PRIVATE.indexOf(col) >= 0) return clone(gGet(col, [], this.pk));
     if (this.server) return this.server.list(col);
     var rows = clone(this.site[col] || []);
     if (col === 'exams') rows = rows.filter(function (e) { return e.open !== false; }).map(function (e) { e.qcount = (e.qids || []).length; return e; });
@@ -366,25 +373,26 @@
   };
   PublicStore.prototype.create = async function (col, obj) {
     if (PRIVATE.indexOf(col) < 0) throw err('Chỉ giáo viên mới thêm được nội dung này.');
-    var rows = gGet(col, []);
-    var row = Object.assign({}, obj, { id: uid(), owner: 'guest', at: nowIso() });
+    var rows = gGet(col, [], this.pk);
+    var row = Object.assign({}, obj, { id: uid(), owner: this.uid || 'guest', at: nowIso() });
     if (col === 'results' && row.kind === 'exam' && !row.examId) row.kind = 'practice';
     rows.push(row);
-    if (col === 'results' && rows.length > 400) rows = rows.slice(-400);
-    gSet(col, rows);
+    if (col === 'results') rows = gonBai(rows);
+    gSet(col, rows, this.pk); this._doi(col, row.id);
+    if (col === 'results' || col === 'progress') setTimeout(function () { document.dispatchEvent(new CustomEvent('bx:hoc', { detail: { col: col, row: row } })); }, 0);
     return clone(row);
   };
   PublicStore.prototype.update = async function (col, id, patch) {
     if (PRIVATE.indexOf(col) < 0) throw err('Chỉ giáo viên mới sửa được nội dung này.');
-    var rows = gGet(col, []), row = rows.find(function (r) { return r.id === id; });
+    var rows = gGet(col, [], this.pk), row = rows.find(function (r) { return r.id === id; });
     if (!row) throw err('Không tìm thấy dữ liệu.');
     Object.keys(patch).forEach(function (k) { if (['id', 'owner', 'at'].indexOf(k) < 0) row[k] = patch[k]; });
-    row.updatedAt = nowIso(); gSet(col, rows);
+    row.updatedAt = nowIso(); gSet(col, rows, this.pk); this._doi(col, id);
     return clone(row);
   };
   PublicStore.prototype.remove = async function (col, id) {
     if (PRIVATE.indexOf(col) < 0) throw err('Chỉ giáo viên mới xóa được nội dung này.');
-    gSet(col, gGet(col, []).filter(function (r) { return r.id !== id; }));
+    gSet(col, gGet(col, [], this.pk).filter(function (r) { return r.id !== id; }), this.pk); this._doi(col, id);
   };
   PublicStore.prototype._bank = function () { return allBankQuestions(this.site ? this.site.questions : []); };
   PublicStore.prototype._exam = function (id) {
@@ -406,7 +414,7 @@
     return row;
   };
   PublicStore.prototype.examReview = async function (rid) {
-    var r = gGet('results', []).find(function (x) { return x.id === rid; });
+    var r = gGet('results', [], this.pk).find(function (x) { return x.id === rid; });
     if (!r) throw err('Không tìm thấy bài làm.');
     return { result: clone(r), questions: this._qs((r.detail || []).map(function (d) { return d.qid; })) };
   };
@@ -420,12 +428,171 @@
     if (this.server) return this.server.rev();
     try { var v = await getJson('data/version.json'); return { rev: v.content + '|' + v.site + '|' + (v.lessons || ''), content: v.content, site: v.site, feedAt: v.news }; } catch (e) { return null; }
   };
-  PublicStore.prototype.clearLocal = async function () { PRIVATE.concat(['profile']).forEach(function (k) { lsDel(PK + k); }); };
+  PublicStore.prototype._doi = function () { /* khách: dữ liệu chỉ ở trên máy */ };
+  PublicStore.prototype.clearLocal = async function () { var pk = this.pk; PRIVATE.concat(['profile', 'q', 'moc', 'mistakes']).forEach(function (k) { lsDel(pk + k); }); };
+  /* Sổ lỗi sai: khách và tài khoản dùng hai sổ riêng */
+  PublicStore.prototype.mkLoad = function () { return gGet('mistakes', null, this.pk) || (this.pk === PK ? docLoiCu() : {}); };
+  PublicStore.prototype.mkSave = function (o, ids) { gSet('mistakes', o, this.pk); var me = this; (ids || []).forEach(function (id) { me._doi('mistakes', id); }); };
+  function docLoiCu() { try { var o = JSON.parse(lsGet('bx_mistakes') || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
+
+  /* ---------------- Tài khoản (máy chủ worker/may-chu trên Cloudflare) ----------------
+     Mọi thao tác ghi vào máy trước nên vẫn học được khi mất mạng; phần thay đổi được gửi lên máy chủ khi có mạng.
+     Mật khẩu không bao giờ rời khỏi máy: chỉ gửi khóa dẫn xuất bằng PBKDF2-SHA256, 600.000 vòng. */
+  var TK = 'bangxanh_phien';
+  function diaChi() { return String((CFG.taiKhoan && CFG.taiKhoan.endpoint) || '').replace(/\/+$/, ''); }
+  function phienLuu() { try { var p = JSON.parse(lsGet(TK) || 'null'); return p && p.token && p.user ? p : null; } catch (e) { return null; } }
+  async function goi(method, path, body, token) {
+    var r, j = {};
+    try {
+      r = await fetch(diaChi() + path, { method: method, credentials: 'omit', headers: Object.assign({}, body !== undefined ? { 'Content-Type': 'application/json' } : {}, token ? { Authorization: 'Bearer ' + token } : {}), body: body !== undefined ? JSON.stringify(body) : undefined });
+    } catch (e) { var m = err('Không kết nối được máy chủ. Em kiểm tra mạng rồi thử lại.'); m.matMang = true; throw m; }
+    try { j = await r.json(); } catch (e) { /* bỏ qua */ }
+    if (!r.ok) { var x = err(j.error || 'Máy chủ báo lỗi ' + r.status + '.'); x.ma = r.status; throw x; }
+    return j;
+  }
+  async function dinhDanh(username, password) {
+    if (!window.crypto || !crypto.subtle) throw err('Trình duyệt này quá cũ để đăng nhập an toàn. Em cập nhật trình duyệt nhé.');
+    var enc = new TextEncoder(), u = String(username || '').trim().toLowerCase();
+    var k = await crypto.subtle.importKey('raw', enc.encode(String(password).normalize('NFC')), 'PBKDF2', false, ['deriveBits']);
+    var b = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: enc.encode('bangxanh|' + u), iterations: 600000 }, k, 256));
+    return btoa(String.fromCharCode.apply(null, b)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  var DE_DOAN = ['12345678', '123456789', '1234567890', '11111111', '00000000', '88888888', '66668888', 'password', 'matkhau1', 'matkhau123', 'qwertyui', 'qwerty123', 'abc12345', 'abcd1234', '123123123', '12341234', '1q2w3e4r', 'iloveyou', 'anhyeuem', 'bangxanh', 'hocsinh1', 'hocsinh123', '87654321', '147258369', '11223344', 'asdfghjk'];
+  function ktMatKhau(pw, username) {
+    pw = String(pw || '');
+    if (pw.length < 8) throw err('Mật khẩu cần ít nhất 8 kí tự.');
+    var t = pw.toLowerCase(), u = String(username || '').trim().toLowerCase();
+    if (DE_DOAN.indexOf(t) >= 0 || /^(.)\1+$/.test(t) || (u.length >= 4 && t.indexOf(u) >= 0)) throw err('Mật khẩu này dễ đoán. Em ghép vài từ không liên quan, ví dụ kiểu "cam-xe đạp-47".');
+  }
+
+  function CloudStore(p) {
+    PublicStore.call(this, null);
+    this.mode = 'cloud'; this.guest = false; this.phien = p; this.uid = p.user.id; this.pk = 'bangxanh_u_' + p.user.id + '_';
+    this.trangThai = 'cho'; this._ban = null; this.onChange = null; this.onStatus = null; this.onHetPhien = null;
+  }
+  CloudStore.prototype = Object.create(PublicStore.prototype);
+  var CP = CloudStore.prototype;
+  function nguoi(u) { return { id: u.id, username: u.username, fullname: u.nick, role: 'student', grade: u.grade, admin: u.role === 'admin', showRank: u.showRank, createdAt: u.createdAt }; }
+  CP._luuPhien = function (u) { this.phien.user = u; lsSet(TK, JSON.stringify(this.phien)); };
+  CP.me = async function () { return nguoi(this.phien.user); };
+  CP.goi = function (m, p, b) { return goi(m, p, b, this.phien.token); };
+  CP.updateMe = async function (patch) {
+    var b = {}; if (patch.fullname !== undefined) b.nick = patch.fullname; if (patch.grade !== undefined) b.grade = Number(patch.grade) || 0; if (patch.showRank !== undefined) b.showRank = !!patch.showRank;
+    var j = await this.goi('PUT', '/v1/toi', b); this._luuPhien(j.user); return nguoi(j.user);
+  };
+  CP.logout = async function (tatCa) {
+    try { await this.dongBo(); } catch (e) { /* mất mạng: vẫn cho thoát */ }
+    try { await this.goi('POST', '/v1/dang-xuat', {}); } catch (e) { /* phiên tự hết hạn */ }
+    lsDel(TK); await this.clearLocal();
+  };
+  CP.conChuaGui = function () { return Object.keys(gGet('q', {}, this.pk)).length; };
+  CP._doi = function (col, id) {
+    var q = gGet('q', {}, this.pk); q[col + ':' + id] = Date.now(); gSet('q', q, this.pk);
+    var me = this; clearTimeout(this._t); this._t = setTimeout(function () { me.dongBo().catch(function () { /* thử lại sau */ }); }, 1500);
+  };
+  CP._lay = function (col, id) { return col === 'mistakes' ? this.mkLoad()[id] || null : gGet(col, [], this.pk).find(function (r) { return r.id === id; }) || null; };
+  CP._baoTT = function (t) { this.trangThai = t; if (this.onStatus) this.onStatus(t); };
+  /* Gửi phần vừa thay đổi, nhận phần thay đổi từ thiết bị khác. Bản sửa sau cùng được giữ. */
+  CP.dongBo = function () {
+    var me = this;
+    if (this._ban) return this._ban;
+    this._ban = this._dongBo().then(function (r) { me._ban = null; me._baoTT('xong'); return r; }, function (e) {
+      me._ban = null; me._baoTT(e.matMang ? 'matmang' : 'loi');
+      if (e.ma === 401 && me.onHetPhien) me.onHetPhien(e);
+      throw e;
+    });
+    return this._ban;
+  };
+  CP._dongBo = async function () {
+    var pk = this.pk, moc = gGet('moc', { tu: 0, sau: '' }, pk), doi = false, vong = 0;
+    this._baoTT('dang');
+    for (;;) {
+      var q = gGet('q', {}, pk), ks = Object.keys(q).slice(0, 100), gui = {}, me = this;
+      var push = ks.map(function (k) {
+        var i = k.indexOf(':'), col = k.slice(0, i), id = k.slice(i + 1), d = me._lay(col, id);
+        gui[k] = q[k]; if (d) { d = clone(d); delete d.id; delete d.owner; }
+        return { c: col, id: id, at: q[k], d: d };
+      });
+      var j = await this.goi('POST', '/v1/dong-bo', { push: push, tu: moc.tu, sau: moc.sau });
+      var q2 = gGet('q', {}, pk); ks.forEach(function (k) { if (q2[k] === gui[k]) delete q2[k]; }); gSet('q', q2, pk);
+      if (this._nhan(j.rows, q2, gui)) doi = true;
+      moc = j.con ? { tu: j.tu, sau: j.sau } : { tu: Math.min(j.tu, j.gio - 5000), sau: '' };
+      gSet('moc', moc, pk);
+      if (JSON.stringify(j.user) !== JSON.stringify(this.phien.user)) { this._luuPhien(j.user); doi = true; }
+      if (!j.con && !Object.keys(q2).length || ++vong > 120) break;
+    }
+    if (doi && this.onChange) this.onChange();
+    return doi;
+  };
+  CP._nhan = function (rows, cho, gui) {
+    var theo = {}, me = this, doi = false;
+    rows.forEach(function (r) { var k = r.c + ':' + r.id; if (cho[k] || (gui[k] && gui[k] === r.at)) return; (theo[r.c] = theo[r.c] || []).push(r); });
+    Object.keys(theo).forEach(function (col) {
+      if (col === 'mistakes') {
+        var o = me.mkLoad(), truoc = JSON.stringify(o);
+        theo[col].forEach(function (r) { if (r.d) o[r.id] = r.d; else delete o[r.id]; });
+        if (JSON.stringify(o) !== truoc) { gSet('mistakes', o, me.pk); doi = true; }
+        return;
+      }
+      var ds = gGet(col, [], me.pk), map = {}, cu = JSON.stringify(ds);
+      ds.forEach(function (x) { map[x.id] = x; });
+      theo[col].forEach(function (r) { if (r.d) map[r.id] = Object.assign({}, r.d, { id: r.id, owner: me.uid }); else delete map[r.id]; });
+      ds = Object.keys(map).map(function (k) { return map[k]; }).sort(function (a, b) { return String(a.at || '').localeCompare(String(b.at || '')); });
+      if (col === 'progress') { var co = {}; ds = ds.filter(function (x) { if (co[x.key]) return false; co[x.key] = 1; return true; }); }
+      if (col === 'results') ds = gonBai(ds);
+      if (JSON.stringify(ds) !== cu) { gSet(col, ds, me.pk); doi = true; }
+    });
+    return doi;
+  };
+  CP.leaderboard = async function (lop, truoc) { return this.goi('GET', '/v1/xep-hang?lop=' + (Number(lop) || 0) + (truoc ? '&tuan=truoc' : '')); };
+  CP.doiMatKhau = async function (cu, moi) {
+    var u = this.phien.user.username; ktMatKhau(moi, u);
+    return this.goi('POST', '/v1/doi-mat-khau', { cu: await dinhDanh(u, cu), moi: await dinhDanh(u, moi) });
+  };
+  CP.xoaTaiKhoan = async function (pw) { await this.goi('POST', '/v1/xoa-tai-khoan', { key: await dinhDanh(this.phien.user.username, pw) }); lsDel(TK); await this.clearLocal(); };
+  CP.xuat = function () {
+    var pk = this.pk, o = { trang: 'Bảng Xanh', xuatLuc: nowIso(), taiKhoan: this.phien.user };
+    PRIVATE.forEach(function (c) { o[c] = gGet(c, [], pk); }); o.soLoiSai = this.mkLoad(); return o;
+  };
+  /* Đưa kết quả học lúc chưa có tài khoản vào tài khoản */
+  CP.nhanTuKhach = async function () {
+    var me = this, q = gGet('q', {}, this.pk), t = Date.now(), n = 0, kh = new PublicStore(null);
+    PRIVATE.forEach(function (col) {
+      var ds = gGet(col, []), co = {}, dich = gGet(col, [], me.pk);
+      dich.forEach(function (x) { co[col === 'progress' || col === 'badges' ? x.key : x.id] = 1; });
+      ds.forEach(function (x) { if (co[col === 'progress' || col === 'badges' ? x.key : x.id]) return; x.owner = me.uid; dich.push(x); q[col + ':' + x.id] = Date.parse(x.updatedAt || x.at) || t; n++; });
+      dich.sort(function (a, b) { return String(a.at || '').localeCompare(String(b.at || '')); });
+      gSet(col, col === 'results' ? gonBai(dich) : dich, me.pk);
+    });
+    var lk = kh.mkLoad(), lm = this.mkLoad(); Object.keys(lk).forEach(function (id) { if (!lm[id]) { lm[id] = lk[id]; q['mistakes:' + id] = t; n++; } }); gSet('mistakes', lm, this.pk);
+    gSet('q', q, this.pk);
+    await kh.clearLocal(); lsDel('bx_mistakes');
+    return n;
+  };
+  function demKhach() { var n = {}; PRIVATE.forEach(function (c) { n[c] = gGet(c, []).length; }); return n; }
+  async function moTaiKhoan(j) { var p = { token: j.token, user: j.user }; lsSet(TK, JSON.stringify(p)); return new CloudStore(p); }
+  var Cloud = {
+    bat: function () { return /^https?:\/\//.test(diaChi()); },
+    coPhien: function () { return !!phienLuu(); },
+    boPhien: function () { lsDel(TK); },
+    demKhach: demKhach, ktMatKhau: ktMatKhau,
+    dangNhap: async function (u, pw) { return moTaiKhoan(await goi('POST', '/v1/dang-nhap', { username: u, key: await dinhDanh(u, pw) })); },
+    dangKi: async function (d) {
+      ktMatKhau(d.password, d.username);
+      var j = await goi('POST', '/v1/dang-ki', { username: d.username, nick: d.nick, grade: d.grade, showRank: !!d.showRank, consent: !!d.consent, key: await dinhDanh(d.username, d.password) });
+      return { store: await moTaiKhoan(j), ma: j.maKhoiPhuc };
+    },
+    khoiPhuc: async function (d) {
+      ktMatKhau(d.password, d.username);
+      var j = await goi('POST', '/v1/khoi-phuc', { username: d.username, ma: d.ma, key: await dinhDanh(d.username, d.password) });
+      return { store: await moTaiKhoan(j), ma: j.maKhoiPhuc };
+    }
+  };
   PublicStore.prototype.upload = async function () { throw err('Chỉ giáo viên mới tải tệp lên được.'); };
 
   /* ---------------- Chọn chế độ ---------------- */
   async function detect() {
-    if (CFG.edition === 'public') return new PublicStore(null);
+    if (CFG.edition === 'public') { var p = Cloud.bat() && phienLuu(); return p ? new CloudStore(p) : new PublicStore(null); }
     if (location.protocol === 'file:') return new LocalStore();
     try {
       var ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
@@ -436,5 +603,5 @@
     } catch (e) { /* không có máy chủ */ }
     return CFG.edition === 'demo' ? new LocalStore() : new PublicStore(null);
   }
-  window.BXStore = { detect: detect, DEFAULT_SETTINGS: DEFAULT_SETTINGS, allBankQuestions: allBankQuestions, uid: uid, PublicStore: PublicStore, LocalStore: LocalStore };
+  window.BXStore = { detect: detect, DEFAULT_SETTINGS: DEFAULT_SETTINGS, allBankQuestions: allBankQuestions, uid: uid, PublicStore: PublicStore, CloudStore: CloudStore, Cloud: Cloud, LocalStore: LocalStore };
 })();

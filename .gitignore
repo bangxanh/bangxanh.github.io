@@ -8,3 +8,9 @@ site/hinh/
 __pycache__/
 *.pyc
 site/404.html
+site/gioi-thieu.html
+site/chinh-sach.html
+site/cai-dat.html
+site/to-roi.html
+site/qr.svg
+site/sitemap.txt
