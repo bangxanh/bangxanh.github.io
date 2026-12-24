@@ -1,44 +1,33 @@
-# Bảng Xanh – bản công khai (GitHub Pages, miễn phí)
+# Bảng Xanh
 
-**Địa chỉ trang: https://bangxanh.github.io**
+**https://bangxanh.github.io** – trang học miễn phí lớp 1 đến lớp 12 theo SGK Kết nối tri thức với cuộc sống. Không quảng cáo, không bắt buộc tài khoản.
 
-Bản này đưa trang học tập lên Internet **miễn phí, chạy 24/7, ai cũng vào học được không cần tài khoản**, Google tìm thấy được, và **tự cập nhật tin giáo dục mỗi 3 giờ**.
+## Các phần của hệ thống
 
-## Có gì trong trang (bản 1.2)
+| Phần | Nằm ở đâu | Cập nhật thế nào |
+|---|---|---|
+| Trang web | `site/`, chạy trên GitHub Pages | Đẩy lên `main` là tự xuất bản sau khoảng 1 phút |
+| Bài học (2.319 bài) | `noi-dung/bai/`, cách soạn ở `noi-dung/bai/HUONG-DAN.md` | Như trên |
+| Thông báo, tài liệu, đề thi | `site/data/site-data.json` | Sửa trực tiếp trên GitHub (biểu tượng bút chì) |
+| Tin giáo dục | `site/data/news.json` | Tự cập nhật mỗi 3 giờ |
+| Tài khoản, thành tích | `worker/may-chu/`, chạy trên Cloudflare | Cloudflare tự triển khai khi thư mục đổi. Xem `worker/may-chu/HUONG-DAN-MAY-CHU.md` |
+| Trợ lý AI | `worker/`, chạy trên Cloudflare | Xem `worker/HUONG-DAN-AI.md` |
+| Ứng dụng Android, iOS | `app/` | GitHub tự dựng khi thư mục đổi. Xem `app/README.md` |
 
-- **Học theo từng bài** đúng danh mục SGK Kết nối tri thức: mục tiêu, lý thuyết trọng tâm, ví dụ giải mẫu từng bước, ghi nhớ, luyện tập **chấm và chữa ngay từng câu**, bài tự luận có đáp án mẫu và tiêu chí tự chấm.
-- **Tài liệu theo lớp – môn**: sổ tay kiến thức và phiếu bài tập có đáp án (in hoặc lưu PDF), liên kết SGK điện tử miễn phí.
-- **Sổ lỗi sai**: câu làm sai được lưu lại để luyện lại.
-- **Trợ lý AI** (đang chờ bật): xem `worker/HUONG-DAN-AI.md`.
-- Nội dung bài học nằm ở `noi-dung/bai/` – cách soạn xem `noi-dung/bai/HUONG-DAN.md`.
+Gắn tên miền riêng: xem `TEN-MIEN.md`.
 
-## Cách đưa lên mạng (khoảng 10 phút, làm một lần)
+## Mã giao diện
 
-1. Tạo tài khoản tại **github.com** (miễn phí) nếu chưa có.
-2. Bấm **New repository** → đặt tên, ví dụ `bang-xanh` → chọn **Public** → **Create repository**.
-3. Trong trang kho vừa tạo, bấm **uploading an existing file**, kéo **toàn bộ nội dung** thư mục này (gồm cả thư mục ẩn `.github`) vào rồi bấm **Commit changes**.
-   - Nếu trình duyệt không kéo được thư mục `.github`: bấm **Add file → Create new file**, gõ tên `.github/workflows/xuat-ban.yml`, dán nội dung tệp cùng tên trong thư mục này, rồi **Commit**.
-4. Vào **Settings → Pages → Build and deployment → Source**, chọn **GitHub Actions**.
-5. Vào thẻ **Actions** → chọn **Xuat ban va cap nhat** → **Run workflow**. Sau 1–2 phút, trang có địa chỉ dạng `https://ten-tai-khoan.github.io/bang-xanh/`.
+- `site/js/app.js`: khung trang, điều hướng. `trang-chu.js`: trang chủ, tìm kiếm, chia sẻ. `lessons.js`: bài học, tài liệu in, sổ lỗi sai. `quiz.js`: làm bài, chấm điểm. `thanh-tich.js`: phấn, học bạ, hoa thưởng, xếp hạng. `tai-khoan.js`: đăng nhập, hồ sơ, quản lí. `store.js`: lưu dữ liệu trên máy và đồng bộ tài khoản.
+- `site/css/app.css`: kiểu dáng. `site/config.js`: địa chỉ các máy chủ.
+- `scripts/build-lessons.js`, `scripts/build-seo.js`, `scripts/trang-tinh.js`: dựng dữ liệu bài học, các trang cho Google, trang giới thiệu, chính sách, tờ rơi, mã QR.
 
-Từ đó GitHub tự chạy lại mỗi 3 giờ để lấy tin giáo dục mới và xuất bản lại trang.
+Sửa tệp trong `site/js` hoặc `site/css` thì tăng số phiên bản `?v=` trong `site/index.html` và `CACHE` trong `site/sw.js`, để máy của học sinh nhận bản mới.
 
-## Cho Google tìm thấy nhanh hơn
+## Xem thử trên máy
 
-Vào **search.google.com/search-console** → thêm địa chỉ trang → xác minh → mục **Sơ đồ trang web (Sitemaps)** gửi `sitemap.xml`. Trang đã có sẵn 60 trang học liệu theo lớp – môn để Google lập chỉ mục.
-
-## Thêm nội dung
-
-Mở tệp `site/data/site-data.json` trên GitHub (biểu tượng cây bút để sửa):
-- `news`: thông báo trên trang chủ
-- `docs`: tài liệu (đường liên kết hoặc văn bản)
-- `lessons`: bài giảng theo lớp – môn
-- `exams`: đề luyện thi (danh sách mã câu hỏi `qids`)
-- `questions`: câu hỏi bổ sung
-
-Sau khi lưu (Commit), trang tự xuất bản lại; học sinh đang mở trang sẽ thấy thông báo "Trang vừa có tài liệu mới" trong vòng 5 phút.
-
-## Lưu ý
-
-- GitHub tạm dừng lịch chạy tự động nếu kho không có hoạt động trong 60 ngày. Quy trình này tự lưu tin mới vào kho mỗi lần chạy nên lịch luôn được giữ hoạt động; nếu thấy tin không còn cập nhật, vào thẻ **Actions** bấm **Enable workflow**.
-- Bản công khai không có tài khoản: tiến độ và điểm của học sinh lưu trên thiết bị các em dùng. Muốn có tài khoản, đề thi chấm trên máy chủ, bảng xếp hạng và trang quản trị, dùng **bản máy chủ** (xem HUONG-DAN.md).
+```
+node scripts/build-lessons.js noi-dung/bai site
+node scripts/build-seo.js site https://bangxanh.github.io/
+cd site && python3 -m http.server 8080
+```
