@@ -195,7 +195,7 @@ L Các ngành::Hãng nổi tiếng: Toyota, Honda, Sony, Panasonic; phân bố c
 M Công nghiệp Nhật Bản phân bố chủ yếu ở ven biển phía đông vì|thuận lợi nhập nguyên liệu, xuất sản phẩm bằng đường biển;nhiều mỏ than;khí hậu lạnh;ít dân|Nghèo khoáng sản nên phụ thuộc nhập khẩu.
 S Thủ đô, trung tâm kinh tế lớn nhất của Nhật Bản là thành phố nào?|Tô-ky-ô / Tokyo|Siêu đô thị hàng đầu thế giới.
 B 17|Đất rộng, người đông, đông và tây là hai thế giới tự nhiên khác biệt.
-K Diện tích=khoảng 9,6 triệu km²=🗺️;Miền Đông=đồng bằng, gió mùa, dân đông=🌾;Miền Tây=núi, cao nguyên, hoang mạc, khô hạn=🏜️;Sông=Hoàng Hà, Trường Giang=🌊;Dân cư=khoảng 1,4 tỉ, bắt đầu giảm từ 2022, già hóa=👥;Chính sách dân số=một con (đến 2015), nay cho phép ba con=👨‍👩‍👧‍👦
+K Diện tích=khoảng 9,6 triệu km²=🗺️;Miền Đông=đồng bằng, gió mùa, dân đông=🌾;Miền Tây=núi, cao nguyên, hoang mạc, khô hạn=🏜️;Sông=Hoàng Hà, Trường Giang=🌊;Dân cư=khoảng 1,4 tỉ, bắt đầu giảm từ 2022, già hóa=👥;Chính sách dân số=một con (đến 2015), nay cho phép ba con=👨‍👩‍👧
 L Tự nhiên::Ranh giới khoảng kinh tuyến **105°Đ** chia miền Đông và miền Tây
 L Dân cư, xã hội::Trên 90% dân tập trung ở **miền Đông**; người Hán chiếm trên 90%
 M Dân cư Trung Quốc tập trung chủ yếu ở miền Đông vì|đồng bằng rộng, khí hậu thuận lợi, kinh tế phát triển;nhiều hoang mạc;núi cao;ít sông|Miền Tây khắc nghiệt.
@@ -229,7 +229,7 @@ S Cạnh tranh trung thực, đúng pháp luật gọi là cạnh tranh gì? (c�
 B 2|Vì sao rét đậm giá áo ấm tăng, hết mùa lại giảm nửa giá?
 K Cung=lượng hàng người bán sẵn sàng bán ở mỗi mức giá, thời gian nhất định=📦;Cầu=lượng hàng người mua sẵn sàng mua ở mỗi mức giá=🛒;Nhân tố ảnh hưởng cung=giá cả, chi phí, công nghệ, số người bán, chính sách=🏭;Nhân tố ảnh hưởng cầu=giá cả, thu nhập, thị hiếu, hàng thay thế, dân số=👥;Quan hệ=cung > cầu: giá giảm; cung < cầu: giá tăng; bằng nhau: giá ổn định=⚖️
 L Quan hệ giá – cung – cầu::Giá tăng: cung **tăng**, cầu **giảm**; giá giảm thì ngược lại
-D dothi([('Cung','2+0.5*x',0,8,'#2f6fdf'),('Cầu','8-0.75*x',0,8,'#c93a58')],(-1,9),(-1,9),'Lượng','Giá')|Điểm cân bằng là giao điểm của đường cung và đường cầu
+D dothi([('1+0.6*x','Cung','lam'),('7-0.6*x','Cầu','do')],0,9,-1,8,[(5,4,'E')])|Trục ngang: lượng hàng; trục đứng: giá. E là điểm cân bằng cung – cầu
 L Vận dụng::Người bán: thu hẹp khi giá giảm; người mua: mua khi **cung > cầu**
 M Khi cung nhỏ hơn cầu thì giá cả thường|tăng;giảm;không đổi;bằng 0|Hàng khan hiếm.
 M Mùa vải thiều bội thu, lượng vải bán ra nhiều hơn nhu cầu thì|giá vải giảm;giá vải tăng;giá không đổi;cầu bằng 0|Cung lớn hơn cầu.
@@ -311,7 +311,7 @@ M Theo quy định, công dân đủ bao nhiêu tuổi có quyền ứng cử đ
 S Ngày bầu cử, một công dân tròn 18 tuổi thì có quyền gì: bầu cử hay ứng cử?|bầu cử|Ứng cử cần đủ 21 tuổi.
 B 14|Quyền lên tiếng khi lợi ích bị xâm phạm hoặc khi thấy điều sai trái.
 K Khiếu nại=đề nghị xem xét lại quyết định, hành vi hành chính trái luật xâm phạm quyền của mình=📝;Tố cáo=báo về hành vi vi phạm pháp luật gây thiệt hại cho bất kì ai=📢;Người khiếu nại=cá nhân, tổ chức có quyền lợi bị xâm phạm trực tiếp=👤;Người tố cáo=chỉ cá nhân=🙋;Nghĩa vụ=trung thực, đúng người, đúng cơ quan, không vu khống=⚖️
-L So sánh khiếu nại và tố cáo::
+L So sánh khiếu nại và tố cáo::Khác nhau về **đối tượng, mục đích, chủ thể**
 D bang(['','Khiếu nại','Tố cáo'],[['Đối tượng','quyết định, hành vi hành chính','mọi hành vi vi phạm pháp luật'],['Mục đích','khôi phục quyền lợi của mình','ngăn chặn hành vi vi phạm'],['Chủ thể','cá nhân, tổ chức','cá nhân']],rong=[110,240,250],co=15)|Phân biệt khiếu nại và tố cáo
 L Ý nghĩa::Bảo vệ quyền công dân, **giám sát** cơ quan nhà nước
 M Phát hiện cơ sở sản xuất thuốc giả, công dân thực hiện quyền|tố cáo;khiếu nại;bầu cử;kinh doanh|Hành vi vi phạm pháp luật.
