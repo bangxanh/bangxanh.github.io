@@ -310,15 +310,17 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url), origin = req.headers.get('Origin') || '';
     const ds = String(env.ALLOWED_ORIGINS || '').split(',').map((s) => s.trim()).filter(Boolean).concat(NGUON);
-    const okNguon = ds.includes(origin);
+    /* Phiên nằm trong tiêu đề Authorization, không dùng cookie, nên trang lạ không thể mượn phiên của người dùng.
+       Kiểm tra nguồn là lớp bảo vệ thêm; yêu cầu đọc (GET) có trình duyệt không gửi Origin thì vẫn trả lời. */
+    const okNguon = ds.includes(origin), doc = !origin && (req.method === 'GET' || req.method === 'OPTIONS');
     const H = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer', 'Vary': 'Origin' };
-    if (okNguon) Object.assign(H, { 'Access-Control-Allow-Origin': origin, 'Access-Control-Allow-Methods': 'GET, POST, PUT, OPTIONS', 'Access-Control-Allow-Headers': 'Authorization, Content-Type', 'Access-Control-Max-Age': '86400' });
+    if (okNguon || doc) Object.assign(H, { 'Access-Control-Allow-Origin': okNguon ? origin : '*', 'Access-Control-Allow-Methods': 'GET, POST, PUT, OPTIONS', 'Access-Control-Allow-Headers': 'Authorization, Content-Type', 'Access-Control-Max-Age': '86400' });
     const tra = (o, ma) => new Response(JSON.stringify(o), { status: ma || 200, headers: H });
-    if (req.method === 'OPTIONS') return new Response(null, { status: okNguon ? 204 : 403, headers: H });
+    if (req.method === 'OPTIONS') return new Response(null, { status: okNguon || doc ? 204 : 403, headers: H });
     try {
       const ten = req.method + ' ' + url.pathname, f = Object.prototype.hasOwnProperty.call(TT, ten) ? TT[ten] : null;
       if (!f) return tra({ error: 'Không có địa chỉ này.' }, 404);
-      if (ten !== 'GET /v1/suc-khoe' && !okNguon) return tra({ error: 'Nguồn truy cập không được phép.' }, 403);
+      if (ten !== 'GET /v1/suc-khoe' && !okNguon && !doc) return tra({ error: 'Nguồn truy cập không được phép.' }, 403);
       let b = {};
       if (req.method !== 'GET') {
         if (!/^application\/json/.test(req.headers.get('Content-Type') || '')) return tra({ error: 'Yêu cầu không hợp lệ.' }, 415);
