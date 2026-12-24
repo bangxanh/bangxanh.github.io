@@ -117,21 +117,29 @@ def gan(n, k=3, lo=0, buoc=(1, 2, 10, 5, 3)):
     return o[:k]
 
 
+def khoa(l, dem):
+    """khóa của dòng tiêu đề bài: số bài; "t1", "t2"… cho Chủ đề/Chuyên đề không đánh số (theo thứ tự trong tệp); "c2" cho Chuyên đề 2"""
+    m = re.match(r'^### (?:Bài|Unit|Chủ đề|Tiết) (\S+?)[.:]\s*(.*)$', l)
+    if m: return m.group(1), m.group(2).strip()
+    m = re.match(r'^### (?:Chủ đề|Chuyên đề)\. (.*)$', l)
+    if m: dem[0] += 1; return 't%d' % dem[0], m.group(1).strip()
+    m = re.match(r'^### Chuyên đề (\d+)\. (.*)$', l)
+    return ('c' + m.group(1), m.group(2).strip()) if m else (None, None)
 def ghi(tep, bai, dung=None, sach=None):
     """bai: {số bài (chuỗi) hoặc nguyên văn tên bài: Bai}; dung(so) nếu cần tên tệp hình riêng"""
     p = os.path.join(ROOT, 'bai', tep + '.txt'); lines = open(p, encoding='utf-8').read().split('\n'); n = bo = 0; cur = None
-    out = []; i = 0; con = dict(bai)
+    out = []; i = 0; con = dict(bai); dem = [0]
     while i < len(lines):
         l = lines[i]; out.append(l); i += 1
         if l.startswith('# '): cur = l.split('|')[-1].strip()
-        m = re.match(r'^### (?:Bài|Unit|Chủ đề|Tiết) (\S+?)[.:]', l)
-        if not m or (sach and cur != sach) or m.group(1) not in con: continue
+        so = khoa(l, dem)[0]
+        if not so or (sach and cur != sach) or so not in con: continue
         j = i
         while j < len(lines) and not re.match(r'^#{1,3} ', lines[j]): j += 1
         body = [x for x in lines[i:j] if x.strip()]
-        k = con.pop(m.group(1))
+        k = con.pop(so)
         if body and not body[0].startswith('// @soan'): bo += 1; continue
-        out += k.txt(tep, (dung(m.group(1)) if dung else 'b' + m.group(1))) + ['']; i = j; n += 1
+        out += k.txt(tep, (dung(so) if dung else 'b' + so)) + ['']; i = j; n += 1
     if con: raise SystemExit('Không thấy bài %s trong %s' % (list(con), tep))
     open(p + '.tmp', 'w', encoding='utf-8').write('\n'.join(out)); os.replace(p + '.tmp', p)
     print('%s: ghi %d bài, giữ nguyên %d bài soạn tay' % (tep, n, bo))

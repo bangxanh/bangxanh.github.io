@@ -2,16 +2,667 @@
 # 12 | khxh | Địa lí 12
 ## Địa lí tự nhiên Việt Nam
 ### Chủ đề. Vị trí địa lí và phạm vi lãnh thổ
+// @soan
+> Vì sao cùng vĩ độ với Tây Á, Bắc Phi khô hạn mà Việt Nam lại xanh tươi quanh năm? Câu trả lời nằm ở vị trí địa lí.
+MT: Nắm được: đặc điểm vị trí địa lí; phạm vi lãnh thổ; ảnh hưởng của vị trí địa lí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đặc điểm vị trí địa lí
+- Giáp **Trung Quốc** (bắc), **Lào và Cam-pu-chia** (tây), **Biển Đông** (đông, nam). Phần đất liền kéo dài từ khoảng **8°34′B đến 23°23′B**, từ khoảng **102°09′Đ đến 109°28′Đ**
+- Nằm hoàn toàn trong **vùng nội chí tuyến** bán cầu Bắc, trong khu vực **gió mùa châu Á**, giáp Biển Đông rộng lớn
+- Từ 1/7/2025, cả nước có **34 đơn vị hành chính cấp tỉnh**, trong đó **21** tỉnh, thành phố giáp biển
+LT: 2. Phạm vi lãnh thổ
+- Vùng đất gồm đất liền và hàng nghìn **đảo, quần đảo**; bờ biển dài **3 260 km**
+- Vùng biển gồm: **nội thủy; lãnh hải (12 hải lí); tiếp giáp lãnh hải (đến 24 hải lí); đặc quyền kinh tế (200 hải lí); thềm lục địa**
+HINH: 12-khxh/bt1-1.svg | Các bộ phận của vùng biển Việt Nam
+LT: 3. Ảnh hưởng của vị trí địa lí
+- **Tự nhiên**: thiên nhiên nhiệt đới ẩm gió mùa, sinh vật phong phú, khoáng sản đa dạng; phân hóa Bắc – Nam, Đông – Tây; nhiều thiên tai
+- **Kinh tế – xã hội, quốc phòng an ninh**: thuận lợi giao lưu, hội nhập, phát triển kinh tế biển; vị trí chiến lược quan trọng
+LT: 4. Ghi nhớ nhanh
+- **Vị trí**: rìa đông bán đảo Đông Dương, gần trung tâm Đông Nam Á.
+- **Vùng đất**: diện tích khoảng 331 nghìn km², hơn 5 000 km biên giới trên đất liền.
+- **Vùng biển**: khoảng 1 triệu km², gồm 5 bộ phận.
+- **Vùng trời**: khoảng không gian trên lãnh thổ.
+- **Hoàng Sa, Trường Sa**: hai quần đảo xa bờ thuộc chủ quyền Việt Nam.
+- **Múi giờ**: số 7 (UTC + 7).
+HINH: 12-khxh/bt1-2.svg | Tóm tắt bằng hình: Vị trí, Vùng đất, Vùng biển, Vùng trời, Hoàng Sa, Trường Sa, Múi giờ.
+DB: Dạng 1. Tính khoảng cách theo múi giờ, kinh độ
+- 1 múi giờ ứng với 15° kinh tuyến; đi về phía đông giờ tăng, về phía tây giờ giảm
+- Việt Nam ở múi giờ số 7: giờ Việt Nam = giờ quốc tế (UTC) + 7
+DB: Dạng 2. Giải thích ảnh hưởng của vị trí địa lí
+- Nêu đặc điểm vị trí (nội chí tuyến, gió mùa, giáp biển)
+- Chỉ ra hệ quả tự nhiên tương ứng
+- Liên hệ thuận lợi, khó khăn cho kinh tế – xã hội
+VD: Vì sao thiên nhiên nước ta khác hẳn các nước cùng vĩ độ ở Tây Á, Bắc Phi?
+B: Tây Á, Bắc Phi chịu áp cao chí tuyến, gió Tín phong khô nên hình thành hoang mạc.
+B: Việt Nam nằm trong khu vực gió mùa châu Á, có gió mùa hạ mang mưa.
+B: Biển Đông cung cấp nguồn ẩm dồi dào cho các khối khí đi qua.
+KQ: Nhờ gió mùa và Biển Đông, nước ta có thiên nhiên ẩm, xanh tốt quanh năm.
+GN: Vị trí: rìa đông bán đảo Đông Dương, gần trung tâm Đông Nam Á.
+GN: Vùng đất: diện tích khoảng 331 nghìn km², hơn 5 000 km biên giới trên đất liền.
+GN: Vùng biển: khoảng 1 triệu km², gồm 5 bộ phận.
+Q: mc | Nước ta nằm hoàn toàn trong vùng nội chí tuyến nên
+A) khí hậu có bốn mùa rõ rệt
+B) có nền nhiệt cao, tổng số giờ nắng nhiều *
+C) thường xuyên có tuyết rơi
+D) mưa quanh năm không có mùa khô
+E: Mặt Trời lên thiên đỉnh hai lần trong năm ở mọi nơi.
+Q: mc | Vùng biển mà ở đó Nhà nước ta có chủ quyền hoàn toàn về kinh tế nhưng tàu thuyền nước ngoài vẫn được tự do hàng hải là
+A) nội thủy
+B) lãnh hải
+C) vùng đặc quyền kinh tế *
+D) vùng tiếp giáp lãnh hải
+E: Rộng 200 hải lí tính từ đường cơ sở.
+Q: mc | Thiên nhiên nước ta chịu ảnh hưởng sâu sắc của biển chủ yếu do
+A) giáp Biển Đông, lãnh thổ hẹp ngang *
+B) có nhiều đồi núi thấp
+C) nằm ở bán cầu Bắc
+D) có nhiều sông lớn
+E: Biển tăng cường độ ẩm cho các khối khí.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Vùng trời | khoảng không gian trên lãnh thổ
+2) Múi giờ | số 7 (UTC + 7)
+3) Vị trí | rìa đông bán đảo Đông Dương, gần trung tâm Đông Nam Á
+4) Vùng đất | diện tích khoảng 331 nghìn km², hơn 5 000 km biên giới trên đất liền
+5) Vùng biển | khoảng 1 triệu km², gồm 5 bộ phận
+E: Vùng trời – khoảng không gian trên lãnh thổ; Múi giờ – số 7 (UTC + 7); Vị trí – rìa đông bán đảo Đông Dương, gần trung tâm Đông Nam Á; Vùng đất – diện tích khoảng 331 nghìn km², hơn 5 000 km biên giới trên đất liền; Vùng biển – khoảng 1 triệu km², gồm 5 bộ phận.
+Q: tf | Cho thông tin: Nước ta nằm ở rìa đông bán đảo Đông Dương, trong vùng nội chí tuyến và khu vực gió mùa châu Á.
+a) Nước ta có khí hậu nhiệt đới, nền nhiệt cao | Đ
+b) Biển Đông làm khí hậu nước ta ẩm hơn các nước cùng vĩ độ ở Tây Á | Đ
+c) Mọi nơi ở nước ta đều có khí hậu giống nhau | S
+d) Nước ta ít chịu ảnh hưởng của thiên tai | S
+E: Khí hậu phân hóa đa dạng, nhiều bão, lũ, hạn hán.
+Q: sa | Khi ở Luân Đôn (múi giờ 0) là 8 giờ thì ở Việt Nam là mấy giờ cùng ngày?
+ANS: 15
+E: 8 + 7 = 15 (giờ).
+Q: sa | Lãnh hải nước ta rộng bao nhiêu hải lí tính từ đường cơ sở?
+ANS: 12
+E: Ranh giới ngoài của lãnh hải là biên giới quốc gia trên biển.
+TL: Phân tích ảnh hưởng của vị trí địa lí đến tự nhiên nước ta.
+MAU: Quy định thiên nhiên mang tính nhiệt đới ẩm gió mùa.
+MAU: Giàu khoáng sản, sinh vật do ở nơi tiếp giáp các vành đai sinh khoáng, luồng di cư sinh vật.
+MAU: Tạo sự phân hóa Bắc – Nam, Đông – Tây, đất liền – biển.
+MAU: Khó khăn: bão, lũ, hạn hán.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Chủ đề. Thiên nhiên nhiệt đới ẩm gió mùa
+// @soan
+> Nắng nhiều, mưa nhiều, gió đổi chiều theo mùa: đó là “chữ kí” của thiên nhiên Việt Nam.
+MT: Nắm được: khí hậu nhiệt đới ẩm gió mùa; các thành phần tự nhiên khác; ảnh hưởng đến sản xuất và đời sống.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khí hậu nhiệt đới ẩm gió mùa
+- **Tính nhiệt đới**: tổng bức xạ lớn, cân bằng bức xạ dương quanh năm. **Tính ẩm**: mưa nhiều, cân bằng ẩm luôn dương
+- **Gió mùa mùa đông** (chủ yếu ảnh hưởng miền Bắc): nửa đầu mùa lạnh khô, nửa sau lạnh ẩm, có mưa phùn
+- **Gió mùa mùa hạ**: đầu mùa gây mưa cho Nam Bộ, Tây Nguyên và gió phơn khô nóng cho ven biển Trung Bộ; giữa và cuối mùa gây mưa cho cả nước cùng dải hội tụ nhiệt đới
+HINH: 12-khxh/bt2-1.svg | So sánh hai mùa gió chính ở nước ta
+LT: 2. Các thành phần tự nhiên khác
+- **Địa hình**: xâm thực mạnh ở đồi núi, bồi tụ nhanh ở đồng bằng hạ lưu
+- **Sông ngòi**: hơn 2 300 sông dài trên 10 km; tổng lượng nước khoảng 839 tỉ m³/năm; tổng lượng phù sa khoảng 200 triệu tấn/năm
+- **Đất** fe-ra-lit; **sinh vật**: rừng nhiệt đới ẩm gió mùa phát triển trên đất fe-ra-lit
+LT: 3. Ảnh hưởng đến sản xuất và đời sống
+- Thuận lợi: phát triển nền **nông nghiệp nhiệt đới**, thâm canh, tăng vụ. Khó khăn: thiên tai, sâu bệnh, độ ẩm cao khó bảo quản máy móc, nông sản
+LT: 4. Ghi nhớ nhanh
+- **Nhiệt đới**: nhiệt độ trung bình năm trên 20 °C, 1 400 – 3 000 giờ nắng.
+- **Ẩm**: mưa 1 500 – 2 000 mm/năm, độ ẩm trên 80%.
+- **Gió mùa mùa đông**: tháng 11 – 4, hướng đông bắc, lạnh.
+- **Gió mùa mùa hạ**: tháng 5 – 10, hướng tây nam (Bắc Bộ: đông nam).
+- **Đất fe-ra-lit**: quá trình hình thành đất chủ yếu.
+- **Sông ngòi**: dày đặc, nhiều nước, giàu phù sa, theo mùa.
+HINH: 12-khxh/bt2-2.svg | Tóm tắt bằng hình: Nhiệt đới, Ẩm, Gió mùa mùa đông, Gió mùa mùa hạ, Đất fe-ra-lit, Sông ngòi.
+DB: Dạng 1. Tính biên độ nhiệt, nhiệt độ trung bình
+- Biên độ nhiệt năm = nhiệt độ tháng cao nhất − nhiệt độ tháng thấp nhất
+- Nhiệt độ trung bình năm = tổng nhiệt độ 12 tháng : 12
+DB: Dạng 2. Tính cân bằng ẩm
+- Cân bằng ẩm = lượng mưa − lượng bốc hơi
+- Dương: thừa ẩm; âm: thiếu ẩm
+VD: Vì sao Huế có mùa mưa lệch về thu đông?
+B: Đầu mùa hạ, gió tây nam gặp dãy Trường Sơn gây hiệu ứng phơn, thời tiết khô nóng.
+B: Từ tháng 8 – 12, địa hình đón gió đông bắc từ biển vào, kết hợp bão và dải hội tụ nhiệt đới gây mưa lớn.
+KQ: Mùa mưa ở ven biển Trung Bộ lùi về thu đông (khoảng tháng 8/9 đến tháng 12/1).
+GN: Nhiệt đới: nhiệt độ trung bình năm trên 20 °C, 1 400 – 3 000 giờ nắng.
+GN: Ẩm: mưa 1 500 – 2 000 mm/năm, độ ẩm trên 80%.
+GN: Gió mùa mùa đông: tháng 11 – 4, hướng đông bắc, lạnh.
+Q: mc | Gió mùa mùa đông ở miền Bắc nửa sau mùa đông có tính chất
+A) lạnh, khô
+B) nóng, khô
+C) lạnh, ẩm *
+D) nóng, ẩm
+E: Khối khí đi vòng qua biển nên được tăng ẩm, gây mưa phùn.
+Q: mc | Gió phơn Tây Nam khô nóng hoạt động mạnh nhất ở
+A) Đồng bằng sông Cửu Long
+B) Đông Nam Bộ
+C) Tây Nguyên
+D) đồng bằng ven biển Bắc Trung Bộ *
+E: Gió vượt dãy Trường Sơn trở nên khô nóng.
+Q: mc | Quá trình hình thành đất đặc trưng ở vùng đồi núi nước ta là
+A) mặn hóa
+B) phèn hóa
+C) glây hóa
+D) fe-ra-lit *
+E: Nhiệt ẩm cao, phong hóa mạnh, tích tụ ô-xít sắt và nhôm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ẩm | mưa 1 500 – 2 000 mm/năm, độ ẩm trên 80%
+2) Gió mùa mùa hạ | tháng 5 – 10, hướng tây nam (Bắc Bộ: đông nam)
+3) Sông ngòi | dày đặc, nhiều nước, giàu phù sa, theo mùa
+4) Gió mùa mùa đông | tháng 11 – 4, hướng đông bắc, lạnh
+5) Nhiệt đới | nhiệt độ trung bình năm trên 20 °C, 1 400 – 3 000 giờ nắng
+E: Ẩm – mưa 1 500 – 2 000 mm/năm, độ ẩm trên 80%; Gió mùa mùa hạ – tháng 5 – 10, hướng tây nam (Bắc Bộ: đông nam); Sông ngòi – dày đặc, nhiều nước, giàu phù sa, theo mùa; Gió mùa mùa đông – tháng 11 – 4, hướng đông bắc, lạnh; Nhiệt đới – nhiệt độ trung bình năm trên 20 °C, 1 400 – 3 000 giờ nắng.
+Q: tf | Về tính chất nhiệt đới ẩm gió mùa của khí hậu nước ta:
+a) Cân bằng bức xạ dương quanh năm | Đ
+b) Gió mùa mùa đông ảnh hưởng mạnh nhất ở miền Nam | S
+c) Gió mùa mùa hạ mang lại lượng mưa lớn | Đ
+d) Lượng mưa phân bố đều giữa các tháng trong năm | S
+E: Gió mùa đông suy yếu dần khi vào Nam; mưa theo mùa.
+Q: sa | Một trạm có nhiệt độ tháng cao nhất 26 °C, tháng thấp nhất 13 °C. Biên độ nhiệt năm là bao nhiêu °C?
+ANS: 13
+E: 26 − 13 = 13 (°C).
+Q: sa | Một địa điểm có lượng mưa 1 900 mm/năm, lượng bốc hơi 1 000 mm/năm. Tính cân bằng ẩm (mm).
+ANS: 900
+E: 1 900 − 1 000 = 900 (mm).
+TL: Chứng minh sông ngòi nước ta phản ánh khí hậu nhiệt đới ẩm gió mùa.
+MAU: Mạng lưới dày đặc do mưa nhiều, địa hình bị cắt xẻ.
+MAU: Nhiều nước, giàu phù sa do mưa lớn, xâm thực mạnh ở vùng núi.
+MAU: Chế độ nước theo mùa: mùa lũ ứng với mùa mưa, mùa cạn ứng với mùa khô.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Chủ đề. Sự phân hóa đa dạng của thiên nhiên
+// @soan
+> Tháng 1: Hà Nội rét căm, Cần Thơ vẫn nắng ấm. Thiên nhiên nước ta đổi thay theo ba chiều.
+MT: Nắm được: phân hóa Bắc – Nam; phân hóa Đông – Tây; phân hóa theo độ cao.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phân hóa Bắc – Nam
+- **Phần phía Bắc** (từ dãy Bạch Mã ra): nhiệt đới ẩm gió mùa có **mùa đông lạnh**; cảnh quan **rừng nhiệt đới gió mùa**
+- **Phần phía Nam** (từ dãy Bạch Mã vào): **cận xích đạo gió mùa**, nóng quanh năm, mưa – khô rõ rệt; cảnh quan **rừng cận xích đạo gió mùa**
+- Nguyên nhân chính: lãnh thổ kéo dài theo vĩ độ, ảnh hưởng của **gió mùa Đông Bắc**
+HINH: 12-khxh/bt3-1.svg | Càng vào Nam, tháng 1 càng ấm (số liệu trung bình nhiều năm)
+LT: 2. Phân hóa Đông – Tây
+- Vùng biển và thềm lục địa – vùng đồng bằng ven biển – vùng đồi núi
+- Do **hướng các dãy núi** và gió mùa: Đông Bắc lạnh hơn Tây Bắc (vùng thấp); Đông Trường Sơn mưa thu đông khi Tây Nguyên khô, và ngược lại
+LT: 3. Phân hóa theo độ cao
+- **Đai nhiệt đới gió mùa**: miền Bắc dưới 600 – 700 m, miền Nam lên đến 900 – 1 000 m
+- **Đai cận nhiệt đới gió mùa trên núi**: từ đó đến 2 600 m, mát mẻ
+- **Đai ôn đới gió mùa trên núi**: từ 2 600 m trở lên, chỉ có ở **Hoàng Liên Sơn**
+HINH: 12-khxh/bt3-2.svg | Ba đai cao ở nước ta
+LT: 4. Ba miền địa lí tự nhiên
+- **Bắc và Đông Bắc Bắc Bộ**; **Tây Bắc và Bắc Trung Bộ**; **Nam Trung Bộ và Nam Bộ**: khác nhau về địa hình, khí hậu, sông ngòi, sinh vật
+LT: 5. Ghi nhớ nhanh
+- **Bắc – Nam**: ranh giới là dãy Bạch Mã (khoảng 16°B).
+- **Đông – Tây**: vùng biển, đồng bằng ven biển, vùng đồi núi.
+- **Độ cao**: ba đai: nhiệt đới, cận nhiệt đới, ôn đới gió mùa trên núi.
+- **Miền Bắc**: có mùa đông lạnh, biên độ nhiệt lớn.
+- **Miền Nam**: nóng quanh năm, hai mùa mưa – khô.
+HINH: 12-khxh/bt3-3.svg | Tóm tắt bằng hình: Bắc – Nam, Đông – Tây, Độ cao, Miền Bắc, Miền Nam.
+DB: Dạng 1. Tính nhiệt độ theo độ cao
+- Lên cao 100 m, nhiệt độ không khí giảm trung bình 0,6 °C
+- Xuống núi theo hiệu ứng phơn (khô), nhiệt độ tăng khoảng 1 °C mỗi 100 m
+DB: Dạng 2. So sánh hai miền khí hậu
+- Nêu ranh giới
+- So sánh nhiệt độ trung bình, biên độ nhiệt, số tháng lạnh, mùa
+- Giải thích bằng vĩ độ và gió mùa
+VD: Ở chân núi (0 m) nhiệt độ là 28 °C. Tính nhiệt độ ở đỉnh núi cao 1 500 m cùng thời điểm.
+B: Độ chênh cao 1 500 m = 15 lần 100 m.
+B: Nhiệt độ giảm 15 · 0,6 = 9 (°C).
+B: 28 − 9 = 19 (°C).
+KQ: Khoảng 19 °C.
+GN: Bắc – Nam: ranh giới là dãy Bạch Mã (khoảng 16°B).
+GN: Đông – Tây: vùng biển, đồng bằng ven biển, vùng đồi núi.
+GN: Độ cao: ba đai: nhiệt đới, cận nhiệt đới, ôn đới gió mùa trên núi.
+Q: mc | Ranh giới tự nhiên giữa hai phần lãnh thổ phía Bắc và phía Nam nước ta là
+A) dãy Hoành Sơn
+B) dãy Hoàng Liên Sơn
+C) dãy Bạch Mã *
+D) sông Bến Hải
+E: Khoảng vĩ tuyến 16°B, ngăn gió mùa Đông Bắc.
+Q: mc | Đai ôn đới gió mùa trên núi chỉ có ở
+A) Trường Sơn Bắc
+B) Hoàng Liên Sơn *
+C) cao nguyên Lâm Viên
+D) cánh cung Đông Triều
+E: Chỉ nơi này cao trên 2 600 m với diện tích đáng kể.
+Q: mc | Biên độ nhiệt năm ở miền Bắc lớn hơn miền Nam chủ yếu do
+A) miền Bắc có nhiều sông
+B) miền Nam có mưa nhiều
+C) miền Nam gần biển hơn
+D) miền Bắc có mùa đông lạnh do gió mùa Đông Bắc *
+E: Nhiệt độ tháng lạnh nhất hạ thấp.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Độ cao | ba đai: nhiệt đới, cận nhiệt đới, ôn đới gió mùa trên núi
+2) Miền Nam | nóng quanh năm, hai mùa mưa – khô
+3) Đông – Tây | vùng biển, đồng bằng ven biển, vùng đồi núi
+4) Miền Bắc | có mùa đông lạnh, biên độ nhiệt lớn
+5) Bắc – Nam | ranh giới là dãy Bạch Mã (khoảng 16°B)
+E: Độ cao – ba đai: nhiệt đới, cận nhiệt đới, ôn đới gió mùa trên núi; Miền Nam – nóng quanh năm, hai mùa mưa – khô; Đông – Tây – vùng biển, đồng bằng ven biển, vùng đồi núi; Miền Bắc – có mùa đông lạnh, biên độ nhiệt lớn; Bắc – Nam – ranh giới là dãy Bạch Mã (khoảng 16°B).
+Q: tf | Về sự phân hóa thiên nhiên theo độ cao:
+a) Đai nhiệt đới gió mùa ở miền Nam lên cao hơn miền Bắc | Đ
+b) Đai cận nhiệt đới có khí hậu nóng quanh năm | S
+c) Đai ôn đới có ở cả miền Bắc và miền Nam | S
+d) Nguyên nhân chủ yếu là nhiệt độ, độ ẩm thay đổi theo độ cao | Đ
+E: Miền Nam nóng hơn nên đai nhiệt đới lên cao hơn.
+Q: sa | Ở mực nước biển nhiệt độ là 30 °C. Tính nhiệt độ ở độ cao 3 000 m (°C), biết lên cao 100 m giảm 0,6 °C.
+ANS: 12
+E: 30 − 30 · 0,6 = 12 (°C).
+Q: sa | Ở mực nước biển nhiệt độ là 30 °C. Tính nhiệt độ ở độ cao 500 m (°C), biết lên cao 100 m giảm 0,6 °C.
+ANS: 27
+E: 30 − 5 · 0,6 = 27 (°C).
+TL: So sánh thiên nhiên vùng núi Đông Bắc và Tây Bắc vào mùa đông.
+MAU: Đông Bắc: đón trực tiếp gió mùa Đông Bắc, mùa đông đến sớm, lạnh nhất nước.
+MAU: Tây Bắc: dãy Hoàng Liên Sơn chắn gió, vùng thấp ấm hơn, khô; vùng cao lạnh do độ cao.
+MAU: Nguyên nhân: hướng núi cánh cung (Đông Bắc) và hướng tây bắc – đông nam (Hoàng Liên Sơn).
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Địa lí dân cư
 ### Chủ đề. Dân số, lao động và việc làm
+// @soan
+> 102,3 triệu dân, cơ cấu dân số vàng nhưng đang già hóa nhanh: cơ hội và thách thức của Việt Nam.
+MT: Nắm được: đặc điểm dân số; lao động; vấn đề việc làm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đặc điểm dân số
+- Dân số **đông**, tăng chậm lại; đang trong thời kì **cơ cấu dân số vàng** và **già hóa nhanh**
+- Mật độ hơn 300 người/km², **phân bố chưa hợp lí** giữa đồng bằng – miền núi, thành thị – nông thôn
+- Chiến lược: duy trì mức sinh thay thế, giảm mất cân bằng giới tính khi sinh, thích ứng già hóa
+HINH: 12-khxh/bt4-1.svg | Quy mô dân số nước ta qua một số năm
+LT: 2. Lao động
+- Nguồn lao động **dồi dào**, cần cù, có kinh nghiệm; **chất lượng** đang nâng lên nhưng còn hạn chế về trình độ chuyên môn
+- Cơ cấu chuyển dịch: **giảm** nông – lâm – thủy sản, **tăng** công nghiệp – xây dựng và dịch vụ
+LT: 3. Vấn đề việc làm
+- Thất nghiệp thấp (2,22% năm 2025) nhưng **thiếu việc làm, lao động phi chính thức** còn nhiều
+- Giải pháp: đào tạo nghề, đa dạng hóa sản xuất, phát triển công nghiệp – dịch vụ, xuất khẩu lao động, phân bố lại dân cư
+LT: 4. Ghi nhớ nhanh
+- **Quy mô dân số**: khoảng 102,3 triệu người (2025), thứ 3 Đông Nam Á, thứ 16 thế giới.
+- **54 dân tộc**: người Kinh khoảng 85%.
+- **Già hóa dân số**: khoảng 14,5% dân số từ 60 tuổi trở lên (2025).
+- **Lao động**: 53,5 triệu người (2025).
+- **Mất cân bằng giới tính khi sinh**: ở mức cao, trên 110 bé trai/100 bé gái.
+- **Phân bố không đều**: đông ở đồng bằng, thưa ở miền núi.
+HINH: 12-khxh/bt4-2.svg | Tóm tắt bằng hình: Quy mô dân số, 54 dân tộc, Già hóa dân số, Lao động, Mất cân bằng giới tính khi sinh, Phân bố không đều.
+DB: Dạng 1. Tính mật độ dân số, tỉ lệ gia tăng
+- Mật độ dân số = số dân : diện tích (người/km²)
+- Tỉ lệ gia tăng tự nhiên (%) = (tỉ suất sinh thô − tỉ suất tử thô) : 10
+DB: Dạng 2. Tính tỉ lệ thất nghiệp
+- Tỉ lệ thất nghiệp = số người thất nghiệp : lực lượng lao động × 100%
+VD: Năm 2025 nước ta có khoảng 102,3 triệu người, diện tích khoảng 331,3 nghìn km². Tính mật độ dân số.
+B: Đổi: 102,3 triệu = 102 300 nghìn người.
+B: Mật độ = 102 300 : 331,3 ≈ 309 (người/km²).
+KQ: Khoảng 309 người/km², thuộc nhóm cao trên thế giới.
+GN: Quy mô dân số: khoảng 102,3 triệu người (2025), thứ 3 Đông Nam Á, thứ 16 thế giới.
+GN: 54 dân tộc: người Kinh khoảng 85%.
+GN: Già hóa dân số: khoảng 14,5% dân số từ 60 tuổi trở lên (2025).
+Q: mc | Đặc điểm nổi bật của cơ cấu dân số theo tuổi ở nước ta hiện nay là
+A) dân số trẻ, tỉ lệ trẻ em rất cao
+B) dân số đã siêu già
+C) đang trong thời kì dân số vàng và già hóa nhanh *
+D) tỉ lệ người trong độ tuổi lao động rất thấp
+E: Người 15 – 64 tuổi chiếm khoảng 2/3.
+Q: mc | Cơ cấu lao động theo khu vực kinh tế nước ta đang chuyển dịch theo hướng
+A) tăng nông nghiệp, giảm mạnh công nghiệp và dịch vụ
+B) giảm nông – lâm – thủy sản, tăng công nghiệp – xây dựng và dịch vụ *
+C) giữ nguyên
+D) giảm cả ba khu vực
+E: Phù hợp quá trình công nghiệp hóa, hiện đại hóa.
+Q: mc | Giải pháp quan trọng nhất để nâng cao chất lượng lao động là
+A) đẩy mạnh giáo dục, đào tạo nghề *
+B) tăng mức sinh
+C) khai thác thêm tài nguyên
+D) hạn chế đô thị hóa
+E: Trình độ chuyên môn kĩ thuật là khâu còn yếu.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phân bố không đều | đông ở đồng bằng, thưa ở miền núi
+2) Lao động | 53,5 triệu người (2025)
+3) Quy mô dân số | khoảng 102,3 triệu người (2025), thứ 3 Đông Nam Á, thứ 16 thế giới
+4) Mất cân bằng giới tính khi sinh | ở mức cao, trên 110 bé trai/100 bé gái
+5) 54 dân tộc | người Kinh khoảng 85%
+E: Phân bố không đều – đông ở đồng bằng, thưa ở miền núi; Lao động – 53,5 triệu người (2025); Quy mô dân số – khoảng 102,3 triệu người (2025), thứ 3 Đông Nam Á, thứ 16 thế giới; Mất cân bằng giới tính khi sinh – ở mức cao, trên 110 bé trai/100 bé gái; 54 dân tộc – người Kinh khoảng 85%.
+Q: tf | Về dân số nước ta:
+a) Quy mô dân số trên 100 triệu người | Đ
+b) Dân cư phân bố đồng đều giữa các vùng | S
+c) Tỉ lệ người cao tuổi đang tăng | Đ
+d) Dân số đông chỉ mang lại khó khăn | S
+E: Dân số đông còn là nguồn lao động, thị trường lớn.
+Q: sa | Tỉ suất sinh thô là 16‰, tỉ suất tử thô là 7‰. Tính tỉ lệ gia tăng dân số tự nhiên (%).
+ANS: 0,9
+E: (16 − 7) : 10 = 0,9 (%).
+Q: sa | Một tỉnh có 750 nghìn người, diện tích 1 500 km². Tính mật độ dân số (người/km²).
+ANS: 500
+E: 750 000 : 1 500 = 500 (người/km²).
+TL: Phân tích thuận lợi và khó khăn của dân số đông ở nước ta.
+MAU: Thuận lợi: lao động dồi dào, thị trường tiêu thụ rộng, thu hút đầu tư.
+MAU: Khó khăn: sức ép về việc làm, nhà ở, y tế, giáo dục, tài nguyên và môi trường.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Chủ đề. Đô thị hóa
+// @soan
+> Từ tỉ lệ dân thành thị 19,5% (1990) lên 38,6% (2025): những thành phố đang lớn lên từng ngày.
+MT: Nắm được: đặc điểm đô thị hóa; mạng lưới đô thị; ảnh hưởng đến kinh tế – xã hội.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đặc điểm đô thị hóa
+- Lịch sử lâu đời: **Cổ Loa** (thế kỉ III TCN), Thăng Long, Phố Hiến, Hội An
+- Tỉ lệ dân thành thị **tăng nhưng còn thấp** so với thế giới (thế giới khoảng 57 – 58%)
+- Đô thị phân bố **không đều** giữa các vùng; không gian đô thị mở rộng
+HINH: 12-khxh/bt5-1.svg | Tỉ lệ dân thành thị nước ta tăng liên tục
+LT: 2. Mạng lưới đô thị
+- Đô thị phân thành **6 loại**: đặc biệt, I, II, III, IV, V
+- Từ 1/7/2025 không còn cấp huyện; từ 20/9/2026 có **9 thành phố trực thuộc Trung ương**: Hà Nội, Hải Phòng, Huế, Đà Nẵng, Thành phố Hồ Chí Minh, Cần Thơ, Đồng Nai, Quảng Ninh, Bắc Ninh
+LT: 3. Ảnh hưởng đến kinh tế – xã hội
+- **Tích cực**: chuyển dịch cơ cấu kinh tế, thu hút đầu tư, tạo việc làm, tăng thu nhập, lan tỏa đến nông thôn
+- **Tiêu cực**: sức ép hạ tầng, nhà ở, ô nhiễm môi trường, an ninh trật tự nếu tự phát
+LT: 4. Ghi nhớ nhanh
+- **Đô thị hóa**: tăng số dân, tỉ lệ dân thành thị, mở rộng đô thị, phổ biến lối sống thành thị.
+- **Tỉ lệ dân thành thị**: 38,6% (năm 2025).
+- **9 thành phố trực thuộc Trung ương**: tính từ 20/9/2026.
+- **Siêu đô thị**: Thành phố Hồ Chí Minh, Hà Nội.
+- **Tích cực**: thúc đẩy chuyển dịch kinh tế, tạo việc làm.
+- **Tiêu cực**: ùn tắc, ô nhiễm, nhà ở, việc làm.
+HINH: 12-khxh/bt5-2.svg | Tóm tắt bằng hình: Đô thị hóa, Tỉ lệ dân thành thị, 9 thành phố trực thuộc Trung ương, Siêu đô thị, Tích cực, Tiêu cực.
+DB: Dạng 1. Tính tỉ lệ dân thành thị
+- Tỉ lệ dân thành thị (%) = số dân thành thị : tổng số dân × 100
+- Số dân thành thị = tổng số dân × tỉ lệ : 100
+DB: Dạng 2. Nhận xét biểu đồ đô thị hóa
+- Nêu xu hướng chung
+- Chỉ ra giai đoạn tăng nhanh, chậm (dẫn số liệu)
+- Giải thích: công nghiệp hóa, mở rộng địa giới
+VD: Năm 2025 dân số nước ta 102,3 triệu người, tỉ lệ dân thành thị 38,6%. Tính số dân thành thị.
+B: Số dân thành thị = 102,3 · 38,6 : 100
+B: ≈ 39,5 (triệu người).
+KQ: Khoảng 39,5 triệu người.
+GN: Đô thị hóa: tăng số dân, tỉ lệ dân thành thị, mở rộng đô thị, phổ biến lối sống thành thị.
+GN: Tỉ lệ dân thành thị: 38,6% (năm 2025).
+GN: 9 thành phố trực thuộc Trung ương: tính từ 20/9/2026.
+Q: mc | Biểu hiện nào sau đây không phải của đô thị hóa?
+A) Tỉ lệ dân thành thị tăng
+B) Tỉ lệ dân nông thôn tăng *
+C) Phổ biến lối sống thành thị
+D) Mở rộng không gian đô thị
+E: Đô thị hóa làm tỉ lệ dân nông thôn giảm.
+Q: mc | Tác động tích cực nhất của đô thị hóa đến kinh tế là
+A) tăng ùn tắc giao thông
+B) thúc đẩy chuyển dịch cơ cấu kinh tế *
+C) giảm diện tích đất nông nghiệp
+D) tăng giá nhà đất
+E: Đô thị là trung tâm công nghiệp, dịch vụ.
+Q: mc | Đô thị đầu tiên ở nước ta được cho là
+A) Thăng Long
+B) Hội An
+C) Cổ Loa *
+D) Phố Hiến
+E: Thế kỉ III trước Công nguyên.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tích cực | thúc đẩy chuyển dịch kinh tế, tạo việc làm
+2) 9 thành phố trực thuộc Trung ương | tính từ 20/9/2026
+3) Tiêu cực | ùn tắc, ô nhiễm, nhà ở, việc làm
+4) Tỉ lệ dân thành thị | 38,6% (năm 2025)
+5) Đô thị hóa | tăng số dân, tỉ lệ dân thành thị, mở rộng đô thị, phổ biến lối sống thành thị
+E: Tích cực – thúc đẩy chuyển dịch kinh tế, tạo việc làm; 9 thành phố trực thuộc Trung ương – tính từ 20/9/2026; Tiêu cực – ùn tắc, ô nhiễm, nhà ở, việc làm; Tỉ lệ dân thành thị – 38,6% (năm 2025); Đô thị hóa – tăng số dân, tỉ lệ dân thành thị, mở rộng đô thị, phổ biến lối sống thành thị.
+Q: tf | Về đô thị hóa ở nước ta:
+a) Tỉ lệ dân thành thị tăng liên tục | Đ
+b) Tỉ lệ dân thành thị cao hơn mức trung bình thế giới | S
+c) Đô thị là thị trường tiêu thụ lớn, thu hút đầu tư | Đ
+d) Đô thị hóa tự phát không gây hậu quả gì | S
+E: Trung bình thế giới khoảng 57 – 58%.
+Q: sa | Một vùng có 8 000 nghìn dân, tỉ lệ dân thành thị 35%. Tính số dân thành thị (nghìn người).
+ANS: 2 800
+E: 8 000 · 35 : 100 = 2 800 (nghìn người).
+Q: sa | Từ 20/9/2026 nước ta có bao nhiêu thành phố trực thuộc Trung ương?
+ANS: 9
+E: Sau khi có Đồng Nai, Quảng Ninh, Bắc Ninh.
+TL: Đề xuất giải pháp để đô thị hóa bền vững.
+MAU: Quy hoạch đồng bộ, đi trước một bước.
+MAU: Phát triển giao thông công cộng, cây xanh, xử lí nước thải, rác thải.
+MAU: Phát triển đô thị vệ tinh, công nghiệp hóa nông thôn để giảm sức ép di cư.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Địa lí các ngành kinh tế
 ### Chủ đề. Chuyển dịch cơ cấu kinh tế
+// @soan
+> Từ nước nông nghiệp, dịch vụ và công nghiệp nay chiếm hơn 80% GDP.
+MT: Nắm được: chuyển dịch theo ngành; theo thành phần và lãnh thổ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Chuyển dịch theo ngành
+- Nông, lâm nghiệp và thủy sản **giảm** tỉ trọng; công nghiệp – xây dựng và dịch vụ **tăng**
+- Trong nội bộ ngành: tăng chăn nuôi, thủy sản, công nghiệp **chế biến, chế tạo**, giảm khai khoáng; phát triển dịch vụ công nghệ cao
+HINH: 12-khxh/bt6-1.svg | Cơ cấu GDP nước ta năm 2025 (làm tròn từ số liệu Cục Thống kê)
+LT: 2. Theo thành phần và lãnh thổ
+- **Thành phần**: kinh tế Nhà nước giữ vai trò **chủ đạo**; khu vực có vốn đầu tư nước ngoài tăng nhanh; kinh tế tư nhân là một động lực quan trọng
+- **Lãnh thổ**: hình thành vùng động lực, hành lang kinh tế, khu công nghiệp, khu kinh tế, vùng chuyên canh
+LT: 3. Ghi nhớ nhanh
+- **Chuyển dịch theo ngành**: giảm nông – lâm – thủy sản, tăng công nghiệp – xây dựng, dịch vụ.
+- **Theo thành phần**: Nhà nước, ngoài Nhà nước, có vốn đầu tư nước ngoài.
+- **Theo lãnh thổ**: vùng động lực, khu công nghiệp, vùng chuyên canh.
+- **GDP năm 2025**: khoảng 514 tỉ USD, tăng 8,02%.
+- **Ý nghĩa**: tăng trưởng bền vững, khai thác hiệu quả nguồn lực.
+HINH: 12-khxh/bt6-2.svg | Tóm tắt bằng hình: Chuyển dịch theo ngành, Theo thành phần, Theo lãnh thổ, GDP năm 2025, Ý nghĩa.
+DB: Dạng 1. Tính tỉ trọng trong cơ cấu GDP
+- Tỉ trọng (%) = giá trị khu vực : tổng GDP × 100
+- Tổng các tỉ trọng bằng 100%
+DB: Dạng 2. Nhận xét sự chuyển dịch cơ cấu
+- So sánh năm đầu với năm cuối của từng khu vực (tăng, giảm bao nhiêu điểm phần trăm)
+- Kết luận xu hướng: phù hợp công nghiệp hóa, hiện đại hóa hay không
+VD: Tỉ trọng nông – lâm – thủy sản là 15,4% (2010) và 11,6% (2025). Nhận xét.
+B: 15,4 − 11,6 = 3,8 (điểm phần trăm).
+B: Tỉ trọng giảm trong khi giá trị sản xuất vẫn tăng.
+KQ: Giảm 3,8 điểm phần trăm, đúng xu hướng công nghiệp hóa, hiện đại hóa.
+GN: Chuyển dịch theo ngành: giảm nông – lâm – thủy sản, tăng công nghiệp – xây dựng, dịch vụ.
+GN: Theo thành phần: Nhà nước, ngoài Nhà nước, có vốn đầu tư nước ngoài.
+GN: Theo lãnh thổ: vùng động lực, khu công nghiệp, vùng chuyên canh.
+Q: mc | Xu hướng chuyển dịch cơ cấu kinh tế theo ngành ở nước ta là
+A) tăng tỉ trọng nông – lâm – thủy sản, giảm dịch vụ
+B) giảm tỉ trọng của cả ba khu vực
+C) giảm tỉ trọng nông – lâm – thủy sản, tăng công nghiệp – xây dựng, dịch vụ *
+D) giữ ổn định cơ cấu
+E: Phù hợp công nghiệp hóa, hiện đại hóa.
+Q: mc | Thành phần kinh tế giữ vai trò chủ đạo trong nền kinh tế nước ta là
+A) kinh tế cá thể
+B) kinh tế có vốn đầu tư nước ngoài
+C) kinh tế Nhà nước *
+D) kinh tế hộ gia đình
+E: Nắm giữ các ngành, lĩnh vực then chốt.
+Q: mc | Việc hình thành các khu công nghiệp, vùng chuyên canh là biểu hiện của chuyển dịch cơ cấu kinh tế theo
+A) ngành
+B) thành phần
+C) lao động
+D) lãnh thổ *
+E: Thay đổi về không gian sản xuất.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Theo lãnh thổ | vùng động lực, khu công nghiệp, vùng chuyên canh
+2) Theo thành phần | Nhà nước, ngoài Nhà nước, có vốn đầu tư nước ngoài
+3) Chuyển dịch theo ngành | giảm nông – lâm – thủy sản, tăng công nghiệp – xây dựng, dịch vụ
+4) GDP năm 2025 | khoảng 514 tỉ USD, tăng 8,02%
+5) Ý nghĩa | tăng trưởng bền vững, khai thác hiệu quả nguồn lực
+E: Theo lãnh thổ – vùng động lực, khu công nghiệp, vùng chuyên canh; Theo thành phần – Nhà nước, ngoài Nhà nước, có vốn đầu tư nước ngoài; Chuyển dịch theo ngành – giảm nông – lâm – thủy sản, tăng công nghiệp – xây dựng, dịch vụ; GDP năm 2025 – khoảng 514 tỉ USD, tăng 8,02%; Ý nghĩa – tăng trưởng bền vững, khai thác hiệu quả nguồn lực.
+Q: tf | Dựa vào cơ cấu GDP năm 2025 (nông – lâm – thủy sản 11,64%; công nghiệp – xây dựng 37,65%; dịch vụ 42,75%; thuế sản phẩm trừ trợ cấp 7,96%):
+a) Dịch vụ có tỉ trọng cao nhất | Đ
+b) Công nghiệp – xây dựng gấp hơn 3 lần nông – lâm – thủy sản | Đ
+c) Nông – lâm – thủy sản và dịch vụ chiếm hơn 60% | S
+d) Để thể hiện cơ cấu một năm, biểu đồ tròn là thích hợp | Đ
+E: 37,65 : 11,64 ≈ 3,2; 11,64 + 42,75 = 54,39%.
+Q: sa | Tổng GDP của một địa phương là 500 nghìn tỉ đồng, khu vực dịch vụ đạt 200 nghìn tỉ đồng. Tính tỉ trọng dịch vụ (%).
+ANS: 40
+E: 200 : 500 · 100 = 40 (%).
+Q: sa | Khu vực nào chiếm tỉ trọng lớn nhất trong cơ cấu GDP nước ta năm 2025?
+ANS: dịch vụ || khu vực dịch vụ
+E: Khoảng 42,75%.
+TL: Vì sao nước ta phải chuyển dịch cơ cấu kinh tế?
+MAU: Khai thác hợp lí nguồn lực, nâng cao năng suất lao động.
+MAU: Đáp ứng yêu cầu công nghiệp hóa, hiện đại hóa, hội nhập.
+MAU: Tạo việc làm, nâng cao đời sống, tăng trưởng bền vững.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Chủ đề. Nông nghiệp, công nghiệp, dịch vụ
+// @soan
+> Hạt gạo, con tôm, chiếc điện thoại, chuyến bay: ba khu vực kinh tế cùng làm nên GDP.
+MT: Nắm được: nông nghiệp, lâm nghiệp, thủy sản; công nghiệp; dịch vụ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nông nghiệp, lâm nghiệp, thủy sản
+- **Trồng trọt** chiếm ưu thế; lúa: năm 2025 diện tích 7,13 triệu ha, năng suất 61,1 tạ/ha, sản lượng 43,5 triệu tấn; Đồng bằng sông Cửu Long là vựa lúa lớn nhất
+- **Cây công nghiệp lâu năm**: cà phê (Tây Nguyên), cao su, điều (Đông Nam Bộ), chè (Trung du và miền núi phía Bắc)
+- **Thủy sản**: nuôi trồng nhiều nhất ở Đồng bằng sông Cửu Long
+- Tổ chức lãnh thổ: trang trại, vùng chuyên canh, vùng nông nghiệp
+LT: 2. Công nghiệp
+- Chuyển dịch: tăng **chế biến, chế tạo**, giảm khai khoáng; phát triển công nghệ cao, thân thiện môi trường
+- Ngành tiêu biểu: khai thác than (Quảng Ninh), dầu khí (thềm lục địa phía nam), sản xuất điện, điện tử – máy tính, thực phẩm, dệt may, giày dép
+- Tổ chức lãnh thổ: khu công nghiệp, khu công nghệ cao, trung tâm công nghiệp
+HINH: 12-khxh/bt7-1.svg | Chuỗi giá trị nối nông nghiệp – công nghiệp – dịch vụ
+LT: 3. Dịch vụ
+- **Giao thông**: đường bộ có vai trò quan trọng nhất trong vận tải nội địa; đường biển chủ yếu vận chuyển hàng quốc tế; đang phát triển cao tốc, sân bay, cảng biển
+- **Bưu chính viễn thông** phát triển nhanh, hiện đại
+- **Thương mại**: xuất khẩu tăng nhanh; **du lịch**: tài nguyên phong phú, nhiều di sản thế giới
+LT: 4. Ghi nhớ nhanh
+- **Nông nghiệp nhiệt đới**: đa dạng cây trồng, vật nuôi, mùa vụ.
+- **Thủy sản**: nuôi trồng tăng nhanh hơn khai thác.
+- **Lâm nghiệp**: trồng, khoanh nuôi, bảo vệ rừng.
+- **Công nghiệp chế biến, chế tạo**: chiếm tỉ trọng lớn nhất trong công nghiệp.
+- **Năng lượng**: thủy điện, nhiệt điện, điện gió, điện mặt trời.
+- **Dịch vụ**: giao thông, bưu chính viễn thông, thương mại, du lịch.
+HINH: 12-khxh/bt7-2.svg | Tóm tắt bằng hình: Nông nghiệp nhiệt đới, Thủy sản, Lâm nghiệp, Công nghiệp chế biến, chế tạo, Năng lượng, Dịch vụ.
+DB: Dạng 1. Tính năng suất, sản lượng cây trồng
+- Năng suất (tạ/ha) = sản lượng : diện tích (1 tấn = 10 tạ)
+- Sản lượng = năng suất × diện tích
+DB: Dạng 2. Tính bình quân lương thực
+- Bình quân lương thực đầu người (kg/người) = sản lượng : số dân
+DB: Dạng 3. Phân tích thế mạnh một ngành
+- Điều kiện tự nhiên
+- Điều kiện kinh tế – xã hội
+- Tình hình phát triển, phân bố
+- Hạn chế và giải pháp
+VD: Năm 2025, diện tích lúa 7,13 triệu ha, sản lượng 43,5 triệu tấn. Tính năng suất lúa (tạ/ha).
+B: 43,5 triệu tấn = 435 triệu tạ.
+B: 435 : 7,13 ≈ 61,0 (tạ/ha).
+KQ: Khoảng 61 tạ/ha (chênh nhẹ so với 61,1 do số liệu đã làm tròn).
+GN: Nông nghiệp nhiệt đới: đa dạng cây trồng, vật nuôi, mùa vụ.
+GN: Thủy sản: nuôi trồng tăng nhanh hơn khai thác.
+GN: Lâm nghiệp: trồng, khoanh nuôi, bảo vệ rừng.
+Q: mc | Vùng trồng cà phê lớn nhất nước ta là
+A) Đông Nam Bộ
+B) Tây Nguyên *
+C) Trung du và miền núi phía Bắc
+D) Bắc Trung Bộ
+E: Đất ba dan, khí hậu cận xích đạo.
+Q: mc | Ngành chiếm tỉ trọng lớn nhất trong cơ cấu giá trị sản xuất công nghiệp nước ta là
+A) chế biến, chế tạo *
+B) khai khoáng
+C) sản xuất, phân phối điện
+D) cung cấp nước, xử lí rác thải
+E: Tỉ trọng ngày càng tăng.
+Q: mc | Loại hình vận tải chiếm tỉ trọng lớn nhất về khối lượng hàng hóa vận chuyển ở nước ta là
+A) đường sắt
+B) đường hàng không
+C) đường bộ (đường ô tô) *
+D) đường ống
+E: Cơ động, phủ khắp cả nước.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nông nghiệp nhiệt đới | đa dạng cây trồng, vật nuôi, mùa vụ
+2) Năng lượng | thủy điện, nhiệt điện, điện gió, điện mặt trời
+3) Thủy sản | nuôi trồng tăng nhanh hơn khai thác
+4) Lâm nghiệp | trồng, khoanh nuôi, bảo vệ rừng
+5) Dịch vụ | giao thông, bưu chính viễn thông, thương mại, du lịch
+E: Nông nghiệp nhiệt đới – đa dạng cây trồng, vật nuôi, mùa vụ; Năng lượng – thủy điện, nhiệt điện, điện gió, điện mặt trời; Thủy sản – nuôi trồng tăng nhanh hơn khai thác; Lâm nghiệp – trồng, khoanh nuôi, bảo vệ rừng; Dịch vụ – giao thông, bưu chính viễn thông, thương mại, du lịch.
+Q: tf | Về ngành thủy sản nước ta:
+a) Có vùng biển rộng, nhiều ngư trường lớn | Đ
+b) Đồng bằng sông Cửu Long nuôi trồng thủy sản nhiều nhất | Đ
+c) Sản lượng khai thác hiện cao hơn nhiều sản lượng nuôi trồng | S
+d) Đánh bắt xa bờ góp phần bảo vệ chủ quyền biển đảo | Đ
+E: Sản lượng nuôi trồng đã vượt khai thác từ nhiều năm nay.
+Q: sa | Một huyện trồng 3 nghìn ha lúa, năng suất 57 tạ/ha. Tính sản lượng (nghìn tấn).
+ANS: 17,1
+E: 3 · 57 = 171 (nghìn tạ) = 17,1 (nghìn tấn).
+Q: sa | Một tỉnh có 5 000 nghìn dân, sản lượng lương thực 2 500 nghìn tấn. Tính bình quân lương thực đầu người (kg/người).
+ANS: 500
+E: 2 500 000 000 kg : 5 000 000 người = 500 (kg/người).
+TL: Phân tích ý nghĩa của công nghiệp chế biến đối với nông nghiệp.
+MAU: Nâng cao giá trị, chất lượng nông sản, dễ bảo quản.
+MAU: Ổn định đầu ra, thúc đẩy vùng chuyên canh.
+MAU: Tạo việc làm, tăng sức cạnh tranh khi xuất khẩu.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Địa lí các vùng kinh tế
 ### Chủ đề. Khai thác thế mạnh của các vùng kinh tế
+// @soan
+> Sáu vùng kinh tế, sáu thế mạnh: từ thủy điện Tây Bắc đến vựa lúa Cửu Long.
+MT: Nắm được: trung du và miền núi phía Bắc; Đồng bằng sông Hồng; bắc Trung Bộ; Duyên hải Nam Trung Bộ và Tây Nguyên; đông Nam Bộ; Đồng bằng sông Cửu Long.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Trung du và miền núi phía Bắc; Đồng bằng sông Hồng
+- **Trung du và miền núi phía Bắc**: giàu khoáng sản nhất cả nước, tiềm năng **thủy điện** lớn nhất (sông Đà), cây chè, cây dược liệu, chăn nuôi gia súc
+- **Đồng bằng sông Hồng**: chuyển dịch cơ cấu kinh tế theo hướng công nghiệp hiện đại, dịch vụ chất lượng cao; hạn chế: dân số đông, đất bình quân thấp, tài nguyên tại chỗ ít
+LT: 2. Bắc Trung Bộ; Duyên hải Nam Trung Bộ và Tây Nguyên
+- **Bắc Trung Bộ**: cơ cấu **nông – lâm – thủy sản** theo chiều tây – đông, chống thiên tai
+- **Duyên hải**: kinh tế biển tổng hợp (cảng nước sâu, du lịch, nghề cá, muối, điện gió)
+- **Tây Nguyên**: cây công nghiệp lâu năm, **thủy điện** (sông Sê San, Srêpôk, Đồng Nai), **bô-xít**, bảo vệ rừng
+LT: 3. Đông Nam Bộ; Đồng bằng sông Cửu Long
+- **Đông Nam Bộ**: **khai thác lãnh thổ theo chiều sâu** trong công nghiệp, dịch vụ, nông nghiệp (cao su, điều), kinh tế biển, dầu khí
+- **Đồng bằng sông Cửu Long**: trung tâm lúa gạo, thủy sản, trái cây lớn nhất; cần sử dụng hợp lí tự nhiên, thích ứng **xâm nhập mặn, biến đổi khí hậu**
+HINH: 12-khxh/bt8-1.svg | Sáu vùng kinh tế – xã hội (34 tỉnh, thành phố)
+LT: 4. Ghi nhớ nhanh
+- **Trung du và miền núi phía Bắc**: khoáng sản, thủy điện, chè, cây ăn quả, trâu bò.
+- **Đồng bằng sông Hồng**: công nghiệp, dịch vụ, lúa gạo, vùng động lực phía Bắc.
+- **Bắc Trung Bộ**: nông – lâm – thủy sản kết hợp, kinh tế biển.
+- **Duyên hải Nam Trung Bộ và Tây Nguyên**: kinh tế biển, cà phê, thủy điện, bô-xít.
+- **Đông Nam Bộ**: kinh tế phát triển nhất, dầu khí, cao su.
+- **Đồng bằng sông Cửu Long**: lúa gạo, thủy sản, trái cây.
+HINH: 12-khxh/bt8-2.svg | Tóm tắt bằng hình: Trung du và miền núi phía Bắc, Đồng bằng sông Hồng, Bắc Trung Bộ, Duyên hải Nam Trung Bộ và Tây Nguyên, Đông Nam Bộ, Đồng bằng sông Cửu Long.
+DB: Dạng 1. So sánh thế mạnh hai vùng
+- Nêu điểm giống
+- Nêu điểm khác về tự nhiên, dân cư, cơ sở hạ tầng
+- Rút ra hướng chuyên môn hóa
+DB: Dạng 2. Trả lời câu “giải pháp chủ yếu”
+- Xác định hạn chế lớn nhất của vùng
+- Chọn giải pháp giải quyết trực tiếp hạn chế đó
+VD: Vì sao Tây Nguyên trở thành vùng chuyên canh cà phê lớn nhất nước ta?
+B: Đất ba dan tầng dày, màu mỡ, phân bố tập trung trên các cao nguyên.
+B: Khí hậu cận xích đạo; mùa khô kéo dài thuận lợi phơi sấy.
+B: Người dân có kinh nghiệm, công nghiệp chế biến và thị trường xuất khẩu mở rộng.
+KQ: Kết hợp tự nhiên thuận lợi và nhu cầu thị trường. Hạn chế: thiếu nước mùa khô.
+GN: Trung du và miền núi phía Bắc: khoáng sản, thủy điện, chè, cây ăn quả, trâu bò.
+GN: Đồng bằng sông Hồng: công nghiệp, dịch vụ, lúa gạo, vùng động lực phía Bắc.
+GN: Bắc Trung Bộ: nông – lâm – thủy sản kết hợp, kinh tế biển.
+Q: mc | Vùng có trữ năng thủy điện lớn nhất nước ta là
+A) Đông Nam Bộ
+B) Đồng bằng sông Hồng
+C) Bắc Trung Bộ
+D) Trung du và miền núi phía Bắc *
+E: Hệ thống sông Hồng, riêng sông Đà chiếm phần lớn.
+Q: mc | Biện pháp quan trọng hàng đầu để cải tạo đất phèn, đất mặn ở Đồng bằng sông Cửu Long là
+A) trồng rừng đầu nguồn
+B) bảo đảm nước ngọt, làm thủy lợi *
+C) xây thủy điện
+D) tăng khai thác cát
+E: Nước ngọt giúp thau chua, rửa mặn vào mùa khô.
+Q: mc | Khai thác lãnh thổ theo chiều sâu ở Đông Nam Bộ được hiểu là
+A) mở rộng diện tích đất canh tác
+B) tăng số lượng lao động phổ thông
+C) khai thác thêm nhiều khoáng sản
+D) tăng hiệu quả nhờ đầu tư vốn, khoa học – công nghệ *
+E: Đồng thời bảo vệ môi trường, phát triển bền vững.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đồng bằng sông Hồng | công nghiệp, dịch vụ, lúa gạo, vùng động lực phía Bắc
+2) Đông Nam Bộ | kinh tế phát triển nhất, dầu khí, cao su
+3) Bắc Trung Bộ | nông – lâm – thủy sản kết hợp, kinh tế biển
+4) Duyên hải Nam Trung Bộ và Tây Nguyên | kinh tế biển, cà phê, thủy điện, bô-xít
+5) Đồng bằng sông Cửu Long | lúa gạo, thủy sản, trái cây
+E: Đồng bằng sông Hồng – công nghiệp, dịch vụ, lúa gạo, vùng động lực phía Bắc; Đông Nam Bộ – kinh tế phát triển nhất, dầu khí, cao su; Bắc Trung Bộ – nông – lâm – thủy sản kết hợp, kinh tế biển; Duyên hải Nam Trung Bộ và Tây Nguyên – kinh tế biển, cà phê, thủy điện, bô-xít; Đồng bằng sông Cửu Long – lúa gạo, thủy sản, trái cây.
+Q: tf | Về Đồng bằng sông Cửu Long:
+a) Là vùng sản xuất lúa lớn nhất nước ta | Đ
+b) Đất phù sa ngọt chiếm toàn bộ diện tích | S
+c) Mùa khô thường bị xâm nhập mặn | Đ
+d) Có thế mạnh nuôi trồng thủy sản | Đ
+E: Đất phèn, đất mặn chiếm diện tích lớn.
+Q: sa | Theo phương án sắp xếp mới, cả nước chia thành mấy vùng kinh tế – xã hội?
+ANS: 6
+E: Áp dụng cho 34 tỉnh, thành phố sau sắp xếp.
+Q: sa | Cộng số tỉnh, thành phố của sáu vùng (9; 6; 5; 6; 3; 5) được bao nhiêu?
+ANS: 34
+E: 9 + 6 + 5 + 6 + 3 + 5 = 34.
+TL: Vì sao phải phát triển tổng hợp kinh tế biển ở Duyên hải Nam Trung Bộ?
+MAU: Tiềm năng đa dạng: hải sản, cảng nước sâu, bãi biển đẹp, muối, điện gió.
+MAU: Các hoạt động hỗ trợ nhau, tăng hiệu quả kinh tế, tạo việc làm.
+MAU: Bảo vệ môi trường và chủ quyền biển đảo.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Kĩ năng địa lí
 ### Chuyên đề 1. Biểu đồ: nhận dạng, vẽ và nhận xét
 > Dạng bài biểu đồ có mặt trong hầu hết đề kiểm tra Địa lí: chọn đúng loại biểu đồ, vẽ chính xác và nhận xét có số liệu.
@@ -90,4 +741,153 @@ TC: Nhận xét chi tiết có số liệu (đơn vị điểm phần trăm) | 1
 TC: Kết luận hợp lí | 0,5
 
 ### Chuyên đề 2. Xử lí bảng số liệu và tính toán địa lí
+// @soan
+> Dạng câu trả lời ngắn môn Địa lí hầu như chỉ xoay quanh vài công thức. Nắm chắc là lấy trọn điểm.
+MT: Nắm được: nhóm công thức về cơ cấu, tăng trưởng; nhóm công thức dân cư, kinh tế; lưu ý khi làm bài.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nhóm công thức về cơ cấu, tăng trưởng
+- **Tỉ trọng (%)** = giá trị thành phần : tổng · 100
+- **Tốc độ tăng trưởng (%)** so với năm gốc = giá trị năm sau : giá trị năm gốc · 100
+- **Tăng thêm (%)** = (năm sau − năm trước) : năm trước · 100
+LT: 2. Nhóm công thức dân cư, kinh tế
+- **Mật độ** = số dân : diện tích; **bình quân đầu người** = tổng : số dân
+- **Năng suất** = sản lượng : diện tích; **cán cân** = xuất khẩu − nhập khẩu (dương: xuất siêu; âm: nhập siêu)
+- **Cự li vận chuyển trung bình (km)** = khối lượng luân chuyển : khối lượng vận chuyển
+HINH: 12-khxh/bc2-1.svg | Các công thức hay dùng
+LT: 3. Lưu ý khi làm bài
+- Đọc kĩ **đơn vị** và yêu cầu **làm tròn**; đổi đơn vị trước khi tính; ghi đáp số bằng số
+LT: 4. Ghi nhớ nhanh
+- **Tỉ trọng**: thành phần : tổng · 100 (%).
+- **Tốc độ tăng trưởng**: năm sau : năm gốc · 100 (%).
+- **Mật độ dân số**: số dân : diện tích.
+- **Năng suất**: sản lượng : diện tích.
+- **Biên độ nhiệt**: tháng cao nhất − tháng thấp nhất.
+- **Cán cân thương mại**: xuất khẩu − nhập khẩu.
+HINH: 12-khxh/bc2-2.svg | Tóm tắt bằng hình: Tỉ trọng, Tốc độ tăng trưởng, Mật độ dân số, Năng suất, Biên độ nhiệt, Cán cân thương mại.
+DB: Dạng 1. Tính tỉ trọng, tăng trưởng
+- Chọn đúng tử số, mẫu số (tổng hay năm gốc)
+- Nhân 100 và làm tròn theo yêu cầu
+DB: Dạng 2. Tính các đại lượng bình quân
+- Đổi về cùng đơn vị (triệu tấn → kg, nghìn người → người)
+- Chia rồi làm tròn
+DB: Dạng 3. Tính cự li, cán cân
+- Cự li (km) = tấn.km : tấn
+- Tổng kim ngạch = xuất + nhập; cán cân = xuất − nhập
+VD: Khối lượng hàng hóa vận chuyển là 1 200 triệu tấn, luân chuyển là 180 000 triệu tấn.km. Tính cự li vận chuyển trung bình.
+B: Cự li = 180 000 : 1 200.
+B: = 150 (km).
+KQ: 150 km.
+VD: Giá trị sản xuất tăng từ 250 lên 400 nghìn tỉ đồng (số liệu giả định). Tính tốc độ tăng trưởng, coi năm đầu là 100%.
+B: 400 : 250 · 100 = 160 (%).
+B: So với năm đầu tăng thêm 60%.
+KQ: 160%.
+GN: Tỉ trọng: thành phần : tổng · 100 (%).
+GN: Tốc độ tăng trưởng: năm sau : năm gốc · 100 (%).
+GN: Mật độ dân số: số dân : diện tích.
+Q: mc | Muốn so sánh tốc độ tăng của các sản phẩm có đơn vị khác nhau, trước hết cần
+A) đổi ra tốc độ tăng trưởng (%) so với năm gốc *
+B) cộng tất cả lại
+C) tính tỉ trọng từng sản phẩm
+D) giữ nguyên số liệu
+E: Lấy năm đầu bằng 100%.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cán cân thương mại | xuất khẩu − nhập khẩu
+2) Tỉ trọng | thành phần : tổng · 100 (%)
+3) Biên độ nhiệt | tháng cao nhất − tháng thấp nhất
+4) Tốc độ tăng trưởng | năm sau : năm gốc · 100 (%)
+5) Mật độ dân số | số dân : diện tích
+E: Cán cân thương mại – xuất khẩu − nhập khẩu; Tỉ trọng – thành phần : tổng · 100 (%); Biên độ nhiệt – tháng cao nhất − tháng thấp nhất; Tốc độ tăng trưởng – năm sau : năm gốc · 100 (%); Mật độ dân số – số dân : diện tích.
+Q: tf | Năm 2025: xuất khẩu 475 tỉ USD, nhập khẩu 455 tỉ USD (số liệu làm tròn để luyện tập).
+a) Tổng kim ngạch là 930 tỉ USD | Đ
+b) Cán cân thương mại dương | Đ
+c) Nhập siêu 20 tỉ USD | S
+d) Tỉ trọng xuất khẩu lớn hơn 50% | Đ
+E: 475 + 455 = 930; 475 − 455 = 20 (xuất siêu).
+Q: sa | Một năm, xuất khẩu đạt 310 tỉ USD, nhập khẩu 257 tỉ USD (giả định). Tính cán cân thương mại (tỉ USD).
+ANS: 53
+E: 310 − 257 = 53 (tỉ USD), xuất siêu.
+Q: sa | Sản lượng tăng từ 200 nghìn tấn lên 240 nghìn tấn. Lấy năm đầu là 100%, tốc độ tăng trưởng năm sau là bao nhiêu %?
+ANS: 120
+E: 240 : 200 · 100 = 120 (%).
+Q: sa | Khối lượng vận chuyển 400 triệu tấn, luân chuyển 60 000 triệu tấn.km. Tính cự li vận chuyển trung bình (km).
+ANS: 150
+E: 60 000 : 400 = 150 (km).
+Q: sa | Tổng diện tích gieo trồng là 800 nghìn ha, trong đó cây công nghiệp 360 nghìn ha. Tính tỉ trọng cây công nghiệp (%).
+ANS: 45
+E: 360 : 800 · 100 = 45 (%).
+
 ### Chuyên đề 3. Khai thác bản đồ, lược đồ địa lí
+// @soan
+> Bản đồ, Atlat là “tài liệu được phép mang vào phòng thi” của trí nhớ: biết đọc là biết trả lời.
+MT: Nắm được: trình tự khai thác bản đồ; tính khoảng cách, tọa độ; mẹo làm câu hỏi bản đồ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Trình tự khai thác bản đồ
+- Đọc **tên bản đồ → chú giải → tìm đối tượng → so sánh, rút ra nhận xét → giải thích**
+HINH: 12-khxh/bc3-1.svg | Năm bước khai thác bản đồ, lược đồ
+LT: 2. Tính khoảng cách, tọa độ
+- Khoảng cách thực tế = khoảng cách trên bản đồ × **mẫu số tỉ lệ** (đổi cm ra km: chia 100 000)
+- Tọa độ địa lí ghi **vĩ độ trước, kinh độ sau**: ví dụ 21°B, 105°50′Đ
+LT: 3. Mẹo làm câu hỏi bản đồ
+- **Màu càng đậm** thường chỉ giá trị càng cao (mật độ, độ cao, độ sâu)
+- Kích thước vòng tròn thể hiện quy mô trung tâm công nghiệp, đô thị
+- Bản đồ hành chính in trước 1/7/2025 còn ghi **63 tỉnh, thành phố**: khi dùng cần đối chiếu tên tỉnh mới
+LT: 4. Ghi nhớ nhanh
+- **Tên, tỉ lệ**: cho biết nội dung, mức độ thu nhỏ.
+- **Chú giải**: giải thích kí hiệu, màu sắc.
+- **Kí hiệu**: điểm, đường, diện tích, biểu đồ.
+- **Phương hướng**: dựa vào kinh tuyến, vĩ tuyến.
+- **Liên hệ**: ghép nhiều trang bản đồ để giải thích.
+HINH: 12-khxh/bc3-2.svg | Tóm tắt bằng hình: Tên, tỉ lệ, Chú giải, Kí hiệu, Phương hướng, Liên hệ.
+DB: Dạng 1. Tính khoảng cách thực tế
+- Lấy khoảng cách đo được (cm) nhân mẫu số tỉ lệ
+- Chia 100 000 để đổi ra km
+DB: Dạng 2. Xác định đối tượng địa lí
+- Tìm kí hiệu trong chú giải
+- Đối chiếu vị trí với tỉnh, vùng, sông, núi gần nhất
+VD: Trên bản đồ tỉ lệ 1 : 6 000 000, khoảng cách Hà Nội – Vinh đo được 4,3 cm. Tính khoảng cách thực tế theo đường thẳng.
+B: 4,3 · 6 000 000 = 25 800 000 (cm).
+B: 25 800 000 : 100 000 = 258 (km).
+KQ: 258 km.
+GN: Tên, tỉ lệ: cho biết nội dung, mức độ thu nhỏ.
+GN: Chú giải: giải thích kí hiệu, màu sắc.
+GN: Kí hiệu: điểm, đường, diện tích, biểu đồ.
+Q: mc | Khi sử dụng bản đồ, việc cần làm trước tiên là
+A) đo khoảng cách
+B) tìm vị trí của Hà Nội
+C) so sánh màu sắc
+D) đọc tên bản đồ và chú giải *
+E: Để biết bản đồ thể hiện nội dung gì.
+Q: mc | Trên bản đồ phân bố dân cư, màu càng đậm thường thể hiện
+A) diện tích càng lớn
+B) độ cao càng thấp
+C) ít đô thị
+D) mật độ dân số càng cao *
+E: Đọc bảng chú giải để xác nhận.
+Q: mc | Cách ghi tọa độ địa lí đúng là
+A) kinh độ trước, vĩ độ sau
+B) chỉ ghi vĩ độ
+C) vĩ độ trước, kinh độ sau *
+D) chỉ ghi kinh độ
+E: Ví dụ: 10°46′B, 106°40′Đ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Liên hệ | ghép nhiều trang bản đồ để giải thích
+2) Tên, tỉ lệ | cho biết nội dung, mức độ thu nhỏ
+3) Kí hiệu | điểm, đường, diện tích, biểu đồ
+4) Phương hướng | dựa vào kinh tuyến, vĩ tuyến
+5) Chú giải | giải thích kí hiệu, màu sắc
+E: Liên hệ – ghép nhiều trang bản đồ để giải thích; Tên, tỉ lệ – cho biết nội dung, mức độ thu nhỏ; Kí hiệu – điểm, đường, diện tích, biểu đồ; Phương hướng – dựa vào kinh tuyến, vĩ tuyến; Chú giải – giải thích kí hiệu, màu sắc.
+Q: tf | Về kĩ năng đọc bản đồ:
+a) Mẫu số tỉ lệ càng lớn thì bản đồ càng chi tiết | S
+b) Kí hiệu đường thường dùng cho sông, đường giao thông, ranh giới | Đ
+c) Có thể kết hợp bản đồ khí hậu và địa hình để giải thích lượng mưa | Đ
+d) Bản đồ in trước 1/7/2025 có số tỉnh khác hiện nay | Đ
+E: Mẫu số càng lớn, bản đồ càng thu nhỏ nên càng ít chi tiết.
+Q: sa | Trên bản đồ tỉ lệ 1 : 5 000 000, hai điểm cách nhau 4 cm. Tính khoảng cách thực tế (km).
+ANS: 200
+E: 4 · 5 000 000 : 100 000 = 200 (km).
+Q: sa | Trên bản đồ tỉ lệ 1 : 5 000 000, hai điểm cách nhau 7 cm. Tính khoảng cách thực tế (km).
+ANS: 350
+E: 7 · 5 000 000 : 100 000 = 350 (km).
+Q: sa | Hai thành phố cách nhau 50 km (đường thẳng). Trên bản đồ tỉ lệ 1 : 1 000 000, khoảng cách đó dài bao nhiêu cm?
+ANS: 5
+E: 50 km = 5 000 000 cm; 5 000 000 : 1 000 000 = 5 (cm).

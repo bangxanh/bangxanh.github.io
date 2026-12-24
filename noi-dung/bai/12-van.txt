@@ -2,18 +2,681 @@
 # 12 | van | Ngữ văn 12
 ## Tiểu thuyết hiện đại
 ### Chuyên đề. Đọc hiểu tiểu thuyết hiện đại
+// @soan
+> Tiểu thuyết là “cuốn phim” lớn của đời sống. Đọc tiểu thuyết là đọc cách nhà văn nhìn con người trong dòng chảy lịch sử.
+MT: Nắm được: đặc điểm của tiểu thuyết hiện đại; hai tác phẩm tiêu biểu trong chương trình.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đặc điểm của tiểu thuyết hiện đại
+- Dung lượng lớn, phản ánh đời sống **rộng và sâu**, nhiều tuyến nhân vật
+- **Ngôn ngữ đa thanh**: đan xen lời người kể, lời đối thoại, độc thoại nội tâm, giọng mỉa mai – trữ tình
+- Có thể **phá vỡ trật tự thời gian**, dùng dòng ý thức, giấc mơ, kí ức
+HINH: 12-van/bt1-1.svg | Bản đồ câu hỏi khi đọc một đoạn tiểu thuyết
+LT: 2. Hai tác phẩm tiêu biểu trong chương trình
+- **Số đỏ** (Vũ Trọng Phụng, 1936): tiểu thuyết trào phúng, phê phán xã hội thành thị “Âu hóa” nửa mùa; đoạn *Xuân Tóc Đỏ cứu quốc* cho thấy thủ pháp phóng đại, nghịch lí
+- **Nỗi buồn chiến tranh** (Bảo Ninh, 1990): dòng hồi ức của nhân vật Kiên, kết cấu đảo thời gian, cảm hứng nhân đạo về con người sau chiến tranh
+LT: 3. Ghi nhớ nhanh
+- **Cốt truyện**: chuỗi sự kiện, có thể đảo trật tự thời gian.
+- **Nhân vật**: có đời sống nội tâm, số phận, tính cách.
+- **Điểm nhìn**: người kể nhìn từ đâu, bằng mắt ai.
+- **Ngôn ngữ**: lời người kể, lời nhân vật, nhiều giọng điệu.
+- **Không – thời gian**: bối cảnh, dòng hồi tưởng.
+- **Phong cách**: hiện thực, trào phúng, trữ tình, tân kì….
+HINH: 12-van/bt1-2.svg | Tóm tắt bằng hình: Cốt truyện, Nhân vật, Điểm nhìn, Ngôn ngữ, Không – thời gian, Phong cách.
+DB: Dạng 1. Đọc hiểu đoạn trích tiểu thuyết
+- Xác định người kể chuyện, ngôi kể, điểm nhìn
+- Tóm tắt sự việc chính, mâu thuẫn
+- Phân tích chi tiết, giọng điệu
+- Rút ra chủ đề, tư tưởng
+DB: Dạng 2. Phân tích nhân vật tiểu thuyết
+- Lai lịch, ngoại hình
+- Hành động, lời nói, nội tâm
+- Quan hệ với nhân vật khác
+- Ý nghĩa điển hình và nghệ thuật xây dựng
+VD: Đọc đoạn văn (tự biên soạn): “Ông Phán vuốt lại cà vạt trước khi khóc. Khóc xong, ông liếc đồng hồ: vẫn còn kịp buổi khai trương.” Chỉ ra giọng điệu và tác dụng.
+B: Chi tiết “vuốt cà vạt trước khi khóc”, “liếc đồng hồ” đối lập với nỗi đau thông thường.
+B: Giọng điệu trào phúng, mỉa mai tạo ra từ nghịch lí giữa hình thức và bản chất.
+B: Người kể không bình luận trực tiếp mà để chi tiết tự bộc lộ.
+KQ: Đoạn văn lột tả sự giả dối của nhân vật bằng bút pháp trào phúng.
+GN: Cốt truyện: chuỗi sự kiện, có thể đảo trật tự thời gian.
+GN: Nhân vật: có đời sống nội tâm, số phận, tính cách.
+GN: Điểm nhìn: người kể nhìn từ đâu, bằng mắt ai.
+Q: mc | Đặc điểm nổi bật của tiểu thuyết so với truyện ngắn là
+A) chỉ kể một sự việc duy nhất trong một khoảnh khắc
+B) luôn viết bằng văn vần
+C) phản ánh đời sống trên phạm vi rộng, nhiều tuyến nhân vật *
+D) không có người kể chuyện
+E: Dung lượng lớn, bao quát.
+Q: mc | Điểm nhìn “bên trong” nghĩa là
+A) người kể đứng ngoài, chỉ tả hành động nhìn thấy được
+B) tác giả viết trong nhà
+C) không có nhân vật nào
+D) người kể nhìn sự việc qua cảm nhận, suy nghĩ của nhân vật *
+E: Giúp đi sâu vào nội tâm.
+Q: mc | “Số đỏ” của Vũ Trọng Phụng thuộc khuynh hướng
+A) lãng mạn trữ tình
+B) sử thi
+C) khoa học viễn tưởng
+D) hiện thực trào phúng *
+E: Tiếng cười phê phán xã hội thành thị đương thời.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cốt truyện | chuỗi sự kiện, có thể đảo trật tự thời gian
+2) Phong cách | hiện thực, trào phúng, trữ tình, tân kì…
+3) Nhân vật | có đời sống nội tâm, số phận, tính cách
+4) Không – thời gian | bối cảnh, dòng hồi tưởng
+5) Ngôn ngữ | lời người kể, lời nhân vật, nhiều giọng điệu
+E: Cốt truyện – chuỗi sự kiện, có thể đảo trật tự thời gian; Phong cách – hiện thực, trào phúng, trữ tình, tân kì…; Nhân vật – có đời sống nội tâm, số phận, tính cách; Không – thời gian – bối cảnh, dòng hồi tưởng; Ngôn ngữ – lời người kể, lời nhân vật, nhiều giọng điệu.
+Q: tf | Về ngôn ngữ tiểu thuyết hiện đại:
+a) Có thể đan xen lời người kể và lời nhân vật | Đ
+b) Chỉ được dùng một giọng điệu duy nhất | S
+c) Có thể dùng độc thoại nội tâm | Đ
+d) Không được dùng khẩu ngữ | S
+E: Tiểu thuyết là thể loại đa thanh, tiếp nhận nhiều lớp ngôn từ.
+Q: sa | Tác giả của tiểu thuyết “Nỗi buồn chiến tranh” là ai?
+ANS: Bảo Ninh
+E: Nhân vật chính là Kiên.
+Q: sa | Việc kể sự việc xảy ra sau trước, sự việc xảy ra trước sau gọi là … thời gian. (một từ)
+ANS: đảo || đảo trật tự
+E: Đảo trật tự thời gian tuyến tính.
+TL: Viết đoạn văn khoảng 200 chữ phân tích một nhân vật tiểu thuyết em đã học.
+MAU: Câu chủ đề: nêu nhân vật và nhận định khái quát.
+MAU: Chọn 2 – 3 chi tiết tiêu biểu, phân tích lời nói, hành động, nội tâm.
+MAU: Đánh giá nghệ thuật xây dựng nhân vật, ý nghĩa.
+MAU: Câu kết: thông điệp, ấn tượng của bản thân.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Thơ hiện đại
 ### Chuyên đề. Đọc hiểu thơ hiện đại
+// @soan
+> Thơ hiện đại nói bằng hình ảnh, nhạc điệu và cả những khoảng lặng giữa các dòng.
+MT: Nắm được: đặc điểm của thơ hiện đại; cách đọc một bài thơ; tác phẩm tiêu biểu trong chương trình.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đặc điểm của thơ hiện đại
+- Đề cao **cái tôi cá nhân**, cảm xúc mới mẻ; hình thức tự do, sáng tạo
+- **Yếu tố tượng trưng**: hình ảnh gợi ý niệm sâu xa, coi trọng nhạc tính
+- **Yếu tố siêu thực**: hình ảnh phi lô-gíc, giấc mơ, dòng liên tưởng tự do
+LT: 2. Cách đọc một bài thơ
+- Đọc nhan đề, xác định **nhân vật trữ tình, đối tượng trữ tình**
+- Chia **mạch cảm xúc**; tìm hình ảnh trung tâm, từ ngữ, biện pháp tu từ, nhịp thơ
+- Kết nối thành **thông điệp**, liên hệ bản thân
+HINH: 12-van/bt2-1.svg | Năm bước đọc hiểu thơ
+LT: 3. Tác phẩm tiêu biểu trong chương trình
+- **Tây Tiến** (Quang Dũng, 1948): vẻ đẹp hào hùng và hào hoa của người lính, bút pháp lãng mạn
+- **Đàn ghi ta của Lor-ca** (Thanh Thảo): thơ tự do, giàu yếu tố tượng trưng, siêu thực, ngợi ca người nghệ sĩ Tây Ban Nha
+- Đọc thêm thơ trung đại như *Cảm hoài* (Đặng Dung) để so sánh
+LT: 4. Ghi nhớ nhanh
+- **Nhân vật trữ tình**: người bộc lộ cảm xúc trong bài thơ.
+- **Hình ảnh tượng trưng**: gợi nhiều tầng nghĩa.
+- **Yếu tố siêu thực**: liên tưởng bất ngờ, như trong mơ.
+- **Nhịp, vần**: tạo nhạc tính.
+- **Thơ tự do**: không gò bó số chữ, số dòng.
+- **Mạch cảm xúc**: sự vận động của tâm trạng.
+HINH: 12-van/bt2-2.svg | Tóm tắt bằng hình: Nhân vật trữ tình, Hình ảnh tượng trưng, Yếu tố siêu thực, Nhịp, vần, Thơ tự do, Mạch cảm xúc.
+DB: Dạng 1. Phân tích hình ảnh thơ
+- Gọi tên hình ảnh, vị trí trong bài
+- Nêu nghĩa tả thực và nghĩa biểu tượng
+- Chỉ ra tác dụng với cảm xúc, chủ đề
+DB: Dạng 2. Phân tích nhịp, vần, thanh điệu
+- Ngắt nhịp thử, tìm chỗ khác thường
+- Nhận xét thanh bằng, trắc, vần chân, vần lưng
+- Nêu tác dụng gợi tả, gợi cảm
+VD: Đọc hai câu thơ (tự biên soạn): “Con thuyền ngủ quên trên vai bến / Mơ một dòng sông biết đi về”. Phân tích hình ảnh thơ.
+B: Biện pháp nhân hóa: con thuyền “ngủ quên”, “mơ”; bến có “vai”.
+B: Hình ảnh gợi cảm giác bình yên, mệt mỏi sau hành trình.
+B: “Dòng sông biết đi về” là hình ảnh tượng trưng cho khát vọng sum họp.
+KQ: Hai câu thơ diễn tả nỗi nhớ và mong ước trở về bằng hình ảnh giàu sức gợi.
+GN: Nhân vật trữ tình: người bộc lộ cảm xúc trong bài thơ.
+GN: Hình ảnh tượng trưng: gợi nhiều tầng nghĩa.
+GN: Yếu tố siêu thực: liên tưởng bất ngờ, như trong mơ.
+Q: mc | Nhân vật trữ tình là
+A) người kể chuyện trong tiểu thuyết
+B) người trực tiếp bộc lộ cảm xúc, suy nghĩ trong bài thơ *
+C) nhân vật phản diện
+D) người in sách
+E: Không phải lúc nào cũng trùng hoàn toàn với tác giả.
+Q: mc | Hình ảnh trong thơ gợi ra một ý niệm trừu tượng, có nhiều tầng nghĩa là
+A) hình ảnh minh họa
+B) số liệu
+C) hình ảnh tượng trưng *
+D) chú thích
+E: Ví dụ: ánh trăng, con đường, dòng sông.
+Q: mc | Bài thơ “Tây Tiến” khắc họa vẻ đẹp người lính
+A) hào hùng và hào hoa *
+B) hài hước, trào phúng
+C) thờ ơ
+D) bi quan, tuyệt vọng
+E: Bút pháp lãng mạn kết hợp hiện thực.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Yếu tố siêu thực | liên tưởng bất ngờ, như trong mơ
+2) Thơ tự do | không gò bó số chữ, số dòng
+3) Nhịp, vần | tạo nhạc tính
+4) Nhân vật trữ tình | người bộc lộ cảm xúc trong bài thơ
+5) Hình ảnh tượng trưng | gợi nhiều tầng nghĩa
+E: Yếu tố siêu thực – liên tưởng bất ngờ, như trong mơ; Thơ tự do – không gò bó số chữ, số dòng; Nhịp, vần – tạo nhạc tính; Nhân vật trữ tình – người bộc lộ cảm xúc trong bài thơ; Hình ảnh tượng trưng – gợi nhiều tầng nghĩa.
+Q: tf | Về yếu tố siêu thực trong thơ:
+a) Sử dụng liên tưởng tự do, bất ngờ | Đ
+b) Luôn miêu tả y như ảnh chụp | S
+c) Có thể gợi thế giới của giấc mơ | Đ
+d) Làm bài thơ không có ý nghĩa | S
+E: Siêu thực mở rộng khả năng gợi cảm của hình ảnh.
+Q: sa | Tác giả bài thơ “Đàn ghi ta của Lor-ca” là ai?
+ANS: Thanh Thảo
+E: In trong tập “Khối vuông ru-bích”.
+Q: sa | Thể thơ không quy định số chữ trong dòng, số dòng trong khổ gọi là thơ gì?
+ANS: tự do || thơ tự do
+E: Phổ biến trong thơ hiện đại.
+TL: Viết đoạn văn khoảng 200 chữ phân tích một hình ảnh thơ em ấn tượng.
+MAU: Giới thiệu bài thơ, tác giả, hình ảnh.
+MAU: Phân tích nghĩa tả thực, nghĩa biểu tượng, từ ngữ, biện pháp tu từ.
+MAU: Nêu cảm xúc, thông điệp.
+MAU: Đánh giá đóng góp của hình ảnh cho cả bài thơ.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Kịch hiện đại
 ### Chuyên đề. Đọc hiểu kịch hiện đại
+// @soan
+> Sân khấu mở màn: xung đột, đối thoại và tiếng cười. Đọc kịch là “xem” vở diễn trong đầu.
+MT: Nắm được: đặc điểm của kịch; hài kịch và thủ pháp gây cười.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đặc điểm của kịch
+- Phản ánh đời sống qua **xung đột** và **hành động**; ngôn ngữ chủ yếu là **lời thoại**
+- Kết cấu: giới thiệu – thắt nút – phát triển – đỉnh điểm – mở nút
+HINH: 12-van/bt3-1.svg | Tiến trình của một vở kịch
+LT: 2. Hài kịch và thủ pháp gây cười
+- **Mâu thuẫn hài**: giữa vẻ ngoài và bản chất, giữa ý muốn và kết quả
+- Thủ pháp: **phóng đại, hiểu lầm, lặp lại, chơi chữ, tình huống trớ trêu**
+- Tác phẩm tham khảo: *Quan thanh tra* (Gô-gôn), *Quẫn* (Lộng Chương)
+LT: 3. Ghi nhớ nhanh
+- **Xung đột**: mâu thuẫn thúc đẩy hành động kịch.
+- **Hành động kịch**: chuỗi việc làm, lời nói của nhân vật.
+- **Lời thoại**: đối thoại, độc thoại, bàng thoại.
+- **Chỉ dẫn sân khấu**: lời tác giả in nghiêng, trong ngoặc.
+- **Hài kịch**: tạo tiếng cười phê phán cái xấu.
+- **Bi kịch**: xung đột không thể giải quyết, kết thúc đau thương.
+HINH: 12-van/bt3-2.svg | Tóm tắt bằng hình: Xung đột, Hành động kịch, Lời thoại, Chỉ dẫn sân khấu, Hài kịch, Bi kịch.
+DB: Dạng 1. Phân tích xung đột kịch
+- Xác định hai phía xung đột, nguyên nhân
+- Theo dõi diễn biến đến đỉnh điểm
+- Nêu ý nghĩa xã hội, tư tưởng
+DB: Dạng 2. Phân tích thủ pháp gây cười
+- Chỉ ra chi tiết gây cười
+- Gọi tên thủ pháp
+- Nêu đối tượng bị phê phán và thái độ tác giả
+VD: Đọc đoạn thoại (tự biên soạn): “Ông Giám: Tôi ghét nhất kẻ nịnh! / Thư kí: Thưa, chưa ai ghét nịnh giỏi như ông! / Ông Giám: (gật gù) Cậu nói đúng, tăng lương!”. Phân tích tiếng cười.
+B: Mâu thuẫn: ông Giám nói ghét nịnh nhưng lại vui khi được nịnh.
+B: Lời thư kí là lời nịnh trá hình; chỉ dẫn “gật gù” làm bản chất nhân vật lộ ra.
+B: Thủ pháp: tạo tình huống nghịch lí, nói một đằng làm một nẻo.
+KQ: Tiếng cười phê phán thói ưa nịnh và sự giả dối.
+GN: Xung đột: mâu thuẫn thúc đẩy hành động kịch.
+GN: Hành động kịch: chuỗi việc làm, lời nói của nhân vật.
+GN: Lời thoại: đối thoại, độc thoại, bàng thoại.
+Q: mc | Yếu tố cơ bản thúc đẩy hành động kịch phát triển là
+A) miêu tả cảnh thiên nhiên
+B) xung đột *
+C) vần thơ
+D) lời bình của người đọc
+E: Không có xung đột không có kịch.
+Q: mc | Lời nhân vật nói riêng với khán giả, giả định nhân vật khác không nghe thấy là
+A) bàng thoại *
+B) đối thoại
+C) chỉ dẫn sân khấu
+D) lời kể
+E: Độc thoại là nói với chính mình.
+Q: mc | Phần chữ in nghiêng trong ngoặc miêu tả cử chỉ, bối cảnh của vở kịch là
+A) chỉ dẫn sân khấu *
+B) lời thoại
+C) đề từ
+D) chú thích lịch sử
+E: Giúp hình dung diễn xuất.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hài kịch | tạo tiếng cười phê phán cái xấu
+2) Chỉ dẫn sân khấu | lời tác giả in nghiêng, trong ngoặc
+3) Bi kịch | xung đột không thể giải quyết, kết thúc đau thương
+4) Lời thoại | đối thoại, độc thoại, bàng thoại
+5) Xung đột | mâu thuẫn thúc đẩy hành động kịch
+E: Hài kịch – tạo tiếng cười phê phán cái xấu; Chỉ dẫn sân khấu – lời tác giả in nghiêng, trong ngoặc; Bi kịch – xung đột không thể giải quyết, kết thúc đau thương; Lời thoại – đối thoại, độc thoại, bàng thoại; Xung đột – mâu thuẫn thúc đẩy hành động kịch.
+Q: tf | Về hài kịch:
+a) Thường dựa trên mâu thuẫn giữa vẻ ngoài và bản chất | Đ
+b) Luôn kết thúc bằng cái chết của nhân vật chính | S
+c) Có thể dùng thủ pháp phóng đại | Đ
+d) Chỉ nhằm giải trí, không có ý nghĩa phê phán | S
+E: Tiếng cười hài kịch hướng đến phê phán, hoàn thiện con người.
+Q: sa | Thể loại kịch dùng tiếng cười để phê phán thói hư tật xấu gọi là gì?
+ANS: hài kịch
+E: Tiếng cười có ý nghĩa giáo dục.
+Q: sa | Đỉnh cao của xung đột trong vở kịch gọi là gì?
+ANS: đỉnh điểm || cao trào
+E: Sau đó là mở nút.
+TL: Viết đoạn văn 200 chữ nêu ý nghĩa của tiếng cười phê phán trong cuộc sống.
+MAU: Giải thích tiếng cười phê phán.
+MAU: Tác dụng: vạch trần cái xấu, giúp con người tự nhìn lại.
+MAU: Phân biệt với chế giễu làm tổn thương người khác.
+MAU: Bài học ứng xử.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Tác gia Hồ Chí Minh
 ### Chuyên đề. Tác gia Hồ Chí Minh: cuộc đời, sự nghiệp, phong cách nghệ thuật
+// @soan
+> Người chiến sĩ, nhà văn hóa, nhà thơ lớn: văn chương Hồ Chí Minh gắn với vận mệnh dân tộc.
+MT: Nắm được: cuộc đời; quan điểm sáng tác; phong cách nghệ thuật.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cuộc đời
+- 1911 ra đi tìm đường cứu nước; 1920 tham gia sáng lập Đảng Cộng sản Pháp; 1930 thành lập Đảng Cộng sản Việt Nam
+- 1941 về nước lãnh đạo cách mạng; 1942 – 1943 bị giam ở Quảng Tây (Trung Quốc), viết **Nhật kí trong tù**
+- 2/9/1945 đọc **Tuyên ngôn Độc lập**, khai sinh nước Việt Nam Dân chủ Cộng hòa
+HINH: 12-van/bt4-1.svg | Sắp xếp các mốc trong cuộc đời Chủ tịch Hồ Chí Minh.
+LT: 2. Quan điểm sáng tác
+- Văn học là **vũ khí chiến đấu**; nhà văn là chiến sĩ
+- Coi trọng **tính chân thật và tính dân tộc**
+- Luôn đặt câu hỏi: **Viết cho ai? Viết để làm gì? Viết cái gì? Viết thế nào?**
+LT: 3. Phong cách nghệ thuật
+- **Văn chính luận**: ngắn gọn, lập luận chặt chẽ, bằng chứng thuyết phục, giàu tính luận chiến
+- **Truyện và kí**: hiện đại, trào phúng sắc bén
+- **Thơ**: thơ tuyên truyền giản dị; thơ nghệ thuật kết hợp **cổ điển và hiện đại**
+LT: 4. Ghi nhớ nhanh
+- **Tiểu sử**: 1890 – 1969, quê Kim Liên, Nghệ An.
+- **1911**: ra đi tìm đường cứu nước từ bến Nhà Rồng.
+- **Văn chính luận**: Bản án chế độ thực dân Pháp, Tuyên ngôn Độc lập.
+- **Truyện và kí**: Vi hành, Những trò lố hay là Va-ren và Phan Bội Châu.
+- **Thơ ca**: Nhật kí trong tù, thơ viết ở Việt Bắc.
+- **UNESCO**: vinh danh Anh hùng giải phóng dân tộc, nhà văn hóa kiệt xuất.
+HINH: 12-van/bt4-2.svg | Tóm tắt bằng hình: Tiểu sử, 1911, Văn chính luận, Truyện và kí, Thơ ca, UNESCO.
+DB: Dạng 1. Phân tích văn chính luận Hồ Chí Minh
+- Xác định luận đề, hệ thống luận điểm
+- Nhận xét lí lẽ, bằng chứng, cách lập luận
+- Chỉ ra giọng điệu, từ ngữ biểu cảm
+- Đánh giá giá trị lịch sử, văn học
+DB: Dạng 2. Phân tích thơ Hồ Chí Minh
+- Tìm nét cổ điển: thể thơ, hình ảnh, bút pháp chấm phá
+- Tìm nét hiện đại: con người là trung tâm, tinh thần lạc quan, hướng về ánh sáng
+VD: Vì sao mở đầu Tuyên ngôn Độc lập, Người dẫn Tuyên ngôn của Mĩ (1776) và Pháp (1791)?
+B: Tạo cơ sở pháp lí vững chắc từ những chân lí được thế giới thừa nhận.
+B: “Lấy gậy ông đập lưng ông”: dùng lời của chính họ để bác bỏ hành động xâm lược.
+B: Từ quyền con người, suy rộng ra quyền của các dân tộc.
+KQ: Cách lập luận khéo léo, kiên quyết, thể hiện tầm tư tưởng lớn.
+GN: Tiểu sử: 1890 – 1969, quê Kim Liên, Nghệ An.
+GN: 1911: ra đi tìm đường cứu nước từ bến Nhà Rồng.
+GN: Văn chính luận: Bản án chế độ thực dân Pháp, Tuyên ngôn Độc lập.
+Q: mc | Tập thơ Hồ Chí Minh viết trong thời gian bị giam ở Quảng Tây (1942 – 1943) là
+A) Nhật kí trong tù *
+B) Từ ấy
+C) Việt Bắc
+D) Đường kách mệnh
+E: Viết bằng chữ Hán, 134 bài (theo bản dịch phổ biến).
+Q: mc | Tác phẩm thuộc thể loại văn chính luận là
+A) Vi hành
+B) Mộ (Chiều tối)
+C) Nguyên tiêu (Rằm tháng giêng)
+D) Tuyên ngôn Độc lập *
+E: Áng văn chính luận mẫu mực.
+Q: mc | Nét đặc sắc của thơ nghệ thuật Hồ Chí Minh là
+A) kết hợp hài hòa cổ điển và hiện đại *
+B) chỉ dùng thơ tự do
+C) mang giọng trào phúng là chính
+D) không viết về thiên nhiên
+E: Bút pháp cổ điển, tinh thần thời đại.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tiểu sử | 1890 – 1969, quê Kim Liên, Nghệ An
+2) Thơ ca | Nhật kí trong tù, thơ viết ở Việt Bắc
+3) Văn chính luận | Bản án chế độ thực dân Pháp, Tuyên ngôn Độc lập
+4) Truyện và kí | Vi hành, Những trò lố hay là Va-ren và Phan Bội Châu
+5) UNESCO | vinh danh Anh hùng giải phóng dân tộc, nhà văn hóa kiệt xuất
+E: Tiểu sử – 1890 – 1969, quê Kim Liên, Nghệ An; Thơ ca – Nhật kí trong tù, thơ viết ở Việt Bắc; Văn chính luận – Bản án chế độ thực dân Pháp, Tuyên ngôn Độc lập; Truyện và kí – Vi hành, Những trò lố hay là Va-ren và Phan Bội Châu; UNESCO – vinh danh Anh hùng giải phóng dân tộc, nhà văn hóa kiệt xuất.
+Q: tf | Về quan điểm sáng tác của Hồ Chí Minh:
+a) Coi văn nghệ là vũ khí phục vụ cách mạng | Đ
+b) Đề cao tính chân thật, tính dân tộc | Đ
+c) Không cần quan tâm đến người đọc | S
+d) Mục đích, đối tượng quyết định nội dung và hình thức | Đ
+E: Người luôn hỏi: Viết cho ai? Viết để làm gì?
+Q: sa | Hồ Chí Minh đọc Tuyên ngôn Độc lập năm nào?
+ANS: 1945
+E: Ngày 2/9/1945 tại Quảng trường Ba Đình.
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp các mốc trong cuộc đời Chủ tịch Hồ Chí Minh:
+1) Ra đi tìm đường cứu nước
+2) Thành lập Đảng Cộng sản Việt Nam
+3) Viết Nhật kí trong tù
+4) Đọc Tuyên ngôn Độc lập
+E: 1911 – 1930 – 1942/1943 – 1945.
+TL: Viết đoạn văn 200 chữ về ý nghĩa của Tuyên ngôn Độc lập với thế hệ trẻ hôm nay.
+MAU: Khẳng định giá trị lịch sử: khai sinh nước Việt Nam mới.
+MAU: Giá trị tư tưởng: quyền tự do, độc lập, bình đẳng.
+MAU: Trách nhiệm của người trẻ: học tập, giữ gìn chủ quyền, hội nhập.
+MAU: Liên hệ hành động cụ thể.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Kí, phóng sự, hồi kí và nghị luận
 ### Chuyên đề. Đọc hiểu kí, phóng sự, hồi kí
+// @soan
+> Có một dòng văn học lấy sự thật làm xương sống: kí, phóng sự, hồi kí.
+MT: Nắm được: đặc điểm chung; đọc hiểu kí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đặc điểm chung
+- Ghi chép **sự thật** về con người, sự kiện; kết hợp chi tiết xác thực với **cảm xúc, đánh giá** của tác giả
+- Có thể dùng thủ pháp văn học: miêu tả, đối thoại, so sánh, điểm nhìn
+HINH: 12-van/bt5-1.svg | Phân biệt một số tiểu loại kí
+LT: 2. Đọc hiểu kí
+- Xác định **đối tượng, sự việc** được ghi chép; tách **sự kiện** và **ý kiến**
+- Nhận xét chi tiết đắt giá, giọng điệu, thái độ của tác giả
+- Ví dụ: phóng sự *Việc làng* (Ngô Tất Tố) phê phán hủ tục; hồi kí *Nhớ nghĩ chiều hôm* (Đào Duy Anh) kể hành trình trí thức
+LT: 3. Ghi nhớ nhanh
+- **Tính phi hư cấu**: người thật, việc thật.
+- **Phóng sự**: điều tra, phản ánh vấn đề nóng của xã hội.
+- **Hồi kí**: kể lại kí ức của chính tác giả.
+- **Nhật kí**: ghi chép theo ngày.
+- **Cái tôi tác giả**: quan sát, cảm nghĩ, thái độ.
+- **Miêu tả và trần thuật**: làm sự thật sống động.
+HINH: 12-van/bt5-2.svg | Tóm tắt bằng hình: Tính phi hư cấu, Phóng sự, Hồi kí, Nhật kí, Cái tôi tác giả, Miêu tả và trần thuật.
+DB: Dạng 1. Phân biệt sự kiện và ý kiến
+- Sự kiện: kiểm chứng được (ai, ở đâu, bao giờ, bao nhiêu)
+- Ý kiến: nhận xét, đánh giá, cảm xúc
+DB: Dạng 2. Phân tích cái tôi trong kí
+- Tìm câu văn bộc lộ cảm xúc, đánh giá
+- Nhận xét vai trò: người chứng kiến, người điều tra hay người hồi tưởng
+- Nêu tác dụng
+VD: Đọc (tự biên soạn): “Năm giờ sáng, chợ đầu mối đã có hơn ba trăm người bốc vác. Tôi đếm được bảy đứa trẻ. Nhìn đôi vai gầy của chúng, tôi thấy buổi sáng bỗng nặng.” Chỉ ra sự kiện và ý kiến.
+B: Sự kiện: năm giờ sáng; hơn ba trăm người; bảy đứa trẻ.
+B: Ý kiến, cảm xúc: “thấy buổi sáng bỗng nặng”.
+B: Kết hợp số liệu cụ thể với cảm xúc nén lại tạo sức ám ảnh.
+KQ: Đoạn văn mang đặc điểm phóng sự: sự thật cụ thể và thái độ xót xa của người viết.
+GN: Tính phi hư cấu: người thật, việc thật.
+GN: Phóng sự: điều tra, phản ánh vấn đề nóng của xã hội.
+GN: Hồi kí: kể lại kí ức của chính tác giả.
+Q: mc | Đặc điểm phân biệt kí với truyện là
+A) có nhân vật
+B) có sự việc
+C) ghi chép người thật, việc thật *
+D) dùng văn xuôi
+E: Tính phi hư cấu.
+Q: mc | Thể loại kể lại những kỉ niệm, sự việc tác giả đã trải qua trong quá khứ là
+A) phóng sự
+B) hồi kí *
+C) truyện cổ tích
+D) kịch
+E: Người kể xưng “tôi”, có độ lùi thời gian.
+Q: mc | Phóng sự thường hướng tới
+A) vấn đề có tính thời sự, xã hội *
+B) chuyện thần tiên
+C) phép tính khoa học
+D) quy tắc ngữ pháp
+E: Có tính điều tra, phản ánh.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phóng sự | điều tra, phản ánh vấn đề nóng của xã hội
+2) Tính phi hư cấu | người thật, việc thật
+3) Cái tôi tác giả | quan sát, cảm nghĩ, thái độ
+4) Miêu tả và trần thuật | làm sự thật sống động
+5) Hồi kí | kể lại kí ức của chính tác giả
+E: Phóng sự – điều tra, phản ánh vấn đề nóng của xã hội; Tính phi hư cấu – người thật, việc thật; Cái tôi tác giả – quan sát, cảm nghĩ, thái độ; Miêu tả và trần thuật – làm sự thật sống động; Hồi kí – kể lại kí ức của chính tác giả.
+Q: tf | Về hồi kí:
+a) Người kể thường xưng “tôi” | Đ
+b) Nội dung hoàn toàn do tưởng tượng | S
+c) Có thể xen suy ngẫm của hiện tại về quá khứ | Đ
+d) Không được bộc lộ cảm xúc | S
+E: Hồi kí dựa trên kí ức thật.
+Q: sa | “Cây cầu dài 1 200 m được khánh thành năm 2020” là sự kiện hay ý kiến?
+ANS: sự kiện
+E: Có thể kiểm chứng.
+Q: sa | “Đó là cây cầu đẹp nhất tôi từng thấy” là sự kiện hay ý kiến?
+ANS: ý kiến
+E: Đánh giá chủ quan.
+TL: Viết một đoạn nhật kí hoặc hồi kí ngắn (khoảng 200 chữ) về một ngày đáng nhớ ở trường.
+MAU: Nêu thời gian, địa điểm, sự việc có thật.
+MAU: Chọn chi tiết cụ thể: âm thanh, lời nói, cử chỉ.
+MAU: Bộc lộ cảm xúc, suy ngẫm hiện tại.
+MAU: Kết bằng điều em nhận ra.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Chuyên đề. Đọc hiểu văn bản nghị luận
+// @soan
+> Đọc văn nghị luận là đọc một “bản thiết kế” tư duy: luận đề, luận điểm, lí lẽ, bằng chứng.
+MT: Nắm được: cấu trúc văn bản nghị luận; đánh giá văn bản nghị luận.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cấu trúc văn bản nghị luận
+- **Luận đề** (thường ở nhan đề, mở bài) → các **luận điểm** → **lí lẽ, bằng chứng** → kết luận
+HINH: 12-van/bt6-1.svg | Cấu trúc của văn bản nghị luận
+LT: 2. Đánh giá văn bản nghị luận
+- Lí lẽ có **lô-gíc** không? Bằng chứng có **xác thực, tiêu biểu, đủ** không?
+- Người viết có xem xét **ý kiến trái chiều** không? Giọng điệu ra sao?
+- Tham khảo: *Nhìn về vốn văn hóa dân tộc* (Trần Đình Hượu)
+LT: 3. Ghi nhớ nhanh
+- **Luận đề**: vấn đề chính được bàn luận.
+- **Luận điểm**: ý kiến triển khai luận đề.
+- **Lí lẽ**: lời giải thích, phân tích.
+- **Bằng chứng**: số liệu, sự kiện, ví dụ.
+- **Thao tác lập luận**: giải thích, chứng minh, so sánh, bình luận, bác bỏ.
+- **Thái độ người viết**: thể hiện qua từ ngữ, giọng điệu.
+HINH: 12-van/bt6-2.svg | Tóm tắt bằng hình: Luận đề, Luận điểm, Lí lẽ, Bằng chứng, Thao tác lập luận, Thái độ người viết.
+DB: Dạng 1. Xác định luận đề, luận điểm
+- Đọc nhan đề, câu mở đầu, câu kết
+- Tìm câu chủ đề mỗi đoạn
+- Diễn đạt luận đề bằng một câu
+DB: Dạng 2. Nhận xét cách lập luận
+- Gọi tên thao tác lập luận chính
+- Đánh giá lí lẽ, bằng chứng
+- Nêu tác dụng thuyết phục
+VD: Đọc (tự biên soạn): “Đọc sách giấy giúp ta tập trung hơn. Khi cầm một cuốn sách, không có thông báo nào nhảy ra, không có đường dẫn nào lôi ta đi. Vì thế, mỗi ngày hãy dành nửa giờ cho sách giấy.” Chỉ ra luận điểm, lí lẽ, lời kêu gọi.
+B: Luận điểm: “Đọc sách giấy giúp ta tập trung hơn”.
+B: Lí lẽ: không có thông báo, không có đường dẫn làm phân tán.
+B: Lời kêu gọi: mỗi ngày dành nửa giờ cho sách giấy.
+B: Để thuyết phục hơn, cần thêm bằng chứng (nghiên cứu, số liệu).
+KQ: Lập luận mạch lạc nhưng còn thiếu bằng chứng khách quan.
+GN: Luận đề: vấn đề chính được bàn luận.
+GN: Luận điểm: ý kiến triển khai luận đề.
+GN: Lí lẽ: lời giải thích, phân tích.
+Q: mc | Vấn đề chính được bàn luận trong toàn bộ văn bản nghị luận là
+A) luận đề *
+B) luận điểm
+C) bằng chứng
+D) dẫn chứng phụ
+E: Mỗi văn bản thường có một luận đề.
+Q: mc | “Theo khảo sát, 7 trên 10 học sinh ngủ dưới 7 giờ mỗi đêm” đóng vai trò là
+A) luận đề
+B) lời kêu gọi
+C) bằng chứng *
+D) kết luận
+E: Số liệu làm rõ luận điểm.
+Q: mc | Thao tác dùng lí lẽ, bằng chứng để chỉ ra một ý kiến là sai gọi là
+A) giải thích
+B) bác bỏ *
+C) so sánh
+D) bình luận
+E: Bác bỏ luận điểm, luận cứ hoặc cách lập luận.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lí lẽ | lời giải thích, phân tích
+2) Bằng chứng | số liệu, sự kiện, ví dụ
+3) Thái độ người viết | thể hiện qua từ ngữ, giọng điệu
+4) Luận điểm | ý kiến triển khai luận đề
+5) Luận đề | vấn đề chính được bàn luận
+E: Lí lẽ – lời giải thích, phân tích; Bằng chứng – số liệu, sự kiện, ví dụ; Thái độ người viết – thể hiện qua từ ngữ, giọng điệu; Luận điểm – ý kiến triển khai luận đề; Luận đề – vấn đề chính được bàn luận.
+Q: tf | Bằng chứng tốt trong văn nghị luận cần:
+a) Xác thực, có nguồn gốc | Đ
+b) Càng nhiều càng tốt dù không liên quan | S
+c) Tiêu biểu, phù hợp luận điểm | Đ
+d) Được phân tích chứ không chỉ liệt kê | Đ
+E: Chọn lọc quan trọng hơn số lượng.
+Q: sa | Các ý kiến triển khai luận đề được gọi là gì?
+ANS: luận điểm
+E: Thường nằm ở câu chủ đề của đoạn.
+Q: sa | Thao tác lập luận dùng nhiều dẫn chứng để khẳng định một ý kiến là đúng gọi là gì?
+ANS: chứng minh
+E: Bằng chứng phải tiêu biểu, xác thực.
+TL: Đọc một bài nghị luận em thích, lập sơ đồ luận đề – luận điểm – bằng chứng.
+MAU: Ghi nhan đề, tác giả, luận đề (một câu).
+MAU: Liệt kê 2 – 4 luận điểm.
+MAU: Mỗi luận điểm ghi lí lẽ, bằng chứng chính.
+MAU: Nhận xét điểm thuyết phục và điểm còn hạn chế.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Tiếng Việt
 ### Chuyên đề. Biện pháp tu từ và hiệu quả biểu đạt
+// @soan
+> Gọi tên biện pháp tu từ mới chỉ được một nửa điểm; nửa còn lại nằm ở hiệu quả biểu đạt.
+MT: Nắm được: nhận diện biện pháp tu từ; công thức nêu hiệu quả.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Nhận diện biện pháp tu từ
+- **Ẩn dụ**: dựa vào nét **tương đồng**; **hoán dụ**: dựa vào quan hệ **gần gũi** (bộ phận – toàn thể, vật chứa – vật bị chứa…)
+- **Nghịch ngữ**: kết hợp hai từ ngữ trái nghĩa cạnh nhau (“im lặng ồn ào”); **nói mỉa**: khen để chê
+LT: 2. Công thức nêu hiệu quả
+- **Chỉ ra** (biện pháp + từ ngữ thể hiện) → **làm nổi bật nội dung** gì → **gợi cảm xúc, thái độ** nào → **tác dụng nhạc điệu, liên kết** (nếu có)
+HINH: 12-van/bt7-1.svg | Bốn bước trả lời câu hỏi về biện pháp tu từ
+LT: 3. Ghi nhớ nhanh
+- **So sánh, nhân hóa**: làm hình ảnh cụ thể, sinh động.
+- **Ẩn dụ, hoán dụ**: gọi tên này thay tên khác, gợi liên tưởng.
+- **Điệp, liệt kê**: nhấn mạnh, tạo nhịp.
+- **Đối**: tạo cân xứng, tương phản.
+- **Nói mỉa, nghịch ngữ**: tạo nghĩa ngược, kích thích suy nghĩ.
+- **Chêm xen**: bổ sung thông tin, cảm xúc.
+HINH: 12-van/bt7-2.svg | Tóm tắt bằng hình: So sánh, nhân hóa, Ẩn dụ, hoán dụ, Điệp, liệt kê, Đối, Nói mỉa, nghịch ngữ, Chêm xen.
+DB: Dạng 1. Phân biệt ẩn dụ và hoán dụ
+- Hỏi: hai sự vật giống nhau hay đi liền với nhau?
+- Giống nhau: ẩn dụ; đi liền (gần gũi): hoán dụ
+DB: Dạng 2. Trả lời câu hỏi hiệu quả biểu đạt
+- Gọi tên, trích dẫn
+- Nêu tác dụng gợi hình
+- Nêu tác dụng gợi cảm, thái độ người viết
+VD: Phân tích biện pháp tu từ trong câu (tự biên soạn): “Mùa đông rón rén bước vào phố, hà hơi lên từng ô cửa kính.”
+B: Nhân hóa: “rón rén bước vào”, “hà hơi”.
+B: Gợi hình: cái lạnh đến nhẹ nhàng, sương mờ trên cửa kính.
+B: Gợi cảm: tạo sự gần gũi, tinh nghịch, thể hiện cái nhìn trìu mến của người viết.
+KQ: Nhân hóa làm mùa đông trở nên sống động, có hồn.
+GN: So sánh, nhân hóa: làm hình ảnh cụ thể, sinh động.
+GN: Ẩn dụ, hoán dụ: gọi tên này thay tên khác, gợi liên tưởng.
+GN: Điệp, liệt kê: nhấn mạnh, tạo nhịp.
+Q: mc | Trong câu “Đội bóng cần thêm một chân sút giỏi”, “chân sút” là biện pháp
+A) ẩn dụ
+B) hoán dụ *
+C) so sánh
+D) nói giảm
+E: Lấy bộ phận (chân sút) để chỉ cả con người (cầu thủ).
+Q: mc | Câu “Thuyền về có nhớ bến chăng” (ca dao) dùng “thuyền”, “bến” là
+A) ẩn dụ *
+B) hoán dụ
+C) liệt kê
+D) so sánh
+E: Người đi và người ở lại, tương đồng về đặc điểm.
+Q: mc | “Một sự im lặng ồn ào” là ví dụ của
+A) điệp ngữ
+B) liệt kê
+C) nghịch ngữ *
+D) nói giảm nói tránh
+E: Hai từ trái nghĩa đi liền nhau.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ẩn dụ, hoán dụ | gọi tên này thay tên khác, gợi liên tưởng
+2) Chêm xen | bổ sung thông tin, cảm xúc
+3) Điệp, liệt kê | nhấn mạnh, tạo nhịp
+4) Đối | tạo cân xứng, tương phản
+5) Nói mỉa, nghịch ngữ | tạo nghĩa ngược, kích thích suy nghĩ
+E: Ẩn dụ, hoán dụ – gọi tên này thay tên khác, gợi liên tưởng; Chêm xen – bổ sung thông tin, cảm xúc; Điệp, liệt kê – nhấn mạnh, tạo nhịp; Đối – tạo cân xứng, tương phản; Nói mỉa, nghịch ngữ – tạo nghĩa ngược, kích thích suy nghĩ.
+Q: tf | Khi nêu tác dụng của biện pháp tu từ, học sinh cần:
+a) Trích từ ngữ thể hiện biện pháp | Đ
+b) Chỉ cần ghi “làm câu văn hay hơn” | S
+c) Gắn với nội dung cụ thể của câu, đoạn | Đ
+d) Nêu tình cảm, thái độ của tác giả | Đ
+E: Tránh nhận xét chung chung.
+Q: sa | “Bác ấy đã đi xa rồi” (nói về người đã mất) là biện pháp tu từ gì?
+ANS: nói giảm nói tránh || nói giảm || nói tránh
+E: Giảm cảm giác đau buồn.
+Q: sa | Câu “Trường học là ngôi nhà thứ hai của em” dùng phép tu từ gì?
+ANS: so sánh
+E: So sánh ngang bằng dùng từ “là”.
+TL: Viết 3 câu văn tả cơn mưa, mỗi câu dùng một biện pháp tu từ khác nhau và nêu tác dụng.
+MAU: So sánh: Mưa rơi như ai rắc thóc xuống mái tôn – gợi âm thanh.
+MAU: Nhân hóa: Mưa gõ cửa từng nhà hỏi thăm – gợi gần gũi.
+MAU: Điệp: Mưa trên lá, mưa trên phố, mưa trên vai áo mẹ – nhấn mạnh sự phủ khắp.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Chuyên đề. Lỗi diễn đạt và cách sửa
+// @soan
+> Một câu văn sai có thể làm hỏng cả ý hay. Học cách “bắt lỗi” và chữa câu.
+MT: Nắm được: các lỗi thường gặp; quy trình sửa câu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các lỗi thường gặp
+- **Thiếu chủ ngữ** do lạm dụng trạng ngữ: “Qua tác phẩm cho thấy…”
+- **Lỗi lô-gíc**: “Anh ấy bị hai vết thương: một ở đùi, một ở Quảng Trị”
+- **Câu mơ hồ**: “Mẹ con đi chợ rồi”
+HINH: 12-van/bt8-1.svg | Một số lỗi và cách sửa
+HINH: 12-van/bt8-2.svg | Sắp xếp quy trình sửa một câu sai.
+LT: 2. Quy trình sửa câu
+- Đọc chậm → tìm chủ ngữ, vị ngữ → kiểm tra quan hệ từ → kiểm tra nghĩa, lô-gíc → viết lại **ngắn gọn, đúng ý**
+LT: 3. Ghi nhớ nhanh
+- **Lỗi thành phần câu**: thiếu chủ ngữ, vị ngữ.
+- **Lỗi trật tự từ**: xếp từ gây hiểu sai.
+- **Lỗi quan hệ từ**: dùng sai, thừa, thiếu từ nối.
+- **Lỗi lô-gíc**: ý trước mâu thuẫn ý sau.
+- **Lỗi mơ hồ**: một câu hiểu nhiều cách.
+- **Lỗi dùng từ**: sai nghĩa, lặp, sai phong cách.
+HINH: 12-van/bt8-3.svg | Tóm tắt bằng hình: Lỗi thành phần câu, Lỗi trật tự từ, Lỗi quan hệ từ, Lỗi lô-gíc, Lỗi mơ hồ, Lỗi dùng từ.
+DB: Dạng 1. Sửa lỗi thiếu thành phần câu
+- Tìm bộ phận trả lời “ai, cái gì” và “làm gì, thế nào”
+- Bỏ quan hệ từ thừa hoặc thêm chủ ngữ, vị ngữ
+DB: Dạng 2. Sửa lỗi lô-gíc, mơ hồ
+- Tìm các ý không cùng loại hoặc mâu thuẫn
+- Thêm dấu câu, đổi trật tự hoặc thay từ
+VD: Chỉ ra lỗi và sửa: “Với tinh thần đoàn kết đã giúp đội bóng chiến thắng.”
+B: Câu thiếu chủ ngữ vì “Với tinh thần đoàn kết” là trạng ngữ.
+B: Cách 1: Bỏ “Với”: “Tinh thần đoàn kết đã giúp đội bóng chiến thắng.”
+B: Cách 2: “Với tinh thần đoàn kết, đội bóng đã chiến thắng.”
+KQ: Lỗi thiếu chủ ngữ; có hai cách sửa.
+GN: Lỗi thành phần câu: thiếu chủ ngữ, vị ngữ.
+GN: Lỗi trật tự từ: xếp từ gây hiểu sai.
+GN: Lỗi quan hệ từ: dùng sai, thừa, thiếu từ nối.
+Q: mc | Câu nào mắc lỗi thiếu chủ ngữ?
+A) Bài thơ cho ta thấy vẻ đẹp quê hương.
+B) Qua bài thơ, ta thấy vẻ đẹp quê hương.
+C) Ta thấy vẻ đẹp quê hương trong bài thơ.
+D) Qua bài thơ cho ta thấy vẻ đẹp quê hương. *
+E: “Qua bài thơ” là trạng ngữ.
+Q: mc | Câu “Tuy trời mưa to nên đường ngập” mắc lỗi
+A) dùng sai quan hệ từ *
+B) thiếu vị ngữ
+C) sai chính tả
+D) lặp từ
+E: Phải là “Vì… nên…”.
+Q: mc | Câu nào không mắc lỗi?
+A) Mặc dù nhà xa nên Lan luôn đi học đúng giờ.
+B) Vì nhà xa nhưng Lan đi học đúng giờ.
+C) Mặc dù nhà xa nhưng Lan luôn đi học đúng giờ. *
+D) Do nhà xa mà nhưng Lan đúng giờ.
+E: Cặp “mặc dù… nhưng” biểu thị tương phản.
+Q: mc | Cặp quan hệ từ thích hợp cho câu “… chăm chỉ luyện tập … Minh tiến bộ rõ rệt” là
+A) tuy – nhưng
+B) không những – mà còn
+C) nhờ – nên *
+D) nếu – thì
+E: Quan hệ nguyên nhân – kết quả.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Lỗi dùng từ | sai nghĩa, lặp, sai phong cách
+2) Lỗi quan hệ từ | dùng sai, thừa, thiếu từ nối
+3) Lỗi trật tự từ | xếp từ gây hiểu sai
+4) Lỗi mơ hồ | một câu hiểu nhiều cách
+5) Lỗi thành phần câu | thiếu chủ ngữ, vị ngữ
+E: Lỗi dùng từ – sai nghĩa, lặp, sai phong cách; Lỗi quan hệ từ – dùng sai, thừa, thiếu từ nối; Lỗi trật tự từ – xếp từ gây hiểu sai; Lỗi mơ hồ – một câu hiểu nhiều cách; Lỗi thành phần câu – thiếu chủ ngữ, vị ngữ.
+Q: tf | Về lỗi diễn đạt:
+a) “Áo sơ mi nam 5 túi” đọc lên có thể gây hiểu nhầm nếu thiếu ngữ cảnh | Đ
+b) Câu càng dài càng hay | S
+c) Liệt kê các ý phải cùng loại | Đ
+d) Dùng từ địa phương trong bài nghị luận luôn được khuyến khích | S
+E: Bài nghị luận cần ngôn ngữ chuẩn mực, câu rõ ràng.
+Q: sa | Trong câu “Nguyên nhân của việc này là do bởi thiếu kinh nghiệm”, cụm “là do bởi” mắc lỗi thừa hay thiếu từ?
+ANS: thừa || thừa từ
+E: Sửa: “Nguyên nhân của việc này là thiếu kinh nghiệm.”
+Q: ord | Sắp xếp theo đúng thứ tự – Sắp xếp quy trình sửa một câu sai:
+1) Đọc kĩ, xác định ý định diễn đạt
+2) Tìm thành phần chính của câu
+3) Gọi tên lỗi
+4) Viết lại và đọc kiểm tra
+E: Hiểu ý trước rồi mới sửa.
+TL: Sửa lại các câu: (1) “Khi đọc xong truyện làm em xúc động.” (2) “Bạn Nam học giỏi Toán và môn tự nhiên.”
+MAU: (1) “Đọc xong truyện, em rất xúc động.” (hoặc “Truyện làm em xúc động.”)
+MAU: (2) “Bạn Nam học giỏi các môn tự nhiên, nhất là Toán.”
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Viết – Nói và nghe
 ### Chuyên đề 1. Viết đoạn văn nghị luận văn học (khoảng 200 chữ)
 > Dạng bài viết ngắn rất hay gặp trong đề kiểm tra và đề thi theo chương trình mới: viết một đoạn văn khoảng 200 chữ phân tích, đánh giá một khía cạnh của văn bản đã đọc.

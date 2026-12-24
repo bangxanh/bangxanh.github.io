@@ -189,11 +189,11 @@ def on(d, B, ten):
 if __name__ == '__main__':
     fs = [a for a in sys.argv[1:] if a.endswith('.txt')] or sorted(glob.glob('kt_*.txt')); tong = 0
     for (tep, sach), B in doc(fs).items():
-        ten = {}; cur = None; MON[0] = tep.split('-')[1]
+        ten = {}; cur = None; dem = [0]; MON[0] = tep.split('-')[1]
         for l in open('%s/bai/%s.txt' % (ROOT, tep), encoding='utf-8'):
             if l.startswith('# '): cur = l.split('|')[-1].strip()
-            m = re.match(r'^### (?:Bài|Unit|Chủ đề|Tiết) (\S+?)[.:]\s*(.*)$', l)
-            if m and (not sach or cur == sach): ten[m.group(1)] = m.group(2).strip()
+            sb, tb = khung.khoa(l, dem)
+            if sb and (not sach or cur == sach): ten[sb] = tb
         ds = {}
         for n, d in B.items():
             R.seed(tep + sach + n)
