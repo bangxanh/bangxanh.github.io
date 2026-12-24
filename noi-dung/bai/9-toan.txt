@@ -70,42 +70,2050 @@ TC: Lập đúng hệ phương trình | 1
 TC: Giải đúng và kết luận | 1,5
 
 ### Bài 2. Giải hệ hai phương trình bậc nhất hai ẩn
+// @soan
+> Hai phương trình, hai ẩn: hãy khử bớt một ẩn để đưa về bài toán quen thuộc.
+MT: Nắm được: phương pháp thế; phương pháp cộng đại số.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phương pháp thế
+- **Bước 1**: từ một phương trình biểu diễn một ẩn theo ẩn kia rồi thế vào phương trình còn lại. **Bước 2**: giải phương trình một ẩn, suy ra nghiệm của hệ.
+HINH: 9-toan/b2-1.svg | Các bước giải hệ bằng phương pháp cộng đại số.
+LT: 2. Phương pháp cộng đại số
+- Nhân hai vế với số thích hợp để hệ số của một ẩn **bằng nhau hoặc đối nhau**, rồi **trừ hoặc cộng** từng vế.
+HINH: 9-toan/b2-2.svg | Nghiệm (2; 1) của hệ là giao điểm của hai đường thẳng.
+LT: 3. Ghi nhớ nhanh
+- **Phương pháp thế**: rút một ẩn từ một phương trình rồi thế vào phương trình kia.
+- **Phương pháp cộng đại số**: cộng hoặc trừ từng vế để khử một ẩn.
+- **Hệ vô nghiệm**: khi khử ẩn được 0x = c với c ≠ 0.
+- **Hệ vô số nghiệm**: khi khử ẩn được 0x = 0.
+HINH: 9-toan/b2-3.svg | Tóm tắt bằng hình: Phương pháp thế, Phương pháp cộng đại số, Hệ vô nghiệm, Hệ vô số nghiệm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Giải hệ { x − 2y = 1 ; 3x + y = 10 } bằng phương pháp thế.
+B: x = 2y + 1, thế vào: 3(2y + 1) + y = 10 ⇒ 7y = 7 ⇒ y = 1.
+B: x = 2·1 + 1 = 3.
+KQ: Nghiệm (3; 1).
+VD: Giải hệ { 2x + 3y = 7 ; 5x − 3y = 14 } bằng phương pháp cộng đại số.
+B: Cộng từng vế: 7x = 21 ⇒ x = 3.
+B: 6 + 3y = 7 ⇒ y = 1/3.
+KQ: Nghiệm (3; 1/3).
+GN: Phương pháp thế: rút một ẩn từ một phương trình rồi thế vào phương trình kia.
+GN: Phương pháp cộng đại số: cộng hoặc trừ từng vế để khử một ẩn.
+GN: Hệ vô nghiệm: khi khử ẩn được 0x = c với c ≠ 0.
+Q: mc | Nghiệm của hệ { x + y = 5 ; x − y = 1 } là
+A) (2; 3)
+B) (4; 1)
+C) (3; 2) *
+D) (5; 1)
+E: Cộng: 2x = 6 ⇒ x = 3, y = 2.
+Q: mc | Hệ { x + y = 2 ; 2x + 2y = 5 }
+A) có vô số nghiệm
+B) có nghiệm (1; 1)
+C) có nghiệm (2; 0)
+D) vô nghiệm *
+E: Nhân phương trình đầu với 2 được 4 = 5 (vô lí).
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hệ vô nghiệm | khi khử ẩn được 0x = c với c ≠ 0
+2) Phương pháp cộng đại số | cộng hoặc trừ từng vế để khử một ẩn
+3) Hệ vô số nghiệm | khi khử ẩn được 0x = 0
+4) Phương pháp thế | rút một ẩn từ một phương trình rồi thế vào phương trình kia
+E: Hệ vô nghiệm – khi khử ẩn được 0x = c với c ≠ 0; Phương pháp cộng đại số – cộng hoặc trừ từng vế để khử một ẩn; Hệ vô số nghiệm – khi khử ẩn được 0x = 0; Phương pháp thế – rút một ẩn từ một phương trình rồi thế vào phương trình kia.
+Q: tf | Đúng hay sai?
+a) Phương pháp thế: rút một ẩn từ một phương trình rồi thế vào phương trình kia. | Đ
+b) Hệ vô nghiệm: cộng hoặc trừ từng vế để khử một ẩn. | S
+c) Phương pháp cộng đại số: rút một ẩn từ một phương trình rồi thế vào phương trình kia. | S
+d) Hệ vô số nghiệm: khi khử ẩn được 0x = 0. | Đ
+E: Sửa lại – Hệ vô nghiệm: khi khử ẩn được 0x = c với c ≠ 0; Phương pháp cộng đại số: cộng hoặc trừ từng vế để khử một ẩn.
+Q: sa | Giải hệ { 2x + 2y = 6 ; 2x − y = −6 }. Tìm giá trị của x.
+ANS: −1
+E: Từ phương trình sau: y = 2x − (−6). Thế vào: 6x = (−6) ⇒ x = −1, y = 4.
+Q: sa | Giải hệ { 4x + 3y = 20 ; 3x − y = 2 }. Tìm giá trị của x.
+ANS: 2
+E: Từ phương trình sau: y = 3x − 2. Thế vào: 13x = 26 ⇒ x = 2, y = 4.
+Q: sa | Tìm a để hệ { ax + y = 5 ; x − y = 1 } có nghiệm (2; 1).
+ANS: 2
+E: 2a + 1 = 5 ⇒ a = 2.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước giải hệ bằng phương pháp cộng đại số:
+1) Nhân hai vế mỗi phương trình với số thích hợp để hệ số của một ẩn bằng nhau hoặc đối nhau
+2) Cộng hay trừ từng vế để được phương trình một ẩn
+3) Giải phương trình một ẩn
+4) Thay vào tìm ẩn còn lại và kết luận nghiệm
+E: Khử một ẩn rồi tìm ẩn còn lại.
+
 ### Bài 3. Giải bài toán bằng cách lập hệ phương trình
+// @soan
+> Gà và chó, hai vòi nước, hai người thợ… Khi có hai điều chưa biết, hãy lập hệ phương trình.
+MT: Nắm được: các bước giải; dạng thường gặp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các bước giải
+- **Lập hệ** (chọn ẩn, điều kiện, biểu diễn, lập hai phương trình) → **giải hệ** → **đối chiếu, trả lời**.
+HINH: 9-toan/b3-1.svg | Các bước giải bài toán bằng cách lập hệ phương trình.
+LT: 2. Dạng thường gặp
+- Tìm số; chuyển động; làm chung – làm riêng (đặt u = 1/x, v = 1/y); phần trăm; hình học; hóa học.
+LT: 3. Ghi nhớ nhanh
+- **Bước 1**: chọn hai ẩn, đặt điều kiện, lập hệ hai phương trình.
+- **Bước 2**: giải hệ phương trình.
+- **Bước 3**: kiểm tra điều kiện của ẩn và kết luận.
+- **Bài toán làm chung**: mỗi ngày làm được 1/x công việc nếu làm một mình hết x ngày.
+- **Số có hai chữ số**: ab = 10a + b.
+HINH: 9-toan/b3-2.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Bài toán làm chung, Số có hai chữ số.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tìm hai số có tổng 34, biết 3 lần số thứ nhất hơn 2 lần số thứ hai 2 đơn vị.
+B: Gọi hai số là x, y: x + y = 34; 3x − 2y = 2.
+B: 2x + 2y = 68, cộng: 5x = 70 ⇒ x = 14; y = 20.
+KQ: 14 và 20.
+VD: Hai vòi cùng chảy đầy bể sau 6 giờ. Vòi 1 chảy 2 giờ, vòi 2 chảy 3 giờ thì được 2/5 bể. Mỗi vòi chảy riêng bao lâu thì đầy bể?
+B: Gọi u, v là phần bể mỗi vòi chảy trong 1 giờ: u + v = 1/6; 2u + 3v = 2/5.
+B: v = 2/5 − 1/3 = 1/15; u = 1/6 − 1/15 = 1/10.
+KQ: Vòi 1: 10 giờ; vòi 2: 15 giờ.
+GN: Bước 1: chọn hai ẩn, đặt điều kiện, lập hệ hai phương trình.
+GN: Bước 2: giải hệ phương trình.
+GN: Bước 3: kiểm tra điều kiện của ẩn và kết luận.
+Q: mc | Một người làm riêng xong việc trong x giờ. Mỗi giờ người đó làm được
+A) x công việc
+B) x/2 công việc
+C) 1/x công việc *
+D) 1 − x công việc
+E: Năng suất = 1/x.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bước 2 | giải hệ phương trình
+2) Bước 3 | kiểm tra điều kiện của ẩn và kết luận
+3) Bước 1 | chọn hai ẩn, đặt điều kiện, lập hệ hai phương trình
+4) Bài toán làm chung | mỗi ngày làm được 1/x công việc nếu làm một mình hết x ngày
+5) Số có hai chữ số | ab = 10a + b
+E: Bước 2 – giải hệ phương trình; Bước 3 – kiểm tra điều kiện của ẩn và kết luận; Bước 1 – chọn hai ẩn, đặt điều kiện, lập hệ hai phương trình; Bài toán làm chung – mỗi ngày làm được 1/x công việc nếu làm một mình hết x ngày; Số có hai chữ số – ab = 10a + b.
+Q: tf | Đúng hay sai?
+a) Bước 1: chọn hai ẩn, đặt điều kiện, lập hệ hai phương trình. | Đ
+b) Số có hai chữ số: giải hệ phương trình. | S
+c) Bước 3: mỗi ngày làm được 1/x công việc nếu làm một mình hết x ngày. | S
+d) Bài toán làm chung: mỗi ngày làm được 1/x công việc nếu làm một mình hết x ngày. | Đ
+E: Sửa lại – Số có hai chữ số: ab = 10a + b; Bước 3: kiểm tra điều kiện của ẩn và kết luận.
+Q: sa | Có 24 xe gồm ô tô (4 bánh) và xe máy (2 bánh), tổng cộng 88 bánh. Có bao nhiêu ô tô?
+ANS: 20
+E: x + y = 24; 4x + 2y = 88 ⇒ 2x = 88 − 48 = 40 ⇒ x = 20.
+Q: sa | Có 18 xe gồm ô tô (4 bánh) và xe máy (2 bánh), tổng cộng 44 bánh. Có bao nhiêu ô tô?
+ANS: 4
+E: x + y = 18; 4x + 2y = 44 ⇒ 2x = 44 − 36 = 8 ⇒ x = 4.
+Q: sa | Một số có hai chữ số, tổng hai chữ số bằng 8, hiệu chữ số hàng chục và hàng đơn vị bằng 4. Tìm số đó.
+ANS: 62
+E: x + y = 8; x − y = 4 ⇒ x = 6, y = 2.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước giải bài toán bằng cách lập hệ phương trình:
+1) Chọn ẩn (thường hai ẩn) và đặt điều kiện
+2) Biểu diễn các đại lượng chưa biết theo ẩn
+3) Lập hệ hai phương trình
+4) Giải hệ phương trình
+5) Đối chiếu điều kiện, trả lời
+E: Đúng trình tự ba bước lớn trong SGK.
+TL: Một khu vườn hình chữ nhật có chu vi 68 m. Nếu tăng chiều rộng 2 lần và chiều dài 3 lần thì chu vi là 178 m. Tính chiều dài, chiều rộng.
+MAU: Gọi x, y là chiều dài, chiều rộng (m), x > y > 0: x + y = 34; 3x + 2y = 89.
+MAU: x = 89 − 68 = 21; y = 13 (thỏa mãn).
+MAU: Chiều dài 21 m, chiều rộng 13 m.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chương II. Phương trình và bất phương trình bậc nhất một ẩn
 ### Bài 4. Phương trình quy về phương trình bậc nhất một ẩn
+// @soan
+> Một tích bằng 0 thì ít nhất một thừa số bằng 0 – chìa khóa để giải phương trình tích.
+MT: Nắm được: phương trình tích; phương trình chứa ẩn ở mẫu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phương trình tích
+- Giải từng phương trình **ax + b = 0** và **cx + d = 0** rồi lấy **tất cả** các nghiệm.
+HINH: 9-toan/b4-1.svg | Các bước giải phương trình chứa ẩn ở mẫu.
+LT: 2. Phương trình chứa ẩn ở mẫu
+- Tìm **ĐKXĐ** → **quy đồng, khử mẫu** → **giải** → **đối chiếu ĐKXĐ**, kết luận.
+LT: 3. Ghi nhớ nhanh
+- **Phương trình tích**: (ax + b)(cx + d) = 0 ⇔ ax + b = 0 hoặc cx + d = 0.
+- **Đưa về phương trình tích**: chuyển hết sang một vế rồi phân tích thành nhân tử.
+- **Phương trình chứa ẩn ở mẫu**: phải tìm điều kiện xác định trước.
+- **Điều kiện xác định (ĐKXĐ)**: tất cả các mẫu khác 0.
+- **Kết luận nghiệm**: chỉ nhận giá trị thỏa mãn ĐKXĐ.
+HINH: 9-toan/b4-2.svg | Tóm tắt bằng hình: Phương trình tích, Đưa về phương trình tích, Phương trình chứa ẩn ở mẫu, Điều kiện xác định (ĐKXĐ), Kết luận nghiệm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Giải phương trình x² − 4 = 3(x − 2).
+B: (x − 2)(x + 2) − 3(x − 2) = 0 ⇒ (x − 2)(x − 1) = 0.
+KQ: x = 2 hoặc x = 1.
+VD: Giải phương trình 2/(x − 1) + 1/(x + 1) = 5/(x² − 1).
+B: ĐKXĐ: x ≠ ±1. Khử mẫu: 2(x + 1) + (x − 1) = 5.
+B: 3x + 1 = 5 ⇒ x = 4/3 (thỏa mãn).
+KQ: x = 4/3.
+GN: Phương trình tích: (ax + b)(cx + d) = 0 ⇔ ax + b = 0 hoặc cx + d = 0.
+GN: Đưa về phương trình tích: chuyển hết sang một vế rồi phân tích thành nhân tử.
+GN: Phương trình chứa ẩn ở mẫu: phải tìm điều kiện xác định trước.
+Q: mc | Phương trình (x − 3)(2x + 8) = 0 có nghiệm là
+A) x = 3; x = 4
+B) x = −3; x = 4
+C) x = 3; x = −8
+D) x = 3; x = −4 *
+E: 2x + 8 = 0 ⇒ x = −4.
+Q: mc | ĐKXĐ của phương trình 1/x = 3/(x − 5) là
+A) x ≠ 5
+B) x ≠ 0
+C) x ≠ −5
+D) x ≠ 0 và x ≠ 5 *
+E: Cả hai mẫu khác 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đưa về phương trình tích | chuyển hết sang một vế rồi phân tích thành nhân tử
+2) Phương trình chứa ẩn ở mẫu | phải tìm điều kiện xác định trước
+3) Kết luận nghiệm | chỉ nhận giá trị thỏa mãn ĐKXĐ
+4) Phương trình tích | (ax + b)(cx + d) = 0 ⇔ ax + b = 0 hoặc cx + d = 0
+5) Điều kiện xác định (ĐKXĐ) | tất cả các mẫu khác 0
+E: Đưa về phương trình tích – chuyển hết sang một vế rồi phân tích thành nhân tử; Phương trình chứa ẩn ở mẫu – phải tìm điều kiện xác định trước; Kết luận nghiệm – chỉ nhận giá trị thỏa mãn ĐKXĐ; Phương trình tích – (ax + b)(cx + d) = 0 ⇔ ax + b = 0 hoặc cx + d = 0; Điều kiện xác định (ĐKXĐ) – tất cả các mẫu khác 0.
+Q: tf | Đúng hay sai?
+a) Phương trình tích: phải tìm điều kiện xác định trước. | S
+b) Điều kiện xác định (ĐKXĐ): phải tìm điều kiện xác định trước. | S
+c) Phương trình chứa ẩn ở mẫu: phải tìm điều kiện xác định trước. | Đ
+d) Đưa về phương trình tích: chuyển hết sang một vế rồi phân tích thành nhân tử. | Đ
+E: Sửa lại – Phương trình tích: (ax + b)(cx + d) = 0 ⇔ ax + b = 0 hoặc cx + d = 0; Điều kiện xác định (ĐKXĐ): tất cả các mẫu khác 0.
+Q: sa | Phương trình (x − 3)(x + 6) = 0 có tổng các nghiệm bằng bao nhiêu?
+ANS: −3
+E: Nghiệm x = 3 và x = −6; tổng −3.
+Q: sa | Phương trình (x − 1)(x + 2) = 0 có tổng các nghiệm bằng bao nhiêu?
+ANS: −1
+E: Nghiệm x = 1 và x = −2; tổng −1.
+Q: sa | Giải phương trình (x² − 9)/(x − 3) = 0.
+ANS: −3
+E: ĐKXĐ x ≠ 3; x² = 9 ⇒ x = ±3, loại x = 3.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước giải phương trình chứa ẩn ở mẫu:
+1) Tìm điều kiện xác định của phương trình
+2) Quy đồng mẫu hai vế rồi khử mẫu
+3) Giải phương trình vừa nhận được
+4) Loại giá trị không thỏa mãn ĐKXĐ và kết luận nghiệm
+E: Đừng quên đối chiếu ĐKXĐ.
+
 ### Bài 5. Bất đẳng thức và tính chất
+// @soan
+> Tốc độ không quá 50 km/h, tuổi từ 16 trở lên… Bất đẳng thức có mặt ở khắp nơi.
+MT: Nắm được: bất đẳng thức; tính chất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bất đẳng thức
+- a ≥ b nghĩa là a > b hoặc a = b (“a không nhỏ hơn b”).
+LT: 2. Tính chất
+- **Cộng** cùng một số: giữ chiều.
+- **Nhân** với số **dương**: giữ chiều; với số **âm**: **đổi chiều**.
+LT: 3. Ghi nhớ nhanh
+- **Bất đẳng thức**: hệ thức dạng a > b, a < b, a ≥ b, a ≤ b.
+- **Tính chất bắc cầu**: a < b và b < c thì a < c.
+- **Cộng cả hai vế**: a < b thì a + c < b + c (giữ chiều).
+- **Nhân với số dương**: giữ nguyên chiều.
+- **Nhân với số âm**: đổi chiều bất đẳng thức.
+HINH: 9-toan/b5-1.svg | Tóm tắt bằng hình: Bất đẳng thức, Tính chất bắc cầu, Cộng cả hai vế, Nhân với số dương, Nhân với số âm.
+DB: Dạng 1. Chứng minh bất đẳng thức
+- Dùng tính chất cộng, nhân, bắc cầu.
+- Hoặc xét hiệu A − B.
+VD: Cho a > b. So sánh −2a + 3 và −2b + 3.
+B: Nhân với −2 < 0: −2a < −2b.
+B: Cộng 3: −2a + 3 < −2b + 3.
+KQ: −2a + 3 < −2b + 3.
+VD: Chứng minh a² + b² ≥ 2ab với mọi a, b.
+B: a² + b² − 2ab = (a − b)² ≥ 0.
+KQ: a² + b² ≥ 2ab, dấu “=” khi a = b.
+GN: Bất đẳng thức: hệ thức dạng a > b, a < b, a ≥ b, a ≤ b.
+GN: Tính chất bắc cầu: a < b và b < c thì a < c.
+GN: Cộng cả hai vế: a < b thì a + c < b + c (giữ chiều).
+Q: mc | Cho a < b. Khẳng định nào đúng?
+A) a − 5 < b − 5 *
+B) −a < −b
+C) 3a > 3b
+D) a + 1 > b + 1
+E: Cộng −5 vào hai vế giữ chiều.
+Q: mc | Biển báo tốc độ tối đa 60 km/h: vận tốc v (km/h) thỏa mãn
+A) v ≥ 60
+B) v > 60
+C) v ≤ 60 *
+D) v = 60
+E: Không vượt quá 60.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Bất đẳng thức | hệ thức dạng a > b, a < b, a ≥ b, a ≤ b
+2) Nhân với số dương | giữ nguyên chiều
+3) Nhân với số âm | đổi chiều bất đẳng thức
+4) Cộng cả hai vế | a < b thì a + c < b + c (giữ chiều)
+5) Tính chất bắc cầu | a < b và b < c thì a < c
+E: Bất đẳng thức – hệ thức dạng a > b, a < b, a ≥ b, a ≤ b; Nhân với số dương – giữ nguyên chiều; Nhân với số âm – đổi chiều bất đẳng thức; Cộng cả hai vế – a < b thì a + c < b + c (giữ chiều); Tính chất bắc cầu – a < b và b < c thì a < c.
+Q: tf | Cho x > y > 0. Đúng hay sai?
+a) x + 2 > y + 2. | Đ
+b) −3x > −3y. | S
+c) x/2 > y/2. | Đ
+d) x² > y². | Đ
+E: Nhân với −3 < 0 phải đổi chiều.
+Q: sa | Biết a < b và c < 0. Dấu thích hợp thay cho “…” trong ac … bc là dấu gì? (viết > hoặc <)
+ANS: >
+E: Nhân với số âm đổi chiều.
+
 ### Bài 6. Bất phương trình bậc nhất một ẩn
+// @soan
+> Bất phương trình không chỉ có một nghiệm mà thường có cả một khoảng nghiệm.
+MT: Nắm được: khái niệm; cách giải.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khái niệm
+- Dạng **ax + b < 0** (hoặc >, ≤, ≥), **a ≠ 0**.
+LT: 2. Cách giải
+- ax + b < 0 ⇒ ax < −b. Nếu **a > 0**: x < −b/a. Nếu **a < 0**: x > −b/a (**đổi chiều**).
+HINH: 9-toan/b6-1.svg | Các số lớn hơn 2 nằm bên phải điểm 2 trên trục số.
+LT: 3. Ghi nhớ nhanh
+- **Bất phương trình bậc nhất một ẩn**: ax + b < 0 (>, ≤, ≥) với a ≠ 0.
+- **Nghiệm**: giá trị của x làm bất phương trình thành khẳng định đúng.
+- **Chuyển vế**: đổi dấu hạng tử.
+- **Chia cho số âm**: đổi chiều bất phương trình.
+HINH: 9-toan/b6-2.svg | Tóm tắt bằng hình: Bất phương trình bậc nhất một ẩn, Nghiệm, Chuyển vế, Chia cho số âm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Giải bất phương trình −3x + 6 < 0.
+B: −3x < −6.
+B: Chia cho −3 < 0, đổi chiều.
+KQ: x > 2.
+VD: Giải bất phương trình 5x − 4 ≥ 2x + 11.
+B: 3x ≥ 15.
+KQ: x ≥ 5.
+GN: Bất phương trình bậc nhất một ẩn: ax + b < 0 (>, ≤, ≥) với a ≠ 0.
+GN: Nghiệm: giá trị của x làm bất phương trình thành khẳng định đúng.
+GN: Chuyển vế: đổi dấu hạng tử.
+Q: mc | Nghiệm của bất phương trình −2x ≥ 8 là
+A) x ≥ −4
+B) x ≤ 4
+C) x ≥ 4
+D) x ≤ −4 *
+E: Chia cho −2, đổi chiều.
+Q: mc | Bất phương trình nào là bậc nhất một ẩn?
+A) x² > 4
+B) 0x + 1 < 0
+C) 3x − 7 > 0 *
+D) 1/x > 2
+E: Dạng ax + b > 0, a ≠ 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Nghiệm | giá trị của x làm bất phương trình thành khẳng định đúng
+2) Bất phương trình bậc nhất một ẩn | ax + b < 0 (>, ≤, ≥) với a ≠ 0
+3) Chuyển vế | đổi dấu hạng tử
+4) Chia cho số âm | đổi chiều bất phương trình
+E: Nghiệm – giá trị của x làm bất phương trình thành khẳng định đúng; Bất phương trình bậc nhất một ẩn – ax + b < 0 (>, ≤, ≥) với a ≠ 0; Chuyển vế – đổi dấu hạng tử; Chia cho số âm – đổi chiều bất phương trình.
+Q: tf | Đúng hay sai?
+a) Chia cho số âm: ax + b < 0 (>, ≤, ≥) với a ≠ 0. | S
+b) Nghiệm: ax + b < 0 (>, ≤, ≥) với a ≠ 0. | S
+c) Chuyển vế: đổi dấu hạng tử. | Đ
+d) Bất phương trình bậc nhất một ẩn: ax + b < 0 (>, ≤, ≥) với a ≠ 0. | Đ
+E: Sửa lại – Chia cho số âm: đổi chiều bất phương trình; Nghiệm: giá trị của x làm bất phương trình thành khẳng định đúng.
+Q: sa | Tìm số nguyên x lớn nhất thỏa mãn 7x + 14 ≤ 77.
+ANS: 9
+E: 7x ≤ 63 ⇒ x ≤ 9.
+Q: sa | Tìm số nguyên x lớn nhất thỏa mãn 4x + 15 ≤ 55.
+ANS: 10
+E: 4x ≤ 40 ⇒ x ≤ 10.
+Q: sa | Tìm số nguyên x nhỏ nhất thỏa mãn 4 − x < 1.
+ANS: 4
+E: x > 3 nên số nguyên nhỏ nhất là 4.
+TL: Kho có 100 tấn xi măng, mỗi ngày xuất 15 tấn. Gọi x là số ngày xuất. Tìm x sao cho khối lượng còn lại ít nhất 10 tấn.
+MAU: 100 − 15x ≥ 10 ⇒ 15x ≤ 90 ⇒ x ≤ 6.
+MAU: Xuất nhiều nhất 6 ngày.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chương III. Căn bậc hai và căn bậc ba
 ### Bài 7. Căn bậc hai và căn thức bậc hai
+// @soan
+> Tìm cạnh hình vuông khi biết diện tích chính là đi tìm căn bậc hai.
+MT: Nắm được: căn bậc hai; căn thức bậc hai.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Căn bậc hai
+- Số **dương** a có **hai** căn bậc hai đối nhau; số 0 có một căn bậc hai là 0; số **âm** không có căn bậc hai.
+LT: 2. Căn thức bậc hai
+- √A xác định khi **A ≥ 0**. Với mọi biểu thức A: **√(A²) = ∣A∣** (= A nếu A ≥ 0; = −A nếu A < 0).
+LT: 3. Ghi nhớ nhanh
+- **Căn bậc hai của a ≥ 0**: số x sao cho x² = a; số dương a có hai căn bậc hai là √a và −√a.
+- **Căn thức bậc hai**: √A với A là một biểu thức đại số.
+- **Điều kiện xác định**: √A xác định khi A ≥ 0.
+- **Hằng đẳng thức**: √(A²) = ∣A∣.
+HINH: 9-toan/b7-1.svg | Tóm tắt bằng hình: Căn bậc hai của a ≥ 0, Căn thức bậc hai, Điều kiện xác định, Hằng đẳng thức.
+DB: Dạng 1. Tìm điều kiện xác định của √A
+- Giải bất phương trình A ≥ 0.
+DB: Dạng 2. Rút gọn √(A²)
+- Viết ∣A∣ rồi xét dấu của A.
+VD: Tìm x để √(5 − 2x) xác định.
+B: 5 − 2x ≥ 0 ⇒ −2x ≥ −5.
+KQ: x ≤ 5/2.
+VD: Rút gọn √((2 − √5)²).
+B: = ∣2 − √5∣; 2 < √5 nên bằng √5 − 2.
+KQ: √5 − 2.
+GN: Căn bậc hai của a ≥ 0: số x sao cho x² = a; số dương a có hai căn bậc hai là √a và −√a.
+GN: Căn thức bậc hai: √A với A là một biểu thức đại số.
+GN: Điều kiện xác định: √A xác định khi A ≥ 0.
+Q: mc | Căn bậc hai của 36 là
+A) 6
+B) 18
+C) 6 và −6 *
+D) −6
+E: Số dương có hai căn bậc hai.
+Q: mc | √(x − 7) xác định khi
+A) x ≥ 7 *
+B) x > 7
+C) x ≤ 7
+D) x ≠ 7
+E: x − 7 ≥ 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hằng đẳng thức | √(A²) = ∣A∣
+2) Căn bậc hai của a ≥ 0 | số x sao cho x² = a; số dương a có hai căn bậc hai là √a và −√a
+3) Điều kiện xác định | √A xác định khi A ≥ 0
+4) Căn thức bậc hai | √A với A là một biểu thức đại số
+E: Hằng đẳng thức – √(A²) = ∣A∣; Căn bậc hai của a ≥ 0 – số x sao cho x² = a; số dương a có hai căn bậc hai là √a và −√a; Điều kiện xác định – √A xác định khi A ≥ 0; Căn thức bậc hai – √A với A là một biểu thức đại số.
+Q: tf | Đúng hay sai?
+a) Căn thức bậc hai: √A với A là một biểu thức đại số. | Đ
+b) Căn bậc hai của a ≥ 0: √A với A là một biểu thức đại số. | S
+c) Điều kiện xác định: √A xác định khi A ≥ 0. | Đ
+d) Hằng đẳng thức: √A với A là một biểu thức đại số. | S
+E: Sửa lại – Căn bậc hai của a ≥ 0: số x sao cho x² = a; số dương a có hai căn bậc hai là √a và −√a; Hằng đẳng thức: √(A²) = ∣A∣.
+Q: sa | Tính √((−19)²).
+ANS: 19
+E: ∣−19∣ = 19.
+Q: sa | Tính √64 − √((−13)²).
+ANS: −5
+E: 8 − ∣−13∣ = 8 − 13 = −5.
+Q: sa | Tìm x > 0 biết x² = 1,21.
+ANS: 1,1
+E: x = √1,21 = 1,1.
+
 ### Bài 8. Khai căn bậc hai với phép nhân và phép chia
+// @soan
+> √4 · √9 = 2 · 3 = 6 = √36. Khai căn một tích thật dễ!
+MT: Nắm được: khai căn bậc hai và phép nhân; khai căn bậc hai và phép chia.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khai căn bậc hai và phép nhân
+- Với A, B không âm: **√A·√B = √(AB)**.
+LT: 2. Khai căn bậc hai và phép chia
+- Với A ≥ 0, B > 0: **√A/√B = √(A/B)**.
+LT: 3. Ghi nhớ nhanh
+- **Khai căn một tích**: √(A·B) = √A·√B với A, B ≥ 0.
+- **Khai căn một thương**: √(A/B) = √A/√B với A ≥ 0, B > 0.
+- **Mở rộng**: √(A·B·C) = √A·√B·√C với A, B, C ≥ 0.
+- **Cẩn thận**: √(A + B) nói chung khác √A + √B.
+HINH: 9-toan/b8-1.svg | Tóm tắt bằng hình: Khai căn một tích, Khai căn một thương, Mở rộng, Cẩn thận.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính: a) √(25·49); b) √12·√3; c) √75 : √3.
+B: a) 5·7 = 35. b) √36 = 6. c) √25 = 5.
+KQ: 35; 6; 5.
+VD: Rút gọn √(8a³) : √(2a) với a > 0.
+B: = √(8a³/(2a)) = √(4a²) = 2∣a∣ = 2a.
+KQ: 2a.
+GN: Khai căn một tích: √(A·B) = √A·√B với A, B ≥ 0.
+GN: Khai căn một thương: √(A/B) = √A/√B với A ≥ 0, B > 0.
+GN: Mở rộng: √(A·B·C) = √A·√B·√C với A, B, C ≥ 0.
+Q: mc | √8·√2 bằng
+A) √10
+B) 4 *
+C) 16
+D) 2
+E: √16 = 4.
+Q: mc | Khẳng định nào sai?
+A) √(9 + 16) = 3 + 4 *
+B) √(9·16) = 3·4
+C) √(9/16) = 3/4
+D) √2·√18 = 6
+E: √25 = 5 ≠ 7.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Khai căn một thương | √(A/B) = √A/√B với A ≥ 0, B > 0
+2) Mở rộng | √(A·B·C) = √A·√B·√C với A, B, C ≥ 0
+3) Cẩn thận | √(A + B) nói chung khác √A + √B
+4) Khai căn một tích | √(A·B) = √A·√B với A, B ≥ 0
+E: Khai căn một thương – √(A/B) = √A/√B với A ≥ 0, B > 0; Mở rộng – √(A·B·C) = √A·√B·√C với A, B, C ≥ 0; Cẩn thận – √(A + B) nói chung khác √A + √B; Khai căn một tích – √(A·B) = √A·√B với A, B ≥ 0.
+Q: tf | Đúng hay sai?
+a) Mở rộng: √(A/B) = √A/√B với A ≥ 0, B > 0. | S
+b) Cẩn thận: √(A/B) = √A/√B với A ≥ 0, B > 0. | S
+c) Khai căn một tích: √(A·B) = √A·√B với A, B ≥ 0. | Đ
+d) Khai căn một thương: √(A/B) = √A/√B với A ≥ 0, B > 0. | Đ
+E: Sửa lại – Mở rộng: √(A·B·C) = √A·√B·√C với A, B, C ≥ 0; Cẩn thận: √(A + B) nói chung khác √A + √B.
+Q: sa | Tính √(121 · 16).
+ANS: 44
+E: 11 · 4 = 44.
+Q: sa | Tính √(81 · 49).
+ANS: 63
+E: 9 · 7 = 63.
+Q: sa | Tính √125 · √5.
+ANS: 25
+E: √(125 · 5) = √625 = 25.
+
 ### Bài 9. Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai
+// @soan
+> √12 = 2√3: đưa thừa số ra ngoài dấu căn giúp biểu thức gọn gàng, dễ cộng trừ.
+MT: Nắm được: đưa thừa số ra ngoài, vào trong dấu căn; trục căn thức ở mẫu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đưa thừa số ra ngoài, vào trong dấu căn
+- √(a²b) = a√b (a ≥ 0, b ≥ 0). Hai căn thức cùng biểu thức dưới dấu căn thì cộng trừ được: 3√2 + 5√2 = 8√2.
+LT: 2. Trục căn thức ở mẫu
+- A/√B = **A√B/B**.
+- C/(√A + √B) = **C(√A − √B)/(A − B)** (A, B ≥ 0, A ≠ B).
+- C/(√A − B) = **C(√A + B)/(A − B²)**.
+LT: 3. Ghi nhớ nhanh
+- **Đưa thừa số ra ngoài**: √(a²b) = a√b với a, b ≥ 0.
+- **Đưa thừa số vào trong**: a√b = √(a²b) nếu a ≥ 0; = −√(a²b) nếu a < 0.
+- **Trục căn thức ở mẫu**: A/√B = A√B/B (B > 0).
+- **Biểu thức liên hợp**: nhân tử và mẫu với √A ∓ √B hoặc √A ∓ B.
+HINH: 9-toan/b9-1.svg | Tóm tắt bằng hình: Đưa thừa số ra ngoài, Đưa thừa số vào trong, Trục căn thức ở mẫu, Biểu thức liên hợp.
+DB: Dạng 1. Rút gọn biểu thức chứa căn
+- Đưa thừa số ra ngoài, trục căn thức ở mẫu.
+- Thu gọn các căn thức giống nhau.
+VD: Rút gọn √50 − 2√18 + √32.
+B: = 5√2 − 6√2 + 4√2.
+KQ: 3√2.
+VD: Trục căn thức ở mẫu 4/(√5 − 1).
+B: = 4(√5 + 1)/(5 − 1).
+KQ: √5 + 1.
+VD: Rút gọn P = (x − 4)/(√x + 2) với x ≥ 0.
+B: = (√x − 2)(√x + 2)/(√x + 2).
+KQ: √x − 2.
+GN: Đưa thừa số ra ngoài: √(a²b) = a√b với a, b ≥ 0.
+GN: Đưa thừa số vào trong: a√b = √(a²b) nếu a ≥ 0; = −√(a²b) nếu a < 0.
+GN: Trục căn thức ở mẫu: A/√B = A√B/B (B > 0).
+Q: mc | √48 bằng
+A) 4√3 *
+B) 3√4
+C) 16√3
+D) 2√24
+E: 48 = 16·3.
+Q: mc | 6/√3 bằng
+A) 2√3 *
+B) √3
+C) 3√3
+D) 6√3
+E: 6√3/3 = 2√3.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đưa thừa số ra ngoài | √(a²b) = a√b với a, b ≥ 0
+2) Biểu thức liên hợp | nhân tử và mẫu với √A ∓ √B hoặc √A ∓ B
+3) Đưa thừa số vào trong | a√b = √(a²b) nếu a ≥ 0; = −√(a²b) nếu a < 0
+4) Trục căn thức ở mẫu | A/√B = A√B/B (B > 0)
+E: Đưa thừa số ra ngoài – √(a²b) = a√b với a, b ≥ 0; Biểu thức liên hợp – nhân tử và mẫu với √A ∓ √B hoặc √A ∓ B; Đưa thừa số vào trong – a√b = √(a²b) nếu a ≥ 0; = −√(a²b) nếu a < 0; Trục căn thức ở mẫu – A/√B = A√B/B (B > 0).
+Q: tf | Đúng hay sai?
+a) Đưa thừa số ra ngoài: a√b = √(a²b) nếu a ≥ 0; = −√(a²b) nếu a < 0. | S
+b) Đưa thừa số vào trong: a√b = √(a²b) nếu a ≥ 0; = −√(a²b) nếu a < 0. | Đ
+c) Biểu thức liên hợp: √(a²b) = a√b với a, b ≥ 0. | S
+d) Trục căn thức ở mẫu: A/√B = A√B/B (B > 0). | Đ
+E: Sửa lại – Đưa thừa số ra ngoài: √(a²b) = a√b với a, b ≥ 0; Biểu thức liên hợp: nhân tử và mẫu với √A ∓ √B hoặc √A ∓ B.
+Q: sa | Biết √8 + √18 = m√2. Tìm m.
+ANS: 5
+E: 2√2 + 3√2 = 5√2.
+Q: sa | Biết √216 + √294 = m√6. Tìm m.
+ANS: 13
+E: 6√6 + 7√6 = 13√6.
+Q: sa | Tính (√7 − √3)(√7 + √3).
+ANS: 4
+E: 7 − 3 = 4.
+
 ### Bài 10. Căn bậc ba và căn thức bậc ba
+// @soan
+> Khối lập phương có thể tích 27 dm³ thì cạnh dài bao nhiêu? Căn bậc ba trả lời ngay.
+MT: Nắm được: căn bậc ba; căn thức bậc ba.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Căn bậc ba
+- **∛a = x** nghĩa là **x³ = a**. Mọi số thực (kể cả số âm) đều có đúng một căn bậc ba.
+LT: 2. Căn thức bậc ba
+- ∛A với A là biểu thức đại số; ∛A xác định với mọi giá trị làm A xác định; **∛(A³) = A**.
+LT: 3. Ghi nhớ nhanh
+- **Căn bậc ba của a**: số x sao cho x³ = a, kí hiệu ∛a.
+- **Mỗi số a**: có đúng một căn bậc ba.
+- **Dấu**: ∛a cùng dấu với a.
+- **Tính chất**: (∛a)³ = ∛(a³) = a.
+HINH: 9-toan/b10-1.svg | Tóm tắt bằng hình: Căn bậc ba của a, Mỗi số a, Dấu, Tính chất.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính ∛64; ∛(−125); ∛0,008.
+B: 4³ = 64; (−5)³ = −125; 0,2³ = 0,008.
+KQ: 4; −5; 0,2.
+VD: Rút gọn ∛((x − 1)³) + 1.
+B: = x − 1 + 1.
+KQ: x.
+GN: Căn bậc ba của a: số x sao cho x³ = a, kí hiệu ∛a.
+GN: Mỗi số a: có đúng một căn bậc ba.
+GN: Dấu: ∛a cùng dấu với a.
+Q: mc | ∛(−27) bằng
+A) −3 *
+B) 3
+C) không tồn tại
+D) −9
+E: (−3)³ = −27.
+Q: mc | Khẳng định nào đúng?
+A) Số âm không có căn bậc ba
+B) ∛8 = ±2
+C) ∛1 = 3
+D) Mỗi số có đúng một căn bậc ba *
+E: Khác với căn bậc hai.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Căn bậc ba của a | số x sao cho x³ = a, kí hiệu ∛a
+2) Tính chất | (∛a)³ = ∛(a³) = a
+3) Mỗi số a | có đúng một căn bậc ba
+4) Dấu | ∛a cùng dấu với a
+E: Căn bậc ba của a – số x sao cho x³ = a, kí hiệu ∛a; Tính chất – (∛a)³ = ∛(a³) = a; Mỗi số a – có đúng một căn bậc ba; Dấu – ∛a cùng dấu với a.
+Q: tf | Đúng hay sai?
+a) Mỗi số a: số x sao cho x³ = a, kí hiệu ∛a. | S
+b) Căn bậc ba của a: số x sao cho x³ = a, kí hiệu ∛a. | Đ
+c) Tính chất: (∛a)³ = ∛(a³) = a. | Đ
+d) Dấu: (∛a)³ = ∛(a³) = a. | S
+E: Sửa lại – Mỗi số a: có đúng một căn bậc ba; Dấu: ∛a cùng dấu với a.
+Q: sa | Tính ∛(27).
+ANS: 3
+E: 3³ = 27.
+Q: sa | Tính ∛(−64).
+ANS: −4
+E: (−4)³ = −64.
+Q: sa | Một bể hình lập phương chứa 216 m³ nước khi đầy. Cạnh bể dài bao nhiêu mét?
+ANS: 6
+E: ∛216 = 6.
+
 ## Chương IV. Hệ thức lượng trong tam giác vuông
 ### Bài 11. Tỉ số lượng giác của góc nhọn
+// @soan
+> Chỉ cần một góc nhọn, tỉ số giữa các cạnh của tam giác vuông đã được xác định!
+MT: Nắm được: tỉ số lượng giác của góc nhọn; hai góc phụ nhau và góc đặc biệt.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tỉ số lượng giác của góc nhọn
+- Trong tam giác vuông có góc nhọn α: **sin α = đối/huyền; cos α = kề/huyền; tan α = đối/kề; cot α = kề/đối**.
+- 0 < sin α < 1; 0 < cos α < 1; cot α = 1/tan α.
+HINH: 9-toan/b11-1.svg | Các cạnh của tam giác vuông đối với góc nhọn α tại B.
+LT: 2. Hai góc phụ nhau và góc đặc biệt
+- Nếu α + β = 90°: **sin α = cos β, tan α = cot β**.
+- sin 30° = 1/2, sin 45° = √2/2, sin 60° = √3/2; tan 45° = 1, tan 60° = √3, tan 30° = √3/3.
+LT: 3. Ghi nhớ nhanh
+- **sin α**: cạnh đối / cạnh huyền.
+- **cos α**: cạnh kề / cạnh huyền.
+- **tan α**: cạnh đối / cạnh kề.
+- **cot α**: cạnh kề / cạnh đối.
+- **Hai góc phụ nhau**: sin góc này bằng cos góc kia, tan góc này bằng cot góc kia.
+HINH: 9-toan/b11-2.svg | Tóm tắt bằng hình: sin α, cos α, tan α, cot α, Hai góc phụ nhau.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: △ABC vuông tại A, AB = 3, AC = 4. Tính sin B, cos B, tan B.
+B: BC = 5.
+B: sin B = AC/BC = 4/5; cos B = AB/BC = 3/5; tan B = AC/AB = 4/3.
+KQ: 0,8; 0,6; 4/3.
+GN: sin α: cạnh đối / cạnh huyền.
+GN: cos α: cạnh kề / cạnh huyền.
+GN: tan α: cạnh đối / cạnh kề.
+Q: mc | sin 30° bằng
+A) √3/2
+B) 1/2 *
+C) √2/2
+D) 1
+E: Góc đặc biệt.
+Q: mc | cos 35° bằng
+A) sin 35°
+B) sin 55° *
+C) cos 55°
+D) tan 55°
+E: 35° + 55° = 90°.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) cos α | cạnh kề / cạnh huyền
+2) tan α | cạnh đối / cạnh kề
+3) sin α | cạnh đối / cạnh huyền
+4) cot α | cạnh kề / cạnh đối
+5) Hai góc phụ nhau | sin góc này bằng cos góc kia, tan góc này bằng cot góc kia
+E: cos α – cạnh kề / cạnh huyền; tan α – cạnh đối / cạnh kề; sin α – cạnh đối / cạnh huyền; cot α – cạnh kề / cạnh đối; Hai góc phụ nhau – sin góc này bằng cos góc kia, tan góc này bằng cot góc kia.
+Q: tf | Đúng hay sai?
+a) tan α: cạnh kề / cạnh đối. | S
+b) Hai góc phụ nhau: sin góc này bằng cos góc kia, tan góc này bằng cot góc kia. | Đ
+c) cot α: cạnh kề / cạnh đối. | Đ
+d) sin α: cạnh đối / cạnh kề. | S
+E: Sửa lại – tan α: cạnh đối / cạnh kề; sin α: cạnh đối / cạnh huyền.
+Q: sa | △ABC vuông tại A, AB = 16, AC = 12, BC = 20. Tính sin B.
+ANS: 3/5 || 0,6
+E: sin B = AC/BC = 12/20 = 3/5.
+Q: sa | △ABC vuông tại A, AB = 4, AC = 3, BC = 5. Tính sin B.
+ANS: 3/5 || 0,6
+E: sin B = AC/BC = 3/5 = 3/5.
+Q: sa | Tính tan 45° + 2·sin 30°.
+ANS: 2
+E: 1 + 2·(1/2) = 2.
+Q: sa | Biết sin α = 0,6 và α là góc nhọn của tam giác vuông có cạnh huyền 10. Cạnh đối của góc α dài bao nhiêu?
+ANS: 6
+E: 10·0,6 = 6.
+
 ### Bài 12. Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng
+// @soan
+> Không cần trèo lên vẫn đo được chiều cao tháp: chỉ cần góc nhìn và khoảng cách.
+MT: Nắm được: hệ thức; giải tam giác vuông.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hệ thức
+- △ABC vuông tại A, BC = a, AC = b, AB = c: **b = a·sin B = a·cos C; c = a·sin C = a·cos B**.
+- **b = c·tan B = c·cot C; c = b·tan C = b·cot B**.
+HINH: 9-toan/b12-1.svg | Tam giác ABC vuông tại A với các cạnh a, b, c.
+LT: 2. Giải tam giác vuông
+- Biết **hai cạnh**: dùng Pythagore và tỉ số lượng giác. Biết **một cạnh, một góc nhọn**: dùng hệ thức trên.
+LT: 3. Ghi nhớ nhanh
+- **Cạnh góc vuông theo cạnh huyền**: = cạnh huyền · sin góc đối = cạnh huyền · cos góc kề.
+- **Cạnh góc vuông theo cạnh kia**: = cạnh góc vuông kia · tan góc đối = cạnh góc vuông kia · cot góc kề.
+- **Giải tam giác vuông**: tìm các cạnh, góc còn lại khi biết hai yếu tố (có ít nhất một cạnh).
+- **Ứng dụng**: đo chiều cao, khoảng cách.
+HINH: 9-toan/b12-2.svg | Tóm tắt bằng hình: Cạnh góc vuông theo cạnh huyền, Cạnh góc vuông theo cạnh kia, Giải tam giác vuông, Ứng dụng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tia nắng tạo với mặt đất góc 50°, bóng của tòa tháp dài 86 m. Tính chiều cao tháp (làm tròn đến mét).
+B: h = 86·tan 50° ≈ 86·1,1918.
+KQ: Khoảng 102 m.
+VD: Giải tam giác ABC vuông tại A, BC = 10 cm, góc B = 30°.
+B: Góc C = 60°.
+B: AC = 10·sin 30° = 5 (cm); AB = 10·cos 30° = 5√3 (cm).
+KQ: Góc C = 60°, AC = 5 cm, AB = 5√3 cm.
+GN: Cạnh góc vuông theo cạnh huyền: = cạnh huyền · sin góc đối = cạnh huyền · cos góc kề.
+GN: Cạnh góc vuông theo cạnh kia: = cạnh góc vuông kia · tan góc đối = cạnh góc vuông kia · cot góc kề.
+GN: Giải tam giác vuông: tìm các cạnh, góc còn lại khi biết hai yếu tố (có ít nhất một cạnh).
+Q: mc | △ABC vuông tại A, hệ thức đúng là
+A) AC = BC·cos B
+B) AB = BC·sin B
+C) AC = AB·cot B
+D) AC = BC·sin B *
+E: AC là cạnh đối của góc B.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Giải tam giác vuông | tìm các cạnh, góc còn lại khi biết hai yếu tố (có ít nhất một cạnh)
+2) Ứng dụng | đo chiều cao, khoảng cách
+3) Cạnh góc vuông theo cạnh huyền | = cạnh huyền · sin góc đối = cạnh huyền · cos góc kề
+4) Cạnh góc vuông theo cạnh kia | = cạnh góc vuông kia · tan góc đối = cạnh góc vuông kia · cot góc kề
+E: Giải tam giác vuông – tìm các cạnh, góc còn lại khi biết hai yếu tố (có ít nhất một cạnh); Ứng dụng – đo chiều cao, khoảng cách; Cạnh góc vuông theo cạnh huyền – = cạnh huyền · sin góc đối = cạnh huyền · cos góc kề; Cạnh góc vuông theo cạnh kia – = cạnh góc vuông kia · tan góc đối = cạnh góc vuông kia · cot góc kề.
+Q: tf | Đúng hay sai?
+a) Giải tam giác vuông: tìm các cạnh, góc còn lại khi biết hai yếu tố (có ít nhất một cạnh). | Đ
+b) Cạnh góc vuông theo cạnh kia: tìm các cạnh, góc còn lại khi biết hai yếu tố (có ít nhất một cạnh). | S
+c) Cạnh góc vuông theo cạnh huyền: = cạnh góc vuông kia · tan góc đối = cạnh góc vuông kia · cot góc kề. | S
+d) Ứng dụng: đo chiều cao, khoảng cách. | Đ
+E: Sửa lại – Cạnh góc vuông theo cạnh kia: = cạnh góc vuông kia · tan góc đối = cạnh góc vuông kia · cot góc kề; Cạnh góc vuông theo cạnh huyền: = cạnh huyền · sin góc đối = cạnh huyền · cos góc kề.
+Q: sa | △ABC vuông tại A, BC = 22 cm, góc B = 30°. Tính AC (cm).
+ANS: 11
+E: AC = 22 · sin 30° = 11.
+Q: sa | △ABC vuông tại A, BC = 30 cm, góc B = 30°. Tính AC (cm).
+ANS: 15
+E: AC = 30 · sin 30° = 15.
+Q: sa | Từ điểm cách chân cột cờ 34 m, nhìn đỉnh cột cờ dưới góc 45° so với mặt đất. Cột cờ cao bao nhiêu mét?
+ANS: 34
+E: h = 34 · tan 45° = 34.
+Q: sa | Thang dài 4 m dựa tường tạo với mặt đất góc 60°. Chân thang cách tường bao nhiêu mét?
+ANS: 2
+E: 4·cos 60° = 2.
+
 ## Chương V. Đường tròn
 ### Bài 13. Mở đầu về đường tròn
+// @soan
+> Bánh xe, mặt đồng hồ, vành nón lá: đường tròn quen thuộc mà nhiều điều thú vị.
+MT: Nắm được: đường tròn; tính đối xứng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đường tròn
+- **(O; R)**, R > 0: tập hợp các điểm cách O một khoảng R. So sánh OM với R để biết vị trí của M.
+HINH: 9-toan/b13-1.svg | A nằm trên, M nằm trong, N nằm ngoài đường tròn (O; R).
+LT: 2. Tính đối xứng
+- Tâm O là **tâm đối xứng**; đường thẳng qua O là **trục đối xứng** (vô số trục).
+LT: 3. Ghi nhớ nhanh
+- **Đường tròn (O; R)**: gồm các điểm cách O một khoảng bằng R.
+- **Điểm M so với (O; R)**: trong nếu OM < R, trên nếu OM = R, ngoài nếu OM > R.
+- **Tâm đối xứng**: đường tròn có một tâm đối xứng là tâm O.
+- **Trục đối xứng**: mọi đường kính (đường thẳng qua tâm) đều là trục đối xứng.
+HINH: 9-toan/b13-2.svg | Tóm tắt bằng hình: Đường tròn (O; R), Điểm M so với (O; R), Tâm đối xứng, Trục đối xứng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cho △ABC vuông tại A, AB = 6 cm, AC = 8 cm. Chứng minh A, B, C cùng thuộc một đường tròn, tính bán kính.
+B: BC = 10 cm; gọi O là trung điểm của BC.
+B: Trung tuyến ứng với cạnh huyền: OA = OB = OC = 5 cm.
+KQ: Đường tròn tâm O (trung điểm BC), R = 5 cm.
+GN: Đường tròn (O; R): gồm các điểm cách O một khoảng bằng R.
+GN: Điểm M so với (O; R): trong nếu OM < R, trên nếu OM = R, ngoài nếu OM > R.
+GN: Tâm đối xứng: đường tròn có một tâm đối xứng là tâm O.
+Q: mc | Cho (O; 5 cm) và OM = 6 cm. Điểm M
+A) nằm ngoài đường tròn *
+B) nằm trên đường tròn
+C) nằm trong đường tròn
+D) trùng với O
+E: 6 > 5.
+Q: mc | Đường tròn có bao nhiêu trục đối xứng?
+A) 1
+B) 2
+C) 4
+D) vô số *
+E: Mọi đường thẳng qua tâm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tâm đối xứng | đường tròn có một tâm đối xứng là tâm O
+2) Điểm M so với (O; R) | trong nếu OM < R, trên nếu OM = R, ngoài nếu OM > R
+3) Trục đối xứng | mọi đường kính (đường thẳng qua tâm) đều là trục đối xứng
+4) Đường tròn (O; R) | gồm các điểm cách O một khoảng bằng R
+E: Tâm đối xứng – đường tròn có một tâm đối xứng là tâm O; Điểm M so với (O; R) – trong nếu OM < R, trên nếu OM = R, ngoài nếu OM > R; Trục đối xứng – mọi đường kính (đường thẳng qua tâm) đều là trục đối xứng; Đường tròn (O; R) – gồm các điểm cách O một khoảng bằng R.
+Q: tf | Đúng hay sai?
+a) Đường tròn (O; R): gồm các điểm cách O một khoảng bằng R. | Đ
+b) Điểm M so với (O; R): đường tròn có một tâm đối xứng là tâm O. | S
+c) Trục đối xứng: mọi đường kính (đường thẳng qua tâm) đều là trục đối xứng. | Đ
+d) Tâm đối xứng: gồm các điểm cách O một khoảng bằng R. | S
+E: Sửa lại – Điểm M so với (O; R): trong nếu OM < R, trên nếu OM = R, ngoài nếu OM > R; Tâm đối xứng: đường tròn có một tâm đối xứng là tâm O.
+Q: sa | Hình chữ nhật có hai cạnh 48 cm và 90 cm. Bán kính đường tròn đi qua bốn đỉnh là bao nhiêu xăng-ti-mét?
+ANS: 51
+E: Đường chéo 102 cm, tâm là giao điểm hai đường chéo nên R = 51.
+Q: sa | Trong mặt phẳng tọa độ, đường tròn tâm O(0; 0) đi qua A(3; 4) có bán kính bằng bao nhiêu?
+ANS: 5
+E: OA = √(9 + 16) = 5.
+
 ### Bài 14. Cung và dây của một đường tròn
+// @soan
+> Cắt một miếng pizza: vành bánh là một cung, hai nhát cắt tạo thành góc ở tâm.
+MT: Nắm được: dây và đường kính; góc ở tâm, cung và số đo cung.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dây và đường kính
+- Trong một đường tròn, **đường kính là dây lớn nhất**.
+LT: 2. Góc ở tâm, cung và số đo cung
+- Số đo **cung nhỏ** = số đo **góc ở tâm** chắn nó; nửa đường tròn 180°; cả đường tròn 360°.
+- Nếu C nằm trên cung AB thì **sđ AB = sđ AC + sđ CB**.
+HINH: 9-toan/b14-1.svg | Góc ở tâm AOB chắn cung nhỏ AB.
+LT: 3. Ghi nhớ nhanh
+- **Dây cung**: đoạn thẳng nối hai điểm của đường tròn.
+- **Đường kính**: dây lớn nhất của đường tròn, bằng 2R.
+- **Góc ở tâm**: góc có đỉnh trùng với tâm đường tròn.
+- **Số đo cung nhỏ**: bằng số đo góc ở tâm chắn cung đó.
+- **Số đo cung lớn**: bằng 360° trừ số đo cung nhỏ chung hai mút.
+HINH: 9-toan/b14-2.svg | Tóm tắt bằng hình: Dây cung, Đường kính, Góc ở tâm, Số đo cung nhỏ, Số đo cung lớn.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cho (O) và góc ở tâm AOB = 100°. Tính số đo cung nhỏ và cung lớn AB.
+B: Cung nhỏ: 100°.
+B: Cung lớn: 360° − 100°.
+KQ: 100° và 260°.
+GN: Dây cung: đoạn thẳng nối hai điểm của đường tròn.
+GN: Đường kính: dây lớn nhất của đường tròn, bằng 2R.
+GN: Góc ở tâm: góc có đỉnh trùng với tâm đường tròn.
+Q: mc | Dây AB của (O; 6 cm) có độ dài lớn nhất là
+A) 6 cm
+B) 3 cm
+C) 12 cm *
+D) 36 cm
+E: Khi AB là đường kính.
+Q: mc | Trên (O), cung AC có số đo 50°, cung CB có số đo 70°, C nằm trên cung nhỏ AB. Số đo cung nhỏ AB là
+A) 120° *
+B) 20°
+C) 60°
+D) 240°
+E: 50° + 70° = 120°.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Số đo cung nhỏ | bằng số đo góc ở tâm chắn cung đó
+2) Số đo cung lớn | bằng 360° trừ số đo cung nhỏ chung hai mút
+3) Đường kính | dây lớn nhất của đường tròn, bằng 2R
+4) Góc ở tâm | góc có đỉnh trùng với tâm đường tròn
+5) Dây cung | đoạn thẳng nối hai điểm của đường tròn
+E: Số đo cung nhỏ – bằng số đo góc ở tâm chắn cung đó; Số đo cung lớn – bằng 360° trừ số đo cung nhỏ chung hai mút; Đường kính – dây lớn nhất của đường tròn, bằng 2R; Góc ở tâm – góc có đỉnh trùng với tâm đường tròn; Dây cung – đoạn thẳng nối hai điểm của đường tròn.
+Q: tf | Đúng hay sai?
+a) Góc ở tâm: góc có đỉnh trùng với tâm đường tròn. | Đ
+b) Dây cung: góc có đỉnh trùng với tâm đường tròn. | S
+c) Đường kính: dây lớn nhất của đường tròn, bằng 2R. | Đ
+d) Số đo cung nhỏ: dây lớn nhất của đường tròn, bằng 2R. | S
+E: Sửa lại – Dây cung: đoạn thẳng nối hai điểm của đường tròn; Số đo cung nhỏ: bằng số đo góc ở tâm chắn cung đó.
+Q: sa | Góc ở tâm AOB có số đo 112°. Tính số đo cung lớn AB (độ).
+ANS: 248
+E: 360° − 112° = 248°.
+Q: sa | Góc ở tâm AOB có số đo 48°. Tính số đo cung lớn AB (độ).
+ANS: 312
+E: 360° − 48° = 312°.
+Q: sa | Dây AB của (O; R) bằng bán kính. Tính số đo cung nhỏ AB (độ).
+ANS: 60
+E: △OAB đều nên góc AOB = 60°.
+Q: sa | Lúc 4 giờ, kim giờ và kim phút tạo thành góc ở tâm bao nhiêu độ?
+ANS: 120
+E: 4·30° = 120°.
+
 ### Bài 15. Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên
+// @soan
+> Vành bánh xe, chiếc quạt giấy, chiếc nhẫn: tính độ dài cung và diện tích thế nào?
+MT: Nắm được: độ dài cung tròn; diện tích hình quạt tròn và hình vành khuyên.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Độ dài cung tròn
+- Cung có số đo n° của đường tròn bán kính R: **l = (n/180)·πR**.
+LT: 2. Diện tích hình quạt tròn và hình vành khuyên
+- Hình quạt: **S = (n/360)·πR² = l·R/2**. Hình vành khuyên: **S = π(R² − r²)**.
+LT: 3. Ghi nhớ nhanh
+- **Chu vi đường tròn**: C = 2πR.
+- **Độ dài cung n°**: l = πRn/180.
+- **Diện tích hình quạt n°**: S = πR²n/360 = l·R/2.
+- **Diện tích hình vành khuyên**: S = π(R² − r²), R > r.
+HINH: 9-toan/b15-1.svg | Tóm tắt bằng hình: Chu vi đường tròn, Độ dài cung n°, Diện tích hình quạt n°, Diện tích hình vành khuyên.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính độ dài cung 60° và diện tích quạt tròn 60° của đường tròn bán kính 6 cm.
+B: l = 60/180·π·6 = 2π (cm).
+B: S = 60/360·π·36 = 6π (cm²).
+KQ: 2π ≈ 6,28 cm; 6π ≈ 18,85 cm².
+VD: Hình vành khuyên giới hạn bởi hai đường tròn bán kính 5 cm và 3 cm. Tính diện tích.
+B: S = π(25 − 9) = 16π.
+KQ: 16π ≈ 50,27 cm².
+GN: Chu vi đường tròn: C = 2πR.
+GN: Độ dài cung n°: l = πRn/180.
+GN: Diện tích hình quạt n°: S = πR²n/360 = l·R/2.
+Q: mc | Độ dài cung 90° của đường tròn bán kính 8 cm là
+A) 16π cm
+B) 4π cm *
+C) 8π cm
+D) 2π cm
+E: 90/180·8π = 4π.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Diện tích hình vành khuyên | S = π(R² − r²), R > r
+2) Độ dài cung n° | l = πRn/180
+3) Diện tích hình quạt n° | S = πR²n/360 = l·R/2
+4) Chu vi đường tròn | C = 2πR
+E: Diện tích hình vành khuyên – S = π(R² − r²), R > r; Độ dài cung n° – l = πRn/180; Diện tích hình quạt n° – S = πR²n/360 = l·R/2; Chu vi đường tròn – C = 2πR.
+Q: tf | Đúng hay sai?
+a) Độ dài cung n°: S = π(R² − r²), R > r. | S
+b) Diện tích hình quạt n°: S = πR²n/360 = l·R/2. | Đ
+c) Chu vi đường tròn: C = 2πR. | Đ
+d) Diện tích hình vành khuyên: C = 2πR. | S
+E: Sửa lại – Độ dài cung n°: l = πRn/180; Diện tích hình vành khuyên: S = π(R² − r²), R > r.
+Q: sa | Diện tích hình quạt tròn bán kính 9 cm, cung 120° bằng kπ (cm²). Tìm k.
+ANS: 27
+E: k = 120/360 · 81 = 27.
+Q: sa | Diện tích hình quạt tròn bán kính 3 cm, cung 120° bằng kπ (cm²). Tìm k.
+ANS: 3
+E: k = 120/360 · 9 = 3.
+Q: sa | Diện tích hình vành khuyên tạo bởi hai đường tròn đồng tâm bán kính 8 cm và 4 cm bằng kπ (cm²). Tìm k.
+ANS: 48
+E: 64 − 16 = 48.
+Q: sa | Cung có độ dài 5π cm của đường tròn bán kính 10 cm có số đo bao nhiêu độ?
+ANS: 90
+E: n = 5π·180/(π·10) = 90.
+
 ### Bài 16. Vị trí tương đối của đường thẳng và đường tròn
+// @soan
+> Mặt trời lặn dần xuống đường chân trời: từ không chạm, đến tiếp xúc, rồi cắt nhau.
+MT: Nắm được: vị trí tương đối; tiếp tuyến.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Vị trí tương đối
+- So sánh **d** (khoảng cách từ tâm đến đường thẳng) với **R**: cắt nhau (d < R), tiếp xúc (d = R), không giao nhau (d > R).
+LT: 2. Tiếp tuyến
+- Tiếp tuyến **vuông góc với bán kính** đi qua tiếp điểm. Ngược lại, đường thẳng đi qua điểm thuộc đường tròn và vuông góc bán kính tại đó là tiếp tuyến.
+- Nếu hai tiếp tuyến tại A, B cắt nhau tại P: **PA = PB**, PO là phân giác góc APB, OP là phân giác góc AOB.
+HINH: 9-toan/b16-1.svg | PA, PB là hai tiếp tuyến của (O): PA = PB, OA ⊥ PA, OB ⊥ PB.
+LT: 3. Ghi nhớ nhanh
+- **Cắt nhau**: d < R, có 2 điểm chung.
+- **Tiếp xúc**: d = R, có 1 điểm chung (tiếp điểm).
+- **Không giao nhau**: d > R, không có điểm chung.
+- **Dấu hiệu tiếp tuyến**: đi qua một điểm thuộc đường tròn và vuông góc với bán kính tại điểm đó.
+- **Hai tiếp tuyến cắt nhau**: điểm chung cách đều hai tiếp điểm.
+HINH: 9-toan/b16-2.svg | Tóm tắt bằng hình: Cắt nhau, Tiếp xúc, Không giao nhau, Dấu hiệu tiếp tuyến, Hai tiếp tuyến cắt nhau.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cho (O; 6 cm), điểm P cách O 10 cm, PA là tiếp tuyến tại A. Tính PA.
+B: △OAP vuông tại A: PA² = 100 − 36 = 64.
+KQ: 8 cm.
+GN: Cắt nhau: d < R, có 2 điểm chung.
+GN: Tiếp xúc: d = R, có 1 điểm chung (tiếp điểm).
+GN: Không giao nhau: d > R, không có điểm chung.
+Q: mc | Đường thẳng a cách tâm O của (O; 4 cm) một khoảng 4 cm. Khi đó a và (O)
+A) tiếp xúc nhau *
+B) cắt nhau
+C) không giao nhau
+D) trùng nhau
+E: d = R.
+Q: mc | PA, PB là hai tiếp tuyến của (O) (A, B là tiếp điểm), góc APB = 60°. △PAB là tam giác
+A) vuông
+B) tù
+C) vuông cân
+D) đều *
+E: PA = PB và góc 60°.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Dấu hiệu tiếp tuyến | đi qua một điểm thuộc đường tròn và vuông góc với bán kính tại điểm đó
+2) Hai tiếp tuyến cắt nhau | điểm chung cách đều hai tiếp điểm
+3) Không giao nhau | d > R, không có điểm chung
+4) Tiếp xúc | d = R, có 1 điểm chung (tiếp điểm)
+5) Cắt nhau | d < R, có 2 điểm chung
+E: Dấu hiệu tiếp tuyến – đi qua một điểm thuộc đường tròn và vuông góc với bán kính tại điểm đó; Hai tiếp tuyến cắt nhau – điểm chung cách đều hai tiếp điểm; Không giao nhau – d > R, không có điểm chung; Tiếp xúc – d = R, có 1 điểm chung (tiếp điểm); Cắt nhau – d < R, có 2 điểm chung.
+Q: tf | Đúng hay sai?
+a) Dấu hiệu tiếp tuyến: điểm chung cách đều hai tiếp điểm. | S
+b) Cắt nhau: điểm chung cách đều hai tiếp điểm. | S
+c) Hai tiếp tuyến cắt nhau: điểm chung cách đều hai tiếp điểm. | Đ
+d) Tiếp xúc: d = R, có 1 điểm chung (tiếp điểm). | Đ
+E: Sửa lại – Dấu hiệu tiếp tuyến: đi qua một điểm thuộc đường tròn và vuông góc với bán kính tại điểm đó; Cắt nhau: d < R, có 2 điểm chung.
+Q: sa | Cho (O; 32 cm), OP = 68 cm, PA là tiếp tuyến của (O) tại A. Tính PA (cm).
+ANS: 60
+E: PA = √(4 624 − 1 024) = 60.
+Q: sa | Cho (O; 8 cm), OP = 17 cm, PA là tiếp tuyến của (O) tại A. Tính PA (cm).
+ANS: 15
+E: PA = √(289 − 64) = 15.
+Q: sa | PA, PB là hai tiếp tuyến của (O), góc APB = 50°. Tính góc AOB (độ).
+ANS: 130
+E: Tứ giác OAPB có hai góc vuông: 180° − 50° = 130°.
+
 ### Bài 17. Vị trí tương đối của hai đường tròn
+// @soan
+> Hai bánh răng, hai chiếc vòng Olympic: chúng cắt nhau, tiếp xúc hay rời nhau?
+MT: Nắm được: hai đường tròn cắt nhau; tiếp xúc và không giao nhau.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hai đường tròn cắt nhau
+- Có **hai điểm chung** khi **R − r < d < R + r** (R ≥ r, d = OO').
+HINH: 9-toan/b17-1.svg | Hai đường tròn cắt nhau tại A, B; AB là dây chung.
+LT: 2. Tiếp xúc và không giao nhau
+- Tiếp xúc ngoài **d = R + r**; tiếp xúc trong **d = R − r**; ở ngoài nhau **d > R + r**; đựng nhau **d < R − r** (đồng tâm khi d = 0).
+LT: 3. Ghi nhớ nhanh
+- **Cắt nhau**: R − r < d < R + r, 2 điểm chung.
+- **Tiếp xúc ngoài**: d = R + r, 1 điểm chung.
+- **Tiếp xúc trong**: d = R − r > 0, 1 điểm chung.
+- **Ở ngoài nhau**: d > R + r, 0 điểm chung.
+- **Đựng nhau**: d < R − r, 0 điểm chung.
+HINH: 9-toan/b17-2.svg | Tóm tắt bằng hình: Cắt nhau, Tiếp xúc ngoài, Tiếp xúc trong, Ở ngoài nhau, Đựng nhau.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cho (O; 5 cm), (O'; 3 cm), OO' = 6 cm. Xác định vị trí tương đối.
+B: R − r = 2; R + r = 8; 2 < 6 < 8.
+KQ: Hai đường tròn cắt nhau.
+GN: Cắt nhau: R − r < d < R + r, 2 điểm chung.
+GN: Tiếp xúc ngoài: d = R + r, 1 điểm chung.
+GN: Tiếp xúc trong: d = R − r > 0, 1 điểm chung.
+Q: mc | (O; 7 cm) và (O'; 4 cm), OO' = 11 cm. Hai đường tròn
+A) tiếp xúc trong
+B) tiếp xúc ngoài *
+C) cắt nhau
+D) ở ngoài nhau
+E: 7 + 4 = 11.
+Q: mc | (O; 7 cm) và (O'; 4 cm), OO' = 2 cm. Hai đường tròn
+A) cắt nhau
+B) tiếp xúc trong
+C) đựng nhau *
+D) ở ngoài nhau
+E: 2 < 7 − 4.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tiếp xúc ngoài | d = R + r, 1 điểm chung
+2) Đựng nhau | d < R − r, 0 điểm chung
+3) Tiếp xúc trong | d = R − r > 0, 1 điểm chung
+4) Ở ngoài nhau | d > R + r, 0 điểm chung
+5) Cắt nhau | R − r < d < R + r, 2 điểm chung
+E: Tiếp xúc ngoài – d = R + r, 1 điểm chung; Đựng nhau – d < R − r, 0 điểm chung; Tiếp xúc trong – d = R − r > 0, 1 điểm chung; Ở ngoài nhau – d > R + r, 0 điểm chung; Cắt nhau – R − r < d < R + r, 2 điểm chung.
+Q: tf | Đúng hay sai?
+a) Tiếp xúc ngoài: d = R − r > 0, 1 điểm chung. | S
+b) Đựng nhau: d < R − r, 0 điểm chung. | Đ
+c) Cắt nhau: d = R − r > 0, 1 điểm chung. | S
+d) Ở ngoài nhau: d > R + r, 0 điểm chung. | Đ
+E: Sửa lại – Tiếp xúc ngoài: d = R + r, 1 điểm chung; Cắt nhau: R − r < d < R + r, 2 điểm chung.
+Q: sa | (O; 4 cm) và (O'; 3 cm) tiếp xúc ngoài. Tính OO' (cm).
+ANS: 7
+E: OO' = 4 + 3 = 7.
+Q: sa | (O; 12 cm) và (O'; 8 cm) tiếp xúc ngoài. Tính OO' (cm).
+ANS: 20
+E: OO' = 12 + 8 = 20.
+Q: sa | (O; 13 cm) và (O'; 5 cm) tiếp xúc trong. Tính OO' (cm).
+ANS: 8
+E: OO' = 13 − 5 = 8.
+
 ## Chương VI. Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn
 ### Bài 18. Hàm số y = ax² (a ≠ 0)
+// @soan
+> Quả bóng bay lên rồi rơi xuống, vòi phun nước: đường cong parabol tuyệt đẹp!
+MT: Nắm được: hàm số y = ax²; đồ thị.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hàm số y = ax²
+- Lập bảng giá trị: các cặp x và −x cho **cùng giá trị** y.
+HINH: 9-toan/b18-1.svg | Các bước vẽ đồ thị hàm số y = ax².
+LT: 2. Đồ thị
+- Là **parabol** có đỉnh O, nhận Oy làm trục đối xứng. Vẽ: lấy vài điểm, vẽ đường cong qua các điểm.
+HINH: 9-toan/b18-2.svg | Đồ thị y = x² (a > 0) và y = −½x² (a < 0).
+LT: 3. Ghi nhớ nhanh
+- **Hàm số y = ax²**: xác định với mọi x ∈ ℝ, a ≠ 0.
+- **Đồ thị**: parabol đỉnh O(0; 0), trục đối xứng Oy.
+- **a > 0**: đồ thị nằm phía trên trục hoành, O là điểm thấp nhất.
+- **a < 0**: đồ thị nằm phía dưới trục hoành, O là điểm cao nhất.
+HINH: 9-toan/b18-3.svg | Tóm tắt bằng hình: Hàm số y = ax², Đồ thị, a > 0, a < 0.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tìm a biết đồ thị y = ax² đi qua A(2; −8).
+B: −8 = a·4.
+KQ: a = −2.
+VD: Quả bóng rơi từ độ cao 45 m, quãng đường rơi sau t giây là s = 5t² (m). Sau bao lâu bóng chạm đất?
+B: 5t² = 45 ⇒ t² = 9 ⇒ t = 3 (t > 0).
+KQ: 3 giây.
+GN: Hàm số y = ax²: xác định với mọi x ∈ ℝ, a ≠ 0.
+GN: Đồ thị: parabol đỉnh O(0; 0), trục đối xứng Oy.
+GN: a > 0: đồ thị nằm phía trên trục hoành, O là điểm thấp nhất.
+Q: mc | Điểm nào thuộc đồ thị hàm số y = 3x²?
+A) (−1; 3) *
+B) (1; −3)
+C) (2; 6)
+D) (3; 1)
+E: 3·(−1)² = 3.
+Q: mc | Đồ thị y = −4x²
+A) nằm phía dưới trục hoành *
+B) nằm phía trên trục hoành
+C) là đường thẳng
+D) không đi qua O
+E: a = −4 < 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) a < 0 | đồ thị nằm phía dưới trục hoành, O là điểm cao nhất
+2) Hàm số y = ax² | xác định với mọi x ∈ ℝ, a ≠ 0
+3) Đồ thị | parabol đỉnh O(0; 0), trục đối xứng Oy
+4) a > 0 | đồ thị nằm phía trên trục hoành, O là điểm thấp nhất
+E: a < 0 – đồ thị nằm phía dưới trục hoành, O là điểm cao nhất; Hàm số y = ax² – xác định với mọi x ∈ ℝ, a ≠ 0; Đồ thị – parabol đỉnh O(0; 0), trục đối xứng Oy; a > 0 – đồ thị nằm phía trên trục hoành, O là điểm thấp nhất.
+Q: tf | Đúng hay sai?
+a) a > 0: parabol đỉnh O(0; 0), trục đối xứng Oy. | S
+b) Hàm số y = ax²: xác định với mọi x ∈ ℝ, a ≠ 0. | Đ
+c) Đồ thị: xác định với mọi x ∈ ℝ, a ≠ 0. | S
+d) a < 0: đồ thị nằm phía dưới trục hoành, O là điểm cao nhất. | Đ
+E: Sửa lại – a > 0: đồ thị nằm phía trên trục hoành, O là điểm thấp nhất; Đồ thị: parabol đỉnh O(0; 0), trục đối xứng Oy.
+Q: sa | Cho hàm số y = 5x². Tính y khi x = −2.
+ANS: 20
+E: 5 · 4 = 20.
+Q: sa | Cho hàm số y = 4x². Tính y khi x = 4.
+ANS: 64
+E: 4 · 16 = 64.
+Q: sa | Tìm hoành độ dương của điểm có tung độ 32 trên đồ thị y = 2x².
+ANS: 4
+E: 2x² = 32 ⇒ x² = 16 ⇒ x = 4.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước vẽ đồ thị hàm số y = ax²:
+1) Lập bảng ghi một số cặp giá trị tương ứng của x và y
+2) Biểu diễn các điểm (x; y) trên mặt phẳng tọa độ
+3) Vẽ parabol đi qua các điểm vừa biểu diễn
+E: Bảng giá trị – điểm – đường cong.
+
 ### Bài 19. Phương trình bậc hai một ẩn
+// @soan
+> Công thức nghiệm – “vũ khí” giải mọi phương trình bậc hai.
+MT: Nắm được: cách giải dạng đặc biệt; công thức nghiệm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cách giải dạng đặc biệt
+- ax² + bx = 0: đặt **x làm nhân tử chung**. ax² + c = 0: đưa về **x² = m**.
+LT: 2. Công thức nghiệm
+- Tính **Δ = b² − 4ac**. Δ > 0: hai nghiệm phân biệt; Δ = 0: nghiệm kép; Δ < 0: vô nghiệm.
+- Khi b chẵn: **Δ' = b'² − ac**, x = (−b' ± √Δ')/a.
+- Nếu a và c **trái dấu** thì phương trình luôn có hai nghiệm phân biệt.
+LT: 3. Ghi nhớ nhanh
+- **Phương trình bậc hai**: ax² + bx + c = 0 (a ≠ 0).
+- **Biệt thức**: Δ = b² − 4ac.
+- **Δ > 0**: hai nghiệm phân biệt x = (−b ± √Δ)/(2a).
+- **Δ = 0**: nghiệm kép x = −b/(2a).
+- **Δ < 0**: phương trình vô nghiệm.
+- **Công thức thu gọn**: b = 2b', Δ' = b'² − ac.
+HINH: 9-toan/b19-1.svg | Tóm tắt bằng hình: Phương trình bậc hai, Biệt thức, Δ > 0, Δ = 0, Δ < 0, Công thức thu gọn.
+DB: Dạng 1. Giải phương trình bậc hai
+- Xác định a, b, c.
+- Tính Δ (hoặc Δ').
+- Áp dụng công thức nghiệm.
+VD: Giải phương trình 2x² − 5x + 2 = 0.
+B: Δ = 25 − 16 = 9 > 0, √Δ = 3.
+B: x₁ = (5 + 3)/4 = 2; x₂ = (5 − 3)/4 = 1/2.
+KQ: x = 2 hoặc x = 1/2.
+VD: Giải phương trình x² − 6x + 9 = 0.
+B: Δ' = 9 − 9 = 0.
+KQ: Nghiệm kép x = 3.
+GN: Phương trình bậc hai: ax² + bx + c = 0 (a ≠ 0).
+GN: Biệt thức: Δ = b² − 4ac.
+GN: Δ > 0: hai nghiệm phân biệt x = (−b ± √Δ)/(2a).
+Q: mc | Phương trình x² + x + 1 = 0
+A) vô nghiệm *
+B) có hai nghiệm phân biệt
+C) có nghiệm kép
+D) có vô số nghiệm
+E: Δ = 1 − 4 = −3 < 0.
+Q: mc | Phương trình 3x² − 12 = 0 có nghiệm là
+A) x = 2
+B) x = ±2 *
+C) x = ±4
+D) x = 4
+E: x² = 4.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Biệt thức | Δ = b² − 4ac
+2) Δ > 0 | hai nghiệm phân biệt x = (−b ± √Δ)/(2a)
+3) Công thức thu gọn | b = 2b', Δ' = b'² − ac
+4) Phương trình bậc hai | ax² + bx + c = 0 (a ≠ 0)
+5) Δ = 0 | nghiệm kép x = −b/(2a)
+E: Biệt thức – Δ = b² − 4ac; Δ > 0 – hai nghiệm phân biệt x = (−b ± √Δ)/(2a); Công thức thu gọn – b = 2b', Δ' = b'² − ac; Phương trình bậc hai – ax² + bx + c = 0 (a ≠ 0); Δ = 0 – nghiệm kép x = −b/(2a).
+Q: tf | Đúng hay sai?
+a) Phương trình bậc hai: ax² + bx + c = 0 (a ≠ 0). | Đ
+b) Công thức thu gọn: Δ = b² − 4ac. | S
+c) Biệt thức: Δ = b² − 4ac. | Đ
+d) Δ < 0: hai nghiệm phân biệt x = (−b ± √Δ)/(2a). | S
+E: Sửa lại – Công thức thu gọn: b = 2b', Δ' = b'² − ac; Δ < 0: phương trình vô nghiệm.
+Q: sa | Tính biệt thức Δ của phương trình 1x² + 9x + 4 = 0.
+ANS: 65
+E: 81 − 4 · 1 · 4 = 65.
+Q: sa | Tính biệt thức Δ của phương trình 3x² + 4x + 5 = 0.
+ANS: −44
+E: 16 − 4 · 3 · 5 = −44.
+Q: sa | Tìm nghiệm dương của phương trình x² − (−2)x − 48 = 0.
+ANS: 6
+E: Δ = 196, √Δ = 14; nghiệm 6 và −8.
+Q: sa | Tìm m > 0 để phương trình x² − mx + 16 = 0 có nghiệm kép.
+ANS: 8
+E: Δ = m² − 64 = 0 ⇒ m = 8 (m > 0).
+
 ### Bài 20. Định lí Viète và ứng dụng
+// @soan
+> Không cần giải phương trình vẫn biết tổng và tích hai nghiệm – món quà của Viète.
+MT: Nắm được: định lí Viète; ứng dụng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Định lí Viète
+- Nếu x₁, x₂ là hai nghiệm của ax² + bx + c = 0 (a ≠ 0) thì **x₁ + x₂ = −b/a, x₁x₂ = c/a**.
+LT: 2. Ứng dụng
+- **Nhẩm nghiệm**; **tìm hai số** biết tổng và tích; tính giá trị biểu thức đối xứng: x₁² + x₂² = S² − 2P.
+LT: 3. Ghi nhớ nhanh
+- **Định lí Viète**: x₁ + x₂ = −b/a; x₁x₂ = c/a.
+- **a + b + c = 0**: x₁ = 1, x₂ = c/a.
+- **a − b + c = 0**: x₁ = −1, x₂ = −c/a.
+- **Tìm hai số**: biết tổng S, tích P: nghiệm của x² − Sx + P = 0 (S² − 4P ≥ 0).
+HINH: 9-toan/b20-1.svg | Tóm tắt bằng hình: Định lí Viète, a + b + c = 0, a − b + c = 0, Tìm hai số.
+DB: Dạng 1. Tính biểu thức đối xứng của hai nghiệm
+- Kiểm tra phương trình có nghiệm (Δ ≥ 0).
+- Tính S, P rồi biến đổi biểu thức theo S và P.
+VD: Phương trình x² − 7x + 5 = 0 có hai nghiệm x₁, x₂. Tính x₁² + x₂².
+B: Δ = 29 > 0; S = 7, P = 5.
+B: S² − 2P = 49 − 10.
+KQ: 39.
+VD: Tìm hai số có tổng 11, tích 24.
+B: x² − 11x + 24 = 0, Δ = 25.
+B: x = 8 hoặc x = 3.
+KQ: 3 và 8.
+GN: Định lí Viète: x₁ + x₂ = −b/a; x₁x₂ = c/a.
+GN: a + b + c = 0: x₁ = 1, x₂ = c/a.
+GN: a − b + c = 0: x₁ = −1, x₂ = −c/a.
+Q: mc | Nhẩm nghiệm phương trình 3x² − 5x + 2 = 0:
+A) x = −1; x = −2/3
+B) x = 1; x = −2/3
+C) x = 2; x = 3
+D) x = 1; x = 2/3 *
+E: a + b + c = 0.
+Q: mc | Phương trình 2x² + 7x + 5 = 0 có nghiệm là
+A) x = 1; x = 5/2
+B) x = −1; x = −5/2 *
+C) x = −1; x = 5/2
+D) x = 1; x = −5/2
+E: a − b + c = 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) a + b + c = 0 | x₁ = 1, x₂ = c/a
+2) Tìm hai số | biết tổng S, tích P: nghiệm của x² − Sx + P = 0 (S² − 4P ≥ 0)
+3) Định lí Viète | x₁ + x₂ = −b/a; x₁x₂ = c/a
+4) a − b + c = 0 | x₁ = −1, x₂ = −c/a
+E: a + b + c = 0 – x₁ = 1, x₂ = c/a; Tìm hai số – biết tổng S, tích P: nghiệm của x² − Sx + P = 0 (S² − 4P ≥ 0); Định lí Viète – x₁ + x₂ = −b/a; x₁x₂ = c/a; a − b + c = 0 – x₁ = −1, x₂ = −c/a.
+Q: tf | Đúng hay sai?
+a) a + b + c = 0: x₁ + x₂ = −b/a; x₁x₂ = c/a. | S
+b) Định lí Viète: x₁ + x₂ = −b/a; x₁x₂ = c/a. | Đ
+c) Tìm hai số: x₁ = 1, x₂ = c/a. | S
+d) a − b + c = 0: x₁ = −1, x₂ = −c/a. | Đ
+E: Sửa lại – a + b + c = 0: x₁ = 1, x₂ = c/a; Tìm hai số: biết tổng S, tích P: nghiệm của x² − Sx + P = 0 (S² − 4P ≥ 0).
+Q: sa | Phương trình x² − 13x + 36 = 0 có hai nghiệm x₁, x₂. Tính x₁² + x₂².
+ANS: 97
+E: S² − 2P = 169 − 72 = 97.
+Q: sa | Phương trình x² − 13x + 42 = 0 có hai nghiệm x₁, x₂. Tính x₁² + x₂².
+ANS: 85
+E: S² − 2P = 169 − 84 = 85.
+Q: sa | Phương trình x² − 6x + 4 = 0 có hai nghiệm x₁, x₂. Tính 1/x₁ + 1/x₂.
+ANS: 3/2 || 1,5
+E: S/P = 6/4 = 3/2.
+
 ### Bài 21. Giải bài toán bằng cách lập phương trình
+// @soan
+> Từ bài toán thực tế về vận tốc, diện tích, năng suất đến phương trình bậc hai.
+MT: Nắm được: các bước giải; dạng thường gặp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các bước giải
+- Giống như bài toán lập phương trình ở lớp 8 nhưng phương trình thu được là **bậc hai**; nhớ **loại nghiệm** không thỏa mãn điều kiện.
+HINH: 9-toan/b21-1.svg | Các bước giải bài toán bằng cách lập phương trình bậc hai.
+LT: 2. Dạng thường gặp
+- Chuyển động, năng suất, diện tích, lãi suất kép, hình học.
+LT: 3. Ghi nhớ nhanh
+- **Bước 1**: lập phương trình: chọn ẩn, điều kiện, biểu diễn, lập phương trình.
+- **Bước 2**: giải phương trình.
+- **Bước 3**: đối chiếu điều kiện rồi trả lời.
+- **Chuyển động trên sông**: xuôi dòng: v + v(nước); ngược dòng: v − v(nước).
+- **Tăng trưởng**: a(1 + x)² sau hai kì tăng với tỉ lệ x.
+HINH: 9-toan/b21-2.svg | Tóm tắt bằng hình: Bước 1, Bước 2, Bước 3, Chuyển động trên sông, Tăng trưởng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Mảnh vườn hình chữ nhật có chiều dài hơn chiều rộng 5 m, diện tích 84 m². Tính hai cạnh.
+B: Gọi chiều rộng là x (m), x > 0: x(x + 5) = 84.
+B: x² + 5x − 84 = 0, Δ = 361 = 19²; x = 7 (nhận), x = −12 (loại).
+KQ: 7 m và 12 m.
+VD: Một ô tô đi 120 km. Nếu tăng vận tốc 10 km/h thì đến sớm 24 phút. Tính vận tốc ban đầu.
+B: 120/x − 120/(x + 10) = 2/5 (x > 0).
+B: x² + 10x − 3000 = 0 ⇒ x = 50 (nhận), x = −60 (loại).
+KQ: 50 km/h.
+GN: Bước 1: lập phương trình: chọn ẩn, điều kiện, biểu diễn, lập phương trình.
+GN: Bước 2: giải phương trình.
+GN: Bước 3: đối chiếu điều kiện rồi trả lời.
+Q: mc | Giá một chiếc áo 200 nghìn đồng, sau hai lần giảm cùng tỉ lệ x còn 162 nghìn đồng. Phương trình là
+A) 200(1 − 2x) = 162
+B) 200(1 − x)² = 162 *
+C) 200(1 + x)² = 162
+D) 200 − x² = 162
+E: Mỗi lần nhân với 1 − x.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chuyển động trên sông | xuôi dòng: v + v(nước); ngược dòng: v − v(nước)
+2) Bước 3 | đối chiếu điều kiện rồi trả lời
+3) Bước 1 | lập phương trình: chọn ẩn, điều kiện, biểu diễn, lập phương trình
+4) Bước 2 | giải phương trình
+5) Tăng trưởng | a(1 + x)² sau hai kì tăng với tỉ lệ x
+E: Chuyển động trên sông – xuôi dòng: v + v(nước); ngược dòng: v − v(nước); Bước 3 – đối chiếu điều kiện rồi trả lời; Bước 1 – lập phương trình: chọn ẩn, điều kiện, biểu diễn, lập phương trình; Bước 2 – giải phương trình; Tăng trưởng – a(1 + x)² sau hai kì tăng với tỉ lệ x.
+Q: tf | Đúng hay sai?
+a) Chuyển động trên sông: xuôi dòng: v + v(nước); ngược dòng: v − v(nước). | Đ
+b) Bước 3: đối chiếu điều kiện rồi trả lời. | Đ
+c) Tăng trưởng: xuôi dòng: v + v(nước); ngược dòng: v − v(nước). | S
+d) Bước 1: đối chiếu điều kiện rồi trả lời. | S
+E: Sửa lại – Tăng trưởng: a(1 + x)² sau hai kì tăng với tỉ lệ x; Bước 1: lập phương trình: chọn ẩn, điều kiện, biểu diễn, lập phương trình.
+Q: sa | Hai số tự nhiên hơn kém nhau 4 đơn vị, tích bằng 140. Tìm số bé.
+ANS: 10
+E: x(x + 4) = 140 ⇒ x = 10 (loại nghiệm âm −14).
+Q: sa | Hai số tự nhiên hơn kém nhau 6 đơn vị, tích bằng 216. Tìm số bé.
+ANS: 12
+E: x(x + 6) = 216 ⇒ x = 12 (loại nghiệm âm −18).
+Q: sa | Với bài toán giảm giá trên (200(1 − x)² = 162), mỗi lần giảm bao nhiêu phần trăm? (chỉ ghi số)
+ANS: 10
+E: (1 − x)² = 0,81 ⇒ 1 − x = 0,9 ⇒ x = 10%.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước giải bài toán bằng cách lập phương trình bậc hai:
+1) Chọn ẩn, đặt điều kiện
+2) Biểu diễn các đại lượng theo ẩn, lập phương trình
+3) Giải phương trình bậc hai
+4) Loại nghiệm không thỏa mãn, kết luận
+E: Đối chiếu điều kiện là bước hay bị quên.
+TL: Tam giác vuông có cạnh huyền 13 cm, hai cạnh góc vuông hơn kém nhau 7 cm. Tính hai cạnh góc vuông.
+MAU: Gọi cạnh nhỏ là x (cm), x > 0: x² + (x + 7)² = 169.
+MAU: 2x² + 14x − 120 = 0 ⇒ x² + 7x − 60 = 0, Δ = 289; x = 5 (nhận), x = −12 (loại).
+MAU: Hai cạnh: 5 cm và 12 cm.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chương VII. Tần số và tần số tương đối
 ### Bài 22. Bảng tần số và biểu đồ tần số
+// @soan
+> Điểm kiểm tra của cả lớp: mỗi điểm xuất hiện bao nhiêu lần? Lập bảng tần số ngay!
+MT: Nắm được: bảng tần số; biểu đồ tần số.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bảng tần số
+- Dòng (cột) thứ nhất ghi các **giá trị khác nhau**, dòng thứ hai ghi **tần số** tương ứng.
+HINH: 9-toan/b22-1.svg | Bảng tần số điểm kiểm tra của lớp 9A (40 học sinh).
+LT: 2. Biểu đồ tần số
+- **Dạng cột**: chiều cao cột tương ứng với tần số. **Dạng đoạn thẳng**: nối các điểm (giá trị; tần số).
+HINH: 9-toan/b22-2.svg | Biểu đồ tần số dạng cột.
+LT: 3. Ghi nhớ nhanh
+- **Tần số của một giá trị**: số lần giá trị đó xuất hiện trong mẫu dữ liệu.
+- **Bảng tần số**: biểu diễn tần số của mỗi giá trị.
+- **Biểu đồ tần số**: dạng cột hoặc đoạn thẳng.
+- **Tổng các tần số**: bằng số giá trị của mẫu (cỡ mẫu).
+HINH: 9-toan/b22-3.svg | Tóm tắt bằng hình: Tần số của một giá trị, Bảng tần số, Biểu đồ tần số, Tổng các tần số.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Dựa vào bảng tần số điểm của lớp 9A (5: 3; 6: 5; 7: 10; 8: 12; 9: 7; 10: 3). Có bao nhiêu học sinh đạt từ 8 điểm?
+B: 12 + 7 + 3.
+KQ: 22 học sinh.
+GN: Tần số của một giá trị: số lần giá trị đó xuất hiện trong mẫu dữ liệu.
+GN: Bảng tần số: biểu diễn tần số của mỗi giá trị.
+GN: Biểu đồ tần số: dạng cột hoặc đoạn thẳng.
+Q: mc | Trong mẫu 2; 3; 3; 5; 3; 2; 4, tần số của giá trị 3 là
+A) 3 *
+B) 2
+C) 1
+D) 7
+E: Số 3 xuất hiện 3 lần.
+Q: mc | Chiều cao mỗi cột trong biểu đồ tần số dạng cột cho biết
+A) tần số của giá trị tương ứng *
+B) giá trị của dữ liệu
+C) tổng số dữ liệu
+D) thứ tự của dữ liệu
+E: Theo cách vẽ biểu đồ.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tần số của một giá trị | số lần giá trị đó xuất hiện trong mẫu dữ liệu
+2) Tổng các tần số | bằng số giá trị của mẫu (cỡ mẫu)
+3) Bảng tần số | biểu diễn tần số của mỗi giá trị
+4) Biểu đồ tần số | dạng cột hoặc đoạn thẳng
+E: Tần số của một giá trị – số lần giá trị đó xuất hiện trong mẫu dữ liệu; Tổng các tần số – bằng số giá trị của mẫu (cỡ mẫu); Bảng tần số – biểu diễn tần số của mỗi giá trị; Biểu đồ tần số – dạng cột hoặc đoạn thẳng.
+Q: tf | Đúng hay sai?
+a) Bảng tần số: dạng cột hoặc đoạn thẳng. | S
+b) Tần số của một giá trị: số lần giá trị đó xuất hiện trong mẫu dữ liệu. | Đ
+c) Tổng các tần số: bằng số giá trị của mẫu (cỡ mẫu). | Đ
+d) Biểu đồ tần số: số lần giá trị đó xuất hiện trong mẫu dữ liệu. | S
+E: Sửa lại – Bảng tần số: biểu diễn tần số của mỗi giá trị; Biểu đồ tần số: dạng cột hoặc đoạn thẳng.
+Q: sa | Mẫu dữ liệu gồm 30 giá trị nhận bốn giá trị khác nhau với tần số lần lượt là 8, 9, 5 và m. Tìm m.
+ANS: 8
+E: m = 30 − (8 + 9 + 5) = 8.
+Q: sa | Mẫu dữ liệu gồm 30 giá trị nhận bốn giá trị khác nhau với tần số lần lượt là 8, 9, 4 và m. Tìm m.
+ANS: 9
+E: m = 30 − (8 + 9 + 4) = 9.
+Q: sa | Trong bảng điểm lớp 9A ở trên, điểm nào có tần số lớn nhất?
+ANS: 8
+E: Tần số 12.
+
 ### Bài 23. Bảng tần số tương đối và biểu đồ tần số tương đối
+// @soan
+> Lớp 30 bạn và lớp 45 bạn: so sánh tần số thì khập khiễng, hãy so sánh tần số tương đối!
+MT: Nắm được: bảng tần số tương đối; biểu đồ tần số tương đối.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bảng tần số tương đối
+- Tần số tương đối của giá trị x: **f = (m/n)·100%**.
+LT: 2. Biểu đồ tần số tương đối
+- **Hình quạt tròn**: góc quạt = f·360°. **Dạng cột**: chiều cao cột = f.
+HINH: 9-toan/b23-1.svg | Biểu đồ tần số tương đối về kết quả rèn luyện.
+LT: 3. Ghi nhớ nhanh
+- **Tần số tương đối**: f = m/n·100% (m: tần số, n: cỡ mẫu).
+- **Ý nghĩa**: ước lượng xác suất xuất hiện của giá trị.
+- **Tổng các tần số tương đối**: bằng 100%.
+- **Biểu đồ**: thường dùng hình quạt tròn hoặc cột.
+HINH: 9-toan/b23-2.svg | Tóm tắt bằng hình: Tần số tương đối, Ý nghĩa, Tổng các tần số tương đối, Biểu đồ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Lớp có 40 học sinh, 18 bạn xếp loại Tốt. Tính tần số tương đối của loại Tốt.
+B: 18/40·100%.
+KQ: 45%.
+GN: Tần số tương đối: f = m/n·100% (m: tần số, n: cỡ mẫu).
+GN: Ý nghĩa: ước lượng xác suất xuất hiện của giá trị.
+GN: Tổng các tần số tương đối: bằng 100%.
+Q: mc | Giá trị có tần số tương đối 25% ứng với hình quạt có góc
+A) 25°
+B) 45°
+C) 90° *
+D) 180°
+E: 25%·360° = 90°.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tổng các tần số tương đối | bằng 100%
+2) Biểu đồ | thường dùng hình quạt tròn hoặc cột
+3) Ý nghĩa | ước lượng xác suất xuất hiện của giá trị
+4) Tần số tương đối | f = m/n·100% (m: tần số, n: cỡ mẫu)
+E: Tổng các tần số tương đối – bằng 100%; Biểu đồ – thường dùng hình quạt tròn hoặc cột; Ý nghĩa – ước lượng xác suất xuất hiện của giá trị; Tần số tương đối – f = m/n·100% (m: tần số, n: cỡ mẫu).
+Q: tf | Đúng hay sai?
+a) Ý nghĩa: f = m/n·100% (m: tần số, n: cỡ mẫu). | S
+b) Tần số tương đối: f = m/n·100% (m: tần số, n: cỡ mẫu). | Đ
+c) Biểu đồ: ước lượng xác suất xuất hiện của giá trị. | S
+d) Tổng các tần số tương đối: bằng 100%. | Đ
+E: Sửa lại – Ý nghĩa: ước lượng xác suất xuất hiện của giá trị; Biểu đồ: thường dùng hình quạt tròn hoặc cột.
+Q: sa | Mẫu gồm 25 giá trị, giá trị x xuất hiện 6 lần. Tính tần số tương đối của x (%) – chỉ ghi số.
+ANS: 24
+E: 6 : 25 · 100% = 24%.
+Q: sa | Mẫu gồm 20 giá trị, giá trị x xuất hiện 12 lần. Tính tần số tương đối của x (%) – chỉ ghi số.
+ANS: 60
+E: 12 : 20 · 100% = 60%.
+Q: sa | Khảo sát 500 người, 35% chọn sản phẩm A. Có bao nhiêu người chọn A?
+ANS: 175
+E: 500 · 35% = 175.
+Q: sa | Ba giá trị có tần số tương đối 32%, 28%, 15%, giá trị thứ tư chiếm phần còn lại. Tính phần còn lại (%).
+ANS: 25
+E: 100 − 32 − 28 − 15 = 25.
+
 ### Bài 24. Bảng tần số, tần số tương đối ghép nhóm và biểu đồ
+// @soan
+> Hàng trăm số đo chiều cao khác nhau: hãy ghép chúng thành từng nhóm để dễ quan sát.
+MT: Nắm được: bảng tần số ghép nhóm; biểu đồ tần số tương đối ghép nhóm.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bảng tần số ghép nhóm
+- Áp dụng khi số liệu có **nhiều giá trị khác nhau**. Các nhóm thường có độ dài bằng nhau.
+HINH: 9-toan/b24-1.svg | Chiều cao của 40 học sinh lớp 9.
+LT: 2. Biểu đồ tần số tương đối ghép nhóm
+- **Dạng cột** (các cột sát nhau) hoặc **dạng đoạn thẳng** (nối các điểm ứng với giá trị đại diện của mỗi nhóm).
+LT: 3. Ghi nhớ nhanh
+- **Nhóm [a; b)**: gồm các giá trị x thỏa mãn a ≤ x < b.
+- **Tần số ghép nhóm**: số giá trị thuộc nhóm đó.
+- **Tần số tương đối ghép nhóm**: tần số nhóm chia cỡ mẫu, tính theo %.
+- **Biểu đồ dạng đoạn thẳng**: nối các điểm có hoành độ là giá trị đại diện x = (a + b)/2.
+HINH: 9-toan/b24-2.svg | Tóm tắt bằng hình: Nhóm [a; b), Tần số ghép nhóm, Tần số tương đối ghép nhóm, Biểu đồ dạng đoạn thẳng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Theo bảng chiều cao (6; 14; 15; 5), có bao nhiêu phần trăm học sinh cao từ 160 cm trở lên?
+B: (15 + 5)/40 = 50%.
+KQ: 50%.
+GN: Nhóm [a; b): gồm các giá trị x thỏa mãn a ≤ x < b.
+GN: Tần số ghép nhóm: số giá trị thuộc nhóm đó.
+GN: Tần số tương đối ghép nhóm: tần số nhóm chia cỡ mẫu, tính theo %.
+Q: mc | Giá trị 155 thuộc nhóm nào?
+A) [155; 160) *
+B) [150; 155)
+C) cả hai nhóm
+D) [160; 165)
+E: Nhóm [a; b) không chứa b.
+Q: mc | Giá trị đại diện của nhóm [20; 30) là
+A) 20
+B) 25 *
+C) 30
+D) 10
+E: (20 + 30)/2.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Biểu đồ dạng đoạn thẳng | nối các điểm có hoành độ là giá trị đại diện x = (a + b)/2
+2) Nhóm [a; b) | gồm các giá trị x thỏa mãn a ≤ x < b
+3) Tần số ghép nhóm | số giá trị thuộc nhóm đó
+4) Tần số tương đối ghép nhóm | tần số nhóm chia cỡ mẫu, tính theo %
+E: Biểu đồ dạng đoạn thẳng – nối các điểm có hoành độ là giá trị đại diện x = (a + b)/2; Nhóm [a; b) – gồm các giá trị x thỏa mãn a ≤ x < b; Tần số ghép nhóm – số giá trị thuộc nhóm đó; Tần số tương đối ghép nhóm – tần số nhóm chia cỡ mẫu, tính theo %.
+Q: tf | Đúng hay sai?
+a) Tần số tương đối ghép nhóm: nối các điểm có hoành độ là giá trị đại diện x = (a + b)/2. | S
+b) Nhóm [a; b): số giá trị thuộc nhóm đó. | S
+c) Biểu đồ dạng đoạn thẳng: nối các điểm có hoành độ là giá trị đại diện x = (a + b)/2. | Đ
+d) Tần số ghép nhóm: số giá trị thuộc nhóm đó. | Đ
+E: Sửa lại – Tần số tương đối ghép nhóm: tần số nhóm chia cỡ mẫu, tính theo %; Nhóm [a; b): gồm các giá trị x thỏa mãn a ≤ x < b.
+Q: sa | Nhóm [10; 15) có tần số 12 trong mẫu 200 số liệu. Tính tần số tương đối của nhóm (%) – chỉ ghi số.
+ANS: 6
+E: 12/200 = 6%.
+Q: sa | Nhóm [10; 15) có tần số 12 trong mẫu 80 số liệu. Tính tần số tương đối của nhóm (%) – chỉ ghi số.
+ANS: 15
+E: 12/80 = 15%.
+Q: sa | Mẫu có số liệu nhỏ nhất 41, lớn nhất 68, chia thành các nhóm [40; 45), [45; 50), … độ dài 5. Cần ít nhất bao nhiêu nhóm?
+ANS: 6
+E: [40;45), [45;50), [50;55), [55;60), [60;65), [65;70).
+
 ## Chương VIII. Xác suất của biến cố trong một số mô hình xác suất đơn giản
 ### Bài 25. Phép thử ngẫu nhiên và không gian mẫu
+// @soan
+> Trước khi tung đồng xu ta không biết kết quả, nhưng biết mọi kết quả có thể xảy ra.
+MT: Nắm được: phép thử ngẫu nhiên và không gian mẫu; mô tả không gian mẫu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phép thử ngẫu nhiên và không gian mẫu
+- **Ω** là tập hợp tất cả các **kết quả có thể**. Tung đồng xu: Ω = {S; N}.
+LT: 2. Mô tả không gian mẫu
+- Với phép thử gồm hai hành động, lập **bảng** hoặc viết các **cặp** (a; b).
+HINH: 9-toan/b25-1.svg | Không gian mẫu khi tung một đồng xu và gieo một xúc xắc: 12 kết quả.
+LT: 3. Ghi nhớ nhanh
+- **Phép thử ngẫu nhiên**: hoạt động mà ta không thể biết trước kết quả, nhưng biết tất cả kết quả có thể.
+- **Không gian mẫu Ω**: tập hợp tất cả các kết quả có thể của phép thử.
+- **Liệt kê**: có thể dùng bảng hoặc sơ đồ cây.
+- **Gieo hai xúc xắc**: không gian mẫu có 36 phần tử.
+HINH: 9-toan/b25-2.svg | Tóm tắt bằng hình: Phép thử ngẫu nhiên, Không gian mẫu Ω, Liệt kê, Gieo hai xúc xắc.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hộp I có thẻ 1, 2; hộp II có thẻ 3, 4, 5. Rút mỗi hộp một thẻ. Mô tả không gian mẫu.
+B: Ω = {(1; 3), (1; 4), (1; 5), (2; 3), (2; 4), (2; 5)}.
+KQ: Ω có 6 phần tử.
+GN: Phép thử ngẫu nhiên: hoạt động mà ta không thể biết trước kết quả, nhưng biết tất cả kết quả có thể.
+GN: Không gian mẫu Ω: tập hợp tất cả các kết quả có thể của phép thử.
+GN: Liệt kê: có thể dùng bảng hoặc sơ đồ cây.
+Q: mc | Gieo hai con xúc xắc I và II, số phần tử của không gian mẫu là
+A) 12
+B) 6
+C) 18
+D) 36 *
+E: 6·6 = 36.
+Q: mc | Hoạt động nào là phép thử ngẫu nhiên?
+A) Đun nước đến 100°C
+B) Gieo một con xúc xắc *
+C) Tính 2 + 3
+D) Thả hòn đá xuống nước
+E: Không biết trước kết quả.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phép thử ngẫu nhiên | hoạt động mà ta không thể biết trước kết quả, nhưng biết tất cả kết quả có thể
+2) Gieo hai xúc xắc | không gian mẫu có 36 phần tử
+3) Liệt kê | có thể dùng bảng hoặc sơ đồ cây
+4) Không gian mẫu Ω | tập hợp tất cả các kết quả có thể của phép thử
+E: Phép thử ngẫu nhiên – hoạt động mà ta không thể biết trước kết quả, nhưng biết tất cả kết quả có thể; Gieo hai xúc xắc – không gian mẫu có 36 phần tử; Liệt kê – có thể dùng bảng hoặc sơ đồ cây; Không gian mẫu Ω – tập hợp tất cả các kết quả có thể của phép thử.
+Q: tf | Đúng hay sai?
+a) Phép thử ngẫu nhiên: hoạt động mà ta không thể biết trước kết quả, nhưng biết tất cả kết quả có thể. | Đ
+b) Không gian mẫu Ω: không gian mẫu có 36 phần tử. | S
+c) Liệt kê: có thể dùng bảng hoặc sơ đồ cây. | Đ
+d) Gieo hai xúc xắc: có thể dùng bảng hoặc sơ đồ cây. | S
+E: Sửa lại – Không gian mẫu Ω: tập hợp tất cả các kết quả có thể của phép thử; Gieo hai xúc xắc: không gian mẫu có 36 phần tử.
+Q: sa | Túi I có 4 thẻ khác nhau, túi II có 5 thẻ khác nhau. Rút ngẫu nhiên mỗi túi một thẻ. Không gian mẫu có bao nhiêu phần tử?
+ANS: 20
+E: 4 · 5 = 20.
+Q: sa | Túi I có 5 thẻ khác nhau, túi II có 7 thẻ khác nhau. Rút ngẫu nhiên mỗi túi một thẻ. Không gian mẫu có bao nhiêu phần tử?
+ANS: 35
+E: 5 · 7 = 35.
+Q: sa | Chọn ngẫu nhiên 2 bạn từ 3 bạn An, Bình, Chi để trực nhật. Không gian mẫu có bao nhiêu phần tử?
+ANS: 3
+E: {An, Bình}, {An, Chi}, {Bình, Chi}.
+
 ### Bài 26. Xác suất của biến cố liên quan tới phép thử
+// @soan
+> Gieo hai con xúc xắc, tổng bằng 7 có cơ hội cao nhất. Vì sao?
+MT: Nắm được: kết quả thuận lợi; tính xác suất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Kết quả thuận lợi
+- Một kết quả là **thuận lợi** cho biến cố E nếu E xảy ra khi có kết quả đó.
+LT: 2. Tính xác suất
+- Nếu các kết quả có thể **đồng khả năng**: **P(E) = (số kết quả thuận lợi cho E)/(tổng số kết quả có thể)**.
+LT: 3. Ghi nhớ nhanh
+- **Kết quả thuận lợi cho E**: kết quả của phép thử làm cho E xảy ra.
+- **Công thức**: P(E) = n(E)/n(Ω) khi các kết quả đồng khả năng.
+- **Các bước**: mô tả Ω → chỉ ra đồng khả năng → đếm kết quả thuận lợi → tính tỉ số.
+- **Tổng hai xúc xắc bằng 7**: có 6 kết quả thuận lợi, xác suất 1/6.
+HINH: 9-toan/b26-1.svg | Tóm tắt bằng hình: Kết quả thuận lợi cho E, Công thức, Các bước, Tổng hai xúc xắc bằng 7.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Gieo hai xúc xắc cân đối. Tính xác suất tổng số chấm bằng 7.
+B: n(Ω) = 36.
+B: (1;6), (2;5), (3;4), (4;3), (5;2), (6;1): 6 kết quả.
+KQ: 1/6.
+GN: Kết quả thuận lợi cho E: kết quả của phép thử làm cho E xảy ra.
+GN: Công thức: P(E) = n(E)/n(Ω) khi các kết quả đồng khả năng.
+GN: Các bước: mô tả Ω → chỉ ra đồng khả năng → đếm kết quả thuận lợi → tính tỉ số.
+Q: mc | Tung hai đồng xu cân đối. Xác suất có đúng một mặt sấp là
+A) 1/2 *
+B) 1/4
+C) 1/3
+D) 3/4
+E: SN, NS: 2/4.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Các bước | mô tả Ω → chỉ ra đồng khả năng → đếm kết quả thuận lợi → tính tỉ số
+2) Kết quả thuận lợi cho E | kết quả của phép thử làm cho E xảy ra
+3) Công thức | P(E) = n(E)/n(Ω) khi các kết quả đồng khả năng
+4) Tổng hai xúc xắc bằng 7 | có 6 kết quả thuận lợi, xác suất 1/6
+E: Các bước – mô tả Ω → chỉ ra đồng khả năng → đếm kết quả thuận lợi → tính tỉ số; Kết quả thuận lợi cho E – kết quả của phép thử làm cho E xảy ra; Công thức – P(E) = n(E)/n(Ω) khi các kết quả đồng khả năng; Tổng hai xúc xắc bằng 7 – có 6 kết quả thuận lợi, xác suất 1/6.
+Q: tf | Gieo hai con xúc xắc cân đối I và II. Đúng hay sai?
+a) Không gian mẫu có 36 phần tử. | Đ
+b) Xác suất hai mặt giống nhau là 1/6. | Đ
+c) Xác suất tổng bằng 12 là 1/36. | Đ
+d) Xác suất tổng bằng 13 là 1/36. | S
+E: Tổng tối đa là 12.
+Q: sa | Gieo hai con xúc xắc cân đối. Tính xác suất của biến cố “tổng số chấm bằng 5”.
+ANS: 1/9
+E: Có 4 kết quả thuận lợi trong 36: xác suất 1/9.
+Q: sa | Gieo hai con xúc xắc cân đối. Tính xác suất của biến cố “tổng số chấm bằng 11”.
+ANS: 1/18
+E: Có 2 kết quả thuận lợi trong 36: xác suất 1/18.
+Q: sa | Hộp I có thẻ 1, 2, 3; hộp II có thẻ 2, 3, 4. Rút mỗi hộp một thẻ. Tính xác suất hai số bằng nhau.
+ANS: 2/9
+E: (2; 2), (3; 3): 2 trong 9.
+
 ## Chương IX. Đường tròn ngoại tiếp và đường tròn nội tiếp
 ### Bài 27. Góc nội tiếp
+// @soan
+> Ngồi ở đâu trên cùng một cung khán đài, góc nhìn sân khấu đều bằng nhau!
+MT: Nắm được: góc nội tiếp; định lí và hệ quả.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Góc nội tiếp
+- Góc có **đỉnh nằm trên đường tròn**, hai cạnh chứa hai dây cung của đường tròn đó. Cung nằm trong góc là **cung bị chắn**.
+HINH: 9-toan/b27-1.svg | Góc nội tiếp BAC và góc ở tâm BOC cùng chắn cung nhỏ BC.
+LT: 2. Định lí và hệ quả
+- **Số đo góc nội tiếp = ½ số đo cung bị chắn.**
+- Các góc nội tiếp cùng chắn một cung (hoặc hai cung bằng nhau) thì bằng nhau; góc nội tiếp chắn **nửa đường tròn là góc vuông**.
+LT: 3. Ghi nhớ nhanh
+- **Góc nội tiếp**: đỉnh nằm trên đường tròn, hai cạnh chứa hai dây cung.
+- **Số đo góc nội tiếp**: bằng nửa số đo cung bị chắn.
+- **Chắn nửa đường tròn**: góc nội tiếp là góc vuông.
+- **Cùng chắn một cung**: các góc nội tiếp bằng nhau.
+- **Góc nội tiếp và góc ở tâm**: góc nội tiếp (≤ 90°) bằng nửa góc ở tâm cùng chắn một cung.
+HINH: 9-toan/b27-2.svg | Tóm tắt bằng hình: Góc nội tiếp, Số đo góc nội tiếp, Chắn nửa đường tròn, Cùng chắn một cung, Góc nội tiếp và góc ở tâm.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cho A, B, C thuộc (O), góc BOC = 100°, A thuộc cung lớn BC. Tính góc BAC.
+B: sđ cung nhỏ BC = 100°.
+B: Góc BAC = 100° : 2.
+KQ: 50°.
+VD: AB là đường kính của (O), C thuộc (O), góc CAB = 35°. Tính góc ABC.
+B: Góc ACB = 90° (chắn nửa đường tròn).
+B: 90° − 35°.
+KQ: 55°.
+GN: Góc nội tiếp: đỉnh nằm trên đường tròn, hai cạnh chứa hai dây cung.
+GN: Số đo góc nội tiếp: bằng nửa số đo cung bị chắn.
+GN: Chắn nửa đường tròn: góc nội tiếp là góc vuông.
+Q: mc | Góc nội tiếp chắn nửa đường tròn có số đo
+A) 180°
+B) 90° *
+C) 45°
+D) 60°
+E: 180° : 2.
+Q: mc | Hai góc nội tiếp cùng chắn một cung thì
+A) bù nhau
+B) bằng nhau *
+C) phụ nhau
+D) góc này gấp đôi góc kia
+E: Hệ quả định lí góc nội tiếp.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cùng chắn một cung | các góc nội tiếp bằng nhau
+2) Số đo góc nội tiếp | bằng nửa số đo cung bị chắn
+3) Góc nội tiếp | đỉnh nằm trên đường tròn, hai cạnh chứa hai dây cung
+4) Chắn nửa đường tròn | góc nội tiếp là góc vuông
+5) Góc nội tiếp và góc ở tâm | góc nội tiếp (≤ 90°) bằng nửa góc ở tâm cùng chắn một cung
+E: Cùng chắn một cung – các góc nội tiếp bằng nhau; Số đo góc nội tiếp – bằng nửa số đo cung bị chắn; Góc nội tiếp – đỉnh nằm trên đường tròn, hai cạnh chứa hai dây cung; Chắn nửa đường tròn – góc nội tiếp là góc vuông; Góc nội tiếp và góc ở tâm – góc nội tiếp (≤ 90°) bằng nửa góc ở tâm cùng chắn một cung.
+Q: tf | Đúng hay sai?
+a) Số đo góc nội tiếp: đỉnh nằm trên đường tròn, hai cạnh chứa hai dây cung. | S
+b) Cùng chắn một cung: các góc nội tiếp bằng nhau. | Đ
+c) Góc nội tiếp và góc ở tâm: các góc nội tiếp bằng nhau. | S
+d) Góc nội tiếp: đỉnh nằm trên đường tròn, hai cạnh chứa hai dây cung. | Đ
+E: Sửa lại – Số đo góc nội tiếp: bằng nửa số đo cung bị chắn; Góc nội tiếp và góc ở tâm: góc nội tiếp (≤ 90°) bằng nửa góc ở tâm cùng chắn một cung.
+Q: sa | Góc nội tiếp BAC chắn cung BC có số đo 164°. Tính góc BAC (độ).
+ANS: 82
+E: 164° : 2 = 82°.
+Q: sa | Góc nội tiếp BAC chắn cung BC có số đo 42°. Tính góc BAC (độ).
+ANS: 21
+E: 42° : 2 = 21°.
+Q: sa | Góc nội tiếp ABC bằng 40°, góc ở tâm AOC cùng chắn cung nhỏ AC bằng bao nhiêu độ?
+ANS: 80
+E: 2 · 40° = 80°.
+
 ### Bài 28. Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác
+// @soan
+> Vẽ một đường tròn qua ba đỉnh tam giác, một đường tròn chạm cả ba cạnh – tâm ở đâu?
+MT: Nắm được: đường tròn ngoại tiếp; đường tròn nội tiếp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đường tròn ngoại tiếp
+- Tâm là giao điểm **ba đường trung trực**, cách đều ba đỉnh. Tam giác vuông: **R = cạnh huyền/2**. Tam giác đều cạnh a: **R = (√3/3)a**.
+HINH: 9-toan/b28-1.svg | Đường tròn (O) ngoại tiếp tam giác ABC: OA = OB = OC.
+LT: 2. Đường tròn nội tiếp
+- Tâm là giao điểm **ba đường phân giác**, cách đều ba cạnh. Tam giác đều cạnh a: **r = (√3/6)a**.
+HINH: 9-toan/b28-2.svg | Đường tròn (I) nội tiếp tam giác ABC tiếp xúc với cả ba cạnh.
+LT: 3. Ghi nhớ nhanh
+- **Đường tròn ngoại tiếp tam giác**: đi qua ba đỉnh; tâm là giao điểm ba đường trung trực.
+- **Đường tròn nội tiếp tam giác**: tiếp xúc với ba cạnh; tâm là giao điểm ba đường phân giác.
+- **Tam giác vuông**: tâm ngoại tiếp là trung điểm cạnh huyền, R = nửa cạnh huyền.
+- **Tam giác đều cạnh a**: R = a√3/3, r = a√3/6.
+HINH: 9-toan/b28-3.svg | Tóm tắt bằng hình: Đường tròn ngoại tiếp tam giác, Đường tròn nội tiếp tam giác, Tam giác vuông, Tam giác đều cạnh a.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: △ABC vuông tại A, AB = 6 cm, AC = 8 cm. Tính bán kính đường tròn ngoại tiếp và nội tiếp.
+B: BC = 10 cm, R = 5 cm.
+B: S = 24 = ½(6 + 8 + 10)·r ⇒ 24 = 12r.
+KQ: R = 5 cm; r = 2 cm.
+GN: Đường tròn ngoại tiếp tam giác: đi qua ba đỉnh; tâm là giao điểm ba đường trung trực.
+GN: Đường tròn nội tiếp tam giác: tiếp xúc với ba cạnh; tâm là giao điểm ba đường phân giác.
+GN: Tam giác vuông: tâm ngoại tiếp là trung điểm cạnh huyền, R = nửa cạnh huyền.
+Q: mc | Tâm đường tròn nội tiếp tam giác là giao điểm của ba đường
+A) trung trực
+B) trung tuyến
+C) cao
+D) phân giác *
+E: Cách đều ba cạnh.
+Q: mc | Tam giác đều cạnh 6 cm có bán kính đường tròn ngoại tiếp là
+A) √3 cm
+B) 3√3 cm
+C) 2√3 cm *
+D) 6√3 cm
+E: 6√3/3 = 2√3.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đường tròn nội tiếp tam giác | tiếp xúc với ba cạnh; tâm là giao điểm ba đường phân giác
+2) Tam giác đều cạnh a | R = a√3/3, r = a√3/6
+3) Đường tròn ngoại tiếp tam giác | đi qua ba đỉnh; tâm là giao điểm ba đường trung trực
+4) Tam giác vuông | tâm ngoại tiếp là trung điểm cạnh huyền, R = nửa cạnh huyền
+E: Đường tròn nội tiếp tam giác – tiếp xúc với ba cạnh; tâm là giao điểm ba đường phân giác; Tam giác đều cạnh a – R = a√3/3, r = a√3/6; Đường tròn ngoại tiếp tam giác – đi qua ba đỉnh; tâm là giao điểm ba đường trung trực; Tam giác vuông – tâm ngoại tiếp là trung điểm cạnh huyền, R = nửa cạnh huyền.
+Q: tf | Đúng hay sai?
+a) Đường tròn ngoại tiếp tam giác: tâm ngoại tiếp là trung điểm cạnh huyền, R = nửa cạnh huyền. | S
+b) Đường tròn nội tiếp tam giác: đi qua ba đỉnh; tâm là giao điểm ba đường trung trực. | S
+c) Tam giác vuông: tâm ngoại tiếp là trung điểm cạnh huyền, R = nửa cạnh huyền. | Đ
+d) Tam giác đều cạnh a: R = a√3/3, r = a√3/6. | Đ
+E: Sửa lại – Đường tròn ngoại tiếp tam giác: đi qua ba đỉnh; tâm là giao điểm ba đường trung trực; Đường tròn nội tiếp tam giác: tiếp xúc với ba cạnh; tâm là giao điểm ba đường phân giác.
+Q: sa | Tam giác vuông có hai cạnh góc vuông 24 cm, 32 cm. Tính bán kính đường tròn ngoại tiếp (cm).
+ANS: 20
+E: Cạnh huyền 40 cm, R = 20 cm.
+Q: sa | Tam giác vuông có hai cạnh góc vuông 20 cm, 48 cm. Tính bán kính đường tròn ngoại tiếp (cm).
+ANS: 26
+E: Cạnh huyền 52 cm, R = 26 cm.
+Q: sa | Tam giác đều có bán kính đường tròn ngoại tiếp 8 cm. Tính bán kính đường tròn nội tiếp (cm).
+ANS: 4
+E: r = R/2 = 4.
+
 ### Bài 29. Tứ giác nội tiếp
+// @soan
+> Bốn đỉnh cùng nằm trên một đường tròn: khi nào điều đó xảy ra với tứ giác?
+MT: Nắm được: tứ giác nội tiếp; hình chữ nhật, hình vuông nội tiếp.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tứ giác nội tiếp
+- Tứ giác có **bốn đỉnh nằm trên một đường tròn**. Trong tứ giác nội tiếp, **tổng số đo hai góc đối nhau bằng 180°**.
+HINH: 9-toan/b29-1.svg | Tứ giác ABCD nội tiếp (O): góc A + góc C = góc B + góc D = 180°.
+LT: 2. Hình chữ nhật, hình vuông nội tiếp
+- Tâm là **giao điểm hai đường chéo**, bán kính bằng **nửa đường chéo**. Hình vuông cạnh a: R = a√2/2.
+LT: 3. Ghi nhớ nhanh
+- **Tứ giác nội tiếp**: bốn đỉnh cùng nằm trên một đường tròn.
+- **Tính chất**: tổng hai góc đối bằng 180°.
+- **Hình chữ nhật, hình vuông**: luôn nội tiếp, tâm là giao điểm hai đường chéo.
+- **Bán kính**: R bằng nửa đường chéo hình chữ nhật, hình vuông.
+HINH: 9-toan/b29-2.svg | Tóm tắt bằng hình: Tứ giác nội tiếp, Tính chất, Hình chữ nhật, hình vuông, Bán kính.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tứ giác ABCD nội tiếp, góc A = 80°, góc B = 110°. Tính góc C, góc D.
+B: C = 180° − 80°; D = 180° − 110°.
+KQ: 100° và 70°.
+VD: Cho △ABC nhọn, các đường cao BD, CE. Chứng minh bốn điểm B, C, D, E cùng thuộc một đường tròn.
+B: △BEC vuông tại E, △BDC vuông tại D, cùng cạnh huyền BC.
+B: Gọi M là trung điểm BC: ME = MD = MB = MC.
+KQ: B, C, D, E thuộc đường tròn tâm M, đường kính BC.
+GN: Tứ giác nội tiếp: bốn đỉnh cùng nằm trên một đường tròn.
+GN: Tính chất: tổng hai góc đối bằng 180°.
+GN: Hình chữ nhật, hình vuông: luôn nội tiếp, tâm là giao điểm hai đường chéo.
+Q: mc | Hình nào luôn nội tiếp được một đường tròn?
+A) Hình thoi
+B) Hình chữ nhật *
+C) Hình bình hành
+D) Hình thang
+E: Bốn đỉnh cách đều giao điểm hai đường chéo.
+Q: mc | Tứ giác ABCD nội tiếp có góc A = 2·góc C. Góc C bằng
+A) 120°
+B) 90°
+C) 60° *
+D) 45°
+E: 3·góc C = 180°.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tứ giác nội tiếp | bốn đỉnh cùng nằm trên một đường tròn
+2) Bán kính | R bằng nửa đường chéo hình chữ nhật, hình vuông
+3) Tính chất | tổng hai góc đối bằng 180°
+4) Hình chữ nhật, hình vuông | luôn nội tiếp, tâm là giao điểm hai đường chéo
+E: Tứ giác nội tiếp – bốn đỉnh cùng nằm trên một đường tròn; Bán kính – R bằng nửa đường chéo hình chữ nhật, hình vuông; Tính chất – tổng hai góc đối bằng 180°; Hình chữ nhật, hình vuông – luôn nội tiếp, tâm là giao điểm hai đường chéo.
+Q: tf | Đúng hay sai?
+a) Tính chất: tổng hai góc đối bằng 180°. | Đ
+b) Bán kính: tổng hai góc đối bằng 180°. | S
+c) Hình chữ nhật, hình vuông: luôn nội tiếp, tâm là giao điểm hai đường chéo. | Đ
+d) Tứ giác nội tiếp: tổng hai góc đối bằng 180°. | S
+E: Sửa lại – Bán kính: R bằng nửa đường chéo hình chữ nhật, hình vuông; Tứ giác nội tiếp: bốn đỉnh cùng nằm trên một đường tròn.
+Q: sa | Tứ giác MNPQ nội tiếp đường tròn, góc M = 122°. Tính góc P (độ).
+ANS: 58
+E: Hai góc đối có tổng 180°: 58°.
+Q: sa | Tứ giác MNPQ nội tiếp đường tròn, góc M = 102°. Tính góc P (độ).
+ANS: 78
+E: Hai góc đối có tổng 180°: 78°.
+Q: sa | Hình chữ nhật có hai cạnh 12 cm và 16 cm nội tiếp đường tròn bán kính bao nhiêu xăng-ti-mét?
+ANS: 10
+E: Đường chéo 20 cm nên R = 10 cm.
+
 ### Bài 30. Đa giác đều
+// @soan
+> Tổ ong, đồng xu nhiều cạnh, viên gạch lát: đa giác đều và phép quay.
+MT: Nắm được: đa giác đều; phép quay.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đa giác đều
+- Các cạnh bằng nhau, các góc bằng nhau; các đỉnh cùng nằm trên một đường tròn. Mỗi góc của n-giác đều bằng **(n − 2)·180°/n**.
+HINH: 9-toan/b30-1.svg | Lục giác đều nội tiếp đường tròn, góc AOB = 60°.
+LT: 2. Phép quay
+- Phép quay thuận chiều (ngược chiều) α° tâm O biến điểm M thành điểm M' sao cho OM' = OM và góc MOM' = α°.
+LT: 3. Ghi nhớ nhanh
+- **Đa giác đều**: đa giác lồi có tất cả cạnh bằng nhau, tất cả góc bằng nhau.
+- **Góc của n-giác đều**: (n − 2)·180°/n.
+- **Tâm đa giác đều**: điểm cách đều các đỉnh.
+- **Phép quay**: quay quanh tâm O góc α giữ nguyên khoảng cách đến O.
+- **Phép quay giữ nguyên n-giác đều**: các góc k·360°/n.
+HINH: 9-toan/b30-2.svg | Tóm tắt bằng hình: Đa giác đều, Góc của n-giác đều, Tâm đa giác đều, Phép quay, Phép quay giữ nguyên n-giác đều.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tính mỗi góc của ngũ giác đều.
+B: (5 − 2)·180° : 5 = 540° : 5.
+KQ: 108°.
+VD: Nêu các phép quay tâm O giữ nguyên hình vuông ABCD.
+B: 360° : 4 = 90°.
+KQ: Các phép quay 90°, 180°, 270°, 360° (thuận hoặc ngược chiều).
+GN: Đa giác đều: đa giác lồi có tất cả cạnh bằng nhau, tất cả góc bằng nhau.
+GN: Góc của n-giác đều: (n − 2)·180°/n.
+GN: Tâm đa giác đều: điểm cách đều các đỉnh.
+Q: mc | Phép quay nào giữ nguyên tam giác đều tâm O?
+A) 90°
+B) 60°
+C) 120° *
+D) 45°
+E: 360° : 3 = 120°.
+Q: mc | Lục giác đều nội tiếp (O; R) có cạnh bằng
+A) R√2
+B) R√3
+C) R *
+D) 2R
+E: Các tam giác tạo bởi tâm và hai đỉnh kề là tam giác đều.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đa giác đều | đa giác lồi có tất cả cạnh bằng nhau, tất cả góc bằng nhau
+2) Phép quay giữ nguyên n-giác đều | các góc k·360°/n
+3) Góc của n-giác đều | (n − 2)·180°/n
+4) Phép quay | quay quanh tâm O góc α giữ nguyên khoảng cách đến O
+5) Tâm đa giác đều | điểm cách đều các đỉnh
+E: Đa giác đều – đa giác lồi có tất cả cạnh bằng nhau, tất cả góc bằng nhau; Phép quay giữ nguyên n-giác đều – các góc k·360°/n; Góc của n-giác đều – (n − 2)·180°/n; Phép quay – quay quanh tâm O góc α giữ nguyên khoảng cách đến O; Tâm đa giác đều – điểm cách đều các đỉnh.
+Q: tf | Đúng hay sai?
+a) Tâm đa giác đều: quay quanh tâm O góc α giữ nguyên khoảng cách đến O. | S
+b) Phép quay giữ nguyên n-giác đều: các góc k·360°/n. | Đ
+c) Góc của n-giác đều: (n − 2)·180°/n. | Đ
+d) Phép quay: đa giác lồi có tất cả cạnh bằng nhau, tất cả góc bằng nhau. | S
+E: Sửa lại – Tâm đa giác đều: điểm cách đều các đỉnh; Phép quay: quay quanh tâm O góc α giữ nguyên khoảng cách đến O.
+Q: sa | Mỗi góc của đa giác đều 6 cạnh bằng bao nhiêu độ?
+ANS: 120
+E: (6 − 2) · 180° : 6 = 120°.
+Q: sa | Mỗi góc của đa giác đều 15 cạnh bằng bao nhiêu độ?
+ANS: 156
+E: (15 − 2) · 180° : 15 = 156°.
+Q: sa | Đa giác đều có mỗi góc bằng 135° thì có bao nhiêu cạnh?
+ANS: 8
+E: (n − 2)·180 = 135n ⇒ 45n = 360 ⇒ n = 8.
+
 ## Chương X. Một số hình khối trong thực tiễn
 ### Bài 31. Hình trụ và hình nón
+// @soan
+> Lon nước ngọt là hình trụ, nón lá là hình nón. Cần bao nhiêu vật liệu để làm chúng?
+MT: Nắm được: hình trụ; hình nón.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hình trụ
+- Bán kính đáy r, chiều cao h: **Sxq = 2πrh; V = πr²h**; toàn phần = Sxq + 2πr².
+HINH: 9-toan/b31-1.svg | Hình trụ: hai đáy là hai hình tròn bằng nhau, chiều cao h.
+LT: 2. Hình nón
+- Bán kính đáy r, đường sinh l, chiều cao h: **l² = h² + r²; Sxq = πrl; V = ⅓πr²h**.
+HINH: 9-toan/b31-2.svg | Mặt cắt qua trục của hình nón: đường sinh l, chiều cao h, bán kính đáy r.
+LT: 3. Ghi nhớ nhanh
+- **Hình trụ**: quay hình chữ nhật một vòng quanh một cạnh cố định.
+- **Hình nón**: quay tam giác vuông một vòng quanh một cạnh góc vuông.
+- **Diện tích xung quanh hình trụ**: Sxq = 2πrh.
+- **Thể tích hình trụ**: V = πr²h.
+- **Diện tích xung quanh hình nón**: Sxq = πrl (l: đường sinh).
+- **Thể tích hình nón**: V = ⅓πr²h.
+HINH: 9-toan/b31-3.svg | Tóm tắt bằng hình: Hình trụ, Hình nón, Diện tích xung quanh hình trụ, Thể tích hình trụ, Diện tích xung quanh hình nón, Thể tích hình nón.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hình nón có r = 6 cm, h = 8 cm. Tính l, Sxq, V.
+B: l = √(64 + 36) = 10 (cm).
+B: Sxq = π·6·10 = 60π (cm²); V = ⅓π·36·8 = 96π (cm³).
+KQ: 10 cm; 60π cm²; 96π cm³.
+GN: Hình trụ: quay hình chữ nhật một vòng quanh một cạnh cố định.
+GN: Hình nón: quay tam giác vuông một vòng quanh một cạnh góc vuông.
+GN: Diện tích xung quanh hình trụ: Sxq = 2πrh.
+Q: mc | Hình nón và hình trụ cùng bán kính đáy, cùng chiều cao. Thể tích hình trụ gấp mấy lần hình nón?
+A) 2 lần
+B) 1/3 lần
+C) 3 lần *
+D) 6 lần
+E: V trụ = πr²h, V nón = ⅓πr²h.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Diện tích xung quanh hình trụ | Sxq = 2πrh
+2) Thể tích hình trụ | V = πr²h
+3) Hình nón | quay tam giác vuông một vòng quanh một cạnh góc vuông
+4) Diện tích xung quanh hình nón | Sxq = πrl (l: đường sinh)
+5) Hình trụ | quay hình chữ nhật một vòng quanh một cạnh cố định
+E: Diện tích xung quanh hình trụ – Sxq = 2πrh; Thể tích hình trụ – V = πr²h; Hình nón – quay tam giác vuông một vòng quanh một cạnh góc vuông; Diện tích xung quanh hình nón – Sxq = πrl (l: đường sinh); Hình trụ – quay hình chữ nhật một vòng quanh một cạnh cố định.
+Q: tf | Đúng hay sai?
+a) Hình trụ: V = ⅓πr²h. | S
+b) Thể tích hình nón: V = ⅓πr²h. | Đ
+c) Thể tích hình trụ: Sxq = 2πrh. | S
+d) Diện tích xung quanh hình trụ: Sxq = 2πrh. | Đ
+E: Sửa lại – Hình trụ: quay hình chữ nhật một vòng quanh một cạnh cố định; Thể tích hình trụ: V = πr²h.
+Q: sa | Hình trụ có bán kính đáy 5 cm, chiều cao 5 cm có thể tích kπ (cm³). Tìm k.
+ANS: 125
+E: 5² · 5 = 125.
+Q: sa | Hình trụ có bán kính đáy 5 cm, chiều cao 11 cm có diện tích xung quanh kπ (cm²). Tìm k.
+ANS: 110
+E: 2 · 5 · 11 = 110.
+Q: sa | Hình nón có bán kính đáy 3 cm, chiều cao 9 cm có thể tích kπ (cm³). Tìm k.
+ANS: 27
+E: 1/3 · 9 · 9 = 27.
+
 ### Bài 32. Hình cầu
+// @soan
+> Quả bóng, viên bi, Trái Đất – hình cầu tròn trịa từ mọi phía.
+MT: Nắm được: hình cầu, mặt cầu; công thức.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hình cầu, mặt cầu
+- Tâm O, bán kính R. Mặt phẳng cắt hình cầu theo **hình tròn**; nếu đi qua tâm được **hình tròn lớn** bán kính R.
+HINH: 9-toan/b32-1.svg | Hình cầu với đường tròn lớn.
+LT: 2. Công thức
+- **S = 4πR²**; **V = (4/3)πR³**.
+LT: 3. Ghi nhớ nhanh
+- **Hình cầu**: quay nửa hình tròn một vòng quanh đường kính cố định.
+- **Diện tích mặt cầu**: S = 4πR².
+- **Thể tích hình cầu**: V = 4πR³/3.
+- **Mặt cắt**: mặt phẳng cắt hình cầu theo một hình tròn.
+HINH: 9-toan/b32-2.svg | Tóm tắt bằng hình: Hình cầu, Diện tích mặt cầu, Thể tích hình cầu, Mặt cắt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Quả bóng có đường kính 24 cm. Tính diện tích bề mặt và thể tích.
+B: R = 12 cm.
+B: S = 4π·144 = 576π (cm²); V = 4/3·π·1728 = 2304π (cm³).
+KQ: 576π cm²; 2304π cm³.
+GN: Hình cầu: quay nửa hình tròn một vòng quanh đường kính cố định.
+GN: Diện tích mặt cầu: S = 4πR².
+GN: Thể tích hình cầu: V = 4πR³/3.
+Q: mc | Nếu bán kính hình cầu tăng 2 lần thì thể tích tăng
+A) 2 lần
+B) 4 lần
+C) 8 lần *
+D) 6 lần
+E: 2³ = 8.
+Q: mc | Diện tích mặt cầu bán kính R là
+A) πR²
+B) 2πR²
+C) 4πR² *
+D) 4πR³/3
+E: Công thức.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hình cầu | quay nửa hình tròn một vòng quanh đường kính cố định
+2) Mặt cắt | mặt phẳng cắt hình cầu theo một hình tròn
+3) Thể tích hình cầu | V = 4πR³/3
+4) Diện tích mặt cầu | S = 4πR²
+E: Hình cầu – quay nửa hình tròn một vòng quanh đường kính cố định; Mặt cắt – mặt phẳng cắt hình cầu theo một hình tròn; Thể tích hình cầu – V = 4πR³/3; Diện tích mặt cầu – S = 4πR².
+Q: tf | Đúng hay sai?
+a) Mặt cắt: S = 4πR². | S
+b) Thể tích hình cầu: quay nửa hình tròn một vòng quanh đường kính cố định. | S
+c) Diện tích mặt cầu: S = 4πR². | Đ
+d) Hình cầu: quay nửa hình tròn một vòng quanh đường kính cố định. | Đ
+E: Sửa lại – Mặt cắt: mặt phẳng cắt hình cầu theo một hình tròn; Thể tích hình cầu: V = 4πR³/3.
+Q: sa | Mặt cầu bán kính 12 cm có diện tích kπ (cm²). Tìm k.
+ANS: 576
+E: 4 · 144 = 576.
+Q: sa | Hình cầu bán kính 3 cm có thể tích kπ (cm³). Tìm k.
+ANS: 36
+E: 4/3 · 27 = 36.
+Q: sa | Hình cầu bán kính 6 cm có thể tích kπ (cm³). Tìm k.
+ANS: 288
+E: 4/3 · 216 = 288.
+Q: sa | Mặt cầu có diện tích 100π cm². Tính bán kính (cm).
+ANS: 5
+E: 4R² = 100 ⇒ R² = 25 ⇒ R = 5.

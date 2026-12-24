@@ -52,7 +52,7 @@ def dothi(fs, x0, x1, y0, y1, diem=(), chu=None, doc=()):
             x = x0 + (x1 - x0) * i / 400
             try: y = eval(f, {'__builtins__': {}}, dict(M, x=x, abs=abs))
             except Exception: y = None
-            if y is None or y > y1 + .3 or y < y0 - .3:
+            if y is None or isinstance(y, complex) or y > y1 + 1e-9 or y < y0 - 1e-9:
                 if len(tr) > 1: P.append(tr)
                 tr = []
             else: tr.append((px(x), min(12 + H, max(12, py(y)))))
@@ -80,7 +80,8 @@ def hinhve(ds, h=230):
         elif k == 'g':
             a = math.radians(d[3]); u, v = (math.cos(a) * 14, -math.sin(a) * 14), (math.cos(a + math.pi / 2) * 14, -math.sin(a + math.pi / 2) * 14); s.da([(d[1] + u[0], d[2] + u[1]), (d[1] + u[0] + v[0], d[2] + u[1] + v[1]), (d[1] + v[0], d[2] + v[1])], v=X['do'], d=2.2, mo=True)
     return s
-P2 = lambda t: t.replace('；', ';')
+cc = lambda t: re.split(r';(?! )', t)  # dấu ; có dấu cách theo sau là chữ thường, không ngăn phương án
+P2 = lambda t: re.sub('；(?! )', '; ', t).replace('；', ';')
 from fractions import Fraction as PS
 from math import *
 def so(v, ngoac=False):
@@ -89,6 +90,10 @@ def so(v, ngoac=False):
     elif isinstance(v, float): s = ('%.4f' % v).rstrip('0').rstrip('.').replace('.', ',')
     else: s = fmt(v).replace('−', '-')
     s = s.replace('-', '−'); return '(%s)' % s if ngoac and (v < 0 or '/' in s) else s
+def tinh(x, G, E):
+    try: c = compile(x.strip(), 'x', 'eval')
+    except SyntaxError: return x  # phương án bằng chữ
+    return so(eval(c, G, E))
 def sinh(m, tn):
     """Y/Z n|biến|đề|đáp án|giải thích: sinh câu hỏi có đáp án do máy tính. Biến: a:-9..9 ; b:2,3,5 ; c:=a*b ; ?điều kiện. Trong đề: {biểu thức} hoặc {(biểu thức)} (thêm ngoặc khi âm)"""
     n, bien, de, da, gt = m.split('|'); kq, seen = [], set(); G = dict(globals())
@@ -107,7 +112,7 @@ def sinh(m, tn):
         cau = th(de, E); 
         if cau in seen: continue
         if tn:
-            o = [th(x, E) if '{' in x else so(eval(x, G, E)) for x in da.split(';')]
+            o = [th(x, E) if '{' in x else tinh(x, G, E) for x in cc(da)]
             if len(set(o)) < len(o): continue
             kq.append(mc(cau, o[0], o[1:], th(gt, E)))
         else:
@@ -123,15 +128,15 @@ KT = [0]
 def kiem(a, i, m):
     if len(a) > i and a[i].strip(): KT[0] += 1; assert eval(a[i], globals()), 'KIỂM SAI: ' + m
 def lam(d, ten):
-    K = [tuple(P2(y) for y in x.split('~' if '~' in d['K'][0] else '=', 2)) for x in d['K'][0].split(';')] if 'K' in d else []; ck = lambda i: K[i]; lt = []; hin = {}
+    K = [tuple(P2(y) for y in x.split('~' if '~' in d['K'][0] else '=', 2)) for x in cc(d['K'][0])] if 'K' in d else []; ck = lambda i: K[i]; lt = []; hin = {}
     for i, l in d.get('D', []): c, t = l.rsplit('|', 1); hin.setdefault(i, []).append((eval(c, globals()), t))
     if K: kf = (the(K), 'Tóm tắt bằng hình: %s.' % ', '.join(k[0] for k in K[:6]))
     LL = [x.split('::') for x in d.get('L', [])]
     for i, x in enumerate(LL): lt.append((x[0], x[1].split('//'), hin.get(i, []) + hin.get(-1, []) * (i == 0)))
     if K: lt.append(('Ghi nhớ nhanh', ['**%s**: %s.' % (k[0], k[1]) for k in K], [kf]))
-    if d.get('O'): o = d['O'][0].split('|'); b = [P2(x) for x in o[1].split(';')]; lt[0][2].append((qtrinh(b), '%s.' % o[0].rstrip(':.')))
+    if d.get('O'): o = d['O'][0].split('|'); b = [P2(x) for x in cc(o[1])]; lt[0][2].append((qtrinh(b), '%s.' % o[0].rstrip(':.')))
     qs = []; ten_ = lambda k: k[0]
-    for m in d.get('M', []): a = m.split('|'); kiem(a, 3, m); o = [P2(x) for x in a[1].split(';')]; qs.append(mc(a[0], o[0], o[1:], a[2]))
+    for m in d.get('M', []): a = m.split('|'); kiem(a, 3, m); o = [P2(x) for x in cc(a[1])]; qs.append(mc(a[0], o[0], o[1:], a[2]))
     if len(K) >= 4:
         k = R.sample(K, min(5, len(K))); qs.append(match('Nối mỗi ý ở cột A với một ý ở cột B:', [(x[0], x[1]) for x in k], '; '.join('%s – %s' % (x[0], x[1]) for x in k) + '.'))
         if 'X' not in d:
@@ -140,11 +145,11 @@ def lam(d, ten):
                 if v: ys.append(('%s: %s.' % (x[0], x[1]), True))
                 else: z = R.choice([y for y in K if y != x]); ys.append(('%s: %s.' % (x[0], z[1]), False)); su.append('%s: %s' % (x[0], x[1]))
             qs.append(tf('Đúng hay sai?', ys, 'Sửa lại – ' + '; '.join(su) + '.'))
-    for m in d.get('X', []): a = m.split('|'); qs.append(tf(a[0], [(P2(x)[:-2].strip(), x.endswith('+Đ')) for x in a[1].split(';')], a[2]))
+    for m in d.get('X', []): a = m.split('|'); qs.append(tf(a[0], [(P2(x)[:-2].strip(), x.endswith('+Đ')) for x in cc(a[1])], a[2]))
     for m in d.get('Z', []): qs += sinh(m, True)
     for m in d.get('Y', []): qs += sinh(m, False)
     for m in d.get('S', []): a = m.split('|'); kiem(a, 3, m); qs.append(sa(a[0], [x.strip() for x in a[1].split(' / ')], a[2]))
-    for m in d.get('O', []): a = m.split('|'); qs.append(ord_('Sắp xếp theo đúng thứ tự – %s' % a[0], [P2(x) for x in a[1].split(';')], a[2] if len(a) > 2 else 'Theo đúng trình tự trong bài.'))
+    for m in d.get('O', []): a = m.split('|'); qs.append(ord_('Sắp xếp theo đúng thứ tự – %s' % a[0], [P2(x) for x in cc(a[1])], a[2] if len(a) > 2 else 'Theo đúng trình tự trong bài.'))
     [kiem(x.split('|'), 3, x) for x in d.get('V', []) + d.get('X', [])]; vd = [(a[0], a[1].split('//'), a[2]) for a in (x.split('|') for x in d.get('V', []))]
     db = [('Dạng %d. %s' % (i + 1, a[0]), a[1].split('//')) for i, a in enumerate(x.split('|') for x in d.get('W', []))]
     if not db: db = [('Dạng 1. Nhận biết, ghi nhớ kiến thức', ['Đọc kĩ câu hỏi, gạch chân từ khóa.', 'Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.']), ('Dạng 2. Vận dụng, giải thích hiện tượng thực tế', ['Xác định hiện tượng liên quan đến kiến thức nào của bài.', 'Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.'])]

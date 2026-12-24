@@ -1,0 +1,407 @@
+F 7-toan
+B 1|Các số 5; −0,5; 1 2/3 đều viết được dưới dạng phân số. Chúng được gọi chung là số hữu tỉ.
+K Số hữu tỉ~viết được dưới dạng a/b với a, b ∈ ℤ, b ≠ 0~➗;Tập hợp số hữu tỉ~kí hiệu là ℚ~🔤;Số đối của a/b~là −a/b, cách đều gốc O trên trục số~↔️;So sánh số hữu tỉ~viết dưới dạng phân số hoặc số thập phân rồi so sánh~⚖️
+L Khái niệm số hữu tỉ::Số hữu tỉ là số viết được dưới dạng **a/b, a, b ∈ ℤ, b ≠ 0**. ℕ ⊂ ℤ ⊂ ℚ.//Số đối của số hữu tỉ m là **−m**.
+L Biểu diễn và so sánh::Trên trục số nằm ngang, a < b thì điểm a nằm **bên trái** điểm b.//Số hữu tỉ âm < 0 < số hữu tỉ dương.
+D tia(-2,2,.5,(-1.5,1),nhan=lambda v:{-1.5:'−3/2',-.5:'−1/2',.5:'1/2',1.5:'3/2'}.get(v,str(int(v)).replace('-','−')))|Điểm −3/2 nằm bên trái điểm 1 nên −3/2 < 1.
+W Nhận biết số hữu tỉ|Viết số đã cho dưới dạng a/b (a, b ∈ ℤ, b ≠ 0).
+W So sánh hai số hữu tỉ|Viết về cùng mẫu dương hoặc số thập phân.//Có thể so sánh qua số trung gian 0; 1; −1.
+V So sánh −0,75 và −5/6.|−0,75 = −3/4 = −9/12; −5/6 = −10/12.//−9 > −10.|−0,75 > −5/6.|PS(-3,4)>PS(-5,6)
+V Viết số hữu tỉ −1,25 dưới dạng phân số tối giản.|−1,25 = −125/100, chia cả tử và mẫu cho 25.|−5/4.|PS(-125,100)==PS(-5,4)
+M Khẳng định nào sai?|3/0 ∈ ℚ;−7 ∈ ℚ;0,3 ∈ ℚ;0 ∈ ℤ|3/0 không có nghĩa vì mẫu bằng 0.
+M Số hữu tỉ nào nhỏ nhất?|−7/4;−3/2;−1;0|−1,75 < −1,5 < −1 < 0.|PS(-7,4)<PS(-3,2)
+Z 1|a:3..9 ; b:2..7 ; ?gcd(a,b)==1 and a!=b|Số đối của −{a}/{b} là|{PS(a,b)};−{a}/{b};{PS(b,a)};−{PS(b,a)}|Số đối của −{a}/{b} là {PS(a,b)} vì tổng của chúng bằng 0.
+Y 1|a:-19..19 ; ?a!=0 and a%2!=0|Viết số hữu tỉ {a/4} dưới dạng phân số tối giản.|PS(a,4)|{a/4} = {a*25}/100 = {PS(a,4)}.
+S Có bao nhiêu số nguyên x thỏa mãn −5/2 < x < 7/3?|5|−2,5 < x < 2,33…: x ∈ {−2; −1; 0; 1; 2}.
+B 2|Bốn phép tính với số hữu tỉ: hãy viết chúng dưới dạng phân số rồi tính như lớp 6.
+K Cộng, trừ~quy đồng mẫu rồi cộng, trừ tử~➕;Nhân~(a/b)·(c/d) = ac/(bd)~✖️;Chia~(a/b) : (c/d) = (a/b)·(d/c), c ≠ 0~➗;Phân phối~a(b + c) = ab + ac~🔗
+L Cộng và trừ::Viết hai số dưới dạng phân số (hoặc số thập phân) rồi cộng, trừ. Phép cộng có tính **giao hoán, kết hợp**.
+L Nhân và chia::Nhân tử với tử, mẫu với mẫu; chia là nhân với **nghịch đảo**. Phép nhân có tính giao hoán, kết hợp, **phân phối**.
+W Tính hợp lí|Nhóm các số có tổng là số nguyên.//Đặt thừa số chung.
+V Tính 0,75 − (−5/6).|0,75 = 3/4.//3/4 + 5/6 = 9/12 + 10/12.|19/12.|PS(3,4)+PS(5,6)==PS(19,12)
+V Tính hợp lí: 7/6·(−8/13) + 7/6·(−5/13).|= 7/6·(−8/13 − 5/13) = 7/6·(−1).|−7/6.|PS(7,6)*PS(-8,13)+PS(7,6)*PS(-5,13)==PS(-7,6)
+M Kết quả của −0,5 + 2/3 là|1/6;−1/6;7/6;1/3|−3/6 + 4/6 = 1/6.|PS(-1,2)+PS(2,3)==PS(1,6)
+M Kết quả của (−3/5) : (−9/10) là|2/3;−2/3;27/50;3/2|(3/5)·(10/9) = 30/45 = 2/3.|PS(-3,5)/PS(-9,10)==PS(2,3)
+Y 2|a:-15..15 ; b:4,5,8,10 ; c:-9..9 ; d:3,6,7,9 ; ?a*c!=0 and gcd(a,b)==1 and gcd(c,d)==1|Tính {a}/{b} − ({c}/{d}).|PS(a,b)-PS(c,d)|Quy đồng mẫu {b*d//gcd(b,d)}, kết quả {PS(a,b)-PS(c,d)}.
+Y 2|a:-9..-1 ; b:2..9 ; c:1..9 ; d:2..9 ; ?gcd(a,b)==1 and gcd(c,d)==1|Tính ({a}/{b}) : {c}/{d}.|PS(a,b)/PS(c,d)|= ({a}/{b}) · {PS(d,c)} = {PS(a,b)/PS(c,d)}.
+T Ở Bắc bán cầu, càng lên cao nhiệt độ không khí càng giảm: cứ lên 1 km giảm khoảng 6°C. Nhiệt độ mặt đất là 28°C. Tính nhiệt độ ở độ cao 22/5 km.|Nhiệt độ giảm: 6·22/5 = 26,4 (°C).//Nhiệt độ: 28 − 26,4 = 1,6 (°C).
+B 3|(1/2)¹⁰ nhỏ thế nào? Lũy thừa giúp viết gọn những tích dài.
+K Lũy thừa bậc n~xⁿ = x·x·…·x (n thừa số), x⁰ = 1 (x ≠ 0)~🔢;Nhân cùng cơ số~xᵐ·xⁿ = xᵐ⁺ⁿ~➕;Chia cùng cơ số~xᵐ : xⁿ = xᵐ⁻ⁿ (x ≠ 0, m ≥ n)~➖;Lũy thừa của lũy thừa~(xᵐ)ⁿ = xᵐ·ⁿ~✖️;Lũy thừa của tích, thương~(xy)ⁿ = xⁿyⁿ；(x/y)ⁿ = xⁿ/yⁿ~🔗
+L Định nghĩa::**xⁿ** là tích của n thừa số x; x¹ = x; x⁰ = 1 (x ≠ 0).//Số mũ **chẵn** của số âm cho kết quả dương, số mũ **lẻ** cho kết quả âm.
+L Các phép tính với lũy thừa::Nhân cùng cơ số: **cộng** số mũ. Chia cùng cơ số: **trừ** số mũ. Lũy thừa của lũy thừa: **nhân** số mũ.
+W Viết dưới dạng một lũy thừa|Đưa về cùng cơ số hoặc cùng số mũ.//Áp dụng quy tắc tương ứng.
+W Tìm số mũ|Viết hai vế thành lũy thừa cùng cơ số rồi cho số mũ bằng nhau.
+V Tính (−2/3)³.|(−2)³/3³.|−8/27.|PS(-2,3)**3==PS(-8,27)
+V Viết 27⁴ : 9³ dưới dạng lũy thừa cơ số 3.|27⁴ = (3³)⁴ = 3¹²; 9³ = (3²)³ = 3⁶.//3¹² : 3⁶ = 3⁶.|3⁶.|27**4//9**3==3**6
+M (0,2)³·(0,2)⁵ bằng|(0,2)⁸;(0,2)¹⁵;(0,04)⁸;(0,2)²|Cộng số mũ: 3 + 5 = 8.
+M (x²)⁵ bằng|x¹⁰;x⁷;x³;2x⁵|Nhân số mũ: 2·5 = 10.
+Y 2|a:-5..5 ; b:2..6 ; n:2,3 ; ?a!=0 and gcd(a,b)==1|Tính ({a}/{b}) mũ {n}.|PS(a,b)**n|= {(a)} mũ {n} chia cho {b} mũ {n} = {PS(a,b)**n}.
+Y 1|n:3..8|Tìm số tự nhiên n, biết 2 mũ n = {2**n}.|n|{2**n} là tích của {n} thừa số 2.
+S Tính (0,125)³·8³.|1|(0,125·8)³ = 1³ = 1.
+X Đúng hay sai?|(−3)² = 9. +Đ;(−2)³ = 8. +S;5⁰ = 1. +Đ;2³·3³ = 6³. +Đ|(−2)³ = −8.|((-3)**2,(-2)**3,2**3*3**3)==(9,-8,6**3)
+B 4|Chuyển một số hạng qua dấu “=” phải đổi dấu – mẹo nhỏ giúp giải nhanh bài toán tìm x.
+K Không có ngoặc~lũy thừa → nhân, chia → cộng, trừ~1️⃣;Có ngoặc~( ) → [ ] → { }~2️⃣;Quy tắc chuyển vế~chuyển số hạng từ vế này sang vế kia phải đổi dấu~🔁;Quy tắc dấu ngoặc~trước ngoặc có dấu “−” thì đổi dấu các số hạng bên trong~➖
+L Thứ tự thực hiện các phép tính::Không ngoặc: **lũy thừa → nhân, chia → cộng, trừ**. Có ngoặc: ( ) → [ ] → { }.
+L Quy tắc chuyển vế::Nếu **a + b = c** thì **a = c − b**. Khi chuyển vế phải **đổi dấu** số hạng.
+W Tìm x|Chuyển các số hạng không chứa x sang một vế.//Chia cho hệ số của x.
+V Tính 10,3 + 0,2·(−1/2)² (dạng số thập phân).|(−1/2)² = 0,25; 0,2·0,25 = 0,05.|10,35.|abs(10.3+.2*.25-10.35)<1e-9
+V Tìm x: 2x − 3/4 = 5/8.|2x = 5/8 + 3/4 = 11/8.//x = 11/8 : 2.|x = 11/16.|2*PS(11,16)-PS(3,4)==PS(5,8)
+M Từ x − 5 = −2 suy ra|x = −2 + 5;x = −2 − 5;x = 2 + 5;x = 5 − (−2)|Chuyển −5 sang vế phải thành +5.
+M Giá trị của 1/2 + 1/2·4 là|5/2;4;3;2|Nhân trước: 2 + 1/2 = 5/2.|PS(1,2)+2==PS(5,2)
+Y 2|a:2..9 ; x:-12..12 ; b:-20..20 ; ?x*b!=0 and b>0|Tìm x, biết {a}x + {b} = {a*x+b}.|x|{a}x = {a*x+b} − {b} = {a*x} ⇒ x = {x}.
+Y 1|a:1..9 ; b:2..9 ; c:1..9 ; d:3..9 ; ?gcd(a,b)==1 and gcd(c,d)==1 and b!=d|Tìm x, biết x + {a}/{b} = {c}/{d}.|PS(c,d)-PS(a,b)|x = {c}/{d} − {a}/{b} = {PS(c,d)-PS(a,b)}.
+T Nhân dịp khai giảng, vở giảm 10%, bút giảm 20%. An mua 10 vở giá 8 nghìn đồng/quyển và 5 bút giá 5 nghìn đồng/chiếc (giá chưa giảm). An phải trả bao nhiêu?|Tiền vở: 10·8·90% = 72 (nghìn đồng).//Tiền bút: 5·5·80% = 20 (nghìn đồng).//Tổng cộng: 92 nghìn đồng.
+B 5|Chia 1 cho 3 được 0,333… mãi không hết! Số thập phân vô hạn tuần hoàn viết gọn thế nào?
+K Số thập phân hữu hạn~phép chia kết thúc, ví dụ 3/8 = 0,375~🔚;Số thập phân vô hạn tuần hoàn~có nhóm chữ số lặp lại mãi, ví dụ 0,333… = 0,(3)~🔁;Chu kì~nhóm chữ số lặp lại, viết trong ngoặc~🔄;Dấu hiệu hữu hạn~phân số tối giản, mẫu dương chỉ có ước nguyên tố 2 và 5~✅
+L Số thập phân vô hạn tuần hoàn::1/3 = 0,(3); 5/11 = 0,(45); 1/6 = 0,1(6).//Mọi số hữu tỉ viết được dưới dạng số thập phân **hữu hạn** hoặc **vô hạn tuần hoàn**.
+L Làm tròn với độ chính xác::Làm tròn với độ chính xác d là làm tròn đến hàng thích hợp: độ chính xác **0,5** → hàng đơn vị; **0,05** → hàng phần mười; **0,005** → hàng phần trăm.
+W Nhận biết phân số viết được dưới dạng hữu hạn|Rút gọn phân số, viết mẫu dương.//Phân tích mẫu ra thừa số nguyên tố.//Chỉ có 2 và 5 → hữu hạn; có thừa số khác → vô hạn tuần hoàn.
+V Trong 7/20; 5/12; 9/15, phân số nào viết được dưới dạng số thập phân hữu hạn?|20 = 2²·5 → hữu hạn (0,35).//12 = 2²·3 → vô hạn tuần hoàn.//9/15 = 3/5 → hữu hạn (0,6).|7/20 và 9/15.
+V Làm tròn 3,14159 với độ chính xác 0,005.|Độ chính xác 0,005 ứng với hàng phần trăm.//Chữ số tiếp theo là 1 < 5.|3,14.
+M Số 0,(27) có chu kì là|27;0,27;2;7|Nhóm 27 lặp lại.
+M Phân số nào viết được dưới dạng số thập phân vô hạn tuần hoàn?|7/30;3/16;11/25;9/40|30 = 2·3·5 có thừa số 3.
+Y 2|b:4,5,8,16,20,25,40 ; a:1..39 ; ?gcd(a,b)==1 and a<2*b|Viết phân số {a}/{b} dưới dạng số thập phân.|a/b|{a} : {b} = {a/b}.
+S Làm tròn 12,3456 với độ chính xác 0,05.|12,3|Làm tròn đến hàng phần mười: chữ số hàng phần trăm là 4 < 5.
+S 2/9 = 0,(a). Tìm chữ số a.|2|2 : 9 = 0,222…
+B 6|Hình vuông có diện tích 2 thì cạnh dài bao nhiêu? Không phân số nào bình phương bằng 2 – đó là số vô tỉ √2.
+K Số vô tỉ~số thập phân vô hạn không tuần hoàn, tập hợp kí hiệu là 𝕀~♾️;Căn bậc hai số học~√a là số x không âm sao cho x² = a~√;Ví dụ~√9 = 3；√0,25 = 0,5；√0 = 0~✅;√a với a không phải số chính phương~là số vô tỉ (a nguyên dương)~🔢
+L Số vô tỉ::Số viết được dưới dạng **số thập phân vô hạn không tuần hoàn** là số vô tỉ: √2 = 1,41421356…; π = 3,14159265…
+D hh('A230,200 B380,200 C380,50 D230,50','AB BC CD DA AC',dam='AC',g='ABC',t='1@305,225;1@400,130;√2@290,115')|Đường chéo của hình vuông cạnh 1 có độ dài √2 – một số vô tỉ.
+L Căn bậc hai số học::**√a (a ≥ 0)** là số **không âm** x sao cho x² = a.//(√a)² = a với a ≥ 0.
+W Tính căn bậc hai số học|Tìm số không âm có bình phương bằng số dưới dấu căn.
+V Tính √144; √0,81; √(4/25).|12² = 144; 0,9² = 0,81; (2/5)² = 4/25.|12; 0,9; 2/5.|(12**2,round(.9**2,4),PS(2,5)**2)==(144,.81,PS(4,25))
+V Một mảnh đất hình vuông có diện tích 169 m². Tính cạnh.|Cạnh = √169 = 13 vì 13² = 169.|13 m.|13**2==169
+M Căn bậc hai số học của 49 là|7;−7;7 và −7;24,5|Căn bậc hai số học là số không âm.
+M Số nào là số vô tỉ?|√5;√16;0,(3);−2/7|5 không phải số chính phương.
+Y 2|a:4..25|Tính √{a*a}.|a|{a}² = {a*a} và {a} > 0.
+Y 1|a:2..9 ; b:2..9 ; ?a!=b|Tính √{a*a} + √{b*b}.|a+b|{a} + {b} = {a+b}.
+S Tìm x > 0, biết x² = 0,36.|0,6|x = √0,36 = 0,6.
+X Đúng hay sai?|√25 = −5. +S;√(−4) không tồn tại (trong tập số thực). +Đ;(√3)² = 3. +Đ;√(9 + 16) = 5. +Đ|√25 = 5.
+B 7|Số hữu tỉ và số vô tỉ cùng nhau lấp đầy trục số – ta gọi chung là số thực.
+K Số thực~gồm số hữu tỉ và số vô tỉ, tập hợp kí hiệu ℝ~🔢;Trục số thực~mỗi số thực ứng với một điểm và ngược lại~📏;Giá trị tuyệt đối ∣a∣~khoảng cách từ điểm a đến gốc O~↔️;Tính chất~∣a∣ = a nếu a ≥ 0；∣a∣ = −a nếu a < 0~⚖️
+L Tập hợp số thực::**ℝ** gồm số hữu tỉ và số vô tỉ: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.//So sánh hai số thực: so sánh số thập phân. Nếu 0 < a < b thì **√a < √b**.
+L Giá trị tuyệt đối::**∣a∣** là khoảng cách từ a đến gốc O; ∣a∣ ≥ 0; ∣−a∣ = ∣a∣.
+D tia(-4,4,1,(-3,3),[(0,-3,'3'),(0,3,'3')])|−3 và 3 đều cách gốc O 3 đơn vị nên ∣−3∣ = ∣3∣ = 3.
+W Tìm x chứa giá trị tuyệt đối|Nếu ∣x∣ = m > 0 thì x = m hoặc x = −m.//Nếu m = 0 thì x = 0; m < 0 thì không có x.
+V So sánh 4 và √15.|4 = √16; 16 > 15.|4 > √15.|16>15
+V Tìm x, biết ∣x∣ = 2,5.|x cách gốc O 2,5 đơn vị.|x = 2,5 hoặc x = −2,5.
+M ∣−7,3∣ bằng|7,3;−7,3;0;±7,3|Khoảng cách luôn không âm.
+M Khẳng định nào đúng?|√2 ∈ ℝ;√2 ∈ ℚ;−5 ∈ ℕ;π ∈ ℚ|√2 là số vô tỉ nên thuộc ℝ.
+Y 2|a:-30..-2 ; b:-20..20 ; ?b<0|Tính ∣{a}∣ + ∣{b}∣.|-a-b|{-a} + {-b} = {-a-b}.
+S Có bao nhiêu số nguyên x thỏa mãn ∣x∣ ≤ 3?|7|x ∈ {−3; −2; −1; 0; 1; 2; 3}.
+S Số nguyên lớn nhất không vượt quá √30 là số nào?|5|25 < 30 < 36 nên 5 < √30 < 6.
+B 8|Hai lưỡi kéo mở ra tạo thành những cặp góc đối đỉnh luôn bằng nhau.
+K Hai góc kề bù~có một cạnh chung, hai cạnh còn lại là hai tia đối nhau；tổng 180°~➕;Hai góc đối đỉnh~mỗi cạnh của góc này là tia đối của một cạnh góc kia~✂️;Tính chất~hai góc đối đỉnh thì bằng nhau~🟰;Tia phân giác~nằm giữa hai cạnh, tạo với hai cạnh hai góc bằng nhau~🔪
+L Góc ở vị trí đặc biệt::Hai góc **kề bù** có tổng số đo **180°**.//Hai góc **đối đỉnh** thì **bằng nhau**.//Hai đường thẳng **vuông góc** khi cắt nhau và có một góc 90°.
+D hh('x90,60 y550,190 t90,190 z550,60 O320,125','xy tz',v='xOt1 yOz1')|Hai đường thẳng cắt nhau tạo thành hai cặp góc đối đỉnh.
+L Tia phân giác::Oz là tia phân giác của góc xOy thì **góc xOz = góc zOy = ½ góc xOy**.
+D hh('O160,200 x480,200 y330,30 z470,97','Ox Oy Oz',v='xOz2 zOy2',dam='Oz')|Oz là tia phân giác của góc xOy.
+W Tính số đo góc|Tìm cặp góc kề bù, đối đỉnh.//Góc kề bù: 180° − góc đã biết.
+V Hai đường thẳng cắt nhau tại O tạo thành một góc 50°. Tính ba góc còn lại.|Góc đối đỉnh: 50°.//Hai góc kề bù với nó: 180° − 50° = 130°.|50°; 130°; 130°.
+Y 2|a:20..160 ; ?a!=90|Hai góc kề bù, một góc có số đo {a}°. Tính số đo góc còn lại (độ).|180-a|180° − {a}° = {180-a}°.
+Y 1|a:20..80|Góc xOy = {2*a}°, Oz là tia phân giác. Tính góc xOz (độ).|a|{2*a}° : 2 = {a}°.
+M Hai góc đối đỉnh thì|bằng nhau;bù nhau;kề nhau;phụ nhau|Tính chất hai góc đối đỉnh.
+M Hai tia phân giác của hai góc kề bù tạo thành góc|90°;180°;45°;60°|½·180° = 90°.
+B 9|Đường ray xe lửa, dòng kẻ trong vở: những đường thẳng song song. Làm sao nhận biết?
+K Góc so le trong~hai góc ở trong, hai phía của cát tuyến~🔀;Góc đồng vị~hai góc ở cùng một vị trí so với cát tuyến và mỗi đường thẳng~🎯;Dấu hiệu nhận biết~cặp góc so le trong hoặc đồng vị bằng nhau thì a // b~✅;Cùng vuông góc~hai đường thẳng phân biệt cùng vuông góc với đường thẳng thứ ba thì song song~📐
+L Các góc tạo bởi một đường thẳng cắt hai đường thẳng::Đường thẳng c cắt a, b tạo thành: 2 cặp góc **so le trong**, 4 cặp góc **đồng vị**.//Nếu một cặp góc so le trong bằng nhau thì cặp so le trong còn lại bằng nhau và các cặp đồng vị bằng nhau.
+D hh('a90,70 m550,70 b90,180 n550,180 c420,20 d220,230 A372,70 B268,180','am bn cd',v='aAB1 nBA1')|c cắt a tại A, cắt b tại B: hai góc đánh dấu là một cặp góc so le trong.
+L Dấu hiệu nhận biết::Nếu c cắt a, b và có một cặp góc **so le trong** (hoặc **đồng vị**) **bằng nhau** thì **a // b**.//Hai đường thẳng phân biệt cùng **vuông góc** với đường thẳng thứ ba thì song song.
+W Chứng minh hai đường thẳng song song|Chỉ ra một cặp góc so le trong hoặc đồng vị bằng nhau.//Hoặc cùng vuông góc với đường thẳng thứ ba.
+V Đường thẳng c cắt a tại A, b tại B, một cặp góc đồng vị đều bằng 65°. Kết luận gì về a và b?|Hai góc đồng vị bằng nhau.|a // b (dấu hiệu nhận biết).
+M Hai đường thẳng a, b cùng vuông góc với c (a khác b) thì|a // b;a ⊥ b;a cắt b;a trùng b|Dấu hiệu cùng vuông góc.
+M Đường thẳng c cắt hai đường thẳng a, b tạo ra bao nhiêu cặp góc so le trong?|2;4;1;8|Có 2 cặp so le trong, 4 cặp đồng vị.
+S a ⊥ c và b ⊥ c. Góc giữa một đường thẳng d cắt a là 40°. Góc đồng vị tương ứng của d với b bằng bao nhiêu độ?|40|a // b nên hai góc đồng vị bằng nhau.
+X Đúng hay sai?|Hai đường thẳng song song không có điểm chung. +Đ;Hai góc so le trong luôn bằng nhau. +S;Nếu có cặp góc đồng vị bằng nhau thì hai đường thẳng song song. +Đ;Hai đường thẳng phân biệt cùng vuông góc với đường thẳng thứ ba thì song song. +Đ|Hai góc so le trong chỉ bằng nhau khi hai đường thẳng song song.
+B 10|Qua một điểm ngoài đường thẳng, chỉ vẽ được một đường song song – Euclid đã khẳng định từ hơn 2000 năm trước.
+K Tiên đề Euclid~qua điểm M ngoài a chỉ có một đường thẳng song song với a~📜;Tính chất 1~a // b thì hai góc so le trong bằng nhau~🔀;Tính chất 2~a // b thì hai góc đồng vị bằng nhau~🎯;Vuông góc~a // b và c ⊥ a thì c ⊥ b~📐;Bắc cầu~a // c, b // c (a khác b) thì a // b~🔗
+L Tiên đề Euclid::Qua một điểm ở **ngoài** một đường thẳng **chỉ có một** đường thẳng song song với đường thẳng đó.
+L Tính chất của hai đường thẳng song song::Nếu một đường thẳng cắt **hai đường thẳng song song** thì: hai góc **so le trong bằng nhau**; hai góc **đồng vị bằng nhau**.
+W Tính góc nhờ hai đường thẳng song song|Chỉ ra a // b.//Dùng góc so le trong, đồng vị; kết hợp góc kề bù.
+V Cho a // b, c cắt a tại A, cắt b tại B, một góc tại A bằng 70°. Tính góc so le trong với nó và góc kề bù của góc đó tại B.|So le trong: 70°.//Kề bù: 180° − 70° = 110°.|70° và 110°.
+M Cho a // b, c ⊥ a. Khi đó|c ⊥ b;c // b;c cắt b nhưng không vuông góc;c trùng b|Góc đồng vị bằng 90°.
+M Qua điểm M nằm ngoài đường thẳng d vẽ được bao nhiêu đường thẳng song song với d?|1;0;2;vô số|Tiên đề Euclid.
+Y 2|a:35..85|Cho a // b, đường thẳng c cắt a và b, góc nhọn tạo thành tại giao điểm với a bằng {a}°. Góc tù tạo thành tại giao điểm với b bằng bao nhiêu độ?|180-a|Góc nhọn tại b bằng {a}° (đồng vị), góc tù kề bù với nó: {180-a}°.
+S a // b, b // c, a khác c. Hai đường thẳng a và c có vị trí tương đối nào?|song song|Cùng song song với đường thẳng thứ ba thì song song với nhau.
+B 11|Định lí là khẳng định được suy ra từ những điều đã biết là đúng. Giả thiết – kết luận – chứng minh.
+K Định lí~khẳng định được suy ra từ các khẳng định đúng đã biết~📘;Giả thiết (GT)~phần đã cho, nằm giữa “Nếu” và “thì”~📥;Kết luận (KL)~phần cần suy ra, nằm sau “thì”~📤;Chứng minh~dùng lập luận để từ GT suy ra KL~🧠
+L Định lí. Giả thiết và kết luận::Định lí thường phát biểu dạng **“Nếu … thì …”**: phần giữa “Nếu” và “thì” là **giả thiết**, phần sau “thì” là **kết luận**.
+L Chứng minh định lí::Dùng lập luận **từ giả thiết và các khẳng định đúng đã biết** để suy ra kết luận.
+O Các bước chứng minh một định lí:|Vẽ hình;Viết giả thiết, kết luận bằng kí hiệu;Lập luận từng bước có căn cứ;Kết luận điều phải chứng minh|Vẽ hình – GT, KL – lập luận – kết luận.
+V Viết GT, KL của định lí: “Hai góc đối đỉnh thì bằng nhau”.|GT: góc O₁ và góc O₂ đối đỉnh.|KL: góc O₁ = góc O₂.
+V Chứng minh: hai góc đối đỉnh thì bằng nhau.|Góc O₁ + góc O₃ = 180° (kề bù) (1).//Góc O₂ + góc O₃ = 180° (kề bù) (2).//Từ (1), (2) suy ra góc O₁ = góc O₂.|Điều phải chứng minh.
+M Trong định lí “Nếu a // b và c ⊥ a thì c ⊥ b”, kết luận là|c ⊥ b;a // b;c ⊥ a;a // b và c ⊥ a|Phần sau “thì”.
+M Khẳng định nào là định lí?|Hai góc đối đỉnh thì bằng nhau;Hai góc bằng nhau thì đối đỉnh;Hai góc so le trong thì bằng nhau;Hai góc có tổng 180° thì kề bù|Các khẳng định còn lại có phản ví dụ.
+S Để chỉ ra một khẳng định là sai, ta chỉ cần nêu một … ví dụ. Điền từ.|phản|Một phản ví dụ là đủ.
+B 12|Xé ba góc của tam giác giấy ghép lại được một góc bẹt. Vì sao tổng ba góc luôn bằng 180°?
+K Tổng ba góc~trong một tam giác bằng 180°~🔺;Góc ngoài~kề bù với một góc của tam giác~↗️;Tính chất góc ngoài~bằng tổng hai góc trong không kề với nó~➕;Tam giác vuông~hai góc nhọn phụ nhau (tổng 90°)~📐
+L Định lí tổng ba góc::Trong tam giác ABC: **góc A + góc B + góc C = 180°**.
+D hh('A300,40 B120,200 C520,200 x150,40 y470,40','AB BC CA xy-',v='BAC1 ABC2 ACB3 xAB2 yAC3')|Kẻ xy // BC qua A: các góc so le trong bằng nhau nên ba góc tại A tạo thành góc bẹt 180°.
+L Hệ quả::Tam giác có ba góc nhọn: **tam giác nhọn**; có một góc tù: **tam giác tù**; có một góc vuông: **tam giác vuông**, hai góc nhọn **phụ nhau**.//**Góc ngoài** bằng tổng hai góc trong không kề với nó.
+W Tính góc của tam giác|Lấy 180° trừ tổng hai góc đã biết.//Tam giác vuông: lấy 90° trừ góc nhọn đã biết.
+V Tam giác ABC có góc A = 60°, góc B = 75°. Tính góc C và góc ngoài tại đỉnh C.|Góc C = 180° − 60° − 75° = 45°.//Góc ngoài tại C = 60° + 75° = 135°.|45° và 135°.
+Y 2|a:30..90 ; b:30..80|Tam giác MNP có góc M = {a}°, góc N = {b}°. Tính góc P (độ).|180-a-b|180° − {a}° − {b}° = {180-a-b}°.
+Y 1|a:15..75|Tam giác vuông có một góc nhọn bằng {a}°. Góc nhọn còn lại bằng bao nhiêu độ?|90-a|90° − {a}° = {90-a}°.
+Y 1|k:2..5|Tam giác ABC có góc A = {180-10*k*3}°, góc B gấp đôi góc C. Tính góc C (độ).|10*k|Góc B + góc C = {30*k}°, góc B = 2·góc C nên góc C = {30*k}° : 3 = {10*k}°.
+M Bộ ba số đo nào là ba góc của một tam giác?|50°; 60°; 70°;50°; 60°; 80°;90°; 45°; 60°;100°; 50°; 40°|50 + 60 + 70 = 180.
+B 13|Hai khung tam giác bằng thép giống hệt nhau chồng khít lên nhau: chúng bằng nhau!
+K Hai tam giác bằng nhau~các cạnh tương ứng bằng nhau, các góc tương ứng bằng nhau~🟰;Kí hiệu~△ABC = △A'B'C' viết các đỉnh tương ứng theo cùng thứ tự~✍️;Trường hợp c.c.c~ba cạnh của tam giác này bằng ba cạnh của tam giác kia~3️⃣;Ứng dụng~chứng minh hai góc, hai đoạn thẳng bằng nhau~🧩
+L Hai tam giác bằng nhau::△ABC = △A'B'C' nếu **AB = A'B', AC = A'C', BC = B'C'** và **góc A = góc A', góc B = góc B', góc C = góc C'**.
+L Trường hợp cạnh – cạnh – cạnh (c.c.c)::Nếu **ba cạnh** của tam giác này bằng ba cạnh của tam giác kia thì hai tam giác bằng nhau.
+D hh("A150,40 B60,200 C280,200 A'450,40 B'360,200 C'580,200","AB BC CA A'B' B'C' C'A'",k="AB1 BC2 CA3 A'B'1 B'C'2 C'A'3")|AB = A'B', BC = B'C', CA = C'A' nên △ABC = △A'B'C' (c.c.c).
+W Chứng minh hai tam giác bằng nhau (c.c.c)|Chỉ ra ba cặp cạnh bằng nhau (chú ý cạnh chung).//Kết luận theo đúng thứ tự đỉnh tương ứng.
+V Cho AB = AC, M là trung điểm của BC. Chứng minh △ABM = △ACM.|AB = AC (giả thiết).//BM = CM (M là trung điểm BC).//AM là cạnh chung.|△ABM = △ACM (c.c.c).
+M Cho △ABC = △MNP. Cạnh tương ứng với BC là|NP;MN;MP;PM|B ↔ N, C ↔ P.
+M Cho △ABC = △DEF, góc A = 50°, góc E = 70°. Góc C bằng|60°;50°;70°;120°|Góc B = góc E = 70° nên góc C = 60°.
+Y 2|a:4..12 ; b:4..12 ; c:5..12 ; ?a+b>c and a+c>b and b+c>a|Cho △ABC = △DEF, AB = {a} cm, EF = {b} cm, AC = {c} cm. Tính chu vi tam giác ABC (cm).|a+b+c|BC = EF = {b} cm; chu vi {a} + {b} + {c} = {a+b+c} (cm).
+S Hai tam giác bằng nhau theo trường hợp c.c.c cần mấy cặp cạnh bằng nhau?|3|Ba cặp cạnh tương ứng.
+B 14|Không cần biết cả ba cạnh, đôi khi hai cạnh và góc xen giữa là đủ!
+K Cạnh – góc – cạnh (c.g.c)~hai cạnh và góc xen giữa tương ứng bằng nhau~2️⃣;Góc – cạnh – góc (g.c.g)~một cạnh và hai góc kề tương ứng bằng nhau~📐;Góc xen giữa~góc tạo bởi hai cạnh đang xét~🎯;Góc kề cạnh~góc có một cạnh chứa cạnh đang xét~📏
+L Trường hợp c.g.c::Nếu **hai cạnh và góc xen giữa** của tam giác này bằng hai cạnh và góc xen giữa của tam giác kia thì hai tam giác bằng nhau.
+D hh("A150,40 B60,200 C280,200 A'450,40 B'360,200 C'580,200","AB BC CA A'B' B'C' C'A'",k="AB1 BC2 A'B'1 B'C'2",v="ABC1 A'B'C'1")|Hai tam giác bằng nhau theo trường hợp c.g.c.
+L Trường hợp g.c.g::Nếu **một cạnh và hai góc kề** của tam giác này bằng một cạnh và hai góc kề của tam giác kia thì hai tam giác bằng nhau.
+W Chọn trường hợp bằng nhau|Biết 2 cạnh → tìm góc xen giữa (c.g.c) hoặc cạnh thứ ba (c.c.c).//Biết 1 cạnh → tìm hai góc kề (g.c.g).
+V Hai đoạn thẳng AC và BD cắt nhau tại trung điểm O của mỗi đoạn. Chứng minh AB = CD.|OA = OC, OB = OD (O là trung điểm).//Góc AOB = góc COD (đối đỉnh).//△AOB = △COD (c.g.c).|Suy ra AB = CD (hai cạnh tương ứng).
+M △ABC và △MNP có AB = MN, góc B = góc N. Cần thêm điều kiện nào để bằng nhau theo c.g.c?|BC = NP;AC = MP;góc A = góc M;góc C = góc P|Góc B xen giữa BA và BC.
+M △ABC và △DEF có góc B = góc E, BC = EF. Cần thêm điều kiện nào để bằng nhau theo g.c.g?|góc C = góc F;AB = DE;AC = DF;góc A = 90°|Hai góc kề cạnh BC là B và C.
+S Cho △ABC = △DEF (g.c.g), góc A = 40°, góc E = 65°. Tính góc F (độ).|75|Góc D = góc A = 40°; góc F = 180° − 40° − 65° = 75°.|180-40-65==75
+X Đúng hay sai?|Hai tam giác có hai cạnh và góc xen giữa bằng nhau thì bằng nhau. +Đ;Hai tam giác có ba góc bằng nhau thì bằng nhau. +S;c.g.c cần góc xen giữa hai cạnh. +Đ;g.c.g cần cạnh nằm kề hai góc. +Đ|Ba góc bằng nhau chưa suy ra các cạnh bằng nhau.
+B 15|Với tam giác vuông, đã có sẵn một cặp góc 90° nên chỉ cần thêm hai điều kiện.
+K Hai cạnh góc vuông~hai cạnh góc vuông tương ứng bằng nhau~📐;Cạnh góc vuông – góc nhọn kề~một cạnh góc vuông và góc nhọn kề cạnh ấy bằng nhau~🎯;Cạnh huyền – góc nhọn~cạnh huyền và một góc nhọn bằng nhau~🔺;Cạnh huyền – cạnh góc vuông~cạnh huyền và một cạnh góc vuông bằng nhau~✅
+L Ba trường hợp suy ra từ c.g.c và g.c.g::**Hai cạnh góc vuông**; **cạnh góc vuông và góc nhọn kề**; **cạnh huyền – góc nhọn**.
+L Trường hợp cạnh huyền – cạnh góc vuông::Nếu **cạnh huyền và một cạnh góc vuông** của tam giác vuông này bằng cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác bằng nhau.
+D hh("A90,40 B90,200 C290,200 A'390,40 B'390,200 C'590,200","AB BC CA A'B' B'C' C'A'",g="ABC A'B'C'",k="AC1 AB2 A'C'1 A'B'2")|Cạnh huyền AC = A'C', cạnh góc vuông AB = A'B' nên hai tam giác vuông bằng nhau.
+V Cho góc xOy, Oz là tia phân giác, M thuộc Oz. Kẻ MA ⊥ Ox, MB ⊥ Oy. Chứng minh MA = MB.|Hai tam giác vuông OAM và OBM có OM là cạnh huyền chung.//Góc AOM = góc BOM (Oz là tia phân giác).//△OAM = △OBM (cạnh huyền – góc nhọn).|MA = MB.
+M Hai tam giác vuông có cạnh huyền bằng nhau, cần thêm điều kiện nào để bằng nhau?|một góc nhọn bằng nhau;góc vuông bằng nhau;không cần thêm;diện tích khác nhau|Trường hợp cạnh huyền – góc nhọn.
+M Trong tam giác vuông, cạnh đối diện góc vuông gọi là|cạnh huyền;cạnh góc vuông;cạnh đáy;đường cao|Cạnh huyền là cạnh lớn nhất.
+S Tam giác ABC vuông tại A bằng tam giác DEF vuông tại D, góc B = 35°. Tính góc F (độ).|55|Góc E = 35°, góc F = 90° − 35° = 55°.
+X △ABC vuông tại A, △MNP vuông tại M. Hai tam giác bằng nhau khi|AB = MN và AC = MP. +Đ;BC = NP và góc B = góc N. +Đ;góc B = góc N và góc C = góc P. +S;BC = NP và AB = MN. +Đ|Chỉ có các góc bằng nhau thì chưa đủ.
+B 16|Mái nhà, giá treo áo, cây cầu dây văng… đều có bóng dáng tam giác cân.
+K Tam giác cân~có hai cạnh bằng nhau~🔺;Tính chất~hai góc ở đáy bằng nhau~🟰;Tam giác đều~ba cạnh bằng nhau, mỗi góc 60°~✨;Đường trung trực~vuông góc với đoạn thẳng tại trung điểm~➕;Tính chất trung trực~M thuộc trung trực của AB thì MA = MB và ngược lại~📏
+L Tam giác cân::Tam giác ABC cân tại A có **AB = AC**, **góc B = góc C**. Ngược lại tam giác có hai góc bằng nhau là tam giác cân.
+D hh('A320,30 B190,210 C450,210 H320,210','AB BC CA AH-',k='AB1 AC1 BH2 HC2',g='AHC',v='ABC1 ACB1')|Tam giác ABC cân tại A; AH vừa là đường cao vừa đi qua trung điểm của BC.
+L Đường trung trực::Đường thẳng **vuông góc** với đoạn thẳng tại **trung điểm** của nó.//Điểm nằm trên đường trung trực của đoạn thẳng thì **cách đều** hai đầu mút, và ngược lại.
+W Tính góc trong tam giác cân|Góc ở đỉnh = 180° − 2·góc ở đáy.//Góc ở đáy = (180° − góc ở đỉnh) : 2.
+V Tam giác ABC cân tại A có góc A = 40°. Tính góc B, góc C.|Góc B = góc C = (180° − 40°) : 2.|70°.|(180-40)/2==70
+V Cho M thuộc đường trung trực của AB, MA = 6 cm. Tính MB.|M cách đều A và B.|MB = 6 cm.
+Y 2|b:25..80|Tam giác cân có góc ở đáy bằng {b}°. Tính góc ở đỉnh (độ).|180-2*b|180° − 2 · {b}° = {180-2*b}°.
+Y 1|a:10..70|Tam giác cân có góc ở đỉnh bằng {2*a}°. Tính mỗi góc ở đáy (độ).|90-a|(180° − {2*a}°) : 2 = {90-a}°.
+M Tam giác cân có một góc 60° là|tam giác đều;tam giác vuông;tam giác tù;tam giác vuông cân|Khi đó ba góc đều bằng 60°.
+M Tam giác vuông cân có mỗi góc nhọn bằng|45°;60°;30°;90°|90° : 2 = 45°.
+B 17|Muốn có kết luận đúng, trước hết dữ liệu phải đúng và đại diện.
+K Dữ liệu định lượng~là số (số liệu), ví dụ chiều cao~🔢;Dữ liệu định tính~không phải là số, ví dụ màu sắc, mức độ~🏷️;Dữ liệu định danh~không thể sắp thứ tự: nhóm máu, tên tỉnh~🔤;Dữ liệu thứ bậc~sắp xếp được: giỏi – khá – đạt~📶;Tính đại diện~mẫu phải phản ánh được toàn bộ đối tượng~👥
+L Thu thập và phân loại dữ liệu::Dữ liệu gồm **số liệu (định lượng)** và **dữ liệu không là số (định tính)**; định tính chia thành **không sắp thứ tự được** và **sắp thứ tự được**.
+L Tính đại diện của dữ liệu::Để kết luận có ý nghĩa, dữ liệu phải **đại diện** cho toàn bộ đối tượng: chọn **ngẫu nhiên**, đủ nhóm.
+V Muốn biết thời gian đọc sách của học sinh toàn trường, chỉ hỏi câu lạc bộ đọc sách có đại diện không?|Thành viên câu lạc bộ thường đọc nhiều hơn các bạn khác.|Không đại diện; nên chọn ngẫu nhiên học sinh ở các khối lớp.
+M Dữ liệu nào là số liệu?|Số anh chị em của mỗi bạn;Nhóm máu;Xếp loại học lực;Môn thể thao yêu thích|Được ghi bằng số.
+M Dữ liệu nào sắp xếp được theo thứ tự mà không phải là số?|Mức độ hài lòng: thấp, trung bình, cao;Tên các tỉnh;Màu xe;Cân nặng|Có thứ bậc thấp – cao.
+S Trong các dữ liệu: chiều cao, cân nặng, màu mắt, điểm thi, có bao nhiêu loại là số liệu?|3|Màu mắt không phải số liệu.
+T Em hãy đề xuất cách khảo sát thời gian tự học ở nhà của học sinh khối 7 sao cho dữ liệu có tính đại diện.|Lập danh sách học sinh khối 7, chọn ngẫu nhiên khoảng 10 bạn mỗi lớp.//Phát phiếu hỏi: “Trung bình mỗi ngày bạn tự học bao nhiêu giờ?”.//Thu phiếu, loại giá trị vô lí (lớn hơn 24 giờ), lập bảng thống kê.
+B 18|Một chiếc bánh tròn chia thành nhiều phần cho ta thấy tỉ lệ của từng thành phần trong tổng thể.
+K Biểu đồ hình quạt tròn~biểu diễn tỉ lệ phần trăm của các phần trong toàn thể~🥧;Toàn bộ hình tròn~ứng với 100%, tức 360°~⭕;Hình quạt a%~có góc ở tâm a·3,6°~📐;Nửa hình tròn~ứng với 50%~🌓
+L Đọc biểu đồ::Mỗi hình quạt ứng với tỉ lệ % của một đối tượng; **tổng các tỉ lệ bằng 100%**.
+D bd_quat([('Đi bộ',35),('Xe đạp',40),('Xe máy',15),('Xe buýt',10)])|Tỉ lệ phương tiện đến trường của học sinh.
+L Vẽ biểu đồ::Tính tỉ lệ %, chia hình tròn thành các hình quạt có góc **= tỉ lệ % × 360°**, ghi số liệu, chú giải, tên biểu đồ.
+W Tính số lượng từ tỉ lệ|Số lượng = tổng × tỉ lệ %.
+V Trường có 800 học sinh, biểu đồ cho biết 40% đi xe đạp. Tính số học sinh đi xe đạp.|800·40% = 320.|320 học sinh.|800*.4==320
+V Hình quạt biểu diễn 25% có góc bao nhiêu độ?|360°·25% = 90°.|90°.
+Y 2|t:200,300,400,500,600 ; p:5,10,15,20,25,30,35,40,45|Tổng số học sinh là {t}. Hình quạt “thích bóng đá” chiếm {p}%. Có bao nhiêu học sinh thích bóng đá?|t*p//100|{t} · {p}% = {t*p//100}.
+M Biểu đồ quạt có ba phần 30%, 45% và phần còn lại. Phần còn lại chiếm|25%;35%;15%;75%|100 − 30 − 45 = 25.|100-30-45==25
+M Biểu đồ hình quạt tròn thích hợp để|so sánh tỉ lệ các phần trong toàn thể;thể hiện sự thay đổi theo thời gian;đo độ dài;vẽ tam giác|Thể hiện cơ cấu.
+B 19|Nhiệt độ trong ngày, giá xăng theo tháng: đường gấp khúc kể lại sự thay đổi theo thời gian.
+K Biểu đồ đoạn thẳng~biểu diễn sự thay đổi của một đại lượng theo thời gian~📈;Trục ngang~biểu diễn thời gian~➡️;Trục đứng~biểu diễn giá trị của đại lượng~⬆️;Đi lên (đi xuống)~đại lượng tăng (giảm)~↕️
+L Đọc biểu đồ đoạn thẳng::Mỗi điểm cho biết giá trị tại một thời điểm. Đoạn đi lên: **tăng**; đi xuống: **giảm**; càng dốc thay đổi càng nhanh.
+D hh('O110,200 x600,200 y110,20 A150,170 B230,150 C310,90 D390,50 E470,100 F550,140','Ox Oy AB BC CD DE EF',dam='AB BC CD DE EF',t='18@150,155;20@225,136;26@300,76;30@390,36;25@482,88;21@562,128;6h@150,222;8h@230,222;10h@310,222;13h@390,222;16h@470,222;19h@550,222')|Nhiệt độ (°C) trong ngày: tăng từ 6 giờ đến 13 giờ rồi giảm dần.
+L Vẽ biểu đồ::Vẽ hai trục, đánh dấu các điểm (thời gian; giá trị), nối các điểm liên tiếp bằng đoạn thẳng, ghi tên.
+V Theo biểu đồ nhiệt độ: 6h 18°C, 10h 26°C, 13h 30°C, 19h 21°C. Nhiệt độ cao nhất lúc nào? Chênh lệch cao nhất và thấp nhất?|Cao nhất 30°C lúc 13 giờ; thấp nhất 18°C lúc 6 giờ.//30 − 18 = 12.|13 giờ; 12°C.
+M Biểu đồ đoạn thẳng thích hợp nhất để biểu diễn|chiều cao của cây qua từng tuần;tỉ lệ học sinh nam nữ;môn học yêu thích;số trang của 5 quyển sách|Đại lượng thay đổi theo thời gian.
+M Đoạn thẳng nối hai điểm liên tiếp đi xuống cho biết đại lượng|giảm;tăng;không đổi;bằng 0|Giá trị sau nhỏ hơn giá trị trước.
+S Doanh thu (triệu đồng) tháng 1 đến 4: 20; 25; 23; 30. Tháng 4 tăng bao nhiêu triệu so với tháng 3?|7|30 − 23 = 7.
+O Các bước vẽ biểu đồ đoạn thẳng:|Vẽ hai trục: thời gian và giá trị;Đánh dấu điểm ứng với mỗi mốc thời gian;Nối các điểm liên tiếp;Ghi tên biểu đồ, đơn vị|Trục – điểm – nối – tên.
+B 20|2 kg gạo nấu với 3 lít nước, 4 kg nấu với 6 lít: 2/3 = 4/6 – đó là một tỉ lệ thức.
+K Tỉ lệ thức~đẳng thức của hai tỉ số a/b = c/d~🟰;Tính chất cơ bản~a/b = c/d thì ad = bc~✖️;Từ ad = bc (khác 0)~lập được 4 tỉ lệ thức~4️⃣;Tìm số hạng chưa biết~x = (tích hai số hạng chéo) : số còn lại~🔍
+L Định nghĩa::Tỉ lệ thức là đẳng thức **a/b = c/d** (còn viết a : b = c : d).
+L Tính chất::Nếu a/b = c/d thì **ad = bc**.//Nếu ad = bc (a, b, c, d ≠ 0) thì có: a/b = c/d; a/c = b/d; d/b = c/a; d/c = b/a.
+W Tìm x trong tỉ lệ thức|Nhân chéo rồi chia.
+V Tìm x, biết x/12 = 5/8.|8x = 12·5 = 60.|x = 7,5.|7.5*8==60
+V Lập một tỉ lệ thức từ đẳng thức 3·20 = 5·12.|Chia cả hai vế cho 5·20.|3/5 = 12/20.|PS(3,5)==PS(12,20)
+M Cặp tỉ số nào lập thành tỉ lệ thức?|2 : 3 và 8 : 12;2 : 3 và 6 : 8;1 : 2 và 3 : 5;4 : 5 và 5 : 4|2·12 = 3·8 = 24.
+Y 2|b:2..9 ; c:2..9 ; k:2..6 ; ?b!=c|Tìm x, biết x/{b*k} = {c}/{b}.|c*k|x = {b*k} · {c} : {b} = {c*k}.
+Y 1|a:2..9 ; b:2..9 ; k:3..9 ; ?a!=b|Tìm x, biết {a}/{b} = {a*k}/x.|b*k|x = {b} · {a*k} : {a} = {b*k}.
+T Pha nước chanh theo tỉ lệ 2 thìa đường : 200 ml nước. Muốn pha 1,5 lít nước cùng độ ngọt cần bao nhiêu thìa đường?|Gọi x là số thìa: x/1500 = 2/200.//x = 1500·2 : 200 = 15.//Cần 15 thìa đường.
+B 21|Chia 60 quả táo cho hai bạn theo tỉ lệ 2 : 3 thế nào? Dãy tỉ số bằng nhau sẽ giúp ta.
+K Hai tỉ số bằng nhau~a/b = c/d = (a + c)/(b + d) = (a − c)/(b − d)~➕;Mở rộng~a/b = c/d = e/f = (a + c + e)/(b + d + f)~🔗;x, y tỉ lệ với a, b~nghĩa là x/a = y/b hay x : y = a : b~⚖️;Điều kiện~các mẫu phải khác 0~⚠️
+L Tính chất của dãy hai tỉ số bằng nhau::Từ a/b = c/d suy ra **a/b = c/d = (a + c)/(b + d) = (a − c)/(b − d)** (các mẫu khác 0).
+L Chia theo tỉ lệ::Các số x, y, z tỉ lệ với a, b, c: **x/a = y/b = z/c** (viết x : y : z = a : b : c).
+W Tìm hai số biết tổng (hiệu) và tỉ số|Viết dãy tỉ số bằng nhau.//Áp dụng tính chất để tạo tổng (hiệu) đã cho.//Suy ra từng số.
+V Tìm x, y biết x/3 = y/5 và x + y = 16.|x/3 = y/5 = (x + y)/(3 + 5) = 16/8 = 2.//x = 6, y = 10.|x = 6; y = 10.
+V Ba lớp 7A, 7B, 7C trồng 90 cây, số cây tỉ lệ với 4; 5; 6. Tính số cây mỗi lớp.|x/4 = y/5 = z/6 = 90/15 = 6.|7A: 24 cây, 7B: 30 cây, 7C: 36 cây.|24+30+36==90
+Y 2|a:2..7 ; b:3..9 ; k:2..9 ; ?a!=b and gcd(a,b)==1|Biết x/{a} = y/{b} và x + y = {(a+b)*k}. Tìm x.|a*k|x/{a} = y/{b} = {(a+b)*k}/{a+b} = {k} ⇒ x = {a*k}.
+Y 1|a:2..6 ; b:7..11 ; k:2..9 ; ?gcd(a,b)==1|Biết x : y = {a} : {b} và y − x = {(b-a)*k}. Tìm y.|b*k|y/{b} = x/{a} = {(b-a)*k}/{b-a} = {k} ⇒ y = {b*k}.
+M Từ a/2 = b/3 suy ra|(a + b)/5 = a/2;(a + b)/6 = a/2;(a − b)/5 = b/3;ab/6 = a/2|(a + b)/(2 + 3).
+B 22|Mua càng nhiều, trả càng nhiều tiền. Đó là quan hệ tỉ lệ thuận.
+K Tỉ lệ thuận~y = ax (a là hằng số khác 0)~📈;Hệ số tỉ lệ~nếu y tỉ lệ thuận với x theo hệ số a thì x tỉ lệ thuận với y theo hệ số 1/a~🔁;Tính chất 1~tỉ số y/x luôn không đổi và bằng a~⚖️;Tính chất 2~x₁/x₂ = y₁/y₂~🔗
+L Định nghĩa::Nếu y liên hệ với x theo công thức **y = ax** (a ≠ 0) thì y **tỉ lệ thuận** với x theo hệ số tỉ lệ a.
+L Tính chất::**y₁/x₁ = y₂/x₂ = … = a** và **x₁/x₂ = y₁/y₂**.
+D bang(['x (kg)','1','2','3','5'],[['y (nghìn đồng)','20','40','60','100']],[180,105,105,105,105])|Số tiền y tỉ lệ thuận với số kilôgam x theo hệ số 20: y = 20x.
+W Bài toán tỉ lệ thuận|Xác định hai đại lượng tỉ lệ thuận.//Lập tỉ lệ thức rồi tìm số chưa biết.
+V 5 m dây đồng nặng 43 g. Hỏi 10 km dây như thế nặng bao nhiêu kilôgam?|10 km = 10 000 m; khối lượng tỉ lệ thuận với chiều dài.//43·10 000 : 5 = 86 000 (g).|86 kg.|43*10000/5==86000
+Y 2|a:2..9 ; x:3..15|Biết y tỉ lệ thuận với x theo hệ số tỉ lệ {a}. Tính y khi x = {x}.|a*x|y = {a}x = {a} · {x} = {a*x}.
+Y 1|a:3..12 ; m:2..6 ; n:7..15|{m} quyển vở giá {m*a} nghìn đồng. {n} quyển vở như thế giá bao nhiêu nghìn đồng?|n*a|Mỗi quyển {a} nghìn đồng: {n} · {a} = {n*a}.
+M Biết y tỉ lệ thuận với x, khi x = 4 thì y = 12. Hệ số tỉ lệ của y đối với x là|3;1/3;48;8|a = 12/4 = 3.
+M Hai đại lượng nào tỉ lệ thuận?|Chu vi và cạnh của hình vuông;Diện tích và cạnh của hình vuông;Số công nhân và thời gian làm xong một việc;Vận tốc và thời gian trên một quãng đường|C = 4a.
+B 23|Càng nhiều thợ, công việc càng nhanh xong. Đó là quan hệ tỉ lệ nghịch.
+K Tỉ lệ nghịch~y = a/x hay xy = a (a ≠ 0)~📉;Tính chất 1~tích x·y luôn không đổi và bằng a~⚖️;Tính chất 2~x₁/x₂ = y₂/y₁~🔄;Ví dụ~số công nhân và thời gian hoàn thành một công việc~👷
+L Định nghĩa::Nếu y liên hệ với x theo công thức **y = a/x** (a ≠ 0) thì y **tỉ lệ nghịch** với x theo hệ số tỉ lệ a.
+L Tính chất::**x₁y₁ = x₂y₂ = … = a** và **x₁/x₂ = y₂/y₁**.
+W Bài toán tỉ lệ nghịch|Xác định hai đại lượng tỉ lệ nghịch.//Dùng tích không đổi để tìm số chưa biết.
+V 12 công nhân làm xong việc trong 10 ngày. Muốn xong trong 8 ngày cần bao nhiêu công nhân (năng suất như nhau)?|Số công nhân và số ngày tỉ lệ nghịch: 12·10 = x·8.//x = 120 : 8 = 15.|15 công nhân.|12*10/8==15
+Y 2|a:2..9 ; b:2..9 ; c:2..12 ; ?a*b%c==0 and c!=a and c!=b|Biết y tỉ lệ nghịch với x, khi x = {a} thì y = {b}. Tính y khi x = {c}.|a*b//c|xy = {a*b} nên y = {a*b} : {c} = {a*b//c}.
+Y 1|v:30,40,50,60 ; t:2,3,4,6 ; u:20,40,60,80 ; ?v!=u and v*t%u==0|Ô tô đi với vận tốc {v} km/h hết {t} giờ. Đi quãng đường đó với vận tốc {u} km/h hết bao nhiêu giờ?|v*t//u|{v} · {t} : {u} = {v*t//u} (giờ).
+M Nếu y tỉ lệ nghịch với x theo hệ số 24 thì|xy = 24;y = 24x;y/x = 24;x = 24y|Định nghĩa y = 24/x.
+M Hai đại lượng nào tỉ lệ nghịch?|Vận tốc và thời gian đi hết một quãng đường;Số mét vải và số tiền;Cạnh và chu vi tam giác đều;Tuổi và chiều cao|v·t = s không đổi.
+B 24|Dùng chữ thay số, ta viết được công thức chung cho muôn vàn bài toán.
+K Biểu thức đại số~gồm các số, chữ nối bởi các phép tính~🔤;Biến~chữ đại diện cho số tùy ý~❓;Giá trị của biểu thức~thay biến bằng số rồi thực hiện phép tính~🔢;Quy ước viết~3·x viết là 3x；1·x viết là x~✍️
+L Biểu thức đại số::Biểu thức chứa số hoặc chứa cả số và chữ. Chữ gọi là **biến**.
+L Giá trị của biểu thức::Thay **giá trị cho trước** vào biến rồi tính theo thứ tự thực hiện phép tính.
+W Viết biểu thức theo lời văn|Đặt biến cho đại lượng chưa biết.//Diễn đạt các quan hệ bằng phép tính.
+V Viết biểu thức tính chu vi hình chữ nhật có hai cạnh x và y. Tính giá trị khi x = 5, y = 3.|C = 2(x + y).//2·(5 + 3) = 16.|2(x + y); 16.
+V Tính giá trị của 2x² − 3x + 1 tại x = −2.|2·4 − 3·(−2) + 1 = 8 + 6 + 1.|15.|2*4+6+1==15
+Y 2|a:2..6 ; b:-9..9 ; x:-5..5 ; ?b>0 and x!=0|Tính giá trị của biểu thức {a}x + {b} tại x = {x}.|a*x+b|{a} · {(x)} + {b} = {a*x+b}.
+Y 1|a:1..4 ; x:-4..4 ; c:1..9 ; ?x!=0 and a>1|Tính giá trị của {a}x² − {c} tại x = {x}.|a*x*x-c|{a} · {x*x} − {c} = {a*x*x-c}.
+M Biểu thức biểu thị “tổng của x và bình phương của y” là|x + y²;(x + y)²;x² + y;x·y²|Chỉ y được bình phương.
+M Biểu thức nào biểu thị quãng đường đi được trong x giờ với vận tốc 40 km/h?|40x;40 + x;40/x;x/40|s = v·t.
+B 25|Đa thức một biến: tổng của những đơn thức cùng một biến, sắp xếp gọn gàng theo lũy thừa.
+K Đơn thức một biến~axⁿ: a là hệ số, n là bậc (a ≠ 0)~1️⃣;Đa thức một biến~tổng của những đơn thức cùng một biến~➕;Bậc của đa thức~bậc của hạng tử có bậc cao nhất~🔝;Hệ số cao nhất, hệ số tự do~hệ số của hạng tử bậc cao nhất, hạng tử bậc 0~🏷️;Nghiệm~x = a là nghiệm nếu P(a) = 0~0️⃣
+L Đơn thức, đa thức một biến::Cộng (trừ) hai đơn thức cùng bậc: cộng (trừ) hệ số, giữ nguyên lũy thừa.//**Thu gọn** đa thức là cộng các hạng tử cùng bậc; thường **sắp xếp** theo lũy thừa giảm.
+L Nghiệm của đa thức::Nếu P(a) = 0 thì **a là một nghiệm** của P(x).
+W Thu gọn, tìm bậc và hệ số|Cộng các hạng tử cùng bậc.//Sắp xếp giảm dần rồi đọc bậc, hệ số.
+V Cho P(x) = 3x² − 5x³ + 2x + 4x³ − 7. Thu gọn, sắp xếp, nêu bậc và hệ số tự do.|−5x³ + 4x³ = −x³.//P(x) = −x³ + 3x² + 2x − 7.|Bậc 3, hệ số cao nhất −1, hệ số tự do −7.
+V x = 2 có là nghiệm của Q(x) = x² − 5x + 6 không?|Q(2) = 4 − 10 + 6 = 0.|x = 2 là nghiệm.|4-10+6==0
+M Bậc của đa thức 4x³ − 2x⁵ + x − 1 là|5;3;4;1|Hạng tử −2x⁵ có bậc cao nhất.
+M Hệ số tự do của 7x² − 3x − 9 là|−9;7;−3;9|Hạng tử không chứa biến.
+Y 2|a:2..9 ; x:-9..9 ; ?x!=0 and x>0|Tìm nghiệm của đa thức {a}x − {a*x}.|x|{a}x = {a*x} ⇒ x = {x}.
+Y 1|a:2..5 ; b:1..9 ; c:1..9 ; x:-3..3 ; ?x!=0|Cho P(x) = {a}x² − {b}x + {c}. Tính P({x}).|a*x*x-b*x+c|{a} · {x*x} − {b} · {(x)} + {c} = {a*x*x-b*x+c}.
+B 26|Cộng, trừ đa thức cũng giống xếp đồ vào ngăn: hạng tử cùng bậc để chung một ngăn!
+K Cách 1~bỏ ngoặc rồi nhóm các hạng tử cùng bậc~🧺;Cách 2~đặt tính cột dọc, hạng tử cùng bậc thẳng cột~📊;Phép trừ~đổi dấu tất cả hạng tử của đa thức trừ~➖;Tính chất~giao hoán, kết hợp như phép cộng số~🔗
+L Cộng hai đa thức::Viết trong ngoặc, **bỏ ngoặc**, nhóm hạng tử cùng bậc, thu gọn; hoặc đặt tính theo cột.
+L Trừ hai đa thức::P − Q: khi bỏ ngoặc của Q có dấu “−” đằng trước phải **đổi dấu** mọi hạng tử.
+V Cho A = 2x³ − 5x + 3, B = x³ + 4x² − x − 1. Tính A + B và A − B.|A + B = 3x³ + 4x² − 6x + 2.//A − B = 2x³ − 5x + 3 − x³ − 4x² + x + 1 = x³ − 4x² − 4x + 4.|A + B = 3x³ + 4x² − 6x + 2; A − B = x³ − 4x² − 4x + 4.|all((2*x**3-5*x+3)-(x**3+4*x*x-x-1)==x**3-4*x*x-4*x+4 for x in range(-5,6))
+M (3x² − x + 2) + (x² + x − 5) bằng|4x² − 3;4x² + 2x − 3;2x² − 3;4x⁴ − 3|3 + 1 = 4; −1 + 1 = 0; 2 − 5 = −3.
+M (5x − 2) − (3x − 7) bằng|2x + 5;2x − 9;8x − 9;2x − 5|5x − 2 − 3x + 7 = 2x + 5.
+Y 2|a:2..9 ; b:2..9 ; c:1..9 ; d:1..9 ; ?a!=b|Cho A(x) = {a}x + {c}, B(x) = {b}x − {d}. Hệ số của x trong A(x) − B(x) là bao nhiêu?|a-b|{a} − {b} = {a-b}.
+S Cho P(x) + (x² − 1) = 3x² + 4. Tìm hệ số tự do của P(x).|5|P(x) = 3x² + 4 − x² + 1 = 2x² + 5.
+S Cho A = x² + 2x, B = x² − 2x. Tính giá trị của A + B tại x = 3.|18|A + B = 2x² = 18.
+B 27|Diện tích hình chữ nhật có hai cạnh (x + 3) và (2x − 1) là gì? Hãy nhân hai đa thức!
+K Nhân đơn thức với đa thức~nhân đơn thức với từng hạng tử rồi cộng lại~1️⃣;Nhân hai đa thức~nhân mỗi hạng tử của đa thức này với từng hạng tử của đa thức kia~2️⃣;Nhân lũy thừa~xᵐ·xⁿ = xᵐ⁺ⁿ~✖️;Bậc của tích~bằng tổng các bậc~➕
+L Nhân đơn thức với đa thức::A(B + C) = AB + AC. Ví dụ 2x(3x − 5) = 6x² − 10x.
+L Nhân đa thức với đa thức::(A + B)(C + D) = **AC + AD + BC + BD**, sau đó thu gọn.
+W Khai triển và thu gọn|Nhân lần lượt, chú ý dấu.//Cộng các hạng tử cùng bậc.
+V Tính (x + 3)(2x − 1).|= 2x² − x + 6x − 3.|2x² + 5x − 3.|all((x+3)*(2*x-1)==2*x*x+5*x-3 for x in range(-5,6))
+V Tính (x² − 2x + 3)(x − 1).|= x³ − x² − 2x² + 2x + 3x − 3.|x³ − 3x² + 5x − 3.|all((x*x-2*x+3)*(x-1)==x**3-3*x*x+5*x-3 for x in range(-5,6))
+M −2x(x² − 3) bằng|−2x³ + 6x;−2x³ − 6x;−2x² + 6;2x³ + 6x|−2x·x² = −2x³; −2x·(−3) = 6x.
+M (x − 2)(x + 5) bằng|x² + 3x − 10;x² − 3x − 10;x² + 7x − 10;x² + 3x + 10|x² + 5x − 2x − 10.
+Y 2|a:1..9 ; b:1..9 ; ?a!=b|Khai triển (x + {a})(x − {b}). Hệ số của x là bao nhiêu?|a-b|−{b}x + {a}x nên hệ số là {a-b}.
+Y 1|a:1..9 ; b:1..9|Khai triển (x + {a})(x + {b}). Hệ số tự do là bao nhiêu?|a*b|{a} · {b} = {a*b}.
+B 28|Chia đa thức cũng đặt tính như chia số tự nhiên: chia – nhân – trừ – hạ.
+K Chia đơn thức~axᵐ : bxⁿ = (a/b)xᵐ⁻ⁿ (m ≥ n, b ≠ 0)~➗;Chia hết~A = B·Q, dư bằng 0~✅;Chia có dư~A = B·Q + R, bậc của R nhỏ hơn bậc của B~➕;Đặt tính~sắp xếp theo lũy thừa giảm, khuyết bậc nào để trống bậc đó~📝
+L Chia đa thức cho đơn thức::Chia **từng hạng tử** cho đơn thức rồi cộng kết quả: (6x³ − 4x²) : 2x = 3x² − 2x.
+L Chia hai đa thức một biến::Lấy hạng tử bậc cao nhất của A chia cho hạng tử bậc cao nhất của B, nhân ngược, trừ, lặp lại đến khi **bậc của dư nhỏ hơn bậc của B**.
+O Các bước chia đa thức A cho B:|Sắp xếp A, B theo lũy thừa giảm;Chia hạng tử bậc cao nhất của A cho hạng tử bậc cao nhất của B;Nhân kết quả với B rồi lấy A trừ đi;Lặp lại đến khi bậc của dư nhỏ hơn bậc của B|Chia – nhân – trừ – lặp lại.
+V Tính (2x² + 5x − 3) : (x + 3).|2x² : x = 2x; 2x(x + 3) = 2x² + 6x; trừ được −x − 3.//−x : x = −1; −1(x + 3) = −x − 3; dư 0.|2x − 1.|all((2*x-1)*(x+3)==2*x*x+5*x-3 for x in range(9))
+V Tính (x² + 4x + 7) : (x + 1), tìm dư.|x² : x = x; còn 3x + 7.//3x : x = 3; còn 4.|Thương x + 3, dư 4.|all((x+3)*(x+1)+4==x*x+4*x+7 for x in range(9))
+M (8x³ − 6x²) : (2x²) bằng|4x − 3;4x² − 3x;4x − 6;6x − 4|8x³ : 2x² = 4x; −6x² : 2x² = −3.
+Y 2|a:1..9 ; b:1..9 ; r:1..9 ; ?a!=b|Tìm dư của phép chia x² + {a+b}x + {a*b+r} cho x + {a}.|r|x² + {a+b}x + {a*b+r} = (x + {a})(x + {b}) + {r} nên dư là {r}.
+S Tìm m để x² − 5x + m chia hết cho x − 2.|6|Tại x = 2: 4 − 10 + m = 0 ⇒ m = 6.|4-10+6==0
+B 29|“Ngày mai mặt trời mọc ở hướng đông”, “Ngày mai trời mưa” – điều nào chắc chắn, điều nào chưa biết trước?
+K Biến cố~hiện tượng, sự kiện trong tự nhiên, cuộc sống~🎲;Biến cố chắc chắn~luôn xảy ra~✅;Biến cố không thể~không bao giờ xảy ra~❌;Biến cố ngẫu nhiên~không thể biết trước có xảy ra hay không~❓
+L Biến cố::Các sự kiện, hiện tượng xảy ra trong tự nhiên, cuộc sống được gọi chung là **biến cố**.
+L Phân loại::**Chắc chắn** – biết trước luôn xảy ra; **không thể** – biết trước không bao giờ xảy ra; **ngẫu nhiên** – không biết trước.
+V Gieo một xúc xắc. Phân loại: A “số chấm nhỏ hơn 7”; B “số chấm là 8”; C “số chấm là số chẵn”.|Số chấm từ 1 đến 6.|A chắc chắn; B không thể; C ngẫu nhiên.
+M Biến cố nào là biến cố chắc chắn?|Gieo xúc xắc được số chấm từ 1 đến 6;Tung đồng xu được mặt ngửa;Ngày mai trời mưa;Rút một lá bài được quân Át|Luôn xảy ra.
+M Rút một thẻ từ hộp gồm các thẻ ghi 1, 3, 5, 7. Biến cố “số rút được là số chẵn” là biến cố|không thể;chắc chắn;ngẫu nhiên;vừa chắc chắn vừa ngẫu nhiên|Không có thẻ nào ghi số chẵn.
+S Hộp có 3 bóng xanh, 2 bóng đỏ. Lấy ít nhất bao nhiêu bóng để biến cố “có ít nhất một bóng xanh” là chắc chắn?|3|Lấy 3 bóng thì không thể toàn đỏ vì chỉ có 2 bóng đỏ.
+X Tung một đồng xu và gieo một xúc xắc. Đúng hay sai?|“Xúc xắc ra mặt 3 chấm” là biến cố ngẫu nhiên. +Đ;“Đồng xu ra mặt sấp hoặc ngửa” là biến cố chắc chắn. +Đ;“Xúc xắc ra 0 chấm” là biến cố không thể. +Đ;“Đồng xu ra mặt ngửa” là biến cố chắc chắn. +S|Mặt ngửa có thể xảy ra hoặc không.
+B 30|Khả năng thắng là bao nhiêu? Xác suất là con số từ 0 đến 1 trả lời câu hỏi đó.
+K Xác suất~số từ 0 đến 1 đo khả năng xảy ra của biến cố~📏;Biến cố chắc chắn~có xác suất bằng 1~1️⃣;Biến cố không thể~có xác suất bằng 0~0️⃣;k biến cố đồng khả năng~mỗi biến cố có xác suất 1/k (luôn có đúng một biến cố xảy ra)~⚖️
+L Xác suất của biến cố::Xác suất càng **gần 1** biến cố càng dễ xảy ra; càng **gần 0** càng khó xảy ra.
+L Biến cố đồng khả năng::Nếu k biến cố **đồng khả năng** và luôn xảy ra **một và chỉ một** trong chúng thì xác suất mỗi biến cố là **1/k**.//Tung đồng xu: xác suất sấp = ngửa = 1/2. Gieo xúc xắc: mỗi mặt 1/6.
+V Gieo xúc xắc cân đối. Tính xác suất của biến cố “số chấm là 5”.|6 mặt đồng khả năng.|1/6.
+M Xác suất của biến cố “tung đồng xu được mặt sấp” là|1/2;1;0;1/6|Sấp và ngửa đồng khả năng.
+M Biến cố nào có xác suất bằng 0?|Gieo xúc xắc được 7 chấm;Gieo xúc xắc được 6 chấm;Tung đồng xu được mặt ngửa;Gieo xúc xắc được ít hơn 7 chấm|Biến cố không thể.
+Y 2|k:3..12|Quay một đĩa tròn chia thành {k} phần bằng nhau đánh số từ 1 đến {k}. Tính xác suất mũi tên chỉ vào số 1.|PS(1,k)|{k} phần đồng khả năng nên xác suất là 1/{k}.
+S Rút ngẫu nhiên 1 thẻ từ 10 thẻ giống nhau đánh số 1 đến 10. Xác suất rút được thẻ số 7 là bao nhiêu?|1/10 / 0,1|10 thẻ đồng khả năng.
+B 31|Trong tam giác, góc lớn hơn “nhìn” cạnh dài hơn. Vì sao cạnh huyền luôn dài nhất?
+K Định lí 1~góc đối diện với cạnh lớn hơn là góc lớn hơn~📐;Định lí 2~cạnh đối diện với góc lớn hơn là cạnh lớn hơn~📏;Tam giác vuông~cạnh huyền là cạnh lớn nhất~🔺;Tam giác tù~cạnh đối diện góc tù là cạnh lớn nhất~🔝
+L Góc đối diện với cạnh lớn hơn::Trong △ABC, nếu **AC > AB** thì **góc B > góc C**.
+D hh('A230,40 B150,200 C520,200','AB BC CA',v='ABC2 ACB1',t='6 cm@165,115;9 cm@400,105')|AC > AB nên góc B > góc C.
+L Cạnh đối diện với góc lớn hơn::Nếu **góc B > góc C** thì **AC > AB**.
+W So sánh góc (cạnh) của tam giác|Sắp xếp các cạnh (góc) đã biết.//Suy ra thứ tự góc (cạnh) đối diện.
+V △ABC có AB = 5 cm, BC = 7 cm, AC = 6 cm. So sánh các góc.|Đối diện AB là góc C, AC là góc B, BC là góc A.//5 < 6 < 7.|Góc C < góc B < góc A.
+V △MNP có góc M = 80°, góc N = 60°. Cạnh nào lớn nhất?|Góc P = 40°; góc M lớn nhất.|NP là cạnh lớn nhất.
+M △ABC có góc A = 90°. Cạnh lớn nhất là|BC;AB;AC;không xác định được|Cạnh huyền BC đối diện góc vuông.
+M △ABC có góc A = 50°, góc B = 70°. Khẳng định nào đúng?|BC < AB < AC;AB < BC < AC;AC < AB < BC;BC < AC < AB|Góc C = 60°: góc A < góc C < góc B nên BC < AB < AC.
+S △DEF có DE = 4 cm, EF = 6 cm, DF = 5 cm. Góc nào lớn nhất? (viết tên đỉnh)|D|EF lớn nhất nên góc đối diện là góc D.
+B 32|Muốn sang bên kia đường nhanh nhất, hãy đi thẳng vuông góc với lề đường!
+K Đường vuông góc~đoạn AH kẻ từ A vuông góc với d tại H~⬇️;Đường xiên~đoạn AM nối A với điểm M khác H trên d~↘️;Khoảng cách~độ dài đoạn vuông góc AH từ A đến d~📏;Quan hệ~đường vuông góc ngắn hơn mọi đường xiên~✅
+L Khái niệm::H là **chân đường vuông góc** kẻ từ A xuống d; AM là **đường xiên**.//Độ dài AH là **khoảng cách** từ A đến đường thẳng d.
+D hh('A250,30 H250,190 M460,190 d580,190 e60,190','ed AH AM',g='AHM',dam='AH')|AH là đường vuông góc, AM là đường xiên: AH < AM.
+L So sánh::Trong các đường kẻ từ một điểm ngoài d đến d, **đường vuông góc là đường ngắn nhất**.
+V Cho △ABC vuông tại A, M thuộc AC (M khác A, C). So sánh BA, BM, BC.|BA là đường vuông góc nên BA < BM.//Góc BMC là góc tù (góc ngoài của △ABM vuông tại A) nên BC > BM.|BA < BM < BC.
+M Khoảng cách từ điểm A đến đường thẳng d là|độ dài đoạn vuông góc kẻ từ A đến d;độ dài đường xiên bất kì;độ dài từ A đến một điểm trên d;0|Theo định nghĩa.
+M Hình chữ nhật ABCD có AB = 6 cm, BC = 4 cm. Khoảng cách từ A đến đường thẳng BC là|6 cm;4 cm;10 cm;5 cm|AB ⊥ BC nên khoảng cách là AB.
+S Hình vuông ABCD cạnh 5 cm. Khoảng cách từ C đến đường thẳng AB là bao nhiêu xăng-ti-mét?|5|CB ⊥ AB, CB = 5.
+X Cho AH ⊥ d tại H, M ∈ d, M ≠ H. Đúng hay sai?|AH < AM. +Đ;AH là khoảng cách từ A đến d. +Đ;AM có thể bằng AH. +S;Tam giác AHM vuông tại H. +Đ|AM là cạnh huyền nên luôn lớn hơn AH.
+B 33|Ba que dài 2 cm, 3 cm, 7 cm có ghép được thành tam giác không? Thử là biết!
+K Bất đẳng thức tam giác~tổng hai cạnh bất kì lớn hơn cạnh còn lại~➕;Hiệu hai cạnh~nhỏ hơn cạnh còn lại~➖;Kiểm tra nhanh~chỉ cần so tổng hai cạnh nhỏ với cạnh lớn nhất~⚡;Kết hợp~∣b − c∣ < a < b + c~🔗
+L Định lí::Trong một tam giác, độ dài một cạnh **nhỏ hơn tổng** hai cạnh còn lại.
+L Tính chất::Độ dài một cạnh **lớn hơn hiệu** và **nhỏ hơn tổng** hai cạnh kia: **∣b − c∣ < a < b + c**.
+W Kiểm tra ba độ dài có là ba cạnh của tam giác|So sánh cạnh lớn nhất với tổng hai cạnh nhỏ hơn.
+V Bộ ba nào là ba cạnh của tam giác: a) 2; 3; 7; b) 5; 6; 9?|a) 2 + 3 = 5 < 7: không.//b) 5 + 6 = 11 > 9: có.|Bộ b.
+V Tam giác có hai cạnh 3 cm và 8 cm, cạnh thứ ba là số nguyên x (cm). Tìm các giá trị của x.|8 − 3 < x < 8 + 3 ⇒ 5 < x < 11.|x ∈ {6; 7; 8; 9; 10}.
+M Bộ ba độ dài nào không thể là ba cạnh của tam giác?|3; 4; 7;3; 4; 5;5; 5; 8;6; 7; 8|3 + 4 = 7, không lớn hơn 7.
+Y 2|a:2..5 ; b:7..14|Tam giác có hai cạnh dài {a} cm và {b} cm, cạnh còn lại là số nguyên (cm). Có bao nhiêu giá trị có thể của cạnh đó?|2*a-1|{b-a} < x < {a+b} nên có {2*a-1} giá trị nguyên.
+S Tam giác cân có hai cạnh dài 4 cm và 9 cm. Tính chu vi (cm).|22|Cạnh bên phải là 9 (vì 4 + 4 < 9): 9 + 9 + 4 = 22.|9+9+4==22
+B 34|Đặt tấm bìa tam giác lên đầu bút chì sao cho thăng bằng: điểm đó chính là trọng tâm!
+K Đường trung tuyến~nối đỉnh với trung điểm cạnh đối diện~📏;Trọng tâm G~điểm chung của ba đường trung tuyến~⚖️;Tính chất trọng tâm~cách mỗi đỉnh bằng 2/3 độ dài trung tuyến đi qua đỉnh ấy~2️⃣;Ba đường phân giác~đồng quy tại điểm cách đều ba cạnh~🎯
+L Ba đường trung tuyến::Ba đường trung tuyến của tam giác **đồng quy** tại **trọng tâm G**: GA = 2/3 AM, GB = 2/3 BN, GC = 2/3 CP.
+D hh('A300,25 B110,215 C510,215 M310,215 N405,120 P205,120 G307,152','AB BC CA AM BN CP',k='BM1 MC1',dam='AM BN CP')|Ba đường trung tuyến AM, BN, CP cắt nhau tại trọng tâm G.
+L Ba đường phân giác::Ba đường phân giác của tam giác đồng quy tại điểm **I cách đều ba cạnh** của tam giác.
+W Tính độ dài liên quan trọng tâm|GA = 2/3 AM; GM = 1/3 AM; GA = 2GM.
+V △ABC có trung tuyến AM = 12 cm, trọng tâm G. Tính AG, GM.|AG = 2/3·12 = 8.//GM = 12 − 8 = 4.|AG = 8 cm, GM = 4 cm.
+Y 2|k:2..12|Trung tuyến AM của △ABC dài {3*k} cm, G là trọng tâm. Tính AG (cm).|2*k|AG = 2/3 · {3*k} = {2*k}.
+Y 1|k:2..12|G là trọng tâm của △ABC, AM là trung tuyến, GM = {k} cm. Tính AM (cm).|3*k|AM = 3 · GM = {3*k}.
+M Điểm cách đều ba cạnh của tam giác là giao điểm của ba đường|phân giác;trung tuyến;trung trực;cao|Tính chất ba đường phân giác.
+M G là trọng tâm của △ABC, M là trung điểm BC. Khẳng định đúng là|GA = 2GM;GA = GM;GM = 2GA;AM = 2GM|GA = 2/3 AM, GM = 1/3 AM.
+B 35|Đào giếng ở đâu để cách đều ba ngôi nhà? Tại giao điểm ba đường trung trực!
+K Đường trung trực của tam giác~đường trung trực của một cạnh~➕;Điểm đồng quy O~cách đều ba đỉnh: OA = OB = OC~🎯;Đường cao~đoạn vuông góc kẻ từ đỉnh đến đường thẳng chứa cạnh đối diện~⬇️;Trực tâm H~điểm chung của ba đường cao~📍
+L Ba đường trung trực::Đồng quy tại một điểm **cách đều ba đỉnh** của tam giác.
+D hh('A300,15 B210,215 C420,215 M315,215 O315,142 N360,115 P255,115','AB BC CA OM- ON- OP- OA OB OC',dam='OA OB OC',g='OMC')|O là giao điểm ba đường trung trực: OA = OB = OC.
+L Ba đường cao::Đồng quy tại **trực tâm H**. Tam giác nhọn: H ở trong; tam giác vuông: H trùng đỉnh góc vuông; tam giác tù: H ở ngoài.
+V △ABC vuông tại A. Trực tâm của tam giác là điểm nào?|AB ⊥ AC nên AB, AC là hai đường cao, cắt nhau tại A.|Đỉnh A.
+M Điểm cách đều ba đỉnh của tam giác là giao điểm ba đường|trung trực;phân giác;trung tuyến;cao|Tính chất ba đường trung trực.
+M Trong tam giác đều, trọng tâm, trực tâm, điểm cách đều ba đỉnh và điểm cách đều ba cạnh|trùng nhau;khác nhau đôi một;nằm ngoài tam giác;chỉ trùng hai điểm|Mỗi đường trung tuyến đồng thời là đường cao, phân giác, trung trực.
+S O là giao điểm ba đường trung trực của △ABC, OA = 5 cm. Tính OB + OC (cm).|10|OA = OB = OC = 5.
+X Đúng hay sai?|Trực tâm của tam giác nhọn nằm trong tam giác. +Đ;Ba đường cao của tam giác đồng quy. +Đ;Trực tâm luôn nằm trong tam giác. +S;Trong tam giác cân, đường cao kẻ từ đỉnh cân là đường trung trực của đáy. +Đ|Tam giác tù có trực tâm nằm ngoài.
+B 36|Hộp sữa, viên xúc xắc, bể cá – những hình khối quen thuộc quanh ta.
+K Hình hộp chữ nhật~6 mặt, 8 đỉnh, 12 cạnh, 4 đường chéo~📦;Hình lập phương~hình hộp chữ nhật có 6 mặt là hình vuông~🎲;Diện tích xung quanh~Sxq = 2(a + b)·c；lập phương Sxq = 4a²~🎁;Thể tích~V = a·b·c；lập phương V = a³~🧊
+L Hình hộp chữ nhật, hình lập phương::Có **6 mặt, 12 cạnh, 8 đỉnh, 4 đường chéo**; các mặt bên là hình chữ nhật (hình vuông).
+D hop3(8,5,4)|Hình hộp chữ nhật dài 8 cm, rộng 5 cm, cao 4 cm.
+L Diện tích xung quanh và thể tích::Hộp chữ nhật: **Sxq = 2(a + b)c; V = abc**. Lập phương: **Sxq = 4a²; V = a³**. Toàn phần = xung quanh + 2 đáy.
+W Bài toán thực tế (sơn, gò hộp, bể nước)|Xác định cần diện tích hay thể tích.//Thống nhất đơn vị: 1 dm³ = 1 lít.
+V Bể cá dài 80 cm, rộng 50 cm, cao 45 cm. Bể chứa nhiều nhất bao nhiêu lít nước?|V = 80·50·45 = 180 000 (cm³) = 180 dm³.|180 lít.|80*50*45==180000
+Y 1|a:5..12 ; b:3..8 ; c:2..9 ; ?a>b|Tính diện tích xung quanh (cm²) của hình hộp chữ nhật dài {a} cm, rộng {b} cm, cao {c} cm.|2*(a+b)*c|2 · ({a} + {b}) · {c} = {2*(a+b)*c}.
+Y 1|a:5..12 ; b:3..8 ; c:2..9 ; ?a>b|Tính thể tích (cm³) của hình hộp chữ nhật dài {a} cm, rộng {b} cm, cao {c} cm.|a*b*c|{a} · {b} · {c} = {a*b*c}.
+Y 1|a:3..10|Hình lập phương cạnh {a} cm có thể tích bao nhiêu cm³?|a**3|{a}³ = {a**3}.
+M Hình lập phương có bao nhiêu cạnh?|12;8;6;4|12 cạnh bằng nhau.
+B 37|Lều trại, hộp phấn, mái nhà có dạng lăng trụ đứng.
+K Lăng trụ đứng tam giác~2 đáy là tam giác, 3 mặt bên là hình chữ nhật~⛺;Lăng trụ đứng tứ giác~2 đáy là tứ giác, 4 mặt bên là hình chữ nhật~🧱;Diện tích xung quanh~Sxq = C(đáy)·h~🎁;Thể tích~V = S(đáy)·h~🧊
+L Đặc điểm::Hai mặt đáy **song song và bằng nhau**; các mặt bên là **hình chữ nhật**; các cạnh bên **song song, bằng nhau** và bằng **chiều cao**.
+D hh("A170,60 B110,210 C260,180 D440,60 E380,210 F530,180","AB BC CA- DE EF FD AD BE CF-",t='h@275,50')|Lăng trụ đứng tam giác ABC.DEF: hai đáy là hai tam giác bằng nhau, chiều cao h = AD.
+L Công thức::**Sxq = C·h** (C: chu vi đáy); **V = S·h** (S: diện tích đáy).
+W Tính Sxq, V của lăng trụ đứng|Xác định đáy và chiều cao.//Tính chu vi, diện tích đáy rồi thay vào công thức.
+V Lăng trụ đứng tam giác có đáy là tam giác vuông cạnh góc vuông 3 cm, 4 cm, cạnh huyền 5 cm, chiều cao 10 cm. Tính Sxq, V.|C = 3 + 4 + 5 = 12 (cm); Sxq = 12·10 = 120 (cm²).//S = 3·4 : 2 = 6 (cm²); V = 6·10 = 60 (cm³).|120 cm²; 60 cm³.
+Y 1|k:1..4 ; h:5..15|Lăng trụ đứng có đáy là tam giác vuông với hai cạnh góc vuông {3*k} cm, {4*k} cm, chiều cao {h} cm. Tính thể tích (cm³).|6*k*k*h|S = {6*k*k}; V = {6*k*k} · {h} = {6*k*k*h}.
+Y 1|a:4..9 ; h:5..15|Lăng trụ đứng có đáy là tam giác đều cạnh {a} cm, chiều cao {h} cm. Tính diện tích xung quanh (cm²).|3*a*h|3 · {a} · {h} = {3*a*h}.
+M Lăng trụ đứng tam giác có số mặt là|5;6;3;4|2 đáy và 3 mặt bên.
+M Lăng trụ đứng tứ giác có số cạnh là|12;8;6;9|4 + 4 + 4 = 12.

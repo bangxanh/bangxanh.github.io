@@ -40,6 +40,8 @@ def tia(a, b, buoc=1, dam=(), nhay=(), chu=None, nhan=None, moi=1):
         if i % moi == 0 or ld(v):
             s.chu(x, y + 32, nhan(v) if nhan else fmt(v), 17 if n < 13 else 14, X['do'] if ld(v) else X['den'], b=ld(v))
         if ld(v): s.tron(x, y, 7, X['do'])
+    for d in dam:
+        if all(abs(a + i * buoc - d) > 1e-6 for i in range(n + 1)): s.tron(f(d), y, 7, X['do']); s.chu(f(d), y - 16, nhan(d) if nhan else str(d).replace('.', ',').replace('-', '−'), 16, X['do'], b=True)
     for p, q, t in nhay:
         x1, x2 = f(p), f(q); h = min(60, 22 + abs(x2 - x1) / 5); s.path('M%.1f %.1f Q%.1f %.1f %.1f %.1f' % (x1, y - 10, (x1 + x2) / 2, y - 10 - 2 * h + 20, x2, y - 12), 'none', X['cam'], 3)
         g = 1 if x2 > x1 else -1; s.da([(x2, y - 10), (x2 - 11 * g, y - 16), (x2 - 3 * g, y - 23)], X['cam'], X['cam'], 1); s.chu((x1 + x2) / 2, y - h - 2, t, 18 if len(t) * 9 < abs(x2 - x1) or len(t) < 4 else 11.5, X['cam'], b=True)
@@ -224,4 +226,40 @@ def thuoc(cm, e='✏️', t=None):
         x = 45 + i * k / 10; s.duong(x, 78, x, 78 + (20 if i % 10 == 0 else 14 if i % 5 == 0 else 8), X['den'], 1.4 if i % 10 == 0 else .7)
     for i in range(16): s.chu(45 + i * k, 122, i, 15)
     w = cm * k; s.da([(45, 40), (45 + w - 26, 40), (45 + w, 52), (45 + w - 26, 64), (45, 64)], X['lam'], X['den'], 2); s.duong(45, 34, 45, 78, X['do'], 1.5, '4 3'); s.duong(45 + w, 34, 45 + w, 78, X['do'], 1.5, '4 3'); s.chu(45 + w / 2, 28, t or '%s cm' % str(cm).replace('.', ','), 18, X['do'], b=True)
+    return s
+
+
+def hh(P, n, g='', k='', v='', o='', t='', h=240, to='', dam=''):
+    """hình học theo tên điểm. P: 'A320,30 B150,200'; n: 'AB BC AH-' (dấu - : nét đứt); g: góc vuông 'AHB'; k: vạch bằng nhau 'AB1 AC1';
+    v: cung góc 'ABC1' (số vạch); o: đường tròn 'O100'; t: chữ 'text@x,y;…'; to: miền tô 'ABC DEF'; dam: đoạn tô đỏ"""
+    import re
+    s = S(640, h); Q = {}
+    for x in P.split(): m = re.match(r"^([^\d\-]+'?)(-?[\d.]+),(-?[\d.]+)$", x); Q[m[1]] = (float(m[2]), float(m[3]))
+    ten = lambda w: re.findall(r"[A-Za-z]'?", w); cx = sum(p[0] for p in Q.values()) / len(Q); cy = sum(p[1] for p in Q.values()) / len(Q)
+    for i, w in enumerate(to.split()): s.da([Q[a] for a in ten(w)], NEN[i % 6], 'none', 0)
+    for w in o.split(): m = re.match(r"^([A-Za-z]'?)([\d.]+)$", w); s.tron(*Q[m[1]], float(m[2]), 'none', X['lam'], 3)
+    for w in n.split(): a, b = ten(w)[:2]; s.duong(*Q[a], *Q[b], X['do'] if w.strip('-') in dam.split() else X['xanh'], 3, '7 6' if w[-1] == '-' else '')
+    def dv(a, b): d = math.hypot(Q[b][0] - Q[a][0], Q[b][1] - Q[a][1]) or 1; return ((Q[b][0] - Q[a][0]) / d, (Q[b][1] - Q[a][1]) / d)
+    for w in g.split():
+        a, b, c = ten(w); u, z = dv(b, a), dv(b, c); x, y = Q[b]; s.da([(x + 14 * u[0], y + 14 * u[1]), (x + 14 * (u[0] + z[0]), y + 14 * (u[1] + z[1])), (x + 14 * z[0], y + 14 * z[1])], 'none', X['do'], 2.2, True)
+    for w in k.split():
+        a, b = ten(w)[:2]; m = int(w[-1]); u = dv(a, b); x, y = (Q[a][0] + Q[b][0]) / 2, (Q[a][1] + Q[b][1]) / 2
+        for i in range(m): q = (i - (m - 1) / 2) * 6; s.duong(x + u[0] * q - u[1] * 7, y + u[1] * q + u[0] * 7, x + u[0] * q + u[1] * 7, y + u[1] * q - u[0] * 7, X['do'], 2.5)
+    for w in v.split():
+        a, b, c = ten(w); m = int(w[-1]) if w[-1].isdigit() else 1; u, z = dv(b, a), dv(b, c); x, y = Q[b]
+        for i in range(m): r = 24 + 5 * i; sw = 1 if u[0] * z[1] - u[1] * z[0] > 0 else 0; s.path('M%.1f %.1f A%d %d 0 0 %d %.1f %.1f' % (x + r * u[0], y + r * u[1], r, r, sw, x + r * z[0], y + r * z[1]), 'none', X['cam'], 2.5)
+    sg = [(Q[ten(w)[0]], Q[ten(w)[1]]) for w in n.split()]; ct = [(Q[re.match(r"^([A-Za-z]'?)", w)[1]], float(re.search(r'[\d.]+$', w)[0])) for w in o.split()]
+    chu_ = [tuple(map(float, w.rsplit('@', 1)[1].split(','))) for w in t.split(';') if w]
+    def kc(p, a, b):
+        l = (b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2 or 1; q = max(0, min(1, ((p[0] - a[0]) * (b[0] - a[0]) + (p[1] - a[1]) * (b[1] - a[1])) / l)); return math.hypot(p[0] - a[0] - q * (b[0] - a[0]), p[1] - a[1] - q * (b[1] - a[1]))
+    for a, (x, y) in Q.items():
+        d = math.hypot(x - cx, y - cy) or 1; tot = None; s.tron(x, y, 4, X['den'])
+        for i in range(24):
+            g = i * math.pi / 12; u, w = math.cos(g), math.sin(g); q = (x + 18 * u, y + 18 * w)
+            ds = [kc(q, *e) for e in sg] + [abs(math.hypot(q[0] - c[0], q[1] - c[1]) - r) for c, r in ct] + [math.hypot(q[0] - e[0], q[1] - e[1]) for b, e in Q.items() if b != a] + [math.hypot(q[0] - e[0], q[1] - e[1] + 6) - 8 for e in chu_]
+            if not (10 < q[0] < 630 and 11 < q[1] < h - 9): continue
+            df = min([14] + ds) + (u * (x - cx) + w * (y - cy)) / d * 1.5
+            if tot is None or df > tot[0]: tot = (df, q)
+        q = tot[1]; s.chu(q[0], q[1] + 7, a, 19, X['den'], b=True)
+    for w in filter(None, t.split(';')): c, q = w.rsplit('@', 1); x, y = q.split(','); s.chu(float(x), float(y), c, 17, X['do'], b=True)
     return s

@@ -899,39 +899,2061 @@ TC: Chọn đúng x = 360 trong khoảng đã cho và kết luận | 1
 
 ## Chương III. Số nguyên
 ### Bài 13. Tập hợp các số nguyên
+// @soan
+> Nhiệt độ −5°C, độ sâu −10 m, nợ 20 nghìn đồng… Số tự nhiên không đủ để diễn tả. Ta cần số nguyên!
+MT: Nắm được: tập hợp các số nguyên; thứ tự trong tập số nguyên.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tập hợp các số nguyên
+- ℤ = {…; −3; −2; −1; 0; 1; 2; 3; …}.
+- Số nguyên âm dùng để chỉ nhiệt độ dưới 0°C, độ cao dưới mực nước biển, số tiền nợ, tiền lỗ…
+LT: 2. Thứ tự trong tập số nguyên
+- Trên trục số nằm ngang, điểm a nằm **bên trái** điểm b thì **a < b**.
+- Mọi số nguyên âm đều **nhỏ hơn 0**, nhỏ hơn mọi số nguyên dương.
+- Nếu a, b nguyên dương và a > b thì **−a < −b**.
+HINH: 6-toan/b13-1.svg | Trục số: −4 nằm bên trái −1 nên −4 < −1; −1 nằm bên trái 3 nên −1 < 3.
+LT: 3. Ghi nhớ nhanh
+- **Số nguyên dương**: các số 1; 2; 3; … (có thể viết +1, +2, +3).
+- **Số nguyên âm**: các số −1; −2; −3; ….
+- **Số 0**: không là số nguyên âm, không là số nguyên dương.
+- **Tập hợp ℤ**: gồm số nguyên âm, số 0 và số nguyên dương.
+HINH: 6-toan/b13-2.svg | Tóm tắt bằng hình: Số nguyên dương, Số nguyên âm, Số 0, Tập hợp ℤ.
+DB: Dạng 1. Biểu diễn đại lượng bằng số nguyên
+- Xác định hai hướng ngược nhau (trên/dưới, lãi/lỗ, có/nợ).
+- Quy ước một hướng dương, hướng kia âm.
+DB: Dạng 2. So sánh, sắp xếp số nguyên
+- Nhóm số âm, số 0, số dương.
+- Hai số âm: số nào có phần số tự nhiên lớn hơn thì nhỏ hơn.
+VD: Sắp xếp theo thứ tự tăng dần: 5; −8; 0; −3; 2.
+B: Số âm: −8 < −3.
+B: Số 0 rồi đến số dương: 2 < 5.
+KQ: −8; −3; 0; 2; 5.
+VD: Tàu ngầm đang ở độ sâu 150 m so với mực nước biển. Dùng số nguyên biểu diễn độ cao của tàu.
+B: Quy ước mực nước biển là 0 m, dưới mực nước biển mang dấu âm.
+KQ: Độ cao của tàu là −150 m.
+GN: Số nguyên dương: các số 1; 2; 3; … (có thể viết +1, +2, +3).
+GN: Số nguyên âm: các số −1; −2; −3; ….
+GN: Số 0: không là số nguyên âm, không là số nguyên dương.
+Q: mc | Số nào sau đây là số nguyên âm?
+A) 0
+B) 7
+C) −7 *
+D) 1/2
+E: −7 mang dấu “−” trước số nguyên dương 7.
+Q: mc | Khẳng định nào đúng?
+A) −9 > −5
+B) −1 > 0
+C) −2 > 1
+D) −9 < −5 *
+E: 9 > 5 nên −9 < −5.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Số nguyên âm | các số −1; −2; −3; …
+2) Tập hợp ℤ | gồm số nguyên âm, số 0 và số nguyên dương
+3) Số nguyên dương | các số 1; 2; 3; … (có thể viết +1, +2, +3)
+4) Số 0 | không là số nguyên âm, không là số nguyên dương
+E: Số nguyên âm – các số −1; −2; −3; …; Tập hợp ℤ – gồm số nguyên âm, số 0 và số nguyên dương; Số nguyên dương – các số 1; 2; 3; … (có thể viết +1, +2, +3); Số 0 – không là số nguyên âm, không là số nguyên dương.
+Q: tf | Đúng hay sai?
+a) Số nguyên âm: các số −1; −2; −3; …. | Đ
+b) Số nguyên dương: các số 1; 2; 3; … (có thể viết +1, +2, +3). | Đ
+c) Số 0: gồm số nguyên âm, số 0 và số nguyên dương. | S
+d) Tập hợp ℤ: không là số nguyên âm, không là số nguyên dương. | S
+E: Sửa lại – Số 0: không là số nguyên âm, không là số nguyên dương; Tập hợp ℤ: gồm số nguyên âm, số 0 và số nguyên dương.
+Q: mc | Trong các số −17; −20; 0; 1, số nhỏ nhất là
+A) −17
+B) −20 *
+C) 0
+D) 1
+E: −20 nằm bên trái tất cả các số còn lại trên trục số.
+Q: sa | Có bao nhiêu số nguyên x thỏa mãn −4 < x < 3?
+ANS: 6
+E: x ∈ {−3; −2; −1; 0; 1; 2}.
+Q: sa | Số nguyên âm lớn nhất là số nào?
+ANS: −1
+E: −1 đứng ngay bên trái số 0.
+TL: Nhiệt độ lúc 6 giờ ở Hà Nội 12°C, Mẫu Sơn −2°C, Sa Pa 0°C, Đà Lạt 9°C. Sắp xếp theo thứ tự từ lạnh nhất đến ấm nhất.
+MAU: So sánh: −2 < 0 < 9 < 12.
+MAU: Mẫu Sơn (−2°C), Sa Pa (0°C), Đà Lạt (9°C), Hà Nội (12°C).
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 14. Phép cộng và phép trừ số nguyên
+// @soan
+> Nợ 5 nghìn rồi nợ thêm 3 nghìn là nợ 8 nghìn: (−5) + (−3) = −8. Cộng trừ số nguyên thật gần gũi!
+MT: Nắm được: phép cộng hai số nguyên; phép trừ hai số nguyên.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phép cộng hai số nguyên
+- **Cùng âm**: (−a) + (−b) = −(a + b).
+- **Khác dấu**: tìm hiệu của hai phần số tự nhiên (số lớn trừ số nhỏ) rồi đặt trước kết quả dấu của số có phần số tự nhiên lớn hơn.
+- Tính chất: giao hoán, kết hợp, cộng với 0, cộng với số đối a + (−a) = 0.
+HINH: 6-toan/b14-1.svg | (−5) + (−3) = −8: từ 0 sang trái 5 đơn vị rồi sang trái tiếp 3 đơn vị.
+LT: 2. Phép trừ hai số nguyên
+- Muốn trừ số nguyên a cho số nguyên b, ta cộng a với **số đối của b**: a − b = a + (−b).
+LT: 3. Ghi nhớ nhanh
+- **Cộng hai số nguyên âm**: cộng hai phần số tự nhiên rồi đặt dấu “−”.
+- **Cộng hai số khác dấu**: lấy phần số tự nhiên lớn trừ nhỏ, đặt dấu của số có phần lớn hơn.
+- **Hai số đối nhau**: có tổng bằng 0.
+- **Phép trừ**: a − b = a + (−b).
+HINH: 6-toan/b14-2.svg | Tóm tắt bằng hình: Cộng hai số nguyên âm, Cộng hai số khác dấu, Hai số đối nhau, Phép trừ.
+DB: Dạng 1. Tính tổng, hiệu hai số nguyên
+- Viết phép trừ thành phép cộng với số đối.
+- Xét hai số cùng dấu hay khác dấu rồi áp dụng quy tắc.
+DB: Dạng 2. Tính nhanh
+- Nhóm các số đối nhau hoặc các số có tổng tròn chục, tròn trăm.
+VD: Tính: a) (−17) + (−25); b) 18 + (−30); c) 7 − (−9).
+B: a) −(17 + 25) = −42.
+B: b) 30 > 18 nên kết quả mang dấu “−”: −(30 − 18) = −12.
+B: c) 7 + 9 = 16.
+KQ: −42; −12; 16.
+VD: Nhiệt độ buổi trưa là 4°C, đến đêm giảm 9°C. Nhiệt độ ban đêm là bao nhiêu?
+B: Nhiệt độ ban đêm: 4 − 9 = 4 + (−9) = −(9 − 4) = −5.
+KQ: −5°C.
+GN: Cộng hai số nguyên âm: cộng hai phần số tự nhiên rồi đặt dấu “−”.
+GN: Cộng hai số khác dấu: lấy phần số tự nhiên lớn trừ nhỏ, đặt dấu của số có phần lớn hơn.
+GN: Hai số đối nhau: có tổng bằng 0.
+Q: mc | Kết quả của (−12) + 5 là
+A) 7
+B) −7 *
+C) −17
+D) 17
+E: −(12 − 5) = −7.
+Q: mc | Phép tính 6 − 10 bằng
+A) 4
+B) −4 *
+C) 16
+D) −16
+E: 6 + (−10) = −4.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phép trừ | a − b = a + (−b)
+2) Cộng hai số nguyên âm | cộng hai phần số tự nhiên rồi đặt dấu “−”
+3) Cộng hai số khác dấu | lấy phần số tự nhiên lớn trừ nhỏ, đặt dấu của số có phần lớn hơn
+4) Hai số đối nhau | có tổng bằng 0
+E: Phép trừ – a − b = a + (−b); Cộng hai số nguyên âm – cộng hai phần số tự nhiên rồi đặt dấu “−”; Cộng hai số khác dấu – lấy phần số tự nhiên lớn trừ nhỏ, đặt dấu của số có phần lớn hơn; Hai số đối nhau – có tổng bằng 0.
+Q: tf | Cho a = −8, b = 5. Đúng hay sai?
+a) a + b = −3. | Đ
+b) a − b = −3. | S
+c) b − a = 13. | Đ
+d) Số đối của a là 8. | Đ
+E: −8 + 5 = −3; −8 − 5 = −13; 5 − (−8) = 13.
+Q: sa | Tính (−13) + (−16).
+ANS: −29
+E: Cộng hai số nguyên âm: −(13 + 16) = −29.
+Q: sa | Tính (−48) + (−45).
+ANS: −93
+E: Cộng hai số nguyên âm: −(48 + 45) = −93.
+Q: sa | Tính 30 − (−24).
+ANS: 54
+E: 30 − (−24) = 30 + 24 = 54.
+Q: sa | Tính 34 − (−7).
+ANS: 41
+E: 34 − (−7) = 34 + 7 = 41.
+Q: sa | Tính nhanh: (−37) + 86 + 37 + (−86).
+ANS: 0
+E: (−37 + 37) + (86 − 86) = 0.
+TL: Một tòa nhà có 3 tầng hầm. Thang máy đang ở tầng 5, đi xuống 7 tầng rồi đi lên 4 tầng. Coi tầng trệt là tầng 0, thang máy đang ở tầng mấy?
+MAU: Phép tính: 5 − 7 + 4 = −2 + 4 = 2.
+MAU: Thang máy đang ở tầng 2 (có lúc xuống tầng hầm −2).
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 15. Quy tắc dấu ngoặc
+// @soan
+> Dấu “−” đứng trước ngoặc có sức mạnh đổi dấu tất cả số hạng bên trong!
+MT: Nắm được: quy tắc dấu ngoặc; tính hợp lí.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quy tắc dấu ngoặc
+- a + (b − c) = a + b − c.
+- a − (b − c) = a − b + c.
+- Khi **đưa vào** trong ngoặc có dấu “−” đằng trước cũng phải **đổi dấu** các số hạng.
+LT: 2. Tính hợp lí
+- Trong tổng đại số có thể **thay đổi vị trí** các số hạng kèm dấu và **nhóm** tùy ý.
+LT: 3. Ghi nhớ nhanh
+- **Có dấu “+” đằng trước**: bỏ ngoặc, giữ nguyên dấu các số hạng.
+- **Có dấu “−” đằng trước**: bỏ ngoặc, đổi dấu tất cả các số hạng.
+- **Tổng đại số**: dãy phép cộng, trừ các số nguyên.
+- **Đổi chỗ, nhóm số hạng**: tùy ý, kèm theo dấu của chúng.
+HINH: 6-toan/b15-1.svg | Tóm tắt bằng hình: Có dấu “+” đằng trước, Có dấu “−” đằng trước, Tổng đại số, Đổi chỗ, nhóm số hạng.
+DB: Dạng 1. Bỏ dấu ngoặc rồi tính
+- Nhìn dấu đứng trước ngoặc.
+- Đổi hoặc giữ dấu, sau đó nhóm số hợp lí.
+DB: Dạng 2. Đơn giản biểu thức có chữ
+- Bỏ ngoặc theo quy tắc.
+- Thu gọn các số, giữ lại chữ.
+VD: Tính hợp lí: 794 + [136 − (794 + 136)].
+B: = 794 + 136 − 794 − 136
+B: = (794 − 794) + (136 − 136)
+KQ: 0.
+VD: Rút gọn: x − (12 + x) + 20.
+B: = x − 12 − x + 20
+B: = (x − x) + (20 − 12)
+KQ: 8.
+GN: Có dấu “+” đằng trước: bỏ ngoặc, giữ nguyên dấu các số hạng.
+GN: Có dấu “−” đằng trước: bỏ ngoặc, đổi dấu tất cả các số hạng.
+GN: Tổng đại số: dãy phép cộng, trừ các số nguyên.
+Q: mc | Bỏ ngoặc: 15 − (7 − 3) =
+A) 15 − 7 − 3
+B) 15 + 7 − 3
+C) 15 − 7 + 3 *
+D) 15 + 7 + 3
+E: Đổi dấu: 7 thành −7, −3 thành +3.
+Q: mc | Biểu thức a − (b + c) bằng
+A) a − b + c
+B) a + b − c
+C) a − b − c *
+D) a + b + c
+E: Dấu “−” trước ngoặc đổi dấu cả b và c.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Có dấu “+” đằng trước | bỏ ngoặc, giữ nguyên dấu các số hạng
+2) Có dấu “−” đằng trước | bỏ ngoặc, đổi dấu tất cả các số hạng
+3) Tổng đại số | dãy phép cộng, trừ các số nguyên
+4) Đổi chỗ, nhóm số hạng | tùy ý, kèm theo dấu của chúng
+E: Có dấu “+” đằng trước – bỏ ngoặc, giữ nguyên dấu các số hạng; Có dấu “−” đằng trước – bỏ ngoặc, đổi dấu tất cả các số hạng; Tổng đại số – dãy phép cộng, trừ các số nguyên; Đổi chỗ, nhóm số hạng – tùy ý, kèm theo dấu của chúng.
+Q: tf | Đúng hay sai?
+a) 5 − (3 − 8) = 5 − 3 + 8. | Đ
+b) −(a − b) = −a − b. | S
+c) a + (−b + c) = a − b + c. | Đ
+d) 10 − (4 + 6) = 12. | S
+E: −(a − b) = −a + b; 10 − 10 = 0.
+Q: sa | Tính hợp lí: 26 − (77 + 26) + 6.
+ANS: −71
+E: = 26 − 77 − 26 + 6 = −77 + 6 = −71.
+Q: sa | Tính hợp lí: 25 − (45 + 25) + 9.
+ANS: −36
+E: = 25 − 45 − 25 + 9 = −45 + 9 = −36.
+Q: sa | Tính: (228 − 11) − 228.
+ANS: −11
+E: = 228 − 11 − 228 = −11.
+Q: sa | Tìm x, biết: 15 − (x + 4) = 6.
+ANS: 5
+E: 15 − x − 4 = 6 ⇒ 11 − x = 6 ⇒ x = 5.
+
 ### Bài 16. Phép nhân số nguyên
+// @soan
+> Vì sao âm nhân âm lại ra dương? Hãy quan sát dãy: 3·(−2) = −6; 2·(−2) = −4; 1·(−2) = −2; 0·(−2) = 0; (−1)·(−2) = ?
+MT: Nắm được: phép nhân hai số nguyên; tính chất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phép nhân hai số nguyên
+- **Khác dấu**: m · (−n) = −(m · n) với m, n nguyên dương.
+- **Cùng âm**: (−m) · (−n) = m · n.
+LT: 2. Tính chất
+- Giao hoán, kết hợp, nhân với 1, **phân phối** của phép nhân đối với phép cộng: a(b + c) = ab + ac.
+- Tích có **số chẵn** thừa số âm là số dương; **số lẻ** thừa số âm là số âm.
+LT: 3. Ghi nhớ nhanh
+- **Khác dấu**: nhân hai phần số tự nhiên, đặt dấu “−”.
+- **Cùng dấu âm**: nhân hai phần số tự nhiên, kết quả dương.
+- **Quy tắc dấu**: (+)(+) = +; (−)(−) = +; (+)(−) = −.
+- **Tích bằng 0**: a·b = 0 thì a = 0 hoặc b = 0.
+HINH: 6-toan/b16-1.svg | Tóm tắt bằng hình: Khác dấu, Cùng dấu âm, Quy tắc dấu, Tích bằng 0.
+DB: Dạng 1. Tính tích, xác định dấu
+- Đếm số thừa số âm để suy ra dấu.
+- Nhân các phần số tự nhiên.
+DB: Dạng 2. Tính nhanh
+- Nhóm (−4)·25, (−8)·125, 2·(−5)…; hoặc đặt thừa số chung.
+VD: Tính: a) (−12)·5; b) (−7)·(−9); c) (−4)·37·(−25).
+B: a) −(12·5) = −60.
+B: b) 7·9 = 63.
+B: c) [(−4)·(−25)]·37 = 100·37 = 3 700.
+KQ: −60; 63; 3 700.
+VD: Tính hợp lí: 28·(−15) + 72·(−15).
+B: = (−15)·(28 + 72) = (−15)·100
+KQ: −1 500.
+GN: Khác dấu: nhân hai phần số tự nhiên, đặt dấu “−”.
+GN: Cùng dấu âm: nhân hai phần số tự nhiên, kết quả dương.
+GN: Quy tắc dấu: (+)(+) = +; (−)(−) = +; (+)(−) = −.
+Q: mc | Tích (−6)·(−8) bằng
+A) 48 *
+B) −48
+C) −14
+D) 14
+E: Cùng dấu âm nên tích dương.
+Q: mc | Tích của 5 số nguyên âm là
+A) một số dương
+B) một số âm *
+C) số 0
+D) không xác định được
+E: Số thừa số âm lẻ nên tích âm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Khác dấu | nhân hai phần số tự nhiên, đặt dấu “−”
+2) Cùng dấu âm | nhân hai phần số tự nhiên, kết quả dương
+3) Quy tắc dấu | (+)(+) = +; (−)(−) = +; (+)(−) = −
+4) Tích bằng 0 | a·b = 0 thì a = 0 hoặc b = 0
+E: Khác dấu – nhân hai phần số tự nhiên, đặt dấu “−”; Cùng dấu âm – nhân hai phần số tự nhiên, kết quả dương; Quy tắc dấu – (+)(+) = +; (−)(−) = +; (+)(−) = −; Tích bằng 0 – a·b = 0 thì a = 0 hoặc b = 0.
+Q: tf | Đúng hay sai?
+a) Quy tắc dấu: a·b = 0 thì a = 0 hoặc b = 0. | S
+b) Cùng dấu âm: (+)(+) = +; (−)(−) = +; (+)(−) = −. | S
+c) Khác dấu: nhân hai phần số tự nhiên, đặt dấu “−”. | Đ
+d) Tích bằng 0: a·b = 0 thì a = 0 hoặc b = 0. | Đ
+E: Sửa lại – Quy tắc dấu: (+)(+) = +; (−)(−) = +; (+)(−) = −; Cùng dấu âm: nhân hai phần số tự nhiên, kết quả dương.
+Q: sa | Tính (−15) · 9.
+ANS: −135
+E: Hai số khác dấu: −(15 · 9) = −135.
+Q: sa | Tính (−9) · 6.
+ANS: −54
+E: Hai số khác dấu: −(9 · 6) = −54.
+Q: sa | Tính (−10) · (−9).
+ANS: 90
+E: Hai số cùng âm: 10 · 9 = 90.
+Q: sa | Tính (−9) · (−12).
+ANS: 108
+E: Hai số cùng âm: 9 · 12 = 108.
+Q: sa | Tìm x, biết: (x − 4)·(−7) = 0.
+ANS: 4
+E: −7 ≠ 0 nên x − 4 = 0.
+TL: Một xưởng may lỗ 3 triệu đồng mỗi ngày trong 4 ngày đầu và lãi 5 triệu đồng mỗi ngày trong 6 ngày sau. Tính lãi, lỗ sau 10 ngày.
+MAU: (−3)·4 + 5·6 = −12 + 30 = 18.
+MAU: Xưởng lãi 18 triệu đồng.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 17. Phép chia hết. Ước và bội của một số nguyên
+// @soan
+> −18 chia hết cho 6 vì −18 = 6·(−3). Vậy ước của một số nguyên có cả số âm!
+MT: Nắm được: phép chia hết; ước và bội.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phép chia hết
+- Với a, b nguyên, b ≠ 0, nếu có số nguyên q sao cho **a = bq** thì a chia hết cho b, viết a ⋮ b.
+- Cùng dấu → thương dương; khác dấu → thương âm.
+LT: 2. Ước và bội
+- Ư(6) = {−6; −3; −2; −1; 1; 2; 3; 6}.
+- B(4) = {…; −8; −4; 0; 4; 8; …}. Số 0 là bội của mọi số nguyên khác 0.
+LT: 3. Ghi nhớ nhanh
+- **Phép chia hết**: a = b·q (b ≠ 0) thì a : b = q.
+- **Dấu của thương**: giống quy tắc dấu của phép nhân.
+- **Ước và bội**: a ⋮ b thì b là ước của a, a là bội của b.
+- **Ước âm**: nếu b là ước của a thì −b cũng là ước của a.
+HINH: 6-toan/b17-1.svg | Tóm tắt bằng hình: Phép chia hết, Dấu của thương, Ước và bội, Ước âm.
+DB: Dạng 1. Tìm tất cả các ước
+- Tìm ước nguyên dương trước.
+- Bổ sung số đối của chúng.
+DB: Dạng 2. Tìm số nguyên n để a chia hết cho n + k
+- n + k là ước của a.
+- Lập bảng tìm n.
+VD: Tìm tất cả các ước của −10.
+B: Các ước dương của 10: 1; 2; 5; 10.
+B: Thêm các số đối: −1; −2; −5; −10.
+KQ: {−10; −5; −2; −1; 1; 2; 5; 10}.
+VD: Tìm số nguyên n để 5 ⋮ (n − 1).
+B: n − 1 ∈ {−5; −1; 1; 5}.
+B: Suy ra n ∈ {−4; 0; 2; 6}.
+KQ: n ∈ {−4; 0; 2; 6}.
+GN: Phép chia hết: a = b·q (b ≠ 0) thì a : b = q.
+GN: Dấu của thương: giống quy tắc dấu của phép nhân.
+GN: Ước và bội: a ⋮ b thì b là ước của a, a là bội của b.
+Q: mc | Kết quả (−48) : 6 là
+A) 8
+B) −42
+C) −54
+D) −8 *
+E: Khác dấu nên thương âm: −8.
+Q: mc | Số nguyên tố 7 có bao nhiêu ước nguyên?
+A) 2
+B) 1
+C) 7
+D) 4 *
+E: Ư(7) = {−7; −1; 1; 7}.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ước âm | nếu b là ước của a thì −b cũng là ước của a
+2) Ước và bội | a ⋮ b thì b là ước của a, a là bội của b
+3) Dấu của thương | giống quy tắc dấu của phép nhân
+4) Phép chia hết | a = b·q (b ≠ 0) thì a : b = q
+E: Ước âm – nếu b là ước của a thì −b cũng là ước của a; Ước và bội – a ⋮ b thì b là ước của a, a là bội của b; Dấu của thương – giống quy tắc dấu của phép nhân; Phép chia hết – a = b·q (b ≠ 0) thì a : b = q.
+Q: tf | Đúng hay sai?
+a) Dấu của thương: giống quy tắc dấu của phép nhân. | Đ
+b) Ước và bội: nếu b là ước của a thì −b cũng là ước của a. | S
+c) Ước âm: nếu b là ước của a thì −b cũng là ước của a. | Đ
+d) Phép chia hết: nếu b là ước của a thì −b cũng là ước của a. | S
+E: Sửa lại – Ước và bội: a ⋮ b thì b là ước của a, a là bội của b; Phép chia hết: a = b·q (b ≠ 0) thì a : b = q.
+Q: sa | Tính 8 : (−2).
+ANS: −4
+E: Khác dấu nên thương âm: 8 : (−2) = −4.
+Q: sa | Tính 14 : (−7).
+ANS: −2
+E: Khác dấu nên thương âm: 14 : (−7) = −2.
+Q: sa | Tính (−42) : (−6).
+ANS: 7
+E: Cùng dấu nên thương dương: 7.
+Q: sa | Có bao nhiêu bội của 5 lớn hơn −12 và nhỏ hơn 12?
+ANS: 5
+E: −10; −5; 0; 5; 10.
+
 ## Chương IV. Một số hình phẳng trong thực tiễn
 ### Bài 18. Hình tam giác đều. Hình vuông. Hình lục giác đều
+// @soan
+> Viên gạch, tổ ong, biển báo giao thông… ẩn chứa những hình phẳng thật đều đặn!
+MT: Nắm được: các yếu tố cơ bản; cách vẽ.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Các yếu tố cơ bản
+- **Tam giác đều ABC**: AB = BC = CA; góc A = góc B = góc C = 60°.
+- **Hình vuông**: bốn cạnh bằng nhau, bốn góc 90°, hai đường chéo bằng nhau.
+- **Lục giác đều**: sáu cạnh bằng nhau, sáu góc 120°, ba đường chéo chính bằng nhau.
+HINH: 6-toan/b18-1.svg | Lục giác đều ABCDEF với ba đường chéo chính AD, BE, CF bằng nhau.
+HINH: 6-toan/b18-2.svg | Cách vẽ hình vuông ABCD cạnh 4 cm bằng ê ke.
+LT: 2. Cách vẽ
+- **Tam giác đều** cạnh a: vẽ AB = a, dựng góc 60° tại A và B, hai tia cắt nhau ở C.
+- **Hình vuông**: vẽ cạnh, dựng hai góc vuông, lấy cạnh bên bằng nhau.
+LT: 3. Ghi nhớ nhanh
+- **Tam giác đều**: 3 cạnh bằng nhau, 3 góc bằng nhau và bằng 60°.
+- **Hình vuông**: 4 cạnh bằng nhau, 4 góc vuông, 2 đường chéo bằng nhau.
+- **Lục giác đều**: 6 cạnh bằng nhau, 6 góc bằng nhau và bằng 120°.
+- **Đường chéo chính**: 3 đường chéo chính của lục giác đều bằng nhau.
+HINH: 6-toan/b18-3.svg | Tóm tắt bằng hình: Tam giác đều, Hình vuông, Lục giác đều, Đường chéo chính.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Ghép 6 tam giác đều cạnh 2 cm được hình gì? Cạnh dài bao nhiêu?
+B: Sáu góc 60° chung đỉnh tạo thành 360°.
+B: Mỗi cạnh ngoài là một cạnh tam giác.
+KQ: Lục giác đều cạnh 2 cm.
+GN: Tam giác đều: 3 cạnh bằng nhau, 3 góc bằng nhau và bằng 60°.
+GN: Hình vuông: 4 cạnh bằng nhau, 4 góc vuông, 2 đường chéo bằng nhau.
+GN: Lục giác đều: 6 cạnh bằng nhau, 6 góc bằng nhau và bằng 120°.
+Q: mc | Mỗi góc của tam giác đều bằng
+A) 90°
+B) 120°
+C) 45°
+D) 60° *
+E: Ba góc bằng nhau, mỗi góc 60°.
+Q: mc | Lục giác đều có mấy đường chéo chính?
+A) 6
+B) 4
+C) 9
+D) 3 *
+E: AD, BE, CF.
+Q: mc | Hình có bốn cạnh bằng nhau và bốn góc vuông là
+A) hình vuông *
+B) hình thoi
+C) hình chữ nhật
+D) hình bình hành
+E: Đó là hình vuông.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hình vuông | 4 cạnh bằng nhau, 4 góc vuông, 2 đường chéo bằng nhau
+2) Lục giác đều | 6 cạnh bằng nhau, 6 góc bằng nhau và bằng 120°
+3) Tam giác đều | 3 cạnh bằng nhau, 3 góc bằng nhau và bằng 60°
+4) Đường chéo chính | 3 đường chéo chính của lục giác đều bằng nhau
+E: Hình vuông – 4 cạnh bằng nhau, 4 góc vuông, 2 đường chéo bằng nhau; Lục giác đều – 6 cạnh bằng nhau, 6 góc bằng nhau và bằng 120°; Tam giác đều – 3 cạnh bằng nhau, 3 góc bằng nhau và bằng 60°; Đường chéo chính – 3 đường chéo chính của lục giác đều bằng nhau.
+Q: tf | Đúng hay sai?
+a) Hình vuông: 4 cạnh bằng nhau, 4 góc vuông, 2 đường chéo bằng nhau. | Đ
+b) Lục giác đều: 6 cạnh bằng nhau, 6 góc bằng nhau và bằng 120°. | Đ
+c) Tam giác đều: 3 đường chéo chính của lục giác đều bằng nhau. | S
+d) Đường chéo chính: 4 cạnh bằng nhau, 4 góc vuông, 2 đường chéo bằng nhau. | S
+E: Sửa lại – Tam giác đều: 3 cạnh bằng nhau, 3 góc bằng nhau và bằng 60°; Đường chéo chính: 3 đường chéo chính của lục giác đều bằng nhau.
+Q: sa | Tam giác đều cạnh 3 cm có chu vi bao nhiêu xăng-ti-mét?
+ANS: 9
+E: 3 · 3 = 9 (cm).
+Q: sa | Lục giác đều có chu vi 48 cm. Cạnh của nó dài bao nhiêu xăng-ti-mét?
+ANS: 8
+E: 48 : 6 = 8 (cm).
+Q: ord | Sắp xếp theo đúng thứ tự – Cách vẽ hình vuông ABCD cạnh 4 cm bằng ê ke:
+1) Vẽ đoạn AB = 4 cm
+2) Vẽ đường vuông góc với AB tại A, lấy D sao cho AD = 4 cm
+3) Vẽ đường vuông góc với AB tại B, lấy C sao cho BC = 4 cm
+4) Nối C với D
+E: Kiểm tra: CD = 4 cm và các góc đều vuông.
+
 ### Bài 19. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân
+// @soan
+> Cánh cửa, cánh diều, bậc thang, mái nhà – mỗi vật là một tứ giác đặc biệt.
+MT: Nắm được: hình chữ nhật và hình thoi; hình bình hành và hình thang cân.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hình chữ nhật và hình thoi
+- **Chữ nhật**: các góc bằng 90°; cạnh đối song song và bằng nhau; hai đường chéo bằng nhau.
+- **Hình thoi**: bốn cạnh bằng nhau; cạnh đối song song; góc đối bằng nhau; hai đường chéo vuông góc.
+HINH: 6-toan/b19-1.svg | Bốn tứ giác thường gặp.
+LT: 2. Hình bình hành và hình thang cân
+- **Bình hành**: cạnh đối song song, bằng nhau; hai đường chéo cắt nhau tại trung điểm mỗi đường.
+- **Thang cân**: hai cạnh đáy song song, hai cạnh bên bằng nhau, hai góc kề một đáy bằng nhau, hai đường chéo bằng nhau.
+LT: 3. Ghi nhớ nhanh
+- **Hình chữ nhật**: 4 góc vuông, 2 cặp cạnh đối bằng nhau, 2 đường chéo bằng nhau.
+- **Hình thoi**: 4 cạnh bằng nhau, 2 đường chéo vuông góc.
+- **Hình bình hành**: các cạnh đối song song và bằng nhau, các góc đối bằng nhau.
+- **Hình thang cân**: 2 đáy song song, 2 cạnh bên bằng nhau, 2 đường chéo bằng nhau.
+HINH: 6-toan/b19-2.svg | Tóm tắt bằng hình: Hình chữ nhật, Hình thoi, Hình bình hành, Hình thang cân.
+DB: Dạng 1. Nhận biết hình
+- Kiểm tra cạnh, góc, đường chéo.
+- So với dấu hiệu của từng hình.
+VD: Hình bình hành ABCD có AB = 5 cm, BC = 3 cm. Tính CD, AD.
+B: Các cạnh đối của hình bình hành bằng nhau.
+KQ: CD = 5 cm, AD = 3 cm.
+GN: Hình chữ nhật: 4 góc vuông, 2 cặp cạnh đối bằng nhau, 2 đường chéo bằng nhau.
+GN: Hình thoi: 4 cạnh bằng nhau, 2 đường chéo vuông góc.
+GN: Hình bình hành: các cạnh đối song song và bằng nhau, các góc đối bằng nhau.
+Q: mc | Hình nào có hai đường chéo vuông góc với nhau?
+A) Hình thoi *
+B) Hình chữ nhật (không vuông)
+C) Hình thang cân
+D) Hình bình hành (không thoi)
+E: Hai đường chéo hình thoi vuông góc.
+Q: mc | Hai đường chéo của hình nào luôn bằng nhau?
+A) Hình bình hành
+B) Hình thoi
+C) Hình thang cân *
+D) Hình thang bất kì
+E: Hình thang cân có hai đường chéo bằng nhau.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hình thang cân | 2 đáy song song, 2 cạnh bên bằng nhau, 2 đường chéo bằng nhau
+2) Hình chữ nhật | 4 góc vuông, 2 cặp cạnh đối bằng nhau, 2 đường chéo bằng nhau
+3) Hình thoi | 4 cạnh bằng nhau, 2 đường chéo vuông góc
+4) Hình bình hành | các cạnh đối song song và bằng nhau, các góc đối bằng nhau
+E: Hình thang cân – 2 đáy song song, 2 cạnh bên bằng nhau, 2 đường chéo bằng nhau; Hình chữ nhật – 4 góc vuông, 2 cặp cạnh đối bằng nhau, 2 đường chéo bằng nhau; Hình thoi – 4 cạnh bằng nhau, 2 đường chéo vuông góc; Hình bình hành – các cạnh đối song song và bằng nhau, các góc đối bằng nhau.
+Q: tf | Đúng hay sai?
+a) Hình vuông cũng là hình thoi. | Đ
+b) Hình chữ nhật có bốn cạnh bằng nhau. | S
+c) Hình bình hành có các góc đối bằng nhau. | Đ
+d) Hình thang cân có hai cạnh bên bằng nhau. | Đ
+E: Hình chữ nhật chỉ có các cạnh đối bằng nhau.
+Q: sa | Hình thoi có một cạnh dài 7 cm. Ba cạnh còn lại dài tổng cộng bao nhiêu xăng-ti-mét?
+ANS: 21
+E: 3 · 7 = 21.
+
 ### Bài 20. Chu vi và diện tích của một số tứ giác đã học
+// @soan
+> Lát nền nhà cần bao nhiêu gạch? Rào vườn cần bao nhiêu mét lưới? Dùng ngay diện tích và chu vi!
+MT: Nắm được: công thức chu vi; công thức diện tích.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Công thức chu vi
+- Hình vuông **4a**; hình chữ nhật, hình bình hành **2(a + b)**; hình thoi **4m**; hình thang: tổng bốn cạnh.
+LT: 2. Công thức diện tích
+- Hình vuông **a²**; hình chữ nhật **ab**; hình bình hành **a·h**; hình thoi **½·tích hai đường chéo**; hình thang **½(a + b)h**.
+HINH: 6-toan/b20-1.svg | Hình thang có hai đáy a, b và đường cao h: S = (a + b)·h : 2.
+LT: 3. Ghi nhớ nhanh
+- **Hình chữ nhật**: C = 2(a + b); S = a·b.
+- **Hình vuông**: C = 4a; S = a².
+- **Hình thang**: C = tổng 4 cạnh; S = (a + b)·h : 2.
+- **Hình bình hành**: C = 2(a + b); S = a·h.
+- **Hình thoi**: C = 4m; S = a·b : 2 (a, b là hai đường chéo).
+HINH: 6-toan/b20-2.svg | Tóm tắt bằng hình: Hình chữ nhật, Hình vuông, Hình thang, Hình bình hành, Hình thoi.
+DB: Dạng 1. Bài toán lát gạch, sơn tường
+- Tính diện tích cần lát (cùng đơn vị).
+- Chia cho diện tích một viên gạch.
+VD: Nền phòng hình chữ nhật 6 m × 4 m lát gạch vuông cạnh 40 cm. Cần bao nhiêu viên?
+B: Diện tích nền: 6·4 = 24 (m²) = 240 000 cm².
+B: Diện tích một viên: 40·40 = 1 600 (cm²).
+B: 240 000 : 1 600 = 150.
+KQ: 150 viên gạch.
+VD: Tính diện tích hình thoi có hai đường chéo 12 cm và 9 cm.
+B: S = 12·9 : 2 = 54.
+KQ: 54 cm².
+GN: Hình chữ nhật: C = 2(a + b); S = a·b.
+GN: Hình vuông: C = 4a; S = a².
+GN: Hình thang: C = tổng 4 cạnh; S = (a + b)·h : 2.
+Q: mc | Diện tích hình bình hành có cạnh 10 cm, chiều cao tương ứng 6 cm là
+A) 30 cm²
+B) 32 cm²
+C) 60 cm² *
+D) 16 cm²
+E: S = 10·6 = 60.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hình chữ nhật | C = 2(a + b); S = a·b
+2) Hình thang | C = tổng 4 cạnh; S = (a + b)·h : 2
+3) Hình vuông | C = 4a; S = a²
+4) Hình thoi | C = 4m; S = a·b : 2 (a, b là hai đường chéo)
+5) Hình bình hành | C = 2(a + b); S = a·h
+E: Hình chữ nhật – C = 2(a + b); S = a·b; Hình thang – C = tổng 4 cạnh; S = (a + b)·h : 2; Hình vuông – C = 4a; S = a²; Hình thoi – C = 4m; S = a·b : 2 (a, b là hai đường chéo); Hình bình hành – C = 2(a + b); S = a·h.
+Q: tf | Đúng hay sai?
+a) Hình thoi: C = tổng 4 cạnh; S = (a + b)·h : 2. | S
+b) Hình chữ nhật: C = 2(a + b); S = a·b. | Đ
+c) Hình vuông: C = 4a; S = a². | Đ
+d) Hình bình hành: C = 4a; S = a². | S
+E: Sửa lại – Hình thoi: C = 4m; S = a·b : 2 (a, b là hai đường chéo); Hình bình hành: C = 2(a + b); S = a·h.
+Q: sa | Hình chữ nhật có hai cạnh 9 cm và 7 cm. Tính diện tích (cm²).
+ANS: 63
+E: S = 9 · 7 = 63 (cm²).
+Q: sa | Hình thang có hai đáy 7 cm, 14 cm và chiều cao 2 cm. Tính diện tích (cm²).
+ANS: 21
+E: S = (7 + 14) · 2 : 2 = 21 (cm²).
+Q: sa | Hình thoi có hai đường chéo 12 cm và 5 cm. Tính diện tích (cm²).
+ANS: 30
+E: S = 12 · 5 : 2 = 30 (cm²).
+Q: sa | Hình vuông có chu vi 36 m. Tính diện tích (m²).
+ANS: 81
+E: Cạnh 36 : 4 = 9 (m); S = 9² = 81 (m²).
+TL: Mảnh vườn hình chữ nhật dài 20 m, rộng 15 m, có lối đi hình bình hành cắt ngang vườn, cạnh đáy 2 m nằm trên chiều dài, chiều cao 15 m. Tính diện tích phần trồng rau.
+MAU: Diện tích vườn: 20·15 = 300 (m²).
+MAU: Diện tích lối đi: 2·15 = 30 (m²).
+MAU: Diện tích trồng rau: 300 − 30 = 270 (m²).
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chương V. Tính đối xứng của hình phẳng trong tự nhiên
 ### Bài 21. Hình có trục đối xứng
+// @soan
+> Gấp đôi chiếc lá, cánh bướm, hai nửa trùng khít nhau. Đường gấp ấy chính là trục đối xứng!
+MT: Nắm được: hình có trục đối xứng; trục đối xứng của một số hình phẳng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hình có trục đối xứng
+- Hình có trục đối xứng d nếu gấp hình theo d thì hai phần **chồng khít** lên nhau.
+- Trong tự nhiên: con bướm, chiếc lá, bông tuyết; trong kiến trúc: Tháp Rùa, Khuê Văn Các.
+LT: 2. Trục đối xứng của một số hình phẳng
+- Đoạn thẳng AB: trục đi qua trung điểm và vuông góc với AB. Hình thoi **2**, hình chữ nhật **2**, hình thang cân **1**, hình vuông **4**, tam giác đều **3**, lục giác đều **6**, hình tròn **vô số**.
+HINH: 6-toan/b21-1.svg | Hình vuông có 4 trục đối xứng (nét đứt đỏ).
+LT: 3. Ghi nhớ nhanh
+- **Trục đối xứng**: đường thẳng chia hình thành hai phần chồng khít khi gấp.
+- **Hình tròn**: vô số trục đối xứng (mọi đường kính).
+- **Hình vuông**: 4 trục đối xứng.
+- **Tam giác đều**: 3 trục đối xứng.
+- **Lục giác đều**: 6 trục đối xứng.
+HINH: 6-toan/b21-2.svg | Tóm tắt bằng hình: Trục đối xứng, Hình tròn, Hình vuông, Tam giác đều, Lục giác đều.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Trong các chữ H, E, F, M chữ nào có trục đối xứng? Mấy trục?
+B: H: trục dọc và trục ngang (2 trục).
+B: E: một trục ngang. M: một trục dọc.
+B: F không có.
+KQ: H (2 trục), E và M (1 trục).
+GN: Trục đối xứng: đường thẳng chia hình thành hai phần chồng khít khi gấp.
+GN: Hình tròn: vô số trục đối xứng (mọi đường kính).
+GN: Hình vuông: 4 trục đối xứng.
+Q: mc | Hình nào không có trục đối xứng?
+A) Hình thoi
+B) Hình bình hành (không phải hình thoi, chữ nhật) *
+C) Hình chữ nhật
+D) Hình thang cân
+E: Gấp hình bình hành theo đường nào hai phần cũng không khít.
+Q: mc | Hình chữ nhật (không vuông) có số trục đối xứng là
+A) 4
+B) 1
+C) 0
+D) 2 *
+E: Hai đường nối trung điểm các cặp cạnh đối.
+Q: mc | Chữ in hoa nào có trục đối xứng?
+A) N
+B) S
+C) A *
+D) Z
+E: Chữ A có trục đối xứng dọc.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hình vuông | 4 trục đối xứng
+2) Lục giác đều | 6 trục đối xứng
+3) Trục đối xứng | đường thẳng chia hình thành hai phần chồng khít khi gấp
+4) Hình tròn | vô số trục đối xứng (mọi đường kính)
+5) Tam giác đều | 3 trục đối xứng
+E: Hình vuông – 4 trục đối xứng; Lục giác đều – 6 trục đối xứng; Trục đối xứng – đường thẳng chia hình thành hai phần chồng khít khi gấp; Hình tròn – vô số trục đối xứng (mọi đường kính); Tam giác đều – 3 trục đối xứng.
+Q: tf | Đúng hay sai?
+a) Lục giác đều: vô số trục đối xứng (mọi đường kính). | S
+b) Hình vuông: 4 trục đối xứng. | Đ
+c) Tam giác đều: 4 trục đối xứng. | S
+d) Hình tròn: vô số trục đối xứng (mọi đường kính). | Đ
+E: Sửa lại – Lục giác đều: 6 trục đối xứng; Tam giác đều: 3 trục đối xứng.
+Q: sa | Tam giác đều có mấy trục đối xứng?
+ANS: 3
+E: Mỗi trục đi qua một đỉnh và trung điểm cạnh đối diện.
+Q: sa | Hình tròn có bao nhiêu trục đối xứng? (trả lời bằng chữ)
+ANS: vô số
+E: Mỗi đường thẳng qua tâm là một trục đối xứng.
+
 ### Bài 22. Hình có tâm đối xứng
+// @soan
+> Quay cỏ bốn lá nửa vòng quanh tâm, nó lại trùng với chính nó. Kì diệu chưa?
+MT: Nắm được: hình có tâm đối xứng; tâm đối xứng của một số hình phẳng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Hình có tâm đối xứng
+- Hình có tâm đối xứng O nếu quay hình **nửa vòng** quanh O thì vị trí mới **chồng khít** vị trí ban đầu.
+LT: 2. Tâm đối xứng của một số hình phẳng
+- Hình bình hành, chữ nhật, thoi, vuông: **giao điểm hai đường chéo**. Lục giác đều: giao điểm ba đường chéo chính. Hình tròn: **tâm**.
+- Tam giác đều, hình thang cân **không có** tâm đối xứng.
+HINH: 6-toan/b22-1.svg | Giao điểm O của hai đường chéo là tâm đối xứng của hình bình hành.
+LT: 3. Ghi nhớ nhanh
+- **Tâm đối xứng**: điểm O sao cho quay nửa vòng quanh O hình trùng chính nó.
+- **Hình tròn**: tâm đối xứng là tâm hình tròn.
+- **Hình bình hành**: tâm đối xứng là giao điểm hai đường chéo.
+- **Tam giác đều**: không có tâm đối xứng.
+HINH: 6-toan/b22-2.svg | Tóm tắt bằng hình: Tâm đối xứng, Hình tròn, Hình bình hành, Tam giác đều.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hình bình hành ABCD có tâm đối xứng O, AC = 10 cm, BD = 14 cm. Tính OA, OB.
+B: O là trung điểm của mỗi đường chéo.
+B: OA = 10 : 2; OB = 14 : 2.
+KQ: OA = 5 cm, OB = 7 cm.
+GN: Tâm đối xứng: điểm O sao cho quay nửa vòng quanh O hình trùng chính nó.
+GN: Hình tròn: tâm đối xứng là tâm hình tròn.
+GN: Hình bình hành: tâm đối xứng là giao điểm hai đường chéo.
+Q: mc | Hình nào không có tâm đối xứng?
+A) Tam giác đều *
+B) Hình vuông
+C) Hình bình hành
+D) Hình tròn
+E: Quay nửa vòng, tam giác đều bị lộn ngược.
+Q: mc | Chữ nào có tâm đối xứng?
+A) A
+B) M
+C) N *
+D) E
+E: Quay chữ N nửa vòng vẫn được chữ N.
+Q: mc | Hình nào vừa có trục đối xứng vừa có tâm đối xứng?
+A) Hình thang cân
+B) Tam giác đều
+C) Hình chữ nhật *
+D) Hình bình hành thường
+E: Hình chữ nhật có 2 trục, tâm là giao điểm hai đường chéo.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tam giác đều | không có tâm đối xứng
+2) Tâm đối xứng | điểm O sao cho quay nửa vòng quanh O hình trùng chính nó
+3) Hình tròn | tâm đối xứng là tâm hình tròn
+4) Hình bình hành | tâm đối xứng là giao điểm hai đường chéo
+E: Tam giác đều – không có tâm đối xứng; Tâm đối xứng – điểm O sao cho quay nửa vòng quanh O hình trùng chính nó; Hình tròn – tâm đối xứng là tâm hình tròn; Hình bình hành – tâm đối xứng là giao điểm hai đường chéo.
+Q: tf | Đúng hay sai?
+a) Hình vuông có tâm đối xứng. | Đ
+b) Hình thang cân có tâm đối xứng. | S
+c) Hình tròn có một tâm đối xứng. | Đ
+d) Mọi hình có trục đối xứng đều có tâm đối xứng. | S
+E: Tam giác đều có trục đối xứng nhưng không có tâm đối xứng.
+Q: sa | Đoạn thẳng AB dài 8 cm có tâm đối xứng O. Tính độ dài OA (cm).
+ANS: 4
+E: O là trung điểm của AB nên OA = 8 : 2 = 4.
+
 ## Chương VI. Phân số
 ### Bài 23. Mở rộng phân số. Phân số bằng nhau
+// @soan
+> 3 người chung nhau nợ 2 triệu, mỗi người nợ −2/3 triệu. Phân số giờ có cả tử và mẫu là số nguyên âm!
+MT: Nắm được: phân số và phân số bằng nhau; tính chất cơ bản, rút gọn.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phân số và phân số bằng nhau
+- **a/b** (a, b ∈ ℤ, b ≠ 0) là phân số. **a/b = c/d khi a·d = b·c** (quy tắc bằng nhau).
+HINH: 6-toan/b23-1.svg | 1/2 = 2/4 = 4/8 vì cùng tô phần dài bằng nhau.
+LT: 2. Tính chất cơ bản, rút gọn
+- a/b = (a·m)/(b·m) với m ≠ 0; a/b = (a : n)/(b : n) với n ∈ ƯC(a, b).
+- Muốn rút gọn về **tối giản**, chia cả tử và mẫu cho **ƯCLN**.
+- Phân số có mẫu âm viết được thành mẫu dương: 3/(−5) = −3/5.
+LT: 3. Ghi nhớ nhanh
+- **Phân số**: a/b với a, b nguyên và b ≠ 0.
+- **Hai phân số bằng nhau**: a/b = c/d nếu a·d = b·c.
+- **Tính chất cơ bản**: nhân (chia) cả tử và mẫu với cùng số khác 0.
+- **Phân số tối giản**: tử và mẫu chỉ có ước chung là 1 và −1.
+HINH: 6-toan/b23-2.svg | Tóm tắt bằng hình: Phân số, Hai phân số bằng nhau, Tính chất cơ bản, Phân số tối giản.
+DB: Dạng 1. Kiểm tra hai phân số bằng nhau
+- Tính hai tích chéo a·d và b·c rồi so sánh.
+DB: Dạng 2. Rút gọn phân số
+- Tìm ƯCLN của tử và mẫu (bỏ dấu).
+- Chia cả tử và mẫu cho ƯCLN, viết mẫu dương.
+VD: Rút gọn phân số −18/24.
+B: ƯCLN(18, 24) = 6.
+B: −18/24 = (−18 : 6)/(24 : 6).
+KQ: −3/4.
+VD: Tìm số nguyên x, biết x/6 = −10/12.
+B: 12·x = 6·(−10) = −60.
+B: x = −60 : 12.
+KQ: x = −5.
+GN: Phân số: a/b với a, b nguyên và b ≠ 0.
+GN: Hai phân số bằng nhau: a/b = c/d nếu a·d = b·c.
+GN: Tính chất cơ bản: nhân (chia) cả tử và mẫu với cùng số khác 0.
+Q: mc | Phân số bằng −2/3 là
+A) 8/12
+B) −4/9
+C) −6/8
+D) −8/12 *
+E: (−2)·12 = 3·(−8).
+Q: mc | Cách viết nào không phải là phân số?
+A) 5/0 *
+B) −3/4
+C) 0/7
+D) 6/(−1)
+E: Mẫu phải khác 0.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Hai phân số bằng nhau | a/b = c/d nếu a·d = b·c
+2) Phân số tối giản | tử và mẫu chỉ có ước chung là 1 và −1
+3) Phân số | a/b với a, b nguyên và b ≠ 0
+4) Tính chất cơ bản | nhân (chia) cả tử và mẫu với cùng số khác 0
+E: Hai phân số bằng nhau – a/b = c/d nếu a·d = b·c; Phân số tối giản – tử và mẫu chỉ có ước chung là 1 và −1; Phân số – a/b với a, b nguyên và b ≠ 0; Tính chất cơ bản – nhân (chia) cả tử và mẫu với cùng số khác 0.
+Q: tf | Đúng hay sai?
+a) Hai phân số bằng nhau: nhân (chia) cả tử và mẫu với cùng số khác 0. | S
+b) Phân số: nhân (chia) cả tử và mẫu với cùng số khác 0. | S
+c) Phân số tối giản: tử và mẫu chỉ có ước chung là 1 và −1. | Đ
+d) Tính chất cơ bản: nhân (chia) cả tử và mẫu với cùng số khác 0. | Đ
+E: Sửa lại – Hai phân số bằng nhau: a/b = c/d nếu a·d = b·c; Phân số: a/b với a, b nguyên và b ≠ 0.
+Q: sa | Rút gọn phân số 6/15 về dạng tối giản (viết dạng a/b).
+ANS: 2/5 || 0,4
+E: Chia cả tử và mẫu cho 3: 2/5.
+Q: sa | Rút gọn phân số 81/18 về dạng tối giản (viết dạng a/b).
+ANS: 9/2 || 4,5
+E: Chia cả tử và mẫu cho 9: 9/2.
+Q: sa | Tìm số nguyên x, biết x/18 = −8/9.
+ANS: −16
+E: x = −8 · 2 = −16.
+
 ### Bài 24. So sánh phân số. Hỗn số dương
+// @soan
+> 7/8 cái bánh và 5/6 cái bánh, phần nào nhiều hơn? Quy đồng là biết ngay!
+MT: Nắm được: quy đồng và so sánh; hỗn số dương.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quy đồng và so sánh
+- Viết các phân số với **mẫu dương**, quy đồng, so sánh tử.
+- Phân số **âm < 0 < phân số dương**.
+LT: 2. Hỗn số dương
+- 7/4 = 1 + 3/4 = 1 3/4. Phân số lớn hơn 1 có thể viết thành hỗn số và ngược lại: q r/b = (q·b + r)/b.
+HINH: 6-toan/b24-1.svg | 1 3/4 = 7/4: một hình tròn và ba phần tư hình tròn.
+LT: 3. Ghi nhớ nhanh
+- **Quy đồng mẫu**: tìm BCNN của các mẫu, nhân tử và mẫu với thừa số phụ.
+- **Cùng mẫu dương**: tử lớn hơn thì phân số lớn hơn.
+- **Khác mẫu**: quy đồng về cùng mẫu dương rồi so sánh tử.
+- **Hỗn số dương**: gồm phần nguyên và phần phân số nhỏ hơn 1.
+HINH: 6-toan/b24-2.svg | Tóm tắt bằng hình: Quy đồng mẫu, Cùng mẫu dương, Khác mẫu, Hỗn số dương.
+DB: Dạng 1. So sánh hai phân số
+- Đưa về mẫu dương, quy đồng.
+- Hoặc so sánh với số trung gian 0, 1.
+VD: So sánh −3/8 và −5/12.
+B: BCNN(8, 12) = 24.
+B: −3/8 = −9/24; −5/12 = −10/24.
+B: −9 > −10.
+KQ: −3/8 > −5/12.
+VD: Viết 17/5 thành hỗn số.
+B: 17 : 5 = 3 dư 2.
+KQ: 3 2/5.
+GN: Quy đồng mẫu: tìm BCNN của các mẫu, nhân tử và mẫu với thừa số phụ.
+GN: Cùng mẫu dương: tử lớn hơn thì phân số lớn hơn.
+GN: Khác mẫu: quy đồng về cùng mẫu dương rồi so sánh tử.
+Q: mc | So sánh 5/7 và 4/7:
+A) 5/7 > 4/7 *
+B) 5/7 < 4/7
+C) 5/7 = 4/7
+D) không so sánh được
+E: Cùng mẫu dương, 5 > 4.
+Q: mc | Phân số nào lớn nhất?
+A) 3/4 *
+B) 2/3
+C) 5/8
+D) 1/2
+E: Quy đồng mẫu 24: 18/24; 16/24; 15/24; 12/24.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cùng mẫu dương | tử lớn hơn thì phân số lớn hơn
+2) Quy đồng mẫu | tìm BCNN của các mẫu, nhân tử và mẫu với thừa số phụ
+3) Khác mẫu | quy đồng về cùng mẫu dương rồi so sánh tử
+4) Hỗn số dương | gồm phần nguyên và phần phân số nhỏ hơn 1
+E: Cùng mẫu dương – tử lớn hơn thì phân số lớn hơn; Quy đồng mẫu – tìm BCNN của các mẫu, nhân tử và mẫu với thừa số phụ; Khác mẫu – quy đồng về cùng mẫu dương rồi so sánh tử; Hỗn số dương – gồm phần nguyên và phần phân số nhỏ hơn 1.
+Q: tf | Đúng hay sai?
+a) Khác mẫu: quy đồng về cùng mẫu dương rồi so sánh tử. | Đ
+b) Cùng mẫu dương: quy đồng về cùng mẫu dương rồi so sánh tử. | S
+c) Hỗn số dương: gồm phần nguyên và phần phân số nhỏ hơn 1. | Đ
+d) Quy đồng mẫu: gồm phần nguyên và phần phân số nhỏ hơn 1. | S
+E: Sửa lại – Cùng mẫu dương: tử lớn hơn thì phân số lớn hơn; Quy đồng mẫu: tìm BCNN của các mẫu, nhân tử và mẫu với thừa số phụ.
+Q: mc | Điền dấu thích hợp: −3/7 … −4/7
+A) > *
+B) <
+C) =
+D) không so sánh được
+E: −3 > −4 nên −3/7 > −4/7.
+Q: sa | Viết hỗn số 2 4/9 dưới dạng phân số.
+ANS: 22/9
+E: (2 · 9 + 4)/9 = 22/9.
+Q: sa | Viết hỗn số 4 5/6 dưới dạng phân số.
+ANS: 29/6
+E: (4 · 6 + 5)/6 = 29/6.
+Q: sa | Tìm số nguyên x sao cho −3/5 < x/5 < 0 và x lớn nhất.
+ANS: −1
+E: x ∈ {−2; −1}, lớn nhất là −1.
+
 ### Bài 25. Phép cộng và phép trừ phân số
+// @soan
+> Cộng, trừ phân số có tử và mẫu là số nguyên vẫn theo quy tắc quen thuộc, chỉ cần cẩn thận với dấu.
+MT: Nắm được: quy tắc cộng, trừ; tính chất.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quy tắc cộng, trừ
+- a/m + b/m = (a + b)/m; a/m − b/m = (a − b)/m.
+- Khác mẫu: **quy đồng** trước. Nên rút gọn kết quả về **tối giản**.
+LT: 2. Tính chất
+- Giao hoán, kết hợp, cộng với 0. Quy tắc dấu ngoặc áp dụng như với số nguyên.
+LT: 3. Ghi nhớ nhanh
+- **Cùng mẫu**: cộng (trừ) các tử, giữ nguyên mẫu.
+- **Khác mẫu**: quy đồng rồi cộng (trừ) như cùng mẫu.
+- **Số đối**: số đối của a/b là −a/b, tổng bằng 0.
+- **Phép trừ**: a/b − c/d = a/b + (−c/d).
+HINH: 6-toan/b25-1.svg | Tóm tắt bằng hình: Cùng mẫu, Khác mẫu, Số đối, Phép trừ.
+DB: Dạng 1. Tính tổng, hiệu
+- Rút gọn (nếu được), quy đồng, cộng trừ tử, rút gọn kết quả.
+DB: Dạng 2. Tính hợp lí
+- Nhóm các phân số cùng mẫu hoặc có tổng là số nguyên.
+VD: Tính 5/6 − 7/8.
+B: BCNN(6, 8) = 24: 20/24 − 21/24.
+KQ: −1/24.
+VD: Tính hợp lí: −3/7 + 5/13 + (−4/7) + 8/13.
+B: = (−3/7 − 4/7) + (5/13 + 8/13) = −1 + 1
+KQ: 0.
+GN: Cùng mẫu: cộng (trừ) các tử, giữ nguyên mẫu.
+GN: Khác mẫu: quy đồng rồi cộng (trừ) như cùng mẫu.
+GN: Số đối: số đối của a/b là −a/b, tổng bằng 0.
+Q: mc | −3/8 + 1/8 bằng
+A) −1/2
+B) −1/4 *
+C) 1/4
+D) −4/8
+E: (−3 + 1)/8 = −2/8 = −1/4.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Số đối | số đối của a/b là −a/b, tổng bằng 0
+2) Khác mẫu | quy đồng rồi cộng (trừ) như cùng mẫu
+3) Cùng mẫu | cộng (trừ) các tử, giữ nguyên mẫu
+4) Phép trừ | a/b − c/d = a/b + (−c/d)
+E: Số đối – số đối của a/b là −a/b, tổng bằng 0; Khác mẫu – quy đồng rồi cộng (trừ) như cùng mẫu; Cùng mẫu – cộng (trừ) các tử, giữ nguyên mẫu; Phép trừ – a/b − c/d = a/b + (−c/d).
+Q: tf | Đúng hay sai?
+a) Khác mẫu: quy đồng rồi cộng (trừ) như cùng mẫu. | Đ
+b) Cùng mẫu: cộng (trừ) các tử, giữ nguyên mẫu. | Đ
+c) Số đối: a/b − c/d = a/b + (−c/d). | S
+d) Phép trừ: cộng (trừ) các tử, giữ nguyên mẫu. | S
+E: Sửa lại – Số đối: số đối của a/b là −a/b, tổng bằng 0; Phép trừ: a/b − c/d = a/b + (−c/d).
+Q: sa | Tính −8/5 + (−5/3).
+ANS: −49/15
+E: Quy đồng mẫu 15: tổng hai tử là −24 + (−25); kết quả −49/15.
+Q: sa | Tính 6/5 + (7/8).
+ANS: 83/40 || 2,075
+E: Quy đồng mẫu 40: tổng hai tử là 48 + 35; kết quả 83/40.
+Q: sa | Tính 1/6 − 8/3.
+ANS: −5/2 || −2,5
+E: Quy đồng mẫu 6 rồi trừ tử: −5/2.
+Q: sa | Tính 2/5 − 7/9.
+ANS: −17/45
+E: Quy đồng mẫu 45 rồi trừ tử: −17/45.
+Q: sa | Tìm x, biết x + 1/4 = 5/6.
+ANS: 7/12
+E: x = 5/6 − 1/4 = 10/12 − 3/12 = 7/12.
+TL: Vòi thứ nhất mỗi giờ chảy được 1/4 bể, vòi thứ hai mỗi giờ chảy được 1/6 bể. Hỏi mỗi giờ cả hai vòi chảy được bao nhiêu phần bể?
+MAU: 1/4 + 1/6 = 3/12 + 2/12 = 5/12.
+MAU: Mỗi giờ hai vòi chảy được 5/12 bể.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 26. Phép nhân và phép chia phân số
+// @soan
+> Tìm 3/4 của 2/5 chiếc bánh? Đó là phép nhân phân số. Chia thì… nhân với số nghịch đảo!
+MT: Nắm được: phép nhân; phép chia.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phép nhân
+- Nhân tử với tử, mẫu với mẫu; nên **rút gọn trước** khi nhân. Số nguyên a viết là a/1.
+LT: 2. Phép chia
+- Chia cho một phân số khác 0 là **nhân với nghịch đảo** của nó.
+- Nghịch đảo của −3/5 là −5/3 (**giữ nguyên dấu**).
+LT: 3. Ghi nhớ nhanh
+- **Phép nhân**: a/b · c/d = (a·c)/(b·d).
+- **Số nghịch đảo**: hai số có tích bằng 1 là nghịch đảo của nhau.
+- **Phép chia**: a/b : c/d = a/b · d/c (c ≠ 0).
+- **Tính chất**: giao hoán, kết hợp, nhân với 1, phân phối.
+HINH: 6-toan/b26-1.svg | Tóm tắt bằng hình: Phép nhân, Số nghịch đảo, Phép chia, Tính chất.
+DB: Dạng 1. Tính hợp lí
+- Đặt thừa số chung: a·b + a·c = a·(b + c).
+VD: Tính (−4/9)·(3/8).
+B: = (−4·3)/(9·8) = −12/72.
+KQ: −1/6.
+VD: Tính 5/7·4/11 + 5/7·7/11.
+B: = 5/7·(4/11 + 7/11) = 5/7·1.
+KQ: 5/7.
+GN: Phép nhân: a/b · c/d = (a·c)/(b·d).
+GN: Số nghịch đảo: hai số có tích bằng 1 là nghịch đảo của nhau.
+GN: Phép chia: a/b : c/d = a/b · d/c (c ≠ 0).
+Q: mc | Số nghịch đảo của −2/7 là
+A) −7/2 *
+B) 7/2
+C) 2/7
+D) −2/7
+E: (−2/7)·(−7/2) = 1.
+Q: mc | Kết quả 3/5 : (−6) là
+A) −18/5
+B) −1/10 *
+C) 1/10
+D) −2/5
+E: 3/5·(−1/6) = −3/30 = −1/10.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Phép chia | a/b : c/d = a/b · d/c (c ≠ 0)
+2) Phép nhân | a/b · c/d = (a·c)/(b·d)
+3) Tính chất | giao hoán, kết hợp, nhân với 1, phân phối
+4) Số nghịch đảo | hai số có tích bằng 1 là nghịch đảo của nhau
+E: Phép chia – a/b : c/d = a/b · d/c (c ≠ 0); Phép nhân – a/b · c/d = (a·c)/(b·d); Tính chất – giao hoán, kết hợp, nhân với 1, phân phối; Số nghịch đảo – hai số có tích bằng 1 là nghịch đảo của nhau.
+Q: tf | Đúng hay sai?
+a) Tính chất: giao hoán, kết hợp, nhân với 1, phân phối. | Đ
+b) Phép nhân: a/b : c/d = a/b · d/c (c ≠ 0). | S
+c) Phép chia: a/b · c/d = (a·c)/(b·d). | S
+d) Số nghịch đảo: hai số có tích bằng 1 là nghịch đảo của nhau. | Đ
+E: Sửa lại – Phép nhân: a/b · c/d = (a·c)/(b·d); Phép chia: a/b : c/d = a/b · d/c (c ≠ 0).
+Q: sa | Tính −1/5 · 9/5.
+ANS: −9/25 || −0,36
+E: (−1 · 9)/(5 · 5) = −9/25.
+Q: sa | Tính −4/9 · 3/4.
+ANS: −1/3
+E: (−4 · 3)/(9 · 4) = −1/3.
+Q: sa | Tính 9/8 : (−3/2).
+ANS: −3/4 || −0,75
+E: Nhân với nghịch đảo −2/3: kết quả −3/4.
+Q: sa | Tính 5/8 : (−5/2).
+ANS: −1/4 || −0,25
+E: Nhân với nghịch đảo −2/5: kết quả −1/4.
+TL: Một tấm vải dài 24 m, may mỗi áo hết 4/3 m. Hỏi may được bao nhiêu áo?
+MAU: 24 : 4/3 = 24·3/4 = 18.
+MAU: May được 18 áo.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 27. Hai bài toán về phân số
+// @soan
+> Lớp có 40 học sinh, 3/5 là nữ – có bao nhiêu nữ? Biết 3/5 lớp là 24 bạn – lớp có bao nhiêu bạn?
+MT: Nắm được: bài toán 1; bài toán 2.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bài toán 1
+- Muốn tìm **m/n của số a** cho trước, ta tính **a · m/n**.
+LT: 2. Bài toán 2
+- Muốn tìm **một số biết m/n của nó bằng b**, ta tính **b : m/n**.
+HINH: 6-toan/b27-1.svg | 3 phần ứng với 24 học sinh nên cả lớp (5 phần) có 24 : 3/5 = 40 học sinh.
+LT: 3. Ghi nhớ nhanh
+- **Tìm giá trị phân số của một số**: m/n của a là a·m/n.
+- **Tìm một số khi biết giá trị phân số**: m/n của số đó là b thì số đó là b : m/n.
+- **Dấu hiệu bài toán 1**: đã biết cả, tìm phần.
+- **Dấu hiệu bài toán 2**: đã biết phần, tìm cả.
+HINH: 6-toan/b27-2.svg | Tóm tắt bằng hình: Tìm giá trị phân số của một số, Tìm một số khi biết giá trị phân số, Dấu hiệu bài toán 1, Dấu hiệu bài toán 2.
+DB: Dạng 1. Phân biệt hai bài toán
+- Đề cho số toàn bộ → nhân; đề cho giá trị của phần → chia.
+VD: Lớp 6A có 40 học sinh, 3/5 là nữ. Tính số học sinh nữ.
+B: 40·3/5 = 24.
+KQ: 24 học sinh nữ.
+VD: Biết 2/7 số trang của quyển sách là 60 trang. Quyển sách có bao nhiêu trang?
+B: 60 : 2/7 = 60·7/2 = 210.
+KQ: 210 trang.
+GN: Tìm giá trị phân số của một số: m/n của a là a·m/n.
+GN: Tìm một số khi biết giá trị phân số: m/n của số đó là b thì số đó là b : m/n.
+GN: Dấu hiệu bài toán 1: đã biết cả, tìm phần.
+Q: mc | 3/4 của 60 là
+A) 80
+B) 45 *
+C) 20
+D) 15
+E: 60·3/4 = 45.
+Q: mc | Biết 2/3 của một số là 18. Số đó là
+A) 12
+B) 27 *
+C) 36
+D) 9
+E: 18 : 2/3 = 27.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Dấu hiệu bài toán 1 | đã biết cả, tìm phần
+2) Dấu hiệu bài toán 2 | đã biết phần, tìm cả
+3) Tìm giá trị phân số của một số | m/n của a là a·m/n
+4) Tìm một số khi biết giá trị phân số | m/n của số đó là b thì số đó là b : m/n
+E: Dấu hiệu bài toán 1 – đã biết cả, tìm phần; Dấu hiệu bài toán 2 – đã biết phần, tìm cả; Tìm giá trị phân số của một số – m/n của a là a·m/n; Tìm một số khi biết giá trị phân số – m/n của số đó là b thì số đó là b : m/n.
+Q: tf | Đúng hay sai?
+a) Dấu hiệu bài toán 2: đã biết phần, tìm cả. | Đ
+b) Tìm một số khi biết giá trị phân số: m/n của số đó là b thì số đó là b : m/n. | Đ
+c) Dấu hiệu bài toán 1: m/n của số đó là b thì số đó là b : m/n. | S
+d) Tìm giá trị phân số của một số: đã biết phần, tìm cả. | S
+E: Sửa lại – Dấu hiệu bài toán 1: đã biết cả, tìm phần; Tìm giá trị phân số của một số: m/n của a là a·m/n.
+Q: sa | Tính 3/5 của 30.
+ANS: 18
+E: 30 · 3/5 = 18.
+Q: sa | Tính 3/7 của 112.
+ANS: 48
+E: 112 · 3/7 = 48.
+Q: sa | Tìm một số, biết 5/7 của số đó bằng 25.
+ANS: 35
+E: 25 : 5/7 = 25 · 7/5 = 35.
+Q: sa | Tìm một số, biết 2/5 của số đó bằng 38.
+ANS: 95
+E: 38 : 2/5 = 38 · 5/2 = 95.
+TL: Bình có 45 viên bi, cho Dũng 1/3 số bi, cho An 2/5 số bi. Hỏi Bình còn bao nhiêu viên?
+MAU: Cho Dũng: 45·1/3 = 15 (viên).
+MAU: Cho An: 45·2/5 = 18 (viên).
+MAU: Còn lại: 45 − 15 − 18 = 12 (viên).
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chương VII. Số thập phân
 ### Bài 28. Số thập phân
+// @soan
+> Nhiệt độ −2,5°C, tài khoản −0,75 triệu… Số thập phân cũng có số âm!
+MT: Nắm được: phân số thập phân và số thập phân; so sánh số thập phân.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Phân số thập phân và số thập phân
+- −17/10 = −1,7; 34/100 = 0,34. Số chữ số thập phân bằng số chữ số 0 ở mẫu.
+LT: 2. So sánh số thập phân
+- Số âm < 0 < số dương. Hai số âm: so sánh hai số đối của chúng rồi **đổi chiều**.
+HINH: 6-toan/b28-1.svg | Vị trí của −2,5 và 1,5 trên trục số.
+LT: 3. Ghi nhớ nhanh
+- **Phân số thập phân**: phân số có mẫu là lũy thừa của 10.
+- **Số thập phân**: gồm phần nguyên và phần thập phân, ngăn bởi dấu phẩy.
+- **Số đối**: số đối của 2,5 là −2,5.
+- **So sánh hai số âm**: a > b dương thì −a < −b.
+HINH: 6-toan/b28-2.svg | Tóm tắt bằng hình: Phân số thập phân, Số thập phân, Số đối, So sánh hai số âm.
+DB: Dạng 1. So sánh hai số thập phân
+- So phần nguyên rồi từng hàng thập phân từ trái sang phải.
+- Với số âm thì đảo chiều.
+VD: So sánh −3,125 và −3,15.
+B: 3,125 < 3,15 (hàng phần trăm 2 < 5).
+KQ: −3,125 > −3,15.
+VD: Viết −25/1000 dưới dạng số thập phân.
+B: Mẫu có ba chữ số 0 nên phần thập phân có ba chữ số.
+KQ: −0,025.
+GN: Phân số thập phân: phân số có mẫu là lũy thừa của 10.
+GN: Số thập phân: gồm phần nguyên và phần thập phân, ngăn bởi dấu phẩy.
+GN: Số đối: số đối của 2,5 là −2,5.
+Q: mc | Phân số −7/100 viết dưới dạng số thập phân là
+A) −0,7
+B) −7,00
+C) −0,007
+D) −0,07 *
+E: Mẫu 100 có hai chữ số 0.
+Q: mc | Số nào nhỏ nhất?
+A) −2,05
+B) −2,5 *
+C) 0,1
+D) −2,45
+E: 2,5 lớn nhất trong các số đối 2,5; 2,05; 2,45.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Số thập phân | gồm phần nguyên và phần thập phân, ngăn bởi dấu phẩy
+2) Phân số thập phân | phân số có mẫu là lũy thừa của 10
+3) Số đối | số đối của 2,5 là −2,5
+4) So sánh hai số âm | a > b dương thì −a < −b
+E: Số thập phân – gồm phần nguyên và phần thập phân, ngăn bởi dấu phẩy; Phân số thập phân – phân số có mẫu là lũy thừa của 10; Số đối – số đối của 2,5 là −2,5; So sánh hai số âm – a > b dương thì −a < −b.
+Q: tf | Đúng hay sai?
+a) −1,5 < −1,05. | Đ
+b) 0,30 = 0,3. | Đ
+c) −0,9 > 0. | S
+d) −7,2 > −7,19. | S
+E: 7,2 > 7,19 nên −7,2 < −7,19.
+Q: sa | Viết phân số 392/100 dưới dạng số thập phân.
+ANS: 3,92
+E: Lấy hai chữ số thập phân: 3,92.
+Q: sa | Viết phân số 389/100 dưới dạng số thập phân.
+ANS: 3,89
+E: Lấy hai chữ số thập phân: 3,89.
+Q: sa | Số đối của −4,37 là số nào?
+ANS: 4,37
+E: −4,37 + 4,37 = 0.
+
 ### Bài 29. Tính toán với số thập phân
+// @soan
+> Tính tiền chợ, tính chênh lệch nhiệt độ −1,8°C và 5,4°C: vận dụng quy tắc dấu cho số thập phân.
+MT: Nắm được: cộng, trừ; nhân, chia.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Cộng, trừ
+- (−a) + (−b) = −(a + b); a + (−b) = a − b nếu a ≥ b, = −(b − a) nếu a < b; **a − b = a + (−b)**.
+LT: 2. Nhân, chia
+- (−a)·(−b) = a·b; (−a)·b = a·(−b) = −(a·b). Phép chia tương tự.
+- Thứ tự thực hiện phép tính và tính chất như với số nguyên.
+LT: 3. Ghi nhớ nhanh
+- **Cộng hai số âm**: (−a) + (−b) = −(a + b).
+- **Nhân hai số cùng dấu**: kết quả dương.
+- **Nhân hai số khác dấu**: kết quả âm.
+- **Chia số thập phân**: quy tắc dấu như phép nhân.
+HINH: 6-toan/b29-1.svg | Tóm tắt bằng hình: Cộng hai số âm, Nhân hai số cùng dấu, Nhân hai số khác dấu, Chia số thập phân.
+DB: Dạng 1. Tính hợp lí
+- Nhóm các số có tổng tròn, dùng tính chất phân phối.
+VD: Tính: a) (−2,5) + (−4,7); b) 3,6 − 8,1; c) (−1,2)·(−0,5).
+B: a) −(2,5 + 4,7) = −7,2.
+B: b) −(8,1 − 3,6) = −4,5.
+B: c) 1,2·0,5 = 0,6.
+KQ: −7,2; −4,5; 0,6.
+VD: Tính hợp lí: 2,5·(−3,7) + 2,5·(−6,3).
+B: = 2,5·(−3,7 − 6,3) = 2,5·(−10).
+KQ: −25.
+GN: Cộng hai số âm: (−a) + (−b) = −(a + b).
+GN: Nhân hai số cùng dấu: kết quả dương.
+GN: Nhân hai số khác dấu: kết quả âm.
+Q: mc | (−0,4)·0,5 bằng
+A) −0,2 *
+B) 0,2
+C) −2
+D) −0,02
+E: Khác dấu: −(0,4·0,5) = −0,2.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chia số thập phân | quy tắc dấu như phép nhân
+2) Nhân hai số khác dấu | kết quả âm
+3) Cộng hai số âm | (−a) + (−b) = −(a + b)
+4) Nhân hai số cùng dấu | kết quả dương
+E: Chia số thập phân – quy tắc dấu như phép nhân; Nhân hai số khác dấu – kết quả âm; Cộng hai số âm – (−a) + (−b) = −(a + b); Nhân hai số cùng dấu – kết quả dương.
+Q: tf | Đúng hay sai?
+a) Chia số thập phân: kết quả dương. | S
+b) Nhân hai số cùng dấu: kết quả dương. | Đ
+c) Cộng hai số âm: kết quả âm. | S
+d) Nhân hai số khác dấu: kết quả âm. | Đ
+E: Sửa lại – Chia số thập phân: quy tắc dấu như phép nhân; Cộng hai số âm: (−a) + (−b) = −(a + b).
+Q: sa | Tính (−7,6) + 2,8.
+ANS: −4,8
+E: Cộng hai số khác dấu: (−4,8).
+Q: sa | Tính (−8,3) + 3,3.
+ANS: −5
+E: Cộng hai số khác dấu: (−5).
+Q: sa | Tính (−5,7) · 8.
+ANS: −45,6
+E: −(5,7 · 8) = −45,6.
+Q: sa | Tính (−1,4) : (−0,7).
+ANS: 2
+E: Cùng dấu: 1,4 : 0,7 = 2.
+Q: sa | Nhiệt độ lúc 5 giờ là −1,8°C, lúc 12 giờ là 5,4°C. Nhiệt độ đã tăng bao nhiêu độ C?
+ANS: 7,2
+E: 5,4 − (−1,8) = 7,2.
+
 ### Bài 30. Làm tròn và ước lượng
+// @soan
+> “Khoảng 50 nghìn”, “gần 3 kg”… Làm tròn và ước lượng giúp ta tính nhanh trong đời sống.
+MT: Nắm được: quy tắc làm tròn số thập phân dương; ước lượng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Quy tắc làm tròn số thập phân dương
+- Nhìn chữ số **ngay bên phải** hàng làm tròn: **< 5** giữ nguyên, **≥ 5** cộng thêm 1.
+- Làm tròn số âm: làm tròn số đối rồi đặt dấu “−”.
+LT: 2. Ước lượng
+- Làm tròn các số trong phép tính để được kết quả gần đúng, giúp **kiểm tra** kết quả.
+HINH: 6-toan/b30-1.svg | 3,67 gần 3,7 hơn 3,6 nên làm tròn đến hàng phần mười được 3,7.
+LT: 3. Ghi nhớ nhanh
+- **Chữ số ngay bên phải hàng làm tròn ≥ 5**: chữ số hàng làm tròn cộng thêm 1.
+- **Chữ số ngay bên phải hàng làm tròn < 5**: giữ nguyên chữ số hàng làm tròn.
+- **Sau khi làm tròn**: bỏ (hoặc thay bằng 0) các chữ số bên phải.
+- **Ước lượng**: tính với các số đã làm tròn để kiểm tra kết quả.
+HINH: 6-toan/b30-2.svg | Tóm tắt bằng hình: Chữ số ngay bên phải hàng làm tròn ≥ 5, Chữ số ngay bên phải hàng làm tròn < 5, Sau khi làm tròn, Ước lượng.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Làm tròn 12,3456 đến: a) hàng phần mười; b) hàng phần trăm.
+B: a) Chữ số bên phải hàng phần mười là 4 < 5 → 12,3.
+B: b) Chữ số bên phải hàng phần trăm là 5 ≥ 5 → 12,35.
+KQ: 12,3 và 12,35.
+VD: Ước lượng 19,87·30,106.
+B: Làm tròn: 20·30.
+KQ: Khoảng 600.
+GN: Chữ số ngay bên phải hàng làm tròn ≥ 5: chữ số hàng làm tròn cộng thêm 1.
+GN: Chữ số ngay bên phải hàng làm tròn < 5: giữ nguyên chữ số hàng làm tròn.
+GN: Sau khi làm tròn: bỏ (hoặc thay bằng 0) các chữ số bên phải.
+Q: mc | Làm tròn 45,678 đến hàng đơn vị được
+A) 45
+B) 46 *
+C) 45,7
+D) 50
+E: Chữ số hàng phần mười là 6 ≥ 5.
+Q: mc | Làm tròn −3,142 đến hàng phần trăm được
+A) −3,15
+B) −3,14 *
+C) −3,1
+D) −3
+E: 3,142 ≈ 3,14.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Chữ số ngay bên phải hàng làm tròn ≥ 5 | chữ số hàng làm tròn cộng thêm 1
+2) Sau khi làm tròn | bỏ (hoặc thay bằng 0) các chữ số bên phải
+3) Chữ số ngay bên phải hàng làm tròn < 5 | giữ nguyên chữ số hàng làm tròn
+4) Ước lượng | tính với các số đã làm tròn để kiểm tra kết quả
+E: Chữ số ngay bên phải hàng làm tròn ≥ 5 – chữ số hàng làm tròn cộng thêm 1; Sau khi làm tròn – bỏ (hoặc thay bằng 0) các chữ số bên phải; Chữ số ngay bên phải hàng làm tròn < 5 – giữ nguyên chữ số hàng làm tròn; Ước lượng – tính với các số đã làm tròn để kiểm tra kết quả.
+Q: tf | Đúng hay sai?
+a) Ước lượng: chữ số hàng làm tròn cộng thêm 1. | S
+b) Chữ số ngay bên phải hàng làm tròn ≥ 5: chữ số hàng làm tròn cộng thêm 1. | Đ
+c) Chữ số ngay bên phải hàng làm tròn < 5: tính với các số đã làm tròn để kiểm tra kết quả. | S
+d) Sau khi làm tròn: bỏ (hoặc thay bằng 0) các chữ số bên phải. | Đ
+E: Sửa lại – Ước lượng: tính với các số đã làm tròn để kiểm tra kết quả; Chữ số ngay bên phải hàng làm tròn < 5: giữ nguyên chữ số hàng làm tròn.
+Q: sa | Làm tròn số 6,442 đến hàng phần trăm.
+ANS: 6,44
+E: Chữ số hàng phần nghìn là 2 nên kết quả là 6,44.
+Q: sa | Làm tròn số 3,413 đến hàng phần trăm.
+ANS: 3,41
+E: Chữ số hàng phần nghìn là 3 nên kết quả là 3,41.
+Q: sa | Mẹ mua 2,9 kg cam giá 41 nghìn đồng/kg. Ước lượng số tiền (nghìn đồng) bằng cách làm tròn 2,9 ≈ 3 và 41 ≈ 40.
+ANS: 120
+E: 3·40 = 120.
+
 ### Bài 31. Một số bài toán về tỉ số và tỉ số phần trăm
+// @soan
+> Giảm giá 20%, lãi suất 6%, tỉ lệ bản đồ… Tỉ số phần trăm có mặt khắp nơi!
+MT: Nắm được: tỉ số và tỉ số phần trăm; hai bài toán.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Tỉ số và tỉ số phần trăm
+- Tỉ số phần trăm của a và b là **(a·100)/b %**.
+- Hai đại lượng phải **cùng loại, cùng đơn vị**.
+LT: 2. Hai bài toán
+- m% của a là **a·m/100**. Biết m% của một số là b thì số đó là **b·100/m**.
+HINH: 6-toan/b31-1.svg | Lớp có 24 nữ trong 40 học sinh: nữ chiếm 24·100/40 = 60%.
+LT: 3. Ghi nhớ nhanh
+- **Tỉ số của a và b**: thương a : b (b ≠ 0).
+- **Tỉ số phần trăm của a và b**: a·100/b %.
+- **Tìm m% của a**: a·m/100.
+- **Tìm số biết m% của nó là b**: b·100/m.
+HINH: 6-toan/b31-2.svg | Tóm tắt bằng hình: Tỉ số của a và b, Tỉ số phần trăm của a và b, Tìm m% của a, Tìm số biết m% của nó là b.
+DB: Dạng 1. Bài toán giảm giá, lãi suất
+- Tính số tiền giảm (lãi) = giá·m%.
+- Cộng hoặc trừ với giá ban đầu.
+VD: Chiếc áo giá 250 000 đồng, giảm 20%. Tính giá sau khi giảm.
+B: Số tiền giảm: 250 000·20/100 = 50 000 (đồng).
+B: Giá mới: 250 000 − 50 000.
+KQ: 200 000 đồng.
+VD: Biết 35% của một số là 70. Tìm số đó.
+B: 70·100/35 = 200.
+KQ: 200.
+GN: Tỉ số của a và b: thương a : b (b ≠ 0).
+GN: Tỉ số phần trăm của a và b: a·100/b %.
+GN: Tìm m% của a: a·m/100.
+Q: mc | Tỉ số phần trăm của 12 và 48 là
+A) 25% *
+B) 4%
+C) 40%
+D) 12%
+E: 12·100/48 = 25.
+Q: mc | 15% của 80 là
+A) 15
+B) 120
+C) 95
+D) 12 *
+E: 80·15/100 = 12.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tỉ số của a và b | thương a : b (b ≠ 0)
+2) Tỉ số phần trăm của a và b | a·100/b %
+3) Tìm số biết m% của nó là b | b·100/m
+4) Tìm m% của a | a·m/100
+E: Tỉ số của a và b – thương a : b (b ≠ 0); Tỉ số phần trăm của a và b – a·100/b %; Tìm số biết m% của nó là b – b·100/m; Tìm m% của a – a·m/100.
+Q: tf | Đúng hay sai?
+a) Tìm số biết m% của nó là b: b·100/m. | Đ
+b) Tìm m% của a: a·m/100. | Đ
+c) Tỉ số phần trăm của a và b: thương a : b (b ≠ 0). | S
+d) Tỉ số của a và b: a·m/100. | S
+E: Sửa lại – Tỉ số phần trăm của a và b: a·100/b %; Tỉ số của a và b: thương a : b (b ≠ 0).
+Q: sa | Tính 30% của 280.
+ANS: 84
+E: 280 · 30/100 = 84.
+Q: sa | Tính 60% của 440.
+ANS: 264
+E: 440 · 60/100 = 264.
+Q: sa | Biết 25% của một số là 65. Tìm số đó.
+ANS: 260
+E: 65 · 100/25 = 260.
+TL: Bác An gửi 100 triệu đồng, lãi suất 6%/năm. Sau 1 năm bác nhận được cả vốn và lãi bao nhiêu?
+MAU: Tiền lãi: 100·6/100 = 6 (triệu đồng).
+MAU: Cả vốn lẫn lãi: 106 triệu đồng.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ## Chương VIII. Những hình hình học cơ bản
 ### Bài 32. Điểm và đường thẳng
+// @soan
+> Một nét chấm là điểm, sợi chỉ căng cho ta hình ảnh đường thẳng.
+MT: Nắm được: điểm thuộc, không thuộc đường thẳng; vị trí hai đường thẳng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Điểm thuộc, không thuộc đường thẳng
+- A nằm trên d: **A ∈ d**; B không nằm trên d: **B ∉ d**.
+- Có **một và chỉ một** đường thẳng đi qua hai điểm phân biệt.
+HINH: 6-toan/b32-1.svg | A, B nằm trên đường thẳng d (đi qua M, N), điểm C không nằm trên d.
+LT: 2. Vị trí hai đường thẳng
+- **Song song** (không điểm chung), **cắt nhau** (một điểm chung – giao điểm), **trùng nhau**.
+LT: 3. Ghi nhớ nhanh
+- **Điểm**: đặt tên bằng chữ in hoa A, B, C….
+- **Đường thẳng**: kéo dài vô tận về hai phía, đặt tên a, b hoặc AB.
+- **Ba điểm thẳng hàng**: cùng thuộc một đường thẳng.
+- **Hai đường thẳng cắt nhau**: có đúng một điểm chung.
+- **Hai đường thẳng song song**: không có điểm chung.
+HINH: 6-toan/b32-2.svg | Tóm tắt bằng hình: Điểm, Đường thẳng, Ba điểm thẳng hàng, Hai đường thẳng cắt nhau, Hai đường thẳng song song.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cho 4 điểm A, B, C, D, trong đó A, B, C thẳng hàng, D nằm ngoài. Có bao nhiêu đường thẳng đi qua ít nhất hai điểm?
+B: Đường thẳng chứa A, B, C: 1.
+B: Các đường DA, DB, DC: 3.
+KQ: 4 đường thẳng.
+GN: Điểm: đặt tên bằng chữ in hoa A, B, C….
+GN: Đường thẳng: kéo dài vô tận về hai phía, đặt tên a, b hoặc AB.
+GN: Ba điểm thẳng hàng: cùng thuộc một đường thẳng.
+Q: mc | Qua hai điểm phân biệt vẽ được mấy đường thẳng?
+A) 1 *
+B) 2
+C) 0
+D) vô số
+E: Có một và chỉ một.
+Q: mc | Hai đường thẳng cắt nhau có mấy điểm chung?
+A) 0
+B) 2
+C) vô số
+D) 1 *
+E: Đó là giao điểm.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Ba điểm thẳng hàng | cùng thuộc một đường thẳng
+2) Hai đường thẳng cắt nhau | có đúng một điểm chung
+3) Hai đường thẳng song song | không có điểm chung
+4) Điểm | đặt tên bằng chữ in hoa A, B, C…
+5) Đường thẳng | kéo dài vô tận về hai phía, đặt tên a, b hoặc AB
+E: Ba điểm thẳng hàng – cùng thuộc một đường thẳng; Hai đường thẳng cắt nhau – có đúng một điểm chung; Hai đường thẳng song song – không có điểm chung; Điểm – đặt tên bằng chữ in hoa A, B, C…; Đường thẳng – kéo dài vô tận về hai phía, đặt tên a, b hoặc AB.
+Q: tf | Đúng hay sai?
+a) Ba điểm thẳng hàng là ba điểm cùng thuộc một đường thẳng. | Đ
+b) Hai đường thẳng song song có vô số điểm chung. | S
+c) Hai đường thẳng trùng nhau có vô số điểm chung. | Đ
+d) Qua một điểm chỉ vẽ được một đường thẳng. | S
+E: Qua một điểm vẽ được vô số đường thẳng.
+Q: sa | Cho 5 điểm phân biệt, không có ba điểm nào thẳng hàng. Vẽ được bao nhiêu đường thẳng đi qua hai trong các điểm đó?
+ANS: 10
+E: Mỗi điểm nối với 4 điểm còn lại, mỗi đường tính hai lần: 5 · 4 : 2 = 10.
+Q: sa | Ba đường thẳng đôi một cắt nhau, không cùng đi qua một điểm. Có bao nhiêu giao điểm?
+ANS: 3
+E: Mỗi cặp đường thẳng cho một giao điểm: 3 cặp.
+
 ### Bài 33. Điểm nằm giữa hai điểm. Tia
+// @soan
+> Tia nắng xuất phát từ Mặt Trời và chiếu đi mãi – hình ảnh của một tia trong hình học.
+MT: Nắm được: điểm nằm giữa hai điểm; tia.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Điểm nằm giữa hai điểm
+- Ba điểm A, O, B thẳng hàng: O nằm **giữa** A và B khi A, B ở **khác phía** đối với O.
+LT: 2. Tia
+- Tia Ox: gốc O viết trước. Điểm O bất kì trên đường thẳng xy là gốc chung của **hai tia đối nhau** Ox và Oy.
+HINH: 6-toan/b33-1.svg | O nằm giữa A và B; tia OA và tia OB đối nhau; tia OB và tia Oy trùng nhau.
+LT: 3. Ghi nhớ nhanh
+- **Điểm nằm giữa**: trong ba điểm thẳng hàng có một và chỉ một điểm nằm giữa hai điểm kia.
+- **Tia gốc O**: phần đường thẳng bị chia bởi O, gồm cả điểm O.
+- **Hai tia đối nhau**: chung gốc và tạo thành một đường thẳng.
+- **Hai tia trùng nhau**: chung gốc và một tia chứa điểm khác gốc của tia kia.
+HINH: 6-toan/b33-2.svg | Tóm tắt bằng hình: Điểm nằm giữa, Tia gốc O, Hai tia đối nhau, Hai tia trùng nhau.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Cho O nằm giữa A và B, B nằm giữa O và C. Kể tên tia trùng với tia OB, tia đối của tia OB.
+B: C, B cùng phía đối với O nên OB trùng OC.
+B: A khác phía với B đối với O.
+KQ: Tia OC trùng tia OB; tia OA là tia đối.
+GN: Điểm nằm giữa: trong ba điểm thẳng hàng có một và chỉ một điểm nằm giữa hai điểm kia.
+GN: Tia gốc O: phần đường thẳng bị chia bởi O, gồm cả điểm O.
+GN: Hai tia đối nhau: chung gốc và tạo thành một đường thẳng.
+Q: mc | Hai tia đối nhau là hai tia
+A) chung gốc
+B) cùng nằm trên một đường thẳng
+C) chung gốc và tạo thành một đường thẳng *
+D) không chung gốc
+E: Cần đủ cả hai điều kiện.
+Q: mc | Trên hình, điểm O nằm giữa A và B. Tia đối của tia OA là
+A) tia OB *
+B) tia AB
+C) tia BO
+D) tia BA
+E: OA và OB chung gốc O, ở hai phía.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Điểm nằm giữa | trong ba điểm thẳng hàng có một và chỉ một điểm nằm giữa hai điểm kia
+2) Hai tia đối nhau | chung gốc và tạo thành một đường thẳng
+3) Tia gốc O | phần đường thẳng bị chia bởi O, gồm cả điểm O
+4) Hai tia trùng nhau | chung gốc và một tia chứa điểm khác gốc của tia kia
+E: Điểm nằm giữa – trong ba điểm thẳng hàng có một và chỉ một điểm nằm giữa hai điểm kia; Hai tia đối nhau – chung gốc và tạo thành một đường thẳng; Tia gốc O – phần đường thẳng bị chia bởi O, gồm cả điểm O; Hai tia trùng nhau – chung gốc và một tia chứa điểm khác gốc của tia kia.
+Q: tf | Đúng hay sai?
+a) Trong ba điểm thẳng hàng luôn có đúng một điểm nằm giữa hai điểm còn lại. | Đ
+b) Tia AB và tia BA là hai tia đối nhau. | S
+c) Hai tia chung gốc luôn đối nhau. | S
+d) Tia Ox có gốc là O. | Đ
+E: Tia AB và BA không chung gốc.
+Q: sa | Trên đường thẳng xy lấy 3 điểm phân biệt A, B, C. Có bao nhiêu tia có gốc là một trong ba điểm đó (các tia khác nhau)?
+ANS: 6
+E: Mỗi điểm là gốc của 2 tia đối nhau: 3·2 = 6.
+
 ### Bài 34. Đoạn thẳng. Độ dài đoạn thẳng
+// @soan
+> Đo chiều dài bàn học, khoảng cách giữa hai cột đèn – ta đang đo độ dài đoạn thẳng.
+MT: Nắm được: đoạn thẳng, độ dài; cộng đoạn thẳng.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đoạn thẳng, độ dài
+- Dùng thước đo; đơn vị: mm, cm, dm, m, km. Hai đoạn bằng nhau khi **độ dài bằng nhau**.
+LT: 2. Cộng đoạn thẳng
+- Nếu M **nằm giữa** A và B thì **AM + MB = AB**.
+HINH: 6-toan/b34-1.svg | M nằm giữa A và B: AB = AM + MB = 4 + 7 = 11 (cm).
+LT: 3. Ghi nhớ nhanh
+- **Đoạn thẳng AB**: gồm hai điểm A, B và các điểm nằm giữa A, B.
+- **Độ dài**: mỗi đoạn thẳng có một độ dài là số dương.
+- **M nằm giữa A và B**: AM + MB = AB.
+- **So sánh**: so sánh hai đoạn thẳng qua độ dài.
+HINH: 6-toan/b34-2.svg | Tóm tắt bằng hình: Đoạn thẳng AB, Độ dài, M nằm giữa A và B, So sánh.
+DB: Dạng 1. Tính độ dài đoạn thẳng
+- Xác định điểm nằm giữa.
+- Dùng hệ thức AM + MB = AB.
+VD: Cho M nằm giữa A và B, AB = 11 cm, AM = 4 cm. Tính MB và so sánh AM với MB.
+B: MB = AB − AM = 11 − 4 = 7 (cm).
+KQ: MB = 7 cm, AM < MB.
+GN: Đoạn thẳng AB: gồm hai điểm A, B và các điểm nằm giữa A, B.
+GN: Độ dài: mỗi đoạn thẳng có một độ dài là số dương.
+GN: M nằm giữa A và B: AM + MB = AB.
+Q: mc | Cho 4 điểm phân biệt thẳng hàng. Có bao nhiêu đoạn thẳng có hai đầu là hai trong các điểm đó?
+A) 4
+B) 3
+C) 6 *
+D) 12
+E: 4·3 : 2 = 6.
+Q: mc | Nếu AB = 3 cm, BC = 5 cm, AC = 8 cm thì
+A) A nằm giữa B và C
+B) C nằm giữa A và B
+C) B nằm giữa A và C *
+D) ba điểm không thẳng hàng
+E: AB + BC = AC.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Đoạn thẳng AB | gồm hai điểm A, B và các điểm nằm giữa A, B
+2) Độ dài | mỗi đoạn thẳng có một độ dài là số dương
+3) M nằm giữa A và B | AM + MB = AB
+4) So sánh | so sánh hai đoạn thẳng qua độ dài
+E: Đoạn thẳng AB – gồm hai điểm A, B và các điểm nằm giữa A, B; Độ dài – mỗi đoạn thẳng có một độ dài là số dương; M nằm giữa A và B – AM + MB = AB; So sánh – so sánh hai đoạn thẳng qua độ dài.
+Q: tf | Đúng hay sai?
+a) So sánh: so sánh hai đoạn thẳng qua độ dài. | Đ
+b) Độ dài: gồm hai điểm A, B và các điểm nằm giữa A, B. | S
+c) Đoạn thẳng AB: mỗi đoạn thẳng có một độ dài là số dương. | S
+d) M nằm giữa A và B: AM + MB = AB. | Đ
+E: Sửa lại – Độ dài: mỗi đoạn thẳng có một độ dài là số dương; Đoạn thẳng AB: gồm hai điểm A, B và các điểm nằm giữa A, B.
+Q: sa | Điểm C nằm giữa hai điểm A và B, AC = 4 cm, CB = 2 cm. Tính AB (cm).
+ANS: 6
+E: AB = AC + CB = 6.
+Q: sa | Điểm C nằm giữa hai điểm A và B, AC = 9 cm, CB = 17 cm. Tính AB (cm).
+ANS: 26
+E: AB = AC + CB = 26.
+Q: sa | Điểm I nằm giữa M và N, MN = 37 cm, MI = 3 cm. Tính IN (cm).
+ANS: 34
+E: IN = 37 − 3 = 34.
+
 ### Bài 35. Trung điểm của đoạn thẳng
+// @soan
+> Cầu bập bênh cân bằng khi trụ đặt đúng chính giữa – đó là trung điểm!
+MT: Nắm được: trung điểm của đoạn thẳng; nhận biết.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Trung điểm của đoạn thẳng
+- I là trung điểm của AB nếu I **nằm giữa** A, B và **IA = IB**. Khi đó **IA = IB = AB/2**.
+HINH: 6-toan/b35-1.svg | I là trung điểm của AB.
+LT: 2. Nhận biết
+- Muốn chứng tỏ I là trung điểm: chỉ ra I nằm giữa A, B **và** IA = IB. Thiếu một điều kiện thì chưa đủ.
+LT: 3. Ghi nhớ nhanh
+- **Trung điểm I của AB**: nằm giữa A, B và cách đều A, B.
+- **Tính chất**: IA = IB = AB : 2.
+- **Cách xác định**: đo AB, lấy điểm cách A một nửa AB.
+- **Gấp giấy**: gấp sao cho A trùng B, nếp gấp cắt AB tại trung điểm.
+HINH: 6-toan/b35-2.svg | Tóm tắt bằng hình: Trung điểm I của AB, Tính chất, Cách xác định, Gấp giấy.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Đoạn AB = 10 cm, I là trung điểm của AB, K là trung điểm của IB. Tính AK.
+B: IA = IB = 5 cm; IK = 5 : 2 = 2,5 cm.
+B: AK = AI + IK = 5 + 2,5.
+KQ: 7,5 cm.
+GN: Trung điểm I của AB: nằm giữa A, B và cách đều A, B.
+GN: Tính chất: IA = IB = AB : 2.
+GN: Cách xác định: đo AB, lấy điểm cách A một nửa AB.
+Q: mc | Điều kiện để I là trung điểm của AB là
+A) I nằm giữa A, B và IA = IB *
+B) IA = IB
+C) I nằm giữa A và B
+D) IA + IB = 2AB
+E: Cần đủ hai điều kiện.
+Q: mc | Trên tia Ox có OA = 4 cm, OB = 8 cm. Khi đó
+A) A là trung điểm của OB *
+B) B là trung điểm của OA
+C) O là trung điểm của AB
+D) A nằm ngoài đoạn OB
+E: OA = AB = 4 cm và A nằm giữa O, B.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Gấp giấy | gấp sao cho A trùng B, nếp gấp cắt AB tại trung điểm
+2) Cách xác định | đo AB, lấy điểm cách A một nửa AB
+3) Trung điểm I của AB | nằm giữa A, B và cách đều A, B
+4) Tính chất | IA = IB = AB : 2
+E: Gấp giấy – gấp sao cho A trùng B, nếp gấp cắt AB tại trung điểm; Cách xác định – đo AB, lấy điểm cách A một nửa AB; Trung điểm I của AB – nằm giữa A, B và cách đều A, B; Tính chất – IA = IB = AB : 2.
+Q: tf | Đúng hay sai?
+a) Gấp giấy: IA = IB = AB : 2. | S
+b) Cách xác định: đo AB, lấy điểm cách A một nửa AB. | Đ
+c) Tính chất: nằm giữa A, B và cách đều A, B. | S
+d) Trung điểm I của AB: nằm giữa A, B và cách đều A, B. | Đ
+E: Sửa lại – Gấp giấy: gấp sao cho A trùng B, nếp gấp cắt AB tại trung điểm; Tính chất: IA = IB = AB : 2.
+Q: sa | I là trung điểm của đoạn thẳng MN, MN = 38 cm. Tính IM (cm).
+ANS: 19
+E: IM = 38 : 2 = 19.
+Q: sa | I là trung điểm của đoạn thẳng MN, MN = 44 cm. Tính IM (cm).
+ANS: 22
+E: IM = 44 : 2 = 22.
+Q: sa | I là trung điểm của AB, IA = 10 cm. Tính AB (cm).
+ANS: 20
+E: AB = 2 · 10 = 20.
+
 ### Bài 36. Góc
+// @soan
+> Hai kim đồng hồ, mở cánh quạt giấy, hai cạnh thước ê ke… đều tạo thành góc.
+MT: Nắm được: góc; góc bẹt và điểm trong.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Góc
+- Góc xOy có đỉnh **O**, hai cạnh **Ox, Oy**; kí hiệu góc xOy, yOx hoặc góc O.
+HINH: 6-toan/b36-1.svg | Góc xOy có đỉnh O; M là điểm trong của góc.
+LT: 2. Góc bẹt và điểm trong
+- Góc có hai cạnh là hai tia **đối nhau** là **góc bẹt**. Điểm M nằm trong góc xOy (không bẹt) nếu nằm phần hẹp giữa hai tia.
+LT: 3. Ghi nhớ nhanh
+- **Góc**: hình gồm hai tia chung gốc.
+- **Đỉnh của góc**: gốc chung của hai tia.
+- **Cạnh của góc**: hai tia chung gốc.
+- **Góc bẹt**: hai cạnh là hai tia đối nhau.
+- **Điểm trong của góc**: nằm bên trong góc, không thuộc hai cạnh.
+HINH: 6-toan/b36-2.svg | Tóm tắt bằng hình: Góc, Đỉnh của góc, Cạnh của góc, Góc bẹt, Điểm trong của góc.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Tam giác MNP có mấy góc? Viết tên các góc đó.
+B: Mỗi đỉnh là đỉnh của một góc.
+KQ: Ba góc: MNP (đỉnh N), NPM (đỉnh P), PMN (đỉnh M).
+GN: Góc: hình gồm hai tia chung gốc.
+GN: Đỉnh của góc: gốc chung của hai tia.
+GN: Cạnh của góc: hai tia chung gốc.
+Q: mc | Góc ABC có đỉnh là
+A) A
+B) C
+C) AB
+D) B *
+E: Chữ ở giữa là đỉnh.
+Q: mc | Góc bẹt là góc có hai cạnh là
+A) hai tia đối nhau *
+B) hai tia trùng nhau
+C) hai tia vuông góc
+D) hai đoạn thẳng
+E: Theo định nghĩa.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Góc bẹt | hai cạnh là hai tia đối nhau
+2) Điểm trong của góc | nằm bên trong góc, không thuộc hai cạnh
+3) Cạnh của góc | hai tia chung gốc
+4) Đỉnh của góc | gốc chung của hai tia
+5) Góc | hình gồm hai tia chung gốc
+E: Góc bẹt – hai cạnh là hai tia đối nhau; Điểm trong của góc – nằm bên trong góc, không thuộc hai cạnh; Cạnh của góc – hai tia chung gốc; Đỉnh của góc – gốc chung của hai tia; Góc – hình gồm hai tia chung gốc.
+Q: tf | Đúng hay sai?
+a) Góc: hai cạnh là hai tia đối nhau. | S
+b) Góc bẹt: hai cạnh là hai tia đối nhau. | Đ
+c) Đỉnh của góc: hai cạnh là hai tia đối nhau. | S
+d) Điểm trong của góc: nằm bên trong góc, không thuộc hai cạnh. | Đ
+E: Sửa lại – Góc: hình gồm hai tia chung gốc; Đỉnh của góc: gốc chung của hai tia.
+Q: sa | Từ điểm O vẽ 8 tia phân biệt, không có hai tia nào đối nhau. Có bao nhiêu góc đỉnh O?
+ANS: 28
+E: 8 · 7 : 2 = 28.
+Q: sa | Từ điểm O vẽ 3 tia Ox, Oy, Oz (không có hai tia nào đối nhau hay trùng nhau). Có bao nhiêu góc đỉnh O được tạo thành?
+ANS: 3
+E: xOy, yOz, xOz.
+
 ### Bài 37. Số đo góc
+// @soan
+> Thước đo góc giúp ta biết góc rộng bao nhiêu độ. Góc nhọn, vuông, tù, bẹt khác nhau thế nào?
+MT: Nắm được: đo góc; các góc đặc biệt.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đo góc
+- Đơn vị: **độ (°)**. Đặt **tâm thước trùng đỉnh**, một cạnh đi qua vạch 0, đọc số chỉ ở cạnh kia.
+- Hai góc bằng nhau nếu số đo bằng nhau.
+HINH: 6-toan/b37-1.svg | Các bước đo góc xOy bằng thước đo góc.
+LT: 2. Các góc đặc biệt
+- **Nhọn < 90° ; vuông = 90° ; tù từ 90° đến 180° ; bẹt = 180°**.
+HINH: 6-toan/b37-2.svg | Bốn loại góc theo số đo.
+LT: 3. Ghi nhớ nhanh
+- **Góc nhọn**: lớn hơn 0° và nhỏ hơn 90°.
+- **Góc vuông**: bằng 90°.
+- **Góc tù**: lớn hơn 90° và nhỏ hơn 180°.
+- **Góc bẹt**: bằng 180°.
+HINH: 6-toan/b37-3.svg | Tóm tắt bằng hình: Góc nhọn, Góc vuông, Góc tù, Góc bẹt.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Lúc 3 giờ, 5 giờ, 6 giờ, kim giờ và kim phút tạo thành góc loại gì?
+B: Mỗi số trên đồng hồ cách nhau 30°.
+B: 3 giờ: 90°; 5 giờ: 150°; 6 giờ: 180°.
+KQ: Góc vuông; góc tù; góc bẹt.
+GN: Góc nhọn: lớn hơn 0° và nhỏ hơn 90°.
+GN: Góc vuông: bằng 90°.
+GN: Góc tù: lớn hơn 90° và nhỏ hơn 180°.
+Q: mc | Góc nhỏ nhất trong các góc sau là
+A) 35° *
+B) 90°
+C) 120°
+D) 53°
+E: 35 < 53 < 90 < 120.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Góc nhọn | lớn hơn 0° và nhỏ hơn 90°
+2) Góc tù | lớn hơn 90° và nhỏ hơn 180°
+3) Góc bẹt | bằng 180°
+4) Góc vuông | bằng 90°
+E: Góc nhọn – lớn hơn 0° và nhỏ hơn 90°; Góc tù – lớn hơn 90° và nhỏ hơn 180°; Góc bẹt – bằng 180°; Góc vuông – bằng 90°.
+Q: tf | Đúng hay sai?
+a) Góc tù: lớn hơn 90° và nhỏ hơn 180°. | Đ
+b) Góc vuông: bằng 90°. | Đ
+c) Góc bẹt: lớn hơn 90° và nhỏ hơn 180°. | S
+d) Góc nhọn: bằng 180°. | S
+E: Sửa lại – Góc bẹt: bằng 180°; Góc nhọn: lớn hơn 0° và nhỏ hơn 90°.
+Q: mc | Góc có số đo 101° là
+A) góc tù *
+B) góc nhọn
+C) góc vuông
+D) góc bẹt
+E: 90° < 101° < 180°.
+Q: mc | Góc có số đo 103° là
+A) góc nhọn
+B) góc tù *
+C) góc vuông
+D) góc bẹt
+E: 90° < 103° < 180°.
+Q: sa | Lúc 5 giờ đúng, góc tạo bởi kim giờ và kim phút là bao nhiêu độ?
+ANS: 150
+E: 5 · 30° = 150°.
+Q: sa | Tam giác đều có mỗi góc bao nhiêu độ?
+ANS: 60
+E: Ba góc bằng nhau và bằng 60°.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước đo góc xOy bằng thước đo góc:
+1) Đặt thước sao cho tâm thước trùng với đỉnh O
+2) Cạnh Ox đi qua vạch 0 của thước
+3) Xem cạnh Oy đi qua vạch nào
+4) Đọc số đo của góc
+E: Chú ý đọc đúng vòng số bắt đầu từ vạch 0.
+
 ## Chương IX. Dữ liệu và xác suất thực nghiệm
 ### Bài 38. Dữ liệu và thu thập dữ liệu
+// @soan
+> Bạn thích môn thể thao nào nhất? Để trả lời cho cả lớp, ta cần thu thập dữ liệu.
+MT: Nắm được: dữ liệu; thu thập dữ liệu.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Dữ liệu
+- Dữ liệu có thể là **số** (chiều cao, điểm) hoặc **không phải số** (màu sắc, tên).
+- Kiểm tra tính hợp lí: định dạng đúng, giá trị trong khoảng cho phép.
+LT: 2. Thu thập dữ liệu
+- **Quan sát, thí nghiệm, phiếu hỏi, phỏng vấn, tra cứu**.
+LT: 3. Ghi nhớ nhanh
+- **Dữ liệu**: thông tin thu thập được: số, chữ, hình ảnh.
+- **Số liệu**: dữ liệu là số.
+- **Dữ liệu không hợp lí**: giá trị sai định dạng hoặc nằm ngoài phạm vi.
+- **Cách thu thập**: quan sát, làm thí nghiệm, lập phiếu hỏi, tra sách báo, Internet.
+HINH: 6-toan/b38-1.svg | Tóm tắt bằng hình: Dữ liệu, Số liệu, Dữ liệu không hợp lí, Cách thu thập.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Chiều cao (cm) của 5 bạn lớp 6: 145; 150; 1520; 148; 152. Tìm giá trị không hợp lí.
+B: Học sinh lớp 6 không thể cao 1 520 cm (15,2 m).
+KQ: 1520 là dữ liệu không hợp lí.
+GN: Dữ liệu: thông tin thu thập được: số, chữ, hình ảnh.
+GN: Số liệu: dữ liệu là số.
+GN: Dữ liệu không hợp lí: giá trị sai định dạng hoặc nằm ngoài phạm vi.
+Q: mc | Dữ liệu nào là số liệu?
+A) Món ăn yêu thích
+B) Màu tóc
+C) Cân nặng của các bạn *
+D) Tên các bạn
+E: Cân nặng được ghi bằng số.
+Q: mc | Muốn biết môn học yêu thích của các bạn trong lớp, cách phù hợp nhất là
+A) Đo bằng thước
+B) Lập phiếu hỏi *
+C) Làm thí nghiệm
+D) Tra từ điển
+E: Hỏi ý kiến từng bạn.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cách thu thập | quan sát, làm thí nghiệm, lập phiếu hỏi, tra sách báo, Internet
+2) Số liệu | dữ liệu là số
+3) Dữ liệu không hợp lí | giá trị sai định dạng hoặc nằm ngoài phạm vi
+4) Dữ liệu | thông tin thu thập được: số, chữ, hình ảnh
+E: Cách thu thập – quan sát, làm thí nghiệm, lập phiếu hỏi, tra sách báo, Internet; Số liệu – dữ liệu là số; Dữ liệu không hợp lí – giá trị sai định dạng hoặc nằm ngoài phạm vi; Dữ liệu – thông tin thu thập được: số, chữ, hình ảnh.
+Q: tf | Đúng hay sai?
+a) Dữ liệu: giá trị sai định dạng hoặc nằm ngoài phạm vi. | S
+b) Cách thu thập: dữ liệu là số. | S
+c) Dữ liệu không hợp lí: giá trị sai định dạng hoặc nằm ngoài phạm vi. | Đ
+d) Số liệu: dữ liệu là số. | Đ
+E: Sửa lại – Dữ liệu: thông tin thu thập được: số, chữ, hình ảnh; Cách thu thập: quan sát, làm thí nghiệm, lập phiếu hỏi, tra sách báo, Internet.
+Q: sa | Trong dãy điểm kiểm tra: 8; 7; 11; 9; 6 (thang điểm 10), giá trị nào không hợp lí?
+ANS: 11
+E: Điểm không thể lớn hơn 10.
+TL: Em hãy lập phiếu hỏi thu thập “phương tiện đến trường” của các bạn trong tổ.
+MAU: Phiếu có câu hỏi: “Bạn đến trường bằng phương tiện nào?”.
+MAU: Các lựa chọn: đi bộ, xe đạp, xe máy (người lớn chở), xe buýt, khác.
+MAU: Phát phiếu cho từng bạn, thu lại và đếm số bạn chọn mỗi phương tiện.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
+
 ### Bài 39. Bảng thống kê và biểu đồ tranh
+// @soan
+> Bảng số liệu và những hình ảnh ngộ nghĩnh giúp dữ liệu “biết nói”.
+MT: Nắm được: bảng thống kê; biểu đồ tranh.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Bảng thống kê
+- Đếm số lần xuất hiện của từng đối tượng, có thể dùng gạch **vạch** (5 vạch một nhóm) rồi ghi vào bảng.
+LT: 2. Biểu đồ tranh
+- Chọn biểu tượng, quy ước giá trị; số lượng lẻ dùng **nửa biểu tượng**.
+HINH: 6-toan/b39-1.svg | Biểu đồ tranh về khối lượng táo bán được trong ba ngày.
+LT: 3. Ghi nhớ nhanh
+- **Bảng thống kê**: trình bày dữ liệu theo hàng và cột.
+- **Biểu đồ tranh**: dùng biểu tượng để thể hiện số lượng.
+- **Mỗi biểu tượng**: ứng với một số lượng cố định.
+- **Đọc biểu đồ tranh**: đếm biểu tượng rồi nhân với giá trị mỗi biểu tượng.
+HINH: 6-toan/b39-2.svg | Tóm tắt bằng hình: Bảng thống kê, Biểu đồ tranh, Mỗi biểu tượng, Đọc biểu đồ tranh.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Mỗi biểu tượng 🍎 ứng với 10 kg. Thứ Hai có 4 biểu tượng, thứ Ba 3, thứ Tư 5. Tính tổng số táo bán được.
+B: (4 + 3 + 5)·10 = 120.
+KQ: 120 kg.
+GN: Bảng thống kê: trình bày dữ liệu theo hàng và cột.
+GN: Biểu đồ tranh: dùng biểu tượng để thể hiện số lượng.
+GN: Mỗi biểu tượng: ứng với một số lượng cố định.
+Q: mc | Muốn biểu diễn 35 học sinh, mỗi biểu tượng ứng với 10 học sinh, ta vẽ
+A) 4 biểu tượng
+B) 3 biểu tượng
+C) 3 biểu tượng và nửa biểu tượng *
+D) 35 biểu tượng
+E: 35 : 10 = 3,5.
+Q: mc | Bảng thống kê có ưu điểm là
+A) có nhiều màu sắc
+B) trình bày số liệu rõ ràng theo hàng, cột *
+C) không cần số liệu
+D) chỉ dùng hình ảnh
+E: Dễ tra cứu số liệu.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Mỗi biểu tượng | ứng với một số lượng cố định
+2) Biểu đồ tranh | dùng biểu tượng để thể hiện số lượng
+3) Đọc biểu đồ tranh | đếm biểu tượng rồi nhân với giá trị mỗi biểu tượng
+4) Bảng thống kê | trình bày dữ liệu theo hàng và cột
+E: Mỗi biểu tượng – ứng với một số lượng cố định; Biểu đồ tranh – dùng biểu tượng để thể hiện số lượng; Đọc biểu đồ tranh – đếm biểu tượng rồi nhân với giá trị mỗi biểu tượng; Bảng thống kê – trình bày dữ liệu theo hàng và cột.
+Q: tf | Đúng hay sai?
+a) Biểu đồ tranh: dùng biểu tượng để thể hiện số lượng. | Đ
+b) Bảng thống kê: đếm biểu tượng rồi nhân với giá trị mỗi biểu tượng. | S
+c) Mỗi biểu tượng: dùng biểu tượng để thể hiện số lượng. | S
+d) Đọc biểu đồ tranh: đếm biểu tượng rồi nhân với giá trị mỗi biểu tượng. | Đ
+E: Sửa lại – Bảng thống kê: trình bày dữ liệu theo hàng và cột; Mỗi biểu tượng: ứng với một số lượng cố định.
+Q: sa | Trong biểu đồ tranh, mỗi biểu tượng ứng với 5 quyển sách. Hàng có 10 biểu tượng ứng với bao nhiêu quyển?
+ANS: 50
+E: 10 · 5 = 50.
+Q: sa | Trong biểu đồ tranh, mỗi biểu tượng ứng với 5 quyển sách. Hàng có 9 biểu tượng ứng với bao nhiêu quyển?
+ANS: 45
+E: 9 · 5 = 45.
+Q: sa | Kết quả gieo xúc xắc: 2, 5, 2, 6, 1, 2, 5. Mặt 2 chấm xuất hiện mấy lần?
+ANS: 3
+E: Đếm được 3 lần.
+
 ### Bài 40. Biểu đồ cột
+// @soan
+> Những chiếc cột cao thấp giúp ta so sánh số liệu chỉ trong một cái nhìn.
+MT: Nắm được: đọc biểu đồ cột; vẽ biểu đồ cột.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đọc biểu đồ cột
+- Nhìn đỉnh cột, dóng sang trục đứng (hoặc đọc số ghi trên cột) để biết số liệu.
+HINH: 6-toan/b40-1.svg | Biểu đồ cột về các câu lạc bộ.
+HINH: 6-toan/b40-2.svg | Các bước vẽ biểu đồ cột.
+LT: 2. Vẽ biểu đồ cột
+- Vẽ hai trục, chia vạch trục đứng; vẽ các cột cùng độ rộng, chiều cao đúng số liệu; ghi tên biểu đồ.
+LT: 3. Ghi nhớ nhanh
+- **Trục ngang**: ghi các đối tượng.
+- **Trục đứng**: ghi thang số lượng.
+- **Chiều cao cột**: tỉ lệ với số liệu.
+- **Các cột**: có cùng độ rộng, cách đều nhau.
+HINH: 6-toan/b40-3.svg | Tóm tắt bằng hình: Trục ngang, Trục đứng, Chiều cao cột, Các cột.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Dựa vào biểu đồ câu lạc bộ (Toán 18, Văn 12, Anh 24, Bóng đá 30, Nhạc 15), câu lạc bộ nào đông nhất? Hơn câu lạc bộ ít nhất bao nhiêu bạn?
+B: Đông nhất: Bóng đá 30; ít nhất: Văn 12.
+B: 30 − 12 = 18.
+KQ: Bóng đá; hơn 18 bạn.
+GN: Trục ngang: ghi các đối tượng.
+GN: Trục đứng: ghi thang số lượng.
+GN: Chiều cao cột: tỉ lệ với số liệu.
+Q: mc | Trong biểu đồ cột, cột càng cao thì
+A) số liệu càng nhỏ
+B) số liệu bằng nhau
+C) không liên quan số liệu
+D) số liệu càng lớn *
+E: Chiều cao tỉ lệ với số liệu.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Trục ngang | ghi các đối tượng
+2) Các cột | có cùng độ rộng, cách đều nhau
+3) Chiều cao cột | tỉ lệ với số liệu
+4) Trục đứng | ghi thang số lượng
+E: Trục ngang – ghi các đối tượng; Các cột – có cùng độ rộng, cách đều nhau; Chiều cao cột – tỉ lệ với số liệu; Trục đứng – ghi thang số lượng.
+Q: tf | Đúng hay sai?
+a) Trục ngang: ghi các đối tượng. | Đ
+b) Chiều cao cột: tỉ lệ với số liệu. | Đ
+c) Trục đứng: ghi các đối tượng. | S
+d) Các cột: ghi các đối tượng. | S
+E: Sửa lại – Trục đứng: ghi thang số lượng; Các cột: có cùng độ rộng, cách đều nhau.
+Q: sa | Theo biểu đồ trong bài (Toán 18, Văn 12, Anh 24, Bóng đá 30, Nhạc 15), tổng số lượt tham gia là bao nhiêu?
+ANS: 99
+E: 18 + 12 + 24 + 30 + 15 = 99.
+Q: sa | Số bạn tham gia câu lạc bộ Anh (24) gấp mấy lần câu lạc bộ Văn (12)?
+ANS: 2
+E: 24 : 12 = 2.
+Q: ord | Sắp xếp theo đúng thứ tự – Các bước vẽ biểu đồ cột:
+1) Vẽ hai trục ngang và đứng, chia thang số
+2) Vẽ các cột có chiều cao tương ứng số liệu
+3) Tô màu, ghi số liệu trên đầu cột
+4) Đặt tên cho biểu đồ
+E: Vẽ trục trước, cột sau, cuối cùng là tên biểu đồ.
+
 ### Bài 41. Biểu đồ cột kép
+// @soan
+> Muốn so sánh học kì I với học kì II, đội này với đội kia? Hãy ghép hai cột cạnh nhau!
+MT: Nắm được: đọc biểu đồ cột kép; vẽ biểu đồ cột kép.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Đọc biểu đồ cột kép
+- Xem **chú giải**, so sánh hai cột cạnh nhau ở từng đối tượng, so sánh các cột cùng màu.
+HINH: 6-toan/b41-1.svg | Bảng điểm của Minh – dùng để vẽ biểu đồ cột kép.
+LT: 2. Vẽ biểu đồ cột kép
+- Hai cột của một đối tượng đặt **sát nhau**, tô hai màu khác nhau, có chú giải.
+LT: 3. Ghi nhớ nhanh
+- **Biểu đồ cột kép**: ghép hai biểu đồ cột cùng loại, mỗi đối tượng có hai cột sát nhau.
+- **Chú giải**: cho biết màu nào ứng với nhóm nào.
+- **Công dụng**: so sánh hai bộ dữ liệu cùng loại.
+- **Cách vẽ**: như biểu đồ cột, tại mỗi đối tượng vẽ hai cột.
+HINH: 6-toan/b41-2.svg | Tóm tắt bằng hình: Biểu đồ cột kép, Chú giải, Công dụng, Cách vẽ.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Theo bảng điểm của Minh (Toán 7–8, Văn 6–7, Anh 8–9, KHTN 7–7), những môn nào tiến bộ ở học kì II?
+B: So sánh từng cặp cột: Toán 8 > 7, Văn 7 > 6, Anh 9 > 8, KHTN 7 = 7.
+KQ: Toán, Văn, Anh.
+GN: Biểu đồ cột kép: ghép hai biểu đồ cột cùng loại, mỗi đối tượng có hai cột sát nhau.
+GN: Chú giải: cho biết màu nào ứng với nhóm nào.
+GN: Công dụng: so sánh hai bộ dữ liệu cùng loại.
+Q: mc | Biểu đồ cột kép thích hợp để
+A) so sánh hai bộ dữ liệu cùng loại *
+B) biểu diễn một bộ dữ liệu
+C) vẽ hình tam giác
+D) biểu diễn dữ liệu không phải số
+E: Mỗi đối tượng có hai cột để so sánh.
+Q: mc | Trong biểu đồ cột kép, phần chú giải cho biết
+A) tên người vẽ
+B) màu cột ứng với nhóm dữ liệu nào *
+C) đơn vị đo góc
+D) ngày vẽ
+E: Không có chú giải thì không phân biệt được hai cột.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Cách vẽ | như biểu đồ cột, tại mỗi đối tượng vẽ hai cột
+2) Công dụng | so sánh hai bộ dữ liệu cùng loại
+3) Biểu đồ cột kép | ghép hai biểu đồ cột cùng loại, mỗi đối tượng có hai cột sát nhau
+4) Chú giải | cho biết màu nào ứng với nhóm nào
+E: Cách vẽ – như biểu đồ cột, tại mỗi đối tượng vẽ hai cột; Công dụng – so sánh hai bộ dữ liệu cùng loại; Biểu đồ cột kép – ghép hai biểu đồ cột cùng loại, mỗi đối tượng có hai cột sát nhau; Chú giải – cho biết màu nào ứng với nhóm nào.
+Q: tf | Đúng hay sai?
+a) Chú giải: cho biết màu nào ứng với nhóm nào. | Đ
+b) Cách vẽ: như biểu đồ cột, tại mỗi đối tượng vẽ hai cột. | Đ
+c) Biểu đồ cột kép: cho biết màu nào ứng với nhóm nào. | S
+d) Công dụng: như biểu đồ cột, tại mỗi đối tượng vẽ hai cột. | S
+E: Sửa lại – Biểu đồ cột kép: ghép hai biểu đồ cột cùng loại, mỗi đối tượng có hai cột sát nhau; Công dụng: so sánh hai bộ dữ liệu cùng loại.
+Q: sa | Theo bảng: Toán 7–8, Văn 6–7, Anh 8–9, KHTN 7–7. Tổng điểm học kì II hơn học kì I bao nhiêu điểm?
+ANS: 3
+E: (8 + 7 + 9 + 7) − (7 + 6 + 8 + 7) = 31 − 28 = 3.
+
 ### Bài 42. Kết quả có thể và sự kiện trong trò chơi, thí nghiệm
+// @soan
+> Tung đồng xu: sấp hay ngửa? Gieo xúc xắc: ra mấy chấm? Không ai đoán chắc được!
+MT: Nắm được: kết quả có thể; sự kiện.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Kết quả có thể
+- Liệt kê **tất cả** kết quả có thể của trò chơi: tung đồng xu {S; N}; gieo xúc xắc {1; 2; 3; 4; 5; 6}.
+LT: 2. Sự kiện
+- Khi thực hiện, một sự kiện **có thể xảy ra hoặc không**, tùy kết quả. Ví dụ “số chấm là số chẵn” xảy ra khi kết quả là 2, 4, 6.
+LT: 3. Ghi nhớ nhanh
+- **Kết quả có thể**: mọi kết quả có khả năng xảy ra của phép thử.
+- **Sự kiện**: điều có thể xảy ra hoặc không xảy ra trong trò chơi, thí nghiệm.
+- **Tung một đồng xu**: 2 kết quả có thể: S, N.
+- **Gieo một xúc xắc**: 6 kết quả có thể: 1 đến 6 chấm.
+HINH: 6-toan/b42-1.svg | Tóm tắt bằng hình: Kết quả có thể, Sự kiện, Tung một đồng xu, Gieo một xúc xắc.
+DB: Dạng 1. Nhận biết, ghi nhớ kiến thức
+- Đọc kĩ câu hỏi, gạch chân từ khóa.
+- Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
+DB: Dạng 2. Vận dụng, giải thích hiện tượng thực tế
+- Xác định hiện tượng liên quan đến kiến thức nào của bài.
+- Dùng kiến thức đó để giải thích ngắn gọn, nêu ví dụ.
+VD: Hộp có 1 bóng xanh, 1 đỏ, 1 vàng. Lấy ngẫu nhiên một bóng. Viết các kết quả có thể.
+B: Bóng lấy ra có thể là một trong ba màu.
+KQ: {Xanh; Đỏ; Vàng}.
+GN: Kết quả có thể: mọi kết quả có khả năng xảy ra của phép thử.
+GN: Sự kiện: điều có thể xảy ra hoặc không xảy ra trong trò chơi, thí nghiệm.
+GN: Tung một đồng xu: 2 kết quả có thể: S, N.
+Q: mc | Khi gieo một xúc xắc, sự kiện “số chấm lớn hơn 4” xảy ra khi kết quả là
+A) 4, 5 hoặc 6
+B) 5 hoặc 6 *
+C) 1, 2, 3
+D) chỉ 6
+E: Lớn hơn 4 gồm 5 và 6.
+Q: mc | Tung hai đồng xu, số kết quả có thể là
+A) 2
+B) 4 *
+C) 3
+D) 6
+E: SS, SN, NS, NN.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Tung một đồng xu | 2 kết quả có thể: S, N
+2) Kết quả có thể | mọi kết quả có khả năng xảy ra của phép thử
+3) Sự kiện | điều có thể xảy ra hoặc không xảy ra trong trò chơi, thí nghiệm
+4) Gieo một xúc xắc | 6 kết quả có thể: 1 đến 6 chấm
+E: Tung một đồng xu – 2 kết quả có thể: S, N; Kết quả có thể – mọi kết quả có khả năng xảy ra của phép thử; Sự kiện – điều có thể xảy ra hoặc không xảy ra trong trò chơi, thí nghiệm; Gieo một xúc xắc – 6 kết quả có thể: 1 đến 6 chấm.
+Q: tf | Gieo xúc xắc được mặt 3 chấm. Sự kiện nào xảy ra?
+a) Số chấm là số lẻ. | Đ
+b) Số chấm là số nguyên tố. | Đ
+c) Số chấm lớn hơn 3. | S
+d) Số chấm chia hết cho 3. | Đ
+E: 3 lẻ, 3 nguyên tố, 3 không lớn hơn 3, 3 ⋮ 3.
+Q: sa | Quay vòng quay chia 8 phần ghi số 1 đến 8. Sự kiện “mũi tên chỉ số nguyên tố” xảy ra ở bao nhiêu kết quả?
+ANS: 4
+E: 2; 3; 5; 7.
+
 ### Bài 43. Xác suất thực nghiệm
+// @soan
+> Tung đồng xu 50 lần, được 28 lần sấp. Khả năng ra mặt sấp có thể ước lượng bằng 28/50.
+MT: Nắm được: khả năng xảy ra của sự kiện; công thức.
+MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
+LT: 1. Khả năng xảy ra của sự kiện
+- Khả năng xảy ra được đo bằng số từ **0** (không thể) đến **1** (chắc chắn).
+LT: 2. Công thức
+- Thực hiện n lần, sự kiện A xảy ra k lần: xác suất thực nghiệm của A là **k/n**.
+LT: 3. Ghi nhớ nhanh
+- **Xác suất thực nghiệm**: số lần sự kiện xảy ra : tổng số lần thực hiện.
+- **Giá trị**: từ 0 đến 1.
+- **Số lần thực hiện**: càng nhiều thì ước lượng càng đáng tin.
+- **Ý nghĩa**: càng gần 1 thì sự kiện càng hay xảy ra.
+HINH: 6-toan/b43-1.svg | Tóm tắt bằng hình: Xác suất thực nghiệm, Giá trị, Số lần thực hiện, Ý nghĩa.
+DB: Dạng 1. Tính xác suất thực nghiệm
+- Đếm số lần sự kiện xảy ra.
+- Chia cho tổng số lần thực hiện, rút gọn.
+VD: Gieo xúc xắc 40 lần, mặt 6 chấm xuất hiện 8 lần. Tính xác suất thực nghiệm.
+B: 8/40 = 1/5.
+KQ: 0,2 (20%).
+GN: Xác suất thực nghiệm: số lần sự kiện xảy ra : tổng số lần thực hiện.
+GN: Giá trị: từ 0 đến 1.
+GN: Số lần thực hiện: càng nhiều thì ước lượng càng đáng tin.
+Q: mc | Bắn 30 lần trúng đích 24 lần. Xác suất thực nghiệm bắn trúng là
+A) 0,24
+B) 0,3
+C) 1,25
+D) 0,8 *
+E: 24/30 = 0,8.
+Q: mc | Giá trị nào không thể là xác suất thực nghiệm?
+A) 1,2 *
+B) 0
+C) 0,5
+D) 1
+E: Xác suất nằm từ 0 đến 1.
+Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
+1) Giá trị | từ 0 đến 1
+2) Ý nghĩa | càng gần 1 thì sự kiện càng hay xảy ra
+3) Số lần thực hiện | càng nhiều thì ước lượng càng đáng tin
+4) Xác suất thực nghiệm | số lần sự kiện xảy ra : tổng số lần thực hiện
+E: Giá trị – từ 0 đến 1; Ý nghĩa – càng gần 1 thì sự kiện càng hay xảy ra; Số lần thực hiện – càng nhiều thì ước lượng càng đáng tin; Xác suất thực nghiệm – số lần sự kiện xảy ra : tổng số lần thực hiện.
+Q: tf | Đúng hay sai?
+a) Số lần thực hiện: càng nhiều thì ước lượng càng đáng tin. | Đ
+b) Xác suất thực nghiệm: càng nhiều thì ước lượng càng đáng tin. | S
+c) Giá trị: số lần sự kiện xảy ra : tổng số lần thực hiện. | S
+d) Ý nghĩa: càng gần 1 thì sự kiện càng hay xảy ra. | Đ
+E: Sửa lại – Xác suất thực nghiệm: số lần sự kiện xảy ra : tổng số lần thực hiện; Giá trị: từ 0 đến 1.
+Q: sa | Tung đồng xu 25 lần, mặt ngửa xuất hiện 15 lần. Tính xác suất thực nghiệm của sự kiện “ra mặt ngửa”.
+ANS: 3/5 || 0,6
+E: 15/25 = 3/5.
+Q: sa | Tung đồng xu 20 lần, mặt ngửa xuất hiện 16 lần. Tính xác suất thực nghiệm của sự kiện “ra mặt ngửa”.
+ANS: 4/5 || 0,8
+E: 16/20 = 4/5.
+Q: sa | Một cửa hàng có 200 khách, 50 khách mua sữa. Tính xác suất thực nghiệm (dạng %) của sự kiện “khách mua sữa” – chỉ ghi số.
+ANS: 25
+E: 50/200 = 25%.
+TL: Hãy tung một đồng xu 20 lần, ghi kết quả và tính xác suất thực nghiệm của mặt sấp.
+MAU: Lập bảng ghi số lần sấp, số lần ngửa.
+MAU: Ví dụ sấp 11 lần: xác suất thực nghiệm 11/20 = 0,55.
+MAU: Nhận xét: kết quả mỗi bạn có thể khác nhau.
+TC: Nêu đúng, đủ ý chính | 2
+TC: Trình bày rõ ràng, có dẫn chứng hoặc lập luận | 1
