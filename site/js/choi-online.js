@@ -109,7 +109,7 @@
     }
     function het() {
       clearInterval(dong); var ds = R.ds.filter(function (n) { return !n.xem; }).sort(function (a, b) { return b.diem - a.diem || a.so - b.so; }), toi = ds.findIndex(function (n) { return n.so === R.toi; }), m = ds[toi], a = [ds[1], ds[0], ds[2]];
-      if (m) K.luuKq('Đua thuyền rồng', m.dung, R.n || 10, t0);
+      if (m) K.luuKq('Đua thuyền rồng', m.dung, R.n || 10, t0, R.may ? { thang: toi === 0 ? 10 : 0 } : { hang: toi + 1, nguoi: ds.length });
       san.innerHTML = '<section class="kt-tro"><p class="kt-to">' + (toi === 0 ? 'Thuyền em về nhất!' : toi > 0 ? 'Em về thứ ' + (toi + 1) + ' trên ' + ds.length + ' thuyền' : ds[0] ? esc(ds[0].ten) + ' về nhất!' : 'Hết cuộc đua') + '</p><div class="buc">' + a.map(function (n, i) { var h = [2, 1, 3][i]; return n ? '<div class="buc-o h' + h + (n.so === R.toi ? ' toi' : '') + '"><b>' + esc(n.ten) + '</b><span>' + n.diem + ' điểm<br>đúng ' + n.dung + ' câu</span><i>' + h + '</i></div>' : '<div class="buc-o"></div>'; }).join('') + '</div>' + (ds.length > 3 ? '<ol class="dt-bang" start="4">' + ds.slice(3).map(function (n) { return '<li class="' + (n.so === R.toi ? 'toi' : '') + '">' + esc(n.ten) + ' <span>' + n.diem + ' điểm, đúng ' + n.dung + '</span></li>'; }).join('') + '</ol>' : '') +
         '<div class="row-gap">' + (R.may ? '<button class="btn primary lg" id="dt-lai">' + icon('reset') + 'Đua lại</button>' : R.chu ? '<button class="btn primary lg" id="dt-van">' + icon('reset') + 'Đua ván nữa cùng phòng</button>' : '<p class="ol-cho">Chờ chủ phòng mở ván mới…</p>') + '<button class="btn ghost lg" id="dt-ve">Về màn hình đầu</button></div></section>';
       if (toi === 0) { K.phaoGiay(san); K.am('thang'); } var l = $('#dt-lai', san) || $('#dt-ve', san); if (l) l.onclick = menu; $('#dt-ve', san).onclick = menu; var v = $('#dt-van', san); if (v) v.onclick = function () { P.gui({ k: 'van-moi', xao: true }); };
@@ -157,7 +157,7 @@
     function luotMay() { if (V.kieu !== 'may' || S.het || S.luot === V.toi) return; var b0 = ban; hen = setTimeout(function () { if (b0 !== ban || !alive() || S.het) return; var n = O.luat.may(S, V.muc); V.ban = false; di(n, true); }, 420); }
     function xong() {
       if (V.luu) return; V.luu = true; if (V.kieu === 'hai' || (V.kieu === 'online' && V.ghe < 0)) { K.am('thang'); K.phaoGiay(san); return; }
-      var t = S.het === V.toi, h = S.het === 3; K.luuKq(O.ten, t ? 10 : h ? 6 : 3, 10, t0); if (t) { K.phaoGiay(san); K.am('thang'); } else K.am(h ? 'dung' : 'sai'); if (t && V.kieu === 'may') K.kyLuc('co_' + O.tro + '_' + V.muc, S.nuoc, true);
+      var t = S.het === V.toi, h = S.het === 3; K.luuKq(O.ten, 0, 1, t0, V.kieu === 'may' ? { thang: t ? 5 * V.muc : 0 } : { hang: t ? 1 : 2, nguoi: 2 }); if (t) { K.phaoGiay(san); K.am('thang'); } else K.am(h ? 'dung' : 'sai'); if (t && V.kieu === 'may') K.kyLuc('co_' + O.tro + '_' + V.muc, S.nuoc, true);
     }
     /* online */
     function online(p) { P = p; V = { kieu: 'online', ds: [], tt: 'cho', ghe: -1, dau: 0, toi: 0 }; S = O.luat.moi(1); san.innerHTML = '<div class="loading">Đang vào phòng…</div>'; }

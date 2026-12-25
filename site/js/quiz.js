@@ -26,6 +26,9 @@
 
   /* =============== TRANG TRẮC NGHIỆM =============== */
   App.views.quiz = async function (main, alive) {
+    var goc = App.vung && App.vung.goc, R0 = App.S.run;
+    if (R0 && (R0.goc || null) !== (goc || null)) { if (R0.goc && !goc && !R0.result) { location.replace('#' + R0.goc + '/quiz'); return; } if (goc || R0.goc) App.S.run = null; }
+    if (goc && !App.S.run) { App.S.run = App.baiDo(goc); if (!App.S.run) { location.replace('#' + goc); return; } }
     if (App.S.run) return renderRun(main);
     var all = await bank();
     if (!alive()) return;
@@ -79,7 +82,8 @@
   };
 
   function startRun(o) {
-    App.S.run = { nop: o.nop || null, giaoId: o.giaoId || null, mode: o.mode, title: o.title, qs: o.qs, ans: {}, flags: {}, i: 0, t0: Date.now(), limit: o.limit || 0, examId: o.examId || null, g: o.g, s: o.s, result: null, showAnswers: o.showAnswers !== false };
+    App.S.run = { goc: App.vung ? App.vung.goc : o.goc || (/^#(lophoc\/[^\/]+\/(?:viec|phong)\/[^\/]+)$/.exec(location.hash) || [])[1] || null, phong: o.phong || null, nop: o.nop || null, giaoId: o.giaoId || null, mode: o.mode, title: o.title, qs: o.qs, ans: {}, flags: {}, i: 0, t0: Date.now(), limit: o.limit || 0, examId: o.examId || null, g: o.g, s: o.s, result: null, showAnswers: o.showAnswers !== false };
+    if (App.S.run.goc) { App.vung = { goc: App.S.run.goc }; App.luuBaiDo(App.S.run); }
     App.go('quiz');
   }
   App.startRun = startRun;
@@ -87,7 +91,7 @@
   App.laChu = function (q) { return q.chu !== undefined ? q.chu : Array.isArray(q.a) && q.a.length > 0 && q.a.every(function (x) { return isNaN(window.Grade.toNumber(x)); }); };
 
   /* =============== LÀM BÀI =============== */
-  var timerId = null;
+  var timerId = null, nhipLuu = 0;
   function elapsed(R) { return Math.round((Date.now() - R.t0) / 1000); }
   function answeredCount(R) { return R.qs.filter(function (q) { return isAnswered(q, R.ans[q.id]); }).length; }
   function isAnswered(q, a) {
@@ -140,7 +144,7 @@
     U.$$('[data-go]', main).forEach(function (b) { b.onclick = function () { R.i = Number(b.getAttribute('data-go')); renderRun(main); }; });
     U.$('#btn-submit', main).onclick = function () { askSubmit(main); };
     U.$('#btn-quit', main).onclick = async function () {
-      if (await U.confirmBox('Hủy bài làm này? Câu trả lời sẽ không được lưu.', 'Hủy bài', true)) { stopTimer(); App.S.run = null; App.rerender(); }
+      if (await U.confirmBox('Hủy bài làm này? Câu trả lời sẽ không được lưu.', 'Hủy bài', true)) { stopTimer(); App.luuBaiDo(null); App.S.run = null; if (App.vung) App.veVung(); else App.rerender(); }
     };
     startTimer(main);
   }
@@ -149,6 +153,7 @@
     timerId = setInterval(function () {
       var R = App.S.run, el = U.$('#timer');
       if (!R || R.result || !el) { stopTimer(); return; }
+      if (R.goc && ++nhipLuu % 3 === 0) App.luuBaiDo(R);
       if (R.limit) {
         var remain = R.limit - elapsed(R);
         el.querySelector('b').textContent = U.dur(Math.max(0, remain));
@@ -160,7 +165,7 @@
   function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
   document.addEventListener('keydown', function (e) {
     var R = App.S.run;
-    if (!R || R.result || location.hash !== '#quiz' || document.querySelector('.modal-back')) return;
+    if (!R || R.result || !/(^#|\/)quiz$/.test(location.hash) || document.querySelector('.modal-back')) return;
     if (e.target && /input|textarea|select/i.test(e.target.tagName)) return;
     var q = R.qs[R.i], main = U.$('#main');
     if (e.key === 'ArrowRight' && R.i < R.qs.length - 1) { R.i++; renderRun(main); }
@@ -194,7 +199,7 @@
         R.result = row;
       }
     } catch (e) { R.submitting = false; App.fail(e); startTimer(main); return; }
-    R.submitting = false;
+    R.submitting = false; if (R.goc) App.luuBaiDo(null);
     try { if (App.Mistakes && R.result && R.result.detail && (R.mode !== 'giao' || R.showAnswers)) App.Mistakes.record(R.qs, R.result.detail); } catch (e) { /* bỏ qua */ }
     renderResult(main);
     window.scrollTo(0, 0);
@@ -210,7 +215,7 @@
       '<div><p class="eyebrow">' + (R.mode === 'exam' ? 'Đã nộp đề thi' : R.mode === 'giao' ? 'Đã nộp cho thầy cô' : 'Kết quả luyện tập') + '</p><h1>' + verdict(r.score) + '</h1><p class="muted">' + esc(R.title) + '</p>' +
       '<ul class="facts inline"><li><span>Đúng hoàn toàn</span><b>' + r.correct + '/' + r.count + ' câu</b></li><li><span>Điểm thô</span><b>' + U.num(r.earned, 2) + '/' + U.num(r.total, 2) + '</b></li><li><span>Thời gian</span><b>' + U.dur(r.duration) + '</b></li></ul>' +
       '<div class="hero-actions">' + (R.mode === 'practice' ? '<button class="btn primary" id="btn-again">' + icon('reset') + 'Làm lại đề này</button>' + (wrong.length ? '<button class="btn ghost" id="btn-wrong">Luyện lại ' + wrong.length + ' câu chưa đúng</button>' : '') : '') +
-      (R.nop ? '<button class="btn primary" id="btn-nop">' + icon('share') + 'Gửi kết quả cho thầy cô</button>' : '') + '<button class="btn ghost" id="btn-done">' + (R.mode === 'exam' ? 'Về danh sách đề thi' : R.mode === 'giao' ? 'Về bài thầy cô giao' : 'Tạo bài mới') + '</button></div></div></section>' +
+      (R.nop ? '<button class="btn primary" id="btn-nop">' + icon('share') + 'Gửi kết quả cho thầy cô</button>' : '') + '<button class="btn ghost" id="btn-done">' + (R.mode === 'exam' ? 'Về danh sách đề thi' : R.goc ? 'Về lớp học' : R.mode === 'giao' ? 'Về lớp học' : 'Tạo bài mới') + '</button></div></div></section>' +
       (R.showAnswers ? '<section class="card"><h2>Xem lại bài làm</h2>' + reviewList(R.qs, det) + '</section>' : '<div class="callout">' + (R.mode === 'giao' ? 'Lời giải sẽ mở sau khi hết hạn nộp. Bây giờ em xem được điểm trước.' : 'Giáo viên chưa mở chế độ xem đáp án cho đề này. Em chỉ xem được điểm.') + '</div>') + '</div>';
     var again = U.$('#btn-again', main);
     if (again) again.onclick = function () { startRun({ mode: 'practice', title: R.title, qs: R.qs, limit: R.limit, g: R.g, s: R.s, nop: R.nop }); };
@@ -218,7 +223,7 @@
     if (wb) wb.onclick = function () { startRun({ mode: 'practice', title: 'Luyện lại câu chưa đúng · ' + R.title, qs: wrong, limit: 0, g: R.g, s: R.s }); };
     var np = U.$('#btn-nop', main);
     if (np) np.onclick = function () { App.chiaSe({ title: 'Kết quả bài làm', text: (R.nop.ten ? 'Em ' + R.nop.ten + ' nộp bài' : 'Em nộp bài') + ': ' + R.title + '.\nĐiểm: ' + U.num(r.score, 2) + '/10, đúng ' + r.correct + '/' + r.count + ' câu, làm trong ' + U.dur(r.duration) + ', nộp lúc ' + U.dt(r.at || new Date().toISOString(), true) + '.' }); };
-    U.$('#btn-done', main).onclick = function () { if (R.mode === 'giao') { App.S.run = null; App.go('baigiao'); return; } var m = R.mode; App.S.run = null; App.go(m === 'exam' ? 'exams' : 'quiz'); };
+    U.$('#btn-done', main).onclick = function () { if (App.vung) { App.S.run = null; App.veVung(); return; } if (R.mode === 'giao') { App.S.run = null; App.go('lophoc'); return; } var m = R.mode; App.S.run = null; App.go(m === 'exam' ? 'exams' : 'quiz'); };
   }
   function givenText(q, g) {
     if (g === null || g === undefined || g === '') return '<i class="muted">(bỏ trống)</i>';

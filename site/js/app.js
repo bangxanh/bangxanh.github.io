@@ -45,7 +45,9 @@
     D: D, LEVELS: LEVELS, SUBJ_KEYS: SUBJ_KEYS, SUBJ_COLOR: SUBJ_COLOR, subjShort: subjShort, subjLong: subjLong, subjDesc: subjDesc, levelOf: levelOf, gradeLabel: gradeLabel, chapKey: chapKey,
     views: {}, store: null, user: null, settings: {}, progress: {}, S: { learn: {}, quizSetup: null, run: null, tool: null, adminTab: 'overview' },
     isAdmin: function () { return App.user && App.user.role === 'admin'; },
-    go: function (name) { if (location.hash === '#' + name) route(); else location.hash = name; },
+    go: function (name) { if (App.vung && App.trangTrong(name)) name = App.vung.goc + '/' + name; if (location.hash === '#' + name) route(); else location.hash = name; },
+    /* Việc của lớp làm ngay trong khung lớp học: các trang này mở bên trong khung đó */
+    vung: null, trangTrong: function (name) { return /^(quiz|bai|learn|trochoi|demoi|tools|loisai)(\/|$)/.test(name); }, veVung: function () { location.hash = App.vung.goc; },
     rerender: function () { route(); },
     fail: function (e) { U.toast((e && (e.userMessage || e.message)) || 'Đã có lỗi xảy ra.', 'bad'); console.error(e); }
   };
@@ -233,16 +235,14 @@
   /* ---------- Khung trang ---------- */
   var NAV = [
     { id: 'home', label: 'Trang chủ', icon: 'home', tab: 1 },
-    { id: 'lophoc', label: 'Lớp học của tôi', icon: 'users', gv: true },
-    { id: 'baigiao', label: 'Thầy cô giao', icon: 'note', hsinh: true },
+    { id: 'lophoc', label: 'Lớp học của tôi', icon: 'users', may: true, short: 'Lớp học', tab: 2 },
     { id: 'learn', label: 'Học liệu', icon: 'book', tab: 1, short: 'Bài học' },
-    { id: 'quiz', label: 'Luyện tập', icon: 'quiz', tab: 1 },
+    { id: 'quiz', label: 'Luyện tập', icon: 'quiz', tab: 3 },
     { id: 'demoi', label: 'Đề mới mỗi ngày', icon: 'bolt' },
     { id: 'trochoi', label: 'Trò chơi', icon: 'game', tab: 1 },
     { id: 'exams', label: 'Đề thi', icon: 'exam' },
     { id: 'taode', label: 'Tạo đề, trộn đề', icon: 'tron' },
-    { id: 'thanhtich', label: 'Thành tích', icon: 'star' },
-    { id: 'rank', label: 'Bảng đua', icon: 'trophy' },
+    { id: 'thanhtich', label: 'Thành tích, xếp hạng', icon: 'trophy' },
     { id: 'docs', label: 'Tài liệu', icon: 'folder' },
     { id: 'tools', label: 'Tiện ích', icon: 'tools' },
     { id: 'account', label: 'Tài khoản', icon: 'user' },
@@ -250,7 +250,9 @@
     { id: 'quanli', label: 'Quản trị', icon: 'shield', ql: true },
     { id: 'admin', label: 'Quản trị', icon: 'shield', admin: true }
   ];
-  function navOk(n) { return (!n.admin || App.isAdmin()) && (!n.ql || (App.user && App.user.admin && App.store.mode === 'cloud')) && (!n.gv || App.laGv()) && (!n.member || !App.isGuest()) && (!n.hsinh || (App.store.mode === 'cloud' && !App.user.gv)) && (n.id !== 'rank' || App.cloudOn()); }
+  function navOk(n) { return (!n.admin || App.isAdmin()) && (!n.ql || (App.user && App.user.admin && App.store.mode === 'cloud')) && (!n.gv || App.laGv()) && (!n.member || !App.isGuest()) && (!n.may || App.store.mode === 'cloud'); }
+  /* Thanh dưới trên điện thoại: có tài khoản thì Lớp học thay chỗ Luyện tập */
+  function laTab(n) { return n.tab === 1 || n.tab === (App.store.mode === 'cloud' ? 2 : 3); }
   function renderShell(root) {
     var u = App.user, g = App.isGuest(), dn = App.server || App.cloudOn();
     var ten = u.fullname === 'Bạn học' && g ? 'Khách' : u.fullname;
@@ -266,10 +268,10 @@
       '<div class="main-wrap"><header class="topbar"><a class="topbar-brand" href="#home">' + brandInner() + '</a>' +
       '<button class="tim-nut" data-tim>' + icon('search') + '<span>Tìm bài học, ví dụ "nguyên hàm"</span><kbd>/</kbd></button>' +
       '<div class="topbar-phai"><a class="phan-chip" href="#thanhtich" data-phan hidden></a>' +
-      (g ? (dn ? '<button class="btn sm chalk" data-dn>Đăng nhập</button>' : '') : '<a class="avatar" href="#account" title="' + esc(ten) + '" aria-label="Tài khoản của ' + esc(ten) + '">' + esc(initials(ten)) + '</a>') + '</div></header>' +
+      (g ? (dn ? '<button class="btn sm chalk" data-dn>Đăng nhập</button>' : '') : (App.nutChuong ? App.nutChuong() : '') + '<a class="avatar" href="#account" title="' + esc(ten) + '" aria-label="Tài khoản của ' + esc(ten) + '">' + esc(initials(ten)) + '</a>') + '</div></header>' +
       '<div class="update-bar" id="update-bar" hidden></div>' +
       '<main id="main" class="main" tabindex="-1"></main></div>' +
-      '<nav class="tabbar" aria-label="Điều hướng nhanh">' + NAV.filter(function (n) { return n.tab; }).map(function (n) { return '<a href="#' + n.id + '" data-nav="' + n.id + '">' + icon(n.icon) + '<span>' + (n.short || n.label) + '</span></a>'; }).join('') +
+      '<nav class="tabbar" aria-label="Điều hướng nhanh">' + NAV.filter(laTab).map(function (n) { return '<a href="#' + n.id + '" data-nav="' + n.id + '">' + icon(n.icon) + '<span>' + (n.short || n.label) + '</span></a>'; }).join('') +
       '<button id="btn-menu" aria-label="Mở thêm mục khác">' + icon('menu') + '<span>Thêm</span></button></nav></div>';
     var lo = U.$('#btn-logout');
     if (lo) lo.onclick = async function () {
@@ -282,6 +284,7 @@
     U.$('#btn-menu').onclick = function () { document.body.classList.toggle('nav-open'); };
     U.$('#scrim').onclick = function () { document.body.classList.remove('nav-open'); };
     if (App.capNhatPhan) App.capNhatPhan();
+    if (App.veChuong) { App.veChuong(); App.demBao(); }
   }
   App.refreshShell = function () { renderShell(U.$('#app')); route(); };
   function modeText() {
@@ -293,21 +296,20 @@
 
   var routeToken = 0;
   /* Trang không có trên thanh điều hướng: #bai/<mã bài>, #in/<loại>/<lớp-môn> */
-  var HIDDEN_ROUTES = { phong: 'trochoi', de: 'quiz', inde: 'taode', bai: 'learn', 'in': 'docs', results: 'thanhtich', vaolop: 'account', thamgia: 'account', chinhsach: 'account', loisai: 'quiz' };
+  var HIDDEN_ROUTES = { rank: 'thanhtich', baigiao: 'lophoc', phong: 'trochoi', de: 'quiz', inde: 'taode', bai: 'learn', 'in': 'docs', results: 'thanhtich', vaolop: 'account', thamgia: 'account', chinhsach: 'account', loisai: 'quiz' };
   async function route(keep) {
     if (!App.user) return;
     keep = keep === true;
     var keepY = window.scrollY;
     var raw = (location.hash || '#home').slice(1) || 'home';
-    var tm = raw.match(/^(?:bai|in\/[a-z]+)\/\d+-(toan|van|anh|khtn|khxh)/); U.mon(tm ? tm[1] : '');
+    var tm = raw.match(/(?:^|\/)(?:bai|in\/[a-z]+)\/\d+-(toan|van|anh|khtn|khxh)/); U.mon(tm ? tm[1] : '');
     var cut = raw.indexOf('/');
-    var name = cut >= 0 ? raw.slice(0, cut) : raw;
+    var name = cut >= 0 ? raw.slice(0, cut) : raw, vg = raw.match(/^(lophoc\/[^\/]+\/(?:viec|phong)\/[^\/]+)\/([a-z]+)(?:\/|$)/); App.vung = vg && App.trangTrong(vg[2]) ? { goc: vg[1] } : null;
     App.routeArg = cut >= 0 ? decodeURIComponent(raw.slice(cut + 1)) : '';
     var navName = HIDDEN_ROUTES[name] || name;
     var item = NAV.find(function (n) { return n.id === navName; });
     if (name === 'login' && App.isGuest() && App.server) { App.showAuth('login'); return; }
-    if (name === 'rank' && App.isGuest() && App.cloudOn()) { name = 'vaolop'; App.S.tab = 'dangnhap'; }
-    else if (!item || (!navOk(item) && name !== 'lophoc') || !App.views[name]) { name = 'home'; }
+    if (!item || (!navOk(item) && navName !== 'lophoc') || !App.views[name]) { name = 'home'; }
     document.body.classList.remove('nav-open');
     document.body.setAttribute('data-trang', name);
     if (name !== 'bai' && name !== 'in' && name !== 'de') document.title = (App.settings.siteName || 'Bảng Xanh') + (name === 'home' ? ' – Học online miễn phí lớp 1 đến lớp 12: bài giảng, bài tập có lời giải' : '');
@@ -326,6 +328,11 @@
     if (tk === routeToken) window.scrollTo(0, keep ? keepY : 0);
   }
   window.addEventListener('hashchange', function () { route(); });
+  /* Bấm liên kết bên trong khung lớp học thì mở tiếp trong khung, không nhảy sang mục khác */
+  document.addEventListener('click', function (e) {
+    var a = App.vung && !e.defaultPrevented && !e.metaKey && !e.ctrlKey && e.target.closest && e.target.closest('#lop-trong a[href^="#"]'); if (!a) return;
+    var d = a.getAttribute('href').slice(1); if (App.trangTrong(d)) { e.preventDefault(); App.go(d); } else if (d === 'home' || d === 'baigiao') { e.preventDefault(); App.veVung(); }
+  });
 
   /* =============== TRANG CHỦ =============== */
   function streakDays(dates) {

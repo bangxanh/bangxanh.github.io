@@ -9,9 +9,16 @@
   },
   "news": [
     {
+      "id": "n-20261226d",
+      "at": "2026-12-26T09:00:00+07:00",
+      "pinned": true,
+      "title": "Làm bài ngay trong lớp học, có chuông thông báo, điểm học tập mới",
+      "body": "**Lớp học của tôi**: học sinh nhận bài, học bài, làm nhiệm vụ ngay trong lớp, không phải sang mục khác.\n**Chuông thông báo** cạnh ảnh đại diện: học sinh biết khi thầy cô giao việc, thầy cô biết khi học sinh làm xong.\n**Thành tích và xếp hạng chung một trang**: xếp hạng theo điểm học tập (học bài, làm bài, thắng trò chơi). Phấn tính chuyên cần. Điểm cũ của các em đã được tính lại theo cách mới."
+    },
+    {
       "id": "n-20261226c",
       "at": "2026-12-26T07:40:00+07:00",
-      "pinned": true,
+      "pinned": false,
       "title": "Chơi online với nhau: đua thuyền rồng, cờ ca-rô, ô ăn quan",
       "body": "**Mở phòng** rồi gửi mã 6 số cho bạn, bạn vào mục Trò chơi gõ mã là chơi được ngay, không cần tài khoản.\n**Đua thuyền rồng** cho cả lớp cùng trả lời, tối đa 45 thuyền. **Cờ ca-rô** và **Ô ăn quan** chơi với bạn, hai người một máy hoặc với máy.\nCó thêm trò **Đúng hay sai 60 giây** để ôn nhanh."
     },

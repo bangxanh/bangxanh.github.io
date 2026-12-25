@@ -15,7 +15,7 @@
 
   /* ---------- Vào lớp: hai cửa, dành cho học sinh và dành cho thầy cô ---------- */
   var CUA = {
-    hs: { ten: 'Học sinh', dau: 'Học sinh vào lớp', tao: 'Tạo tài khoản học sinh', mo: 'Học bài, làm nhiệm vụ, đua phấn với các bạn.' },
+    hs: { ten: 'Học sinh', dau: 'Học sinh vào lớp', tao: 'Tạo tài khoản học sinh', mo: 'Học bài, làm nhiệm vụ, thi đua với các bạn.' },
     gv: { ten: 'Thầy cô', dau: 'Thầy cô vào lớp', tao: 'Tạo tài khoản thầy cô', mo: 'Mở lớp, giao bài, xem từng em học tới đâu.' }
   };
   var VE = {

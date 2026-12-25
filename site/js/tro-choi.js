@@ -51,9 +51,10 @@
     var co = {}, ra = []; U.shuffle(ds).forEach(function (q) { q.o.forEach(function (o, k) { var a = U.plain(o), b = U.plain(q.r[k]); if (co[a] || co[b] || a === b) return; co[a] = co[b] = 1; ra.push({ o: o, r: q.r[k] }); }); });
     return ra;
   }
-  async function luuKq(ten, dung, tong, t0) {
+  /* them: { hang, nguoi } khi chơi online, { thang: 5 | 10 | 15 } khi thắng máy */
+  async function luuKq(ten, dung, tong, t0, them) {
     if (!tong) return; var c = cauHinh();
-    try { await App.store.create('results', { kind: 'game', title: 'Trò chơi: ' + ten, g: c.g, s: '', score: Math.round(dung / tong * 1000) / 100, correct: dung, count: tong, duration: Math.round((Date.now() - t0) / 1000) }); if (App.capNhatPhan) App.capNhatPhan(); } catch (e) { /* không lưu được thì vẫn chơi tiếp */ }
+    try { await App.store.create('results', Object.assign({ kind: 'game', title: 'Trò chơi: ' + ten, g: c.g, s: '', score: Math.round(dung / tong * 1000) / 100, correct: dung, count: tong, duration: Math.round((Date.now() - t0) / 1000) }, them || {})); if (App.capNhatPhan) App.capNhatPhan(); } catch (e) { /* không lưu được thì vẫn chơi tiếp */ }
   }
   function kyLuc(id, v, thap) { var k = 'bx_kl_' + id, c = null; try { c = localStorage.getItem(k); c = c === null ? null : Number(c); if (v !== undefined && (c === null || (thap ? v < c : v > c))) { localStorage.setItem(k, v); return { moi: c !== null, v: v }; } } catch (e) { /* bỏ qua */ } return { moi: false, v: c }; }
 
@@ -81,7 +82,7 @@
     document.title = 'Trò chơi học tập | Bảng Xanh';
     if (monCo(c.g).indexOf(c.s) < 0) c.s = 'toan';
     function the(x) { return '<a class="tro" href="#trochoi/' + x.id + '" style="--c:' + x.mau + '">' + tranh(x.id) + '<span><b>' + x.ten + '</b><small>' + x.mo + '</small></span></a>'; }
-    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Trò chơi</h1><p class="muted">Vừa chơi vừa ôn bài của đúng lớp em. Chơi xong được cộng phấn, tối đa 20 phấn mỗi lượt.</p></div></header>' +
+    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Trò chơi</h1><p class="muted">Vừa chơi vừa ôn bài của đúng lớp em. Câu đúng được điểm học tập, thắng online được thêm tới 30 điểm.</p></div></header>' +
       '<nav class="chon-lop" aria-label="Chọn lớp">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) { return '<button class="' + (x === c.g ? 'on' : '') + '" data-g="' + x + '"><span>Lớp </span>' + x + '</button>'; }).join('') + '</nav>' +
       '<div class="chips">' + monCo(c.g).map(function (s) { return '<button class="chip ' + (s === c.s ? 'on' : '') + '" data-s="' + s + '">' + esc(App.subjShort(s, c.g)) + '</button>'; }).join('') + '</div>' +
       '<section><h2 class="muc">Chơi với nhau</h2>' + (App.coPhong && App.coPhong() ? '<form class="vao-phong" id="vp"><label for="vp-m">Bạn đã mở phòng? Gõ mã phòng</label><input class="input lg" id="vp-m" inputmode="numeric" maxlength="7" autocomplete="off" placeholder="6 chữ số"><button class="btn primary" type="submit">Vào phòng</button><p class="err" id="vp-e" role="alert"></p></form>' : '') + '<div class="tro-luoi">' + TRO.filter(function (x) { return x.on; }).map(the).join('') + '</div></section>' +

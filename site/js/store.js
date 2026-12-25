@@ -520,11 +520,13 @@
       moc = j.con ? { tu: j.tu, sau: j.sau } : { tu: Math.min(j.tu, j.gio - 5000), sau: '' };
       gSet('moc', moc, pk);
       if (JSON.stringify(j.user) !== JSON.stringify(this.phien.user)) { this._luuPhien(j.user); doi = true; }
-      if (!j.con && !Object.keys(q2).length || ++vong > 120) break;
+      if (!j.con && !Object.keys(q2).length || ++vong > 120) { if (j.tinhLai && !this._tl) { this._tl = true; this._tinhLai().catch(function () { /* lần sau tính tiếp */ }); } break; }
     }
     if (doi && this.onChange) this.onChange();
     return doi;
   };
+  /* Cách tính điểm mới: máy chủ tính lại điểm của tài khoản cũ, từng phần nhỏ */
+  CP._tinhLai = async function () { var sau = '', v = 0, j; do { j = await this.goi('POST', '/v1/tinh-lai', { sau: sau }); sau = j.sau; } while (j.con && ++v < 80); };
   CP._nhan = function (rows, cho, gui) {
     var theo = {}, me = this, doi = false;
     rows.forEach(function (r) { var k = r.c + ':' + r.id; if (cho[k] || (gui[k] && gui[k] === r.at)) return; (theo[r.c] = theo[r.c] || []).push(r); });

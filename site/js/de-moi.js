@@ -61,6 +61,7 @@
     for (var j = 0; j < h.length && ra.length < n; j++) { var q = h[(i + j) % h.length], m = q.trung || q.id.split('~')[0], c = q.q + '|' + (q.t === 'mc' ? q.o.slice().sort().join('|') : ''); if (bo[m] || bo[c]) continue; bo[m] = bo[c] = 1; ra.push(q); }
     return ra;
   }
+  function daoPa(q, r) { if (!q.dao) return q; var o = xao(q.o.map(function (x, i) { return [x, i === q.a]; }), r).slice(0), d = o.find(function (x) { return x[1]; }), c = xao([d].concat(o.filter(function (x) { return !x[1]; }).slice(0, 3)), r); return { id: q.id, t: 'mc', q: q.q, o: c.map(function (x) { return x[0]; }), a: c.indexOf(d), e: q.e, g: q.g, s: q.s, lesson: q.lesson, img: q.img }; }
   async function tao(k, g, s, caNam) {
     var data = await App.Lessons.load(g, s), kg = khung(g, s), khoa = g + s + (caNam ? 'n' : 't'), ngay = soNgay(k), kho = khoTheo(data, g, s, caNam ? 1 : tienDo(k)), bo = {}, r = may(hat(k + khoa)), qs = [], sinhTu = { mc: [], sa: [], tf: [] };
     if (s === 'anh') { var V = tuVung(data, caNam ? 1 : tienDo(k)); if (V.length >= 12) { V.forEach(function (v) { v.w = r() * (0.6 + v.gan); }); [['mc', Math.round(kg[0] * 0.55)], ['sa', Math.round(kg[2] * 0.5)]].forEach(function (y) { for (var i = 0; i < y[1]; i++) { var q = cauTu(V, r, y[0], g); if (q) sinhTu[y[0]].push(q); } }); } }
@@ -72,9 +73,21 @@
     }
     ['mc', 'tf', 'sa'].forEach(function (t, i) { var co = kho.ds.filter(function (q) { return q.t === t; }), a = lay(co, kg[i] - sinh[t].length, ngay, khoa + t, bo); qs = qs.concat(xao(sinh[t].concat(a), r)); });
     var thieu = kg[0] + kg[1] + kg[2] - qs.length; if (thieu > 0) { var them = lay(kho.ds.filter(function (q) { return q.t === 'mc'; }), thieu, ngay + 7, khoa + 'bu', bo); qs = qs.filter(function (q) { return q.t === 'mc'; }).concat(them, qs.filter(function (q) { return q.t !== 'mc'; })); }
-    qs = qs.map(function (q) { if (!q.dao) return q; var o = xao(q.o.map(function (x, i) { return [x, i === q.a]; }), r).slice(0), d = o.find(function (x) { return x[1]; }), c = xao([d].concat(o.filter(function (x) { return !x[1]; }).slice(0, 3)), r); return { id: q.id, t: 'mc', q: q.q, o: c.map(function (x) { return x[0]; }), a: c.indexOf(d), e: q.e, g: q.g, s: q.s, lesson: q.lesson, img: q.img }; });
+    qs = qs.map(function (q) { return daoPa(q, r); });
     return { k: k, g: g, s: s, ten: tenDe(k, g, s, caNam), qs: qs, tg: kg[3] };
   }
+  /* Vài câu luyện ngay trong lớp: Toán, Tiếng Anh ưu tiên câu tự đổi số, đổi từ; tránh các câu vừa làm */
+  App.layCauLuyen = async function (g, s, n, bai) {
+    var data = await App.Lessons.load(g, s), r = Math.random, phan = tienDo(homNay()), kho = khoTheo(data, g, s, bai ? 1 : phan), bo = {}, ra = [], gan = [];
+    if (bai) { kho.ds = kho.ds.filter(function (q) { return bai.indexOf(q.lesson) >= 0; }); kho.bai = kho.bai.filter(function (b) { return bai.indexOf(b.id) >= 0; }); }
+    try { gan = JSON.parse(localStorage.getItem('bx_vua_lam') || '[]'); } catch (e) { /* bỏ qua */ }
+    if (App.Sinh) { var mau = []; kho.bai.forEach(function (b) { App.Sinh.mauCua(b.id).forEach(function (m) { mau.push(m); }); }); xao(mau, r).slice(0, Math.round(n * 0.6)).forEach(function (m) { var q = App.Sinh.dung(m, 1 + Math.floor(r() * 99998)); if (q) ra.push(q); }); }
+    if (s === 'anh' && !bai) { var V = tuVung(data, phan); if (V.length >= 12) { V.forEach(function (v) { v.w = r() * (0.6 + v.gan); }); for (var i = 0; i < Math.round(n * 0.4); i++) { var x = cauTu(V, r, i % 3 === 2 ? 'sa' : 'mc', g); if (x) ra.push(x); } } }
+    var ds = xao(kho.ds.filter(function (q) { return q.t === 'mc' || q.t === 'tf' || q.t === 'sa'; }), r); ds.sort(function (a, b) { return (gan.indexOf(a.id) >= 0) - (gan.indexOf(b.id) >= 0); });
+    ds.forEach(function (q) { var m = q.trung || q.id.split('~')[0]; if (ra.length >= n || bo[m] || bo[q.q]) return; bo[m] = bo[q.q] = 1; ra.push(q); });
+    try { localStorage.setItem('bx_vua_lam', JSON.stringify(ra.map(function (q) { return q.id; }).concat(gan).slice(0, 400))); } catch (e) { /* bỏ qua */ }
+    var T = { mc: 0, tf: 1, sa: 2 }; return xao(ra, r).slice(0, n).map(function (q) { return daoPa(q, r); }).sort(function (a, b) { return T[a.t] - T[b.t]; });
+  };
   function tenDe(k, g, s, caNam) { return 'Đề ngày ' + vn(k) + ', ' + App.subjShort(s, g) + ' ' + g + (caNam ? ' (cả năm)' : ''); }
   function monCua(g) { return App.SUBJ_KEYS.filter(function (s) { return ((App.D.curriculum[String(g)] || {})[s] || []).length; }); }
   function homNay() { return App.ngayKey(Date.now()); }

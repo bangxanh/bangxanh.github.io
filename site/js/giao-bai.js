@@ -12,16 +12,19 @@
     var g = Math.floor(d / 3600000); return g < 1 ? 'Còn ' + Math.max(1, Math.floor(d / 60000)) + ' phút' : g < 48 ? 'Còn ' + g + ' giờ' : 'Hạn ' + luc(han);
   }
   /* Các loại nhiệm vụ: [chữ chọn, đơn vị, số gợi ý, chọn được môn?] */
-  var NV = { cau: ['Trả lời đúng', 'câu', 30, 1], hoc: ['Học xong', 'bài học mới', 3, 1], tam: ['Đạt từ 8 điểm ở', 'bài luyện tập', 2, 1], ngay: ['Vào học đủ', 'ngày', 5, 0], phan: ['Kiếm được', 'phấn', 200, 0], choi: ['Chơi xong', 'lượt trò chơi', 3, 0], viet: ['Việc khác thầy cô tự ghi', '', 1, 0] };
+  var NV = { cau: ['Trả lời đúng', 'câu', 30, 1], hoc: ['Học xong', 'bài học mới', 3, 1], tam: ['Đạt từ 8 điểm ở', 'bài luyện tập', 2, 1], ngay: ['Vào học đủ', 'ngày', 5, 0], phan: ['Kiếm được', 'điểm học tập', 200, 0], choi: ['Chơi xong', 'lượt trò chơi', 3, 0], viet: ['Việc khác thầy cô tự ghi', '', 1, 0] };
   function tenNv(v, g) { var k = NV[v.k]; return v.k === 'viet' ? '' : k[0] + ' ' + v.n + ' ' + k[1] + (v.s ? ' ' + (v.k === 'cau' ? '' : 'môn ') + App.subjShort(v.s, g || 6) : ''); }
   function nhom(b) { return b.loai === 'bai' ? 'bài học' : b.loai === 'nv' ? 'nhiệm vụ' : b.so + ' câu'; }
   function bieuTuong(b) { return b.loai === 'bai' ? 'book' : b.loai === 'nv' ? 'star' : 'exam'; }
   function tenHs(h) { return h.ten || h.nick; }
   function khoaTen(h) { var p = tenHs(h).trim().split(/\s+/); return p[p.length - 1] + ' ' + p.join(' '); }
   function xepTen(a, b) { return khoaTen(a).localeCompare(khoaTen(b), 'vi'); }
+  function nho(s) { return s.replace(/^C/, 'c').replace(/^H/, 'h').replace(/^Đ/, 'đ'); }
+  /* Dùng chung cho lop-hs.js, thong-bao.js */
+  App.GB = { NV: NV, luc: luc, conLai: conLai, tenLop: tenLop, bieuTuong: bieuTuong, monLop: monLop, xong: xong, het: het, dongHs: dongHs, nho: nho };
 
   /* ---------- Đầu trang và thẻ của một lớp ---------- */
-  App.tabLop = function (l, tab) { return '<div class="tabs" role="tablist">' + [['so', 'Sổ lớp', 'users', ''], ['bai', 'Bài và nhiệm vụ', 'exam', '/bai'], ['tiendo', 'Tiến độ', 'chart', '/tiendo'], ['dua', 'Bảng đua', 'trophy', '/dua']].map(function (t) { return '<a class="tab ' + (t[0] === tab ? 'on' : '') + '" href="#lophoc/' + esc(l.id) + t[3] + '"' + (t[0] === tab ? ' aria-current="page"' : '') + '>' + icon(t[2]) + t[1] + '</a>'; }).join('') + '</div>'; };
+  App.tabLop = function (l, tab) { return '<div class="tabs" role="tablist">' + [['so', 'Sổ lớp', 'users', ''], ['bai', 'Bài và nhiệm vụ', 'exam', '/bai'], ['tiendo', 'Tiến độ', 'chart', '/tiendo'], ['dua', 'Xếp hạng', 'trophy', '/dua']].map(function (t) { return '<a class="tab ' + (t[0] === tab ? 'on' : '') + '" href="#lophoc/' + esc(l.id) + t[3] + '"' + (t[0] === tab ? ' aria-current="page"' : '') + '>' + icon(t[2]) + t[1] + '</a>'; }).join('') + '</div>'; };
   App.dauLop = function (l, tab) { return '<header class="page-head"><div><a class="sl-ve toi" href="#lophoc">' + icon('left') + 'Tất cả lớp</a><h1>' + esc(tenLop(l.ten)) + '</h1></div></header>' + App.tabLop(l, tab); };
 
   function monLop(b) { return b.mon ? App.subjShort(b.mon, b.grade) + (b.grade ? ' ' + b.grade : '') : b.grade ? 'Lớp ' + b.grade : ''; }
@@ -47,7 +50,7 @@
         if (!$('#gb-hs', m.el).hidden) { if (!hs.length) { e.textContent = 'Thầy cô chọn ít nhất một học sinh.'; return true; } b.cho = hs; }
         if (o.loai === 'bai') b.bai = o.bai; else if (o.loai === 'nv') b.nv = o.nv; else { b.qs = o.qs.map(function (q) { return { t: q.t, q: q.q, o: q.o, a: q.a, e: q.e, img: q.img }; }); b.lan = Number($('#gb-l', m.el).value); b.tg = parseInt($('#gb-tg', m.el).value, 10) || 0; b.xem = $('#gb-x', m.el).value === '1'; }
         try { await goi('POST', '/v1/gv/giao', b); } catch (er) { e.textContent = er.userMessage || er.message; return true; }
-        App.S.lopGiao = null; U.toast('Đã giao cho ' + (b.cho ? b.cho.length + ' học sinh' : lop.length + ' lớp') + '. Các em thấy ngay ở trang chủ.', 'ok'); var toi = 'lophoc/' + lop[0] + '/bai'; if (location.hash === '#' + toi) App.rerender(); else App.go(toi);
+        App.S.lopGiao = null; U.toast('Đã giao cho ' + (b.cho ? b.cho.length + ' học sinh' : lop.length + ' lớp') + '. Các em nhận được thông báo ngay.', 'ok'); var toi = 'lophoc/' + lop[0] + '/bai'; if (location.hash === '#' + toi) App.rerender(); else App.go(toi);
       } }] });
     /* Chọn riêng từng em: chỉ khi giao cho đúng một lớp */
     var cx = $$('.gb-lop > .check input', m.el), oHs = $('#gb-hs', m.el), nr = $('#gb-rieng', m.el);
@@ -100,7 +103,7 @@
     var j = await goi('GET', '/v1/gv/giao?lop=' + ma(lop)); if (!alive()) return; var l = j.lop, si = j.si;
     main.innerHTML = '<div class="page">' + App.dauLop(l, 'bai') + '<div class="toolbar"><p class="muted">' + (j.bai.length ? 'Bấm vào một bài để xem ai đã xong và câu nào cả lớp hay sai.' : 'Chưa giao bài hay nhiệm vụ nào.') + '</p><div class="row-btns"><button class="btn primary" id="gb-moi">' + icon('plus') + 'Giao bài, giao nhiệm vụ</button></div></div>' +
       (j.bai.length ? '<ul class="gb-ds">' + j.bai.map(function (b) { var het = b.han && b.han < Date.now(); return '<li><a class="gb-dong" href="#lophoc/' + esc(l.id) + '/bai/' + esc(b.id) + '"><span class="gb-ic" style="--c:' + (App.SUBJ_COLOR[b.mon] || 'var(--board)') + '">' + icon(bieuTuong(b)) + '</span><span class="gb-chu"><b>' + esc(b.ten) + '</b><small>' + [monLop(b), nhom(b), b.rieng ? 'riêng ' + b.rieng + ' em' : '', b.han ? (het ? 'đã hết hạn' : conLai(b.han).replace(/^C/, 'c').replace(/^H/, 'h')) : 'không hạn'].filter(Boolean).join(', ') + '</small></span><span class="gb-so"><b>' + b.nop + '/' + (b.rieng || si) + '</b><small>đã xong</small></span><span class="gb-so">' + (b.tb === null ? '<b class="muted">–</b>' : '<b class="score ' + U.scoreClass(b.tb) + '">' + U.num(b.tb, 1) + '</b>') + '<small>điểm TB</small></span></a></li>'; }).join('') + '</ul>'
-        : '<section class="card"><h2>Giao bài đầu tiên</h2><ol class="sl-buoc"><li>Bấm <b>Giao bài, giao nhiệm vụ</b>: tạo đề, lấy đề mới hôm nay, giao một bài học hoặc một nhiệm vụ như "đúng 30 câu Toán".</li><li>Chọn cả lớp hay vài em, đặt hạn nộp và lời dặn.</li><li>Học sinh thấy ở trang chủ, làm tới đâu tiến độ về đây tới đó.</li></ol></section>') + '</div>';
+        : '<section class="card"><h2>Giao bài đầu tiên</h2><ol class="sl-buoc"><li>Bấm <b>Giao bài, giao nhiệm vụ</b>: tạo đề, lấy đề mới hôm nay, giao một bài học hoặc một nhiệm vụ như "đúng 30 câu Toán".</li><li>Chọn cả lớp hay vài em, đặt hạn nộp và lời dặn.</li><li>Học sinh nhận thông báo, làm ngay trong lớp học. Em nào xong, chuông của thầy cô báo.</li></ol></section>') + '</div>';
     $('#gb-moi').onclick = function () { chonGiao(l); };
   };
 
@@ -188,43 +191,19 @@
   function het(b) { return b.lan && b.da >= b.lan; }
   function dongHs(b) {
     var tre = b.han && b.han < Date.now(), nut = b.loai === 'nv' ? (xong(b) ? '<span class="pill green">Xong</span>' : b.nv.n === 1 ? '<span class="btn sm primary">Xem</span>' : '<span class="nv-td"><span class="bar"><i style="width:' + Math.round((b.dung || 0) / b.nv.n * 100) + '%"></i></span><b>' + (b.dung || 0) + '/' + b.nv.n + '</b></span>') : xong(b) ? (b.diem === null ? '<span class="pill green">Đã học</span>' : '<span class="score ' + U.scoreClass(b.diem) + '">' + U.num(b.diem, 1) + '</span>') : '<span class="btn sm primary">' + (b.loai === 'bai' ? 'Vào học' : 'Làm bài') + '</span>';
-    return '<li><a class="gb-dong" href="#baigiao/' + esc(b.id) + '"><span class="gb-ic" style="--c:' + (App.SUBJ_COLOR[b.mon] || 'var(--board)') + '">' + icon(xong(b) ? 'check' : bieuTuong(b)) + '</span><span class="gb-chu"><b>' + esc(b.ten) + '</b><small>' + esc(tenLop(b.lop)) + (xong(b) ? (b.loai === 'nv' ? ', xong ' : ', nộp ') + luc(b.nop) : b.han ? ', <span class="' + (tre || b.han - Date.now() < 86400000 ? 'gap' : '') + '">' + conLai(b.han).replace(/^C/, 'c').replace(/^H/, 'h').replace(/^Đ/, 'đ') + '</span>' : '') + '</small></span>' + nut + '</a></li>';
+    return '<li><a class="gb-dong" href="#lophoc/' + esc(b.lopId) + '/viec/' + esc(b.id) + '"><span class="gb-ic" style="--c:' + (App.SUBJ_COLOR[b.mon] || 'var(--board)') + '">' + icon(xong(b) ? 'check' : bieuTuong(b)) + '</span><span class="gb-chu"><b>' + esc(b.ten) + '</b><small>' + esc(tenLop(b.lop)) + (xong(b) ? (b.loai === 'nv' ? ', xong ' : ', nộp ') + luc(b.nop) : b.han ? ', <span class="' + (tre || b.han - Date.now() < 86400000 ? 'gap' : '') + '">' + conLai(b.han).replace(/^C/, 'c').replace(/^H/, 'h').replace(/^Đ/, 'đ') + '</span>' : '') + '</small></span>' + nut + '</a></li>';
   }
   App.oBaiGiao = async function (el) {
     var ds = await App.demNv(); if (!el.isConnected) return; var can = ds.filter(function (b) { return !xong(b) && (!b.han || b.han > Date.now() - 7 * 86400000); }).sort(function (a, b) { return (a.han || 9e15) - (b.han || 9e15); });
     if (!ds.length) return;
-    el.insertAdjacentHTML('beforeend', '<section class="card gb-nha"><div class="card-head"><h2>Thầy cô giao</h2><a class="linkish" href="#baigiao">' + (can.length > 3 ? 'Còn ' + can.length + ' việc' : 'Xem tất cả') + '</a></div>' + (can.length ? '<ul class="gb-ds">' + can.slice(0, 3).map(dongHs).join('') + '</ul>' : '<p class="muted">Em đã làm xong hết. Giỏi lắm!</p>') + '</section>');
+    el.insertAdjacentHTML('beforeend', '<section class="card gb-nha"><div class="card-head"><h2>Thầy cô giao</h2><a class="linkish" href="#lophoc">' + (can.length > 3 ? 'Còn ' + can.length + ' việc' : 'Xem tất cả') + '</a></div>' + (can.length ? '<ul class="gb-ds">' + can.slice(0, 3).map(dongHs).join('') + '</ul>' : '<p class="muted">Em đã làm xong hết. Giỏi lắm!</p>') + '</section>');
   };
+  /* Đường dẫn cũ #baigiao/<mã>: mở đúng việc đó trong lớp */
   App.views.baigiao = async function (main, alive) {
     if (App.isGuest() || App.store.mode !== 'cloud') { App.S.sauVao = 'baigiao' + (App.routeArg ? '/' + App.routeArg : ''); App.showAuth('login', 'hs'); return; }
-    if (App.user.gv) { App.go('lophoc'); return; }
-    var ds = await App.demNv(true); if (!alive()) return; var id = App.routeArg;
-    if (!id) {
-      var can = ds.filter(function (b) { return !xong(b); }).sort(function (a, b) { return (a.han || 9e15) - (b.han || 9e15); }), da = ds.filter(xong);
-      main.innerHTML = '<div class="page narrow"><header class="page-head"><div><h1>Thầy cô giao cho em</h1><p class="muted">' + (ds.length ? 'Bài tập, bài học và nhiệm vụ của lớp. Làm tới đâu, thầy cô thấy tới đó.' : 'Chưa có bài nào. Em cần vào lớp của thầy cô thì mới nhận được bài.') + '</p></div></header>' + (ds.length ? (can.length ? '<section class="card"><h2>Cần làm (' + can.length + ')</h2><ul class="gb-ds">' + can.map(dongHs).join('') + '</ul></section>' : '') + (da.length ? '<section class="card"><h2>Đã xong (' + da.length + ')</h2><ul class="gb-ds">' + da.map(dongHs).join('') + '</ul></section>' : '') : '<div class="row-btns"><a class="btn primary" href="#thamgia">Vào lớp bằng mã</a></div>') + '</div>'; return;
-    }
-    var b = ds.find(function (x) { return x.id === id; });
-    if (!b) { main.innerHTML = '<div class="page narrow"><section class="card"><h1>Không thấy bài này</h1><p>Bài đã bị xóa, hoặc em chưa ở trong lớp được giao.</p><p><a class="btn primary" href="#baigiao">Xem các bài khác</a></p></section></div>'; return; }
-    if (b.loai === 'nv') return trangNv(main, b);
-    main.innerHTML = '<div class="page narrow"><section class="bang"><div class="bang-mat"><p class="bang-ngay">' + esc(tenLop(b.lop)) + (b.han ? ', ' + conLai(b.han).replace(/^C/, 'c').replace(/^H/, 'h').replace(/^Đ/, 'đ') : '') + '</p>' + (b.mon ? '<p class="bang-mon">' + esc(monLop(b)) + '</p>' : '') + '<h1 class="bang-bai">' + esc(b.ten) + '</h1><p class="bang-loi">' + (b.loai === 'bai' ? 'Bài học' : b.so + ' câu' + (b.tg ? ', ' + b.tg + ' phút' : ', không giới hạn thời gian')) + '</p></div><div class="bang-mang" aria-hidden="true"><i class="phan trang"></i><i class="phan vang"></i><i class="phan hong"></i><i class="khan"></i></div></section>' +
-      '<section class="card">' + (b.ghi ? '<p><b>Thầy cô dặn:</b> ' + esc(b.ghi) + '</p>' : '') + (xong(b) ? '<p>Em đã nộp ' + b.da + ' lượt' + (b.diem === null ? '.' : ', điểm cao nhất <b class="score ' + U.scoreClass(b.diem) + '">' + U.num(b.diem, 2) + '</b>.') + '</p>' : '') +
-      (b.loai === 'bai' ? '<p class="muted">Đọc bài, làm câu luyện tập rồi bấm "Đánh dấu đã học". Thầy cô sẽ thấy em học xong.</p>' : '<p class="muted">' + (b.lan ? 'Được làm ' + b.lan + ' lượt, lấy điểm cao nhất.' : 'Làm lại được nhiều lần, lấy điểm cao nhất.') + (b.xem ? ' Nộp xong xem lời giải ngay.' : ' Lời giải mở sau khi hết hạn.') + '</p>') +
-      '<div class="row-btns">' + (b.loai === 'bai' ? '<a class="btn primary lg" href="#bai/' + esc(b.de) + '">' + icon('book') + (xong(b) ? 'Xem lại bài học' : 'Vào bài học') + '</a>' : '<button class="btn primary lg" id="bg-lam"' + (het(b) ? ' disabled' : '') + '>' + icon('play') + (het(b) ? 'Đã hết lượt làm' : xong(b) ? 'Làm lại' : 'Bắt đầu làm bài') + '</button>') + '</div></section></div>';
-    var n = $('#bg-lam'); if (n) n.onclick = async function () { n.disabled = true; try { var d = await goi('GET', '/v1/bai-giao/de?id=' + ma(b.id)); App.startRun({ mode: 'giao', giaoId: b.id, title: d.ten, qs: d.qs, limit: d.tg * 60, g: d.grade, s: d.mon }); } catch (e) { n.disabled = false; App.fail(e); } };
+    var id = App.routeArg, b = !App.user.gv && id ? (await App.baiGiao()).find(function (x) { return x.id === id; }) : null; if (!alive()) return;
+    location.replace('#lophoc' + (b ? '/' + b.lopId + '/viec/' + b.id : ''));
   };
-  /* ---------- Học sinh: nhiệm vụ ---------- */
-  function lamGi(v, g) {
-    var m = v.s ? { goi: 'learn', lam: function () { App.S.learn = { grade: App.user.grade || g, subj: v.s, book: 0 }; } } : { goi: 'learn' };
-    return { cau: [['Làm bài luyện tập', 'quiz', function () { if (v.s) App.S.quizSetup = Object.assign({ b: '', n: 20, types: { mc: true, tf: true, sa: true }, limit: 0 }, { g: App.user.grade || g, s: v.s }); }], ['Đề mới hôm nay', 'demoi']], hoc: [['Mở Học liệu', 'learn', m.lam]], tam: [['Làm bài luyện tập', 'quiz', function () { if (v.s) App.S.quizSetup = Object.assign({ b: '', n: 10, types: { mc: true, tf: true, sa: true }, limit: 0 }, { g: App.user.grade || g, s: v.s }); }]], ngay: [['Vào học', 'home']], phan: [['Làm đề mới hôm nay', 'demoi'], ['Chơi trò chơi', 'trochoi']], choi: [['Mở Trò chơi', 'trochoi']], viet: [] }[v.k];
-  }
-  function trangNv(main, b) {
-    var v = b.nv, co = xong(b) ? v.n : b.dung || 0, viec = lamGi(v, b.grade);
-    main.innerHTML = '<div class="page narrow"><section class="bang"><div class="bang-mat"><p class="bang-ngay">' + esc(tenLop(b.lop)) + (b.han ? ', ' + conLai(b.han).replace(/^C/, 'c').replace(/^H/, 'h').replace(/^Đ/, 'đ') : '') + '</p><p class="bang-mon">Nhiệm vụ</p><h1 class="bang-bai">' + esc(b.ten) + '</h1><p class="bang-loi">' + (xong(b) ? 'Em đã hoàn thành!' : v.n > 1 ? 'Được ' + co + '/' + v.n + ' ' + NV[v.k][1] : 'Làm xong nhớ báo thầy cô nhé') + '</p></div><div class="bang-mang" aria-hidden="true"><i class="phan trang"></i><i class="phan vang"></i><i class="phan hong"></i><i class="khan"></i></div></section>' +
-      '<section class="card">' + (b.ghi ? '<p><b>Thầy cô dặn:</b> ' + esc(b.ghi) + '</p>' : '') + (v.n > 1 ? '<span class="bar cao"><i style="width:' + Math.round(co / v.n * 100) + '%"></i></span><p class="muted">Trang tự đếm từ lúc thầy cô giao (' + luc(b.at) + ') và báo cho thầy cô.</p>' : '') +
-      '<div class="row-btns">' + (v.k === 'viet' ? (xong(b) ? '' : '<button class="btn primary lg" id="nv-xong">' + icon('check') + 'Em đã làm xong</button>') : viec.map(function (x, i) { return '<button class="btn ' + (i ? 'ghost' : 'primary') + ' lg" data-lam="' + i + '">' + x[0] + '</button>'; }).join('')) + '<a class="btn ghost lg" href="#baigiao">Xem việc khác</a></div></section></div>';
-    $$('[data-lam]', main).forEach(function (x) { x.onclick = function () { var y = viec[Number(x.getAttribute('data-lam'))]; if (y[2]) y[2](); App.go(y[1]); }; });
-    var n = $('#nv-xong'); if (n) n.onclick = async function () { n.disabled = true; try { await goi('POST', '/v1/bai-giao/tien-do', { id: b.id, co: 1 }); App._giao = null; U.toast('Đã báo thầy cô: em làm xong.', 'ok'); App.rerender(); } catch (e) { n.disabled = false; App.fail(e); } };
-  }
   /* Đếm nhiệm vụ từ bài đã làm trên máy, chỗ nào tăng thì báo lên máy chủ */
   App.demNv = async function (moi) {
     var ds = await App.baiGiao(moi), hoc = ds.filter(function (b) { return b.loai === 'bai' && !xong(b) && App.isLessonDone(b.de); }), nv = ds.filter(function (b) { return b.loai === 'nv' && !xong(b) && b.nv.k !== 'viet'; });
@@ -237,7 +216,7 @@
       else if (v.k === 'hoc') co = P.filter(function (p) { return new RegExp('^L:\\d+-' + (v.s || '[a-z]+') + '-').test(p.key || ''); }).length;
       else if (v.k === 'tam') co = R.filter(function (r) { return r.kind !== 'game' && (r.count || 0) >= 5 && (r.score || 0) >= 8; }).length;
       else if (v.k === 'choi') co = R.filter(function (r) { return r.kind === 'game'; }).length;
-      else if (v.k === 'phan') co = R.reduce(function (a, r) { return a + App.phanBai(r); }, 0) + P.reduce(function (a, p) { return a + App.phanHoc(p); }, 0);
+      else if (v.k === 'phan') co = R.reduce(function (a, r) { return a + App.diemBai(r); }, 0) + P.reduce(function (a, p) { return a + App.diemHoc(p); }, 0);
       else if (v.k === 'ngay') { var D = {}; R.concat(P).forEach(function (r) { D[App.ngayKey(r.at)] = 1; }); co = Object.keys(D).length; }
       co = Math.min(co, v.n);
       if (co > (b.dung || 0)) { try { var t = await goi('POST', '/v1/bai-giao/tien-do', { id: b.id, co: co }); b.dung = t.co; if (t.xong) { b.da = 1; b.nop = Date.now(); U.toast('Hoàn thành nhiệm vụ: ' + b.ten, 'ok'); } } catch (e) { /* mất mạng: lần sau báo lại */ } }
