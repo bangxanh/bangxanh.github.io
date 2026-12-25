@@ -48,6 +48,7 @@
     if (p[1] === 'bai') return p[2] ? App.motBaiGiao(main, alive, p[0], p[2]) : App.baiCuaLop(main, alive, p[0]);
     if (p[1] === 'tiendo') return App.tienDoLop(main, alive, p[0]);
     if (p[1] === 'dua') return App.bangDuaLop(main, alive, p[0]);
+    if (p[1] === 'phong') return App.phongGv(main, alive, p[0], p.slice(2));
     if (p[1]) return motHs(main, alive, p[0], p[1]);
     if (p[0]) return soLop(main, alive, p[0]);
     var j = await goi('GET', '/v1/gv/lop'); if (!alive()) return;

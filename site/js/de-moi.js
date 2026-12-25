@@ -88,6 +88,21 @@
     try { localStorage.setItem('bx_vua_lam', JSON.stringify(ra.map(function (q) { return q.id; }).concat(gan).slice(0, 400))); } catch (e) { /* bỏ qua */ }
     var T = { mc: 0, tf: 1, sa: 2 }; return xao(ra, r).slice(0, n).map(function (q) { return daoPa(q, r); }).sort(function (a, b) { return T[a.t] - T[b.t]; });
   };
+  /* Soạn đề theo bài học đã chọn và số câu từng dạng; tru: các câu đã có, không lấy lại */
+  App.demCau = async function (g, s, bai) { var data = await App.Lessons.load(g, s), kho = khoTheo(data, g, s, 1), c = { mc: 0, tf: 0, sa: 0, mau: 0 }, co = bai && bai.length ? function (id) { return bai.indexOf(id) >= 0; } : function () { return true; }; kho.ds.forEach(function (q) { if (c[q.t] !== undefined && co(q.lesson)) c[q.t]++; }); if (App.Sinh) kho.bai.forEach(function (b) { if (co(b.id)) c.mau += App.Sinh.mauCua(b.id).length; }); return c; };
+  App.soanDe = async function (g, s, bai, n, tru) {
+    var data = await App.Lessons.load(g, s), r = Math.random, kho = khoTheo(data, g, s, 1), co = bai ? function (id) { return bai.indexOf(id) >= 0; } : function () { return true; }, bo = {}, ra = [];
+    (tru || []).forEach(function (q) { bo[q.q] = 1; if (q.id) bo[q.trung || q.id.split('~')[0]] = 1; });
+    var mau = { mc: [], tf: [], sa: [] }; if (App.Sinh) kho.bai.forEach(function (b) { if (co(b.id)) App.Sinh.mauCua(b.id).forEach(function (m) { mau[App.Sinh.MAU[m].t].push(m); }); });
+    ['mc', 'tf', 'sa'].forEach(function (t) {
+      var ds = xao(kho.ds.filter(function (q) { return q.t === t && co(q.lesson); }), r), theo = {}, M = xao(mau[t], r), lay1 = [], can = n[t] || 0, k = Math.min(can, Math.round(can * (M.length ? 0.5 : 0)), M.length * 2), thu = 0;
+      for (var i = 0; lay1.length < k && thu++ < k * 6; i++) { var x = App.Sinh.dung(M[i % M.length], 1 + Math.floor(r() * 99998)); if (x && !bo[x.q]) { bo[x.q] = 1; lay1.push(x); } }
+      /* Rải đều các bài đã chọn */
+      ds.forEach(function (q) { (theo[q.lesson] = theo[q.lesson] || []).push(q); }); var ks = xao(Object.keys(theo), r); while (lay1.length < can && ks.length) ks = ks.filter(function (b) { while (theo[b].length) { var q = theo[b].pop(), m = q.trung || q.id.split('~')[0]; if (bo[m] || bo[q.q]) continue; bo[m] = bo[q.q] = 1; if (lay1.length < can) lay1.push(q); break; } return theo[b].length; });
+      thu = 0; while (lay1.length < can && M.length && thu++ < can * 10) { var y = App.Sinh.dung(M[thu % M.length], 1 + Math.floor(r() * 99998)); if (y && !bo[y.q]) { bo[y.q] = 1; lay1.push(y); } }
+      ra = ra.concat(xao(lay1, r).map(function (q) { return daoPa(q, r); }));
+    }); return ra;
+  };
   function tenDe(k, g, s, caNam) { return 'Đề ngày ' + vn(k) + ', ' + App.subjShort(s, g) + ' ' + g + (caNam ? ' (cả năm)' : ''); }
   function monCua(g) { return App.SUBJ_KEYS.filter(function (s) { return ((App.D.curriculum[String(g)] || {})[s] || []).length; }); }
   function homNay() { return App.ngayKey(Date.now()); }

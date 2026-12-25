@@ -87,6 +87,8 @@
     App.go('quiz');
   }
   App.startRun = startRun;
+  /* Nộp ngay bài đang làm: khi phòng làm đề hết giờ */
+  App.nopNgay = function () { var m = U.$('#lop-trong') || U.$('#main'); if (m && App.S.run && !App.S.run.result) { var h = document.querySelector('.modal-back'); if (h) h.remove(); submit(m); } };
   /* Câu trả lời ngắn bằng chữ (tên người, từ tiếng Anh) thì dùng bàn phím chữ */
   App.laChu = function (q) { return q.chu !== undefined ? q.chu : Array.isArray(q.a) && q.a.length > 0 && q.a.every(function (x) { return isNaN(window.Grade.toNumber(x)); }); };
 
@@ -143,7 +145,7 @@
     U.$('#btn-flag', main).onclick = function () { R.flags[q.id] = !R.flags[q.id]; renderRun(main); };
     U.$$('[data-go]', main).forEach(function (b) { b.onclick = function () { R.i = Number(b.getAttribute('data-go')); renderRun(main); }; });
     U.$('#btn-submit', main).onclick = function () { askSubmit(main); };
-    U.$('#btn-quit', main).onclick = async function () {
+    if (R.phong) U.$('#btn-quit', main).remove(); else U.$('#btn-quit', main).onclick = async function () {
       if (await U.confirmBox('Hủy bài làm này? Câu trả lời sẽ không được lưu.', 'Hủy bài', true)) { stopTimer(); App.luuBaiDo(null); App.S.run = null; if (App.vung) App.veVung(); else App.rerender(); }
     };
     startTimer(main);
@@ -215,8 +217,8 @@
       '<div><p class="eyebrow">' + (R.mode === 'exam' ? 'Đã nộp đề thi' : R.mode === 'giao' ? 'Đã nộp cho thầy cô' : 'Kết quả luyện tập') + '</p><h1>' + verdict(r.score) + '</h1><p class="muted">' + esc(R.title) + '</p>' +
       '<ul class="facts inline"><li><span>Đúng hoàn toàn</span><b>' + r.correct + '/' + r.count + ' câu</b></li><li><span>Điểm thô</span><b>' + U.num(r.earned, 2) + '/' + U.num(r.total, 2) + '</b></li><li><span>Thời gian</span><b>' + U.dur(r.duration) + '</b></li></ul>' +
       '<div class="hero-actions">' + (R.mode === 'practice' ? '<button class="btn primary" id="btn-again">' + icon('reset') + 'Làm lại đề này</button>' + (wrong.length ? '<button class="btn ghost" id="btn-wrong">Luyện lại ' + wrong.length + ' câu chưa đúng</button>' : '') : '') +
-      (R.nop ? '<button class="btn primary" id="btn-nop">' + icon('share') + 'Gửi kết quả cho thầy cô</button>' : '') + '<button class="btn ghost" id="btn-done">' + (R.mode === 'exam' ? 'Về danh sách đề thi' : R.goc ? 'Về lớp học' : R.mode === 'giao' ? 'Về lớp học' : 'Tạo bài mới') + '</button></div></div></section>' +
-      (R.showAnswers ? '<section class="card"><h2>Xem lại bài làm</h2>' + reviewList(R.qs, det) + '</section>' : '<div class="callout">' + (R.mode === 'giao' ? 'Lời giải sẽ mở sau khi hết hạn nộp. Bây giờ em xem được điểm trước.' : 'Giáo viên chưa mở chế độ xem đáp án cho đề này. Em chỉ xem được điểm.') + '</div>') + '</div>';
+      (R.nop ? '<button class="btn primary" id="btn-nop">' + icon('share') + 'Gửi kết quả cho thầy cô</button>' : '') + '<button class="btn ghost" id="btn-done">' + (R.mode === 'exam' ? 'Về danh sách đề thi' : R.phong ? 'Về phòng' : R.goc ? 'Về lớp học' : R.mode === 'giao' ? 'Về lớp học' : 'Tạo bài mới') + '</button></div></div></section>' +
+      (R.showAnswers ? '<section class="card"><h2>Xem lại bài làm</h2>' + reviewList(R.qs, det) + '</section>' : '<div class="callout">' + (R.mode === 'giao' ? (R.phong ? 'Lời giải mở khi phòng kết thúc. Bây giờ em xem được điểm trước.' : 'Lời giải sẽ mở sau khi hết hạn nộp. Bây giờ em xem được điểm trước.') : 'Giáo viên chưa mở chế độ xem đáp án cho đề này. Em chỉ xem được điểm.') + '</div>') + '</div>';
     var again = U.$('#btn-again', main);
     if (again) again.onclick = function () { startRun({ mode: 'practice', title: R.title, qs: R.qs, limit: R.limit, g: R.g, s: R.s, nop: R.nop }); };
     var wb = U.$('#btn-wrong', main);

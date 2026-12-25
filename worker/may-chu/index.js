@@ -37,7 +37,7 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL)`
 ];
 /* Bản 2 của cơ sở dữ liệu: lớp học, thành viên lớp, bảng tổng hợp kết quả */
-const BAN_CSDL = '5';
+const BAN_CSDL = '6';
 const SCHEMA2 = [
   `CREATE TABLE IF NOT EXISTS classes (id TEXT PRIMARY KEY, ten TEXT NOT NULL, grade INTEGER NOT NULL DEFAULT 0, ma TEXT NOT NULL UNIQUE, goc TEXT NOT NULL UNIQUE, owner TEXT NOT NULL, mo INTEGER NOT NULL DEFAULT 1, stt INTEGER NOT NULL DEFAULT 0, created_at INTEGER NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS classes_owner ON classes(owner)`,
@@ -59,6 +59,11 @@ const SCHEMA4 = [
 const SCHEMA5 = [
   `CREATE TABLE IF NOT EXISTS bao (user_id TEXT NOT NULL, id TEXT NOT NULL, loai TEXT NOT NULL, lop TEXT NOT NULL DEFAULT '', ref TEXT NOT NULL DEFAULT '', ai TEXT NOT NULL DEFAULT '', so TEXT NOT NULL DEFAULT '', at INTEGER NOT NULL, doc INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (user_id, id)) WITHOUT ROWID`,
   `CREATE INDEX IF NOT EXISTS bao_moi ON bao(user_id, doc, at)`
+];
+/* Bản 6: phòng học của lớp (phòng làm đề, phòng giải trí) */
+const SCHEMA6 = [
+  `CREATE TABLE IF NOT EXISTS phong (id TEXT PRIMARY KEY, class_id TEXT NOT NULL, owner TEXT NOT NULL, loai TEXT NOT NULL, tro TEXT NOT NULL DEFAULT '', ma TEXT NOT NULL, giao TEXT NOT NULL DEFAULT '', ten TEXT NOT NULL, mon TEXT NOT NULL DEFAULT '', grade INTEGER NOT NULL DEFAULT 0, so INTEGER NOT NULL DEFAULT 0, phut INTEGER NOT NULL DEFAULT 0, tt INTEGER NOT NULL DEFAULT 0, at INTEGER NOT NULL, bat_dau INTEGER NOT NULL DEFAULT 0, ket_thuc INTEGER NOT NULL DEFAULT 0, kq TEXT NOT NULL DEFAULT '')`,
+  `CREATE INDEX IF NOT EXISTS phong_lop ON phong(class_id, at)`
 ];
 const TH = 2;   // cách tính điểm hiện hành; tài khoản có th nhỏ hơn thì tính lại một lần
 const COT2 = ["boi TEXT NOT NULL DEFAULT ''", 'mk_tam INTEGER NOT NULL DEFAULT 0', 'th INTEGER NOT NULL DEFAULT 0', 'gan INTEGER NOT NULL DEFAULT 0'];
@@ -112,10 +117,11 @@ async function khoiTao(env) {
 async function nangCap(env) {
   const b = await env.DB.prepare("SELECT v FROM meta WHERE k = 'ban'").first();
   if (b && b.v === BAN_CSDL) return;
-  await env.DB.batch(SCHEMA2.concat(SCHEMA4, SCHEMA5).map((s) => env.DB.prepare(s)));
+  await env.DB.batch(SCHEMA2.concat(SCHEMA4, SCHEMA5, SCHEMA6).map((s) => env.DB.prepare(s)));
   const cot = async (bang, c) => { try { await env.DB.prepare('ALTER TABLE ' + bang + ' ADD COLUMN ' + c).run(); return true; } catch (e) { if (!/duplicate column/i.test(String(e))) throw e; return false; } };
   for (const c of COT2) await cot('users', c);
   await cot('classes', 'dua INTEGER NOT NULL DEFAULT 1');
+  await cot('bai_giao', "phong TEXT NOT NULL DEFAULT ''");
   if (await cot('weekly', 'diem INTEGER NOT NULL DEFAULT 0')) await env.DB.prepare('CREATE INDEX IF NOT EXISTS weekly_diem ON weekly(week, diem)').run();
   /* Bạn nào đã đồng ý hiện tên ở bảng xếp hạng chung thì có tên ở bảng đua của lớp; các bạn khác tự bấm tham gia */
   if (await cot('members', 'dua INTEGER NOT NULL DEFAULT 0')) await env.DB.prepare('UPDATE members SET dua = 1 WHERE user_id IN (SELECT id FROM users WHERE show_rank = 1)').run();
@@ -388,14 +394,14 @@ const TT = {
   'GET /v1/bao': async ({ env, u, K }) => {
     const Q = '(SELECT * FROM bao WHERE user_id = ?1 ORDER BY at DESC LIMIT 60)';
     const [a, h, d] = await env.DB.batch([
-      env.DB.prepare('SELECT b.id, b.loai, b.lop, b.ref, b.ai, b.so, b.at, b.doc, g.ten, g.loai AS kieu, g.mon, g.han, c.ten AS lop_ten, t.nick AS gv FROM ' + Q + ' b LEFT JOIN bai_giao g ON g.id = b.ref LEFT JOIN classes c ON c.id = b.lop LEFT JOIN users t ON t.id = c.owner ORDER BY b.at DESC').bind(u.id),
+      env.DB.prepare('SELECT b.id, b.loai, b.lop, b.ref, b.ai, b.so, b.at, b.doc, g.ten, g.loai AS kieu, g.mon, g.han, c.ten AS lop_ten, t.nick AS gv, p.tt FROM ' + Q + ' b LEFT JOIN bai_giao g ON g.id = b.ref LEFT JOIN phong p ON p.id = b.ref LEFT JOIN classes c ON c.id = b.lop LEFT JOIN users t ON t.id = c.owner ORDER BY b.at DESC').bind(u.id),
       env.DB.prepare("SELECT DISTINCT m.class_id, m.user_id, m.ten, x.nick FROM " + Q + " b JOIN members m ON m.class_id = b.lop AND m.user_id = b.ai JOIN users x ON x.id = m.user_id WHERE b.ai <> '' AND b.ai <> ?1").bind(u.id),
       env.DB.prepare("SELECT g.id, (SELECT COUNT(*) FROM bai_nop n JOIN members m ON m.class_id = g.class_id AND m.user_id = n.user_id AND m.tt = 1 WHERE n.giao_id = g.id AND n.lan > 0) AS xong, CASE WHEN length(g.cho) > 0 THEN json_array_length(g.cho) ELSE (SELECT COUNT(*) FROM members m WHERE m.class_id = g.class_id AND m.tt = 1) END AS si FROM bai_giao g WHERE g.id IN (SELECT DISTINCT ref FROM " + Q + " WHERE loai = 'nop')").bind(u.id)
     ]);
     const kL = new Map(), T = {}, D = {};
     for (const x of h.results) { if (!kL.has(x.class_id)) kL.set(x.class_id, await khoaDuLieu(K, 'lop:' + x.class_id)); T[x.class_id + x.user_id] = (await moTen(kL.get(x.class_id), x.class_id, x.user_id, x.ten)) || x.nick; }
     for (const x of d.results) D[x.id] = [x.xong, x.si];
-    const ds = a.results.filter((x) => x.lop_ten && (!['giao', 'sua', 'nop'].includes(x.loai) || x.ten) && (!x.ai || x.ai === u.id || T[x.lop + x.ai])).map((x) => ({ id: x.id, loai: x.loai, lop: x.lop, lopTen: x.lop_ten, gv: x.gv || 'Thầy cô', ref: x.ref, ten: x.ten || undefined, kieu: x.kieu || undefined, mon: x.mon || undefined, han: x.han || undefined, ai: x.ai && x.ai !== u.id ? T[x.lop + x.ai] : undefined, hs: x.ai || undefined, so: x.so ? JSON.parse(x.so) : undefined, dem: D[x.ref], at: x.at, doc: !!x.doc }));
+    const ds = a.results.filter((x) => x.lop_ten && (!['giao', 'sua', 'nop'].includes(x.loai) || x.ten) && (x.loai !== 'phong' || x.tt !== null) && (!x.ai || x.ai === u.id || T[x.lop + x.ai])).map((x) => ({ id: x.id, loai: x.loai, lop: x.lop, lopTen: x.lop_ten, gv: x.gv || 'Thầy cô', ref: x.ref, ten: x.ten || undefined, kieu: x.kieu || undefined, mon: x.mon || undefined, han: x.han || undefined, ai: x.ai && x.ai !== u.id ? T[x.lop + x.ai] : undefined, hs: x.ai || undefined, so: x.so ? JSON.parse(x.so) : undefined, dem: D[x.ref], het: x.loai === 'phong' ? x.tt === 2 || x.at < Date.now() - 7 * 3600000 : undefined, at: x.at, doc: !!x.doc }));
     return { ds };
   },
   'POST /v1/bao': async ({ env, u, b }) => {
@@ -469,12 +475,9 @@ const TT = {
 
   /* ---------- Chơi online: mở phòng, hỏi phòng; vào phòng bằng WebSocket ở /v1/choi/vao ---------- */
   'POST /v1/choi/tao': async ({ env, req, b, K }) => {
-    const tro = String(b.tro || ''); if (!TRO[tro] || !env.PHONG) throw new Loi(400, 'Trò chơi này chưa chơi online được.');
+    const tro = String(b.tro || ''); if (!TRO[tro] || TRO[tro] === 4 || !env.PHONG) throw new Loi(400, 'Trò chơi này chưa chơi online được.');
     await gioiHan(env, 'ct:' + await maMang(K, req), 120, 3600, 'Mạng này vừa mở quá nhiều phòng.');
-    let ds = []; if (tro === 'thuyen') { ds = ktCauHoi(b.ds).filter((q) => q.t === 'mc').slice(0, SO_CAU).map((q) => ({ ...q, s: MON.includes(b.s) ? b.s : '' })); if (ds.length < 3) throw new Loi(400, 'Cần ít nhất 3 câu nhiều lựa chọn.'); }
-    const giay = Math.max(10, Math.min(60, Math.floor(Number(b.giay) || 20)));
-    for (let i = 0; i < 6; i++) { const ma = String(100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000)); if (await env.PHONG.get(env.PHONG.idFromName(ma)).tao({ tro, ma, ds, giay, ten: chuGon(b.ten, 80) })) return { ma }; }
-    throw new Loi(503, 'Chưa mở được phòng. Em thử lại nhé.');
+    return { ma: await moPhong(env, { tro, ds: ktCauTro(tro, b.ds, b.s), giay: giayTro(tro, b.giay), ten: chuGon(b.ten, 80) }) };
   },
   'GET /v1/choi/phong': async ({ env, req, url, K }) => {
     await gioiHan(env, 'cp:' + await maMang(K, req), 900, 3600, 'Mạng này hỏi phòng quá nhiều lần.');
@@ -484,7 +487,7 @@ const TT = {
 
   /* ---------- Học sinh: bài thầy cô giao ---------- */
   'GET /v1/bai-giao': async ({ env, u }) => {
-    const r = await env.DB.prepare('SELECT g.id, g.loai, g.ten, g.mon, g.grade, g.de, g.so, g.tg, g.han, g.lan, g.xem, g.ghi, g.at, c.id AS lopId, c.ten AS lop, n.lan AS da, n.diem, n.dung, n.so AS nso, n.at AS nop, n.tre FROM members m JOIN bai_giao g ON g.class_id = m.class_id JOIN classes c ON c.id = g.class_id LEFT JOIN bai_nop n ON n.giao_id = g.id AND n.user_id = m.user_id WHERE m.user_id = ?1 AND m.tt = 1 AND (length(g.cho) = 0 OR instr(g.cho, ?2) > 0) ORDER BY g.at DESC LIMIT 100').bind(u.id, '"' + u.id + '"').all();
+    const r = await env.DB.prepare('SELECT g.id, g.loai, g.ten, g.mon, g.grade, g.de, g.so, g.tg, g.han, g.lan, g.xem, g.ghi, g.at, c.id AS lopId, c.ten AS lop, n.lan AS da, n.diem, n.dung, n.so AS nso, n.at AS nop, n.tre FROM members m JOIN bai_giao g ON g.class_id = m.class_id JOIN classes c ON c.id = g.class_id LEFT JOIN bai_nop n ON n.giao_id = g.id AND n.user_id = m.user_id WHERE m.user_id = ?1 AND m.tt = 1 AND length(g.phong) = 0 AND (length(g.cho) = 0 OR instr(g.cho, ?2) > 0) ORDER BY g.at DESC LIMIT 100').bind(u.id, '"' + u.id + '"').all();
     return { bai: r.results.map((x) => ({ ...x, de: x.loai === 'bai' ? x.de : undefined, nv: x.loai === 'nv' ? JSON.parse(x.de) : undefined, da: x.da || 0 })) };
   },
   /* Đề gửi cho học sinh không kèm đáp án; chỉ có đáp án sau khi nộp */
@@ -492,12 +495,14 @@ const TT = {
     const { g, n } = await giaoCuaHs(env, u, url.searchParams.get('id'));
     if (g.loai !== 'de') throw new Loi(400, 'Bài này học trực tiếp ở mục Học liệu.');
     if (g.lan && n && n.lan >= g.lan) throw new Loi(403, 'Em đã dùng hết ' + g.lan + ' lượt làm bài này.');
-    return { ten: g.ten, mon: g.mon, grade: g.grade, tg: g.tg, qs: (await deCua(env, g)).map((q, i) => ({ id: 'g' + i, t: q.t, q: q.q, o: q.o, img: q.img, s: g.mon, g: g.grade, chu: q.t === 'sa' ? q.a.every((x) => isNaN(soCua(x))) : undefined })) };
+    let con; if (g.phong) { const p = await env.DB.prepare('SELECT tt, ket_thuc FROM phong WHERE id = ?1').bind(g.phong).first(); if (!p || p.tt !== 1) throw new Loi(403, p && p.tt === 0 ? 'Thầy cô chưa bắt đầu.' : 'Phòng làm đề đã kết thúc.'); con = Math.max(5, Math.round((p.ket_thuc - Date.now()) / 1000)); }
+    return { con, ten: g.ten, mon: g.mon, grade: g.grade, tg: g.tg, qs: (await deCua(env, g)).map((q, i) => ({ id: 'g' + i, t: q.t, q: q.q, o: q.o, img: q.img, s: g.mon, g: g.grade, chu: q.t === 'sa' ? q.a.every((x) => isNaN(soCua(x))) : undefined })) };
   },
   'POST /v1/bai-giao/nop': async ({ env, u, b, K }) => {
     const { g, n } = await giaoCuaHs(env, u, b.id), now = Date.now(), tre = g.han && now > g.han ? 1 : 0;
     if (g.loai === 'nv') throw new Loi(400, 'Nhiệm vụ này báo tiến độ, không nộp bài.');
     if (g.lan && n && n.lan >= g.lan) throw new Loi(403, 'Em đã dùng hết ' + g.lan + ' lượt làm bài này.');
+    if (g.phong) { const p = await env.DB.prepare('SELECT tt FROM phong WHERE id = ?1').bind(g.phong).first(); if (!p || p.tt === 0) throw new Loi(403, 'Thầy cô chưa bắt đầu.'); if (g.han && now > g.han + 600000) throw new Loi(403, 'Phòng làm đề đã kết thúc.'); }
     await gioiHan(env, 'nop:' + u.id, 200, 86400, 'Hôm nay em đã nộp quá nhiều bài.');
     const tg = Math.max(0, Math.min(36000, Math.round(Number(b.tg) || 0)));
     let diem = null, dung = 0, so = 0, ct = [], qs = null;
@@ -509,9 +514,56 @@ const TT = {
     const data = hon && ct.length ? await maHoa(key, g.id, 'nop', u.id, JSON.stringify(ct)) : '';
     await env.DB.prepare("INSERT INTO bai_nop(giao_id, user_id, lan, diem, dung, so, tg, tre, at, data) VALUES(?1, ?2, 1, ?3, ?4, ?5, ?6, ?7, ?8, ?9) ON CONFLICT(giao_id, user_id) DO UPDATE SET lan = lan + 1, tre = MIN(tre, excluded.tre)" + (hon ? ', diem = excluded.diem, dung = excluded.dung, so = excluded.so, tg = excluded.tg, at = excluded.at, data = excluded.data' : '')).bind(g.id, u.id, diem, dung, so, tg, tre, now, data).run();
     /* Báo thầy cô lần nộp đầu và các lần điểm cao hơn */
-    if (!n || !n.lan || (hon && diem !== null)) await ghiBao(env, g.owner, 'n:' + g.id + ':' + u.id, 'nop', g.class_id, g.id, u.id, JSON.stringify({ d: diem, t: tre, l: (n ? n.lan : 0) + 1 })).run();
+    if (!g.phong && (!n || !n.lan || (hon && diem !== null))) await ghiBao(env, g.owner, 'n:' + g.id + ':' + u.id, 'nop', g.class_id, g.id, u.id, JSON.stringify({ d: diem, t: tre, l: (n ? n.lan : 0) + 1 })).run();
+    if (g.phong && env.PHONG) { const p = await env.DB.prepare('SELECT ma FROM phong WHERE id = ?1').bind(g.phong).first(); if (p) try { await env.PHONG.get(env.PHONG.idFromName(p.ma)).nop(u.id, { diem: hon ? diem : n.diem, dung, so }); } catch (e) { /* phòng đã xóa: điểm vẫn được lưu */ } }
     const mo = g.xem === 1 || (g.han && now > g.han);
     return { diem, dung, so, tre, lan: (n ? n.lan : 0) + 1, cao: hon ? diem : n.diem, ct: ct.map((x) => ({ ok: x[1] === 1, d: x[1], g: x[0] })), qs: qs && mo ? qs.map((q, i) => ({ ...q, id: 'g' + i, s: g.mon, g: g.grade })) : null };
+  },
+
+  /* Xem lại bài đã nộp kèm lời giải, khi thầy cô cho xem ngay hoặc khi đã hết hạn */
+  'GET /v1/bai-giao/xem': async ({ env, u, url, K }) => {
+    const { g } = await giaoCuaHs(env, u, url.searchParams.get('id')), n = await env.DB.prepare('SELECT * FROM bai_nop WHERE giao_id = ?1 AND user_id = ?2').bind(g.id, u.id).first();
+    if (g.loai !== 'de' || !n || !n.lan) throw new Loi(404, 'Em chưa nộp bài này.');
+    const p = g.phong ? await env.DB.prepare('SELECT tt FROM phong WHERE id = ?1').bind(g.phong).first() : null;
+    if (g.xem !== 1 && !(p && p.tt === 2) && !(g.han && Date.now() > g.han)) throw new Loi(403, 'Lời giải mở sau khi hết hạn nộp.');
+    let ct = []; try { ct = JSON.parse(await giaiMa(await khoaDuLieu(K, 'giao:' + g.id), g.id, 'nop', u.id, n.data)); } catch (e) { /* bài nộp cũ không có chi tiết */ }
+    return { ten: g.ten, mon: g.mon, grade: g.grade, diem: n.diem, dung: n.dung, so: n.so, tg: n.tg, ct: ct.map((x) => ({ ok: x[1] === 1, d: x[1], g: x[0] })), qs: (await deCua(env, g)).map((q, i) => ({ ...q, id: 'g' + i, s: g.mon, g: g.grade })) };
+  },
+
+  /* ---------- Phòng học của lớp: phòng làm đề, phòng giải trí ---------- */
+  'GET /v1/phong': async ({ env, u, url }) => {
+    const lop = String(url.searchParams.get('lop') || ''), { thay } = await trongLop(env, u, lop), cu = Date.now() - 7 * 3600000;
+    const r = await env.DB.prepare("SELECT p.*, n.diem, n.dung, n.lan, (SELECT COUNT(*) FROM bai_nop x WHERE x.giao_id = p.giao AND x.lan > 0) AS nop, (SELECT AVG(x.diem) FROM bai_nop x WHERE x.giao_id = p.giao) AS tb FROM phong p LEFT JOIN bai_nop n ON n.giao_id = p.giao AND n.user_id = ?2 WHERE p.class_id = ?1 ORDER BY p.at DESC LIMIT 40").bind(lop, u.id).all();
+    return { thay, phong: r.results.map((p) => phongGon(p, thay, cu)) };
+  },
+  'GET /v1/phong/xem': async ({ env, u, url }) => { const p = await phongCua(env, u, url.searchParams.get('id')), n = p.giao ? await env.DB.prepare('SELECT lan, diem, dung FROM bai_nop WHERE giao_id = ?1 AND user_id = ?2').bind(p.giao, u.id).first() : null; return { phong: phongGon({ ...p, ...(n || {}) }, p.thay, Date.now() - 7 * 3600000), lop: { id: p.class_id, ten: p.lop_ten } }; },
+  /* Vé vào phòng: chữ kí của máy chủ, dùng trong 2 phút, để phòng biết chắc đây là học sinh của lớp */
+  'POST /v1/phong/ve': async ({ env, u, b, K }) => {
+    const p = await phongCua(env, u, b.id); if (p.tt === 2 && p.loai === 'choi') throw new Loi(403, 'Phòng này đã đóng.');
+    const than = b64url(te.encode(JSON.stringify([u.id, u.nick, p.ma, Date.now() + 120000]))); return { ma: p.ma, ve: than + '.' + b64url(await hmac(K.pepper, 've:' + than)) };
+  },
+  'POST /v1/gv/phong': async ({ env, u, b }) => {
+    if (b.viec === 'dong' || b.viec === 'xoa') {
+      const p = await phongCua(env, u, b.id); if (!p.thay) throw new Loi(403, 'Mục này dành cho thầy cô của lớp.');
+      if (p.tt !== 2 && env.PHONG) { try { await env.PHONG.get(env.PHONG.idFromName(p.ma)).dong(); } catch (e) { /* phòng đã tự xóa */ } await env.DB.prepare('UPDATE phong SET tt = 2, ket_thuc = ?2 WHERE id = ?1 AND tt <> 2').bind(p.id, Date.now()).run(); }
+      if (b.viec === 'xoa') await env.DB.batch([env.DB.prepare('DELETE FROM bai_nop WHERE giao_id = ?1').bind(p.giao || '-'), env.DB.prepare('DELETE FROM bai_giao WHERE id = ?1').bind(p.giao || '-'), env.DB.prepare('DELETE FROM phong WHERE id = ?1').bind(p.id)]);
+      return { ok: true };
+    }
+    const l = await lopCua(env, u, b.lop), now = Date.now(), ten = chuGon(b.ten, 120), id = b64url(rand(9)), mon = MON.includes(b.mon) ? b.mon : '', st = []; if (!ten) throw new Loi(400, 'Phòng cần có tên.'); if (!env.PHONG) throw new Loi(503, 'Máy chủ chưa mở được phòng.');
+    await gioiHan(env, 'phong:' + u.id, 60, 86400, 'Hôm nay thầy cô đã mở quá nhiều phòng.');
+    let ma, giao = '', so = 0, phut = 0, tro = '';
+    if (b.loai === 'de') {
+      const qs = ktCauHoi(b.qs), data = JSON.stringify(qs), de = b64url(rand(12)); if (data.length > MAX_DE) throw new Loi(413, 'Đề quá dài. Thầy cô chia thành hai đề nhé.');
+      phut = Math.floor(Number(b.phut) || 0); if (phut < 1 || phut > 180) throw new Loi(400, 'Thời gian làm từ 1 đến 180 phút.'); so = qs.length; giao = b64url(rand(9)); tro = 'lamde';
+      ma = await moPhong(env, { tro, ds: [], giay: phut * 60, ten, lop: l.id, pid: id, chu: u.id, giao, soCau: so });
+      st.push(env.DB.prepare('INSERT INTO kho_de(id, owner, data, at) VALUES(?1, ?2, ?3, ?4)').bind(de, u.id, data, now), env.DB.prepare("INSERT INTO bai_giao(id, class_id, owner, loai, ten, mon, grade, de, so, tg, han, lan, xem, ghi, at, cho, phong) VALUES(?1, ?2, ?3, 'de', ?4, ?5, ?6, ?7, ?8, ?9, 0, 1, ?10, '', ?11, '', ?12)").bind(giao, l.id, u.id, ten, mon, ktLop(b.grade), de, so, phut, b.xem ? 1 : 0, now, id));
+    } else {
+      tro = String(b.tro || ''); if (TRO[tro] !== 1 && TRO[tro] !== 3) throw new Loi(400, 'Trò chơi này chưa dùng cho phòng của lớp.'); const ds = ktCauTro(tro, b.ds, b.mon); so = ds.length;
+      ma = await moPhong(env, { tro, ds, giay: giayTro(tro, b.giay), ten, lop: l.id, pid: id, chu: u.id });
+    }
+    st.push(env.DB.prepare('INSERT INTO phong(id, class_id, owner, loai, tro, ma, giao, ten, mon, grade, so, phut, tt, at) VALUES(?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, 0, ?13)').bind(id, l.id, u.id, b.loai === 'de' ? 'de' : 'choi', tro, ma, giao, ten, mon, ktLop(b.grade), so, phut, now),
+      env.DB.prepare("INSERT INTO bao(user_id, id, loai, lop, ref, so, at, doc) SELECT user_id, 'p:' || ?2, 'phong', ?1, ?2, ?3, ?4, 0 FROM members WHERE class_id = ?1 AND tt = 1").bind(l.id, id, JSON.stringify({ ten, k: b.loai === 'de' ? 'de' : 'choi' }), now));
+    await env.DB.batch(st); return { ok: true, id };
   },
 
   /* Nhiệm vụ: máy của học sinh đếm từ bài đã làm rồi báo tiến độ; nhiệm vụ thầy cô tự viết thì em bấm đã làm xong */
@@ -622,7 +674,7 @@ const TT = {
     if (b.viec === 'doi-ma') { const ma = await maLopMoi(env); await env.DB.prepare('UPDATE classes SET ma = ?2 WHERE id = ?1').bind(l.id, ma).run(); return { ok: true, ma }; }
     if (b.viec === 'xoa') {
       if (b.taiKhoan) { const r = await env.DB.prepare("SELECT u.id FROM members m JOIN users u ON u.id = m.user_id WHERE m.class_id = ?1 AND u.boi = ?2 AND u.role = 'student'").bind(l.id, l.owner).all(); await xoaNhieu(env, r.results.map((x) => x.id)); }
-      await env.DB.batch(['DELETE FROM bai_nop WHERE giao_id IN (SELECT id FROM bai_giao WHERE class_id = ?1)', 'DELETE FROM bai_giao WHERE class_id = ?1', 'DELETE FROM members WHERE class_id = ?1', 'DELETE FROM classes WHERE id = ?1'].map((q) => env.DB.prepare(q).bind(l.id))); return { ok: true };
+      await env.DB.batch(['DELETE FROM bai_nop WHERE giao_id IN (SELECT id FROM bai_giao WHERE class_id = ?1)', 'DELETE FROM bai_giao WHERE class_id = ?1', 'DELETE FROM phong WHERE class_id = ?1', 'DELETE FROM members WHERE class_id = ?1', 'DELETE FROM classes WHERE id = ?1'].map((q) => env.DB.prepare(q).bind(l.id))); return { ok: true };
     }
     throw new Loi(400, 'Yêu cầu không hợp lệ.');
   },
@@ -766,8 +818,35 @@ const TT = {
 };
 /* ---------- Bài giao: kiểm tra, lấy đề, chấm ---------- */
 /* Loại nhiệm vụ và số lượng tối đa: câu đúng, bài học mới, bài đạt từ 8 điểm, ngày có học, phấn, lượt chơi, tự viết */
+/* ---------- Phòng ---------- */
+async function moPhong(env, d) { for (let i = 0; i < 6; i++) { const ma = String(100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000)); if (await env.PHONG.get(env.PHONG.idFromName(ma)).tao({ ...d, ma })) return ma; } throw new Loi(503, 'Chưa mở được phòng. Em thử lại nhé.'); }
+const giayTro = (tro, g) => { g = Math.floor(Number(g) || 0); return TRO[tro] === 3 ? Math.max(30, Math.min(180, g || 60)) : Math.max(10, Math.min(90, g || 20)); };
+/* Câu hỏi của trò chơi: mỗi dạng có đáp án riêng, máy chủ giữ đáp án và chấm (xem cham.js) */
+function ktCauTro(tro, ds, mon) {
+  if (TRO[tro] === 2) return []; const loi = () => { throw new Loi(400, 'Bộ câu hỏi của trò chơi chưa hợp lệ.'); }, so = (x) => typeof x === 'number' && Number.isFinite(x) && Math.abs(x) < 1e9;
+  if (!Array.isArray(ds) || ds.length < 3) throw new Loi(400, 'Cần ít nhất 3 câu hỏi.'); if (JSON.stringify(ds).length > 220000) throw new Loi(413, 'Bộ câu hỏi quá dài.');
+  return ds.slice(0, SO_CAU).map((q) => {
+    if (!q || typeof q !== 'object') loi(); if (!q.t || q.t === 'mc') { const y = ktCauHoi([{ ...q, t: 'mc' }])[0]; return { ...y, s: MON.includes(q.s) ? q.s : MON.includes(mon) ? mon : '' }; }
+    const y = { t: q.t, q: chuGon(q.q, 600), e: chuGon(q.e, 1500) || undefined, s: MON.includes(q.s) ? q.s : '' }, ch = (a, n) => (Array.isArray(a) ? a : loi()).slice(0, n).map((x) => chuGon(x, 160)), idx = (a, n, m) => Array.isArray(a) && a.length === n && a.every((v) => Number.isInteger(v) && v >= 0 && v < m);
+    if (q.t === 'xep' || q.t === 'cau') { y.o = ch(q.o, 12); if (y.o.length < 3 || !idx(q.a, y.o.length, y.o.length)) loi(); y.a = q.a; if (Array.isArray(q.nh)) y.nh = q.nh.slice(0, 6).filter((a) => idx(a, y.o.length, y.o.length)); }
+    else if (q.t === 'loai') { y.o = ch(q.o, 10); y.r = ch(q.r, 6); if (y.o.length < 2 || y.r.length < 2 || !idx(q.a, y.o.length, y.r.length)) loi(); y.a = q.a; }
+    else if (q.t === 'he') { y.o = ch(q.o, 6); if (!Array.isArray(q.a) || q.a.length !== y.o.length || !q.a.every((v) => Number.isInteger(v) && v > 0 && v < 100)) loi(); y.a = q.a; y.x = { v: Math.max(1, Math.min(5, Math.floor(Number(q.x && q.x.v) || 1))) }; }
+    else if (q.t === 'so') { if (!so(q.a)) loi(); y.a = q.a; if (so(q.ss)) y.ss = q.ss; }
+    else if (q.t === 'chu') { y.a = [].concat(q.a).slice(0, 4).map((x) => chuGon(x, 60)).filter(Boolean); if (!y.a.length) loi(); y.o = Array.isArray(q.o) ? ch(q.o, 14) : undefined; }
+    else if (q.t === 'diem') { if (!Array.isArray(q.a) || q.a.length !== 2 || !q.a.every(so) || !so(q.r1) || !so(q.r2) || q.r2 <= q.r1) loi(); y.a = q.a; y.r1 = q.r1; y.r2 = q.r2; y.x = { b: q.x && q.x.b === 'tg' ? 'tg' : 'vn' }; }
+    else if (q.t === 'ban') { const x = q.x || {}; if (!so(x.v) || !so(x.g) || !so(x.d) || x.v <= 0 || x.g <= 0 || x.d <= 0 || x.d > x.v * x.v / x.g) loi(); y.x = { v: x.v, g: x.g, d: x.d }; y.a = so(q.a) ? q.a : 45; }
+    else loi(); return y;
+  });
+}
+async function trongLop(env, u, lop) {
+  const l = await env.DB.prepare('SELECT c.*, (SELECT 1 FROM members m WHERE m.class_id = c.id AND m.user_id = ?2 AND m.tt = 1) AS co FROM classes c WHERE c.id = ?1').bind(String(lop || ''), u.id).first(), thay = !!l && (l.owner === u.id || u.role === 'admin');
+  if (!l || (!thay && !l.co)) throw new Loi(404, 'Em chưa ở trong lớp này.'); return { l, thay };
+}
+async function phongCua(env, u, id) { const p = await env.DB.prepare('SELECT * FROM phong WHERE id = ?1').bind(String(id || '')).first(); if (!p) throw new Loi(404, 'Phòng này không còn nữa.'); const { l, thay } = await trongLop(env, u, p.class_id); return { ...p, thay, lop_ten: l.ten }; }
+const phongGon = (p, thay, cu) => ({ id: p.id, loai: p.loai, tro: p.tro, ten: p.ten, mon: p.mon, grade: p.grade, so: p.so, phut: p.phut, tt: p.tt !== 2 && p.at < cu ? 2 : p.tt, at: p.at, bat: p.bat_dau, ket: p.ket_thuc, giao: p.giao || undefined, kq: p.kq ? JSON.parse(p.kq) : undefined, da: p.lan ? 1 : 0, diem: p.lan ? p.diem : undefined, dung: p.lan ? p.dung : undefined, nop: thay ? p.nop : undefined, tb: thay ? p.tb : undefined });
+
 const NHIEM_VU = { cau: 1000, hoc: 50, tam: 50, ngay: 31, phan: 5000, choi: 50, viet: 1 };
-const giaoGon = (g) => ({ id: g.id, loai: g.loai, nv: g.loai === 'nv' ? JSON.parse(g.de) : undefined, rieng: g.cho ? JSON.parse(g.cho).length : 0, ten: g.ten, mon: g.mon, grade: g.grade, de: g.loai === 'bai' ? g.de : undefined, so: g.so, tg: g.tg, han: g.han, lan: g.lan, xem: g.xem === 1, ghi: g.ghi, at: g.at });
+const giaoGon = (g) => ({ id: g.id, loai: g.loai, nv: g.loai === 'nv' ? JSON.parse(g.de) : undefined, rieng: g.cho ? JSON.parse(g.cho).length : 0, ten: g.ten, mon: g.mon, grade: g.grade, de: g.loai === 'bai' ? g.de : undefined, so: g.so, tg: g.tg, han: g.han, lan: g.lan, xem: g.xem === 1, ghi: g.ghi, at: g.at, phong: g.phong || undefined });
 async function giaoCuaGv(env, u, id) {
   const g = await env.DB.prepare('SELECT g.*, c.owner AS chu FROM bai_giao g JOIN classes c ON c.id = g.class_id WHERE g.id = ?1').bind(String(id || '')).first();
   if (!g || (g.chu !== u.id && u.role !== 'admin')) throw new Loi(404, 'Không tìm thấy bài giao này.');
@@ -831,7 +910,7 @@ async function xoaNhieu(env, ids) {
   await env.DB.batch([
     ...['items', 'weekly', 'sessions', 'tong', 'members', 'bai_nop', 'bao'].map((t) => 'DELETE FROM ' + t + ' WHERE user_id' + trong),
     'DELETE FROM members WHERE class_id IN (SELECT id FROM classes WHERE owner' + trong + ')',
-    'DELETE FROM bai_nop WHERE giao_id IN (SELECT id FROM bai_giao WHERE owner' + trong + ')', 'DELETE FROM bai_giao WHERE owner' + trong, 'DELETE FROM kho_de WHERE owner' + trong,
+    'DELETE FROM bai_nop WHERE giao_id IN (SELECT id FROM bai_giao WHERE owner' + trong + ')', 'DELETE FROM bai_giao WHERE owner' + trong, 'DELETE FROM kho_de WHERE owner' + trong, 'DELETE FROM phong WHERE owner' + trong,
     'DELETE FROM classes WHERE owner' + trong, 'DELETE FROM users WHERE id' + trong
   ].map((q) => env.DB.prepare(q).bind(J)));
 }
@@ -863,7 +942,15 @@ export default {
     if (url.pathname === '/v1/choi/vao') {
       if (req.headers.get('Upgrade') !== 'websocket') return tra({ error: 'Yêu cầu không hợp lệ.' }, 426);
       const ma = String(url.searchParams.get('ma') || ''); if (!okNguon || !env.PHONG || !/^\d{6}$/.test(ma)) return new Response(null, { status: 403 });
-      return env.PHONG.get(env.PHONG.idFromName(ma)).fetch(req);
+      const h = new Headers(req.headers); h.delete('x-bx-uid'); h.delete('x-bx-ten'); return env.PHONG.get(env.PHONG.idFromName(ma)).fetch(new Request(req, { headers: h }));
+    }
+    /* Vào phòng của lớp: cần vé do máy chủ kí cho đúng tài khoản */
+    if (url.pathname === '/v1/phong/vao') {
+      if (req.headers.get('Upgrade') !== 'websocket') return tra({ error: 'Yêu cầu không hợp lệ.' }, 426); if (!okNguon || !env.PHONG) return new Response(null, { status: 403 });
+      const [than, ki] = String(url.searchParams.get('ve') || '').split('.'); let x = null;
+      try { const K = await khoiTao(env); if (than && ki && bangNhau(ki, b64url(await hmac(K.pepper, 've:' + than)))) x = JSON.parse(td.decode(unb64(than.replace(/-/g, '+').replace(/_/g, '/')))); } catch (e) { x = null; }
+      if (!x || x[3] < Date.now()) return new Response(null, { status: 403 });
+      const h = new Headers(req.headers); h.set('x-bx-uid', x[0]); h.set('x-bx-ten', encodeURIComponent(x[1])); return env.PHONG.get(env.PHONG.idFromName(x[2])).fetch(new Request(req, { headers: h }));
     }
     if (req.method === 'OPTIONS') return new Response(null, { status: okNguon || doc ? 204 : 403, headers: H });
     try {

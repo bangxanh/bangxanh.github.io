@@ -43,7 +43,7 @@
     if (d.loai === 'nop') return { ic: 'check', di: '#lophoc/' + d.lop + '/bai/' + d.ref, chu: ai + (d.kieu === 'de' ? ' đã nộp ' : ' đã xong ') + '<b>' + esc(d.ten) + '</b>' + (mot && coD(d) ? ', được <b>' + U.num(d.so.d, 1) + '</b> điểm' : ''), nho: l + (d.dem ? ', ' + d.dem[0] + '/' + d.dem[1] + ' em đã xong' : '') + (x.ds.some(function (y) { return y.so && y.so.t; }) ? ', có bài nộp trễ' : ''), pt: d.dem && d.dem[1] ? d.dem[0] / d.dem[1] : null };
     if (d.loai === 'vao') return { ic: 'users', di: '#lophoc/' + d.lop, chu: ai + ' vừa vào <b>' + l + '</b>', nho: '' };
     if (d.loai === 'moi') return { ic: 'users', di: '#lophoc', chu: '<b>' + esc(d.gv) + '</b> mời em vào <b>' + l + '</b>', nho: 'Bấm để xem lời mời' };
-    if (d.loai === 'phong') return { ic: 'play', di: '#lophoc/' + d.lop + '/phong/' + d.ref, chu: '<b>' + esc(d.gv) + '</b> mở phòng <b>' + esc(d.so && d.so.ten || '') + '</b>', nho: l + ', vào ngay kẻo lỡ' };
+    if (d.loai === 'phong') return { ic: 'play', di: '#lophoc/' + d.lop + '/phong/' + d.ref, chu: '<b>' + esc(d.gv) + '</b> mở phòng <b>' + esc(d.so && d.so.ten || '') + '</b>', nho: l + (d.het ? ', đã kết thúc' : ', vào ngay kẻo lỡ') };
     if (d.loai === 'sua') return { ic: 'clock', di: '#lophoc/' + d.lop + '/viec/' + d.ref, chu: '<b>' + esc(d.gv) + '</b> đổi hạn <b>' + esc(d.ten) + '</b>', nho: l + ', ' + (d.han ? 'hạn mới ' + G.luc(d.han) : 'không còn hạn nộp') };
     return { ic: G.bieuTuong({ loai: d.kieu }), di: '#lophoc/' + d.lop + '/viec/' + d.ref, chu: '<b>' + esc(d.gv) + '</b> giao ' + viec + ' <b>' + esc(d.ten) + '</b>', nho: l + (d.han ? ', ' + G.nho(G.conLai(d.han)) : ', không hạn') };
   }

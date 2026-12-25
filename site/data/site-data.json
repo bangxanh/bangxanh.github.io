@@ -9,9 +9,16 @@
   },
   "news": [
     {
+      "id": "n-20261226e",
+      "at": "2026-12-26T09:30:00+07:00",
+      "pinned": true,
+      "title": "Phòng làm đề, phòng giải trí và 10 trò chơi online mới theo môn",
+      "body": "**Phòng làm đề**: thầy cô chọn bài học, số câu, thời gian rồi bấm bắt đầu. Cả lớp cùng làm, hết giờ bài tự nộp, thầy cô xem trực tiếp.\n**Phòng giải trí**: thầy cô mở trò chơi, cả lớp vào thi đấu.\n**10 trò mới**: Rung chuông vàng, Đấu tính nhẩm, Xếp chữ thành từ, Xếp câu tục ngữ, Ai viết tác phẩm này, Dòng thời gian, Tìm trên bản đồ, Bắn trúng đích, Cân bằng phương trình, Phân nhóm sinh vật. Thắng online được thêm tới 30 điểm học tập."
+    },
+    {
       "id": "n-20261226d",
       "at": "2026-12-26T09:00:00+07:00",
-      "pinned": true,
+      "pinned": false,
       "title": "Làm bài ngay trong lớp học, có chuông thông báo, điểm học tập mới",
       "body": "**Lớp học của tôi**: học sinh nhận bài, học bài, làm nhiệm vụ ngay trong lớp, không phải sang mục khác.\n**Chuông thông báo** cạnh ảnh đại diện: học sinh biết khi thầy cô giao việc, thầy cô biết khi học sinh làm xong.\n**Thành tích và xếp hạng chung một trang**: xếp hạng theo điểm học tập (học bài, làm bài, thắng trò chơi). Phấn tính chuyên cần. Điểm cũ của các em đã được tính lại theo cách mới."
     },

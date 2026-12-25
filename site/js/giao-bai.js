@@ -14,7 +14,7 @@
   /* Các loại nhiệm vụ: [chữ chọn, đơn vị, số gợi ý, chọn được môn?] */
   var NV = { cau: ['Trả lời đúng', 'câu', 30, 1], hoc: ['Học xong', 'bài học mới', 3, 1], tam: ['Đạt từ 8 điểm ở', 'bài luyện tập', 2, 1], ngay: ['Vào học đủ', 'ngày', 5, 0], phan: ['Kiếm được', 'điểm học tập', 200, 0], choi: ['Chơi xong', 'lượt trò chơi', 3, 0], viet: ['Việc khác thầy cô tự ghi', '', 1, 0] };
   function tenNv(v, g) { var k = NV[v.k]; return v.k === 'viet' ? '' : k[0] + ' ' + v.n + ' ' + k[1] + (v.s ? ' ' + (v.k === 'cau' ? '' : 'môn ') + App.subjShort(v.s, g || 6) : ''); }
-  function nhom(b) { return b.loai === 'bai' ? 'bài học' : b.loai === 'nv' ? 'nhiệm vụ' : b.so + ' câu'; }
+  function nhom(b) { return b.phong ? 'phòng làm đề, ' + b.so + ' câu' : b.loai === 'bai' ? 'bài học' : b.loai === 'nv' ? 'nhiệm vụ' : b.so + ' câu'; }
   function bieuTuong(b) { return b.loai === 'bai' ? 'book' : b.loai === 'nv' ? 'star' : 'exam'; }
   function tenHs(h) { return h.ten || h.nick; }
   function khoaTen(h) { var p = tenHs(h).trim().split(/\s+/); return p[p.length - 1] + ' ' + p.join(' '); }
@@ -24,7 +24,7 @@
   App.GB = { NV: NV, luc: luc, conLai: conLai, tenLop: tenLop, bieuTuong: bieuTuong, monLop: monLop, xong: xong, het: het, dongHs: dongHs, nho: nho };
 
   /* ---------- Đầu trang và thẻ của một lớp ---------- */
-  App.tabLop = function (l, tab) { return '<div class="tabs" role="tablist">' + [['so', 'Sổ lớp', 'users', ''], ['bai', 'Bài và nhiệm vụ', 'exam', '/bai'], ['tiendo', 'Tiến độ', 'chart', '/tiendo'], ['dua', 'Xếp hạng', 'trophy', '/dua']].map(function (t) { return '<a class="tab ' + (t[0] === tab ? 'on' : '') + '" href="#lophoc/' + esc(l.id) + t[3] + '"' + (t[0] === tab ? ' aria-current="page"' : '') + '>' + icon(t[2]) + t[1] + '</a>'; }).join('') + '</div>'; };
+  App.tabLop = function (l, tab) { return '<div class="tabs" role="tablist">' + [['so', 'Sổ lớp', 'users', ''], ['bai', 'Bài và nhiệm vụ', 'exam', '/bai'], ['tiendo', 'Tiến độ', 'chart', '/tiendo'], ['phong', 'Phòng học', 'play', '/phong'], ['dua', 'Xếp hạng', 'trophy', '/dua']].map(function (t) { return '<a class="tab ' + (t[0] === tab ? 'on' : '') + '" href="#lophoc/' + esc(l.id) + t[3] + '"' + (t[0] === tab ? ' aria-current="page"' : '') + '>' + icon(t[2]) + t[1] + '</a>'; }).join('') + '</div>'; };
   App.dauLop = function (l, tab) { return '<header class="page-head"><div><a class="sl-ve toi" href="#lophoc">' + icon('left') + 'Tất cả lớp</a><h1>' + esc(tenLop(l.ten)) + '</h1></div></header>' + App.tabLop(l, tab); };
 
   function monLop(b) { return b.mon ? App.subjShort(b.mon, b.grade) + (b.grade ? ' ' + b.grade : '') : b.grade ? 'Lớp ' + b.grade : ''; }
