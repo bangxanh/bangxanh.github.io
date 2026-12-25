@@ -293,7 +293,7 @@
 
   var routeToken = 0;
   /* Trang không có trên thanh điều hướng: #bai/<mã bài>, #in/<loại>/<lớp-môn> */
-  var HIDDEN_ROUTES = { de: 'quiz', inde: 'taode', bai: 'learn', 'in': 'docs', results: 'thanhtich', vaolop: 'account', thamgia: 'account', chinhsach: 'account', loisai: 'quiz' };
+  var HIDDEN_ROUTES = { phong: 'trochoi', de: 'quiz', inde: 'taode', bai: 'learn', 'in': 'docs', results: 'thanhtich', vaolop: 'account', thamgia: 'account', chinhsach: 'account', loisai: 'quiz' };
   async function route(keep) {
     if (!App.user) return;
     keep = keep === true;

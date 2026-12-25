@@ -9,9 +9,16 @@
   },
   "news": [
     {
+      "id": "n-20261226c",
+      "at": "2026-12-26T07:40:00+07:00",
+      "pinned": true,
+      "title": "Chơi online với nhau: đua thuyền rồng, cờ ca-rô, ô ăn quan",
+      "body": "**Mở phòng** rồi gửi mã 6 số cho bạn, bạn vào mục Trò chơi gõ mã là chơi được ngay, không cần tài khoản.\n**Đua thuyền rồng** cho cả lớp cùng trả lời, tối đa 45 thuyền. **Cờ ca-rô** và **Ô ăn quan** chơi với bạn, hai người một máy hoặc với máy.\nCó thêm trò **Đúng hay sai 60 giây** để ôn nhanh."
+    },
+    {
       "id": "n-20261226b",
       "at": "2026-12-26T01:30:00+07:00",
-      "pinned": true,
+      "pinned": false,
       "title": "Giao bài, nhiệm vụ, bảng đua và đề mới mỗi ngày",
       "body": "**Thầy cô** giao đề, giao bài học hoặc nhiệm vụ cho cả lớp hay riêng từng em, rồi xem bảng tiến độ: ai xong, ai đang làm, ai trễ hạn.\n**Học sinh** có 3 nhiệm vụ mỗi ngày, làm xong được cộng phấn. Bấm Tham gia đua để có tên trên bảng đua của lớp.\n**Đề mới mỗi ngày**: đủ lớp, đủ môn, ra đúng phần đã học. Toán và Tiếng Anh đổi số, đổi từ mỗi ngày."
     },
