@@ -60,7 +60,8 @@
     main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Trắc nghiệm online</h1><p class="muted">Đủ 3 dạng câu hỏi của đề thi mới. Điểm quy về thang 10: nhiều lựa chọn 0,25 điểm/câu; Đúng/Sai tính theo số ý đúng (1 ý 0,1 · 2 ý 0,25 · 3 ý 0,5 · 4 ý 1 điểm); trả lời ngắn 0,5 điểm/câu với Toán, 0,25 điểm/câu với các môn khác.</p></div></header>' +
       '<div class="cols wide-left"><section class="card"><h2>Tạo bài luyện tập</h2><form id="qs-form" class="stack"></form></section>' +
       '<div class="stack"><section class="card"><h2>Luyện nhanh</h2><div class="quick">' +
-      '<a class="quick-item" href="#exams">' + icon('exam') + '<span><b>Đề thi giáo viên giao</b><small>Làm bài có tính giờ</small></span></a>' +
+      '<a class="quick-item" href="#demoi">' + icon('bolt') + '<span><b>Đề mới mỗi ngày</b><small>Đủ môn, đúng lớp, có tính giờ</small></span></a>' +
+      '<a class="quick-item" href="#exams">' + icon('exam') + '<span><b>Đề thi</b><small>Đề luyện thi theo cấu trúc mới</small></span></a>' +
       '<a class="quick-item" href="#trochoi">' + icon('game') + '<span><b>Trò chơi</b><small>Leo núi, kéo co, lật thẻ, mưa phép tính</small></span></a>' +
       '<button class="quick-item" data-tool="drill">' + icon('bolt') + '<span><b>Luyện tính nhẩm</b><small>Dành cho học sinh tiểu học</small></span></button>' +
       '<button class="quick-item" data-tool="vocab">' + icon('cards') + '<span><b>Ôn từ vựng Tiếng Anh</b><small>Thẻ ghi nhớ và kiểm tra nhanh</small></span></button></div></section>' +
@@ -78,7 +79,7 @@
   };
 
   function startRun(o) {
-    App.S.run = { nop: o.nop || null, mode: o.mode, title: o.title, qs: o.qs, ans: {}, flags: {}, i: 0, t0: Date.now(), limit: o.limit || 0, examId: o.examId || null, g: o.g, s: o.s, result: null, showAnswers: o.showAnswers !== false };
+    App.S.run = { nop: o.nop || null, giaoId: o.giaoId || null, mode: o.mode, title: o.title, qs: o.qs, ans: {}, flags: {}, i: 0, t0: Date.now(), limit: o.limit || 0, examId: o.examId || null, g: o.g, s: o.s, result: null, showAnswers: o.showAnswers !== false };
     App.go('quiz');
   }
   App.startRun = startRun;
@@ -111,7 +112,7 @@
       body = '<div class="field sa"><label for="sa-in">Đáp án của em' + (App.laChu(q) ? '' : ' (số thập phân dùng dấu phẩy, ví dụ 0,5)') + '</label>' + (App.laChu(q) ? '<input class="input lg" id="sa-in" autocomplete="off" value="' + esc(a || '') + '">' : U.oSo('class="input lg" id="sa-in" value="' + esc(a || '') + '"')) + '</div>';
     }
     var remain = R.limit ? R.limit - elapsed(R) : null;
-    main.innerHTML = '<div class="page run"><div class="run-head"><div><p class="eyebrow">' + (R.mode === 'exam' ? 'Đề thi' : 'Luyện tập') + '</p><h1>' + esc(R.title) + '</h1></div>' +
+    main.innerHTML = '<div class="page run"><div class="run-head"><div><p class="eyebrow">' + (R.mode === 'exam' ? 'Đề thi' : R.mode === 'giao' ? 'Thầy cô giao' : 'Luyện tập') + '</p><h1>' + esc(R.title) + '</h1></div>' +
       '<div class="run-meta"><span class="timer ' + (remain !== null && remain < 60 ? 'urgent' : '') + '" id="timer">' + icon('clock') + '<b>' + (remain !== null ? U.dur(remain) : U.dur(elapsed(R))) + '</b></span><span class="muted">' + answeredCount(R) + '/' + R.qs.length + ' câu đã làm</span>' +
       '<button class="btn primary" id="btn-submit">Nộp bài</button></div></div>' +
       '<div class="run-body"><section class="qcard"><div class="q-top"><span class="q-no">Câu ' + (R.i + 1) + '<small>/' + R.qs.length + '</small></span><span class="badge">' + TYPE_LABEL[q.t] + '</span>' + (q.b ? '<span class="badge soft">' + esc(q.b) + '</span>' : '') +
@@ -184,6 +185,8 @@
         R.result = res;
         if (res.questions) { var map = {}; res.questions.forEach(function (q) { map[q.id] = q; }); R.qs = R.qs.map(function (q) { return map[q.id] || q; }); }
         else R.showAnswers = false;
+      } else if (R.mode === 'giao') {
+        var gg = await App.nopGiao(R, duration); R.result = gg.row; R.qs = gg.qs; R.showAnswers = gg.coGiai;
       } else {
         var g = window.Grade.gradeAll(R.qs, R.ans);
         var row = { kind: 'practice', title: R.title, g: R.g, s: R.s, score: g.score, correct: g.correct, count: g.count, earned: g.earned, total: g.total, duration: duration, detail: g.detail };
@@ -192,7 +195,7 @@
       }
     } catch (e) { R.submitting = false; App.fail(e); startTimer(main); return; }
     R.submitting = false;
-    try { if (App.Mistakes && R.result && R.result.detail) App.Mistakes.record(R.qs, R.result.detail); } catch (e) { /* bỏ qua */ }
+    try { if (App.Mistakes && R.result && R.result.detail && (R.mode !== 'giao' || R.showAnswers)) App.Mistakes.record(R.qs, R.result.detail); } catch (e) { /* bỏ qua */ }
     renderResult(main);
     window.scrollTo(0, 0);
   }
@@ -204,18 +207,18 @@
     var det = {}; (r.detail || []).forEach(function (d) { det[d.qid] = d; });
     var wrong = R.qs.filter(function (q) { return det[q.id] && !det[q.id].ok; });
     main.innerHTML = '<div class="page"><section class="result-hero"><div class="score-ring ' + U.scoreClass(r.score) + '"><b>' + U.num(r.score, 2) + '</b><small>/10</small></div>' +
-      '<div><p class="eyebrow">' + (R.mode === 'exam' ? 'Đã nộp đề thi' : 'Kết quả luyện tập') + '</p><h1>' + verdict(r.score) + '</h1><p class="muted">' + esc(R.title) + '</p>' +
+      '<div><p class="eyebrow">' + (R.mode === 'exam' ? 'Đã nộp đề thi' : R.mode === 'giao' ? 'Đã nộp cho thầy cô' : 'Kết quả luyện tập') + '</p><h1>' + verdict(r.score) + '</h1><p class="muted">' + esc(R.title) + '</p>' +
       '<ul class="facts inline"><li><span>Đúng hoàn toàn</span><b>' + r.correct + '/' + r.count + ' câu</b></li><li><span>Điểm thô</span><b>' + U.num(r.earned, 2) + '/' + U.num(r.total, 2) + '</b></li><li><span>Thời gian</span><b>' + U.dur(r.duration) + '</b></li></ul>' +
       '<div class="hero-actions">' + (R.mode === 'practice' ? '<button class="btn primary" id="btn-again">' + icon('reset') + 'Làm lại đề này</button>' + (wrong.length ? '<button class="btn ghost" id="btn-wrong">Luyện lại ' + wrong.length + ' câu chưa đúng</button>' : '') : '') +
-      (R.nop ? '<button class="btn primary" id="btn-nop">' + icon('share') + 'Gửi kết quả cho thầy cô</button>' : '') + '<button class="btn ghost" id="btn-done">' + (R.mode === 'exam' ? 'Về danh sách đề thi' : 'Tạo bài mới') + '</button></div></div></section>' +
-      (R.showAnswers ? '<section class="card"><h2>Xem lại bài làm</h2>' + reviewList(R.qs, det) + '</section>' : '<div class="callout">Giáo viên chưa mở chế độ xem đáp án cho đề này. Em chỉ xem được điểm.</div>') + '</div>';
+      (R.nop ? '<button class="btn primary" id="btn-nop">' + icon('share') + 'Gửi kết quả cho thầy cô</button>' : '') + '<button class="btn ghost" id="btn-done">' + (R.mode === 'exam' ? 'Về danh sách đề thi' : R.mode === 'giao' ? 'Về bài thầy cô giao' : 'Tạo bài mới') + '</button></div></div></section>' +
+      (R.showAnswers ? '<section class="card"><h2>Xem lại bài làm</h2>' + reviewList(R.qs, det) + '</section>' : '<div class="callout">' + (R.mode === 'giao' ? 'Lời giải sẽ mở sau khi hết hạn nộp. Bây giờ em xem được điểm trước.' : 'Giáo viên chưa mở chế độ xem đáp án cho đề này. Em chỉ xem được điểm.') + '</div>') + '</div>';
     var again = U.$('#btn-again', main);
     if (again) again.onclick = function () { startRun({ mode: 'practice', title: R.title, qs: R.qs, limit: R.limit, g: R.g, s: R.s, nop: R.nop }); };
     var wb = U.$('#btn-wrong', main);
     if (wb) wb.onclick = function () { startRun({ mode: 'practice', title: 'Luyện lại câu chưa đúng · ' + R.title, qs: wrong, limit: 0, g: R.g, s: R.s }); };
     var np = U.$('#btn-nop', main);
     if (np) np.onclick = function () { App.chiaSe({ title: 'Kết quả bài làm', text: (R.nop.ten ? 'Em ' + R.nop.ten + ' nộp bài' : 'Em nộp bài') + ': ' + R.title + '.\nĐiểm: ' + U.num(r.score, 2) + '/10, đúng ' + r.correct + '/' + r.count + ' câu, làm trong ' + U.dur(r.duration) + ', nộp lúc ' + U.dt(r.at || new Date().toISOString(), true) + '.' }); };
-    U.$('#btn-done', main).onclick = function () { var m = R.mode; App.S.run = null; App.go(m === 'exam' ? 'exams' : 'quiz'); };
+    U.$('#btn-done', main).onclick = function () { if (R.mode === 'giao') { App.S.run = null; App.go('baigiao'); return; } var m = R.mode; App.S.run = null; App.go(m === 'exam' ? 'exams' : 'quiz'); };
   }
   function givenText(q, g) {
     if (g === null || g === undefined || g === '') return '<i class="muted">(bỏ trống)</i>';

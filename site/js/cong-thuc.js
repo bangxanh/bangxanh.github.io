@@ -156,7 +156,7 @@
       var don = /^\(?[a-z]\)?$/.test(lo), nhan = /^[a-h]\)$/.test(lo) || (/^[a-d]$/.test(lo) && /^(ý|câu|phần|mục|Ý|Câu)$/.test(tr));
       var toan = false;
       if (/^d[xtuvy]$/.test(lo)) toan = true;
-      else if (/^[a-z]{2,3}$/.test(lo) && PHEP.test(tr) && !DON_VI.test(lo) && HAM.indexOf(lo) < 0 && !/^(ta|em|có|bao|hai|ba|sao|cho|khi|hay|tan|cot)$/.test(lo)) toan = true;
+      else if (/^[a-z]{2,3}$/.test(lo) && (PHEP.test(tr) || PHEP.test(sa)) && !DON_VI.test(lo) && HAM.indexOf(lo) < 0 && !/^(ta|em|có|bao|hai|ba|sao|cho|khi|hay|tan|cot)$/.test(lo)) toan = true;
       else if (nhan || DON_VI_NGOAC.test(lo) || DON_VI_GHEP.test(lo) || VIET.test(w) || /[a-z]{4,}/.test(w)) toan = false;
       else if (don) {
         var so = /[\d°]$/.test(tr) || (i === 0 && truoc === 2), ngoac = /^\([msghlt]\)$/.test(lo);

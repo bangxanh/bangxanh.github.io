@@ -123,7 +123,7 @@
     st.onStatus = function (t) { U.$$('[data-dongbo]').forEach(function (el) { el.className = 'mode-pill db-' + t; el.textContent = App.chuDongBo(t); }); };
     st.onChange = async function () {
       if (App.store !== st) return;
-      App.user = await st.me(); App.progress = {};
+      var vaiCu = App.laGv(); App.user = await st.me(); App.progress = {}; if (App.laGv() !== vaiCu) { App.refreshShell(); return; }
       (await st.list('progress')).forEach(function (p) { App.progress[p.key] = p.id; });
       softRefresh('');
     };
@@ -234,13 +234,15 @@
   var NAV = [
     { id: 'home', label: 'Trang chủ', icon: 'home', tab: 1 },
     { id: 'lophoc', label: 'Lớp học của tôi', icon: 'users', gv: true },
+    { id: 'baigiao', label: 'Thầy cô giao', icon: 'note', hsinh: true },
     { id: 'learn', label: 'Học liệu', icon: 'book', tab: 1, short: 'Bài học' },
     { id: 'quiz', label: 'Luyện tập', icon: 'quiz', tab: 1 },
+    { id: 'demoi', label: 'Đề mới mỗi ngày', icon: 'bolt' },
     { id: 'trochoi', label: 'Trò chơi', icon: 'game', tab: 1 },
     { id: 'exams', label: 'Đề thi', icon: 'exam' },
     { id: 'taode', label: 'Tạo đề, trộn đề', icon: 'tron' },
     { id: 'thanhtich', label: 'Thành tích', icon: 'star' },
-    { id: 'rank', label: 'Xếp hạng tuần', icon: 'trophy', member: true },
+    { id: 'rank', label: 'Bảng đua', icon: 'trophy' },
     { id: 'docs', label: 'Tài liệu', icon: 'folder' },
     { id: 'tools', label: 'Tiện ích', icon: 'tools' },
     { id: 'account', label: 'Tài khoản', icon: 'user' },
@@ -248,7 +250,7 @@
     { id: 'quanli', label: 'Quản trị', icon: 'shield', ql: true },
     { id: 'admin', label: 'Quản trị', icon: 'shield', admin: true }
   ];
-  function navOk(n) { return (!n.admin || App.isAdmin()) && (!n.ql || (App.user && App.user.admin && App.store.mode === 'cloud')) && (!n.gv || App.laGv()) && (!n.member || !App.isGuest()); }
+  function navOk(n) { return (!n.admin || App.isAdmin()) && (!n.ql || (App.user && App.user.admin && App.store.mode === 'cloud')) && (!n.gv || App.laGv()) && (!n.member || !App.isGuest()) && (!n.hsinh || (App.store.mode === 'cloud' && !App.user.gv)) && (n.id !== 'rank' || App.cloudOn()); }
   function renderShell(root) {
     var u = App.user, g = App.isGuest(), dn = App.server || App.cloudOn();
     var ten = u.fullname === 'Bạn học' && g ? 'Khách' : u.fullname;

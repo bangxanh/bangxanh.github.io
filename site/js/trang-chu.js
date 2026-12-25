@@ -67,6 +67,7 @@
         '<div class="bang-nut">' + (tiep ? '<a class="btn chalk lg" href="#bai/' + esc(tiep.x.id) + '">' + icon('book') + (tiep.dang ? 'Học tiếp bài này' : 'Vào bài học') + '</a>' : '<a class="btn chalk lg" href="#learn">Chọn môn khác</a>') +
         '<button class="btn vien lg" id="muoi">' + icon(xongHN ? 'check' : 'quiz') + (xongHN ? 'Làm lại 10 câu hôm nay' : '10 câu ' + esc(App.subjShort(sm, g)) + ' hôm nay') + '</button></div></div>' + vienPhan() + '</section>';
       h += '<nav class="chon-lop" aria-label="Chọn lớp">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) { return '<button class="' + (x === g ? 'on' : '') + '" data-lop="' + x + '"' + (x === g ? ' aria-current="true"' : '') + '><span>Lớp </span>' + x + '</button>'; }).join('') + '</nav>';
+      if (!App.laGv()) h += '<div class="cols nha-viec"><section class="card" id="nha-nv"></section><section class="card dm-nha"><div class="card-head"><h2>Đề mới hôm nay</h2><a class="linkish" href="#demoi">Đề các ngày trước</a></div><p class="muted">Lớp ' + g + ', ra đúng phần đã học trên lớp, có lời giải.</p><div class="dm-nut">' + App.DeMoi.monCua(g).map(function (s) { var t = App.DeMoi.ten(App.ngayKey(Date.now()), g, s), r = (tt ? tt.res : []).filter(function (x) { return x.title === t; }).reduce(function (a, x) { return Math.max(a, x.score || 0); }, -1); return '<button data-dm="' + s + '" style="--c:' + App.SUBJ_COLOR[s] + '"><b>' + esc(App.subjShort(s, g)) + '</b><small>' + (r >= 0 ? 'được ' + U.num(r, 1) + ' điểm' : 'chưa làm') + '</small></button>'; }).join('') + '</div></section></div>';
       h += '<section><h2 class="muc">Sách vở lớp ' + g + '</h2><div class="ke-vo">' + App.SUBJ_KEYS.filter(function (s) { return ((D.curriculum[String(g)] || {})[s] || []).length; }).map(function (s) {
         var ds = (idx.search || []).filter(function (y) { return y.g === g && y.s === s; }), xong = ds.filter(function (y) { return App.isLessonDone(y.id); }).length;
         return '<button class="vo" data-mon="' + s + '" style="--c:' + MAU[s] + '"><span class="nhan-vo"><b>' + esc(App.subjShort(s, g)) + '</b><span>' + esc(App.subjDesc(s, g).replace(/ · /g, ', ')) + '</span></span><span class="vo-chan"><span>' + (xong ? 'Đã học ' + xong + '/' + ds.length + ' bài' : ds.length + ' bài học') + '</span><span class="bar"><i style="width:' + (ds.length ? Math.round(xong / ds.length * 100) : 0) + '%"></i></span></span></button>';
@@ -98,6 +99,8 @@
     U.$$('[data-dangki]', main).forEach(function (b) { b.onclick = function () { App.showAuth('reg', 'hs'); }; });
     var m = U.$('#muoi', main); if (m) m.onclick = function () { m.disabled = true; App.muoiCau(g).catch(App.fail).then(function () { m.disabled = false; }); };
     if (App.NamMoi) App.NamMoi.noi(main);
+    if (U.$('#nha-nv', main)) App.oNhiemVu(U.$('#nha-nv', main), tt || { res: [], prog: [] });
+    U.$$('[data-dm]', main).forEach(function (b) { b.onclick = async function () { b.disabled = true; try { await App.lamDeMoi(App.ngayKey(Date.now()), g, b.getAttribute('data-dm'), false); } catch (e) { App.fail(e); } b.disabled = false; }; });
     App.fillFeed(U.$('#feed-home', main), 5); App.oNhaLop(U.$('#nha-lop', main));
   };
   function deThi(exams, g) {

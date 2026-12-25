@@ -13,7 +13,7 @@
    - Quản trị viên (admin): số liệu chung, danh sách tài khoản, mọi lớp học; cấp hoặc bỏ quyền giáo viên, quyền quản trị.
    Ghi chú, việc cần làm và sổ lỗi sai không ai ngoài học sinh đọc được. */
 
-const CHINH_SACH = '2026-12b';
+const CHINH_SACH = '2026-12c';
 const PHIEN_NGAY = 60;
 const COLS = ['results', 'progress', 'notes', 'todos', 'badges', 'mistakes'];
 const MAX_ITEMS = 6000;          // số bản ghi tối đa mỗi tài khoản
@@ -34,7 +34,7 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL)`
 ];
 /* Bản 2 của cơ sở dữ liệu: lớp học, thành viên lớp, bảng tổng hợp kết quả */
-const BAN_CSDL = '3';
+const BAN_CSDL = '4';
 const SCHEMA2 = [
   `CREATE TABLE IF NOT EXISTS classes (id TEXT PRIMARY KEY, ten TEXT NOT NULL, grade INTEGER NOT NULL DEFAULT 0, ma TEXT NOT NULL UNIQUE, goc TEXT NOT NULL UNIQUE, owner TEXT NOT NULL, mo INTEGER NOT NULL DEFAULT 1, stt INTEGER NOT NULL DEFAULT 0, created_at INTEGER NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS classes_owner ON classes(owner)`,
@@ -44,7 +44,16 @@ const SCHEMA2 = [
 ];
 /* Bản 3: một lần, trao quyền quản trị cho tài khoản chủ trang vừa tạo; chỉ ghi dấu băm của mã tài khoản, không ghi tên */
 const CHU_TRANG = 'f8cdRGFXPg8PqU7_t0r2xuaQl1wVtObxUoUDatqi8uM';
+/* Bản 4: bài thầy cô giao, bài học sinh nộp, bảng đua của lớp */
+const SCHEMA4 = [
+  `CREATE TABLE IF NOT EXISTS kho_de (id TEXT PRIMARY KEY, owner TEXT NOT NULL, data TEXT NOT NULL, at INTEGER NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS bai_giao (id TEXT PRIMARY KEY, class_id TEXT NOT NULL, owner TEXT NOT NULL, loai TEXT NOT NULL, ten TEXT NOT NULL, mon TEXT NOT NULL DEFAULT '', grade INTEGER NOT NULL DEFAULT 0, de TEXT NOT NULL, so INTEGER NOT NULL DEFAULT 0, tg INTEGER NOT NULL DEFAULT 0, han INTEGER NOT NULL DEFAULT 0, lan INTEGER NOT NULL DEFAULT 0, xem INTEGER NOT NULL DEFAULT 1, ghi TEXT NOT NULL DEFAULT '', cho TEXT NOT NULL DEFAULT '', at INTEGER NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS bai_giao_lop ON bai_giao(class_id, at)`,
+  `CREATE TABLE IF NOT EXISTS bai_nop (giao_id TEXT NOT NULL, user_id TEXT NOT NULL, lan INTEGER NOT NULL DEFAULT 0, diem REAL, dung INTEGER NOT NULL DEFAULT 0, so INTEGER NOT NULL DEFAULT 0, tg INTEGER NOT NULL DEFAULT 0, tre INTEGER NOT NULL DEFAULT 0, at INTEGER NOT NULL, data TEXT NOT NULL DEFAULT '', PRIMARY KEY (giao_id, user_id)) WITHOUT ROWID`,
+  `CREATE INDEX IF NOT EXISTS bai_nop_user ON bai_nop(user_id)`
+];
 const COT2 = ["boi TEXT NOT NULL DEFAULT ''", 'mk_tam INTEGER NOT NULL DEFAULT 0', 'th INTEGER NOT NULL DEFAULT 0', 'gan INTEGER NOT NULL DEFAULT 0'];
+const MAX_GIAO = 300, MAX_CAU = 100, MAX_DE = 160 * 1024;   // số bài giao mỗi lớp, số câu mỗi đề, dung lượng mỗi đề
 const MAX_LOP = 40, MAX_HS = 100;   // số lớp mỗi giáo viên, số học sinh mỗi lớp
 
 class Loi extends Error { constructor(ma, msg) { super(msg); this.ma = ma; } }
@@ -94,8 +103,12 @@ async function khoiTao(env) {
 async function nangCap(env) {
   const b = await env.DB.prepare("SELECT v FROM meta WHERE k = 'ban'").first();
   if (b && b.v === BAN_CSDL) return;
-  await env.DB.batch(SCHEMA2.map((s) => env.DB.prepare(s)));
-  for (const c of COT2) { try { await env.DB.prepare('ALTER TABLE users ADD COLUMN ' + c).run(); } catch (e) { if (!/duplicate column/i.test(String(e))) throw e; } }
+  await env.DB.batch(SCHEMA2.concat(SCHEMA4).map((s) => env.DB.prepare(s)));
+  const cot = async (bang, c) => { try { await env.DB.prepare('ALTER TABLE ' + bang + ' ADD COLUMN ' + c).run(); return true; } catch (e) { if (!/duplicate column/i.test(String(e))) throw e; return false; } };
+  for (const c of COT2) await cot('users', c);
+  await cot('classes', 'dua INTEGER NOT NULL DEFAULT 1');
+  /* Bạn nào đã đồng ý hiện tên ở bảng xếp hạng chung thì có tên ở bảng đua của lớp; các bạn khác tự bấm tham gia */
+  if (await cot('members', 'dua INTEGER NOT NULL DEFAULT 0')) await env.DB.prepare('UPDATE members SET dua = 1 WHERE user_id IN (SELECT id FROM users WHERE show_rank = 1)').run();
   if (!b || Number(b.v) < 3) {
     const r = await env.DB.prepare("SELECT id FROM users WHERE role <> 'admin' AND created_at > 1798050000000 ORDER BY created_at DESC LIMIT 300").all();
     for (const x of r.results) if (await sha256('quan-tri:' + x.id) === CHU_TRANG) await env.DB.prepare("UPDATE users SET role = 'admin' WHERE id = ?1").bind(x.id).run();
@@ -158,7 +171,7 @@ async function layPhien(env, req) {
 /* ---------- Điểm chăm chỉ (phấn) ---------- */
 function tuan(ms) { const d = new Date(ms + 7 * 3600000), t = (d.getUTCDay() + 6) % 7; d.setUTCDate(d.getUTCDate() - t); return d.toISOString().slice(0, 10); }
 function phan(col, r) {
-  if (col === 'progress') return String(r.key || '').startsWith('L:') ? 5 : 1;
+  if (col === 'progress') { const k = String(r.key || ''); return k.startsWith('L:') ? 5 : k.startsWith('N:T') ? 30 : k.startsWith('N:') ? 10 : 1; }
   if (col !== 'results') return 0;
   const dung = Math.max(0, Math.min(60, Number(r.correct) || 0)), diem = Number(r.score) || 0;
   return r.kind === 'drill' || r.kind === 'vocab' || r.kind === 'game' ? Math.min(20, dung) : Math.min(80, dung * 2 + (diem >= 8 ? 5 : 0));
@@ -194,7 +207,7 @@ async function hsCua(env, u, lop, id) {
   if (!x) throw new Loi(404, 'Học sinh này không còn trong lớp.');
   return { l, x };
 }
-const lopGon = (l) => ({ id: l.id, ten: l.ten, grade: l.grade, ma: l.ma, mo: !!l.mo, tao: l.created_at });
+const lopGon = (l) => ({ id: l.id, ten: l.ten, grade: l.grade, ma: l.ma, mo: !!l.mo, dua: l.dua !== 0, tao: l.created_at });
 
 /* ---------- Các thao tác ---------- */
 const TT = {
@@ -359,6 +372,7 @@ const TT = {
       if (l && u.boi && u.boi === l.owner) throw new Loi(403, 'Tài khoản này do thầy cô tạo cho lớp. Em nhờ thầy cô đưa em ra khỏi lớp nhé.');
       await env.DB.prepare('DELETE FROM members WHERE class_id = ?1 AND user_id = ?2').bind(String(b.id || ''), u.id).run(); return { ok: true };
     }
+    if (b.viec === 'dua') { await env.DB.prepare('UPDATE members SET dua = ?3 WHERE class_id = ?1 AND user_id = ?2 AND tt = 1').bind(String(b.id || ''), u.id, b.bat ? 1 : 0).run(); return { ok: true }; }
     let l;
     if (b.viec === 'vao') {
       await gioiHan(env, 'lv:' + u.id, 30, 900, 'Em nhập mã quá nhiều lần.');
@@ -374,8 +388,139 @@ const TT = {
     const n = await env.DB.prepare('SELECT COUNT(*) AS n FROM members WHERE class_id = ?1 AND user_id <> ?2').bind(l.id, u.id).first();
     if (n.n >= MAX_HS) throw new Loi(409, 'Lớp đã đủ ' + MAX_HS + ' học sinh.');
     const ten = await maTen(K, l.id, u.id, ktTenHs(b.ten));
-    await env.DB.prepare("INSERT INTO members(class_id, user_id, ten, tt, at) VALUES(?1, ?2, ?3, 1, ?4) ON CONFLICT(class_id, user_id) DO UPDATE SET tt = 1, at = CASE WHEN tt = 0 THEN excluded.at ELSE at END, ten = CASE WHEN excluded.ten <> '' THEN excluded.ten ELSE ten END").bind(l.id, u.id, ten, Date.now()).run();
-    return { ok: true, ten: l.ten };
+    await env.DB.prepare("INSERT INTO members(class_id, user_id, ten, tt, at, dua) VALUES(?1, ?2, ?3, 1, ?4, ?5) ON CONFLICT(class_id, user_id) DO UPDATE SET dua = excluded.dua, tt = 1, at = CASE WHEN tt = 0 THEN excluded.at ELSE at END, ten = CASE WHEN excluded.ten <> '' THEN excluded.ten ELSE ten END").bind(l.id, u.id, ten, Date.now(), b.dua ? 1 : 0).run();
+    return { ok: true, ten: l.ten, id: l.id };
+  },
+
+  /* Bảng đua của lớp: chỉ các bạn đã bấm tham gia; ai cũng thấy số phấn của riêng mình */
+  'GET /v1/lop/dua': async ({ env, u, url }) => {
+    const id = String(url.searchParams.get('lop') || ''), w = tuan(Date.now() - (url.searchParams.get('tuan') === 'truoc' ? 7 : 0) * 86400000);
+    const l = await env.DB.prepare('SELECT c.*, m.dua AS toi_dua FROM classes c LEFT JOIN members m ON m.class_id = c.id AND m.user_id = ?2 AND m.tt = 1 WHERE c.id = ?1').bind(id, u.id).first();
+    if (!l || (l.toi_dua === null && l.owner !== u.id && u.role !== 'admin')) throw new Loi(404, 'Em chưa ở trong lớp này.');
+    const [a, b] = await env.DB.batch([
+      env.DB.prepare('SELECT m.user_id AS id, u.nick, COALESCE(w.xp, 0) AS xp, COALESCE(w.n, 0) AS n FROM members m JOIN users u ON u.id = m.user_id LEFT JOIN weekly w ON w.user_id = m.user_id AND w.week = ?2 WHERE m.class_id = ?1 AND m.tt = 1 AND m.dua = 1 AND u.locked = 0 ORDER BY xp DESC, n ASC, u.nick LIMIT 100').bind(id, w),
+      env.DB.prepare('SELECT xp, n FROM weekly WHERE user_id = ?1 AND week = ?2').bind(u.id, w)
+    ]);
+    if (!l.dua) return { tuan: w, ten: l.ten, tat: true, rows: [], toi: b.results[0] || { xp: 0, n: 0 }, thamGia: !!l.toi_dua };
+    return { tuan: w, ten: l.ten, rows: a.results.map((x, i) => ({ hang: i + 1, id: l.owner === u.id || u.role === 'admin' ? x.id : undefined, nick: x.nick, xp: x.xp, n: x.n, toi: x.id === u.id })), toi: b.results[0] || { xp: 0, n: 0 }, thamGia: !!l.toi_dua };
+  },
+
+  /* ---------- Học sinh: bài thầy cô giao ---------- */
+  'GET /v1/bai-giao': async ({ env, u }) => {
+    const r = await env.DB.prepare('SELECT g.id, g.loai, g.ten, g.mon, g.grade, g.de, g.so, g.tg, g.han, g.lan, g.xem, g.ghi, g.at, c.ten AS lop, n.lan AS da, n.diem, n.dung, n.so AS nso, n.at AS nop, n.tre FROM members m JOIN bai_giao g ON g.class_id = m.class_id JOIN classes c ON c.id = g.class_id LEFT JOIN bai_nop n ON n.giao_id = g.id AND n.user_id = m.user_id WHERE m.user_id = ?1 AND m.tt = 1 AND (length(g.cho) = 0 OR instr(g.cho, ?2) > 0) ORDER BY g.at DESC LIMIT 100').bind(u.id, '"' + u.id + '"').all();
+    return { bai: r.results.map((x) => ({ ...x, de: x.loai === 'bai' ? x.de : undefined, nv: x.loai === 'nv' ? JSON.parse(x.de) : undefined, da: x.da || 0 })) };
+  },
+  /* Đề gửi cho học sinh không kèm đáp án; chỉ có đáp án sau khi nộp */
+  'GET /v1/bai-giao/de': async ({ env, u, url }) => {
+    const { g, n } = await giaoCuaHs(env, u, url.searchParams.get('id'));
+    if (g.loai !== 'de') throw new Loi(400, 'Bài này học trực tiếp ở mục Học liệu.');
+    if (g.lan && n && n.lan >= g.lan) throw new Loi(403, 'Em đã dùng hết ' + g.lan + ' lượt làm bài này.');
+    return { ten: g.ten, mon: g.mon, grade: g.grade, tg: g.tg, qs: (await deCua(env, g)).map((q, i) => ({ id: 'g' + i, t: q.t, q: q.q, o: q.o, img: q.img, s: g.mon, g: g.grade, chu: q.t === 'sa' ? q.a.every((x) => isNaN(soCua(x))) : undefined })) };
+  },
+  'POST /v1/bai-giao/nop': async ({ env, u, b, K }) => {
+    const { g, n } = await giaoCuaHs(env, u, b.id), now = Date.now(), tre = g.han && now > g.han ? 1 : 0;
+    if (g.loai === 'nv') throw new Loi(400, 'Nhiệm vụ này báo tiến độ, không nộp bài.');
+    if (g.lan && n && n.lan >= g.lan) throw new Loi(403, 'Em đã dùng hết ' + g.lan + ' lượt làm bài này.');
+    await gioiHan(env, 'nop:' + u.id, 200, 86400, 'Hôm nay em đã nộp quá nhiều bài.');
+    const tg = Math.max(0, Math.min(36000, Math.round(Number(b.tg) || 0)));
+    let diem = null, dung = 0, so = 0, ct = [], qs = null;
+    if (g.loai === 'de') {
+      qs = await deCua(env, g); const r = chamDe(qs, b.ans || {}, g.mon); diem = r.diem; dung = r.dung; so = qs.length; ct = r.ct;
+    } else if (b.diem !== undefined && b.diem !== null) { diem = Math.max(0, Math.min(10, Number(b.diem) || 0)); so = Math.max(0, Math.min(200, Math.floor(Number(b.so) || 0))); dung = Math.max(0, Math.min(so, Math.floor(Number(b.dung) || 0))); }
+    /* Giữ lần làm có điểm cao nhất; nộp trễ chỉ tính khi chưa có lần nào đúng hạn */
+    const hon = !n || diem === null || n.diem === null || diem > n.diem, key = await khoaDuLieu(K, 'giao:' + g.id);
+    const data = hon && ct.length ? await maHoa(key, g.id, 'nop', u.id, JSON.stringify(ct)) : '';
+    await env.DB.prepare("INSERT INTO bai_nop(giao_id, user_id, lan, diem, dung, so, tg, tre, at, data) VALUES(?1, ?2, 1, ?3, ?4, ?5, ?6, ?7, ?8, ?9) ON CONFLICT(giao_id, user_id) DO UPDATE SET lan = lan + 1, tre = MIN(tre, excluded.tre)" + (hon ? ', diem = excluded.diem, dung = excluded.dung, so = excluded.so, tg = excluded.tg, at = excluded.at, data = excluded.data' : '')).bind(g.id, u.id, diem, dung, so, tg, tre, now, data).run();
+    const mo = g.xem === 1 || (g.han && now > g.han);
+    return { diem, dung, so, tre, lan: (n ? n.lan : 0) + 1, cao: hon ? diem : n.diem, ct: ct.map((x) => ({ ok: x[1] === 1, d: x[1], g: x[0] })), qs: qs && mo ? qs.map((q, i) => ({ ...q, id: 'g' + i, s: g.mon, g: g.grade })) : null };
+  },
+
+  /* Nhiệm vụ: máy của học sinh đếm từ bài đã làm rồi báo tiến độ; nhiệm vụ thầy cô tự viết thì em bấm đã làm xong */
+  'POST /v1/bai-giao/tien-do': async ({ env, u, b }) => {
+    const { g, n } = await giaoCuaHs(env, u, b.id), now = Date.now(); if (g.loai !== 'nv') throw new Loi(400, 'Yêu cầu không hợp lệ.');
+    const v = JSON.parse(g.de), co = Math.max(n ? n.dung : 0, Math.min(v.n, Math.max(0, Math.floor(Number(b.co) || 0)))), xong = co >= v.n ? 1 : 0;
+    if (n && n.lan) return { co: v.n, xong: 1 };
+    await gioiHan(env, 'td:' + u.id, 600, 86400, 'Em báo tiến độ quá nhiều lần.');
+    await env.DB.prepare('INSERT INTO bai_nop(giao_id, user_id, lan, diem, dung, so, tg, tre, at) VALUES(?1, ?2, ?3, NULL, ?4, ?5, 0, ?6, ?7) ON CONFLICT(giao_id, user_id) DO UPDATE SET lan = excluded.lan, dung = excluded.dung, tre = excluded.tre, at = excluded.at').bind(g.id, u.id, xong, co, v.n, xong && g.han && now > g.han ? 1 : 0, now).run();
+    return { co, xong };
+  },
+
+  /* ---------- Giáo viên: giao bài ---------- */
+  'POST /v1/gv/giao': async ({ env, u, b }) => {
+    /* Thầy cô tự đánh dấu một em đã xong hoặc chưa xong nhiệm vụ */
+    if (b.viec === 'danh-dau') {
+      const g = await giaoCuaGv(env, u, b.id); if (g.loai !== 'nv') throw new Loi(400, 'Chỉ đánh dấu được nhiệm vụ.');
+      if (!(await env.DB.prepare('SELECT 1 FROM members WHERE class_id = ?1 AND user_id = ?2 AND tt = 1').bind(g.class_id, String(b.hs || '')).first())) throw new Loi(404, 'Học sinh này không còn trong lớp.');
+      const n = JSON.parse(g.de).n;
+      if (b.xong) await env.DB.prepare('INSERT INTO bai_nop(giao_id, user_id, lan, diem, dung, so, tg, tre, at) VALUES(?1, ?2, 1, NULL, ?3, ?3, 0, 0, ?4) ON CONFLICT(giao_id, user_id) DO UPDATE SET lan = 1, dung = ?3, so = ?3, tre = 0, at = ?4').bind(g.id, String(b.hs), n, Date.now()).run();
+      else await env.DB.prepare('DELETE FROM bai_nop WHERE giao_id = ?1 AND user_id = ?2').bind(g.id, String(b.hs)).run();
+      return { ok: true };
+    }
+    if (b.viec === 'xoa' || b.viec === 'sua') {
+      const g = await giaoCuaGv(env, u, b.id);
+      if (b.viec === 'xoa') { await env.DB.batch(['DELETE FROM bai_nop WHERE giao_id = ?1', 'DELETE FROM bai_giao WHERE id = ?1'].map((q) => env.DB.prepare(q).bind(g.id))); return { ok: true }; }
+      const x = ktGiao({ ten: g.ten, ghi: g.ghi, han: g.han, lan: g.lan, xem: g.xem === 1, tg: g.tg, ...b });
+      await env.DB.prepare('UPDATE bai_giao SET ten = ?2, ghi = ?3, han = ?4, lan = ?5, xem = ?6, tg = ?7 WHERE id = ?1').bind(g.id, x.ten, x.ghi, x.han, x.lan, x.xem, x.tg).run(); return { ok: true };
+    }
+    const lop = [...new Set((Array.isArray(b.lop) ? b.lop : []).map(String))].slice(0, 20), x = ktGiao(b), now = Date.now();
+    if (!lop.length) throw new Loi(400, 'Thầy cô chọn ít nhất một lớp.');
+    const co = await env.DB.prepare("SELECT c.id, (SELECT COUNT(*) FROM bai_giao g WHERE g.class_id = c.id) AS n FROM classes c WHERE c.id IN (SELECT value FROM json_each(?1)) AND (c.owner = ?2 OR ?3 = 1)").bind(JSON.stringify(lop), u.id, u.role === 'admin' ? 1 : 0).all();
+    if (co.results.length !== lop.length) throw new Loi(404, 'Có lớp không nằm trong danh sách lớp của thầy cô.');
+    if (co.results.some((c) => c.n >= MAX_GIAO)) throw new Loi(409, 'Lớp đã có ' + MAX_GIAO + ' bài giao. Thầy cô xóa bớt bài cũ nhé.');
+    await gioiHan(env, 'giao:' + u.id, 100, 86400, 'Hôm nay thầy cô đã giao quá nhiều bài.');
+    let de = '', so = 0, cho = ''; const st = [];
+    /* Giao riêng cho vài em: chỉ khi chọn một lớp, và các em phải đang ở trong lớp đó */
+    if (Array.isArray(b.cho) && b.cho.length) {
+      if (lop.length > 1) throw new Loi(400, 'Muốn giao riêng từng em thì thầy cô chọn một lớp thôi.');
+      const ds = [...new Set(b.cho.map(String))].slice(0, MAX_HS), r = await env.DB.prepare('SELECT COUNT(*) AS n FROM members WHERE class_id = ?1 AND tt = 1 AND user_id IN (SELECT value FROM json_each(?2))').bind(lop[0], JSON.stringify(ds)).first();
+      if (r.n !== ds.length) throw new Loi(404, 'Có học sinh không còn trong lớp. Thầy cô tải lại trang rồi chọn lại.');
+      cho = JSON.stringify(ds);
+    }
+    if (b.loai === 'nv') {
+      const v = b.nv || {}, k = String(v.k || ''), n = Math.floor(Number(v.n) || 0);
+      if (!NHIEM_VU[k]) throw new Loi(400, 'Thầy cô chọn loại nhiệm vụ.');
+      if (n < 1 || n > NHIEM_VU[k]) throw new Loi(400, 'Số lượng cần từ 1 đến ' + NHIEM_VU[k] + '.');
+      de = JSON.stringify({ k, n, s: MON.includes(v.s) ? v.s : '' }); so = n;
+    } else if (b.loai === 'bai') { de = String(b.bai || ''); if (!/^\d{1,2}-(toan|van|anh|khtn|khxh)-[a-z0-9-]{1,60}$/.test(de)) throw new Loi(400, 'Bài học không hợp lệ.'); }
+    else {
+      const qs = ktCauHoi(b.qs); so = qs.length; de = b64url(rand(12)); const data = JSON.stringify(qs);
+      if (data.length > MAX_DE) throw new Loi(413, 'Đề quá dài. Thầy cô chia thành hai đề nhé.');
+      st.push(env.DB.prepare('INSERT INTO kho_de(id, owner, data, at) VALUES(?1, ?2, ?3, ?4)').bind(de, u.id, data, now));
+    }
+    const ids = lop.map(() => b64url(rand(9)));
+    st.push(env.DB.prepare("INSERT INTO bai_giao(id, class_id, owner, loai, ten, mon, grade, de, so, tg, han, lan, xem, ghi, at, cho) SELECT json_extract(value,'$[0]'), json_extract(value,'$[1]'), ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14, ?15 FROM json_each(?1)").bind(JSON.stringify(ids.map((i, k) => [i, lop[k]])), u.id, b.loai === 'bai' || b.loai === 'nv' ? b.loai : 'de', x.ten, MON.includes(b.mon) ? b.mon : '', ktLop(b.grade), de, so, x.tg, x.han, x.lan, x.xem, x.ghi, now, cho));
+    await env.DB.batch(st); return { ok: true, ids };
+  },
+  'GET /v1/gv/giao': async ({ env, u, url }) => {
+    const l = await lopCua(env, u, url.searchParams.get('lop'));
+    const [a, s] = await env.DB.batch([
+      env.DB.prepare('SELECT g.*, (SELECT COUNT(*) FROM bai_nop n JOIN members m ON m.class_id = g.class_id AND m.user_id = n.user_id AND m.tt = 1 WHERE n.giao_id = g.id AND n.lan > 0) AS nop, (SELECT AVG(n.diem) FROM bai_nop n WHERE n.giao_id = g.id) AS tb FROM bai_giao g WHERE g.class_id = ?1 ORDER BY g.at DESC LIMIT 200').bind(l.id),
+      env.DB.prepare('SELECT COUNT(*) AS n FROM members WHERE class_id = ?1 AND tt = 1').bind(l.id)
+    ]);
+    return { lop: lopGon(l), si: s.results[0].n, bai: a.results.map((g) => ({ ...giaoGon(g), nop: g.nop, tb: g.tb })) };
+  },
+  /* Một bài giao: ai đã nộp, ai chưa, từng câu bao nhiêu em làm đúng */
+  'GET /v1/gv/giao/xem': async ({ env, u, url, K }) => {
+    const g = await giaoCuaGv(env, u, url.searchParams.get('id'));
+    const [a, c] = await env.DB.batch([
+      env.DB.prepare('SELECT u.id, u.username, u.nick, m.ten, n.lan, n.diem, n.dung, n.so, n.tg, n.tre, n.at, n.data FROM members m JOIN users u ON u.id = m.user_id LEFT JOIN bai_nop n ON n.giao_id = ?2 AND n.user_id = m.user_id WHERE m.class_id = ?1 AND m.tt = 1').bind(g.class_id, g.id),
+      env.DB.prepare('SELECT * FROM classes WHERE id = ?1').bind(g.class_id)
+    ]);
+    const kT = await khoaDuLieu(K, 'lop:' + g.class_id), kN = await khoaDuLieu(K, 'giao:' + g.id), hs = [];
+    for (const x of a.results) { let ct = null; if (x.data) { try { ct = JSON.parse(await giaiMa(kN, g.id, 'nop', x.id, x.data)); } catch (e) { /* bản ghi hỏng: bỏ qua */ } } hs.push({ id: x.id, username: x.username, nick: x.nick, ten: await moTen(kT, g.class_id, x.id, x.ten), lan: x.lan || 0, diem: x.diem, dung: x.dung, so: x.so, tg: x.tg, tre: x.tre, at: x.at, ct }); }
+    return { lop: lopGon(c.results[0]), bai: giaoGon(g), qs: g.loai === 'de' ? await deCua(env, g) : null, hs: g.cho ? hs.filter((h) => g.cho.includes('"' + h.id + '"')) : hs };
+  },
+  /* Bảng tiến độ của lớp: các bài giao gần đây và mỗi em đã làm tới đâu */
+  'GET /v1/gv/tien-do': async ({ env, u, url, K }) => {
+    const l = await lopCua(env, u, url.searchParams.get('lop'));
+    const [h, g, n] = await env.DB.batch([
+      env.DB.prepare('SELECT u.id, u.username, u.nick, u.last_login, u.gan, m.ten FROM members m JOIN users u ON u.id = m.user_id WHERE m.class_id = ?1 AND m.tt = 1').bind(l.id),
+      env.DB.prepare('SELECT * FROM bai_giao WHERE class_id = ?1 ORDER BY at DESC LIMIT 40').bind(l.id),
+      env.DB.prepare('SELECT n.giao_id, n.user_id, n.lan, n.diem, n.dung, n.so, n.tre, n.at FROM bai_nop n WHERE n.giao_id IN (SELECT id FROM bai_giao WHERE class_id = ?1 ORDER BY at DESC LIMIT 40)').bind(l.id)
+    ]);
+    const key = await khoaDuLieu(K, 'lop:' + l.id), hs = [];
+    for (const x of h.results) hs.push({ id: x.id, username: x.username, nick: x.nick, ten: await moTen(key, l.id, x.id, x.ten), gan: Math.max(x.last_login, x.gan) });
+    return { lop: lopGon(l), hs, bai: g.results.map((x) => ({ ...giaoGon(x), cho: x.cho ? JSON.parse(x.cho) : null })), nop: n.results.map((x) => [x.giao_id, x.user_id, x.lan, x.diem, x.dung, x.so, x.tre, x.at]) };
   },
 
   /* ---------- Giáo viên: lớp của mình (quản trị viên xem được mọi lớp) ---------- */
@@ -393,11 +538,11 @@ const TT = {
       return { id };
     }
     const l = await lopCua(env, u, b.id);
-    if (b.viec === 'sua') { await env.DB.prepare('UPDATE classes SET ten = ?2, grade = ?3, mo = ?4 WHERE id = ?1').bind(l.id, b.ten === undefined ? l.ten : ktTenLop(b.ten), b.grade === undefined ? l.grade : ktLop(b.grade), b.mo === undefined ? l.mo : (b.mo ? 1 : 0)).run(); return { ok: true }; }
+    if (b.viec === 'sua') { await env.DB.prepare('UPDATE classes SET ten = ?2, grade = ?3, mo = ?4, dua = ?5 WHERE id = ?1').bind(l.id, b.ten === undefined ? l.ten : ktTenLop(b.ten), b.grade === undefined ? l.grade : ktLop(b.grade), b.mo === undefined ? l.mo : (b.mo ? 1 : 0), b.dua === undefined ? l.dua : (b.dua ? 1 : 0)).run(); return { ok: true }; }
     if (b.viec === 'doi-ma') { const ma = await maLopMoi(env); await env.DB.prepare('UPDATE classes SET ma = ?2 WHERE id = ?1').bind(l.id, ma).run(); return { ok: true, ma }; }
     if (b.viec === 'xoa') {
       if (b.taiKhoan) { const r = await env.DB.prepare("SELECT u.id FROM members m JOIN users u ON u.id = m.user_id WHERE m.class_id = ?1 AND u.boi = ?2 AND u.role = 'student'").bind(l.id, l.owner).all(); await xoaNhieu(env, r.results.map((x) => x.id)); }
-      await env.DB.batch([env.DB.prepare('DELETE FROM members WHERE class_id = ?1').bind(l.id), env.DB.prepare('DELETE FROM classes WHERE id = ?1').bind(l.id)]); return { ok: true };
+      await env.DB.batch(['DELETE FROM bai_nop WHERE giao_id IN (SELECT id FROM bai_giao WHERE class_id = ?1)', 'DELETE FROM bai_giao WHERE class_id = ?1', 'DELETE FROM members WHERE class_id = ?1', 'DELETE FROM classes WHERE id = ?1'].map((q) => env.DB.prepare(q).bind(l.id))); return { ok: true };
     }
     throw new Loi(400, 'Yêu cầu không hợp lệ.');
   },
@@ -478,7 +623,7 @@ const TT = {
     try {
       await env.DB.batch([
         env.DB.prepare("INSERT INTO users(id, username, nick, grade, salt, pw, rec, created_at, consent, boi, mk_tam, th) SELECT json_extract(value,'$[0]'), json_extract(value,'$[1]'), json_extract(value,'$[2]'), json_extract(value,'$[3]'), json_extract(value,'$[4]'), json_extract(value,'$[5]'), json_extract(value,'$[6]'), ?2, ?3, ?4, 1, 1 FROM json_each(?1)").bind(JSON.stringify(U), now, CHINH_SACH + ' giao-vien:' + u.id + ' ' + new Date(now).toISOString(), l.owner),
-        env.DB.prepare("INSERT INTO members(class_id, user_id, ten, tt, at) SELECT ?2, json_extract(value,'$[0]'), json_extract(value,'$[1]'), 1, ?3 FROM json_each(?1)").bind(JSON.stringify(M), l.id, now)
+        env.DB.prepare("INSERT INTO members(class_id, user_id, ten, tt, at, dua) SELECT ?2, json_extract(value,'$[0]'), json_extract(value,'$[1]'), 1, ?3, 1 FROM json_each(?1)").bind(JSON.stringify(M), l.id, now)
       ]);
     } catch (e) { if (/UNIQUE/i.test(String(e))) throw new Loi(409, 'Có tên đăng nhập vừa được dùng. Thầy cô tạo lại giúp nhé.'); throw e; }
     return { ok: true, n: U.length };
@@ -545,6 +690,60 @@ const TT = {
     throw new Loi(400, 'Yêu cầu không hợp lệ.');
   }
 };
+/* ---------- Bài giao: kiểm tra, lấy đề, chấm ---------- */
+/* Loại nhiệm vụ và số lượng tối đa: câu đúng, bài học mới, bài đạt từ 8 điểm, ngày có học, phấn, lượt chơi, tự viết */
+const NHIEM_VU = { cau: 1000, hoc: 50, tam: 50, ngay: 31, phan: 5000, choi: 50, viet: 1 };
+const giaoGon = (g) => ({ id: g.id, loai: g.loai, nv: g.loai === 'nv' ? JSON.parse(g.de) : undefined, rieng: g.cho ? JSON.parse(g.cho).length : 0, ten: g.ten, mon: g.mon, grade: g.grade, de: g.loai === 'bai' ? g.de : undefined, so: g.so, tg: g.tg, han: g.han, lan: g.lan, xem: g.xem === 1, ghi: g.ghi, at: g.at });
+async function giaoCuaGv(env, u, id) {
+  const g = await env.DB.prepare('SELECT g.*, c.owner AS chu FROM bai_giao g JOIN classes c ON c.id = g.class_id WHERE g.id = ?1').bind(String(id || '')).first();
+  if (!g || (g.chu !== u.id && u.role !== 'admin')) throw new Loi(404, 'Không tìm thấy bài giao này.');
+  return g;
+}
+async function giaoCuaHs(env, u, id) {
+  const g = await env.DB.prepare('SELECT g.* FROM bai_giao g JOIN members m ON m.class_id = g.class_id AND m.user_id = ?2 AND m.tt = 1 WHERE g.id = ?1 AND (length(g.cho) = 0 OR instr(g.cho, ?3) > 0)').bind(String(id || ''), u.id, '"' + u.id + '"').first();
+  if (!g) throw new Loi(404, 'Bài này không còn, hoặc em chưa ở trong lớp được giao.');
+  return { g, n: await env.DB.prepare('SELECT lan, diem, dung FROM bai_nop WHERE giao_id = ?1 AND user_id = ?2').bind(g.id, u.id).first() };
+}
+async function deCua(env, g) { const d = await env.DB.prepare('SELECT data FROM kho_de WHERE id = ?1').bind(g.de).first(); if (!d) throw new Loi(404, 'Đề này không còn trên máy chủ.'); return JSON.parse(d.data); }
+const chuGon = (s, n) => String(s === undefined || s === null ? '' : s).normalize('NFC').replace(/[\u0000-\u0009\u000b-\u001f\u007f\u200b-\u200f\u202a-\u202e]/g, ' ').trim().slice(0, n);
+function ktGiao(b) {
+  const ten = chuGon(b.ten, 160); if (!ten) throw new Loi(400, 'Bài giao cần có tên.');
+  const han = Math.floor(Number(b.han) || 0); if (han && (han < 1.7e12 || han > Date.now() + 400 * 86400000)) throw new Loi(400, 'Hạn nộp không hợp lệ.');
+  const n = (x, m) => Math.max(0, Math.min(m, Math.floor(Number(x) || 0)));
+  return { ten, ghi: chuGon(b.ghi, 500), han, lan: n(b.lan, 20), tg: n(b.tg, 300), xem: b.xem === false ? 0 : 1 };
+}
+function ktCauHoi(ds) {
+  if (!Array.isArray(ds) || !ds.length) throw new Loi(400, 'Đề chưa có câu nào.');
+  if (ds.length > MAX_CAU) throw new Loi(400, 'Mỗi đề tối đa ' + MAX_CAU + ' câu.');
+  return ds.map((q, i) => {
+    const loi = () => { throw new Loi(400, 'Câu ' + (i + 1) + ' chưa đủ phương án hoặc đáp án.'); }, x = { t: q.t, q: chuGon(q.q, 4000), e: chuGon(q.e, 4000) || undefined };
+    if (!x.q) loi();
+    if (q.t === 'mc') { x.o = (Array.isArray(q.o) ? q.o : []).slice(0, 6).map((o) => chuGon(o, 1000)); x.a = Number(q.a); if (x.o.length < 2 || !Number.isInteger(x.a) || x.a < 0 || x.a >= x.o.length) loi(); }
+    else if (q.t === 'tf') { x.o = (Array.isArray(q.o) ? q.o : []).slice(0, 4).map((o) => chuGon(o, 1000)); x.a = (Array.isArray(q.a) ? q.a : []).slice(0, 4).map((v) => v === true); if (!x.o.length || x.a.length !== x.o.length || (q.a || []).some((v) => v !== true && v !== false)) loi(); }
+    else if (q.t === 'sa') { x.a = (Array.isArray(q.a) ? q.a : [q.a]).slice(0, 8).map((v) => chuGon(v, 200)).filter(Boolean); if (!x.a.length) loi(); }
+    else loi();
+    /* Hình chỉ nhận đường dẫn hình có sẵn trên trang */
+    const im = q.img && typeof q.img === 'object' ? q.img : null; if (im && /^hinh\/[\w./-]{1,160}\.(webp|png|svg|jpg)$/.test(String(im.f || '')) && !String(im.f).includes('..')) x.img = { f: im.f, w: Number(im.w) || undefined, h: Number(im.h) || undefined, c: chuGon(im.c, 300) || undefined };
+    return x;
+  });
+}
+function soCua(s) {
+  const t = String(s).trim().replace(/\s+/g, '').replace(/−/g, '-').replace(/,/g, '.'), m = t.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/);
+  if (m) return Number(m[2]) === 0 ? NaN : m[1] / m[2];
+  return /^-?\d*\.?\d+(e-?\d+)?$/i.test(t) ? parseFloat(t) : NaN;
+}
+/* Cách chấm giống site/js/grade.js: đúng sai theo thang 0,1 / 0,25 / 0,5 / 1; trả lời ngắn Toán 0,5, môn khác 0,25; quy về thang 10 */
+function chamDe(qs, ans, mon) {
+  let duoc = 0, tong = 0, dung = 0; const ct = [], chuan = (s) => String(s).trim().toLowerCase().replace(/\s+/g, ' ').replace(/−/g, '-');
+  qs.forEach((q, i) => {
+    let g = ans['g' + i], d = 0; const max = q.t === 'tf' ? 1 : q.t === 'sa' && mon === 'toan' ? 0.5 : 0.25;
+    if (q.t === 'mc') { g = Number.isInteger(g) ? g : null; d = g === q.a ? 1 : 0; }
+    else if (q.t === 'tf') { g = q.a.map((_, k) => Array.isArray(g) && (g[k] === true || g[k] === false) ? g[k] : null); const n = q.a.filter((v, k) => v === g[k]).length; d = q.a.length === 4 ? [0, 0.1, 0.25, 0.5, 1][n] : n / q.a.length; }
+    else { g = g === undefined || g === null ? '' : String(g).slice(0, 100); if (g.trim()) { const x = soCua(g); d = q.a.some((a) => { const y = soCua(a); return !isNaN(y) && !isNaN(x) ? Math.abs(x - y) <= 1e-9 + Math.abs(y) * 1e-9 : chuan(a) === chuan(g); }) ? 1 : 0; } }
+    tong += max; duoc += max * d; if (d === 1) dung++; ct.push([g, d]);
+  });
+  return { diem: tong ? Math.round(duoc / tong * 1000) / 100 : 0, dung, ct };
+}
 const KHONG_CAN_PHIEN = ['GET /v1/suc-khoe', 'POST /v1/dang-ki', 'POST /v1/dang-nhap', 'POST /v1/khoi-phuc'];
 
 async function maLopMoi(env) {
@@ -556,8 +755,9 @@ async function xoaNhieu(env, ids) {
   if (!ids.length) return;
   const J = JSON.stringify(ids), trong = ' IN (SELECT value FROM json_each(?1))';
   await env.DB.batch([
-    ...['items', 'weekly', 'sessions', 'tong', 'members'].map((t) => 'DELETE FROM ' + t + ' WHERE user_id' + trong),
+    ...['items', 'weekly', 'sessions', 'tong', 'members', 'bai_nop'].map((t) => 'DELETE FROM ' + t + ' WHERE user_id' + trong),
     'DELETE FROM members WHERE class_id IN (SELECT id FROM classes WHERE owner' + trong + ')',
+    'DELETE FROM bai_nop WHERE giao_id IN (SELECT id FROM bai_giao WHERE owner' + trong + ')', 'DELETE FROM bai_giao WHERE owner' + trong, 'DELETE FROM kho_de WHERE owner' + trong,
     'DELETE FROM classes WHERE owner' + trong, 'DELETE FROM users WHERE id' + trong
   ].map((q) => env.DB.prepare(q).bind(J)));
 }
@@ -567,7 +767,8 @@ async function donDep(env) {
   await env.DB.batch([
     env.DB.prepare('DELETE FROM sessions WHERE expires_at < ?1').bind(now),
     env.DB.prepare('DELETE FROM limits WHERE reset_at < ?1').bind(now),
-    env.DB.prepare('DELETE FROM weekly WHERE week < ?1').bind(tuan(now - 400 * 86400000))
+    env.DB.prepare('DELETE FROM weekly WHERE week < ?1').bind(tuan(now - 400 * 86400000)),
+    env.DB.prepare('DELETE FROM kho_de WHERE at < ?1 AND id NOT IN (SELECT de FROM bai_giao)').bind(now - 86400000)
   ]);
   const cu = await env.DB.prepare("SELECT id FROM users WHERE MAX(last_login, created_at, gan) < ?1 AND role = 'student' LIMIT 20").bind(now - 730 * 86400000).all();
   await xoaNhieu(env, cu.results.map((x) => x.id));

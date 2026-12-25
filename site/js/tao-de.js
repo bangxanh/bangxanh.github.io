@@ -121,7 +121,7 @@
         [['cau', 'Trộn thứ tự câu trong từng phần'], ['pa', 'Trộn phương án A, B, C, D'], ['y', 'Trộn các ý a, b, c, d của câu Đúng/Sai'], ['giai', 'Kèm lời giải từng mã đề']].map(function (c) { return '<label class="check"><input type="checkbox" data-x="' + c[0] + '"' + (X[c[0]] ? ' checked' : '') + '> ' + c[1] + '</label>'; }).join('') +
         (thieu ? '<p class="callout warn">Còn ' + thieu + ' câu chưa có đáp án. Bấm Sửa ở câu đó để điền.</p>' : '') +
         '<button class="btn primary block lg" id="x-word"' + (de.qs.length ? '' : ' disabled') + '>' + icon('download') + 'Tải Word và đáp án</button><button class="btn ghost block" id="x-in"' + (de.qs.length ? '' : ' disabled') + '>' + icon('file') + 'In hoặc lưu PDF</button></section>' +
-        '<section class="card"><h2>Giao cho học sinh</h2><p class="muted small">Học sinh mở đường dẫn là làm được ngay trên điện thoại, chấm điểm và chữa bài tự động.</p><button class="btn primary block" id="x-link"' + (de.qs.length ? '' : ' disabled') + '>' + icon('share') + 'Lấy đường dẫn làm online</button><div class="row-gap"><button class="btn ghost" id="x-thu"' + (de.qs.length ? '' : ' disabled') + '>' + icon('play') + 'Làm thử</button><button class="btn ghost" id="x-luu"' + (de.qs.length ? '' : ' disabled') + '>' + icon('folder') + 'Lưu đề</button></div></section></aside></div>';
+        '<section class="card"><h2>Giao cho học sinh</h2>' + (App.laGv() ? '<button class="btn primary block" id="x-giao"' + (de.qs.length ? '' : ' disabled') + '>' + icon('users') + 'Giao cho lớp của tôi</button><p class="muted small">Hoặc gửi đường dẫn, học sinh không cần tài khoản:</p>' : '<p class="muted small">Học sinh mở đường dẫn là làm được ngay trên điện thoại, chấm điểm và chữa bài tự động.</p>') + '<button class="btn ' + (App.laGv() ? 'ghost' : 'primary') + ' block" id="x-link"' + (de.qs.length ? '' : ' disabled') + '>' + icon('share') + 'Lấy đường dẫn làm online</button><div class="row-gap"><button class="btn ghost" id="x-thu"' + (de.qs.length ? '' : ' disabled') + '>' + icon('play') + 'Làm thử</button><button class="btn ghost" id="x-luu"' + (de.qs.length ? '' : ' disabled') + '>' + icon('folder') + 'Lưu đề</button></div></section></aside></div>';
       noiNut();
     }
     async function kho() { if (!K) K = await layKho({ g: de.g, s: de.s, sach: T.g === de.g && T.s === de.s ? T.sach : 0, bai: T.g === de.g && T.s === de.s ? T.bai : null }); return K.kho; }
@@ -144,6 +144,7 @@
       $('#x-thu', el).onclick = function () { var qs = De.nhom(de.qs).filter(function (n) { return n.t === 'mc' || n.t === 'tf' || n.t === 'sa'; }).reduce(function (a, n) { return a.concat(n.qs); }, []); if (!qs.length) { U.toast('Đề chưa có câu làm được online.', 'warn'); return; } App.startRun({ mode: 'practice', title: de.ten + ', ' + de.mon, qs: qs, limit: de.tg * 60, g: de.g, s: de.s }); };
       $('#x-luu', el).onclick = function () { var a = dsLuu().filter(function (x) { return x.id !== de.id; }); if (ghiLuu([Object.assign(gon(de), { luc: Date.now() })].concat(a))) U.toast('Đã lưu đề trên trình duyệt này.', 'ok'); };
       $('#x-link', el).onclick = guiLink;
+      var xg = $('#x-giao', el); if (xg) xg.onclick = function () { App.giaoDe(de); };
     }
     async function guiLink() {
       var bo = de.qs.filter(function (q) { return q.t === 'ord' || q.t === 'match'; }).length, tl = de.qs.filter(function (q) { return De.dapAn(q).indexOf('?') >= 0; }).length;
@@ -180,6 +181,9 @@
     $$('[data-mo]', el).forEach(function (b) { b.onclick = function () { var d = a[Number(b.dataset.mo)], T = trangThai(); T.de = Object.assign({}, d, { qs: d.qs.map(gan) }); T.g = d.g || T.g; T.s = d.s || T.s; T.sach = 0; T.bai = null; App.go('taode'); }; });
     $$('[data-xl]', el).forEach(function (b) { b.onclick = async function () { if (await U.confirmBox('Xóa đề "' + a[Number(b.dataset.xl)].ten + '"?', 'Xóa', true)) { a.splice(Number(b.dataset.xl), 1); ghiLuu(a); App.rerender(); } }; });
   }
+
+  /* Mở một đề có sẵn (ví dụ đề mới mỗi ngày) trong trang Tạo đề để sửa, in, tải Word */
+  App.moTrongTaoDe = function (d) { var T = trangThai(), dau = {}; try { dau = JSON.parse(localStorage.getItem('bx_dau_de') || '{}'); } catch (e) { /* bỏ qua */ } T.de = { id: 'd' + Date.now().toString(36), ten: d.ten, mon: d.mon, g: d.g, s: d.s, tg: d.tg, co: 12, so: dau.so || '', truong: dau.truong || '', qs: d.qs.map(function (q) { return gan(/~|^V:/.test(q.id) ? Object.assign({}, q, { sua: true }) : q); }) }; T.g = d.g; T.s = d.s; T.sach = 0; T.bai = null; App.go('taode'); };
 
   /* ---------- Bản in: #inde ---------- */
   App.views.inde = async function (main) {

@@ -9,9 +9,16 @@
   },
   "news": [
     {
+      "id": "n-20261226b",
+      "at": "2026-12-26T01:30:00+07:00",
+      "pinned": true,
+      "title": "Giao bài, nhiệm vụ, bảng đua và đề mới mỗi ngày",
+      "body": "**Thầy cô** giao đề, giao bài học hoặc nhiệm vụ cho cả lớp hay riêng từng em, rồi xem bảng tiến độ: ai xong, ai đang làm, ai trễ hạn.\n**Học sinh** có 3 nhiệm vụ mỗi ngày, làm xong được cộng phấn. Bấm Tham gia đua để có tên trên bảng đua của lớp.\n**Đề mới mỗi ngày**: đủ lớp, đủ môn, ra đúng phần đã học. Toán và Tiếng Anh đổi số, đổi từ mỗi ngày."
+    },
+    {
       "id": "n-20261226",
       "at": "2026-12-26T00:30:00+07:00",
-      "pinned": true,
+      "pinned": false,
       "title": "Đăng nhập gọn hơn, công thức đẹp hơn",
       "body": "**Đăng nhập** chia hai cửa: Học sinh và Thầy cô. Tạo tài khoản chỉ cần tên đăng nhập, lớp và mật khẩu. Thầy cô tạo xong là mở lớp được ngay.\n**Đề và bài học** dùng chữ Times New Roman, phân số, căn, tích phân, vectơ viết đúng như trong sách, cả khi tải về Word.\n**Ô điền đáp số** có thêm nút dấu trừ và dấu gạch phân số cho điện thoại."
     },
@@ -42,13 +49,6 @@
       "pinned": false,
       "title": "Chào mừng các em đến với Bảng Xanh",
       "body": "Trang học tập miễn phí cho học sinh lớp 1 – 12, không cần tài khoản. Học liệu sắp xếp theo mạch bài của bộ SGK **Kết nối tri thức với cuộc sống** (bộ sách dùng thống nhất toàn quốc từ năm học 2026–2027).\nTiến độ học và điểm luyện tập của em được lưu ngay trên thiết bị em đang dùng."
-    },
-    {
-      "id": "pub-n2",
-      "at": "2026-11-20T10:00:00+07:00",
-      "pinned": false,
-      "title": "Kì thi tốt nghiệp THPT năm 2027 dự kiến diễn ra ngày 11 – 12/6/2027",
-      "body": "Theo khung kế hoạch thời gian năm học của Bộ GD&ĐT áp dụng từ năm học 2026–2027. Các em lớp 12 vào mục **Đề thi** để luyện đề theo cấu trúc mới (nhiều lựa chọn, Đúng/Sai, trả lời ngắn)."
     }
   ],
   "docs": [

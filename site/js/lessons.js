@@ -445,7 +445,7 @@
     var h = '<div class="page lesson-page" style="--c:' + App.SUBJ_COLOR[s] + '">' +
       '<nav class="crumbs small"><a href="#learn">Học liệu</a> › Lớp ' + g + ' › ' + esc(b.title) + ' › ' + esc(u.t) + '</nav>' +
       '<header class="lesson-head"><h1>' + esc((l.n ? l.n + '. ' : '') + l.t) + '</h1>' + (l.intro ? '<p class="lead">' + fmt(l.intro) + '</p>' : '') +
-      '<div class="row-gap"><button class="btn ' + (done ? 'good-btn' : 'primary') + '" id="ls-done">' + icon('check') + (done ? 'Đã học xong' : 'Đánh dấu đã học') + '</button>' +
+      '<div class="row-gap"><button class="btn ' + (done ? 'good-btn' : 'primary') + '" id="ls-done">' + icon('check') + (done ? 'Đã học xong' : 'Đánh dấu đã học') + '</button>' + (App.laGv() ? '<button class="btn ghost" id="ls-giao">' + icon('users') + 'Giao cho lớp</button>' : '') +
       '<button class="btn ghost" id="ls-ai">' + icon('star') + 'Hỏi trợ lý AI</button>' + (l.theory.length && 'speechSynthesis' in window ? '<button class="btn ghost" id="ls-doc">' + icon('speaker') + 'Nghe bài giảng</button>' : '') + '<button class="btn ghost" id="ls-chia">' + icon('share') + 'Gửi bài này</button><a class="btn ghost" href="#in/bai/' + esc(l.id) + '">' + icon('file') + 'In hoặc lưu PDF</a></div>' +
       (sec.length > 2 ? '<div class="chips toc">' + sec.map(function (x) { return '<button type="button" class="chip" data-jump="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>' : '') + '</header>';
     if (!l.ready) {
@@ -471,6 +471,7 @@
     main.innerHTML = h;
     U.$$('[data-jump]', main).forEach(function (a) { a.onclick = function () { var el = U.$('#sec-' + a.getAttribute('data-jump')); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; });
     U.$$('[data-reveal]', main).forEach(function (b) { b.onclick = function () { var el = U.$('#exs' + b.getAttribute('data-reveal')); el.hidden = !el.hidden; b.textContent = el.hidden ? 'Xem lời giải' : 'Ẩn lời giải'; }; });
+    var lg = U.$('#ls-giao', main); if (lg) lg.onclick = function () { App.moGiao({ loai: 'bai', bai: l.id, ten: (l.n ? l.n + '. ' : '') + l.t + ' (' + App.subjShort(s, g) + ' ' + g + ')', mon: s, grade: g }); };
     U.$('#ls-done', main).onclick = async function () {
       var btn = this; btn.disabled = true;
       try { await setDone(App.lessonKey(l.id), !App.isLessonDone(l.id)); var d = App.isLessonDone(l.id); btn.className = 'btn ' + (d ? 'good-btn' : 'primary'); btn.innerHTML = icon('check') + (d ? 'Đã học xong' : 'Đánh dấu đã học'); if (d) U.toast('Tuyệt! Đã ghi nhận em học xong bài này.', 'ok'); } catch (e) { App.fail(e); }

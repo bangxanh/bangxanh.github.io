@@ -374,7 +374,8 @@
   PublicStore.prototype.create = async function (col, obj) {
     if (PRIVATE.indexOf(col) < 0) throw err('Chỉ giáo viên mới thêm được nội dung này.');
     var rows = gGet(col, [], this.pk);
-    var row = Object.assign({}, obj, { id: uid(), owner: this.uid || 'guest', at: nowIso() });
+    var row = Object.assign({}, obj, { id: obj._ma || uid(), owner: this.uid || 'guest', at: nowIso() }); delete row._ma;
+    if (obj._ma) rows = rows.filter(function (r) { return r.id !== row.id; });
     if (col === 'results' && row.kind === 'exam' && !row.examId) row.kind = 'practice';
     rows.push(row);
     if (col === 'results') rows = gonBai(rows);

@@ -19,7 +19,7 @@
   function ng(v) { return v < 0 ? '(' + so(v) + ')' : so(v); }
   var BO3 = [[1, 2, 2, 3], [2, 3, 6, 7], [1, 4, 8, 9], [4, 4, 7, 9], [2, 6, 9, 11], [6, 6, 7, 11]];
   function boBa(r) { var b = r.k(BO3), v = r.xao(b.slice(0, 3)).map(function (x) { return x * r.dau(); }); return { v: v, d: b[3] }; }
-  function them(id, bai, t, f) { T[id] = { bai: '12-toan-bai-' + bai, t: t, f: f }; }
+  function them(id, bai, t, f) { T[id] = { bai: '12-toan-bai-' + bai, g: 12, t: t, f: f }; }
   /* Hàm bậc ba có hai điểm cực trị nguyên p < q */
   function bac3(r) { var p, q, i = 0; do { p = r.i(-3, 2); q = p + 2 * r.i(1, 2); } while (++i < 20 && (p + q) % 2); var c = r.i(-4, 5), b = -3 * (p + q) / 2, k = 3 * p * q, f = function (x) { return x * x * x + b * x * x + k * x + c; }; return { p: p, q: q, b: b, k: k, c: c, f: f, s: b3(1, b, k, c), dh: b2(3, 2 * b, k) }; }
 
@@ -120,7 +120,7 @@
   function dung(id, hat) {
     var m = T[id]; if (!m) return null;
     for (var lan = 0; lan < 40; lan++) {
-      var r = R(hat + lan * 100003), z = m.f(r), q = { id: 'S:' + id + ':' + hat, g: 12, s: 'toan', b: '', lesson: m.bai, t: m.t, q: z.q, e: z.e, _p: z.p };
+      var r = R(hat + lan * 100003), z = m.f(r), q = { id: 'S:' + id + ':' + hat, g: m.g, s: 'toan', b: '', lesson: m.bai, t: m.t, q: z.q, e: z.e, _p: z.p };
       if (m.t === 'mc') {
         var w = []; z.w.forEach(function (x) { if (x !== z.d && w.indexOf(x) < 0) w.push(x); }); if (w.length < 3) continue;
         var o = [z.d].concat(w.slice(0, 3)); o = z.thuTu ? o.sort() : r.xao(o); q.o = o; q.a = o.indexOf(z.d);
@@ -134,7 +134,11 @@
   var MOI = 4;
   var Sinh = {
     MAU: T, dung: dung,
-    co: function (g, s) { return Number(g) === 12 && s === 'toan'; },
+    co: function (g, s) { return s === 'toan'; },
+    /* Thêm mẫu cho lớp khác: xem sinh-toan-2.js */
+    them: function (id, bai, t, f) { T[id] = { bai: bai, g: parseInt(bai, 10), t: t, f: f }; (theo[bai] = theo[bai] || []).push(id); },
+    mauCua: function (bai) { return theo[bai] || []; },
+    _: { so: so, ucln: ucln, ps: ps, tong: tong, b2: b2, td: td, ng: ng, hieu: hieu, tu: tu },
     dem: function (bai) { return (theo[bai] || []).length * MOI; },
     theoBai: function (bai) { var ra = [], co = {}; (theo[bai] || []).forEach(function (k) { for (var i = 0; i < MOI; i++) { var q = dung(k, 1 + Math.floor(Math.random() * 99999)); if (q && !co[q.q]) { co[q.q] = 1; ra.push(q); } } }); return ra; },
     tuMa: function (ma) { var m = String(ma).match(/^S:([a-z0-9]+):(\d{1,6})$/); return m ? dung(m[1], Number(m[2])) : null; }

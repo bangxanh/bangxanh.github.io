@@ -11,12 +11,13 @@
     var dung = Math.max(0, Math.min(60, Number(r.correct) || 0));
     return r.kind === 'drill' || r.kind === 'vocab' || r.kind === 'game' ? Math.min(20, dung) : Math.min(80, dung * 2 + ((Number(r.score) || 0) >= 8 ? 5 : 0));
   }
-  function phanHoc(p) { return String(p.key || '').indexOf('L:') === 0 ? 5 : 1; }
+  function phanHoc(p) { var k = String(p.key || ''); return k.indexOf('L:') === 0 ? 5 : k.indexOf('N:T') === 0 ? 30 : k.indexOf('N:') === 0 ? 10 : 1; }
+  App.phanBai = phanBai; App.phanHoc = phanHoc;
   function ngay(d) { d = new Date(d); return d.getFullYear() + '-' + U.pad(d.getMonth() + 1) + '-' + U.pad(d.getDate()); }
   function dauTuan(d) { d = new Date(d || Date.now()); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7); return d; }
 
   function tinh(res, prog) {
-    var T = { phan: 0, theoNgay: {}, bai: res.length, dung: 0, cau: 0, hoc: 0, muoi: 0, mon: {}, tuan: 0, cap: 1 };
+    var T = { phan: 0, theoNgay: {}, bai: res.length, dung: 0, cau: 0, hoc: 0, nv: 0, muoi: 0, mon: {}, tuan: 0, cap: 1 };
     var w0 = dauTuan().getTime();
     res.forEach(function (r) {
       var p = phanBai(r), k = ngay(r.at); T.phan += p; T.theoNgay[k] = (T.theoNgay[k] || 0) + p;
@@ -28,6 +29,7 @@
     prog.forEach(function (x) {
       var p = phanHoc(x), k = ngay(x.at); T.phan += p; T.theoNgay[k] = (T.theoNgay[k] || 0) + p;
       if (new Date(x.at).getTime() >= w0) T.tuan += p;
+      if (/^N:\d/.test(x.key || '')) T.nv++;
       var m = String(x.key || '').match(/^L:\d+-(toan|van|anh|khtn|khxh)-/);
       if (m) { T.hoc++; (T.mon[m[1]] = T.mon[m[1]] || { n: 0, tong: 0, cao: 0, hoc: 0 }).hoc++; }
     });
@@ -61,6 +63,7 @@
     ['tu5', 'Kho từ vựng', 'Làm 5 bài từ vựng Tiếng Anh', 'cards', function (t, r) { return [r.filter(function (x) { return x.kind === 'vocab'; }).length, 5]; }],
     ['vuot', 'Vượt chính mình', 'Làm lại một bài và cao hơn ít nhất 3 điểm', 'chart', function (t, r) { var a = {}, ok = 0; r.forEach(function (x) { if (!x.title || x.kind === 'game' || !(x.count >= 4)) return; if (a[x.title] !== undefined && x.score - a[x.title] >= 3) ok = 1; if (a[x.title] === undefined || x.score < a[x.title]) a[x.title] = x.score; }); return [ok, 1]; }],
     ['choi10', 'Giờ ra chơi', 'Chơi xong 10 lượt trò chơi', 'game', function (t, r) { return [r.filter(function (x) { return x.kind === 'game'; }).length, 10]; }],
+    ['nv20', 'Siêng năng', 'Xong 20 nhiệm vụ hằng ngày', '20', function (t) { return [t.nv, 20]; }],
     ['ngay100', 'Trăm ngày tới lớp', 'Học trong 100 ngày khác nhau', '100', function (t) { return [t.ngayHoc.length, 100]; }]
   ];
   function hoaSvg(h, co) {
@@ -135,7 +138,7 @@
       var tb = m.n ? m.tong / m.n : null, xl = tb === null ? null : xepLoai(tb);
       return '<tr><th scope="row"><span class="dot" style="background:' + App.SUBJ_COLOR[s] + '"></span>' + esc(App.subjShort(s, g || 6)) + '</th><td class="num">' + (g ? hocLop + (st.lessons ? '/' + st.lessons : '') : m.hoc) + '</td><td class="num">' + m.n + '</td><td class="num">' + (tb === null ? '' : '<b>' + U.num(tb, 1) + '</b>') + '</td><td class="num">' + (m.n ? U.num(m.cao, 1) : '') + '</td><td>' + (xl ? '<span class="but-do ' + xl[1] + '">' + xl[0] + '</span>' : '<span class="muted small">Chưa có bài</span>') + '</td></tr>';
     }).join('');
-    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Thành tích của ' + esc(ten) + '</h1><p class="muted">' + (T.bai || T.hoc ? 'Mỗi câu đúng được 2 phấn, mỗi bài học xong được 5 phấn.' : 'Làm bài đầu tiên để bắt đầu tích phấn: mỗi câu đúng được 2 phấn, mỗi bài học xong được 5 phấn.') + '</p></div>' +
+    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Thành tích của ' + esc(ten) + '</h1><p class="muted">' + (T.bai || T.hoc ? 'Mỗi câu đúng được 2 phấn, mỗi bài học xong được 5 phấn, mỗi nhiệm vụ được 10 phấn.' : 'Làm bài đầu tiên để bắt đầu tích phấn: mỗi câu đúng được 2 phấn, mỗi bài học xong được 5 phấn.') + '</p></div>' +
       '<div class="row-btns"><button class="btn ghost" id="tt-anh">' + icon('share') + 'Chia sẻ thành tích</button><a class="btn ghost" href="#results">' + icon('chart') + 'Bảng điểm chi tiết</a></div></header>' +
       (khach && App.cloudOn() ? '<div class="callout luu-y"><span>Thành tích này mới lưu trên thiết bị đang dùng. Tạo tài khoản để giữ lâu dài và xem trên mọi máy.</span><button class="btn sm primary" data-dangki>Tạo tài khoản</button></div>' : '') +
       '<section class="tt-dau"><div class="cap"><span class="cap-so">' + T.cap + '</span><div class="cap-chu"><b>' + esc(T.tenCap) + '</b><span class="muted">' + T.phan.toLocaleString('vi-VN') + ' phấn' + (T.den ? ', còn ' + (T.den - T.phan).toLocaleString('vi-VN') + ' phấn nữa lên ' + esc(T.tenSau) : '') + '</span><span class="bar"><i style="width:' + pt + '%"></i></span></div></div>' +
@@ -176,20 +179,4 @@
     U.openModal({ title: 'Ảnh thành tích', body: '<img class="anh-tt" src="' + url + '" alt="Ảnh thành tích học tập"><p class="muted small">Ảnh chỉ có biệt danh và số liệu học tập ở trên.</p>', onClose: function () { URL.revokeObjectURL(url); },
       actions: [{ label: 'Tải ảnh về', kind: chiaDuoc ? 'ghost' : 'primary', keepOpen: true, onClick: function () { var a = document.createElement('a'); a.href = url; a.download = 'thanh-tich-bang-xanh.png'; a.click(); } }].concat(chiaDuoc ? [{ label: 'Chia sẻ', kind: 'primary', keepOpen: true, onClick: function () { return navigator.share({ files: [tep], text: 'Thành tích học tập trên Bảng Xanh ' + App.diaChiTrang() }).catch(function () { /* người dùng hủy */ }); } }] : []) });
   }
-
-  /* ---------- Xếp hạng tuần (cần tài khoản và đồng ý hiện biệt danh) ---------- */
-  var rankCu = App.views.rank;
-  App.views.rank = async function (main, alive) {
-    if (App.store.mode !== 'cloud') return rankCu(main, alive);
-    var F = App.S.xh || (App.S.xh = { lop: App.user.grade || 0, truoc: false });
-    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Xếp hạng tuần</h1><p class="muted">Tính theo số phấn kiếm được từ thứ Hai đến Chủ nhật. Chỉ những bạn đồng ý hiện biệt danh mới có tên ở đây.</p></div></header>' +
-      '<div class="filters"><select class="input" id="xh-l" aria-label="Lớp">' + App.gradeOptions(F.lop, true) + '</select><div class="seg" role="group" aria-label="Tuần"><button class="seg-btn ' + (F.truoc ? '' : 'on') + '" data-t="0">Tuần này</button><button class="seg-btn ' + (F.truoc ? 'on' : '') + '" data-t="1">Tuần trước</button></div></div><div id="xh"><div class="loading">Đang tải…</div></div></div>';
-    U.$('#xh-l').onchange = function () { F.lop = Number(this.value); App.rerender(); };
-    U.$$('[data-t]', main).forEach(function (b) { b.onclick = function () { F.truoc = b.getAttribute('data-t') === '1'; App.rerender(); }; });
-    var j; try { j = await App.store.leaderboard(F.lop, F.truoc); } catch (e) { if (alive()) U.$('#xh').innerHTML = '<div class="empty">' + esc(e.userMessage || e.message) + '</div>'; return; }
-    if (!alive()) return;
-    U.$('#xh').innerHTML = (!j.showRank ? '<div class="callout luu-y"><span>Em đang ẩn tên khỏi bảng xếp hạng. Tuần này em có <b>' + j.toi.xp + ' phấn</b>.</span><button class="btn sm primary" id="xh-bat">Hiện biệt danh của em</button></div>' : '') +
-      (j.rows.length ? '<div class="table-wrap"><table class="table"><thead><tr><th>Hạng</th><th>Biệt danh</th><th>Lớp</th><th class="num">Bài</th><th class="num">Phấn</th></tr></thead><tbody>' + j.rows.map(function (r) { return '<tr class="' + (r.toi ? 'me-row' : '') + '"><td><span class="rank r' + r.hang + '">' + r.hang + '</span></td><td>' + esc(r.nick) + (r.toi ? ' <span class="badge">Em</span>' : '') + '</td><td>' + (r.grade || '') + '</td><td class="num">' + r.n + '</td><td class="num"><b>' + r.xp.toLocaleString('vi-VN') + '</b></td></tr>'; }).join('') + '</tbody></table></div>' : '<div class="empty">Tuần này chưa có bạn nào trên bảng. Làm một bài luyện tập để mở đầu nhé.</div>');
-    var bt = U.$('#xh-bat'); if (bt) bt.onclick = async function () { try { App.user = await App.store.updateMe({ showRank: true }); App.rerender(); } catch (e) { App.fail(e); } };
-  };
 })();
