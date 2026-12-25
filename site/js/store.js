@@ -472,7 +472,7 @@
   }
   CloudStore.prototype = Object.create(PublicStore.prototype);
   var CP = CloudStore.prototype;
-  function nguoi(u) { return { id: u.id, username: u.username, fullname: u.nick, role: 'student', grade: u.grade, admin: u.role === 'admin', showRank: u.showRank, createdAt: u.createdAt }; }
+  function nguoi(u) { return { id: u.id, username: u.username, fullname: u.nick, role: 'student', grade: u.grade, admin: u.role === 'admin', gv: u.role === 'admin' || u.role === 'teacher', mkTam: !!u.mkTam, showRank: u.showRank, createdAt: u.createdAt }; }
   CP._luuPhien = function (u) { this.phien.user = u; lsSet(TK, JSON.stringify(this.phien)); };
   CP.me = async function () { return nguoi(this.phien.user); };
   CP.goi = function (m, p, b) { return goi(m, p, b, this.phien.token); };
@@ -575,7 +575,7 @@
     bat: function () { return /^https?:\/\//.test(diaChi()); },
     coPhien: function () { return !!phienLuu(); },
     boPhien: function () { lsDel(TK); },
-    demKhach: demKhach, ktMatKhau: ktMatKhau,
+    demKhach: demKhach, ktMatKhau: ktMatKhau, dinhDanh: dinhDanh,
     dangNhap: async function (u, pw) { return moTaiKhoan(await goi('POST', '/v1/dang-nhap', { username: u, key: await dinhDanh(u, pw) })); },
     dangKi: async function (d) {
       ktMatKhau(d.password, d.username);

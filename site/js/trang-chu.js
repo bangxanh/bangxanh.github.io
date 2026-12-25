@@ -50,6 +50,7 @@
     var tt = r[0], news = r[1], exams = r[2], idx = r[3], T = tt ? tt.T : null, h = '<div class="page trang-chu">';
     var moiDc = App.diaChiTrang(), mien = moiDc.replace(/^https?:\/\/|\/$/g, '');
     if (/\.github\.io$/.test(location.hostname) && mien !== location.hostname) h += '<div class="callout luu-y"><span>Bảng Xanh có địa chỉ mới dễ nhớ hơn: <b>' + esc(mien) + '</b>.' + (khach && T && (T.bai || T.hoc) ? ' Muốn mang thành tích ở đây theo, em tạo tài khoản trước rồi đăng nhập ở địa chỉ mới.' : '') + '</span><a class="btn sm primary" href="' + esc(moiDc) + '">Mở địa chỉ mới</a></div>';
+    h += '<div id="nha-lop" class="stack"></div>';
     if (!g) {
       h += '<section class="bang"><div class="bang-mat"><p class="bang-ngay">' + ngayBang() + '</p><h1 class="bang-bai">Bảng Xanh, lớp học miễn phí từ lớp 1 đến lớp 12</h1><p class="bang-loi">Em học lớp mấy?</p>' +
         '<div class="bang-lop">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) { return '<button data-lop="' + x + '" aria-label="Lớp ' + x + '">' + x + '</button>'; }).join('') + '</div></div>' + vienPhan() + '</section>' +
@@ -81,7 +82,7 @@
           : '<div class="card-head"><h2>Đề thi và kiểm tra</h2><a class="linkish" href="#exams">Tất cả đề</a></div>' + deThi(exams, g)) + '</section></div>';
       if (khach && App.cloudOn() && T && (T.bai >= 3 || T.hoc >= 3)) h += '<div class="callout luu-y"><span>Em đã có ' + T.phan + ' phấn trên thiết bị này. Tạo tài khoản để không mất khi đổi máy hoặc xóa trình duyệt.</span><button class="btn sm primary" data-dangki>Tạo tài khoản</button></div>';
     }
-    h += '<section class="card"><h2>Dành cho thầy cô</h2><div class="gv"><a href="#taode">' + icon('exam') + '<b>Tạo đề trắc nghiệm</b><small>Chọn bài, chọn số câu, xuất Word hoặc gửi học sinh làm online</small></a><a href="#taode/tron">' + icon('tron') + '<b>Trộn đề từ Word</b><small>Nhiều mã đề kèm đáp án, giữ nguyên công thức và hình</small></a><a href="#trochoi/vong-quay">' + icon('reset') + '<b>Vòng quay gọi tên</b><small>Gọi ngẫu nhiên, chia nhóm trong lớp</small></a><a href="#docs">' + icon('file') + '<b>Phiếu bài tập, sổ tay</b><small>In ra giấy A4, có đáp án và lời giải</small></a></div></section>';
+    h += '<section class="card"><h2>Dành cho thầy cô</h2><div class="gv"><a href="#lophoc">' + icon('users') + '<b>Quản lí lớp học</b><small>Sĩ số, điểm và hoạt động của từng học sinh</small></a><a href="#taode">' + icon('exam') + '<b>Tạo đề trắc nghiệm</b><small>Chọn bài, chọn số câu, xuất Word hoặc gửi học sinh làm online</small></a><a href="#taode/tron">' + icon('tron') + '<b>Trộn đề từ Word</b><small>Nhiều mã đề kèm đáp án, giữ nguyên công thức và hình</small></a><a href="#docs">' + icon('file') + '<b>Phiếu bài tập, sổ tay</b><small>In ra giấy A4, có đáp án và lời giải</small></a></div></section>';
     news.sort(function (a, b) { return (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0) || String(b.at).localeCompare(String(a.at)); });
     h += '<div class="cols tin">' + (news.length ? '<section class="card"><h2>Thông báo</h2>' + news.slice(0, 1).map(function (n) { return '<article class="news"><h3>' + esc(n.title) + '</h3><p class="muted small">' + esc(U.dt(n.at)) + '</p><div class="prose">' + fmt(n.body) + '</div></article>'; }).join('') + '</section>' : '') +
       '<section class="card"><div class="card-head"><h2>Tin giáo dục</h2><a class="linkish" href="#docs" data-doctab="news">Xem thêm</a></div><div id="feed-home"><div class="loading small">Đang tải tin…</div></div></section></div>' +
@@ -95,7 +96,7 @@
     U.$$('[data-doctab]', main).forEach(function (a) { a.onclick = function () { App.S.docTab = 'news'; }; });
     U.$$('[data-dangki]', main).forEach(function (b) { b.onclick = function () { App.showAuth('reg'); }; });
     var m = U.$('#muoi', main); if (m) m.onclick = function () { m.disabled = true; App.muoiCau(g).catch(App.fail).then(function () { m.disabled = false; }); };
-    App.fillFeed(U.$('#feed-home', main), 5);
+    App.fillFeed(U.$('#feed-home', main), 5); App.oNhaLop(U.$('#nha-lop', main));
   };
   function deThi(exams, g) {
     var o = exams.filter(function (e) { return e.open !== false; }).sort(function (a, b) { return (Number(b.g) === g) - (Number(a.g) === g); }).slice(0, 4);

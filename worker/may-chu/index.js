@@ -5,9 +5,14 @@
    - Mã phiên ngẫu nhiên 256 bit, máy chủ chỉ giữ bản băm; hết hạn sau 60 ngày không dùng.
    - Bài làm, ghi chú… được mã hóa AES-256-GCM bằng khóa riêng của từng tài khoản trước khi ghi vào D1.
    - Hai khóa bí mật do máy chủ tự sinh ở lần chạy đầu và cất trong KV, tách khỏi cơ sở dữ liệu.
-   - Không thu thập họ tên thật, email, số điện thoại, trường lớp; địa chỉ mạng chỉ dùng ở dạng băm để chống dò mật khẩu. */
+   - Không hỏi họ tên thật, email, số điện thoại, trường lớp; địa chỉ mạng chỉ dùng ở dạng băm để chống dò mật khẩu.
+   Phân quyền:
+   - Học sinh (student): chỉ thấy dữ liệu của mình.
+   - Giáo viên (teacher): thấy kết quả học của học sinh ĐÃ VÀO LỚP của mình; chỉ đặt lại mật khẩu, khóa, xóa được tài khoản do chính mình tạo.
+   - Quản trị viên (admin): số liệu chung, danh sách tài khoản, mọi lớp học; cấp quyền giáo viên.
+   Ghi chú, việc cần làm và sổ lỗi sai không ai ngoài học sinh đọc được. */
 
-const CHINH_SACH = '2026-12';
+const CHINH_SACH = '2026-12b';
 const PHIEN_NGAY = 60;
 const COLS = ['results', 'progress', 'notes', 'todos', 'badges', 'mistakes'];
 const MAX_ITEMS = 6000;          // số bản ghi tối đa mỗi tài khoản
@@ -27,6 +32,17 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS limits (k TEXT PRIMARY KEY, n INTEGER NOT NULL, reset_at INTEGER NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL)`
 ];
+/* Bản 2 của cơ sở dữ liệu: lớp học, thành viên lớp, bảng tổng hợp kết quả */
+const BAN_CSDL = '2';
+const SCHEMA2 = [
+  `CREATE TABLE IF NOT EXISTS classes (id TEXT PRIMARY KEY, ten TEXT NOT NULL, grade INTEGER NOT NULL DEFAULT 0, ma TEXT NOT NULL UNIQUE, goc TEXT NOT NULL UNIQUE, owner TEXT NOT NULL, mo INTEGER NOT NULL DEFAULT 1, stt INTEGER NOT NULL DEFAULT 0, created_at INTEGER NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS classes_owner ON classes(owner)`,
+  `CREATE TABLE IF NOT EXISTS members (class_id TEXT NOT NULL, user_id TEXT NOT NULL, ten TEXT NOT NULL DEFAULT '', tt INTEGER NOT NULL DEFAULT 1, at INTEGER NOT NULL, PRIMARY KEY (class_id, user_id)) WITHOUT ROWID`,
+  `CREATE INDEX IF NOT EXISTS members_user ON members(user_id)`,
+  `CREATE TABLE IF NOT EXISTS tong (user_id TEXT NOT NULL, mon TEXT NOT NULL, lam INTEGER NOT NULL DEFAULT 0, sd INTEGER NOT NULL DEFAULT 0, td REAL NOT NULL DEFAULT 0, hoc INTEGER NOT NULL DEFAULT 0, gan INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (user_id, mon)) WITHOUT ROWID`
+];
+const COT2 = ["boi TEXT NOT NULL DEFAULT ''", 'mk_tam INTEGER NOT NULL DEFAULT 0', 'th INTEGER NOT NULL DEFAULT 0', 'gan INTEGER NOT NULL DEFAULT 0'];
+const MAX_LOP = 40, MAX_HS = 100;   // số lớp mỗi giáo viên, số học sinh mỗi lớp
 
 class Loi extends Error { constructor(ma, msg) { super(msg); this.ma = ma; } }
 
@@ -68,7 +84,16 @@ async function khoiTao(env) {
       await env.KHOA.put('khoa-v1', JSON.stringify(v));
     } else throw new Loi(503, 'Máy chủ đang khởi tạo. Em thử lại sau một phút nhé.');
   }
+  await nangCap(env);
   KHOA = v; return v;
+}
+/* Thêm bảng và cột mới, không đụng tới dữ liệu cũ; chạy lại nhiều lần cũng không sao */
+async function nangCap(env) {
+  const b = await env.DB.prepare("SELECT v FROM meta WHERE k = 'ban'").first();
+  if (b && b.v === BAN_CSDL) return;
+  await env.DB.batch(SCHEMA2.map((s) => env.DB.prepare(s)));
+  for (const c of COT2) { try { await env.DB.prepare('ALTER TABLE users ADD COLUMN ' + c).run(); } catch (e) { if (!/duplicate column/i.test(String(e))) throw e; } }
+  await env.DB.prepare("INSERT INTO meta(k, v) VALUES('ban', ?1) ON CONFLICT(k) DO UPDATE SET v = ?1").bind(BAN_CSDL).run();
 }
 
 /* ---------- Giới hạn số lần gọi ---------- */
@@ -92,7 +117,7 @@ function ktLop(g) { g = Number(g); return Number.isInteger(g) && g >= 0 && g <= 
 function ktKhoa(k) { if (!/^[A-Za-z0-9_-]{43}$/.test(String(k || ''))) throw new Loi(400, 'Yêu cầu không hợp lệ. Em tải lại trang rồi thử lại.'); return k; }
 function maKhoiPhuc() { const A = '23456789ABCDEFGHJKMNPQRSTVWXYZ'; let s = ''; while (s.length < 16) for (const b of rand(24)) if (b < 240 && s.length < 16) s += A[b % 30]; return s.replace(/(.{4})(?=.)/g, '$1-'); }
 const chuanMa = (s) => String(s || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
-const congKhai = (u) => ({ id: u.id, username: u.username, nick: u.nick, grade: u.grade, role: u.role, showRank: !!u.show_rank, createdAt: u.created_at, lastLogin: u.last_login });
+const congKhai = (u) => ({ id: u.id, username: u.username, nick: u.nick, grade: u.grade, role: u.role, showRank: !!u.show_rank, createdAt: u.created_at, lastLogin: u.last_login, mkTam: !!u.mk_tam });
 const bamMk = async (K, salt, key) => b64url(await hmac(K.pepper, 'mk:' + salt + ':' + key));
 const bamMa = async (K, salt, ma) => b64url(await hmac(K.pepper, 'ma:' + salt + ':' + chuanMa(ma)));
 
@@ -132,6 +157,38 @@ function phan(col, r) {
   return r.kind === 'drill' || r.kind === 'vocab' || r.kind === 'game' ? Math.min(20, dung) : Math.min(80, dung * 2 + (diem >= 8 ? 5 : 0));
 }
 
+/* ---------- Lớp học ---------- */
+const MON = ['toan', 'van', 'anh', 'khtn', 'khxh'];
+/* Cộng một bản ghi vào bảng tổng hợp; trò chơi chỉ đếm số lượt, không tính vào điểm trung bình */
+function congTong(T, col, r, at) {
+  let mon = '', x = null;
+  if (col === 'results') {
+    mon = MON.includes(r.s) ? r.s : ''; const cham = r.kind !== 'game' && Number(r.count) > 0;
+    x = [1, cham ? 1 : 0, cham ? Math.max(0, Math.min(10, Number(r.score) || 0)) : 0, 0];
+  } else if (col === 'progress') { const m = String(r.key || '').match(/^L:\d+-(toan|van|anh|khtn|khxh)-/); if (!m) return; mon = m[1]; x = [0, 0, 0, 1]; }
+  if (!x) return;
+  const t = T[mon] = T[mon] || [0, 0, 0, 0, 0]; for (let i = 0; i < 4; i++) t[i] += x[i]; t[4] = Math.max(t[4], at);
+}
+const ghiTong = (env, uid, T) => env.DB.prepare("INSERT INTO tong(user_id, mon, lam, sd, td, hoc, gan) SELECT ?1, json_extract(value,'$[0]'), json_extract(value,'$[1]'), json_extract(value,'$[2]'), json_extract(value,'$[3]'), json_extract(value,'$[4]'), json_extract(value,'$[5]') FROM json_each(?2) WHERE true ON CONFLICT(user_id, mon) DO UPDATE SET lam = lam + excluded.lam, sd = sd + excluded.sd, td = td + excluded.td, hoc = hoc + excluded.hoc, gan = MAX(gan, excluded.gan)").bind(uid, JSON.stringify(Object.keys(T).map((m) => [m].concat(T[m]))));
+function maLop() { const A = '23456789ABCDEFGHJKMNPQRSTVWXYZ'; let s = ''; while (s.length < 6) for (const b of rand(12)) if (b < 240 && s.length < 6) s += A[b % 30]; return s; }
+function ktTenLop(s) { const n = String(s || '').normalize('NFC').replace(/[\u0000-\u001f\u007f<>\u200b-\u200f\u202a-\u202e]/g, '').replace(/\s+/g, ' ').trim(); if (n.length < 1 || n.length > 40) throw new Loi(400, 'Tên lớp cần từ 1 đến 40 kí tự.'); return n; }
+const ktTenHs = (s) => String(s || '').normalize('NFC').replace(/[\u0000-\u001f\u007f<>\u200b-\u200f\u202a-\u202e]/g, '').replace(/\s+/g, ' ').trim().slice(0, 40);
+/* Tên trong sổ lớp mã hóa bằng khóa riêng của lớp, chỉ thầy cô của lớp đọc được */
+async function maTen(K, lop, uid, ten) { return ten ? maHoa(await khoaDuLieu(K, 'lop:' + lop), lop, 'ten', uid, ten) : ''; }
+async function moTen(key, lop, uid, s) { if (!s) return ''; try { return await giaiMa(key, lop, 'ten', uid, s); } catch (e) { return ''; } }
+async function lopCua(env, u, id) {
+  const l = await env.DB.prepare('SELECT * FROM classes WHERE id = ?1').bind(String(id || '')).first();
+  if (!l || (l.owner !== u.id && u.role !== 'admin')) throw new Loi(404, 'Không tìm thấy lớp này trong danh sách lớp của thầy cô.');
+  return l;
+}
+async function hsCua(env, u, lop, id) {
+  const l = await lopCua(env, u, lop);
+  const x = await env.DB.prepare('SELECT u.*, m.tt, m.ten AS ten_ma, m.at AS vao FROM members m JOIN users u ON u.id = m.user_id WHERE m.class_id = ?1 AND m.user_id = ?2').bind(l.id, String(id || '')).first();
+  if (!x) throw new Loi(404, 'Học sinh này không còn trong lớp.');
+  return { l, x };
+}
+const lopGon = (l) => ({ id: l.id, ten: l.ten, grade: l.grade, ma: l.ma, mo: !!l.mo, tao: l.created_at });
+
 /* ---------- Các thao tác ---------- */
 const TT = {
   'GET /v1/suc-khoe': async ({ env }) => { await khoiTao(env); return { ok: true, app: 'bangxanh', chinhSach: CHINH_SACH }; },
@@ -144,7 +201,7 @@ const TT = {
     if (await env.DB.prepare('SELECT 1 FROM users WHERE username = ?1').bind(username).first()) throw new Loi(409, 'Tên đăng nhập "' + username + '" đã có người dùng. Em chọn tên khác nhé.');
     const id = b64url(rand(12)), salt = b64url(rand(16)), ma = maKhoiPhuc(), now = Date.now();
     try {
-      await env.DB.prepare('INSERT INTO users(id, username, nick, grade, salt, pw, rec, show_rank, created_at, consent) VALUES(?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)')
+      await env.DB.prepare('INSERT INTO users(id, username, nick, grade, salt, pw, rec, show_rank, created_at, consent, th) VALUES(?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, 1)')
         .bind(id, username, nick, ktLop(b.grade), salt, await bamMk(K, salt, key), await bamMa(K, salt, ma), b.showRank ? 1 : 0, now, CHINH_SACH + ' ' + new Date(now).toISOString()).run();
     } catch (e) { if (/UNIQUE/i.test(String(e))) throw new Loi(409, 'Tên đăng nhập "' + username + '" đã có người dùng. Em chọn tên khác nhé.'); throw e; }
     const token = await moPhien(env, req, id);
@@ -174,7 +231,7 @@ const TT = {
     if (u.locked) throw new Loi(403, 'Tài khoản đang bị khóa. Em liên hệ thầy cô quản trị trang.');
     const salt = b64url(rand(16)), ma = maKhoiPhuc();
     await env.DB.batch([
-      env.DB.prepare('UPDATE users SET salt = ?2, pw = ?3, rec = ?4 WHERE id = ?1').bind(u.id, salt, await bamMk(K, salt, key), await bamMa(K, salt, ma)),
+      env.DB.prepare('UPDATE users SET salt = ?2, pw = ?3, rec = ?4, mk_tam = 0 WHERE id = ?1').bind(u.id, salt, await bamMk(K, salt, key), await bamMa(K, salt, ma)),
       env.DB.prepare('DELETE FROM sessions WHERE user_id = ?1').bind(u.id),
       env.DB.prepare('DELETE FROM limits WHERE k IN (?1, ?2)').bind(kU, 'dn:u:' + username)
     ]);
@@ -195,7 +252,7 @@ const TT = {
     if (!bangNhau(await bamMk(K, u.salt, ktKhoa(b.cu)), u.pw)) throw new Loi(400, 'Mật khẩu hiện tại không đúng.');
     const salt = b64url(rand(16)), ma = maKhoiPhuc();
     await env.DB.batch([
-      env.DB.prepare('UPDATE users SET salt = ?2, pw = ?3, rec = ?4 WHERE id = ?1').bind(u.id, salt, await bamMk(K, salt, ktKhoa(b.moi)), await bamMa(K, salt, ma)),
+      env.DB.prepare('UPDATE users SET salt = ?2, pw = ?3, rec = ?4, mk_tam = 0 WHERE id = ?1').bind(u.id, salt, await bamMk(K, salt, ktKhoa(b.moi)), await bamMa(K, salt, ma)),
       env.DB.prepare('DELETE FROM sessions WHERE user_id = ?1 AND hash <> ?2').bind(u.id, u.phien),
       env.DB.prepare('DELETE FROM limits WHERE k = ?1').bind('dm:' + u.id)
     ]);
@@ -212,7 +269,7 @@ const TT = {
   'POST /v1/xoa-tai-khoan': async ({ env, u, b, K }) => {
     await gioiHan(env, 'dm:' + u.id, 8, 900, 'Em đã nhập sai nhiều lần.');
     if (!bangNhau(await bamMk(K, u.salt, ktKhoa(b.key)), u.pw)) throw new Loi(400, 'Mật khẩu không đúng.');
-    await xoaNguoiDung(env, u.id); return { ok: true };
+    await xoaNhieu(env, [u.id]); return { ok: true };
   },
 
   /* Đồng bộ: gửi các bản ghi mới sửa, nhận các bản ghi thay đổi từ lần trước */
@@ -240,8 +297,11 @@ const TT = {
       const T = {};
       for (const r of moi) { if (r.del) continue; const p = phan(r.col, r.x.d); if (!p || r.at < now - 9 * 86400000) continue; const w = tuan(r.at); T[w] = T[w] || [0, 0]; T[w][0] += p; T[w][1]++; }
       for (const w of Object.keys(T)) st.push(env.DB.prepare('INSERT INTO weekly(user_id, week, grade, xp, n) VALUES(?1, ?2, ?3, ?4, ?5) ON CONFLICT(user_id, week) DO UPDATE SET xp = MIN(5000, xp + excluded.xp), n = n + excluded.n, grade = excluded.grade').bind(u.id, w, u.grade, Math.min(5000, T[w][0]), T[w][1]));
+      const H = {}; for (const r of moi) if (!r.del) congTong(H, r.col, r.x.d, r.at);
+      if (Object.keys(H).length) st.push(ghiTong(env, u.id, H));
       await env.DB.batch(st);
     }
+    if (now - (u.gan || 0) > 600000) await env.DB.prepare('UPDATE users SET gan = ?2 WHERE id = ?1').bind(u.id, now).run();
     const tu = Math.max(0, Number(b.tu) || 0), sau = String(b.sau || '');
     /* con trỏ (seq, col, id) để chia trang */
     const r = await env.DB.prepare("SELECT col, id, data, at, deleted, seq FROM items WHERE user_id = ?1 AND (seq > ?2 OR (seq = ?2 AND col || ':' || id > ?3)) ORDER BY seq, col || ':' || id LIMIT ?4").bind(u.id, tu, sau, TRANG + 1).all();
@@ -263,36 +323,222 @@ const TT = {
     return { tuan: w, rows: r.results.map((x, i) => ({ hang: i + 1, nick: x.nick, grade: x.grade, xp: x.xp, n: x.n, toi: x.id === u.id })), toi: toi || { xp: 0, n: 0 }, showRank: !!u.show_rank };
   },
 
-  /* Quản trị: chỉ thấy biệt danh, lớp, thời gian hoạt động và điểm chăm chỉ; không đọc được ghi chú hay bài làm */
+  /* ---------- Học sinh và lớp của mình ---------- */
+  'GET /v1/lop': async ({ env, u }) => {
+    const r = await env.DB.prepare('SELECT c.id, c.ten, c.grade, c.owner, m.tt, m.at, g.nick AS gv FROM members m JOIN classes c ON c.id = m.class_id LEFT JOIN users g ON g.id = c.owner WHERE m.user_id = ?1 ORDER BY m.tt, m.at DESC').bind(u.id).all();
+    return { lop: r.results.map((x) => ({ id: x.id, ten: x.ten, grade: x.grade, gv: x.gv || 'Thầy cô', moi: x.tt === 0, tu: x.at, roiDuoc: !(u.boi && u.boi === x.owner) })) };
+  },
+  'GET /v1/lop/xem': async ({ env, u, url }) => {
+    await gioiHan(env, 'lx:' + u.id, 30, 900, 'Em nhập mã quá nhiều lần.');
+    const l = await env.DB.prepare('SELECT c.*, g.nick AS gv FROM classes c LEFT JOIN users g ON g.id = c.owner WHERE c.ma = ?1').bind(chuanMa(url.searchParams.get('ma'))).first();
+    if (!l) throw new Loi(404, 'Không có lớp nào dùng mã này. Em xem lại mã thầy cô đưa nhé.');
+    if (!l.mo) throw new Loi(403, 'Lớp này đang tạm dừng nhận thêm học sinh. Em báo thầy cô mở lại nhé.');
+    return { ten: l.ten, grade: l.grade, gv: l.gv || 'Thầy cô' };
+  },
+  'POST /v1/lop': async ({ env, u, b, K }) => {
+    if (b.viec === 'roi') {
+      const l = await env.DB.prepare('SELECT * FROM classes WHERE id = ?1').bind(String(b.id || '')).first();
+      if (l && u.boi && u.boi === l.owner) throw new Loi(403, 'Tài khoản này do thầy cô tạo cho lớp. Em nhờ thầy cô đưa em ra khỏi lớp nhé.');
+      await env.DB.prepare('DELETE FROM members WHERE class_id = ?1 AND user_id = ?2').bind(String(b.id || ''), u.id).run(); return { ok: true };
+    }
+    let l;
+    if (b.viec === 'vao') {
+      await gioiHan(env, 'lv:' + u.id, 30, 900, 'Em nhập mã quá nhiều lần.');
+      l = await env.DB.prepare('SELECT * FROM classes WHERE ma = ?1').bind(chuanMa(b.ma)).first();
+      if (!l) throw new Loi(404, 'Không có lớp nào dùng mã này. Em xem lại mã thầy cô đưa nhé.');
+      if (!l.mo) throw new Loi(403, 'Lớp này đang tạm dừng nhận thêm học sinh. Em báo thầy cô mở lại nhé.');
+    } else if (b.viec === 'nhan') {
+      l = await env.DB.prepare('SELECT c.* FROM members m JOIN classes c ON c.id = m.class_id WHERE m.class_id = ?1 AND m.user_id = ?2').bind(String(b.id || ''), u.id).first();
+      if (!l) throw new Loi(404, 'Lời mời này không còn nữa.');
+    } else throw new Loi(400, 'Yêu cầu không hợp lệ.');
+    if (l.owner === u.id) throw new Loi(400, 'Đây là lớp của thầy cô.');
+    if (u.role !== 'student') throw new Loi(400, 'Chỉ tài khoản học sinh mới vào lớp bằng mã.');
+    const n = await env.DB.prepare('SELECT COUNT(*) AS n FROM members WHERE class_id = ?1 AND user_id <> ?2').bind(l.id, u.id).first();
+    if (n.n >= MAX_HS) throw new Loi(409, 'Lớp đã đủ ' + MAX_HS + ' học sinh.');
+    const ten = await maTen(K, l.id, u.id, ktTenHs(b.ten));
+    await env.DB.prepare("INSERT INTO members(class_id, user_id, ten, tt, at) VALUES(?1, ?2, ?3, 1, ?4) ON CONFLICT(class_id, user_id) DO UPDATE SET tt = 1, at = CASE WHEN tt = 0 THEN excluded.at ELSE at END, ten = CASE WHEN excluded.ten <> '' THEN excluded.ten ELSE ten END").bind(l.id, u.id, ten, Date.now()).run();
+    return { ok: true, ten: l.ten };
+  },
+
+  /* ---------- Giáo viên: lớp của mình (quản trị viên xem được mọi lớp) ---------- */
+  'GET /v1/gv/lop': async ({ env, u, url }) => {
+    const tat = u.role === 'admin' && url.searchParams.get('tat') === '1', w = tuan(Date.now());
+    const r = await env.DB.prepare('SELECT c.*, g.nick AS gv, g.username AS gvu, (SELECT COUNT(*) FROM members m WHERE m.class_id = c.id AND m.tt = 1) AS si, (SELECT COUNT(*) FROM members m WHERE m.class_id = c.id AND m.tt = 0) AS cho, (SELECT COUNT(*) FROM members m JOIN weekly w ON w.user_id = m.user_id AND w.week = ?1 WHERE m.class_id = c.id AND m.tt = 1) AS hoc FROM classes c LEFT JOIN users g ON g.id = c.owner WHERE ' + (tat ? '?2 = ?2' : 'c.owner = ?2') + ' ORDER BY c.created_at DESC LIMIT 200').bind(w, u.id).all();
+    return { lop: r.results.map((l) => ({ ...lopGon(l), si: l.si, cho: l.cho, hoc: l.hoc, gv: l.gv || '(đã xóa)', cuaToi: l.owner === u.id })) };
+  },
+  'POST /v1/gv/lop': async ({ env, u, b }) => {
+    if (b.viec === 'tao') {
+      const ten = ktTenLop(b.ten), n = await env.DB.prepare('SELECT COUNT(*) AS n FROM classes WHERE owner = ?1').bind(u.id).first();
+      if (n.n >= MAX_LOP) throw new Loi(409, 'Mỗi thầy cô mở tối đa ' + MAX_LOP + ' lớp. Thầy cô xóa bớt lớp cũ nhé.');
+      const id = b64url(rand(9)), ma = await maLopMoi(env);
+      await env.DB.prepare('INSERT INTO classes(id, ten, grade, ma, goc, owner, created_at) VALUES(?1, ?2, ?3, ?4, ?4, ?5, ?6)').bind(id, ten, ktLop(b.grade), ma, u.id, Date.now()).run();
+      return { id };
+    }
+    const l = await lopCua(env, u, b.id);
+    if (b.viec === 'sua') { await env.DB.prepare('UPDATE classes SET ten = ?2, grade = ?3, mo = ?4 WHERE id = ?1').bind(l.id, b.ten === undefined ? l.ten : ktTenLop(b.ten), b.grade === undefined ? l.grade : ktLop(b.grade), b.mo === undefined ? l.mo : (b.mo ? 1 : 0)).run(); return { ok: true }; }
+    if (b.viec === 'doi-ma') { const ma = await maLopMoi(env); await env.DB.prepare('UPDATE classes SET ma = ?2 WHERE id = ?1').bind(l.id, ma).run(); return { ok: true, ma }; }
+    if (b.viec === 'xoa') {
+      if (b.taiKhoan) { const r = await env.DB.prepare("SELECT u.id FROM members m JOIN users u ON u.id = m.user_id WHERE m.class_id = ?1 AND u.boi = ?2 AND u.role = 'student'").bind(l.id, l.owner).all(); await xoaNhieu(env, r.results.map((x) => x.id)); }
+      await env.DB.batch([env.DB.prepare('DELETE FROM members WHERE class_id = ?1').bind(l.id), env.DB.prepare('DELETE FROM classes WHERE id = ?1').bind(l.id)]); return { ok: true };
+    }
+    throw new Loi(400, 'Yêu cầu không hợp lệ.');
+  },
+  /* Sổ lớp: mỗi học sinh một dòng, đủ để tính sĩ số, điểm trung bình, ai lâu chưa học */
+  'GET /v1/gv/hoc-sinh': async ({ env, u, url, K }) => {
+    const l = await lopCua(env, u, url.searchParams.get('lop')), now = Date.now(), w = tuan(now), w1 = tuan(now - 7 * 86400000);
+    const [a, b, c] = await env.DB.batch([
+      env.DB.prepare('SELECT u.id, u.username, u.nick, u.grade, u.locked, u.boi, u.mk_tam, u.th, u.last_login, u.gan, m.ten, m.tt, m.at FROM members m JOIN users u ON u.id = m.user_id WHERE m.class_id = ?1').bind(l.id),
+      env.DB.prepare('SELECT w.user_id AS id, w.week, w.xp, w.n FROM members m JOIN weekly w ON w.user_id = m.user_id WHERE m.class_id = ?1 AND m.tt = 1 AND w.week >= ?2').bind(l.id, tuan(now - 49 * 86400000)),
+      env.DB.prepare('SELECT t.* FROM members m JOIN tong t ON t.user_id = m.user_id WHERE m.class_id = ?1 AND m.tt = 1').bind(l.id)
+    ]);
+    const key = await khoaDuLieu(K, 'lop:' + l.id), M = new Map(), tuanLop = {};
+    for (const x of a.results) M.set(x.id, { id: x.id, username: x.username, nick: x.nick, ten: await moTen(key, l.id, x.id, x.ten), grade: x.grade, locked: !!x.locked, cho: x.tt === 0, vao: x.at, tuTao: !!x.boi && x.boi === l.owner, mkTam: !!x.mk_tam, chuaTinh: x.tt === 1 && !x.th, gan: x.tt === 1 ? Math.max(x.last_login, x.gan) : 0, tuan: [0, 0], truoc: [0, 0], mon: {} });
+    for (const x of b.results) { const h = M.get(x.id); if (!h) continue; if (x.week === w) h.tuan = [x.xp, x.n]; else if (x.week === w1) h.truoc = [x.xp, x.n]; const t = tuanLop[x.week] = tuanLop[x.week] || [0, 0, 0]; t[0]++; t[1] += x.n; t[2] += x.xp; }
+    for (const x of c.results) { const h = M.get(x.user_id); if (h) h.mon[x.mon || 'khac'] = [x.lam, x.sd, Math.round(x.td * 100) / 100, x.hoc]; }
+    const T = []; for (let i = 7; i >= 0; i--) { const k = tuan(now - i * 7 * 86400000); T.push([k].concat(tuanLop[k] || [0, 0, 0])); }
+    return { lop: { ...lopGon(l), cuaToi: l.owner === u.id }, hs: [...M.values()], tuan: T };
+  },
+  /* Tài khoản có từ trước khi có bảng tổng hợp: tính lại một lần, từng phần nhỏ */
+  'POST /v1/gv/tinh-lai': async ({ env, u, b, K }) => {
+    const { x } = await hsCua(env, u, b.lop, b.id); if (x.tt !== 1 || x.th) return { con: false };
+    const sau = String(b.sau || ''), key = await khoaDuLieu(K, x.id), T = {};
+    if (!sau) await env.DB.prepare('DELETE FROM tong WHERE user_id = ?1').bind(x.id).run();
+    const r = await env.DB.prepare("SELECT col, id, data, at FROM items WHERE user_id = ?1 AND col IN ('results', 'progress') AND deleted = 0 AND col || ':' || id > ?2 ORDER BY col, id LIMIT 121").bind(x.id, sau).all(), ds = r.results.slice(0, 120);
+    for (const y of ds) { try { congTong(T, y.col, JSON.parse(await giaiMa(key, x.id, y.col, y.id, y.data)), y.at); } catch (e) { /* bản ghi hỏng: bỏ qua */ } }
+    const con = r.results.length > 120, st = []; if (Object.keys(T).length) st.push(ghiTong(env, x.id, T)); if (!con) st.push(env.DB.prepare('UPDATE users SET th = 1 WHERE id = ?1').bind(x.id));
+    if (st.length) await env.DB.batch(st);
+    const c = ds[ds.length - 1]; return { con, sau: c ? c.col + ':' + c.id : '' };
+  },
+  'GET /v1/gv/mot': async ({ env, u, url, K }) => {
+    const { l, x } = await hsCua(env, u, url.searchParams.get('lop'), url.searchParams.get('id'));
+    if (x.tt !== 1) throw new Loi(403, 'Học sinh chưa nhận lời mời vào lớp nên thầy cô chưa xem được kết quả.');
+    const [a, b] = await env.DB.batch([env.DB.prepare('SELECT * FROM tong WHERE user_id = ?1').bind(x.id), env.DB.prepare('SELECT week, xp, n FROM weekly WHERE user_id = ?1 ORDER BY week DESC LIMIT 12').bind(x.id)]);
+    const mon = {}; for (const t of a.results) mon[t.mon || 'khac'] = [t.lam, t.sd, Math.round(t.td * 100) / 100, t.hoc];
+    const W = {}; for (const t of b.results) W[t.week] = t; const now = Date.now(), T = []; for (let i = 11; i >= 0; i--) { const k = tuan(now - i * 7 * 86400000); T.push([k, W[k] ? W[k].xp : 0, W[k] ? W[k].n : 0]); }
+    return { lop: lopGon(l), hs: { id: x.id, username: x.username, nick: x.nick, ten: await moTen(await khoaDuLieu(K, 'lop:' + l.id), l.id, x.id, x.ten_ma), grade: x.grade, locked: !!x.locked, tuTao: !!x.boi && x.boi === l.owner, mkTam: !!x.mk_tam, vao: x.vao, gan: Math.max(x.last_login, x.gan) }, mon, tuan: T };
+  },
+  /* Bài đã làm, bài đã học của một học sinh trong lớp; không gửi ghi chú, việc cần làm, sổ lỗi sai */
+  'GET /v1/gv/bai-lam': async ({ env, u, url, K }) => {
+    const { x } = await hsCua(env, u, url.searchParams.get('lop'), url.searchParams.get('id'));
+    if (x.tt !== 1) throw new Loi(403, 'Học sinh chưa nhận lời mời vào lớp nên thầy cô chưa xem được kết quả.');
+    const m = String(url.searchParams.get('sau') || '').match(/^(\d+)_(.+)$/), at = m ? Number(m[1]) : 9e15, id = m ? m[2] : '';
+    const r = await env.DB.prepare("SELECT col, id, data, at FROM items WHERE user_id = ?1 AND col IN ('results', 'progress') AND deleted = 0 AND (at < ?2 OR (at = ?2 AND id > ?3)) ORDER BY at DESC, id LIMIT 81").bind(x.id, at, id).all();
+    const ds = r.results.slice(0, 80), key = await khoaDuLieu(K, x.id), out = [];
+    for (const y of ds) {
+      try {
+        const d = JSON.parse(await giaiMa(key, x.id, y.col, y.id, y.data)), luc = Date.parse(d.at) || y.at;
+        if (y.col === 'results') out.push({ t: String(d.title || 'Bài luyện tập').slice(0, 160), k: d.kind || '', s: d.s || '', g: Number(d.g) || 0, d: Number(d.score) || 0, c: Number(d.correct) || 0, n: Number(d.count) || 0, tg: Number(d.duration) || 0, at: luc });
+        else if (/^L:/.test(d.key || '')) out.push({ hoc: String(d.key).slice(2, 80), at: luc });
+      } catch (e) { /* bản ghi hỏng: bỏ qua */ }
+    }
+    const c = ds[ds.length - 1]; return { rows: out, sau: r.results.length > 80 ? c.at + '_' + c.id : '' };
+  },
+  /* Tạo sẵn tài khoản cho học sinh: xin số thứ tự trước (để máy thầy cô dẫn xuất khóa theo tên đăng nhập), rồi gửi danh sách */
+  'POST /v1/gv/giu-so': async ({ env, u, b }) => {
+    const l = await lopCua(env, u, b.lop), n = Math.floor(Number(b.n));
+    if (!(n >= 1 && n <= 60)) throw new Loi(400, 'Mỗi lần tạo từ 1 đến 60 tài khoản.');
+    await gioiHan(env, 'tk:' + u.id, 60, 86400, 'Hôm nay thầy cô đã tạo quá nhiều lượt tài khoản.');
+    const co = await env.DB.prepare('SELECT COUNT(*) AS n FROM members WHERE class_id = ?1').bind(l.id).first();
+    if (co.n + n > MAX_HS) throw new Loi(409, 'Mỗi lớp tối đa ' + MAX_HS + ' học sinh, lớp này đang có ' + co.n + '.');
+    const r = await env.DB.prepare('UPDATE classes SET stt = stt + ?2 WHERE id = ?1 AND stt + ?2 < 1000 RETURNING stt').bind(l.id, n).first();
+    if (!r) throw new Loi(409, 'Lớp này đã tạo quá nhiều tài khoản. Thầy cô mở lớp mới nhé.');
+    const ds = []; for (let i = r.stt - n + 1; i <= r.stt; i++) ds.push(l.goc.toLowerCase() + '.' + String(i).padStart(2, '0'));
+    return { ds };
+  },
+  'POST /v1/gv/tao-tk': async ({ env, u, b, K }) => {
+    const l = await lopCua(env, u, b.lop), ds = Array.isArray(b.ds) ? b.ds : [], now = Date.now();
+    if (!b.dongY) throw new Loi(400, 'Thầy cô cần xác nhận cha mẹ học sinh đã đồng ý.');
+    if (!ds.length || ds.length > 20) throw new Loi(400, 'Mỗi lần gửi từ 1 đến 20 tài khoản.');
+    const goc = l.goc.toLowerCase(), U = [], M = [];
+    for (const x of ds) {
+      const ten = chuanTen(x.username), m = ten.match(/^([a-z0-9]{6})\.(\d{2,3})$/), key = ktKhoa(x.key);
+      if (!m || m[1] !== goc || Number(m[2]) > l.stt || Number(m[2]) < 1) throw new Loi(400, 'Tên đăng nhập không đúng mẫu của lớp.');
+      const id = b64url(rand(12)), salt = b64url(rand(16));
+      U.push([id, ten, 'Bạn số ' + m[2], l.grade, salt, await bamMk(K, salt, key), await bamMa(K, salt, maKhoiPhuc())]);
+      M.push([id, await maTen(K, l.id, id, ktTenHs(x.ten))]);
+    }
+    try {
+      await env.DB.batch([
+        env.DB.prepare("INSERT INTO users(id, username, nick, grade, salt, pw, rec, created_at, consent, boi, mk_tam, th) SELECT json_extract(value,'$[0]'), json_extract(value,'$[1]'), json_extract(value,'$[2]'), json_extract(value,'$[3]'), json_extract(value,'$[4]'), json_extract(value,'$[5]'), json_extract(value,'$[6]'), ?2, ?3, ?4, 1, 1 FROM json_each(?1)").bind(JSON.stringify(U), now, CHINH_SACH + ' giao-vien:' + u.id + ' ' + new Date(now).toISOString(), l.owner),
+        env.DB.prepare("INSERT INTO members(class_id, user_id, ten, tt, at) SELECT ?2, json_extract(value,'$[0]'), json_extract(value,'$[1]'), 1, ?3 FROM json_each(?1)").bind(JSON.stringify(M), l.id, now)
+      ]);
+    } catch (e) { if (/UNIQUE/i.test(String(e))) throw new Loi(409, 'Có tên đăng nhập vừa được dùng. Thầy cô tạo lại giúp nhé.'); throw e; }
+    return { ok: true, n: U.length };
+  },
+  'POST /v1/gv/hoc-sinh': async ({ env, u, b, K }) => {
+    if (b.viec === 'moi') {
+      const l = await lopCua(env, u, b.lop); await gioiHan(env, 'moi:' + u.id, 200, 86400, 'Hôm nay thầy cô đã mời quá nhiều học sinh.');
+      const x = await env.DB.prepare('SELECT id, role FROM users WHERE username = ?1').bind(chuanTen(b.username)).first();
+      if (!x || x.role !== 'student') throw new Loi(404, 'Không có tài khoản học sinh nào tên "' + chuanTen(b.username).slice(0, 24) + '".');
+      const n = await env.DB.prepare('SELECT COUNT(*) AS n, SUM(user_id = ?2) AS co FROM members WHERE class_id = ?1').bind(l.id, x.id).first();
+      if (n.co) throw new Loi(409, 'Học sinh này đã có trong danh sách lớp.');
+      if (n.n >= MAX_HS) throw new Loi(409, 'Lớp đã đủ ' + MAX_HS + ' học sinh.');
+      await env.DB.prepare('INSERT INTO members(class_id, user_id, ten, tt, at) VALUES(?1, ?2, ?3, 0, ?4)').bind(l.id, x.id, await maTen(K, l.id, x.id, ktTenHs(b.ten)), Date.now()).run();
+      return { ok: true };
+    }
+    const { l, x } = await hsCua(env, u, b.lop, b.id);
+    if (b.viec === 'ten') { await env.DB.prepare('UPDATE members SET ten = ?3 WHERE class_id = ?1 AND user_id = ?2').bind(l.id, x.id, await maTen(K, l.id, x.id, ktTenHs(b.ten))).run(); return { ok: true }; }
+    if (b.viec === 'bo') { await env.DB.prepare('DELETE FROM members WHERE class_id = ?1 AND user_id = ?2').bind(l.id, x.id).run(); return { ok: true }; }
+    /* Các việc động tới chính tài khoản: chỉ với tài khoản do thầy cô của lớp tạo; tài khoản học sinh tự đăng kí thì quản trị viên xử lí ở mục Quản trị */
+    if (x.role !== 'student' || !x.boi || x.boi !== l.owner) throw new Loi(403, 'Tài khoản này do học sinh tự tạo nên thầy cô không đổi mật khẩu, khóa hay xóa được. Thầy cô có thể đưa học sinh ra khỏi lớp.');
+    if (b.viec === 'mk') {
+      const salt = b64url(rand(16)), key = ktKhoa(b.key);
+      await env.DB.batch([env.DB.prepare('UPDATE users SET salt = ?2, pw = ?3, rec = ?4, mk_tam = 1 WHERE id = ?1').bind(x.id, salt, await bamMk(K, salt, key), await bamMa(K, salt, maKhoiPhuc())), env.DB.prepare('DELETE FROM sessions WHERE user_id = ?1').bind(x.id), env.DB.prepare('DELETE FROM limits WHERE k = ?1').bind('dn:u:' + x.username)]);
+      return { ok: true };
+    }
+    if (b.viec === 'khoa' || b.viec === 'mo') { await env.DB.batch([env.DB.prepare('UPDATE users SET locked = ?2 WHERE id = ?1').bind(x.id, b.viec === 'khoa' ? 1 : 0), env.DB.prepare('DELETE FROM sessions WHERE user_id = ?1').bind(x.id)]); return { ok: true }; }
+    if (b.viec === 'xoa') { await xoaNhieu(env, [x.id]); return { ok: true }; }
+    throw new Loi(400, 'Yêu cầu không hợp lệ.');
+  },
+
+  /* ---------- Quản trị: số liệu chung và danh sách tài khoản ---------- */
   'GET /v1/ql/tong-quan': async ({ env }) => {
     const now = Date.now(), w = tuan(now);
-    const [a, c, d] = await env.DB.batch([
-      env.DB.prepare('SELECT COUNT(*) AS n, SUM(created_at > ?1) AS moi, SUM(last_login > ?1) AS dn FROM users').bind(now - 7 * 86400000),
-      env.DB.prepare('SELECT COUNT(*) AS n, SUM(xp) AS xp, SUM(n) AS bai FROM weekly WHERE week = ?1').bind(w),
-      env.DB.prepare('SELECT grade, COUNT(*) AS n FROM users GROUP BY grade ORDER BY grade')
+    const [a, c, d, e, g] = await env.DB.batch([
+      env.DB.prepare("SELECT SUM(role = 'student') AS hs, SUM(role = 'teacher') AS gv, SUM(role = 'student' AND created_at > ?1) AS moi, SUM(role = 'student' AND MAX(last_login, gan) > ?1) AS dn, SUM(role = 'student' AND locked = 1) AS khoa FROM users").bind(now - 7 * 86400000),
+      env.DB.prepare("SELECT COUNT(*) AS n, SUM(w.xp) AS xp, SUM(w.n) AS bai FROM weekly w JOIN users u ON u.id = w.user_id AND u.role = 'student' WHERE w.week = ?1").bind(w),
+      env.DB.prepare("SELECT grade, COUNT(*) AS n FROM users WHERE role = 'student' GROUP BY grade ORDER BY grade"),
+      env.DB.prepare('SELECT (SELECT COUNT(*) FROM classes) AS lop, (SELECT COUNT(DISTINCT user_id) FROM members WHERE tt = 1) AS trong'),
+      env.DB.prepare("SELECT w.week, COUNT(*) AS hs, SUM(w.n) AS bai FROM weekly w JOIN users u ON u.id = w.user_id AND u.role = 'student' WHERE w.week >= ?1 GROUP BY w.week").bind(tuan(now - 77 * 86400000))
     ]);
-    return { taiKhoan: a.results[0].n, moi7: a.results[0].moi || 0, dangNhap7: a.results[0].dn || 0, hocTuan: c.results[0].n, baiTuan: c.results[0].bai || 0, theoLop: d.results };
+    const x = a.results[0], W = {}, T = []; for (const y of g.results) W[y.week] = y;
+    for (let i = 11; i >= 0; i--) { const k = tuan(now - i * 7 * 86400000); T.push([k, W[k] ? W[k].hs : 0, W[k] ? W[k].bai : 0]); }
+    return { hocSinh: x.hs || 0, giaoVien: x.gv || 0, moi7: x.moi || 0, dangNhap7: x.dn || 0, khoa: x.khoa || 0, hocTuan: c.results[0].n, baiTuan: c.results[0].bai || 0, theoLop: d.results, soLop: e.results[0].lop, trongLop: e.results[0].trong, tuan: T };
   },
   'GET /v1/ql/nguoi-dung': async ({ env, url }) => {
-    const q = String(url.searchParams.get('q') || '').slice(0, 40).replace(/[%_\\]/g, ''), lop = ktLop(url.searchParams.get('lop')), tr = Math.max(0, Number(url.searchParams.get('trang')) || 0) * 50;
-    const r = await env.DB.prepare("SELECT u.*, COALESCE(w.xp, 0) AS xp, COALESCE(w.n, 0) AS bai FROM users u LEFT JOIN weekly w ON w.user_id = u.id AND w.week = ?1 WHERE (?2 = '' OR u.username LIKE '%' || ?2 || '%' OR u.nick LIKE '%' || ?2 || '%') AND (?3 = 0 OR u.grade = ?3) ORDER BY u.created_at DESC LIMIT 51 OFFSET ?4").bind(tuan(Date.now()), q, lop, tr).all();
-    return { con: r.results.length > 50, rows: r.results.slice(0, 50).map((x) => ({ ...congKhai(x), locked: !!x.locked, xp: x.xp, bai: x.bai })) };
+    const p = url.searchParams, q = String(p.get('q') || '').slice(0, 40).replace(/[%_\\]/g, ''), lop = ktLop(p.get('lop')), tr = Math.max(0, Math.floor(Number(p.get('trang')) || 0)) * 50;
+    const vai = ['student', 'teacher', 'admin'].includes(p.get('vai')) ? p.get('vai') : '';
+    const xep = { phan: 'xp DESC, u.created_at DESC', tong: 'tong DESC, u.created_at DESC', gan: 'MAX(u.last_login, u.gan) DESC', ten: 'u.username' }[p.get('xep')] || 'u.created_at DESC';
+    const r = await env.DB.prepare("SELECT u.*, COALESCE(w.xp, 0) AS xp, COALESCE(w.n, 0) AS bai, (SELECT COALESCE(SUM(xp), 0) FROM weekly WHERE user_id = u.id) AS tong, (SELECT COALESCE(SUM(n), 0) FROM weekly WHERE user_id = u.id) AS tbai, (SELECT json_group_array(json_object('id', c.id, 'ten', c.ten)) FROM members m JOIN classes c ON c.id = m.class_id WHERE m.user_id = u.id AND m.tt = 1) AS lops FROM users u LEFT JOIN weekly w ON w.user_id = u.id AND w.week = ?1 WHERE (?2 = '' OR u.username LIKE '%' || ?2 || '%' OR u.nick LIKE '%' || ?2 || '%') AND (?3 = 0 OR u.grade = ?3) AND (?5 = '' OR u.role = ?5) ORDER BY " + xep + ' LIMIT 51 OFFSET ?4').bind(tuan(Date.now()), q, lop, tr, vai).all();
+    return { con: r.results.length > 50, rows: r.results.slice(0, 50).map((x) => ({ ...congKhai(x), locked: !!x.locked, xp: x.xp, bai: x.bai, tong: x.tong, tongBai: x.tbai, lops: JSON.parse(x.lops || '[]'), gan: Math.max(x.last_login, x.gan) })) };
   },
   'POST /v1/ql/nguoi-dung': async ({ env, u, b, K }) => {
     const x = await env.DB.prepare('SELECT * FROM users WHERE id = ?1').bind(String(b.id || '')).first();
     if (!x) throw new Loi(404, 'Không tìm thấy tài khoản.');
     if (x.id === u.id || (x.role === 'admin' && b.viec !== 'cap-ma')) throw new Loi(400, 'Không thao tác được trên tài khoản quản trị.');
     if (b.viec === 'khoa' || b.viec === 'mo') { await env.DB.batch([env.DB.prepare('UPDATE users SET locked = ?2 WHERE id = ?1').bind(x.id, b.viec === 'khoa' ? 1 : 0), env.DB.prepare('DELETE FROM sessions WHERE user_id = ?1').bind(x.id)]); return { ok: true }; }
+    if (b.viec === 'gv' || b.viec === 'bo-gv') { await env.DB.prepare('UPDATE users SET role = ?2 WHERE id = ?1').bind(x.id, b.viec === 'gv' ? 'teacher' : 'student').run(); return { ok: true }; }
     if (b.viec === 'doi-ten') { await env.DB.prepare("UPDATE users SET nick = 'Bạn học' WHERE id = ?1").bind(x.id).run(); return { ok: true }; }
     if (b.viec === 'cap-ma') { const ma = maKhoiPhuc(); await env.DB.batch([env.DB.prepare('UPDATE users SET rec = ?2 WHERE id = ?1').bind(x.id, await bamMa(K, x.salt, ma)), env.DB.prepare('DELETE FROM limits WHERE k = ?1').bind('kp:u:' + x.username)]); return { ok: true, maKhoiPhuc: ma }; }
-    if (b.viec === 'xoa') { await xoaNguoiDung(env, x.id); return { ok: true }; }
+    if (b.viec === 'xoa') { await xoaNhieu(env, [x.id]); return { ok: true }; }
     throw new Loi(400, 'Yêu cầu không hợp lệ.');
   }
 };
 const KHONG_CAN_PHIEN = ['GET /v1/suc-khoe', 'POST /v1/dang-ki', 'POST /v1/dang-nhap', 'POST /v1/khoi-phuc'];
 
-async function xoaNguoiDung(env, id) {
-  await env.DB.batch(['items', 'weekly', 'sessions'].map((t) => env.DB.prepare('DELETE FROM ' + t + ' WHERE user_id = ?1').bind(id)).concat(env.DB.prepare('DELETE FROM users WHERE id = ?1').bind(id)));
+async function maLopMoi(env) {
+  for (let i = 0; i < 5; i++) { const m = maLop(); if (!(await env.DB.prepare('SELECT 1 FROM classes WHERE ma = ?1 OR goc = ?1').bind(m).first())) return m; }
+  throw new Loi(503, 'Chưa tạo được mã lớp. Thầy cô thử lại nhé.');
+}
+/* Xóa hẳn tài khoản cùng mọi dữ liệu; nếu là giáo viên thì các lớp của người đó cũng đóng theo */
+async function xoaNhieu(env, ids) {
+  if (!ids.length) return;
+  const J = JSON.stringify(ids), trong = ' IN (SELECT value FROM json_each(?1))';
+  await env.DB.batch([
+    ...['items', 'weekly', 'sessions', 'tong', 'members'].map((t) => 'DELETE FROM ' + t + ' WHERE user_id' + trong),
+    'DELETE FROM members WHERE class_id IN (SELECT id FROM classes WHERE owner' + trong + ')',
+    'DELETE FROM classes WHERE owner' + trong, 'DELETE FROM users WHERE id' + trong
+  ].map((q) => env.DB.prepare(q).bind(J)));
 }
 /* Dọn dẹp: phiên và giới hạn đã hết hạn; tài khoản không dùng 24 tháng; bản ghi đã xóa quá 90 ngày */
 async function donDep(env) {
@@ -302,8 +548,8 @@ async function donDep(env) {
     env.DB.prepare('DELETE FROM limits WHERE reset_at < ?1').bind(now),
     env.DB.prepare('DELETE FROM weekly WHERE week < ?1').bind(tuan(now - 400 * 86400000))
   ]);
-  const cu = await env.DB.prepare("SELECT id FROM users WHERE MAX(last_login, created_at) < ?1 AND role = 'student' LIMIT 20").bind(now - 730 * 86400000).all();
-  for (const x of cu.results) await xoaNguoiDung(env, x.id);
+  const cu = await env.DB.prepare("SELECT id FROM users WHERE MAX(last_login, created_at, gan) < ?1 AND role = 'student' LIMIT 20").bind(now - 730 * 86400000).all();
+  await xoaNhieu(env, cu.results.map((x) => x.id));
 }
 
 export default {
@@ -333,6 +579,7 @@ export default {
       if (!KHONG_CAN_PHIEN.includes(ten)) {
         u = await layPhien(env, req);
         if (url.pathname.startsWith('/v1/ql/') && u.role !== 'admin') throw new Loi(403, 'Chỉ quản trị viên mới dùng được mục này.');
+        if (url.pathname.startsWith('/v1/gv/') && u.role !== 'admin' && u.role !== 'teacher') throw new Loi(403, 'Mục này dành cho giáo viên.');
         if (ten === 'POST /v1/dong-bo') await gioiHan(env, 'db:' + u.id, 240, 600, 'Đồng bộ quá nhiều lần.');
       }
       const kq = await f({ req, env, url, b, K, u });

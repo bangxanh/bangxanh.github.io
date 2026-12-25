@@ -72,6 +72,7 @@
   /* ---------- Chữ có định dạng của Bảng Xanh → đoạn chạy (run) của Word ----------
      **đậm**, x^{2}, x^(2), H_{2}O, x_1, vectơ (chữ + U+20D7), xuống dòng */
   function rpr(o) {
+    o = o || {};
     return '<w:rPr>' + (o.b ? '<w:b/><w:bCs/>' : '') + (o.i ? '<w:i/><w:iCs/>' : '') + (o.mau ? '<w:color w:val="' + o.mau + '"/>' : '') + (o.sz ? '<w:sz w:val="' + o.sz + '"/><w:szCs w:val="' + o.sz + '"/>' : '') + (o.u ? '<w:u w:val="single"/>' : '') + (o.va ? '<w:vertAlign w:val="' + o.va + '"/>' : '') + '</w:rPr>';
   }
   function run(t, o) {

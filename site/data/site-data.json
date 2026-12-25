@@ -9,9 +9,16 @@
   },
   "news": [
     {
+      "id": "n-20261225b",
+      "at": "2026-12-25T23:30:00+07:00",
+      "pinned": true,
+      "title": "Thầy cô mở lớp, theo dõi được từng học sinh",
+      "body": "**Thầy cô**: mở lớp, đưa mã cho học sinh hoặc tạo sẵn tài khoản cho cả lớp. Sổ lớp cho biết sĩ số, ai đã học trong tuần, điểm từng môn và em nào cần nhắc.\n**Học sinh**: có mã lớp thì vào mục Tài khoản, chọn Vào lớp của thầy cô. Thầy cô chỉ thấy bài học, bài làm và điểm của em, không thấy mật khẩu hay ghi chú."
+    },
+    {
       "id": "n-20261225",
       "at": "2026-12-25T10:30:00+07:00",
-      "pinned": true,
+      "pinned": false,
       "title": "Có thêm Trò chơi, Tạo đề và Trộn đề",
       "body": "**Trò chơi**: 7 trò ôn bài đúng lớp em đang học, từ leo đỉnh Fansipan đến kéo co hai đội. Chơi xong cũng được cộng phấn.\n**Tạo đề, trộn đề**: thầy cô chọn bài là có đề trắc nghiệm tải về Word kèm đáp án, hoặc gửi đường dẫn cho học sinh làm online. Đề Word có sẵn cũng trộn được thành nhiều mã."
     },

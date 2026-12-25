@@ -233,6 +233,7 @@
   /* ---------- Khung trang ---------- */
   var NAV = [
     { id: 'home', label: 'Trang chủ', icon: 'home', tab: 1 },
+    { id: 'lophoc', label: 'Lớp học của tôi', icon: 'users', gv: true },
     { id: 'learn', label: 'Học liệu', icon: 'book', tab: 1, short: 'Bài học' },
     { id: 'quiz', label: 'Luyện tập', icon: 'quiz', tab: 1 },
     { id: 'trochoi', label: 'Trò chơi', icon: 'game', tab: 1 },
@@ -244,10 +245,10 @@
     { id: 'tools', label: 'Tiện ích', icon: 'tools' },
     { id: 'account', label: 'Tài khoản', icon: 'user' },
     { id: 'chiase', label: 'Giới thiệu với bạn bè', icon: 'share' },
-    { id: 'quanli', label: 'Quản lí tài khoản', icon: 'shield', ql: true },
+    { id: 'quanli', label: 'Quản trị', icon: 'shield', ql: true },
     { id: 'admin', label: 'Quản trị', icon: 'shield', admin: true }
   ];
-  function navOk(n) { return (!n.admin || App.isAdmin()) && (!n.ql || (App.user && App.user.admin && App.store.mode === 'cloud')) && (!n.member || !App.isGuest()); }
+  function navOk(n) { return (!n.admin || App.isAdmin()) && (!n.ql || (App.user && App.user.admin && App.store.mode === 'cloud')) && (!n.gv || App.laGv()) && (!n.member || !App.isGuest()); }
   function renderShell(root) {
     var u = App.user, g = App.isGuest(), dn = App.server || App.cloudOn();
     var ten = u.fullname === 'Bạn học' && g ? 'Khách' : u.fullname;
@@ -256,7 +257,7 @@
         return '<a href="#' + n.id + '" data-nav="' + n.id + '">' + icon(n.icon) + '<span>' + n.label + '</span></a>';
       }).join('') + '</nav>' +
       '<div class="side-foot">' + App.themeButton(true) +
-      '<div class="me"><span class="avatar">' + esc(initials(ten)) + '</span><span class="me-txt"><b>' + esc(ten) + '</b><small>' + (u.role === 'admin' ? 'Quản trị viên' : u.grade ? 'Lớp ' + u.grade : 'Chưa chọn lớp') + '</small></span>' +
+      '<div class="me"><span class="avatar">' + esc(initials(ten)) + '</span><span class="me-txt"><b>' + esc(ten) + '</b><small>' + (u.role === 'admin' || u.admin ? 'Quản trị viên' : u.gv ? 'Giáo viên' : u.grade ? 'Lớp ' + u.grade : 'Chưa chọn lớp') + '</small></span>' +
       (g ? (dn ? '<button class="btn sm chalk" id="btn-login">Đăng nhập</button>' : '') : '<button class="icon-btn" id="btn-logout" title="Đăng xuất" aria-label="Đăng xuất">' + icon('logout') + '</button>') + '</div>' +
       (App.store.mode === 'cloud' ? '<div class="mode-pill db-' + App.store.trangThai + '" data-dongbo>' + App.chuDongBo(App.store.trangThai) + '</div>' : g && dn ? '' : '<div class="mode-pill ' + App.store.mode + '">' + modeText() + '</div>') + '</div></aside>' +
       '<div class="side-scrim" id="scrim"></div>' +
@@ -290,7 +291,7 @@
 
   var routeToken = 0;
   /* Trang không có trên thanh điều hướng: #bai/<mã bài>, #in/<loại>/<lớp-môn> */
-  var HIDDEN_ROUTES = { de: 'quiz', inde: 'taode', bai: 'learn', 'in': 'docs', results: 'thanhtich', vaolop: 'account', chinhsach: 'account', loisai: 'quiz' };
+  var HIDDEN_ROUTES = { de: 'quiz', inde: 'taode', bai: 'learn', 'in': 'docs', results: 'thanhtich', vaolop: 'account', thamgia: 'account', chinhsach: 'account', loisai: 'quiz' };
   async function route(keep) {
     if (!App.user) return;
     keep = keep === true;
@@ -303,7 +304,7 @@
     var item = NAV.find(function (n) { return n.id === navName; });
     if (name === 'login' && App.isGuest() && App.server) { App.showAuth('login'); return; }
     if (name === 'rank' && App.isGuest() && App.cloudOn()) { name = 'vaolop'; App.S.tab = 'dangnhap'; }
-    else if (!item || !navOk(item) || !App.views[name]) { name = 'home'; }
+    else if (!item || (!navOk(item) && name !== 'lophoc') || !App.views[name]) { name = 'home'; }
     document.body.classList.remove('nav-open');
     document.body.setAttribute('data-trang', name);
     if (name !== 'bai' && name !== 'in' && name !== 'de') document.title = (App.settings.siteName || 'Bảng Xanh') + (name === 'home' ? ' – Học online miễn phí lớp 1 đến lớp 12: bài giảng, bài tập có lời giải' : '');
