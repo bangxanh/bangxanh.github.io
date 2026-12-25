@@ -13,6 +13,9 @@
    - Quản trị viên (admin): số liệu chung, danh sách tài khoản, mọi lớp học; cấp hoặc bỏ quyền giáo viên, quyền quản trị.
    Ghi chú, việc cần làm và sổ lỗi sai không ai ngoài học sinh đọc được. */
 
+import { PhongChoi, SO_CAU, TRO } from './phong.js';
+export { PhongChoi };
+
 const CHINH_SACH = '2026-12c';
 const PHIEN_NGAY = 60;
 const COLS = ['results', 'progress', 'notes', 'todos', 'badges', 'mistakes'];
@@ -405,6 +408,21 @@ const TT = {
     return { tuan: w, ten: l.ten, rows: a.results.map((x, i) => ({ hang: i + 1, id: l.owner === u.id || u.role === 'admin' ? x.id : undefined, nick: x.nick, xp: x.xp, n: x.n, toi: x.id === u.id })), toi: b.results[0] || { xp: 0, n: 0 }, thamGia: !!l.toi_dua };
   },
 
+  /* ---------- Chơi online: mở phòng, hỏi phòng; vào phòng bằng WebSocket ở /v1/choi/vao ---------- */
+  'POST /v1/choi/tao': async ({ env, req, b, K }) => {
+    const tro = String(b.tro || ''); if (!TRO[tro] || !env.PHONG) throw new Loi(400, 'Trò chơi này chưa chơi online được.');
+    await gioiHan(env, 'ct:' + await maMang(K, req), 120, 3600, 'Mạng này vừa mở quá nhiều phòng.');
+    let ds = []; if (tro === 'thuyen') { ds = ktCauHoi(b.ds).filter((q) => q.t === 'mc').slice(0, SO_CAU).map((q) => ({ ...q, s: MON.includes(b.s) ? b.s : '' })); if (ds.length < 3) throw new Loi(400, 'Cần ít nhất 3 câu nhiều lựa chọn.'); }
+    const giay = Math.max(10, Math.min(60, Math.floor(Number(b.giay) || 20)));
+    for (let i = 0; i < 6; i++) { const ma = String(100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000)); if (await env.PHONG.get(env.PHONG.idFromName(ma)).tao({ tro, ma, ds, giay, ten: chuGon(b.ten, 80) })) return { ma }; }
+    throw new Loi(503, 'Chưa mở được phòng. Em thử lại nhé.');
+  },
+  'GET /v1/choi/phong': async ({ env, req, url, K }) => {
+    await gioiHan(env, 'cp:' + await maMang(K, req), 900, 3600, 'Mạng này hỏi phòng quá nhiều lần.');
+    const ma = String(url.searchParams.get('ma') || ''), p = /^\d{6}$/.test(ma) && env.PHONG ? await env.PHONG.get(env.PHONG.idFromName(ma)).co() : null;
+    if (!p) throw new Loi(404, 'Không có phòng nào mang mã này. Em xem lại mã nhé.'); return p;
+  },
+
   /* ---------- Học sinh: bài thầy cô giao ---------- */
   'GET /v1/bai-giao': async ({ env, u }) => {
     const r = await env.DB.prepare('SELECT g.id, g.loai, g.ten, g.mon, g.grade, g.de, g.so, g.tg, g.han, g.lan, g.xem, g.ghi, g.at, c.ten AS lop, n.lan AS da, n.diem, n.dung, n.so AS nso, n.at AS nop, n.tre FROM members m JOIN bai_giao g ON g.class_id = m.class_id JOIN classes c ON c.id = g.class_id LEFT JOIN bai_nop n ON n.giao_id = g.id AND n.user_id = m.user_id WHERE m.user_id = ?1 AND m.tt = 1 AND (length(g.cho) = 0 OR instr(g.cho, ?2) > 0) ORDER BY g.at DESC LIMIT 100').bind(u.id, '"' + u.id + '"').all();
@@ -744,7 +762,7 @@ function chamDe(qs, ans, mon) {
   });
   return { diem: tong ? Math.round(duoc / tong * 1000) / 100 : 0, dung, ct };
 }
-const KHONG_CAN_PHIEN = ['GET /v1/suc-khoe', 'POST /v1/dang-ki', 'POST /v1/dang-nhap', 'POST /v1/khoi-phuc'];
+const KHONG_CAN_PHIEN = ['POST /v1/choi/tao', 'GET /v1/choi/phong', 'GET /v1/suc-khoe', 'POST /v1/dang-ki', 'POST /v1/dang-nhap', 'POST /v1/khoi-phuc'];
 
 async function maLopMoi(env) {
   for (let i = 0; i < 5; i++) { const m = maLop(); if (!(await env.DB.prepare('SELECT 1 FROM classes WHERE ma = ?1 OR goc = ?1').bind(m).first())) return m; }
@@ -784,6 +802,12 @@ export default {
     const H = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer', 'Vary': 'Origin' };
     if (okNguon || doc) Object.assign(H, { 'Access-Control-Allow-Origin': okNguon ? origin : '*', 'Access-Control-Allow-Methods': 'GET, POST, PUT, OPTIONS', 'Access-Control-Allow-Headers': 'Authorization, Content-Type', 'Access-Control-Max-Age': '86400' });
     const tra = (o, ma) => new Response(JSON.stringify(o), { status: ma || 200, headers: H });
+    /* Vào phòng chơi: chỉ nhận từ các trang của Bảng Xanh; không cần đăng nhập */
+    if (url.pathname === '/v1/choi/vao') {
+      if (req.headers.get('Upgrade') !== 'websocket') return tra({ error: 'Yêu cầu không hợp lệ.' }, 426);
+      const ma = String(url.searchParams.get('ma') || ''); if (!okNguon || !env.PHONG || !/^\d{6}$/.test(ma)) return new Response(null, { status: 403 });
+      return env.PHONG.get(env.PHONG.idFromName(ma)).fetch(req);
+    }
     if (req.method === 'OPTIONS') return new Response(null, { status: okNguon || doc ? 204 : 403, headers: H });
     try {
       const ten = req.method + ' ' + url.pathname, f = Object.prototype.hasOwnProperty.call(TT, ten) ? TT[ten] : null;
