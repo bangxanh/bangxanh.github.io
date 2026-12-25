@@ -154,6 +154,7 @@
   function chiDapAn(v) { var ns = nhom(v.qs), da = [], nhan = []; ns.forEach(function (n, i) { n.qs.forEach(function (q, k) { da.push(dapAn(q)); nhan.push((ns.length > 1 ? LA_MA[i] + '.' : '') + (k + 1)); }); }); return { ma: v.ma, da: da, nhan: nhan }; }
   function tenTep(s) { return U.plain(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'de-thi'; }
   async function taiWord(de, ds, o) {
+    U.mon(de.s);
     var K = await khoHinh(de.qs), t = tenTep(de.ten + ' ' + de.mon), tep = [];
     for (var i = 0; i < ds.length; i++) tep.push({ ten: 'De-' + ds[i].ma + '.docx', data: await wordDe(de, ds[i], K) });
     tep.push({ ten: 'Dap-an.docx', data: await wordDapAn(de, ds) }, { ten: 'Dap-an.xlsx', data: await excelDapAn(ds.map(chiDapAn)) });
@@ -242,7 +243,7 @@
     try { de = await giaiMa(ma); } catch (e) { de = null; }
     if (!alive()) return;
     if (!de || !de.qs.length) { main.innerHTML = '<div class="page narrow"><section class="card"><h1>Không mở được đề</h1><p>Đường dẫn có thể bị cắt mất một đoạn khi gửi. Em nhờ thầy cô gửi lại, hoặc bấm giữ rồi chép cả đường dẫn.</p><p><a class="btn primary" href="#quiz">Luyện tập đề khác</a></p></section></div>'; return; }
-    document.title = de.ten + ' | Bảng Xanh';
+    document.title = de.ten + ' | Bảng Xanh'; U.mon(de.s);
     var dem = nhom(de.qs).map(function (n) { return n.qs.length + ' câu ' + TEN[n.t].toLowerCase(); }).join(', '), ten = '';
     try { ten = localStorage.getItem('bx_ten_nop') || ''; } catch (e) { /* bỏ qua */ }
     main.innerHTML = '<div class="page narrow"><section class="bang"><div class="bang-mat"><p class="bang-ngay">Thầy cô giao cho em một đề</p><p class="bang-mon">' + esc(de.mon || App.subjShort(de.s, de.g) + ' ' + (de.g || '')) + '</p><h1 class="bang-bai">' + esc(de.ten) + '</h1><p class="bang-loi">' + de.qs.length + ' câu' + (de.tg ? ', ' + de.tg + ' phút' : ', không giới hạn thời gian') + '</p></div><div class="bang-mang" aria-hidden="true"><i class="phan trang"></i><i class="phan vang"></i><i class="phan hong"></i><i class="khan"></i></div></section>' +

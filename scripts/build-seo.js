@@ -26,10 +26,10 @@ function long(s, g) {
 }
 const level = (g) => (g <= 5 ? 'Tiểu học' : g <= 9 ? 'THCS' : 'THPT');
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-function fmt(t) {
-  return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/((?:[A-Z](?:&#39;)?){2}|[A-Za-z0][₀-₉]?(?:&#39;)?)\u20D7/g, '<span class="vt">$1</span>').replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>').replace(/\^\(([^)]+)\)/g, '<sup>$1</sup>')
-    .replace(/_\{([^}]+)\}/g, '<sub>$1</sub>').replace(/([\p{L}\p{N}°])_([\p{L}\p{N}]+)/gu, '$1<sub>$2</sub>');
-}
+const CT = require('../site/js/cong-thuc.js');
+/* Kiểu chữ công thức và phông Tinos dùng chung với css/app.css */
+const CSS_CT = (() => { const c = fs.readFileSync(path.join(DIR, 'css', 'app.css'), 'utf8'), i = c.indexOf('@font-face{font-family:Tinos'), j = c.indexOf('/* CT-KET-THUC */'); if (i < 0 || j < 0) throw new Error('Thiếu khối CT trong app.css'); return c.slice(i, j); })();
+function fmt(t) { return CT.html(t); }
 function cat(t, n) { t = String(t).replace(/\*\*/g, '').replace(/\s+/g, ' ').trim(); return t.length <= n ? t : t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…'; }
 function crumbs(ds) { return { '@type': 'BreadcrumbList', itemListElement: ds.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d[0], item: SITE + d[1] })) }; }
 function page(title, desc, body, file, ld) {
@@ -53,7 +53,7 @@ for (let g = 1; g <= 12; g++) {
   for (const s of SUBJ) {
     const books = (D.curriculum[String(g)] || {})[s] || [];
     if (!books.length) continue;
-    const file = 'lop-' + g + '-' + s + '.html';
+    CT.mon = s; const file = 'lop-' + g + '-' + s + '.html';
     const nq = D.questions.filter((q) => q.g === g && q.s === s).length;
     const chapters = books.reduce((a, b) => a + b.chapters.length, 0);
     const title = short(s, g) + ' lớp ' + g + ' Kết nối tri thức – Bài giảng, bài tập có lời giải | ' + siteName;
@@ -118,13 +118,14 @@ article{background:var(--surface);border:1px solid var(--line);border-radius:12p
 .actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--board);color:#fff;text-decoration:none;font-weight:600}.btn.ghost{background:transparent;color:var(--board);border:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.grade{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px}.grade small{color:var(--muted)}
 .more{margin-top:28px}ul.cot{columns:2 300px;column-gap:28px}ul.cot li{break-inside:avoid}ol.lessons li{margin:4px 0}figure{margin:10px 0;text-align:center}figure img{max-width:100%;height:auto;background:#fff;border-radius:10px}figcaption{font-size:.88rem;color:var(--muted)}ol.lessons small{color:var(--muted)}details summary{cursor:pointer;color:var(--board);font-weight:600}footer{max-width:860px;margin:0 auto;padding:0 18px 40px;color:var(--muted);font-size:.85rem}
-h2 a{text-decoration:none}main a{text-underline-offset:3px}.top{position:sticky;top:0;z-index:5}footer a{margin-right:16px}article ol{margin:6px 0;padding-left:1.3em}main section>p{max-width:70ch}
+${CSS_CT}
+.bai article p,.bai article li,.bai section>ul li{font-family:'Times New Roman',Tinos,'Liberation Serif',Times,serif;font-size:1.12rem;line-height:1.6}h2 a{text-decoration:none}main a{text-underline-offset:3px}.top{position:sticky;top:0;z-index:5}footer a{margin-right:16px}article ol{margin:6px 0;padding-left:1.3em}main section>p{max-width:70ch}
 `);
 /* Trang tĩnh cho từng bài có bài giảng: hoc/bai/<mã bài>.html */
 fs.mkdirSync(path.join(out, 'bai'), { recursive: true });
 const L = ['A', 'B', 'C', 'D'];
 for (const lp of lessonPages) {
-  const { g, s } = lp, l = lp.x.l, u = lp.x.u, b = lp.x.b;
+  CT.mon = lp.s; const { g, s } = lp, l = lp.x.l, u = lp.x.u, b = lp.x.b;
   const name = (l.n ? l.n + '. ' : '') + l.t;
   const file = 'bai/' + l.id + '.html';
   const title = name + ' – ' + b.title + ' (Kết nối tri thức) | ' + siteName;
@@ -146,7 +147,7 @@ for (const lp of lessonPages) {
   body += '<p class="more">' + (lp.prev ? '← <a href="' + lp.prev.l.id + '.html">' + esc((lp.prev.l.n ? lp.prev.l.n + '. ' : '') + lp.prev.l.t) + '</a>' : '') + (lp.prev && lp.next ? ' · ' : '') + (lp.next ? '<a href="' + lp.next.l.id + '.html">' + esc((lp.next.l.n ? lp.next.l.n + '. ' : '') + lp.next.l.t) + '</a> →' : '') + '</p>';
   const ld = [crumbs([[siteName, ''], [short(s, g) + ' ' + g, 'hoc/lop-' + g + '-' + s + '.html'], [cat(name, 90), 'hoc/' + file]]),
     { '@type': 'LearningResource', name: cat(name + ' – ' + b.title, 110), description: cat(desc, 280), url: SITE + 'hoc/' + file, inLanguage: 'vi', learningResourceType: ['Bài giảng', 'Bài tập'], educationalLevel: 'Lớp ' + g, about: short(s, g), isAccessibleForFree: true, provider: { '@id': SITE + '#org' }, teaches: l.goals.slice(0, 3).map((x) => cat(x, 160)) }];
-  const html = page(title, desc, body, file, ld).replace('href="../icon.svg"', 'href="../../icon.svg"').replace('href="style.css"', 'href="../style.css"').replace('class="brand" href="../"', 'class="brand" href="../../"').replace('class="cta" href="../"', 'class="cta" href="../../#bai/' + l.id + '"');
+  const html = page(title, desc, '<div class="bai">' + body + '</div>', file, ld).replace('href="../icon.svg"', 'href="../../icon.svg"').replace('href="style.css"', 'href="../style.css"').replace('class="brand" href="../"', 'class="brand" href="../../"').replace('class="cta" href="../"', 'class="cta" href="../../#bai/' + l.id + '"');
   ghi(path.join(out, file), html);
 }
 /* Ngày sửa của từng trang: chỉ đổi khi nội dung bài đổi (scripts/ngay-sua.json, ghi lại bằng tham số --luu) */

@@ -173,9 +173,9 @@
     function batDau() {
       var n = Math.min(soCap, kho.length), cap = U.shuffle(kho).slice(0, n), the = [], mo = [], xong = 0, luot = 0, t0 = Date.now(), khoa = false;
       cap.forEach(function (x, i) { the.push({ c: i, t: x.o }, { c: i, t: x.r }); }); the = U.shuffle(the);
-      san.innerHTML = '<div class="row-gap lt-tt"><div class="seg">' + [6, 8, 10].filter(function (x) { return x <= kho.length; }).map(function (x) { return '<button class="seg-btn ' + (x === soCap ? 'on' : '') + '" data-n="' + x + '">' + x + ' cặp</button>'; }).join('') + '</div><span class="muted">Đã tìm <b id="l-x">0</b>/' + n + ' cặp, <b id="l-l">0</b> lượt lật</span></div><div class="lt-luoi n' + n + '">' + the.map(function (x, i) { return '<button class="lt" data-i="' + i + '" aria-label="Thẻ ' + (i + 1) + '"><span class="lt-sau">?</span><span class="lt-truoc' + (x.t.length > 22 ? ' nho' : '') + '"><b class="ltn">' + fmt(x.t) + '</b></span></button>'; }).join('') + '</div>';
+      san.innerHTML = '<div class="row-gap lt-tt"><div class="seg">' + [6, 8, 10].filter(function (x) { return x <= kho.length; }).map(function (x) { return '<button class="seg-btn ' + (x === soCap ? 'on' : '') + '" data-n="' + x + '">' + x + ' cặp</button>'; }).join('') + '</div><span class="muted">Đã tìm <b id="l-x">0</b>/' + n + ' cặp, <b id="l-l">0</b> lượt lật</span></div><div class="lt-luoi n' + n + '">' + the.map(function (x, i) { return '<button class="the-lat" data-i="' + i + '" aria-label="Thẻ ' + (i + 1) + '"><span class="lt-sau">?</span><span class="lt-truoc' + (x.t.length > 22 ? ' nho' : '') + '"><b class="ltn">' + fmt(x.t) + '</b></span></button>'; }).join('') + '</div>';
       $$('[data-n]', san).forEach(function (b) { b.onclick = function () { soCap = Number(b.dataset.n); batDau(); }; });
-      $$('.lt', san).forEach(function (b) {
+      $$('.the-lat', san).forEach(function (b) {
         b.onclick = function () {
           if (khoa || b.classList.contains('mo')) return; var i = Number(b.dataset.i); b.classList.add('mo'); b.setAttribute('aria-label', the[i].t); am('lat'); mo.push(b); if (mo.length < 2) return;
           luot++; $('#l-l', san).textContent = luot; var a = mo[0], d = mo[1]; mo = [];

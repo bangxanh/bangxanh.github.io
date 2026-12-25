@@ -108,7 +108,7 @@
     App.user = await App.store.me();
   }
   App.isGuest = function () { return !!(App.user && App.user.role === 'guest'); };
-  App.showAuth = function (tab) { if (App.cloudOn()) { App.S.tab = tab === 'reg' ? 'dangki' : 'dangnhap'; App.go('vaolop'); return; } renderAuth(U.$('#app'), tab || 'login'); };
+  App.showAuth = function (tab, cua) { if (App.cloudOn()) { App.S.tab = tab === 'reg' ? 'dangki' : 'dangnhap'; App.go('vaolop' + (cua === 'gv' ? '/thay-co' : cua === 'hs' ? '/hoc-sinh' : '')); return; } renderAuth(U.$('#app'), tab || 'login'); };
   App.cloudOn = function () { return !!(window.BXStore.Cloud && window.BXStore.Cloud.bat() && (window.BX_CONFIG || {}).edition === 'public'); };
   /* Đổi người học (đăng nhập, đăng xuất) mà không phải tải lại trang */
   App.doiKho = async function (store, toi) {
@@ -297,6 +297,7 @@
     keep = keep === true;
     var keepY = window.scrollY;
     var raw = (location.hash || '#home').slice(1) || 'home';
+    var tm = raw.match(/^(?:bai|in\/[a-z]+)\/\d+-(toan|van|anh|khtn|khxh)/); U.mon(tm ? tm[1] : '');
     var cut = raw.indexOf('/');
     var name = cut >= 0 ? raw.slice(0, cut) : raw;
     App.routeArg = cut >= 0 ? decodeURIComponent(raw.slice(cut + 1)) : '';

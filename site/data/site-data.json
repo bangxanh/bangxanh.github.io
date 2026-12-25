@@ -9,9 +9,16 @@
   },
   "news": [
     {
+      "id": "n-20261226",
+      "at": "2026-12-26T00:30:00+07:00",
+      "pinned": true,
+      "title": "Đăng nhập gọn hơn, công thức đẹp hơn",
+      "body": "**Đăng nhập** chia hai cửa: Học sinh và Thầy cô. Tạo tài khoản chỉ cần tên đăng nhập, lớp và mật khẩu. Thầy cô tạo xong là mở lớp được ngay.\n**Đề và bài học** dùng chữ Times New Roman, phân số, căn, tích phân, vectơ viết đúng như trong sách, cả khi tải về Word.\n**Ô điền đáp số** có thêm nút dấu trừ và dấu gạch phân số cho điện thoại."
+    },
+    {
       "id": "n-20261225b",
       "at": "2026-12-25T23:30:00+07:00",
-      "pinned": true,
+      "pinned": false,
       "title": "Thầy cô mở lớp, theo dõi được từng học sinh",
       "body": "**Thầy cô**: mở lớp, đưa mã cho học sinh hoặc tạo sẵn tài khoản cho cả lớp. Sổ lớp cho biết sĩ số, ai đã học trong tuần, điểm từng môn và em nào cần nhắc.\n**Học sinh**: có mã lớp thì vào mục Tài khoản, chọn Vào lớp của thầy cô. Thầy cô chỉ thấy bài học, bài làm và điểm của em, không thấy mật khẩu hay ghi chú."
     },

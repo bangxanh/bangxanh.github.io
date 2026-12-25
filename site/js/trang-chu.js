@@ -44,6 +44,7 @@
   function ngayBang() { var d = new Date(); return THU[d.getDay()] + ', ngày ' + d.getDate() + ' tháng ' + (d.getMonth() + 1) + ' năm ' + d.getFullYear(); }
   function vienPhan() { return '<div class="bang-mang" aria-hidden="true"><i class="phan trang"></i><i class="phan vang"></i><i class="phan hong"></i><i class="khan"></i></div>'; }
   App.views.home = async function (main, alive) {
+    var nm = App.NamMoi ? App.NamMoi.html() : '';
     var u = App.user, st = App.settings, g = u.grade, khach = App.isGuest();
     var r = await Promise.all([App.layThanhTich().catch(function () { return null; }), App.store.list('news').catch(function () { return []; }), App.store.list('exams').catch(function () { return []; }), App.Lessons.index().catch(function () { return { list: [], search: [] }; })]);
     if (!alive()) return;
@@ -52,7 +53,7 @@
     if (/\.github\.io$/.test(location.hostname) && mien !== location.hostname) h += '<div class="callout luu-y"><span>Bảng Xanh có địa chỉ mới dễ nhớ hơn: <b>' + esc(mien) + '</b>.' + (khach && T && (T.bai || T.hoc) ? ' Muốn mang thành tích ở đây theo, em tạo tài khoản trước rồi đăng nhập ở địa chỉ mới.' : '') + '</span><a class="btn sm primary" href="' + esc(moiDc) + '">Mở địa chỉ mới</a></div>';
     h += '<div id="nha-lop" class="stack"></div>';
     if (!g) {
-      h += '<section class="bang"><div class="bang-mat"><p class="bang-ngay">' + ngayBang() + '</p><h1 class="bang-bai">Bảng Xanh, lớp học miễn phí từ lớp 1 đến lớp 12</h1><p class="bang-loi">Em học lớp mấy?</p>' +
+      h += '<section class="bang"><div class="bang-mat"><p class="bang-ngay">' + ngayBang() + '</p>' + nm + '<h1 class="bang-bai">Bảng Xanh, lớp học miễn phí từ lớp 1 đến lớp 12</h1><p class="bang-loi">Em học lớp mấy?</p>' +
         '<div class="bang-lop">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) { return '<button data-lop="' + x + '" aria-label="Lớp ' + x + '">' + x + '</button>'; }).join('') + '</div></div>' + vienPhan() + '</section>' +
         '<section class="ba-dieu"><div>' + icon('book') + '<b>2.319 bài giảng</b><span>Theo từng bài trong SGK Kết nối tri thức, có hình minh họa và ví dụ giải mẫu.</span></div><div>' + icon('quiz') + '<b>Chấm và chữa ngay</b><span>Làm sai câu nào, xem lời giải câu đó. Câu sai được gom lại để luyện lần sau.</span></div><div>' + icon('lock') + '<b>Không cần tài khoản</b><span>Vào là học. Muốn giữ thành tích trên mọi máy thì tạo tài khoản, không hỏi tên thật hay số điện thoại.</span></div></section>';
     } else {
@@ -60,7 +61,7 @@
       if (g >= 10) cd = { ten: 'thi tốt nghiệp THPT ' + String(st.examDate || '').slice(0, 4), n: App.daysUntil(st.examDate) };
       else if (g === 9 && st.exam10Date) cd = { ten: 'thi vào lớp 10', n: App.daysUntil(st.exam10Date) };
       var sm = monHomNay(g), xongHN = tt && tt.res.some(function (x) { return x.title === tenHomNay(g, sm); });
-      h += '<section class="bang"><div class="bang-mat"><p class="bang-ngay">' + ngayBang() + '</p>' +
+      h += '<section class="bang"><div class="bang-mat"><p class="bang-ngay">' + ngayBang() + '</p>' + nm +
         (cd && cd.n > 0 ? '<p class="bang-goc">Còn <b>' + cd.n + '</b> ngày<br>' + esc(cd.ten) + '</p>' : '') +
         (tiep ? '<p class="bang-mon">' + esc(App.subjShort(tiep.x.s, g)) + ' ' + g + '</p><h1 class="bang-bai">' + esc(tenBai(tiep.x)) + '</h1>' : '<h1 class="bang-bai">Em đã học hết các bài môn này. Giỏi lắm!</h1>') +
         '<div class="bang-nut">' + (tiep ? '<a class="btn chalk lg" href="#bai/' + esc(tiep.x.id) + '">' + icon('book') + (tiep.dang ? 'Học tiếp bài này' : 'Vào bài học') + '</a>' : '<a class="btn chalk lg" href="#learn">Chọn môn khác</a>') +
@@ -94,8 +95,9 @@
     U.$$('[data-mon]', main).forEach(function (b) { b.onclick = function () { App.S.learn = { grade: g, subj: b.getAttribute('data-mon'), book: 0 }; App.go('learn'); }; });
     U.$$('[data-ml]', main).forEach(function (a) { a.addEventListener('click', function (e) { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); var p = a.getAttribute('data-ml').split('-'); App.S.learn = { grade: Number(p[0]), subj: p[1], book: 0 }; App.go('learn'); }); });
     U.$$('[data-doctab]', main).forEach(function (a) { a.onclick = function () { App.S.docTab = 'news'; }; });
-    U.$$('[data-dangki]', main).forEach(function (b) { b.onclick = function () { App.showAuth('reg'); }; });
+    U.$$('[data-dangki]', main).forEach(function (b) { b.onclick = function () { App.showAuth('reg', 'hs'); }; });
     var m = U.$('#muoi', main); if (m) m.onclick = function () { m.disabled = true; App.muoiCau(g).catch(App.fail).then(function () { m.disabled = false; }); };
+    if (App.NamMoi) App.NamMoi.noi(main);
     App.fillFeed(U.$('#feed-home', main), 5); App.oNhaLop(U.$('#nha-lop', main));
   };
   function deThi(exams, g) {

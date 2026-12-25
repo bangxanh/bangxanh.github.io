@@ -159,7 +159,7 @@
       return;
     }
     var it = DR.items[DR.i];
-    el.innerHTML = '<div class="drill"><p class="eyebrow">' + esc(LEVEL_NAMES[DR.lv - 1]) + ' · Phép tính ' + (DR.i + 1) + '/20 · Đúng ' + DR.ok + '</p><div class="drill-q">' + esc(it[0]) + ' = <input class="input drill-in" id="dr-in" inputmode="decimal" autocomplete="off" aria-label="Đáp án"></div>' +
+    el.innerHTML = '<div class="drill"><p class="eyebrow">' + esc(LEVEL_NAMES[DR.lv - 1]) + ' · Phép tính ' + (DR.i + 1) + '/20 · Đúng ' + DR.ok + '</p><div class="drill-q">' + esc(it[0]) + ' = ' + U.oSo('class="input drill-in" id="dr-in" aria-label="Đáp án"') + '</div>' +
       '<p class="drill-fb ' + (DR.last ? DR.last.cls : '') + '">' + (DR.last ? esc(DR.last.msg) : '&nbsp;') + '</p><div class="bar"><i style="width:' + (DR.i / 20 * 100) + '%"></i></div></div>';
     var inp = U.$('#dr-in', el);
     inp.focus();
@@ -311,7 +311,7 @@
       out = U.esc(UV.v) + ' ' + list[UV.from][0] + ' = <b>' + showNum(r) + '</b> ' + list[UV.to][0];
     }
     el.innerHTML = '<div class="chips">' + Object.keys(UNITS).map(function (k) { return '<button class="chip ' + (k === UV.cat ? 'on' : '') + '" data-cat="' + k + '">' + k + '</button>'; }).join('') + '</div>' +
-      '<div class="units-row"><input class="input lg" id="uv-v" value="' + esc(UV.v) + '" inputmode="decimal" aria-label="Giá trị"><select class="input" id="uv-f" aria-label="Từ đơn vị">' + list.map(function (u, i) { return '<option value="' + i + '"' + (i === UV.from ? ' selected' : '') + '>' + u[0] + '</option>'; }).join('') + '</select><span>→</span><select class="input" id="uv-t" aria-label="Sang đơn vị">' + list.map(function (u, i) { return '<option value="' + i + '"' + (i === UV.to ? ' selected' : '') + '>' + u[0] + '</option>'; }).join('') + '</select></div>' +
+      '<div class="units-row"><input class="input lg" id="uv-v" value="' + esc(UV.v) + '" inputmode="text" aria-label="Giá trị"><select class="input" id="uv-f" aria-label="Từ đơn vị">' + list.map(function (u, i) { return '<option value="' + i + '"' + (i === UV.from ? ' selected' : '') + '>' + u[0] + '</option>'; }).join('') + '</select><span>→</span><select class="input" id="uv-t" aria-label="Sang đơn vị">' + list.map(function (u, i) { return '<option value="' + i + '"' + (i === UV.to ? ' selected' : '') + '>' + u[0] + '</option>'; }).join('') + '</select></div>' +
       '<div class="units-out">' + (out || 'Nhập một số hợp lệ.') + '</div>' +
       (UV.cat === 'Độ dài' || UV.cat === 'Khối lượng' ? '<p class="muted small">Mỗi đơn vị liền nhau gấp (kém) nhau 10 lần.</p>' : UV.cat === 'Diện tích' ? '<p class="muted small">Mỗi đơn vị diện tích liền nhau gấp (kém) nhau 100 lần · 1 ha = 10 000 m².</p>' : UV.cat === 'Thể tích' ? '<p class="muted small">1 dm³ = 1 lít · mỗi đơn vị thể tích liền nhau gấp (kém) nhau 1000 lần.</p>' : '');
     U.$$('[data-cat]', el).forEach(function (b) { b.onclick = function () { UV.cat = b.getAttribute('data-cat'); UV.from = 0; UV.to = 1; renderUnits(el); }; });

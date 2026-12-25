@@ -9,7 +9,8 @@
    Phân quyền:
    - Học sinh (student): chỉ thấy dữ liệu của mình.
    - Giáo viên (teacher): thấy kết quả học của học sinh ĐÃ VÀO LỚP của mình; chỉ đặt lại mật khẩu, khóa, xóa được tài khoản do chính mình tạo.
-   - Quản trị viên (admin): số liệu chung, danh sách tài khoản, mọi lớp học; cấp quyền giáo viên.
+     Thầy cô tự đăng kí ở cửa "Thầy cô"; quyền này không cho thấy dữ liệu của ai cho tới khi học sinh tự vào lớp.
+   - Quản trị viên (admin): số liệu chung, danh sách tài khoản, mọi lớp học; cấp hoặc bỏ quyền giáo viên, quyền quản trị.
    Ghi chú, việc cần làm và sổ lỗi sai không ai ngoài học sinh đọc được. */
 
 const CHINH_SACH = '2026-12b';
@@ -33,7 +34,7 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL)`
 ];
 /* Bản 2 của cơ sở dữ liệu: lớp học, thành viên lớp, bảng tổng hợp kết quả */
-const BAN_CSDL = '2';
+const BAN_CSDL = '3';
 const SCHEMA2 = [
   `CREATE TABLE IF NOT EXISTS classes (id TEXT PRIMARY KEY, ten TEXT NOT NULL, grade INTEGER NOT NULL DEFAULT 0, ma TEXT NOT NULL UNIQUE, goc TEXT NOT NULL UNIQUE, owner TEXT NOT NULL, mo INTEGER NOT NULL DEFAULT 1, stt INTEGER NOT NULL DEFAULT 0, created_at INTEGER NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS classes_owner ON classes(owner)`,
@@ -41,6 +42,8 @@ const SCHEMA2 = [
   `CREATE INDEX IF NOT EXISTS members_user ON members(user_id)`,
   `CREATE TABLE IF NOT EXISTS tong (user_id TEXT NOT NULL, mon TEXT NOT NULL, lam INTEGER NOT NULL DEFAULT 0, sd INTEGER NOT NULL DEFAULT 0, td REAL NOT NULL DEFAULT 0, hoc INTEGER NOT NULL DEFAULT 0, gan INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (user_id, mon)) WITHOUT ROWID`
 ];
+/* Bản 3: một lần, trao quyền quản trị cho tài khoản chủ trang vừa tạo; chỉ ghi dấu băm của mã tài khoản, không ghi tên */
+const CHU_TRANG = 'f8cdRGFXPg8PqU7_t0r2xuaQl1wVtObxUoUDatqi8uM';
 const COT2 = ["boi TEXT NOT NULL DEFAULT ''", 'mk_tam INTEGER NOT NULL DEFAULT 0', 'th INTEGER NOT NULL DEFAULT 0', 'gan INTEGER NOT NULL DEFAULT 0'];
 const MAX_LOP = 40, MAX_HS = 100;   // số lớp mỗi giáo viên, số học sinh mỗi lớp
 
@@ -93,6 +96,10 @@ async function nangCap(env) {
   if (b && b.v === BAN_CSDL) return;
   await env.DB.batch(SCHEMA2.map((s) => env.DB.prepare(s)));
   for (const c of COT2) { try { await env.DB.prepare('ALTER TABLE users ADD COLUMN ' + c).run(); } catch (e) { if (!/duplicate column/i.test(String(e))) throw e; } }
+  if (!b || Number(b.v) < 3) {
+    const r = await env.DB.prepare("SELECT id FROM users WHERE role <> 'admin' AND created_at > 1798050000000 ORDER BY created_at DESC LIMIT 300").all();
+    for (const x of r.results) if (await sha256('quan-tri:' + x.id) === CHU_TRANG) await env.DB.prepare("UPDATE users SET role = 'admin' WHERE id = ?1").bind(x.id).run();
+  }
   await env.DB.prepare("INSERT INTO meta(k, v) VALUES('ban', ?1) ON CONFLICT(k) DO UPDATE SET v = ?1").bind(BAN_CSDL).run();
 }
 
@@ -117,7 +124,7 @@ function ktLop(g) { g = Number(g); return Number.isInteger(g) && g >= 0 && g <= 
 function ktKhoa(k) { if (!/^[A-Za-z0-9_-]{43}$/.test(String(k || ''))) throw new Loi(400, 'Yêu cầu không hợp lệ. Em tải lại trang rồi thử lại.'); return k; }
 function maKhoiPhuc() { const A = '23456789ABCDEFGHJKMNPQRSTVWXYZ'; let s = ''; while (s.length < 16) for (const b of rand(24)) if (b < 240 && s.length < 16) s += A[b % 30]; return s.replace(/(.{4})(?=.)/g, '$1-'); }
 const chuanMa = (s) => String(s || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
-const congKhai = (u) => ({ id: u.id, username: u.username, nick: u.nick, grade: u.grade, role: u.role, showRank: !!u.show_rank, createdAt: u.created_at, lastLogin: u.last_login, mkTam: !!u.mk_tam });
+const congKhai = (u) => ({ id: u.id, username: u.username, nick: u.nick, grade: u.grade, role: u.role, showRank: !!u.show_rank, createdAt: u.created_at, lastLogin: u.last_login, mkTam: !!u.mk_tam, tuLop: !!u.boi });
 const bamMk = async (K, salt, key) => b64url(await hmac(K.pepper, 'mk:' + salt + ':' + key));
 const bamMa = async (K, salt, ma) => b64url(await hmac(K.pepper, 'ma:' + salt + ':' + chuanMa(ma)));
 
@@ -194,15 +201,15 @@ const TT = {
   'GET /v1/suc-khoe': async ({ env }) => { await khoiTao(env); return { ok: true, app: 'bangxanh', chinhSach: CHINH_SACH }; },
 
   'POST /v1/dang-ki': async ({ env, req, b, K }) => {
-    const username = ktTen(b.username), nick = ktNick(b.nick), key = ktKhoa(b.key);
+    const username = ktTen(b.username), nick = ktNick(b.nick), key = ktKhoa(b.key), gv = b.vai === 'gv';
     if (!b.consent) throw new Loi(400, 'Em cần đọc và đồng ý với Chính sách dữ liệu (học sinh dưới 16 tuổi cần cha mẹ hoặc người giám hộ đồng ý).');
     await gioiHan(env, 'dk:' + await maMang(K, req), 150, 3600, 'Mạng này vừa tạo quá nhiều tài khoản.');
     await gioiHan(env, 'dk:ngay', 3000, 86400, 'Hôm nay trang đã nhận đủ số tài khoản mới.');
     if (await env.DB.prepare('SELECT 1 FROM users WHERE username = ?1').bind(username).first()) throw new Loi(409, 'Tên đăng nhập "' + username + '" đã có người dùng. Em chọn tên khác nhé.');
     const id = b64url(rand(12)), salt = b64url(rand(16)), ma = maKhoiPhuc(), now = Date.now();
     try {
-      await env.DB.prepare('INSERT INTO users(id, username, nick, grade, salt, pw, rec, show_rank, created_at, consent, th) VALUES(?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, 1)')
-        .bind(id, username, nick, ktLop(b.grade), salt, await bamMk(K, salt, key), await bamMa(K, salt, ma), b.showRank ? 1 : 0, now, CHINH_SACH + ' ' + new Date(now).toISOString()).run();
+      await env.DB.prepare('INSERT INTO users(id, username, nick, grade, salt, pw, rec, show_rank, created_at, consent, th, role) VALUES(?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, 1, ?11)')
+        .bind(id, username, nick, ktLop(b.grade), salt, await bamMk(K, salt, key), await bamMa(K, salt, ma), b.showRank && !gv ? 1 : 0, now, CHINH_SACH + (gv ? ' thay-co ' : ' ') + new Date(now).toISOString(), gv ? 'teacher' : 'student').run();
     } catch (e) { if (/UNIQUE/i.test(String(e))) throw new Loi(409, 'Tên đăng nhập "' + username + '" đã có người dùng. Em chọn tên khác nhé.'); throw e; }
     const token = await moPhien(env, req, id);
     return { token, maKhoiPhuc: ma, user: congKhai(await env.DB.prepare('SELECT * FROM users WHERE id = ?1').bind(id).first()) };
@@ -246,6 +253,17 @@ const TT = {
       env.DB.prepare('UPDATE weekly SET grade = ?2 WHERE user_id = ?1 AND week = ?3').bind(u.id, grade, tuan(Date.now()))
     ]);
     return { user: congKhai({ ...u, nick, grade, show_rank: sr }) };
+  },
+  /* Thầy cô lỡ tạo tài khoản học sinh: tự đổi sang tài khoản thầy cô. Tài khoản do lớp tạo cho học sinh thì không đổi được. */
+  'POST /v1/thanh-gv': async ({ env, u, b }) => {
+    if (!b.dongY) throw new Loi(400, 'Thầy cô cần xác nhận trước khi đổi.');
+    if (u.boi) throw new Loi(403, 'Tài khoản này do thầy cô tạo cho học sinh nên không đổi được.');
+    if (u.role !== 'student') return { user: congKhai(u) };
+    await env.DB.batch([
+      env.DB.prepare("UPDATE users SET role = 'teacher', show_rank = 0, consent = ?2 WHERE id = ?1").bind(u.id, CHINH_SACH + ' thay-co ' + new Date().toISOString()),
+      env.DB.prepare('DELETE FROM members WHERE user_id = ?1').bind(u.id)
+    ]);
+    return { user: congKhai({ ...u, role: 'teacher', show_rank: 0 }) };
   },
   'POST /v1/doi-mat-khau': async ({ env, u, b, K }) => {
     await gioiHan(env, 'dm:' + u.id, 8, 900, 'Em đã nhập sai nhiều lần.');
@@ -515,7 +533,10 @@ const TT = {
   'POST /v1/ql/nguoi-dung': async ({ env, u, b, K }) => {
     const x = await env.DB.prepare('SELECT * FROM users WHERE id = ?1').bind(String(b.id || '')).first();
     if (!x) throw new Loi(404, 'Không tìm thấy tài khoản.');
-    if (x.id === u.id || (x.role === 'admin' && b.viec !== 'cap-ma')) throw new Loi(400, 'Không thao tác được trên tài khoản quản trị.');
+    if (x.id === u.id) throw new Loi(400, 'Thầy cô không thao tác được trên chính tài khoản đang dùng.');
+    if (b.viec === 'bo-quan-tri' && x.role === 'admin') { await env.DB.prepare("UPDATE users SET role = 'teacher' WHERE id = ?1").bind(x.id).run(); return { ok: true }; }
+    if (b.viec === 'quan-tri' && x.role === 'teacher') { await env.DB.prepare("UPDATE users SET role = 'admin' WHERE id = ?1").bind(x.id).run(); return { ok: true }; }
+    if (x.role === 'admin' && b.viec !== 'cap-ma') throw new Loi(400, 'Tài khoản này đang có quyền quản trị. Bỏ quyền quản trị trước rồi mới thao tác tiếp.');
     if (b.viec === 'khoa' || b.viec === 'mo') { await env.DB.batch([env.DB.prepare('UPDATE users SET locked = ?2 WHERE id = ?1').bind(x.id, b.viec === 'khoa' ? 1 : 0), env.DB.prepare('DELETE FROM sessions WHERE user_id = ?1').bind(x.id)]); return { ok: true }; }
     if (b.viec === 'gv' || b.viec === 'bo-gv') { await env.DB.prepare('UPDATE users SET role = ?2 WHERE id = ?1').bind(x.id, b.viec === 'gv' ? 'teacher' : 'student').run(); return { ok: true }; }
     if (b.viec === 'doi-ten') { await env.DB.prepare("UPDATE users SET nick = 'Bạn học' WHERE id = ?1").bind(x.id).run(); return { ok: true }; }

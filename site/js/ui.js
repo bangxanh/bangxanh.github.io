@@ -8,27 +8,20 @@
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
   }
   /* Định dạng văn bản học liệu: **đậm**, xuống dòng, chỉ số trên/dưới, liên kết */
-  function fmtPart(t) {
-    t = esc(t);
-    t = t.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
-    t = t.replace(/((?:[A-Z](?:&#39;)?){2}|[A-Za-z0][₀-₉]?(?:&#39;)?)\u20D7/g, '<span class="vt">$1</span>'); // vectơ: mũi tên vẽ bằng CSS để máy nào cũng hiện
-    t = t.replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>').replace(/\^\(([^)]+)\)/g, '<sup>$1</sup>');
-    t = t.replace(/_\{([^}]+)\}/g, '<sub>$1</sub>');
-    try { t = t.replace(/([\p{L}\p{N}°])_([\p{L}\p{N}]+)/gu, '$1<sub>$2</sub>'); } catch (e) { /* trình duyệt cũ */ }
-    return t;
-  }
-  function fmt(s) {
-    var str = String(s == null ? '' : s), out = '', re = /(https?:\/\/[^\s<>"']+)/g, last = 0, m;
-    while ((m = re.exec(str))) {
-      out += fmtPart(str.slice(last, m.index));
-      var url = m[1].replace(/[.,;)]+$/, '');
-      out += '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(url) + '</a>';
-      last = m.index + url.length;
-      re.lastIndex = last;
-    }
-    out += fmtPart(str.slice(last));
-    return out.replace(/\n/g, '<br>');
-  }
+  /* Chữ đậm, liên kết và công thức toán: xem cong-thuc.js */
+  function fmt(s) { return window.CT.html(s); }
+  /* Môn đang hiện trên màn hình, để biết "2/9" là phân số (Toán) hay ngày tháng (Sử) */
+  function mon(s) { window.CT.mon = s || ''; }
+  /* Ô điền đáp số: bàn phím số của điện thoại không có dấu trừ và dấu gạch phân số nên đặt sẵn hai nút */
+  function oSo(thuoc) { return '<span class="o-dau"><button type="button" class="nut-dau" data-dau="−" aria-label="Dấu trừ">−</button><input ' + thuoc + ' inputmode="decimal" autocomplete="off"><button type="button" class="nut-dau" data-dau="/" aria-label="Dấu gạch phân số">/</button></span>'; }
+  document.addEventListener('pointerdown', function (e) { if (e.target.closest && e.target.closest('.nut-dau')) e.preventDefault(); });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.nut-dau'); if (!b) return; var o = b.parentNode.querySelector('input'); if (!o || o.disabled || o.readOnly) return;
+    var d = b.getAttribute('data-dau'), v = o.value;
+    if (d === '−') o.value = /^\s*[-−]/.test(v) ? v.replace(/^\s*[-−]/, '') : '−' + v; else if (v && v.indexOf('/') < 0) o.value = v + '/';
+    o.focus(); try { o.setSelectionRange(o.value.length, o.value.length); } catch (er) { /* bỏ qua */ }
+    o.dispatchEvent(new Event('input', { bubbles: true }));
+  });
 
   var ICONS = {
     home: '<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',
@@ -237,5 +230,5 @@
   function csv(rows) { return rows.map(function (r) { return r.map(function (c) { c = String(c == null ? '' : c); return /[",\n;]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(','); }).join('\n'); }
   function removeDiacritics(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase(); }
 
-  window.UI = { ago: ago, $: $, $$: $$, esc: esc, fmt: fmt, icon: icon, openModal: openModal, confirmBox: confirmBox, textModal: textModal, copyText: copyText, download: download, toast: toast, dt: dt, dur: dur, num: num, pad: pad, scoreClass: scoreClass, lineChart: lineChart, bars: bars, shuffle: shuffle, csv: csv, plain: removeDiacritics };
+  window.UI = { ago: ago, $: $, $$: $$, esc: esc, fmt: fmt, mon: mon, oSo: oSo, icon: icon, openModal: openModal, confirmBox: confirmBox, textModal: textModal, copyText: copyText, download: download, toast: toast, dt: dt, dur: dur, num: num, pad: pad, scoreClass: scoreClass, lineChart: lineChart, bars: bars, shuffle: shuffle, csv: csv, plain: removeDiacritics };
 })();

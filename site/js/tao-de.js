@@ -53,7 +53,7 @@
     var el = $('#td-than', main);
     if (tab === 'tron') return App.TronWord.ve(el, alive);
     if (tab === 'luu') return veLuu(el);
-    var T = trangThai();
+    var T = trangThai(); U.mon(T.s);
     return T.de ? veDe(el, T, alive) : veChon(el, T, alive);
   };
 
@@ -183,7 +183,7 @@
 
   /* ---------- Bản in: #inde ---------- */
   App.views.inde = async function (main) {
-    var X = App.S.inDe; if (!X) { App.go('taode'); return; }
+    var X = App.S.inDe; if (!X) { App.go('taode'); return; } U.mon(X.de.s);
     main.innerHTML = '<div class="page print-page"><div class="print-bar no-print"><button class="btn ghost" id="pr-back">' + icon('left') + 'Quay lại</button><button class="btn primary" id="pr-go">' + icon('download') + 'In hoặc lưu PDF</button><span class="muted small">Trong hộp thoại in, chọn "Lưu dưới dạng PDF" để có tệp PDF.</span></div>' +
       X.ds.map(function (v, i) { return '<article class="paper thi' + (i ? ' p-sang' : '') + '">' + De.deHtml(X.de, v) + '</article>'; }).join('') +
       '<article class="paper thi p-sang"><h1>Đáp án</h1><p>' + esc(X.de.ten) + ', ' + esc(X.de.mon) + '</p>' + De.bangDapAn(X.ds) + '</article>' + (X.giai ? X.ds.map(function (v) { return '<article class="paper thi p-sang"><h1>Lời giải mã đề ' + esc(v.ma) + '</h1>' + De.loiGiaiHtml(v) + '</article>'; }).join('') : '') + '</div>';

@@ -82,6 +82,8 @@
     App.go('quiz');
   }
   App.startRun = startRun;
+  /* Câu trả lời ngắn bằng chữ (tên người, từ tiếng Anh) thì dùng bàn phím chữ */
+  App.laChu = function (q) { return q.chu !== undefined ? q.chu : Array.isArray(q.a) && q.a.length > 0 && q.a.every(function (x) { return isNaN(window.Grade.toNumber(x)); }); };
 
   /* =============== LÀM BÀI =============== */
   var timerId = null;
@@ -96,7 +98,7 @@
     var R = App.S.run;
     if (R.result) return renderResult(main);
     var q = R.qs[R.i];
-    var a = R.ans[q.id];
+    var a = R.ans[q.id]; U.mon(q.s || R.s);
     var body = '';
     if (q.t === 'mc') {
       body = '<div class="opts">' + q.o.map(function (o, k) { return '<button class="opt ' + (a === k ? 'sel' : '') + '" data-opt="' + k + '"><span class="opt-l">' + LETTERS[k] + '</span><span>' + fmt(o) + '</span></button>'; }).join('') + '</div>';
@@ -106,7 +108,7 @@
         return '<div class="tf-row"><span class="tf-l">' + 'abcd'[k] + ')</span><span class="tf-text">' + fmt(o) + '</span><span class="tf-btns"><button class="tfb ' + (arr[k] === true ? 'on yes' : '') + '" data-tf="' + k + '|1">Đúng</button><button class="tfb ' + (arr[k] === false ? 'on no' : '') + '" data-tf="' + k + '|0">Sai</button></span></div>';
       }).join('') + '</div>';
     } else {
-      body = '<label class="field sa"><span>Đáp án của em (số thập phân dùng dấu phẩy, ví dụ 0,5)</span><input class="input lg" id="sa-in" inputmode="decimal" autocomplete="off" value="' + esc(a || '') + '"></label>';
+      body = '<div class="field sa"><label for="sa-in">Đáp án của em' + (App.laChu(q) ? '' : ' (số thập phân dùng dấu phẩy, ví dụ 0,5)') + '</label>' + (App.laChu(q) ? '<input class="input lg" id="sa-in" autocomplete="off" value="' + esc(a || '') + '">' : U.oSo('class="input lg" id="sa-in" value="' + esc(a || '') + '"')) + '</div>';
     }
     var remain = R.limit ? R.limit - elapsed(R) : null;
     main.innerHTML = '<div class="page run"><div class="run-head"><div><p class="eyebrow">' + (R.mode === 'exam' ? 'Đề thi' : 'Luyện tập') + '</p><h1>' + esc(R.title) + '</h1></div>' +

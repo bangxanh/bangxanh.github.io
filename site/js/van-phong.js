@@ -81,20 +81,29 @@
       return (i ? '<w:r>' + rpr(o) + '<w:br/></w:r>' : '') + dong.split('\t').map(function (m, k) { return (k ? '<w:r>' + rpr(o) + '<w:tab/></w:r>' : '') + (m ? '<w:r>' + rpr(o) + '<w:t xml:space="preserve">' + x(m) + '</w:t></w:r>' : ''); }).join('');
     }).join('');
   }
-  function omVec(t) { return '<m:oMath><m:acc><m:accPr><m:chr m:val="\u20D7"/></m:accPr><m:e><m:r><w:rPr><w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/></w:rPr><m:t>' + x(t) + '</m:t></m:r></m:e></m:acc></m:oMath>'; }
-  var RE = null;
+  function omVec(t) { return '<m:oMath><m:acc><m:accPr><m:chr m:val="\u20D7"/></m:accPr><m:e><m:r><m:rPr><m:nor/></m:rPr><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/></w:rPr><m:t>' + x(t) + '</m:t></m:r></m:e></m:acc></m:oMath>'; }
+  /* Chữ thường là chữ Word bình thường; phân số, căn, tích phân, giới hạn, hệ, vectơ thành công thức của Word (sửa được), cùng phông Times New Roman */
   function runs(s, o) {
-    o = o || {}; s = String(s == null ? '' : s).replace(/\r/g, '');
-    if (!RE) { try { RE = new RegExp("\\*\\*(.+?)\\*\\*|\\^\\{([^}]+)\\}|\\^\\(([^)]+)\\)|_\\{([^}]+)\\}|((?:[A-Z]'?){2}|[A-Za-z0][₀-₉]?'?)\\u20D7|(?<=[\\p{L}\\p{N}°])_([\\p{L}\\p{N}]+)", 'gu'); } catch (e) { RE = /\*\*(.+?)\*\*|\^\{([^}]+)\}|\^\(([^)]+)\)|_\{([^}]+)\}|((?:[A-Z]'?){2}|[A-Za-z0][₀-₉]?'?)\u20D7/g; } }
-    var re = new RegExp(RE.source, RE.flags), last = 0, m, ra = '';
-    while ((m = re.exec(s))) {
-      ra += run(s.slice(last, m.index), o); last = re.lastIndex;
-      if (m[1] !== undefined) ra += runs(m[1], Object.assign({}, o, { b: 1 }));
-      else if (m[2] !== undefined || m[3] !== undefined) ra += run(m[2] !== undefined ? m[2] : m[3], Object.assign({}, o, { va: 'superscript' }));
-      else if (m[4] !== undefined || m[6] !== undefined) ra += run(m[4] !== undefined ? m[4] : m[6], Object.assign({}, o, { va: 'subscript' }));
-      else ra += omVec(m[5]);
+    o = o || {}; var CT = window.CT; return doan(CT.doc(String(s == null ? '' : s).replace(/\r/g, '')), o, { ng: CT.mon === 'toan' });
+    function doan(ds, o, c) {
+      return ds.map(function (n, i) {
+        if (n.k === 't') return CT.chuNghieng(ds, i, c).map(function (x) { return run(x[0], x[1] ? Object.assign({}, o, { i: 1 }) : o); }).join('');
+        if (n.k === 'b') return doan(n.c, Object.assign({}, o, { b: 1 }), c);
+        if (n.k === 'mu' || n.k === 'chi') return doan(n.c, Object.assign({}, o, { va: n.k === 'mu' ? 'superscript' : 'subscript' }), { ng: c.ng, trong: 1 });
+        if (n.k === 'url') return run(n.s, o);
+        if (n.k === 'tp') return tichPhan(ds, i, c, o);
+        return n.xong ? '' : '<m:oMath>' + CT.omml([n], { ng: c.ng, b: o.b }) + '</m:oMath>';
+      }).join('');
     }
-    return ra + run(s.slice(last), o);
+    /* ∫ kèm biểu thức tới hết dx nằm chung một công thức */
+    function tichPhan(ds, i, c, o) {
+      var sau = [], j = i + 1;
+      for (; j < ds.length; j++) {
+        var y = ds[j]; if (y.k === 't') { var m = y.s.match(/^[\s\S]*?d[a-zα-ω](?![a-zà-öø-ɏḁ-ỹ])/); if (m) { sau.push({ k: 't', s: m[0] }); ds[j] = { k: 't', s: y.s.slice(m[0].length) }; break; } if (/[;.,]\s/.test(y.s)) break; }
+        if (y.k === 'tp') break; sau.push(y); ds[j] = { k: 't', s: '', xong: 1 }; if (y.k === 'ps' && /^d[a-z]$/.test((y.t[0] || {}).s || '')) break;
+      }
+      return '<m:oMath>' + CT.omml([ds[i]].concat(sau), { ng: c.ng, b: o.b }) + '</m:oMath>';
+    }
   }
 
   /* Đoạn văn: o = { c: căn giữa, r: căn phải, j: căn đều, t: điểm dừng tab (twip), l: thụt trái, tr/s: cách trên/dưới, giu: dính đoạn sau, ngat: sang trang mới } */

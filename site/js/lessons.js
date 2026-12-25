@@ -124,7 +124,7 @@
           rs.map(function (r, j) { return '<option value="' + r + '">' + 'ABCDEFGH'[j] + '. ' + esc(stripTags(q.r[r])) + '</option>'; }).join('') + '</select></div>';
       }).join('') + '</div>';
     }
-    return '<div class="sa-wrap"><input class="input sa-in" data-sa="' + name + '" placeholder="Nhập đáp số (vd: 2,5 hoặc 1/2)" inputmode="decimal" autocomplete="off"></div>';
+    return '<div class="sa-wrap">' + (App.laChu(q) ? '<input class="input sa-in" data-sa="' + name + '" placeholder="Câu trả lời của em" autocomplete="off">' : U.oSo('class="input sa-in" data-sa="' + name + '" placeholder="Đáp số, ví dụ −2,5 hoặc 1/2"')) + '</div>';
   }
   function stripTags(t) { return String(t == null ? '' : t).replace(/\*\*/g, '').replace(/<[^>]*>/g, '').replace(/((?:[A-Z]'?){2}|[A-Za-z0]'?)\u20D7/g, 'vectơ $1'); }
   function practiceBlock(qs, prefix) {
@@ -188,7 +188,7 @@
       li.classList.add(r.ok ? 'ok' : 'no');
       if (q.t === 'mc') U.$$('[data-mc="' + prefix + i + '"]', root).forEach(function (x) { var k = Number(x.getAttribute('data-k')); if (k === q.a) x.classList.add('right'); else if (k === given) x.classList.add('wrong'); x.disabled = true; });
       if (q.t === 'tf') q.a.forEach(function (v, k) { var row = U.$('[data-tfrow="' + prefix + i + '-' + k + '"]', root); if (row) { row.classList.add(given[k] === v ? 'right' : 'wrong'); row.insertAdjacentHTML('beforeend', '<span class="tf-res">Đáp án: <b>' + (v ? 'Đúng' : 'Sai') + '</b></span>'); } U.$$('[data-tf="' + prefix + i + '"]', root).forEach(function (x) { x.disabled = true; }); });
-      if (q.t === 'sa') { var inp = U.$('[data-sa="' + prefix + i + '"]', root); inp.disabled = true; inp.classList.add(r.ok ? 'right' : 'wrong'); }
+      if (q.t === 'sa') { var inp = U.$('[data-sa="' + prefix + i + '"]', root); inp.disabled = true; U.$$('.nut-dau', inp.parentNode).forEach(function (n) { n.disabled = true; }); inp.classList.add(r.ok ? 'right' : 'wrong'); }
       if (q.t === 'ord') { U.$$('[data-ord="' + prefix + i + '"]', root).forEach(function (x) { x.disabled = true; }); U.$('#' + prefix + i + '-line', root).classList.add(r.ok ? 'right' : 'wrong'); }
       if (q.t === 'match') q.o.forEach(function (o, k) { var row = U.$('[data-mrow="' + prefix + i + '-' + k + '"]', root), sel = U.$('[data-match="' + prefix + i + '"][data-k="' + k + '"]', root); if (sel) sel.disabled = true; var good = given[k] === k || (given[k] !== null && given[k] !== undefined && q.r[given[k]] === q.r[k]); if (row) { row.classList.add(good ? 'right' : 'wrong'); if (!good) row.insertAdjacentHTML('beforeend', '<span class="tf-res">Đáp án: <b>' + fmt(q.r[k]) + '</b></span>'); } });
       var verdict = r.ok ? '<b class="good">Chính xác!</b>' : q.t === 'tf' ? '<b class="' + (r.nRight >= 3 ? 'fair' : 'bad') + '">Đúng ' + r.nRight + '/4 ý</b>' : q.t === 'match' ? '<b class="' + (r.nRight >= q.o.length - 1 ? 'fair' : 'bad') + '">Nối đúng ' + r.nRight + '/' + q.o.length + ' cặp</b>' : '<b class="bad">Chưa đúng.</b>';
@@ -290,7 +290,7 @@
     if (!L.grade) L.grade = App.user.grade || 12;
     if (!L.subj) L.subj = 'toan';
     if (L.book === undefined) L.book = 0;
-    var g = L.grade, s = L.subj;
+    var g = L.grade, s = L.subj; U.mon(s);
     var data, idx, tLessons = [], tDocs = [];
     try {
       var r = await Promise.all([Lessons.load(g, s), Lessons.index(), App.store.list('lessons').catch(function () { return []; }), App.store.list('docs').catch(function () { return []; })]);
@@ -324,7 +324,7 @@
           var key = App.chapKey(g, s, L.book, ui), hasL = u.lessons.length > 0;
           var dn = u.lessons.filter(function (l) { return App.isLessonDone(l.id); }).length;
           var done = hasL ? dn === u.lessons.length : !!App.progress[key];
-          return '<article class="unit ' + (done ? 'done' : '') + '" id="ch-' + ui + '"><div class="chap-head"><span class="chap-no">' + U.pad(ui + 1) + '</span><h3>' + esc(u.t) + '</h3>' +
+          return '<article class="unit ' + (done ? 'done' : '') + '" id="ch-' + ui + '"><div class="chap-head">' + (/^(Chương|Chủ đề|Unit|Bài|Phần|Tuần)\s/.test(u.t) ? '' : '<span class="chap-no">' + U.pad(ui + 1) + '</span>') + '<h3>' + esc(u.t) + '</h3>' +
             (hasL ? '<span class="muted small">' + dn + '/' + u.lessons.length + '</span>' + (testPool(u.lessons).length >= 4 ? '<button class="btn sm ghost kt-btn" data-ktunit="' + ui + '">' + icon('clock') + 'Kiểm tra chương</button>' : '') : '<label class="done-toggle"><input type="checkbox" data-key="' + key + '"' + (done ? ' checked' : '') + '> Đã học</label>') + '</div>' +
             (u.d ? '<p class="muted">' + fmt(u.d) + '</p>' : '') +
             (hasL ? '<div class="lrows">' + u.lessons.map(lessonRow).join('') + '</div>' + (u.pts && u.pts.length ? '<details class="keypts"><summary>Kiến thức trọng tâm của chương</summary><ul class="points">' + u.pts.map(function (it) { return '<li>' + fmt(it) + '</li>'; }).join('') + '</ul></details>' : '')

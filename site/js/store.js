@@ -37,7 +37,7 @@
     if (!u) return null;
     return { id: u.id, username: u.username, fullname: u.fullname, role: u.role, grade: u.grade, locked: !!u.locked, createdAt: u.createdAt, lastLogin: u.lastLogin || null };
   }
-  function stripAnswers(q) { var c = clone(q); delete c.a; delete c.e; return c; }
+  function stripAnswers(q) { var c = clone(q); if (c.t === 'sa' && Array.isArray(c.a)) c.chu = c.a.every(function (x) { return isNaN(window.Grade.toNumber(x)); }); delete c.a; delete c.e; return c; }
   function allBankQuestions(custom) {
     var base = (window.HOCTAP_DATA && window.HOCTAP_DATA.questions) || [];
     return base.concat(custom || []);
@@ -472,7 +472,7 @@
   }
   CloudStore.prototype = Object.create(PublicStore.prototype);
   var CP = CloudStore.prototype;
-  function nguoi(u) { return { id: u.id, username: u.username, fullname: u.nick, role: 'student', grade: u.grade, admin: u.role === 'admin', gv: u.role === 'admin' || u.role === 'teacher', mkTam: !!u.mkTam, showRank: u.showRank, createdAt: u.createdAt }; }
+  function nguoi(u) { return { id: u.id, username: u.username, fullname: u.nick, role: 'student', grade: u.grade, admin: u.role === 'admin', gv: u.role === 'admin' || u.role === 'teacher', mkTam: !!u.mkTam, tuLop: !!u.tuLop, showRank: u.showRank, createdAt: u.createdAt }; }
   CP._luuPhien = function (u) { this.phien.user = u; lsSet(TK, JSON.stringify(this.phien)); };
   CP.me = async function () { return nguoi(this.phien.user); };
   CP.goi = function (m, p, b) { return goi(m, p, b, this.phien.token); };
@@ -579,7 +579,7 @@
     dangNhap: async function (u, pw) { return moTaiKhoan(await goi('POST', '/v1/dang-nhap', { username: u, key: await dinhDanh(u, pw) })); },
     dangKi: async function (d) {
       ktMatKhau(d.password, d.username);
-      var j = await goi('POST', '/v1/dang-ki', { username: d.username, nick: d.nick, grade: d.grade, showRank: !!d.showRank, consent: !!d.consent, key: await dinhDanh(d.username, d.password) });
+      var j = await goi('POST', '/v1/dang-ki', { username: d.username, nick: d.nick, grade: d.grade, showRank: !!d.showRank, consent: !!d.consent, vai: d.vai === 'gv' ? 'gv' : 'hs', key: await dinhDanh(d.username, d.password) });
       return { store: await moTaiKhoan(j), ma: j.maKhoiPhuc };
     },
     khoiPhuc: async function (d) {

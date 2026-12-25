@@ -147,7 +147,7 @@
       }).join('') + '</ul></section>' +
       '<section class="card"><div class="card-head"><h2>Lịch học</h2><span class="muted small">' + T.ngayHoc.length + ' ngày có học bài</span></div>' + lichHoc(T) + '</section>' +
       (x.res.length > 1 ? '<section class="card"><h2>Điểm 20 bài gần nhất</h2>' + U.lineChart(x.res.slice(-20).map(function (r) { return { v: r.score || 0, label: U.dt(r.at) }; })) + '</section>' : '') + '</div>';
-    U.$$('[data-dangki]', main).forEach(function (b) { b.onclick = function () { App.showAuth('reg'); }; });
+    U.$$('[data-dangki]', main).forEach(function (b) { b.onclick = function () { App.showAuth('reg', 'hs'); }; });
     U.$('#tt-anh', main).onclick = function () { anhThanhTich(x, ten).catch(App.fail); };
   };
 

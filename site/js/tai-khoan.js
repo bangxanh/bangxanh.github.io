@@ -13,36 +13,50 @@
   }
   function noiHien(el) { U.$$('[data-hien]', el).forEach(function (b) { b.onclick = function () { var i = U.$('#' + b.getAttribute('data-hien')); i.type = i.type === 'password' ? 'text' : 'password'; b.setAttribute('aria-label', i.type === 'password' ? 'Hiện mật khẩu' : 'Ẩn mật khẩu'); }; }); }
 
-  /* ---------- Vào lớp: đăng nhập, tạo tài khoản, quên mật khẩu ---------- */
+  /* ---------- Vào lớp: hai cửa, dành cho học sinh và dành cho thầy cô ---------- */
+  var CUA = {
+    hs: { ten: 'Học sinh', dau: 'Học sinh vào lớp', tao: 'Tạo tài khoản học sinh', mo: 'Học bài, làm nhiệm vụ, đua phấn với các bạn.' },
+    gv: { ten: 'Thầy cô', dau: 'Thầy cô vào lớp', tao: 'Tạo tài khoản thầy cô', mo: 'Mở lớp, giao bài, xem từng em học tới đâu.' }
+  };
+  var VE = {
+    hs: '<svg viewBox="0 0 96 72" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M48 20c-8-6-19-8-33-7v43c14-1 25 1 33 7 8-6 19-8 33-7V13c-14-1-25 1-33 7Z"/><path d="M48 20v43"/><path d="M23 24c6 0 11 1 16 3M23 34c6 0 11 1 16 3"/></g><g fill="none" stroke="var(--chalk)" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M57 33l5 5 10-12"/></g></svg>',
+    gv: '<svg viewBox="0 0 96 72" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="20" r="8"/><path d="M9 58c0-14 6-22 15-22 6 0 10 3 13 8l9-9"/><path d="M42 10h44v38H46"/></g><g fill="none" stroke="var(--chalk)" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M52 38l8-9 7 5 11-14"/></g></svg>'
+  };
   App.views.vaolop = async function (main) {
     if (!App.cloudOn() || !App.isGuest()) { App.go('account'); return; }
     if (trongKhung) { main.innerHTML = '<div class="page narrow"><div class="callout warn">Trang đang được mở bên trong một trang khác nên phần đăng nhập đã khóa để bảo vệ mật khẩu của em. Em mở thẳng <a href="' + esc(App.diaChiTrang()) + '" target="_blank" rel="noopener">' + esc(App.diaChiTrang()) + '</a> nhé.</div></div>'; return; }
-    var tab = App.S.tab || 'dangnhap', g = App.user.grade || 0;
-    var T = [['dangnhap', 'Đăng nhập'], ['dangki', 'Tạo tài khoản'], ['quen', 'Quên mật khẩu']];
-    main.innerHTML = '<div class="page vao-lop"><section class="so-dau-bai"><div class="tabs" role="tablist">' + T.map(function (t) { return '<button role="tab" aria-selected="' + (tab === t[0]) + '" class="tab ' + (tab === t[0] ? 'on' : '') + '" data-tab="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>' +
-      (tab === 'dangnhap' ? '<form id="f" class="stack"><label class="field"><span>Tên đăng nhập</span><input class="input" id="a-u" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="24"></label>' + oMatKhau('a-p', 'Mật khẩu', 'current-password') + '<p class="err" id="loi" role="alert"></p><button class="btn primary lg block" type="submit">Đăng nhập</button></form>'
-        : tab === 'dangki' ? '<form id="f" class="stack"><div class="row2"><label class="field"><span>Tên đăng nhập</span><input class="input" id="a-u" autocomplete="username" autocapitalize="none" spellcheck="false" required minlength="3" maxlength="24" placeholder="ví dụ: meo.xanh9"><small class="muted">Chữ không dấu, số, dấu chấm. Đừng dùng họ tên đầy đủ hay số điện thoại.</small></label>' +
-          '<label class="field"><span>Biệt danh</span><input class="input" id="a-n" required minlength="2" maxlength="30" placeholder="ví dụ: Mèo Xanh" value="' + esc(App.user.fullname === 'Bạn học' ? '' : App.user.fullname) + '"><small class="muted">Tên hiện trên trang.</small></label></div>' +
-          '<label class="field"><span>Lớp</span><select class="input" id="a-g">' + App.gradeOptions(g || 6) + '</select></label>' +
-          oMatKhau('a-p', 'Mật khẩu', 'new-password', 'Ít nhất 8 kí tự. Ghép vài từ không liên quan thì vừa dễ nhớ vừa khó đoán.') +
-          '<label class="check"><input type="checkbox" id="a-dy" required><span>Em đã đọc <a href="chinh-sach" target="_blank" rel="noopener">Chính sách dữ liệu</a>. Nếu em chưa đủ 16 tuổi, cha mẹ hoặc người giám hộ đã đồng ý cho em tạo tài khoản.</span></label>' +
-          '<label class="check"><input type="checkbox" id="a-xh"><span>Hiện biệt danh của em trên bảng xếp hạng tuần (không bắt buộc).</span></label>' +
-          '<p class="err" id="loi" role="alert"></p><button class="btn primary lg block" type="submit">Tạo tài khoản</button></form>'
-          : '<form id="f" class="stack"><p class="muted">Trang không giữ email hay số điện thoại của em, nên cách lấy lại tài khoản là dùng <b>mã khôi phục</b> em đã cất khi tạo tài khoản. Mất mã thì nhờ thầy cô quản trị cấp mã mới.</p><label class="field"><span>Tên đăng nhập</span><input class="input" id="a-u" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="24"></label>' +
-          '<label class="field"><span>Mã khôi phục</span><input class="input mono" id="a-m" required autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" maxlength="24"></label>' + oMatKhau('a-p', 'Mật khẩu mới', 'new-password', 'Ít nhất 8 kí tự.') + '<p class="err" id="loi" role="alert"></p><button class="btn primary lg block" type="submit">Đặt mật khẩu mới</button></form>') +
-      '</section><aside class="vi-sao"><h1>' + (tab === 'dangki' ? 'Có tài khoản thì được gì?' : 'Vào lớp thôi') + '</h1><ul class="goals"><li>Điểm, phấn, hoa thưởng và sổ lỗi sai được giữ lại khi đổi máy.</li><li>Học trên điện thoại, làm bài tiếp trên máy tính.</li><li>Xem xếp hạng tuần cùng các bạn (nếu em muốn).</li></ul><h2>Trang giữ an toàn cho em thế nào?</h2><ul class="goals"><li>Không hỏi tên thật, trường, email, số điện thoại.</li><li>Mật khẩu không gửi lên máy chủ, thầy cô cũng không xem được.</li><li>Em tự tải về hoặc xóa toàn bộ dữ liệu bất cứ lúc nào.</li></ul><p><a class="linkish" href="#home">Học tiếp không cần tài khoản</a></p></aside></div>';
+    var c = { 'hoc-sinh': 'hs', 'thay-co': 'gv' }[App.routeArg] || '', x = CUA[c], gv = c === 'gv', tab = App.S.tab || 'dangnhap';
+    if (!x) {
+      if (tab === 'quen') App.S.tab = 'dangnhap';
+      main.innerHTML = '<div class="page vao-cua"><header><h1>Ai đang vào lớp?</h1></header><div class="hai-cua">' + ['hs', 'gv'].map(function (k) { return '<a class="cua" href="#vaolop/' + (k === 'hs' ? 'hoc-sinh' : 'thay-co') + '">' + VE[k] + '<span><b>' + CUA[k].ten + '</b><small>' + CUA[k].mo + '</small></span></a>'; }).join('') + '</div><p class="muted">Chưa muốn đăng nhập? <a href="#home">Học luôn không cần tài khoản</a></p></div>';
+      document.title = 'Đăng nhập | Bảng Xanh'; return;
+    }
+    var oTen = '<label class="field"><span>Tên đăng nhập</span><input class="input lg" id="a-u" autocomplete="username" autocapitalize="none" spellcheck="false" required' + (tab === 'dangki' ? ' minlength="3" maxlength="24" placeholder="' + (gv ? 'ví dụ: thay.nam' : 'ví dụ: meo.xanh9') + '"><small class="muted">Chữ không dấu, số, dấu chấm.' + (gv ? '' : ' Đừng dùng họ tên đầy đủ hay số điện thoại.') + '</small>' : ' maxlength="24">') + '</label>';
+    var than = tab === 'dangki' ? oTen +
+        (gv ? '<label class="field"><span>Tên học sinh nhìn thấy</span><input class="input lg" id="a-n" required minlength="2" maxlength="30" placeholder="ví dụ: Thầy Nam"></label>' : '<label class="field"><span>Lớp</span><select class="input lg" id="a-g">' + App.gradeOptions(App.user.grade || 6) + '</select></label>') +
+        oMatKhau('a-p', 'Mật khẩu', 'new-password', 'Ít nhất 8 kí tự. Ghép vài từ không liên quan thì vừa dễ nhớ vừa khó đoán.') +
+        '<label class="check"><input type="checkbox" id="a-dy" required><span>' + (gv ? 'Tôi là giáo viên hoặc gia sư, từ 18 tuổi, đồng ý với <a href="chinh-sach" target="_blank" rel="noopener">Chính sách dữ liệu</a> và chỉ dùng kết quả của học sinh để dạy học.' : 'Em đồng ý với <a href="chinh-sach" target="_blank" rel="noopener">Chính sách dữ liệu</a>. Em chưa đủ 16 tuổi thì cha mẹ đã đồng ý cho em tạo tài khoản.') + '</span></label>'
+      : tab === 'quen' ? '<p class="muted">Nhập mã khôi phục đã cất khi tạo tài khoản. ' + (gv ? 'Mất mã thì liên hệ người quản trị trang.' : 'Mất mã thì em nhờ thầy cô của lớp hoặc người quản trị trang.') + '</p>' + oTen +
+        '<label class="field"><span>Mã khôi phục</span><input class="input lg mono" id="a-m" required autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" maxlength="24"></label>' + oMatKhau('a-p', 'Mật khẩu mới', 'new-password', 'Ít nhất 8 kí tự.')
+      : oTen + oMatKhau('a-p', 'Mật khẩu', 'current-password');
+    main.innerHTML = '<div class="page vao-form"><a class="linkish" href="#vaolop">' + icon('left') + 'Chọn lại cửa vào</a><section class="so-dau-bai"><header class="cua-dau">' + VE[c] + '<h1>' + (tab === 'dangki' ? x.tao : tab === 'quen' ? 'Lấy lại tài khoản' : x.dau) + '</h1></header>' +
+      '<form id="f" class="stack">' + than + '<p class="err" id="loi" role="alert"></p><button class="btn primary lg block" type="submit">' + (tab === 'dangki' ? 'Tạo tài khoản' : tab === 'quen' ? 'Đặt mật khẩu mới' : 'Đăng nhập') + '</button></form>' +
+      '<div class="cua-doi">' + (tab === 'dangnhap' ? '<span>Chưa có tài khoản?</span><button class="btn ghost" data-tab="dangki">' + x.tao + '</button><button class="linkish" data-tab="quen">Quên mật khẩu</button>' : '<span>' + (tab === 'quen' ? 'Đã nhớ ra mật khẩu?' : 'Đã có tài khoản?') + '</span><button class="btn ghost" data-tab="dangnhap">Đăng nhập</button>') + '</div></section>' +
+      '<p class="muted small cua-chan">' + (gv ? 'Trang không hỏi email, số điện thoại hay tên trường.' : 'Trang không hỏi tên thật, email hay số điện thoại. Mật khẩu của em thầy cô cũng không xem được.') + '</p></div>';
+    document.title = (tab === 'dangki' ? x.tao : x.dau) + ' | Bảng Xanh';
     U.$$('[data-tab]', main).forEach(function (b) { b.onclick = function () { App.S.tab = b.getAttribute('data-tab'); App.rerender(); }; });
     noiHien(main);
     U.$('#f').onsubmit = async function (e) {
       e.preventDefault(); var b = U.$('button[type=submit]', this), loi = U.$('#loi'), u = U.$('#a-u').value, p = U.$('#a-p').value, kh = Cloud.demKhach();
-      if (tab === 'dangnhap') { var st = await coViec(b, 'Đang mở lớp…', function () { return Cloud.dangNhap(u, p); }, loi); if (st) { await vao(st, kh, false); if (App.user.mkTam) App.datMkRieng(p, hienMa); } }
-      else if (tab === 'dangki') { var r = await coViec(b, 'Đang tạo tài khoản…', function () { return Cloud.dangKi({ username: u, nick: U.$('#a-n').value, grade: Number(U.$('#a-g').value), password: p, consent: U.$('#a-dy').checked, showRank: U.$('#a-xh').checked }); }, loi); if (r) { hienMa(r.ma, u, function () { vao(r.store, kh, true); }); } }
-      else { var k = await coViec(b, 'Đang kiểm tra mã…', function () { return Cloud.khoiPhuc({ username: u, ma: U.$('#a-m').value, password: p }); }, loi); if (k) hienMa(k.ma, u, function () { vao(k.store, kh, false); }); }
+      if (tab === 'dangnhap') { var st = await coViec(b, 'Đang mở cửa lớp…', function () { return Cloud.dangNhap(u, p); }, loi); if (st) { await vao(st, kh, false); if (App.user.mkTam) App.datMkRieng(p, hienMa); } }
+      else if (tab === 'dangki') { var r = await coViec(b, 'Đang tạo tài khoản…', function () { return Cloud.dangKi({ username: u, nick: gv ? U.$('#a-n').value : String(u).trim(), grade: gv ? 0 : Number(U.$('#a-g').value), password: p, consent: U.$('#a-dy').checked, vai: c }); }, loi); if (r) { hienMa(r.ma, u, function () { vao(r.store, kh, true); }, gv); } }
+      else { var k = await coViec(b, 'Đang kiểm tra mã…', function () { return Cloud.khoiPhuc({ username: u, ma: U.$('#a-m').value, password: p }); }, loi); if (k) hienMa(k.ma, u, function () { vao(k.store, kh, false); }, gv); }
     };
   };
   async function vao(st, kh, moi) {
     var co = (kh.results || 0) + (kh.progress || 0) + (kh.notes || 0) + (kh.todos || 0);
-    if (co) {
+    if (co && moi) { if (st.phien.user.role === 'student') await st.nhanTuKhach(); }
+    else if (co) {
       var ct = []; if (kh.results) ct.push(kh.results + ' bài làm'); if (kh.progress) ct.push(kh.progress + ' bài đã học'); if (kh.notes) ct.push(kh.notes + ' ghi chú'); if (kh.todos) ct.push(kh.todos + ' việc cần làm');
       var dy = await new Promise(function (res) {
         var xong = false; U.openModal({ title: 'Đưa kết quả đã học vào tài khoản?', sticky: true, body: '<p>Trên máy này đang có ' + esc(ct.join(', ')) + ' làm khi chưa đăng nhập.</p><p class="muted">Nếu đó là bài của người khác dùng chung máy thì chọn Để riêng.</p>', onClose: function () { if (!xong) res(false); },
@@ -52,15 +66,16 @@
     }
     var toi = App.S.sauVao || (st.phien.user.role === 'student' ? 'home' : 'lophoc'); App.S.sauVao = null; App._lopToi = null;
     await App.doiKho(st, toi);
-    U.toast(moi ? 'Chào mừng ' + App.user.fullname + ' tới lớp!' : (App.user.gv ? 'Chào ' + App.user.fullname + '.' : 'Chào ' + App.user.fullname + ', học tiếp thôi!'), 'ok');
+    U.toast(moi ? 'Chào mừng ' + App.user.fullname + '!' : (App.user.gv ? 'Chào ' + App.user.fullname + '.' : 'Chào ' + App.user.fullname + ', học tiếp thôi!'), 'ok');
   }
-  /* Mã khôi phục chỉ hiện một lần */
-  function hienMa(ma, u, xong) {
-    var m = U.openModal({ title: 'Cất mã khôi phục', sticky: true, body: '<p>Khi quên mật khẩu, đây là cách duy nhất để em tự lấy lại tài khoản <b>' + esc(String(u).trim().toLowerCase()) + '</b>. Mã chỉ hiện <b>một lần</b>: em chép vào sổ hoặc nhờ bố mẹ giữ.</p><p class="ma-kp" id="ma-kp">' + esc(ma) + '</p><div class="row-gap"><button class="btn sm ghost" id="ma-chep" type="button">' + icon('copy') + 'Chép mã</button><button class="btn sm ghost" id="ma-tai" type="button">' + icon('download') + 'Tải thành tệp</button></div><label class="check"><input type="checkbox" id="ma-ok"><span>Em đã cất mã ở nơi an toàn.</span></label>',
-      actions: [{ label: 'Tiếp tục', kind: 'primary', onClick: function () { if (!U.$('#ma-ok').checked) { U.toast('Em đánh dấu vào ô "đã cất mã" trước nhé.', 'bad'); return true; } daXong = true; xong(); } }], onClose: function () { if (!daXong) { daXong = true; xong(); } } }), daXong = false;
+  /* Mã khôi phục chỉ hiện một lần: một nút tải về là xong */
+  function hienMa(ma, u, xong, gv) {
+    var ten = String(u).trim().toLowerCase(), daXong = false, ai = gv ? 'thầy cô' : 'em';
+    function di() { if (!daXong) { daXong = true; xong(); } }
+    function tai() { U.download('ma-khoi-phuc-bang-xanh.txt', 'Bảng Xanh – mã khôi phục tài khoản\r\nTên đăng nhập: ' + ten + '\r\nMã khôi phục: ' + ma + '\r\nĐừng gửi mã này cho người lạ.\r\n'); }
+    var m = U.openModal({ title: 'Cất mã khôi phục', sticky: true, body: '<p>Khi quên mật khẩu, ' + ai + ' dùng mã này để lấy lại tài khoản <b>' + esc(ten) + '</b>. Mã chỉ hiện một lần.</p><p class="ma-kp" id="ma-kp">' + esc(ma) + '</p>',
+      actions: [{ label: 'Đã chép ra giấy', kind: 'ghost', onClick: di }, { label: 'Tải mã về máy rồi tiếp tục', kind: 'primary', onClick: function () { tai(); di(); } }], onClose: di });
     var x = U.$('.modal-head .icon-btn', m.el); if (x) x.remove();
-    U.$('#ma-chep').onclick = function () { U.copyText(ma); };
-    U.$('#ma-tai').onclick = function () { U.download('ma-khoi-phuc-bang-xanh.txt', 'Bảng Xanh – mã khôi phục tài khoản\r\nTên đăng nhập: ' + String(u).trim().toLowerCase() + '\r\nMã khôi phục: ' + ma + '\r\nĐừng gửi mã này cho người lạ.\r\n'); };
   }
 
   App.dangXuat = async function () {
@@ -83,15 +98,20 @@
     var u = App.user;
     main.innerHTML = '<div class="page narrow"><header class="page-head"><div><h1>Tài khoản</h1><p class="muted">Tên đăng nhập: <b>' + esc(u.username) + '</b>' + (u.createdAt ? ', tạo ngày ' + U.dt(u.createdAt) : '') + '</p></div></header>' +
       '<section class="card"><h2>Hồ sơ</h2><form id="hs" class="stack"><div class="row2"><label class="field"><span>Biệt danh</span><input class="input" id="hs-n" value="' + esc(u.fullname) + '" required minlength="2" maxlength="30"></label><label class="field"><span>Lớp</span><select class="input" id="hs-g">' + App.gradeOptions(u.grade, true) + '</select></label></div><label class="check"><input type="checkbox" id="hs-x"' + (u.showRank ? ' checked' : '') + '><span>Hiện biệt danh của em trên bảng xếp hạng tuần</span></label><div><button class="btn primary" type="submit">Lưu hồ sơ</button></div></form></section>' +
-      (u.gv ? '<section class="card"><h2>Lớp học</h2><p class="muted">' + (u.admin ? 'Tài khoản quản trị: xem được mọi lớp và cấp quyền giáo viên.' : 'Tài khoản giáo viên: mở lớp, thêm học sinh và xem kết quả của các em.') + '</p><div class="row-btns"><a class="btn primary" href="#lophoc">Lớp học của tôi</a>' + (u.admin ? '<a class="btn ghost" href="#quanli">Quản trị</a>' : '') + '</div></section>' : '<section class="card"><h2>Lớp của em</h2><div id="tk-lop" class="stack"><div class="loading small">Đang tải…</div></div></section>') +
+      (u.gv ? '<section class="card"><h2>Lớp học</h2><p class="muted">' + (u.admin ? 'Tài khoản quản trị: xem được mọi lớp và mọi tài khoản.' : 'Tài khoản thầy cô: mở lớp, thêm học sinh và xem kết quả của các em.') + '</p><div class="row-btns"><a class="btn primary" href="#lophoc">Lớp học của tôi</a>' + (u.admin ? '<a class="btn ghost" href="#quanli">Quản trị</a>' : '') + '</div></section>' : '<section class="card"><h2>Lớp của em</h2><div id="tk-lop" class="stack"><div class="loading small">Đang tải…</div></div></section>' + (u.tuLop ? '' : '<section class="card"><h2>Thầy cô lỡ tạo tài khoản học sinh?</h2><p class="muted">Đổi sang tài khoản thầy cô để mở lớp và giao bài.</p><div><button class="btn ghost" id="thanh-gv">Đổi sang tài khoản thầy cô</button></div></section>')) +
       '<section class="card"><h2>Lưu dữ liệu</h2><p class="muted">Bài làm được lưu trên máy trước, rồi gửi lên tài khoản khi có mạng.</p><div class="row-gap"><span class="mode-pill" data-dongbo></span><button class="btn sm ghost" id="db">' + icon('reset') + 'Lưu ngay</button></div></section>' +
       '<section class="card"><h2>Mật khẩu</h2><form id="mk" class="stack"><div class="row2">' + oMatKhau('mk-c', 'Mật khẩu hiện tại', 'current-password') + oMatKhau('mk-m', 'Mật khẩu mới', 'new-password') + '</div><p class="err" id="mk-l" role="alert"></p><div><button class="btn primary" type="submit">Đổi mật khẩu</button></div><p class="muted small">Đổi xong, các máy khác sẽ bị đăng xuất và em nhận mã khôi phục mới.</p></form></section>' +
       '<section class="card"><h2>Máy đang đăng nhập</h2><div id="ph"><div class="loading small">Đang tải…</div></div></section>' +
-      '<section class="card"><h2>Giao diện</h2><div class="seg" role="group" aria-label="Chế độ màu">' + [['light', 'Sáng'], ['dark', 'Tối'], ['auto', 'Theo máy']].map(function (t) { return '<button class="seg-btn ' + (App.theme() === t[0] ? 'on' : '') + '" data-th="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div></section>' +
+      '<section class="card"><h2>Giao diện</h2><div class="seg" role="group" aria-label="Chế độ màu">' + [['light', 'Sáng'], ['dark', 'Tối'], ['auto', 'Theo máy']].map(function (t) { return '<button class="seg-btn ' + (App.theme() === t[0] ? 'on' : '') + '" data-th="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>' + (App.NamMoi && App.NamMoi.mua() ? '<label class="check"><input type="checkbox" id="nm-bat"' + (App.NamMoi.tat() ? '' : ' checked') + '><span>Trang trí năm mới</span></label>' : '') + '</section>' +
       '<section class="card"><h2>Dữ liệu của em</h2><p class="muted">Em có quyền xem, tải về và xóa mọi thứ trang đang lưu. Chi tiết ở <a href="#chinhsach">Chính sách dữ liệu</a>.</p><div class="row-btns"><button class="btn ghost" id="xuat">' + icon('download') + 'Tải dữ liệu về máy</button><button class="btn danger ghost" id="xoa">' + icon('trash') + 'Xóa tài khoản</button></div></section></div>';
     noiHien(main); App.store._baoTT(App.store.trangThai); App.oTaiKhoanLop(U.$('#tk-lop'));
     U.$$('[data-th]', main).forEach(function (b) { b.onclick = function () { App.setTheme(b.getAttribute('data-th')); }; });
+    var nb = U.$('#nm-bat'); if (nb) nb.onchange = function () { App.NamMoi.dat(nb.checked); };
     U.$('#hs').onsubmit = async function (e) { e.preventDefault(); var x = await coViec(U.$('button[type=submit]', this), 'Đang lưu…', function () { return App.store.updateMe({ fullname: U.$('#hs-n').value, grade: U.$('#hs-g').value, showRank: U.$('#hs-x').checked }); }); if (x) { App.user = x; App.S.learn = {}; U.toast('Đã lưu hồ sơ.', 'ok'); App.refreshShell(); } };
+    var tg = U.$('#thanh-gv'); if (tg) tg.onclick = function () {
+      U.openModal({ title: 'Đổi sang tài khoản thầy cô', body: '<div class="stack"><p>Tài khoản <b>' + esc(u.username) + '</b> sẽ mở được lớp học, giao bài và xem kết quả của học sinh vào lớp. Tài khoản cũng tự rời các lớp đang theo học.</p><label class="check"><input type="checkbox" id="tg-dy"><span>Tôi là giáo viên hoặc gia sư, từ 18 tuổi, và chỉ dùng kết quả của học sinh để dạy học.</span></label></div>',
+        actions: [{ label: 'Để sau', kind: 'ghost' }, { label: 'Đổi tài khoản', kind: 'primary', onClick: async function () { if (!U.$('#tg-dy').checked) { U.toast('Thầy cô đánh dấu vào ô xác nhận trước nhé.', 'bad'); return true; } var j = await App.store.goi('POST', '/v1/thanh-gv', { dongY: true }); App.store._luuPhien(j.user); App._lopToi = null; await App.doiKho(App.store, 'lophoc'); U.toast('Đã chuyển sang tài khoản thầy cô.', 'ok'); } }] });
+    };
     U.$('#db').onclick = function () { App.store.dongBo().then(function () { U.toast('Đã lưu vào tài khoản.', 'ok'); }).catch(App.fail); };
     U.$('#mk').onsubmit = async function (e) { e.preventDefault(); var f = this, x = await coViec(U.$('button[type=submit]', f), 'Đang đổi…', function () { return App.store.doiMatKhau(U.$('#mk-c').value, U.$('#mk-m').value); }, U.$('#mk-l')); if (x) { f.reset(); hienMa(x.maKhoiPhuc, u.username, function () { U.toast('Đã đổi mật khẩu.', 'ok'); App.rerender(); }); } };
     U.$('#xuat').onclick = async function () { try { await App.store.dongBo(); } catch (e) { /* xuất phần đang có trên máy */ } U.download('du-lieu-bang-xanh.json', JSON.stringify(App.store.xuat(), null, 2), 'application/json'); };
