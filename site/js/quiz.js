@@ -61,6 +61,7 @@
       '<div class="cols wide-left"><section class="card"><h2>Tạo bài luyện tập</h2><form id="qs-form" class="stack"></form></section>' +
       '<div class="stack"><section class="card"><h2>Luyện nhanh</h2><div class="quick">' +
       '<a class="quick-item" href="#exams">' + icon('exam') + '<span><b>Đề thi giáo viên giao</b><small>Làm bài có tính giờ</small></span></a>' +
+      '<a class="quick-item" href="#trochoi">' + icon('game') + '<span><b>Trò chơi</b><small>Leo núi, kéo co, lật thẻ, mưa phép tính</small></span></a>' +
       '<button class="quick-item" data-tool="drill">' + icon('bolt') + '<span><b>Luyện tính nhẩm</b><small>Dành cho học sinh tiểu học</small></span></button>' +
       '<button class="quick-item" data-tool="vocab">' + icon('cards') + '<span><b>Ôn từ vựng Tiếng Anh</b><small>Thẻ ghi nhớ và kiểm tra nhanh</small></span></button></div></section>' +
       '<section class="card"><h2>Bài gần đây</h2>' + (recent.length ? '<ul class="plain-list">' + recent.map(function (r) { return '<li class="pl-row"><span class="score ' + U.scoreClass(r.score || 0) + '">' + U.num(r.score, 1) + '</span><span><b>' + esc(r.title) + '</b><small>' + esc(App.kindLabel(r.kind)) + ' · ' + esc(U.dt(r.at, true)) + '</small></span></li>'; }).join('') + '</ul>' : '<div class="empty small">Em chưa làm bài nào.</div>') + '</section></div></div></div>';
@@ -77,7 +78,7 @@
   };
 
   function startRun(o) {
-    App.S.run = { mode: o.mode, title: o.title, qs: o.qs, ans: {}, flags: {}, i: 0, t0: Date.now(), limit: o.limit || 0, examId: o.examId || null, g: o.g, s: o.s, result: null, showAnswers: o.showAnswers !== false };
+    App.S.run = { nop: o.nop || null, mode: o.mode, title: o.title, qs: o.qs, ans: {}, flags: {}, i: 0, t0: Date.now(), limit: o.limit || 0, examId: o.examId || null, g: o.g, s: o.s, result: null, showAnswers: o.showAnswers !== false };
     App.go('quiz');
   }
   App.startRun = startRun;
@@ -204,12 +205,14 @@
       '<div><p class="eyebrow">' + (R.mode === 'exam' ? 'Đã nộp đề thi' : 'Kết quả luyện tập') + '</p><h1>' + verdict(r.score) + '</h1><p class="muted">' + esc(R.title) + '</p>' +
       '<ul class="facts inline"><li><span>Đúng hoàn toàn</span><b>' + r.correct + '/' + r.count + ' câu</b></li><li><span>Điểm thô</span><b>' + U.num(r.earned, 2) + '/' + U.num(r.total, 2) + '</b></li><li><span>Thời gian</span><b>' + U.dur(r.duration) + '</b></li></ul>' +
       '<div class="hero-actions">' + (R.mode === 'practice' ? '<button class="btn primary" id="btn-again">' + icon('reset') + 'Làm lại đề này</button>' + (wrong.length ? '<button class="btn ghost" id="btn-wrong">Luyện lại ' + wrong.length + ' câu chưa đúng</button>' : '') : '') +
-      '<button class="btn ghost" id="btn-done">' + (R.mode === 'exam' ? 'Về danh sách đề thi' : 'Tạo bài mới') + '</button></div></div></section>' +
+      (R.nop ? '<button class="btn primary" id="btn-nop">' + icon('share') + 'Gửi kết quả cho thầy cô</button>' : '') + '<button class="btn ghost" id="btn-done">' + (R.mode === 'exam' ? 'Về danh sách đề thi' : 'Tạo bài mới') + '</button></div></div></section>' +
       (R.showAnswers ? '<section class="card"><h2>Xem lại bài làm</h2>' + reviewList(R.qs, det) + '</section>' : '<div class="callout">Giáo viên chưa mở chế độ xem đáp án cho đề này. Em chỉ xem được điểm.</div>') + '</div>';
     var again = U.$('#btn-again', main);
-    if (again) again.onclick = function () { startRun({ mode: 'practice', title: R.title, qs: R.qs, limit: R.limit, g: R.g, s: R.s }); };
+    if (again) again.onclick = function () { startRun({ mode: 'practice', title: R.title, qs: R.qs, limit: R.limit, g: R.g, s: R.s, nop: R.nop }); };
     var wb = U.$('#btn-wrong', main);
     if (wb) wb.onclick = function () { startRun({ mode: 'practice', title: 'Luyện lại câu chưa đúng · ' + R.title, qs: wrong, limit: 0, g: R.g, s: R.s }); };
+    var np = U.$('#btn-nop', main);
+    if (np) np.onclick = function () { App.chiaSe({ title: 'Kết quả bài làm', text: (R.nop.ten ? 'Em ' + R.nop.ten + ' nộp bài' : 'Em nộp bài') + ': ' + R.title + '.\nĐiểm: ' + U.num(r.score, 2) + '/10, đúng ' + r.correct + '/' + r.count + ' câu, làm trong ' + U.dur(r.duration) + ', nộp lúc ' + U.dt(r.at || new Date().toISOString(), true) + '.' }); };
     U.$('#btn-done', main).onclick = function () { var m = R.mode; App.S.run = null; App.go(m === 'exam' ? 'exams' : 'quiz'); };
   }
   function givenText(q, g) {

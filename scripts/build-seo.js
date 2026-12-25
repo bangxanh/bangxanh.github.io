@@ -27,7 +27,7 @@ function long(s, g) {
 const level = (g) => (g <= 5 ? 'Tiểu học' : g <= 9 ? 'THCS' : 'THPT');
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function fmt(t) {
-  return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/((?:[A-Z](?:&#39;)?){2}|[A-Za-z0](?:&#39;)?)\u20D7/g, '<span class="vt">$1</span>').replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>').replace(/\^\(([^)]+)\)/g, '<sup>$1</sup>')
+  return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/((?:[A-Z](?:&#39;)?){2}|[A-Za-z0][₀-₉]?(?:&#39;)?)\u20D7/g, '<span class="vt">$1</span>').replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>').replace(/\^\(([^)]+)\)/g, '<sup>$1</sup>')
     .replace(/_\{([^}]+)\}/g, '<sub>$1</sub>').replace(/([\p{L}\p{N}°])_([\p{L}\p{N}]+)/gu, '$1<sub>$2</sub>');
 }
 function cat(t, n) { t = String(t).replace(/\*\*/g, '').replace(/\s+/g, ' ').trim(); return t.length <= n ? t : t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…'; }

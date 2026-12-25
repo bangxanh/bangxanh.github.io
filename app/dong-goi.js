@@ -3,7 +3,7 @@
 'use strict';
 const fs = require('fs'), path = require('path');
 const SITE = path.join(__dirname, '..', 'site'), WWW = path.join(__dirname, 'www');
-const BO = new Set(['hoc', 'sw.js', 'sitemap.xml', 'sitemap.txt', 'robots.txt', '404.html', 'to-roi.html', 'gioi-thieu.html', 'cai-dat.html', 'anh-chia-se.png', 'CNAME', '_headers']);
+const BO = new Set(['hoc', 'sw.js', 'sitemap.xml', 'sitemap.txt', 'robots.txt', '404.html', 'to-roi.html', 'gioi-thieu.html', 'cai-dat.html', 'tao-de-trac-nghiem.html', 'tron-de-trac-nghiem.html', 'tro-choi-hoc-tap.html', 'anh', 'anh-chia-se.png', 'CNAME', '_headers']);
 fs.rmSync(WWW, { recursive: true, force: true });
 fs.cpSync(SITE, WWW, { recursive: true, filter: (f) => { const r = path.relative(SITE, f); return !r || !(BO.has(r) || /^google[0-9a-f]+\.html$/.test(r)); } });
 fs.mkdirSync(path.join(WWW, 'hoc')); fs.copyFileSync(path.join(SITE, 'hoc', 'style.css'), path.join(WWW, 'hoc', 'style.css'));

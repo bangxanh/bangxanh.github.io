@@ -319,12 +319,12 @@ TC: Kết luận diện tích lớn nhất 100 cm² và kích thước | 1
 MT: Nhận biết vectơ, hai vectơ cùng phương, cùng hướng, bằng nhau trong không gian.
 MT: Thực hiện phép cộng, trừ vectơ, nhân vectơ với một số, tích vô hướng của hai vectơ trong không gian.
 LT: 1. Các phép toán
-- Quy tắc ba điểm: AB→ + BC→ = AC→; quy tắc hiệu: OB→ − OA→ = AB→.
-- **Quy tắc hình hộp**: với hình hộp ABCD.A'B'C'D' thì AB→ + AD→ + AA'→ = AC'→.
-- I là trung điểm AB ⇔ IA→ + IB→ = 0→; G là trọng tâm tứ diện ABCD ⇔ GA→ + GB→ + GC→ + GD→ = 0→.
+- Quy tắc ba điểm: AB⃗ + BC⃗ = AC⃗; quy tắc hiệu: OB⃗ − OA⃗ = AB⃗.
+- **Quy tắc hình hộp**: với hình hộp ABCD.A'B'C'D' thì AB⃗ + AD⃗ + AA'⃗ = AC'⃗.
+- I là trung điểm AB ⇔ IA⃗ + IB⃗ = 0⃗; G là trọng tâm tứ diện ABCD ⇔ GA⃗ + GB⃗ + GC⃗ + GD⃗ = 0⃗.
 HINH: 12-toan/bai6-hinh-hop.svg | Quy tắc hình hộp: tổng ba vectơ chung gốc theo ba cạnh bằng vectơ đường chéo.
 LT: 2. Tích vô hướng
-- u→·v→ = |u→|·|v→|·cos(u→, v→); u→ ⊥ v→ ⇔ u→·v→ = 0; u→² = |u→|².
+- u⃗·v⃗ = |u⃗|·|v⃗|·cos(u⃗, v⃗); u⃗ ⊥ v⃗ ⇔ u⃗·v⃗ = 0; u⃗² = |u⃗|².
 - Góc giữa hai vectơ được xác định bằng cách đưa về cùng một điểm gốc.
 DB: Dạng 1. Xác định vectơ, quy tắc hình hộp
 - Dùng quy tắc ba điểm, hình bình hành, hình hộp: AC' = AB + AD + AA'.
@@ -335,35 +335,35 @@ DB: Dạng 2. Tích vô hướng và góc giữa hai vectơ
 DB: Dạng 3. Chứng minh vuông góc, tính độ dài
 - Hai vectơ vuông góc ⇔ tích vô hướng bằng 0.
 - Độ dài: |a|² = a·a.
-VD: Cho hình lập phương ABCD.A'B'C'D' cạnh a. Tính AB→·A'C'→.
-B: A'C'→ = AC→ (hai vectơ bằng nhau), góc giữa AB→ và AC→ bằng 45°.
-B: AB→·AC→ = a·a√2·cos 45° = a².
-KQ: AB→·A'C'→ = a².
+VD: Cho hình lập phương ABCD.A'B'C'D' cạnh a. Tính AB⃗·A'C'⃗.
+B: A'C'⃗ = AC⃗ (hai vectơ bằng nhau), góc giữa AB⃗ và AC⃗ bằng 45°.
+B: AB⃗·AC⃗ = a·a√2·cos 45° = a².
+KQ: AB⃗·A'C'⃗ = a².
 GN: Muốn tính góc giữa hai vectơ không chung gốc, thay một vectơ bằng vectơ bằng nó để đưa về chung gốc.
-Q: mc | Cho hình hộp ABCD.A'B'C'D'. Vectơ AB→ + AD→ + AA'→ bằng
-A) AC→
-B) AC'→ *
-C) AD'→
-D) BD'→
-E: Theo quy tắc hình hộp, AB→ + AD→ + AA'→ = AC'→.
-Q: mc | Cho hình lập phương ABCD.A'B'C'D' cạnh 1. Tích vô hướng AB→·AC'→ bằng
+Q: mc | Cho hình hộp ABCD.A'B'C'D'. Vectơ AB⃗ + AD⃗ + AA'⃗ bằng
+A) AC⃗
+B) AC'⃗ *
+C) AD'⃗
+D) BD'⃗
+E: Theo quy tắc hình hộp, AB⃗ + AD⃗ + AA'⃗ = AC'⃗.
+Q: mc | Cho hình lập phương ABCD.A'B'C'D' cạnh 1. Tích vô hướng AB⃗·AC'⃗ bằng
 A) 0
 B) 1 *
 C) √2
 D) √3
-E: AC'→ = AB→ + AD→ + AA'→ nên AB→·AC'→ = AB→² + AB→·AD→ + AB→·AA'→ = 1 + 0 + 0 = 1.
+E: AC'⃗ = AB⃗ + AD⃗ + AA'⃗ nên AB⃗·AC'⃗ = AB⃗² + AB⃗·AD⃗ + AB⃗·AA'⃗ = 1 + 0 + 0 = 1.
 Q: tf | Cho tứ diện đều ABCD cạnh a.
-a) AB→·AC→ = a²/2. | Đ
-b) AB→·CD→ = 0. | Đ
-c) |AB→ + AC→| = a√3. | Đ
-d) Góc giữa hai vectơ AB→ và BC→ bằng 60°. | S
-E: Góc (AB→, AC→) = 60°. Hai cạnh đối của tứ diện đều vuông góc nên AB→·CD→ = 0. |AB→ + AC→| = 2·(a√3/2) = a√3. Góc (AB→, BC→) = 180° − 60° = 120°.
-Q: sa | Cho hình lập phương cạnh 2. Tính độ dài vectơ AC'→ (làm tròn đến hàng phần trăm).
+a) AB⃗·AC⃗ = a²/2. | Đ
+b) AB⃗·CD⃗ = 0. | Đ
+c) |AB⃗ + AC⃗| = a√3. | Đ
+d) Góc giữa hai vectơ AB⃗ và BC⃗ bằng 60°. | S
+E: Góc (AB⃗, AC⃗) = 60°. Hai cạnh đối của tứ diện đều vuông góc nên AB⃗·CD⃗ = 0. |AB⃗ + AC⃗| = 2·(a√3/2) = a√3. Góc (AB⃗, BC⃗) = 180° − 60° = 120°.
+Q: sa | Cho hình lập phương cạnh 2. Tính độ dài vectơ AC'⃗ (làm tròn đến hàng phần trăm).
 ANS: 3,46 || 3.46
-E: |AC'→| là độ dài đường chéo hình lập phương: 2√3 ≈ 3,46.
-TL: Ba lực F₁→, F₂→, F₃→ đôi một vuông góc, có cường độ lần lượt 3 N, 4 N, 12 N cùng tác dụng vào một vật. Tính cường độ hợp lực.
-MAU: Hợp lực F→ = F₁→ + F₂→ + F₃→. Vì các lực đôi một vuông góc nên F→² = F₁² + F₂² + F₃² (các tích vô hướng chéo bằng 0).
-MAU: |F→| = √(9 + 16 + 144) = √169 = 13 (N).
+E: |AC'⃗| là độ dài đường chéo hình lập phương: 2√3 ≈ 3,46.
+TL: Ba lực F₁⃗, F₂⃗, F₃⃗ đôi một vuông góc, có cường độ lần lượt 3 N, 4 N, 12 N cùng tác dụng vào một vật. Tính cường độ hợp lực.
+MAU: Hợp lực F⃗ = F₁⃗ + F₂⃗ + F₃⃗. Vì các lực đôi một vuông góc nên F⃗² = F₁² + F₂² + F₃² (các tích vô hướng chéo bằng 0).
+MAU: |F⃗| = √(9 + 16 + 144) = √169 = 13 (N).
 TC: Viết được hợp lực là tổng ba vectơ lực | 1
 TC: Giải thích các tích vô hướng chéo bằng 0 | 1
 TC: Tính đúng cường độ 13 N | 1
@@ -373,9 +373,9 @@ TC: Tính đúng cường độ 13 N | 1
 MT: Nhận biết hệ trục tọa độ Oxyz, tọa độ của điểm và của vectơ.
 MT: Xác định tọa độ hình chiếu, điểm đối xứng và tọa độ vectơ khi biết hai đầu mút.
 LT: 1. Tọa độ điểm và vectơ
-- Hệ Oxyz gồm ba trục Ox, Oy, Oz đôi một vuông góc với các vectơ đơn vị i→, j→, k→.
-- M(x; y; z) ⇔ OM→ = x·i→ + y·j→ + z·k→; a→ = (a₁; a₂; a₃) ⇔ a→ = a₁i→ + a₂j→ + a₃k→.
-- AB→ = (x_B − x_A; y_B − y_A; z_B − z_A).
+- Hệ Oxyz gồm ba trục Ox, Oy, Oz đôi một vuông góc với các vectơ đơn vị i⃗, j⃗, k⃗.
+- M(x; y; z) ⇔ OM⃗ = x·i⃗ + y·j⃗ + z·k⃗; a⃗ = (a₁; a₂; a₃) ⇔ a⃗ = a₁i⃗ + a₂j⃗ + a₃k⃗.
+- AB⃗ = (x_B − x_A; y_B − y_A; z_B − z_A).
 LT: 2. Hình chiếu và đối xứng của M(x; y; z)
 - Hình chiếu lên (Oxy): (x; y; 0); lên (Oyz): (0; y; z); lên (Oxz): (x; 0; z).
 - Hình chiếu lên Ox: (x; 0; 0); lên Oy: (0; y; 0); lên Oz: (0; 0; z).
@@ -386,9 +386,9 @@ DB: Dạng 1. Xác định tọa độ điểm, vectơ trong hệ Oxyz
 DB: Dạng 2. Gắn hệ tọa độ vào hình không gian thực tế
 - Chọn gốc O tại một đỉnh có ba cạnh đôi một vuông góc.
 - Đọc tọa độ các đỉnh theo độ dài các cạnh.
-VD: Cho A(1; 2; 3), B(3; 0; −1). Tìm tọa độ AB→.
-B: AB→ = (3 − 1; 0 − 2; −1 − 3).
-KQ: AB→ = (2; −2; −4).
+VD: Cho A(1; 2; 3), B(3; 0; −1). Tìm tọa độ AB⃗.
+B: AB⃗ = (3 − 1; 0 − 2; −1 − 3).
+KQ: AB⃗ = (2; −2; −4).
 VD: Hình hộp chữ nhật OABC.O'A'B'C' có A(2; 0; 0), C(0; 3; 0), O'(0; 0; 4). Tìm tọa độ B'.
 KQ: B' = (2; 3; 4).
 GN: Khoảng cách từ M(x; y; z) đến mặt phẳng (Oxy) là |z|.
@@ -398,21 +398,21 @@ B) (0; −1; 2)
 C) (3; −1; 0)
 D) (0; 0; 2)
 E: Chiếu lên (Oxz) giữ nguyên x, z và cho y = 0.
-Q: mc | Tọa độ của vectơ a→ = 2i→ − 3k→ là
+Q: mc | Tọa độ của vectơ a⃗ = 2i⃗ − 3k⃗ là
 A) (2; −3; 0)
 B) (2; 0; −3) *
 C) (0; 2; −3)
 D) (2; 3; 0)
-E: Hệ số của j→ bằng 0 nên a→ = (2; 0; −3).
+E: Hệ số của j⃗ bằng 0 nên a⃗ = (2; 0; −3).
 Q: tf | Cho điểm M(1; −2; 3).
 a) Hình chiếu của M lên trục Oy là (0; −2; 0). | Đ
 b) Điểm đối xứng với M qua mặt phẳng (Oxy) là (1; −2; −3). | Đ
 c) Khoảng cách từ M đến mặt phẳng (Oxy) bằng 3. | Đ
 d) Điểm đối xứng với M qua gốc O là (−1; 2; 3). | S
 E: Đối xứng qua O đổi dấu cả ba tọa độ: (−1; 2; −3).
-Q: sa | Cho A(1; 0; 2), B(2; 3; −1). Tính tổng các tọa độ của vectơ AB→.
+Q: sa | Cho A(1; 0; 2), B(2; 3; −1). Tính tổng các tọa độ của vectơ AB⃗.
 ANS: 1
-E: AB→ = (1; 3; −3), tổng 1 + 3 − 3 = 1.
+E: AB⃗ = (1; 3; −3), tổng 1 + 3 − 3 = 1.
 TL: Một phòng học dạng hình hộp chữ nhật dài 8 m, rộng 6 m, cao 4 m. Chọn hệ trục Oxyz có gốc O ở một góc sàn, các trục theo chiều dài, chiều rộng, chiều cao. Tìm tọa độ bóng đèn treo ở chính giữa trần nhà.
 MAU: Sàn nằm trong mặt phẳng (Oxy), trần là mặt phẳng z = 4.
 MAU: Tâm trần có x = 8/2 = 4, y = 6/2 = 3, z = 4. Bóng đèn có tọa độ (4; 3; 4).
@@ -423,10 +423,10 @@ TC: Tính đúng tọa độ (4; 3; 4) | 2
 > Tính toán vectơ bằng tọa độ: tổng, hiệu, tích vô hướng, độ dài, góc, trung điểm, trọng tâm.
 MT: Thực hiện các phép toán vectơ bằng tọa độ.
 MT: Tính độ dài đoạn thẳng, góc giữa hai vectơ; tìm trung điểm, trọng tâm.
-LT: 1. Biểu thức tọa độ (a→ = (a₁; a₂; a₃), b→ = (b₁; b₂; b₃))
-- a→ ± b→ = (a₁ ± b₁; a₂ ± b₂; a₃ ± b₃); k·a→ = (ka₁; ka₂; ka₃).
-- a→·b→ = a₁b₁ + a₂b₂ + a₃b₃; |a→| = √(a₁² + a₂² + a₃²).
-- cos(a→, b→) = a→·b→/(|a→|·|b→|); a→ ⊥ b→ ⇔ a₁b₁ + a₂b₂ + a₃b₃ = 0.
+LT: 1. Biểu thức tọa độ (a⃗ = (a₁; a₂; a₃), b⃗ = (b₁; b₂; b₃))
+- a⃗ ± b⃗ = (a₁ ± b₁; a₂ ± b₂; a₃ ± b₃); k·a⃗ = (ka₁; ka₂; ka₃).
+- a⃗·b⃗ = a₁b₁ + a₂b₂ + a₃b₃; |a⃗| = √(a₁² + a₂² + a₃²).
+- cos(a⃗, b⃗) = a⃗·b⃗/(|a⃗|·|b⃗|); a⃗ ⊥ b⃗ ⇔ a₁b₁ + a₂b₂ + a₃b₃ = 0.
 LT: 2. Ứng dụng
 - AB = √[(x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²].
 - Trung điểm I của AB: I((x_A + x_B)/2; (y_A + y_B)/2; (z_A + z_B)/2).
@@ -440,37 +440,37 @@ DB: Dạng 2. Tích vô hướng, độ dài, góc
 DB: Dạng 3. Bài toán thực tế (lực, độ dịch chuyển, khoảng cách)
 - Gắn hệ tọa độ, viết tọa độ các điểm.
 - Dùng công thức độ dài, tích vô hướng để trả lời câu hỏi thực tế.
-VD: Cho a→ = (1; 2; −2), b→ = (2; 0; 1). Tính a→·b→ và |a→|.
-B: a→·b→ = 2 + 0 − 2 = 0, nên a→ ⊥ b→.
-KQ: a→·b→ = 0; |a→| = √(1 + 4 + 4) = 3.
+VD: Cho a⃗ = (1; 2; −2), b⃗ = (2; 0; 1). Tính a⃗·b⃗ và |a⃗|.
+B: a⃗·b⃗ = 2 + 0 − 2 = 0, nên a⃗ ⊥ b⃗.
+KQ: a⃗·b⃗ = 0; |a⃗| = √(1 + 4 + 4) = 3.
 VD: Tìm trọng tâm tam giác ABC với A(1; 2; 3), B(3; 4; −1), C(2; 0; 1).
 KQ: G(2; 2; 1).
 GN: Khi tính góc giữa hai vectơ, kết quả nằm trong [0°; 180°].
-Q: mc | Độ dài của vectơ a→ = (2; −1; 2) là
+Q: mc | Độ dài của vectơ a⃗ = (2; −1; 2) là
 A) 3 *
 B) 9
 C) √5
 D) 5
-E: |a→| = √(4 + 1 + 4) = 3.
-Q: mc | Cho a→ = (1; m; 2), b→ = (2; 1; −1). Giá trị của m để a→ ⊥ b→ là
+E: |a⃗| = √(4 + 1 + 4) = 3.
+Q: mc | Cho a⃗ = (1; m; 2), b⃗ = (2; 1; −1). Giá trị của m để a⃗ ⊥ b⃗ là
 A) m = 1
 B) m = 0 *
 C) m = −2
 D) m = 2
-E: a→·b→ = 2 + m − 2 = m = 0.
+E: a⃗·b⃗ = 2 + m − 2 = m = 0.
 Q: tf | Cho A(1; 0; 0), B(0; 1; 0), C(0; 0; 1).
-a) AB→ = (−1; 1; 0). | Đ
+a) AB⃗ = (−1; 1; 0). | Đ
 b) AB = √2. | Đ
 c) Tam giác ABC là tam giác đều. | Đ
 d) Trọng tâm tam giác ABC là (1; 1; 1). | S
 E: AB = BC = CA = √2 nên tam giác đều; trọng tâm G(1/3; 1/3; 1/3).
-Q: sa | Tính góc (đơn vị độ) giữa hai vectơ a→ = (1; 1; 0) và b→ = (1; 0; 1).
+Q: sa | Tính góc (đơn vị độ) giữa hai vectơ a⃗ = (1; 1; 0) và b⃗ = (1; 0; 1).
 ANS: 60
-E: cos(a→, b→) = 1/(√2·√2) = 1/2, nên góc bằng 60°.
-TL: Một lực F→ = (2; 3; 1) (N) làm vật dịch chuyển từ A(1; 0; 0) đến B(4; 2; 1) (đơn vị mét). Tính công của lực (công W = F→·AB→).
-MAU: AB→ = (3; 2; 1).
-MAU: W = F→·AB→ = 2·3 + 3·2 + 1·1 = 13 (J).
-TC: Tìm đúng AB→ = (3; 2; 1) | 1
+E: cos(a⃗, b⃗) = 1/(√2·√2) = 1/2, nên góc bằng 60°.
+TL: Một lực F⃗ = (2; 3; 1) (N) làm vật dịch chuyển từ A(1; 0; 0) đến B(4; 2; 1) (đơn vị mét). Tính công của lực (công W = F⃗·AB⃗).
+MAU: AB⃗ = (3; 2; 1).
+MAU: W = F⃗·AB⃗ = 2·3 + 3·2 + 1·1 = 13 (J).
+TC: Tìm đúng AB⃗ = (3; 2; 1) | 1
 TC: Tính đúng tích vô hướng, kết luận công 13 J | 2
 
 ## Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm
@@ -756,15 +756,15 @@ TC: Tính đúng diện tích ≈ 10,67 m² | 1
 MT: Xác định vectơ pháp tuyến, viết phương trình mặt phẳng trong các trường hợp thường gặp.
 MT: Xét song song, vuông góc của hai mặt phẳng; tính khoảng cách từ một điểm đến mặt phẳng.
 LT: 1. Vectơ pháp tuyến
-- n→ ≠ 0→ là vectơ pháp tuyến (VTPT) của (P) nếu giá của n→ vuông góc với (P).
-- Nếu u→ = (u₁; u₂; u₃), v→ = (v₁; v₂; v₃) không cùng phương và có giá song song hoặc nằm trong (P) thì n→ = (u₂v₃ − u₃v₂; u₃v₁ − u₁v₃; u₁v₂ − u₂v₁) là một VTPT của (P).
+- n⃗ ≠ 0⃗ là vectơ pháp tuyến (VTPT) của (P) nếu giá của n⃗ vuông góc với (P).
+- Nếu u⃗ = (u₁; u₂; u₃), v⃗ = (v₁; v₂; v₃) không cùng phương và có giá song song hoặc nằm trong (P) thì n⃗ = (u₂v₃ − u₃v₂; u₃v₁ − u₁v₃; u₁v₂ − u₂v₁) là một VTPT của (P).
 HINH: 12-toan/bai14-mat-phang.svg | Vectơ pháp tuyến vuông góc với mọi vectơ nằm trong mặt phẳng – từ đó lập được phương trình mặt phẳng.
 LT: 2. Phương trình mặt phẳng
-- Phương trình tổng quát: Ax + By + Cz + D = 0 (A² + B² + C² > 0) có VTPT n→ = (A; B; C).
-- Mặt phẳng qua M₀(x₀; y₀; z₀) có VTPT n→ = (A; B; C): A(x − x₀) + B(y − y₀) + C(z − z₀) = 0.
+- Phương trình tổng quát: Ax + By + Cz + D = 0 (A² + B² + C² > 0) có VTPT n⃗ = (A; B; C).
+- Mặt phẳng qua M₀(x₀; y₀; z₀) có VTPT n⃗ = (A; B; C): A(x − x₀) + B(y − y₀) + C(z − z₀) = 0.
 - Mặt phẳng qua A(a; 0; 0), B(0; b; 0), C(0; 0; c) (abc ≠ 0): x/a + y/b + z/c = 1.
 LT: 3. Vị trí tương đối và khoảng cách
-- (P) ∥ (Q) hoặc trùng nhau ⇔ hai VTPT cùng phương; (P) ⊥ (Q) ⇔ n₁→·n₂→ = 0.
+- (P) ∥ (Q) hoặc trùng nhau ⇔ hai VTPT cùng phương; (P) ⊥ (Q) ⇔ n₁⃗·n₂⃗ = 0.
 - Khoảng cách từ M₀ đến (P): d = |Ax₀ + By₀ + Cz₀ + D|/√(A² + B² + C²).
 DB: Dạng 1. Viết phương trình mặt phẳng
 - Tìm một điểm M₀ và vectơ pháp tuyến n = (A; B; C).
@@ -773,7 +773,7 @@ DB: Dạng 2. Khoảng cách từ điểm đến mặt phẳng
 - d = |Ax₀ + By₀ + Cz₀ + D| : √(A² + B² + C²).
 DB: Dạng 3. Vị trí tương đối của hai mặt phẳng
 - So sánh hai vectơ pháp tuyến: cùng phương ⇒ song song hoặc trùng; tích vô hướng bằng 0 ⇒ vuông góc.
-VD: Viết phương trình mặt phẳng (P) qua M(1; −2; 3) có VTPT n→ = (2; −1; 2), rồi tính khoảng cách từ O đến (P).
+VD: Viết phương trình mặt phẳng (P) qua M(1; −2; 3) có VTPT n⃗ = (2; −1; 2), rồi tính khoảng cách từ O đến (P).
 B: 2(x − 1) − (y + 2) + 2(z − 3) = 0 ⇔ 2x − y + 2z − 10 = 0.
 B: d(O, (P)) = |−10|/√(4 + 1 + 4) = 10/3.
 KQ: (P): 2x − y + 2z − 10 = 0; d = 10/3.
@@ -785,7 +785,7 @@ A) (2; −3; 1)
 B) (2; 0; −3) *
 C) (2; −3; 0)
 D) (0; 2; −3)
-E: Hệ số của y bằng 0 nên n→ = (2; 0; −3).
+E: Hệ số của y bằng 0 nên n⃗ = (2; 0; −3).
 Q: mc | Khoảng cách từ M(1; 2; 3) đến mặt phẳng x + 2y + 2z − 4 = 0 là
 A) 7/3 *
 B) 3
@@ -793,14 +793,14 @@ C) 11/3
 D) 7
 E: d = |1 + 4 + 6 − 4|/√(1 + 4 + 4) = 7/3.
 Q: tf | Cho mặt phẳng (P): x − 2y + 2z − 3 = 0.
-a) (P) có VTPT n→ = (1; −2; 2). | Đ
+a) (P) có VTPT n⃗ = (1; −2; 2). | Đ
 b) Điểm A(1; −1; 0) thuộc (P). | Đ
 c) Mặt phẳng (Q): 2x − 4y + 4z + 1 = 0 song song với (P). | Đ
 d) Khoảng cách từ O đến (P) bằng 3. | S
 E: 1 + 2 + 0 − 3 = 0 nên A ∈ (P). VTPT của (Q) gấp 2 lần của (P) nhưng hệ số tự do không tương ứng nên (Q) ∥ (P). d(O, (P)) = 3/3 = 1.
 Q: sa | Tìm m để mặt phẳng (P): x + my − z + 1 = 0 vuông góc với mặt phẳng (Q): 2x + y + 3z = 0.
 ANS: 1
-E: n₁→·n₂→ = 2 + m − 3 = 0 ⇔ m = 1.
+E: n₁⃗·n₂⃗ = 2 + m − 3 = 0 ⇔ m = 1.
 TL: Cho (P): x + 2y − 2z + 1 = 0 và (Q): x + 2y − 2z − 8 = 0. Chứng minh (P) ∥ (Q) và tính khoảng cách giữa chúng.
 MAU: Hai VTPT bằng nhau (1; 2; −2) còn hệ số tự do khác nhau (1 ≠ −8) nên (P) ∥ (Q).
 MAU: Lấy A(−1; 0; 0) ∈ (P). d((P), (Q)) = d(A, (Q)) = |−1 − 8|/√(1 + 4 + 4) = 3.
@@ -813,12 +813,12 @@ TC: Tính đúng khoảng cách bằng 3 | 1
 MT: Viết được phương trình tham số, phương trình chính tắc của đường thẳng.
 MT: Xét vị trí tương đối giữa hai đường thẳng, giữa đường thẳng và mặt phẳng; tìm giao điểm.
 LT: 1. Phương trình đường thẳng
-- u→ ≠ 0→ là vectơ chỉ phương (VTCP) của Δ nếu giá của u→ song song hoặc trùng với Δ.
-- Δ qua M₀(x₀; y₀; z₀), VTCP u→ = (a; b; c): phương trình tham số x = x₀ + at; y = y₀ + bt; z = z₀ + ct (t ∈ ℝ).
+- u⃗ ≠ 0⃗ là vectơ chỉ phương (VTCP) của Δ nếu giá của u⃗ song song hoặc trùng với Δ.
+- Δ qua M₀(x₀; y₀; z₀), VTCP u⃗ = (a; b; c): phương trình tham số x = x₀ + at; y = y₀ + bt; z = z₀ + ct (t ∈ ℝ).
 - Nếu abc ≠ 0: phương trình chính tắc (x − x₀)/a = (y − y₀)/b = (z − z₀)/c.
 LT: 2. Vị trí tương đối
 - Hai đường thẳng: song song, trùng nhau, cắt nhau hoặc chéo nhau (xét hai VTCP có cùng phương không và hai đường có điểm chung không).
-- Δ ⊥ (P) ⇔ u→ cùng phương với n→; Δ ∥ (P) ⇔ u→·n→ = 0 và M₀ ∉ (P).
+- Δ ⊥ (P) ⇔ u⃗ cùng phương với n⃗; Δ ∥ (P) ⇔ u⃗·n⃗ = 0 và M₀ ∉ (P).
 - Tìm giao điểm của Δ và (P): thay x, y, z theo t vào phương trình (P) để tìm t.
 DB: Dạng 1. Viết phương trình đường thẳng
 - Tìm một điểm và vectơ chỉ phương u.
@@ -830,7 +830,7 @@ DB: Dạng 3. Giao điểm của đường thẳng và mặt phẳng
 - Thay phương trình tham số vào phương trình mặt phẳng, giải tìm t.
 - Thay t trở lại để có tọa độ giao điểm.
 VD: Viết phương trình đường thẳng qua A(1; 2; 3) và B(3; 1; 1), rồi tìm giao điểm với (P): x + y + z − 3 = 0.
-B: u→ = AB→ = (2; −1; −2): x = 1 + 2t; y = 2 − t; z = 3 − 2t.
+B: u⃗ = AB⃗ = (2; −1; −2): x = 1 + 2t; y = 2 − t; z = 3 − 2t.
 B: Thay vào (P): (1 + 2t) + (2 − t) + (3 − 2t) − 3 = 0 ⇔ 3 − t = 0 ⇔ t = 3.
 KQ: Giao điểm (7; −1; −3).
 GN: Một đường thẳng có vô số phương trình tham số (tùy chọn điểm và VTCP).
@@ -839,7 +839,7 @@ A) (1; −3; 0)
 B) (2; −1; 4) *
 C) (−1; 3; 0)
 D) (2; 1; 4)
-E: Đọc các mẫu số: u→ = (2; −1; 4).
+E: Đọc các mẫu số: u⃗ = (2; −1; 4).
 Q: mc | Điểm nào thuộc đường thẳng x = 1 + t; y = 2t; z = −1 + 3t?
 A) (2; 2; 2) *
 B) (1; 2; 3)
@@ -847,7 +847,7 @@ C) (0; 2; 4)
 D) (2; 1; 2)
 E: Với t = 1 ta được (2; 2; 2).
 Q: tf | Cho Δ: x = 1 + t; y = 2 − t; z = 3 + 2t và (P): x − y + 2z + 1 = 0.
-a) Δ có VTCP u→ = (1; −1; 2). | Đ
+a) Δ có VTCP u⃗ = (1; −1; 2). | Đ
 b) Δ vuông góc với (P). | Đ
 c) Δ đi qua điểm M(1; 2; 3). | Đ
 d) Δ song song với (P). | S
@@ -855,10 +855,10 @@ E: VTPT của (P) là (1; −1; 2) trùng với VTCP của Δ nên Δ ⊥ (P), k
 Q: sa | Đường thẳng x = t; y = 1 + t; z = 2 − t cắt mặt phẳng (Oxy) tại điểm M. Tính tổng các tọa độ của M.
 ANS: 5
 E: (Oxy): z = 0 ⇔ 2 − t = 0 ⇔ t = 2. M(2; 3; 0), tổng bằng 5.
-TL: Một thiết bị bay xuất phát từ A(0; 0; 10) và bay thẳng đều với vectơ vận tốc u→ = (3; 4; 0) (km/h). Viết phương trình đường bay, tìm vị trí sau 2 giờ và quãng đường đã bay.
+TL: Một thiết bị bay xuất phát từ A(0; 0; 10) và bay thẳng đều với vectơ vận tốc u⃗ = (3; 4; 0) (km/h). Viết phương trình đường bay, tìm vị trí sau 2 giờ và quãng đường đã bay.
 MAU: Phương trình đường bay: x = 3t; y = 4t; z = 10 (t ≥ 0, tính bằng giờ).
 MAU: Sau 2 giờ thiết bị ở (6; 8; 10).
-MAU: Tốc độ |u→| = 5 km/h nên quãng đường bay được là 10 km.
+MAU: Tốc độ |u⃗| = 5 km/h nên quãng đường bay được là 10 km.
 TC: Viết đúng phương trình tham số | 1
 TC: Tìm đúng vị trí (6; 8; 10) | 1
 TC: Tính đúng quãng đường 10 km | 1
@@ -868,9 +868,9 @@ TC: Tính đúng quãng đường 10 km | 1
 MT: Tính được các loại góc trong không gian bằng phương pháp tọa độ.
 MT: Vận dụng vào bài toán thực tế (độ dốc mái nhà, góc nghiêng, …).
 LT: 1. Các công thức (các góc đều thuộc [0°; 90°])
-- Hai đường thẳng có VTCP u₁→, u₂→: cos(Δ₁, Δ₂) = |u₁→·u₂→|/(|u₁→|·|u₂→|).
-- Đường thẳng (VTCP u→) và mặt phẳng (VTPT n→): sin(Δ, (P)) = |u→·n→|/(|u→|·|n→|).
-- Hai mặt phẳng có VTPT n₁→, n₂→: cos((P), (Q)) = |n₁→·n₂→|/(|n₁→|·|n₂→|).
+- Hai đường thẳng có VTCP u₁⃗, u₂⃗: cos(Δ₁, Δ₂) = |u₁⃗·u₂⃗|/(|u₁⃗|·|u₂⃗|).
+- Đường thẳng (VTCP u⃗) và mặt phẳng (VTPT n⃗): sin(Δ, (P)) = |u⃗·n⃗|/(|u⃗|·|n⃗|).
+- Hai mặt phẳng có VTPT n₁⃗, n₂⃗: cos((P), (Q)) = |n₁⃗·n₂⃗|/(|n₁⃗|·|n₂⃗|).
 DB: Dạng 1. Góc giữa hai đường thẳng
 - cos φ = |u₁·u₂| : (|u₁|·|u₂|).
 DB: Dạng 2. Góc giữa đường thẳng và mặt phẳng
@@ -879,13 +879,13 @@ DB: Dạng 3. Góc giữa hai mặt phẳng
 - cos φ = |n₁·n₂| : (|n₁|·|n₂|).
 - Áp dụng cho bài toán thực tế: độ dốc mái nhà, góc nghiêng của tấm pin…
 VD: Tính góc giữa hai mặt phẳng (P): x − z = 0 và (Q): y − z = 0.
-B: n₁→ = (1; 0; −1), n₂→ = (0; 1; −1); cos = |0 + 0 + 1|/(√2·√2) = 1/2.
+B: n₁⃗ = (1; 0; −1), n₂⃗ = (0; 1; −1); cos = |0 + 0 + 1|/(√2·√2) = 1/2.
 KQ: Góc giữa (P) và (Q) bằng 60°.
-VD: Tính góc giữa đường thẳng có VTCP u→ = (1; 0; 1) và mặt phẳng (Oxy).
-B: (Oxy) có VTPT k→ = (0; 0; 1); sin = 1/(√2·1) = √2/2.
+VD: Tính góc giữa đường thẳng có VTCP u⃗ = (1; 0; 1) và mặt phẳng (Oxy).
+B: (Oxy) có VTPT k⃗ = (0; 0; 1); sin = 1/(√2·1) = √2/2.
 KQ: Góc bằng 45°.
 GN: Góc giữa đường thẳng và mặt phẳng dùng **sin** (không phải cos).
-Q: mc | Góc giữa hai đường thẳng có VTCP u₁→ = (1; 1; 0) và u₂→ = (0; 1; 1) bằng
+Q: mc | Góc giữa hai đường thẳng có VTCP u₁⃗ = (1; 1; 0) và u₂⃗ = (0; 1; 1) bằng
 A) 30°
 B) 45°
 C) 60° *
@@ -905,9 +905,9 @@ d) (P) vuông góc với mặt phẳng x − y = 0. | Đ
 E: (1; 1; 1)·(0; 0; 1) = 1 nên cos = 1/√3. (1; 1; 1)·(1; −1; 0) = 0. sin(Oz, (P)) = 1/√3 nên góc không bằng 90°. (1; 1; 1)·(1; −1; 0) = 0 nên hai mặt phẳng vuông góc.
 Q: sa | Một mái nhà nằm trong mặt phẳng x + z − 3 = 0, mặt đất là mặt phẳng z = 0. Tính góc nghiêng của mái nhà so với mặt đất (đơn vị độ).
 ANS: 45
-E: n₁→ = (1; 0; 1), n₂→ = (0; 0; 1); cos = 1/√2, góc bằng 45°.
+E: n₁⃗ = (1; 0; 1), n₂⃗ = (0; 0; 1); cos = 1/√2, góc bằng 45°.
 TL: Cho A(1; 0; 0), B(0; 1; 0), C(0; 0; 1). Tính góc giữa đường thẳng OA và mặt phẳng (ABC) (làm tròn đến độ).
-MAU: (ABC): x + y + z − 1 = 0, VTPT n→ = (1; 1; 1). OA có VTCP u→ = (1; 0; 0).
+MAU: (ABC): x + y + z − 1 = 0, VTPT n⃗ = (1; 1; 1). OA có VTCP u⃗ = (1; 0; 0).
 MAU: sin = |1|/(1·√3) = 1/√3 ⇒ góc ≈ 35°.
 TC: Viết đúng phương trình (ABC) hoặc VTPT | 1
 TC: Áp dụng đúng công thức sin | 1

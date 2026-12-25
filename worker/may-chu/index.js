@@ -129,7 +129,7 @@ function phan(col, r) {
   if (col === 'progress') return String(r.key || '').startsWith('L:') ? 5 : 1;
   if (col !== 'results') return 0;
   const dung = Math.max(0, Math.min(60, Number(r.correct) || 0)), diem = Number(r.score) || 0;
-  return r.kind === 'drill' || r.kind === 'vocab' ? Math.min(20, dung) : Math.min(80, dung * 2 + (diem >= 8 ? 5 : 0));
+  return r.kind === 'drill' || r.kind === 'vocab' || r.kind === 'game' ? Math.min(20, dung) : Math.min(80, dung * 2 + (diem >= 8 ? 5 : 0));
 }
 
 /* ---------- Các thao tác ---------- */

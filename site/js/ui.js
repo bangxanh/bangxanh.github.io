@@ -11,7 +11,7 @@
   function fmtPart(t) {
     t = esc(t);
     t = t.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
-    t = t.replace(/((?:[A-Z](?:&#39;)?){2}|[A-Za-z0](?:&#39;)?)\u20D7/g, '<span class="vt">$1</span>'); // vectơ: mũi tên vẽ bằng CSS để máy nào cũng hiện
+    t = t.replace(/((?:[A-Z](?:&#39;)?){2}|[A-Za-z0][₀-₉]?(?:&#39;)?)\u20D7/g, '<span class="vt">$1</span>'); // vectơ: mũi tên vẽ bằng CSS để máy nào cũng hiện
     t = t.replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>').replace(/\^\(([^)]+)\)/g, '<sup>$1</sup>');
     t = t.replace(/_\{([^}]+)\}/g, '<sub>$1</sub>');
     try { t = t.replace(/([\p{L}\p{N}°])_([\p{L}\p{N}]+)/gu, '$1<sub>$2</sub>'); } catch (e) { /* trình duyệt cũ */ }
@@ -87,6 +87,10 @@
     fire: '<path d="M12 3c1 3.5 5 5.5 5 10.2A5 5 0 0 1 12 21a5 5 0 0 1-5-5.2c0-2.3 1.3-3.6 2.2-5 .7 1 1.3 1.6 2.1 1.9C11 9.5 11 6 12 3z"/>',
     chalk: '<path d="M4 17.5L15.5 6a2.1 2.1 0 0 1 3 3L7 20.5l-3.4.4z"/><path d="M13.5 8l3 3"/>',
     speaker: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/>',
+    tron: '<path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4"/><path d="M18 4l3 3-3 3M18 14l3 3-3 3"/>',
+    tattieng: '<path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path d="M16 9.500l5 5M21 9.500l-5 5"/>',
+    phong: '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
+    game: '<path d="M7 8h10a5 5 0 0 1 4.900 6l-.6 2.800a2.600 2.600 0 0 1-4.600 1L15 15.500H9l-1.700 2.300a2.600 2.600 0 0 1-4.600-1L2.100 14A5 5 0 0 1 7 8z"/><path d="M8 10.500v3M6.500 12h3M15.500 11h.01M17.500 13h.01"/>',
     phone: '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/>',
     globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/>'
   };

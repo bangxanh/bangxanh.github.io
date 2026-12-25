@@ -235,8 +235,10 @@
     { id: 'home', label: 'Trang chủ', icon: 'home', tab: 1 },
     { id: 'learn', label: 'Học liệu', icon: 'book', tab: 1, short: 'Bài học' },
     { id: 'quiz', label: 'Luyện tập', icon: 'quiz', tab: 1 },
+    { id: 'trochoi', label: 'Trò chơi', icon: 'game', tab: 1 },
     { id: 'exams', label: 'Đề thi', icon: 'exam' },
-    { id: 'thanhtich', label: 'Thành tích', icon: 'star', tab: 1 },
+    { id: 'taode', label: 'Tạo đề, trộn đề', icon: 'tron' },
+    { id: 'thanhtich', label: 'Thành tích', icon: 'star' },
     { id: 'rank', label: 'Xếp hạng tuần', icon: 'trophy', member: true },
     { id: 'docs', label: 'Tài liệu', icon: 'folder' },
     { id: 'tools', label: 'Tiện ích', icon: 'tools' },
@@ -288,7 +290,7 @@
 
   var routeToken = 0;
   /* Trang không có trên thanh điều hướng: #bai/<mã bài>, #in/<loại>/<lớp-môn> */
-  var HIDDEN_ROUTES = { bai: 'learn', 'in': 'docs', results: 'thanhtich', vaolop: 'account', chinhsach: 'account', loisai: 'quiz' };
+  var HIDDEN_ROUTES = { de: 'quiz', inde: 'taode', bai: 'learn', 'in': 'docs', results: 'thanhtich', vaolop: 'account', chinhsach: 'account', loisai: 'quiz' };
   async function route(keep) {
     if (!App.user) return;
     keep = keep === true;
@@ -304,7 +306,7 @@
     else if (!item || !navOk(item) || !App.views[name]) { name = 'home'; }
     document.body.classList.remove('nav-open');
     document.body.setAttribute('data-trang', name);
-    if (name !== 'bai' && name !== 'in') document.title = (App.settings.siteName || 'Bảng Xanh') + (name === 'home' ? ' – Học online miễn phí lớp 1 đến lớp 12: bài giảng, bài tập có lời giải' : '');
+    if (name !== 'bai' && name !== 'in' && name !== 'de') document.title = (App.settings.siteName || 'Bảng Xanh') + (name === 'home' ? ' – Học online miễn phí lớp 1 đến lớp 12: bài giảng, bài tập có lời giải' : '');
     U.$$('[data-nav]').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-nav') === (HIDDEN_ROUTES[name] || name)); if (a.classList.contains('on')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     var main = U.$('#main');
     if (!main) return;
@@ -545,7 +547,7 @@
     }
     main.innerHTML = '<div class="page"><header class="page-head"><div><h1>' + (admin ? 'Kết quả học tập của học sinh' : 'Kết quả của em') + '</h1><p class="muted">Điểm quy về thang 10 theo cách tính của đề thi tốt nghiệp THPT từ năm 2025.</p></div></header>' +
       '<div class="filters">' + (admin ? '<select class="input" id="rf-g" aria-label="Lọc theo lớp">' + gradeOptions(F.g, true) + '</select>' : '') + '<select class="input" id="rf-s" aria-label="Lọc theo môn">' + subjOptions(F.s, true) + '</select>' +
-      '<select class="input" id="rf-k" aria-label="Lọc theo loại bài"><option value="">Mọi loại bài</option><option value="practice"' + (F.kind === 'practice' ? ' selected' : '') + '>Luyện tập</option><option value="exam"' + (F.kind === 'exam' ? ' selected' : '') + '>Đề thi</option><option value="drill"' + (F.kind === 'drill' ? ' selected' : '') + '>Tính nhẩm</option><option value="vocab"' + (F.kind === 'vocab' ? ' selected' : '') + '>Từ vựng</option></select>' +
+      '<select class="input" id="rf-k" aria-label="Lọc theo loại bài"><option value="">Mọi loại bài</option><option value="practice"' + (F.kind === 'practice' ? ' selected' : '') + '>Luyện tập</option><option value="exam"' + (F.kind === 'exam' ? ' selected' : '') + '>Đề thi</option><option value="drill"' + (F.kind === 'drill' ? ' selected' : '') + '>Tính nhẩm</option><option value="vocab"' + (F.kind === 'vocab' ? ' selected' : '') + '>Từ vựng</option><option value="game"' + (F.kind === 'game' ? ' selected' : '') + '>Trò chơi</option></select>' +
       (admin ? '<div class="searchbox">' + icon('search') + '<input class="input" id="rf-q" placeholder="Tìm học sinh hoặc tên bài" value="' + esc(F.q) + '" aria-label="Tìm"></div>' : '') + '</div><div id="res-body"></div></div>';
     var gsel = U.$('#rf-g'); if (gsel) gsel.onchange = function () { F.g = Number(this.value); draw(); };
     U.$('#rf-s').onchange = function () { F.s = this.value; draw(); };
@@ -553,7 +555,7 @@
     var qi = U.$('#rf-q'); if (qi) qi.oninput = function () { F.q = this.value; draw(); };
     draw();
   };
-  function kindLabel(k) { return k === 'exam' ? 'Đề thi' : k === 'drill' ? 'Tính nhẩm' : k === 'vocab' ? 'Từ vựng' : 'Luyện tập'; }
+  function kindLabel(k) { return k === 'exam' ? 'Đề thi' : k === 'drill' ? 'Tính nhẩm' : k === 'vocab' ? 'Từ vựng' : k === 'game' ? 'Trò chơi' : 'Luyện tập'; }
   App.kindLabel = kindLabel;
 
   /* =============== XẾP HẠNG =============== */

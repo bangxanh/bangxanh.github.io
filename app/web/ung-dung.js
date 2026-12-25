@@ -47,7 +47,7 @@
       if (/^chinh-sach(\.html)?$/.test(h)) {
         e.preventDefault();
         fetch('chinh-sach.html').then(function (r) { return r.text(); }).then(function (t) { var m = new DOMParser().parseFromString(t, 'text/html').querySelector('main'); U.openModal({ title: 'Chính sách dữ liệu', wide: true, body: '<div class="bai-viet">' + m.innerHTML.replace(/<h1>.*?<\/h1>/, '') + '</div>' }); });
-      } else if (/^(hoc\/|gioi-thieu|cai-dat|to-roi|chinh-sach)/.test(h) && !e.defaultPrevented) { e.preventDefault(); window.open(SITE + h, '_blank'); }
+      } else if (/^(hoc\/|gioi-thieu|cai-dat|to-roi|chinh-sach|tao-de|tron-de|tro-choi)/.test(h) && !e.defaultPrevented) { e.preventDefault(); window.open(SITE + h, '_blank'); }
     });
     /* Chia sẻ, lưu tệp, in: dùng chức năng của máy */
     var S = function () { return cap().Share; }, F = function () { return cap().Filesystem; };

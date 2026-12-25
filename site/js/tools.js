@@ -129,13 +129,16 @@
         if (k === 2) { a = [10, 20, 25, 50, 75][rnd(0, 4)]; b = rnd(1, 20) * 4; return [a + '% của ' + b, a * b / 100]; }
         a = rnd(1, 9) / 10; b = rnd(2, 9); return [vn(a) + ' × ' + b, Math.round(a * b * 10) / 10];
       default: k = rnd(0, 3);
-        if (k === 0) { a = rnd(-20, 20); b = rnd(-20, 20); return ['(' + a + ') + (' + b + ')', a + b]; }
-        if (k === 1) { a = rnd(-12, 12); b = rnd(-9, 9); return ['(' + a + ') × (' + b + ')', a * b]; }
+        if (k === 0) { a = rnd(-20, 20); b = rnd(-20, 20); return [am(a) + ' + ' + ng(b), a + b]; }
+        if (k === 1) { a = rnd(-12, 12); b = rnd(-9, 9); return [am(a) + ' × ' + ng(b), a * b]; }
         if (k === 2) { a = rnd(2, 15); return [a + '²', a * a]; }
         a = rnd(2, 20); return ['√' + (a * a), a];
     }
   }
+  App.phepTinh = genDrill; // dùng cho trò chơi
   function vn(x) { return String(x).replace('.', ','); }
+  function am(x) { return String(x).replace('-', '−'); }
+  function ng(x) { return x < 0 ? '(' + am(x) + ')' : am(x); } // số âm đứng sau dấu phép tính phải có ngoặc
   var DR = null;
   function renderDrill(el) {
     if (!DR || DR.done === 'setup') {

@@ -9,9 +9,16 @@
   },
   "news": [
     {
+      "id": "n-20261225",
+      "at": "2026-12-25T10:30:00+07:00",
+      "pinned": true,
+      "title": "Có thêm Trò chơi, Tạo đề và Trộn đề",
+      "body": "**Trò chơi**: 7 trò ôn bài đúng lớp em đang học, từ leo đỉnh Fansipan đến kéo co hai đội. Chơi xong cũng được cộng phấn.\n**Tạo đề, trộn đề**: thầy cô chọn bài là có đề trắc nghiệm tải về Word kèm đáp án, hoặc gửi đường dẫn cho học sinh làm online. Đề Word có sẵn cũng trộn được thành nhiều mã."
+    },
+    {
       "id": "n-20261224",
       "at": "2026-12-24T17:00:00+07:00",
-      "pinned": true,
+      "pinned": false,
       "title": "Bảng Xanh có giao diện mới và tài khoản học sinh",
       "body": "Trang chủ giờ là tấm bảng lớp học: mở ra là thấy ngay bài cần học tiếp. Mỗi ngày có **10 câu hôm nay**, làm bài được tích phấn và nhận hoa điểm mười trong mục **Thành tích**.\nEm có thể tạo tài khoản để giữ thành tích khi đổi máy. Trang không hỏi tên thật, email hay số điện thoại. Không có tài khoản vẫn học được mọi bài như trước."
     },

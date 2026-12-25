@@ -9,7 +9,7 @@
   /* Cách tính phải giống hàm phan() ở worker/may-chu/index.js */
   function phanBai(r) {
     var dung = Math.max(0, Math.min(60, Number(r.correct) || 0));
-    return r.kind === 'drill' || r.kind === 'vocab' ? Math.min(20, dung) : Math.min(80, dung * 2 + ((Number(r.score) || 0) >= 8 ? 5 : 0));
+    return r.kind === 'drill' || r.kind === 'vocab' || r.kind === 'game' ? Math.min(20, dung) : Math.min(80, dung * 2 + ((Number(r.score) || 0) >= 8 ? 5 : 0));
   }
   function phanHoc(p) { return String(p.key || '').indexOf('L:') === 0 ? 5 : 1; }
   function ngay(d) { d = new Date(d); return d.getFullYear() + '-' + U.pad(d.getMonth() + 1) + '-' + U.pad(d.getDate()); }
@@ -22,7 +22,7 @@
       var p = phanBai(r), k = ngay(r.at); T.phan += p; T.theoNgay[k] = (T.theoNgay[k] || 0) + p;
       if (new Date(r.at).getTime() >= w0) T.tuan += p;
       T.dung += r.correct || 0; T.cau += r.count || 0;
-      if ((r.score || 0) >= 9.995 && (r.count || 0) >= 5) T.muoi++;
+      if (r.kind !== 'game' && (r.score || 0) >= 9.995 && (r.count || 0) >= 5) T.muoi++;
       if (r.s) { var m = T.mon[r.s] = T.mon[r.s] || { n: 0, tong: 0, cao: 0, hoc: 0 }; m.n++; m.tong += r.score || 0; m.cao = Math.max(m.cao, r.score || 0); }
     });
     prog.forEach(function (x) {
@@ -56,10 +56,11 @@
     ['hoc200', 'Đầy cặp sách', 'Học xong 200 bài học', '200', function (t) { return [t.hoc, 200]; }],
     ['muoi10', 'Bó hoa điểm mười', 'Đạt 10 điểm ở 10 bài', 'star', function (t) { return [t.muoi, 10]; }],
     ['mon5', 'Học đều các môn', 'Làm bài ở cả 5 nhóm môn', '5', function (t) { return [Object.keys(t.mon).filter(function (k) { return t.mon[k].n; }).length, 5]; }],
-    ['de1', 'Vào phòng thi', 'Làm xong một bài từ 16 câu trở lên', 'exam', function (t, r) { return [r.filter(function (x) { return (x.count || 0) >= 16; }).length, 1]; }],
+    ['de1', 'Vào phòng thi', 'Làm xong một bài từ 16 câu trở lên', 'exam', function (t, r) { return [r.filter(function (x) { return x.kind !== 'game' && (x.count || 0) >= 16; }).length, 1]; }],
     ['nham', 'Tính nhẩm nhanh', 'Đạt từ 9 điểm bài tính nhẩm', 'bolt', function (t, r) { return [r.filter(function (x) { return x.kind === 'drill' && x.score >= 9; }).length, 1]; }],
     ['tu5', 'Kho từ vựng', 'Làm 5 bài từ vựng Tiếng Anh', 'cards', function (t, r) { return [r.filter(function (x) { return x.kind === 'vocab'; }).length, 5]; }],
-    ['vuot', 'Vượt chính mình', 'Làm lại một bài và cao hơn ít nhất 3 điểm', 'chart', function (t, r) { var a = {}, ok = 0; r.forEach(function (x) { if (!x.title || !(x.count >= 4)) return; if (a[x.title] !== undefined && x.score - a[x.title] >= 3) ok = 1; if (a[x.title] === undefined || x.score < a[x.title]) a[x.title] = x.score; }); return [ok, 1]; }],
+    ['vuot', 'Vượt chính mình', 'Làm lại một bài và cao hơn ít nhất 3 điểm', 'chart', function (t, r) { var a = {}, ok = 0; r.forEach(function (x) { if (!x.title || x.kind === 'game' || !(x.count >= 4)) return; if (a[x.title] !== undefined && x.score - a[x.title] >= 3) ok = 1; if (a[x.title] === undefined || x.score < a[x.title]) a[x.title] = x.score; }); return [ok, 1]; }],
+    ['choi10', 'Giờ ra chơi', 'Chơi xong 10 lượt trò chơi', 'game', function (t, r) { return [r.filter(function (x) { return x.kind === 'game'; }).length, 10]; }],
     ['ngay100', 'Trăm ngày tới lớp', 'Học trong 100 ngày khác nhau', '100', function (t) { return [t.ngayHoc.length, 100]; }]
   ];
   function hoaSvg(h, co) {

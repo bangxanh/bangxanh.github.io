@@ -19,6 +19,7 @@
 ## Mã giao diện
 
 - `site/js/app.js`: khung trang, điều hướng. `trang-chu.js`: trang chủ, tìm kiếm, chia sẻ. `lessons.js`: bài học, tài liệu in, sổ lỗi sai. `quiz.js`: làm bài, chấm điểm. `thanh-tich.js`: phấn, học bạ, hoa thưởng, xếp hạng. `tai-khoan.js`: đăng nhập, hồ sơ, quản lí. `store.js`: lưu dữ liệu trên máy và đồng bộ tài khoản.
+- `site/js/tao-de.js`: màn hình tạo đề, in đề, đề đã lưu. `de-thi.js`: trộn mã, đáp án, xuất Word/Excel, đường dẫn giao bài. `tron-word.js`: trộn thẳng tệp .docx. `van-phong.js`: đọc, ghi .docx/.xlsx/.zip. `sinh-toan.js`: câu Toán 12 tự đổi số liệu (kiểm tra bằng `node scripts/thu-sinh-toan.js 600`). `tro-choi.js`: bảy trò chơi.
 - `site/css/app.css`: kiểu dáng. `site/config.js`: địa chỉ các máy chủ.
 - `scripts/build-lessons.js`, `scripts/build-seo.js`, `scripts/trang-tinh.js`: dựng dữ liệu bài học, các trang cho Google, trang giới thiệu, chính sách, tờ rơi, mã QR.
 
