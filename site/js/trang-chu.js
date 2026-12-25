@@ -110,28 +110,46 @@
   App.moTim = async function () {
     if (U.$('.tim')) return;
     var g = App.user && App.user.grade || 0, el = document.createElement('div'), chon = 0, kq = [];
-    el.className = 'modal-back tim'; el.innerHTML = '<div class="tim-hop" role="dialog" aria-modal="true" aria-label="Tìm kiếm"><div class="tim-o">' + icon('search') + '<input id="tim-in" type="search" placeholder="Tên bài, khái niệm, hoặc lớp và môn" autocomplete="off" aria-label="Tìm trong Bảng Xanh"><button class="icon-btn" aria-label="Đóng">' + icon('x') + '</button></div><div class="tim-kq" id="tim-kq"></div></div>';
+    el.className = 'modal-back tim'; el.innerHTML = '<div class="tim-hop" role="dialog" aria-modal="true" aria-label="Tìm kiếm"><div class="tim-o">' + icon('search') + '<input id="tim-in" type="search" placeholder="Ví dụ: Toán 9 bài 17" autocomplete="off" aria-label="Tìm trong Bảng Xanh"><button class="icon-btn" aria-label="Đóng">' + icon('x') + '</button></div><div class="tim-dem" role="status"></div><div class="tim-kq" id="tim-kq"></div></div>';
     document.body.appendChild(el); document.body.classList.add('khoa-cuon');
     var inp = U.$('#tim-in', el), box = U.$('#tim-kq', el), idx = null;
-    var dong = function () { el.remove(); document.body.classList.remove('khoa-cuon'); document.removeEventListener('keydown', phim, true); };
+    var truoc = document.activeElement, dem = U.$(".tim-dem", el), hien = 24;
+    var dong = function () { el.remove(); if (truoc) truoc.focus({ preventScroll: true }); document.body.classList.remove('khoa-cuon'); document.removeEventListener('keydown', phim, true); };
     function phim(e) {
+      if (e.isComposing) return;
+      if (e.key === 'Tab') {
+        var ds = U.$$('input,button,a', el), cuoi = ds[ds.length - 1];
+        if (e.shiftKey && e.target === inp) { e.preventDefault(); cuoi.focus(); }
+        else if (!e.shiftKey && e.target === cuoi) { e.preventDefault(); inp.focus(); }
+        return;
+      }
       if (e.key === 'Escape') { e.stopPropagation(); dong(); }
-      else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!kq.length) return; chon = (chon + (e.key === 'ArrowDown' ? 1 : kq.length - 1)) % kq.length; U.$$('a', box).forEach(function (a, i) { a.classList.toggle('on', i === chon); if (i === chon) a.scrollIntoView({ block: 'nearest' }); }); }
+      else if (e.target !== inp) return;
+      else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!kq.length) return; chon = (chon + (e.key === 'ArrowDown' ? 1 : kq.length - 1)) % kq.length; if (chon >= hien) them(); U.$$('a', box).forEach(function (a, i) { a.classList.toggle('on', i === chon); if (i === chon) a.scrollIntoView({ block: 'nearest' }); }); }
       else if (e.key === 'Enter' && kq[chon]) { e.preventDefault(); location.hash = kq[chon].h; dong(); }
     }
     document.addEventListener('keydown', phim, true);
     el.addEventListener('click', function (e) { if (e.target === el || e.target.closest('.icon-btn')) dong(); else if (e.target.closest('a')) setTimeout(dong, 0); });
     function ve() {
+      hien = 24; box.scrollTop = 0; dem.textContent = '';
       var q = U.plain(inp.value).trim().replace(/\s+/g, ' '); kq = []; chon = 0;
       if (!q) {
         kq = gan().slice(0, 5).map(function (x) { return { h: '#bai/' + x.id, t: tenBai(x), p: App.subjShort(x.s, x.g) + ' ' + x.g, c: App.SUBJ_COLOR[x.s] }; });
-        box.innerHTML = (kq.length ? '<p class="tim-tua">Mở gần đây</p>' + dsKq() : '<p class="tim-tua">Thử gõ "phân số lớp 5", "nguyên hàm", "Unit 3 lớp 9"</p>'); return;
+        box.innerHTML = (kq.length ? '<p class="tim-tua">Mở gần đây</p>' + dsKq() : '<p class="tim-tua">Thử gõ "Toán 9 bài 17", "phân số lớp 5" hoặc "Unit 3 lớp 9"</p>'); return;
       }
       var tho = inp.value.trim().toLowerCase().replace(/\s+/g, ' ').replace(/lớp \d+/, '').trim(), dau = U.plain(tho) !== tho;
-      var lop = 0, m = q.match(/\blop (\d{1,2})\b/); if (m && m[1] >= 1 && m[1] <= 12) { lop = Number(m[1]); q = q.replace(m[0], '').trim(); }
+      var lop = 0, monLoc = '', m = q.match(/\blop\s*(1[0-2]|[1-9])\b/);
+      if (m) { lop = Number(m[1]); q = q.replace(m[0], ' ').trim(); }
+      // Tách tên môn và lớp trước khi so khớp số bài.
+      var ma = { toan: 'toan', 'ngu van': 'van', van: 'van', 'tieng viet': 'van', 'tieng anh': 'anh', anh: 'anh', khtn: 'khtn', khxh: 'khxh' };
+      m = q.match(/^(toan|ngu van|van|tieng viet|tieng anh|anh|khtn|khxh)\s*(1[0-2]|[1-9])\b/);
+      if (!lop && m) { monLoc = ma[m[1]]; lop = Number(m[2]); q = q.slice(m[0].length).trim(); }
+      var so = q.match(/\b(bai|unit)\s*(\d+)\b/);
+      if (so) q = q.replace(so[0], ' ').trim();
       var tu = q.split(' ').filter(Boolean), diem = [];
       ((idx && idx.search) || []).forEach(function (x) {
-        if (lop && x.g !== lop) return;
+        if ((lop && x.g !== lop) || (monLoc && x.s !== monLoc)) return;
+        if (so && U.plain(x.n).replace(/\s/g, '') !== so[1] + so[2]) return;
         var t = x._p || (x._p = U.plain((x.n || '') + ' ' + x.t)), mon = x._m || (x._m = U.plain(App.subjShort(x.s, x.g) + ' ' + App.subjLong(x.s, x.g))), u = x._u || (x._u = U.plain(x.u)), d = 0;
         for (var i = 0; i < tu.length; i++) { if ((' ' + t).indexOf(' ' + tu[i]) >= 0) d += 6; else if (t.indexOf(tu[i]) >= 0) d += 3; else if (mon.indexOf(tu[i]) >= 0) d += 2; else if (u.indexOf(tu[i]) >= 0) d += 1; else return; }
         if (q.length > 3 && t.indexOf(q) >= 0) d += 12;
@@ -139,13 +157,23 @@
         if (x.g === g) d += 4; diem.push([d, x]);
       });
       diem.sort(function (a, b) { return b[0] - a[0] || Math.abs(a[1].g - (g || 12)) - Math.abs(b[1].g - (g || 12)); });
-      kq = diem.slice(0, 24).map(function (a) { var x = a[1]; return { h: '#bai/' + x.id, t: tenBai(x), p: App.subjShort(x.s, x.g) + ' ' + x.g + ', ' + x.u, c: App.SUBJ_COLOR[x.s] }; });
-      if (q) MUC.forEach(function (x) { if (!lop && U.plain(x[1]).indexOf(q) >= 0) kq.unshift({ h: '#' + x[0], t: x[1], p: 'Mở mục này', c: 'var(--board)' }); });
+      kq = diem.map(function (a) { var x = a[1]; return { h: '#bai/' + x.id, t: tenBai(x), p: App.subjShort(x.s, x.g) + ' ' + x.g + ', ' + x.u, c: App.SUBJ_COLOR[x.s] }; });
+      if (q && !so) MUC.forEach(function (x) { if (!lop && U.plain(x[1]).indexOf(q) >= 0) kq.unshift({ h: '#' + x[0], t: x[1], p: 'Mở mục này', c: 'var(--board)' }); });
+      if (idx && idx.loi && !kq.length) { box.innerHTML = ''; dem.textContent = 'Chưa tải được bài học. Hãy kiểm tra kết nối và mở lại tìm kiếm.'; return; }
+      if (!idx && !kq.length) { box.innerHTML = ''; dem.textContent = 'Đang tải danh sách bài học…'; return; }
+      dem.textContent = (idx && idx.loi ? 'Chưa tải được bài học. Hãy kiểm tra kết nối và mở lại tìm kiếm.' : kq.length + ' kết quả');
       box.innerHTML = kq.length ? dsKq() : '<p class="tim-tua">Không thấy bài nào khớp. Thử từ khóa ngắn hơn, hoặc bỏ bớt tên lớp.</p>';
     }
-    function dsKq() { return kq.map(function (x, i) { return '<a href="' + esc(x.h) + '" class="' + (i === chon ? 'on' : '') + '"><span class="dot" style="background:' + x.c + '"></span><span><b>' + esc(x.t) + '</b><small>' + esc(x.p) + '</small></span></a>'; }).join(''); }
+    function dsKq() { return kq.slice(0, hien).map(function (x, i) { return '<a href="' + esc(x.h) + '" class="' + (i === chon ? 'on' : '') + '"><span class="dot" style="background:' + x.c + '"></span><span><b>' + esc(x.t) + '</b><small>' + esc(x.p) + '</small></span></a>'; }).join('') + (kq.length > hien ? '<button type="button" class="tim-them">Xem thêm (' + (kq.length - hien) + ')</button>' : ''); }
+    function them() {
+      hien = Math.max(hien + 24, chon + 1); box.innerHTML = dsKq();
+    }
+    box.addEventListener('click', function (e) {
+      if (!e.target.closest('.tim-them')) return;
+      chon = hien; them(); U.$$('a', box)[chon].focus();
+    });
     inp.oninput = ve; ve(); setTimeout(function () { inp.focus(); }, 30);
-    try { idx = await App.Lessons.index(); if (inp.value) ve(); } catch (e) { /* bỏ qua */ }
+    try { idx = await App.Lessons.index(); if (inp.value) ve(); } catch (e) { idx = { loi: true }; if (inp.value) ve(); }
   };
   document.addEventListener('click', function (e) { if (e.target.closest('[data-tim]')) App.moTim(); });
   document.addEventListener('keydown', function (e) {

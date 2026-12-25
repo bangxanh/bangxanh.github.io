@@ -1094,7 +1094,8 @@ LT: 1. Hai đường tròn cắt nhau
 - Có **hai điểm chung** khi **R − r < d < R + r** (R ≥ r, d = OO').
 HINH: 9-toan/b17-1.svg | Hai đường tròn cắt nhau tại A, B; AB là dây chung.
 LT: 2. Tiếp xúc và không giao nhau
-- Tiếp xúc ngoài **d = R + r**; tiếp xúc trong **d = R − r**; ở ngoài nhau **d > R + r**; đựng nhau **d < R − r** (đồng tâm khi d = 0).
+- Tiếp xúc ngoài **d = R + r**; tiếp xúc trong **d = R − r > 0**; ở ngoài nhau **d > R + r**; đựng nhau **d < R − r** (đồng tâm khi d = 0).
+- Nếu **d = 0 và R = r**, hai đường tròn trùng nhau, có vô số điểm chung.
 LT: 3. Ghi nhớ nhanh
 - **Cắt nhau**: R − r < d < R + r, 2 điểm chung.
 - **Tiếp xúc ngoài**: d = R + r, 1 điểm chung.
@@ -1671,10 +1672,10 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 E: Phép thử ngẫu nhiên – hoạt động mà ta không thể biết trước kết quả, nhưng biết tất cả kết quả có thể; Gieo hai xúc xắc – không gian mẫu có 36 phần tử; Liệt kê – có thể dùng bảng hoặc sơ đồ cây; Không gian mẫu Ω – tập hợp tất cả các kết quả có thể của phép thử.
 Q: tf | Đúng hay sai?
 a) Phép thử ngẫu nhiên: hoạt động mà ta không thể biết trước kết quả, nhưng biết tất cả kết quả có thể. | Đ
-b) Không gian mẫu Ω: không gian mẫu có 36 phần tử. | S
+b) Không gian mẫu của mọi phép thử ngẫu nhiên đều có 36 phần tử. | S
 c) Liệt kê: có thể dùng bảng hoặc sơ đồ cây. | Đ
-d) Gieo hai xúc xắc: có thể dùng bảng hoặc sơ đồ cây. | S
-E: Sửa lại – Không gian mẫu Ω: tập hợp tất cả các kết quả có thể của phép thử; Gieo hai xúc xắc: không gian mẫu có 36 phần tử.
+d) Khi gieo hai con xúc xắc I và II, có thể dùng bảng hoặc sơ đồ cây để liệt kê các kết quả. | Đ
+E: b) Sai. Chẳng hạn, tung một đồng xu chỉ có hai kết quả là sấp và ngửa. d) Đúng. Với mỗi mặt của xúc xắc I, xúc xắc II có 6 khả năng. Bảng 6 hàng, 6 cột hoặc sơ đồ cây đều cho 6 · 6 = 36 cặp kết quả.
 Q: sa | Túi I có 4 thẻ khác nhau, túi II có 5 thẻ khác nhau. Rút ngẫu nhiên mỗi túi một thẻ. Không gian mẫu có bao nhiêu phần tử?
 ANS: 20
 E: 4 · 5 = 20.
