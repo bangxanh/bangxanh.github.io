@@ -62,7 +62,7 @@
       else if (g === 9 && st.exam10Date) cd = { ten: 'thi vào lớp 10', n: App.daysUntil(st.exam10Date) };
       var sm = monHomNay(g), xongHN = tt && tt.res.some(function (x) { return x.title === tenHomNay(g, sm); });
       h += '<section class="bang"><div class="bang-mat"><p class="bang-ngay">' + ngayBang() + '</p>' + nm +
-        (cd && cd.n > 0 ? '<p class="bang-goc">Còn <b>' + cd.n + '</b> ngày<br>' + esc(cd.ten) + '</p>' : '') +
+        (cd && cd.n > 0 ? '<p class="bang-goc">Còn <b>' + cd.n + '</b> ngày <br>' + esc(cd.ten) + '</p>' : '') +
         (tiep ? '<p class="bang-mon">' + esc(App.subjShort(tiep.x.s, g)) + ' ' + g + '</p><h1 class="bang-bai">' + esc(tenBai(tiep.x)) + '</h1>' : '<h1 class="bang-bai">Em đã học hết các bài môn này. Giỏi lắm!</h1>') +
         '<div class="bang-nut">' + (tiep ? '<a class="btn chalk lg" href="#bai/' + esc(tiep.x.id) + '">' + icon('book') + (tiep.dang ? 'Học tiếp bài này' : 'Vào bài học') + '</a>' : '<a class="btn chalk lg" href="#learn">Chọn môn khác</a>') +
         '<button class="btn vien lg" id="muoi">' + icon(xongHN ? 'check' : 'quiz') + (xongHN ? 'Làm lại 10 câu hôm nay' : '10 câu ' + esc(App.subjShort(sm, g)) + ' hôm nay') + '</button></div></div>' + vienPhan() + '</section>';

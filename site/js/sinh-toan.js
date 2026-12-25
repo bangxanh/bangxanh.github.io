@@ -117,15 +117,15 @@
   them('xs5', 19, 'tf', function (r) { var p = r.k([20, 30, 40, 60]), a = r.k([90, 80, 95]), b = r.k([5, 10, 20]), tp2 = (p * a + (100 - p) * b) / 100, s3 = r.n() < .5, by = p * a / (p * a + (100 - p) * b), n4 = by > .5; return { q: 'Ở một phòng khám, ' + p + '% số người đến khám mắc bệnh X. Một loại xét nghiệm cho kết quả dương tính với ' + a + '% người mắc bệnh và với ' + b + '% người không mắc bệnh. Chọn ngẫu nhiên một người đến khám và làm xét nghiệm.', y: [['Xác suất người đó không mắc bệnh X là ' + so((100 - p) / 100) + '.', true], ['Nếu người đó không mắc bệnh thì xác suất xét nghiệm âm tính là ' + so(b / 100) + '.', false], ['Xác suất xét nghiệm dương tính là ' + so(s3 ? tp2 / 100 : (a + b) / 100) + '.', s3], ['Nếu xét nghiệm dương tính thì xác suất người đó mắc bệnh lớn hơn 0,5.', n4]], e: 'P(không mắc) = ' + so((100 - p) / 100) + '. P(âm tính | không mắc) = 1 − ' + so(b / 100) + ' = ' + so((100 - b) / 100) + '. P(dương tính) = ' + so(p / 100) + ' · ' + so(a / 100) + ' + ' + so((100 - p) / 100) + ' · ' + so(b / 100) + ' = ' + so(tp2 / 100) + '. P(mắc | dương tính) = ' + so(p * a / 10000) + '/' + so(tp2 / 100) + ' ≈ ' + so(Math.round(by * 100) / 100) + '.', p: { p: p, a: a, b: b } }; });
 
   /* ---------- Dựng câu từ mã ---------- */
-  function dung(id, hat) {
-    var m = T[id]; if (!m) return null;
+  function dung(id, hat, bai) {
+    var m = T[id]; if (!m) return null; if (!bai || !m.ds || m.ds.indexOf(bai) < 0) bai = m.bai;
     for (var lan = 0; lan < 40; lan++) {
-      var r = R(hat + lan * 100003), z = m.f(r), q = { id: 'S:' + id + ':' + hat, g: m.g, s: 'toan', b: '', lesson: m.bai, t: m.t, q: z.q, e: z.e, _p: z.p };
+      var r = R(hat + lan * 100003), z = m.f(r), q = { id: 'S:' + id + ':' + hat, g: parseInt(bai, 10), s: bai.split('-')[1], b: '', lesson: bai, t: m.t, q: z.q, e: z.e, _p: z.p };
       if (m.t === 'mc') {
-        var w = []; z.w.forEach(function (x) { if (x !== z.d && w.indexOf(x) < 0) w.push(x); }); if (w.length < 3) continue;
+        var w = []; if (z.w.some(function (x) { return x === undefined; })) continue; z.w.forEach(function (x) { if (x !== z.d && w.indexOf(x) < 0) w.push(x); }); if (w.length < 3) continue;
         var o = [z.d].concat(w.slice(0, 3)); o = z.thuTu ? o.sort() : r.xao(o); q.o = o; q.a = o.indexOf(z.d);
       } else if (m.t === 'tf') { if (z.y.some(function (y, i) { return z.y.some(function (u, k) { return k > i && u[0] === y[0]; }); })) continue; q.o = z.y.map(function (y) { return y[0]; }); q.a = z.y.map(function (y) { return !!y[1]; }); }
-      else { q.o = []; q.a = [so(z.a)]; }
+      else { q.o = []; q.a = [].concat(z.a).map(function (x) { return typeof x === 'number' ? so(x) : x; }); }
       return q;
     }
     return null;
@@ -134,13 +134,13 @@
   var MOI = 4;
   var Sinh = {
     MAU: T, dung: dung,
-    co: function (g, s) { return s === 'toan'; },
+    co: function (g, s) { return Object.keys(theo).some(function (b) { return b.indexOf(g + '-' + s + '-') === 0; }); },
     /* Thêm mẫu cho lớp khác: xem sinh-toan-2.js */
-    them: function (id, bai, t, f) { T[id] = { bai: bai, g: parseInt(bai, 10), t: t, f: f }; (theo[bai] = theo[bai] || []).push(id); },
+    them: function (id, bai, t, f) { var ds = [].concat(bai); if (T[id]) throw new Error('Trùng mã mẫu ' + id); T[id] = { bai: ds[0], ds: ds, g: parseInt(ds[0], 10), t: t, f: f }; ds.forEach(function (b) { (theo[b] = theo[b] || []).push(id); }); },
     mauCua: function (bai) { return theo[bai] || []; },
     _: { so: so, ucln: ucln, ps: ps, tong: tong, b2: b2, td: td, ng: ng, hieu: hieu, tu: tu },
     dem: function (bai) { return (theo[bai] || []).length * MOI; },
-    theoBai: function (bai) { var ra = [], co = {}; (theo[bai] || []).forEach(function (k) { for (var i = 0; i < MOI; i++) { var q = dung(k, 1 + Math.floor(Math.random() * 99999)); if (q && !co[q.q]) { co[q.q] = 1; ra.push(q); } } }); return ra; },
+    theoBai: function (bai) { var ra = [], co = {}; (theo[bai] || []).forEach(function (k) { for (var i = 0; i < MOI; i++) { var q = dung(k, 1 + Math.floor(Math.random() * 99999), bai); if (q && !co[q.q]) { co[q.q] = 1; ra.push(q); } } }); return ra; },
     tuMa: function (ma) { var m = String(ma).match(/^S:([a-z0-9]+):(\d{1,6})$/); return m ? dung(m[1], Number(m[2])) : null; }
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = Sinh; else goc.App.Sinh = Sinh;

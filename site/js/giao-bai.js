@@ -24,7 +24,7 @@
   App.GB = { NV: NV, luc: luc, conLai: conLai, tenLop: tenLop, bieuTuong: bieuTuong, monLop: monLop, xong: xong, het: het, dongHs: dongHs, nho: nho };
 
   /* ---------- Đầu trang và thẻ của một lớp ---------- */
-  App.tabLop = function (l, tab) { return '<div class="tabs" role="tablist">' + [['so', 'Sổ lớp', 'users', ''], ['bai', 'Bài và nhiệm vụ', 'exam', '/bai'], ['tiendo', 'Tiến độ', 'chart', '/tiendo'], ['phong', 'Phòng học', 'play', '/phong'], ['dua', 'Xếp hạng', 'trophy', '/dua']].map(function (t) { return '<a class="tab ' + (t[0] === tab ? 'on' : '') + '" href="#lophoc/' + esc(l.id) + t[3] + '"' + (t[0] === tab ? ' aria-current="page"' : '') + '>' + icon(t[2]) + t[1] + '</a>'; }).join('') + '</div>'; };
+  App.tabLop = function (l, tab) { return '<div class="tabs" role="tablist">' + [['so', 'Sổ lớp', 'users', ''], ['phong', 'Phòng học', 'play', '/phong'], ['bai', 'Bài và nhiệm vụ', 'exam', '/bai'], ['tiendo', 'Tiến độ', 'chart', '/tiendo'], ['dua', 'Xếp hạng', 'trophy', '/dua']].map(function (t) { return '<a class="tab ' + (t[0] === tab ? 'on' : '') + '" href="#lophoc/' + esc(l.id) + t[3] + '"' + (t[0] === tab ? ' aria-current="page"' : '') + '>' + icon(t[2]) + t[1] + '</a>'; }).join('') + '</div>'; };
   App.dauLop = function (l, tab) { return '<header class="page-head"><div><a class="sl-ve toi" href="#lophoc">' + icon('left') + 'Tất cả lớp</a><h1>' + esc(tenLop(l.ten)) + '</h1></div></header>' + App.tabLop(l, tab); };
 
   function monLop(b) { return b.mon ? App.subjShort(b.mon, b.grade) + (b.grade ? ' ' + b.grade : '') : b.grade ? 'Lớp ' + b.grade : ''; }
@@ -216,7 +216,7 @@
       else if (v.k === 'hoc') co = P.filter(function (p) { return new RegExp('^L:\\d+-' + (v.s || '[a-z]+') + '-').test(p.key || ''); }).length;
       else if (v.k === 'tam') co = R.filter(function (r) { return r.kind !== 'game' && (r.count || 0) >= 5 && (r.score || 0) >= 8; }).length;
       else if (v.k === 'choi') co = R.filter(function (r) { return r.kind === 'game'; }).length;
-      else if (v.k === 'phan') co = R.reduce(function (a, r) { return a + App.diemBai(r); }, 0) + P.reduce(function (a, p) { return a + App.diemHoc(p); }, 0);
+      else if (v.k === 'phan') co = R.reduce(function (a, r) { return a + App.tinhDiem('results', r).ht; }, 0);
       else if (v.k === 'ngay') { var D = {}; R.concat(P).forEach(function (r) { D[App.ngayKey(r.at)] = 1; }); co = Object.keys(D).length; }
       co = Math.min(co, v.n);
       if (co > (b.dung || 0)) { try { var t = await goi('POST', '/v1/bai-giao/tien-do', { id: b.id, co: co }); b.dung = t.co; if (t.xong) { b.da = 1; b.nop = Date.now(); U.toast('Hoàn thành nhiệm vụ: ' + b.ten, 'ok'); } } catch (e) { /* mất mạng: lần sau báo lại */ } }

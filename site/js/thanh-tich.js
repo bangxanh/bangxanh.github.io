@@ -1,5 +1,6 @@
 /* Bảng Xanh – Thành tích và xếp hạng chung một trang.
-   Điểm học tập: học bài, làm bài, thắng trò chơi. Phấn: chuyên cần (ngày có học, nhiệm vụ). Xếp hạng theo điểm học tập, bằng nhau thì theo phấn.
+   Điểm học tập: làm đề, làm bài tập đúng. Điểm giải trí: chơi, thắng trò chơi, mỗi trò một cách cộng. Số phấn: số bài đã học, lượt chơi, lần làm đề.
+   Bảng tổng hợp ưu tiên điểm học tập, rồi điểm giải trí, rồi số phấn; mỗi mục điểm có bảng xếp hạng riêng.
    Mọi con số tính từ bài làm và tiến độ đã lưu, nên khách và người có tài khoản đều xem được. */
 (function () {
   'use strict';
@@ -7,37 +8,34 @@
   var MUC_TIEU = 30;   // điểm học tập mỗi ngày
   var CAP = [[0, 'Phấn mới'], [100, 'Bảng con'], [300, 'Bàn đầu'], [700, 'Tổ trưởng'], [1500, 'Lớp phó'], [3000, 'Lớp trưởng'], [6000, 'Học sinh giỏi'], [10000, 'Đội tuyển'], [18000, 'Thủ khoa'], [30000, 'Trạng nguyên']];
 
-  /* Cách tính phải giống hàm phan() ở worker/may-chu/index.js */
-  function phanBai() { return 2; }
-  function phanHoc(p) { var k = String(p.key || ''); return k.indexOf('L:') === 0 ? 5 : k.indexOf('N:T') === 0 ? 30 : /^[ND]:/.test(k) ? 10 : 1; }
-  /* Phải giống hàm diemHoc() ở worker/may-chu/index.js */
-  function diemBai(r) {
-    var dung = Math.max(0, Math.min(60, Math.floor(Number(r.correct) || 0)));
-    if (r.kind === 'game') { var h = Math.floor(Number(r.hang) || 0), n = Math.floor(Number(r.nguoi) || 0); return Math.min(15, dung) + (n >= 2 && h >= 1 ? (h === 1 ? 30 : h === 2 && n > 2 ? 20 : h === 3 && n > 3 ? 12 : 5) : Math.max(0, Math.min(15, Math.floor(Number(r.thang) || 0)))); }
-    return r.kind === 'drill' || r.kind === 'vocab' ? Math.min(20, dung) : Math.min(80, dung * 2 + ((Number(r.score) || 0) >= 8 ? 5 : 0)) + (r.giao ? 10 : 0);
-  }
-  function diemHoc(p) { return String(p.key || '').indexOf('L:') === 0 ? 10 : 0; }
-  App.phanBai = phanBai; App.phanHoc = phanHoc; App.diemBai = diemBai; App.diemHoc = diemHoc;
+  /* Cách tính từng bản ghi nằm ở diem.js (App.tinhDiem), máy chủ dùng cùng cách tính. */
+  var MUC = [['ht', 'diem', 'Điểm học tập', 'exam'], ['gt', 'gt', 'Điểm giải trí', 'game'], ['xp', 'xp', 'Số phấn', 'fire']];
+  App.MUC_DIEM = MUC;
   function ngay(d) { d = new Date(d); return d.getFullYear() + '-' + U.pad(d.getMonth() + 1) + '-' + U.pad(d.getDate()); }
   function dauTuan(d) { d = new Date(d || Date.now()); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7); return d; }
 
+  function khong() { return { ht: 0, dde: 0, gt: 0, xp: 0, bai: 0, choi: 0, de: 0, bt: 0, thang: 0, dung: 0, lam: 0 }; }
   function tinh(res, prog) {
-    var T = { phan: 0, diem: 0, tuanPhan: 0, theoNgay: {}, diemNgay: {}, bai: res.length, dung: 0, cau: 0, hoc: 0, nv: 0, muoi: 0, mon: {}, tuan: 0, cap: 1 };
-    var w0 = dauTuan().getTime();
+    /* t: từ trước tới nay, w: tuần này, w1: tuần trước; tro: theo từng trò chơi */
+    var T = { t: khong(), w: khong(), w1: khong(), tro: {}, theoNgay: {}, diemNgay: {}, bai: res.length, hoc: 0, nv: 0, muoi: 0, mon: {}, cap: 1 };
+    var w0 = dauTuan().getTime(), w7 = dauTuan(); w7.setDate(w7.getDate() - 7); w7 = w7.getTime();
+    function cong(col, r) {
+      var d = App.tinhDiem(col, r), k = ngay(r.at), x = new Date(r.at).getTime(), vao = [T.t].concat(x >= w0 ? [T.w] : x >= w7 ? [T.w1] : []);
+      vao.forEach(function (o) { Object.keys(o).forEach(function (c) { o[c] += d[c]; }); });
+      T.theoNgay[k] = (T.theoNgay[k] || 0) + d.ht + d.gt + d.xp; T.diemNgay[k] = (T.diemNgay[k] || 0) + d.ht; return d;
+    }
     res.forEach(function (r) {
-      var p = phanBai(r), d = diemBai(r), k = ngay(r.at); T.phan += p; T.diem += d; T.theoNgay[k] = (T.theoNgay[k] || 0) + p + d; T.diemNgay[k] = (T.diemNgay[k] || 0) + d;
-      if (new Date(r.at).getTime() >= w0) { T.tuan += d; T.tuanPhan += p; }
-      T.dung += r.correct || 0; T.cau += r.count || 0;
+      var d = cong('results', r);
+      if (r.kind === 'game') { var ten = String(r.title || '').replace(/^Trò chơi: /, ''), g = T.tro[ten] = T.tro[ten] || { n: 0, thang: 0, gt: 0 }; g.n++; g.thang += d.thang; g.gt += d.gt; }
       if (r.kind !== 'game' && (r.score || 0) >= 9.995 && (r.count || 0) >= 5) T.muoi++;
       if (r.s) { var m = T.mon[r.s] = T.mon[r.s] || { n: 0, tong: 0, cao: 0, hoc: 0 }; m.n++; m.tong += r.score || 0; m.cao = Math.max(m.cao, r.score || 0); }
     });
     prog.forEach(function (x) {
-      var p = phanHoc(x), d = diemHoc(x), k = ngay(x.at); T.phan += p; T.diem += d; T.theoNgay[k] = (T.theoNgay[k] || 0) + p + d; T.diemNgay[k] = (T.diemNgay[k] || 0) + d;
-      if (new Date(x.at).getTime() >= w0) { T.tuan += d; T.tuanPhan += p; }
-      if (/^N:\d/.test(x.key || '')) T.nv++;
+      cong('progress', x); if (/^N:\d/.test(x.key || '')) T.nv++;
       var m = String(x.key || '').match(/^L:\d+-(toan|van|anh|khtn|khxh)-/);
       if (m) { T.hoc++; (T.mon[m[1]] = T.mon[m[1]] || { n: 0, tong: 0, cao: 0, hoc: 0 }).hoc++; }
     });
+    T.diem = T.t.ht; T.gt = T.t.gt; T.phan = T.t.xp; T.dung = T.t.dung; T.cau = T.t.lam;
     T.ngayHoc = Object.keys(T.theoNgay).filter(function (k) { return T.theoNgay[k] > 0; }).sort();
     T.chuoi = App.streakDays(T.ngayHoc.map(function (k) { return k + 'T12:00:00'; }));
     T.dai = 0; var dem = 0, tr = null;
@@ -131,6 +129,23 @@
     }
     return '<div class="lich" role="img" aria-label="Lịch học ' + so + ' tuần gần nhất: học ' + T.ngayHoc.length + ' ngày">' + h + '</div>';
   }
+  function vn(n) { return Number(n || 0).toLocaleString('vi-VN'); }
+  /* Bảng nhỏ của từng mục điểm: các con số cộng lại thành mục đó */
+  var DONG = {
+    ht: [['Từ làm đề', function (o) { return vn(o.dde); }], ['Từ làm bài tập', function (o) { return vn(o.ht - o.dde); }], ['Số đề đã làm', function (o) { return vn(o.de); }], ['Số bài tập đã làm', function (o) { return vn(o.bt); }], ['Câu đúng', function (o) { return vn(o.dung); }], ['Tỉ lệ đúng', function (o) { return o.lam ? Math.round(o.dung / o.lam * 100) + '%' : '–'; }]],
+    gt: [['Ván thắng', function (o) { return vn(o.thang); }], ['Lượt đã chơi', function (o) { return vn(o.choi); }], ['Điểm mỗi lượt', function (o) { return o.choi ? U.num(o.gt / o.choi, 1) : '–'; }]],
+    xp: [['Bài đã học', function (o) { return vn(o.bai); }], ['Lượt đã chơi', function (o) { return vn(o.choi); }], ['Lần làm đề, bài tập', function (o) { return vn(o.de + o.bt); }], ['Thưởng chuyên cần', function (o) { return vn(o.xp - o.bai - o.choi - o.de - o.bt); }]]
+  };
+  App.bangMuc = function (cot, tieude) {
+    return '<div class="muc-luoi">' + MUC.map(function (m) {
+      return '<section class="card muc-the ' + m[0] + '"><h3>' + icon(m[3]) + m[2] + '</h3><div class="table-wrap"><table class="table"><thead><tr><th></th>' + tieude.map(function (t) { return '<th class="num">' + t + '</th>'; }).join('') + '</tr></thead><tbody><tr class="muc-tong"><th scope="row">Tổng</th>' + cot.map(function (o) { return '<td class="num"><b>' + vn(o[m[0]]) + '</b></td>'; }).join('') + '</tr>' + DONG[m[0]].map(function (d) { return '<tr><th scope="row">' + d[0] + '</th>' + cot.map(function (o) { return '<td class="num">' + d[1](o) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div></section>';
+    }).join('') + '</div>';
+  };
+  function thongKe(T) {
+    var tro = Object.keys(T.tro).sort(function (a, b) { return T.tro[b].gt - T.tro[a].gt; });
+    return '<section class="tt-thongke"><h2 class="muc">Thống kê từng mục điểm</h2>' + App.bangMuc([T.w, T.w1, T.t], ['Tuần này', 'Tuần trước', 'Tất cả']) +
+      (tro.length ? '<details class="card tro-tk"' + (tro.length < 6 ? ' open' : '') + '><summary><b>Điểm giải trí theo từng trò chơi</b></summary><div class="table-wrap"><table class="table"><thead><tr><th>Trò chơi</th><th class="num">Lượt chơi</th><th class="num">Thắng</th><th class="num">Điểm giải trí</th></tr></thead><tbody>' + tro.map(function (k) { var g = T.tro[k]; return '<tr><td>' + esc(k) + '</td><td class="num">' + vn(g.n) + '</td><td class="num">' + vn(g.thang) + '</td><td class="num"><b>' + vn(g.gt) + '</b></td></tr>'; }).join('') + '</tbody></table></div></details>' : '') + '</section>';
+  }
   App.views.thanhtich = async function (main, alive) {
     var x = await layDuLieu(), idx = await App.Lessons.index().catch(function () { return { list: [] }; }); if (!alive()) return;
     await thuongHoa(x);
@@ -143,12 +158,13 @@
       var tb = m.n ? m.tong / m.n : null, xl = tb === null ? null : xepLoai(tb);
       return '<tr><th scope="row"><span class="dot" style="background:' + App.SUBJ_COLOR[s] + '"></span>' + esc(App.subjShort(s, g || 6)) + '</th><td class="num">' + (g ? hocLop + (st.lessons ? '/' + st.lessons : '') : m.hoc) + '</td><td class="num">' + m.n + '</td><td class="num">' + (tb === null ? '' : '<b>' + U.num(tb, 1) + '</b>') + '</td><td class="num">' + (m.n ? U.num(m.cao, 1) : '') + '</td><td>' + (xl ? '<span class="but-do ' + xl[1] + '">' + xl[0] + '</span>' : '<span class="muted small">Chưa có bài</span>') + '</td></tr>';
     }).join('');
-    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Thành tích của ' + esc(ten) + '</h1><p class="muted"><b>Điểm học tập</b> tính từ học bài, làm bài và thắng trò chơi. <b>Phấn</b> tính chuyên cần. Xếp hạng theo điểm học tập. <button class="linkish" id="tt-cach">Cách tính điểm</button></p></div>' +
+    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Thành tích của ' + esc(ten) + '</h1><p class="muted"><b>Điểm học tập</b> từ làm đề, làm bài tập. <b>Điểm giải trí</b> từ trò chơi. <b>Số phấn</b> đếm bài đã học, lượt chơi, lần làm đề. <button class="linkish" id="tt-cach">Cách tính điểm</button></p></div>' +
       '<div class="row-btns"><button class="btn ghost" id="tt-anh">' + icon('share') + 'Chia sẻ thành tích</button><a class="btn ghost" href="#results">' + icon('chart') + 'Bảng điểm chi tiết</a></div></header>' +
       (khach && App.cloudOn() ? '<div class="callout luu-y"><span>Thành tích này mới lưu trên thiết bị đang dùng. Tạo tài khoản để giữ lâu dài và xem trên mọi máy.</span><button class="btn sm primary" data-dangki>Tạo tài khoản</button></div>' : '') +
       '<section class="tt-dau"><div class="cap"><span class="cap-so">' + T.cap + '</span><div class="cap-chu"><b>' + esc(T.tenCap) + '</b><span class="muted">' + T.diem.toLocaleString('vi-VN') + ' điểm học tập' + (T.den ? ', còn ' + (T.den - T.diem).toLocaleString('vi-VN') + ' điểm nữa lên ' + esc(T.tenSau) : '') + '</span><span class="bar"><i style="width:' + pt + '%"></i></span></div></div>' +
-      '<dl class="tt-so"><div><dt>Điểm học tập tuần này</dt><dd>' + T.tuan.toLocaleString('vi-VN') + '</dd><small>hôm nay ' + T.homNay + '</small></div><div><dt>Phấn chuyên cần</dt><dd>' + T.phan.toLocaleString('vi-VN') + '</dd><small>tuần này ' + T.tuanPhan + '</small></div><div><dt>Chuỗi ngày học</dt><dd>' + T.chuoi + '</dd><small>dài nhất ' + T.dai + '</small></div><div><dt>Câu đúng</dt><dd>' + T.dung.toLocaleString('vi-VN') + '</dd><small>' + (T.cau ? Math.round(T.dung / T.cau * 100) + '% số câu, ' : '') + 'xong ' + T.hoc + ' bài học' + '</small></div></dl></section>' +
+      '<dl class="tt-so">' + MUC.map(function (m) { return '<div><dt>' + m[2] + '</dt><dd>' + vn(T.t[m[0]]) + '</dd><small>tuần này ' + vn(T.w[m[0]]) + '</small></div>'; }).join('') + '<div><dt>Chuỗi ngày học</dt><dd>' + T.chuoi + '</dd><small>dài nhất ' + T.dai + ' ngày</small></div></dl></section>' +
       (App.cloudOn() && !App.isAdmin() ? '<section class="tt-hang" id="tt-hang"><h2 class="muc">Xếp hạng</h2><div class="cols wide-left xh-cot"><div id="xh-o">' + (khach ? '<section class="card"><h3>Đua cùng các bạn</h3><p>Có tài khoản, em xem được bảng xếp hạng của lớp, của khối và toàn trang.</p><div><button class="btn primary" data-dangki>Tạo tài khoản</button></div></section>' : '<div class="loading">Đang tải…</div>') + '</div><section class="card" id="xh-nv"></section></div></section>' : '') +
+      thongKe(T) +
       '<section class="hoc-ba"><h2>Học bạ' + (g ? ' lớp ' + g : '') + '</h2><div class="table-wrap"><table class="table"><thead><tr><th>Môn</th><th class="num">Bài đã học</th><th class="num">Bài đã làm</th><th class="num">Điểm TB</th><th class="num">Cao nhất</th><th>Nhận xét</th></tr></thead><tbody>' + hang + '</tbody></table></div></section>' +
       '<section class="card"><div class="card-head"><h2>Vườn hoa</h2><span class="muted small">' + Object.keys(coHoa).length + '/' + HOA.length + ' bông</span></div><ul class="vuon">' + HOA.map(function (h) {
         var k = h[4](T, x.res), co = !!coHoa[h[0]] || k[0] >= k[1];
@@ -160,14 +176,17 @@
     if (App.NhiemVu && U.$('#xh-nv', main)) App.NhiemVu.ve(U.$('#xh-nv', main), x);
     if (!khach && U.$('#xh-o', main) && App.oXepHang) App.oXepHang(U.$('#xh-o', main), alive, {}).catch(function (e) { var o = U.$('#xh-o', main); if (o) o.innerHTML = '<div class="empty">' + esc(e.userMessage || e.message) + '</div>'; });
     if (App.routeArg === 'hang') { var th = U.$('#tt-hang', main); if (th) setTimeout(function () { th.scrollIntoView({ block: 'start' }); }, 60); }
-    U.$('#tt-cach', main).onclick = cachTinh;
+    U.$('#tt-cach', main).onclick = function () { cachTinh(); };
     U.$('#tt-anh', main).onclick = function () { anhThanhTich(x, ten).catch(App.fail); };
   };
 
-  function cachTinh() {
+  function cachTinh(tro) {
     var b = function (ds) { return '<table class="table"><tbody>' + ds.map(function (x) { return '<tr><td>' + x[0] + '</td><td class="num"><b>' + x[1] + '</b></td></tr>'; }).join('') + '</tbody></table>'; };
-    U.openModal({ title: 'Cách tính điểm', body: '<div class="stack"><h3>Điểm học tập</h3>' + b([['Mỗi câu đúng khi làm bài', '2'], ['Bài đạt từ 8 điểm', '+5'], ['Nộp bài thầy cô giao hoặc bài trong phòng làm đề', '+10'], ['Học xong một bài học', '10'], ['Trò chơi: mỗi câu đúng (tối đa 15)', '1'], ['Thắng trò chơi online: nhất, nhì, ba', '30, 20, 12'], ['Thắng máy: dễ, vừa, khó', '5, 10, 15']]) + '<h3>Phấn chuyên cần</h3>' + b([['Mỗi ngày có học', '10'], ['Nhiệm vụ ngày, nhiệm vụ tuần', '10, 30'], ['Học xong một bài học', '5'], ['Mỗi lượt làm bài, chơi trò chơi', '2']]) + '<p class="muted">Bảng xếp hạng xếp theo điểm học tập. Hai bạn bằng điểm thì bạn nhiều phấn hơn đứng trên.</p></div>', actions: [{ label: 'Đã hiểu', kind: 'primary' }] });
+    var G = App.GAME, so1 = function (v) { return String(v).replace('.', ','); };
+    var bangTro = '<div class="table-wrap"><table class="table cd-tro"><thead><tr><th>Trò chơi</th><th class="num">Mỗi câu đúng</th><th class="num">Nhất, nhì, ba online</th><th class="num">Thắng máy, hoàn thành</th></tr></thead><tbody>' + Object.keys(G).map(function (k) { var g = G[k]; return '<tr><td>' + esc(k) + '</td><td class="num">' + (g[0] ? so1(g[0]) + ' <small>(tối đa ' + g[1] + ')</small>' : '–') + '</td><td class="num">' + (g[2][0] ? /^(Cờ ca-rô|Ô ăn quan)$/.test(k) ? g[2][0] + ' <small>(hòa ' + App.HOA_CO + ')</small>' : g[2].slice(0, 3).join(', ') : '–') + '</td><td class="num">' + (g[3] ? /^(Cờ ca-rô|Ô ăn quan)$/.test(k) ? '5, 10, 15 <small>(dễ, vừa, khó)</small>' : '+' + g[3] : '–') + '</td></tr>'; }).join('') + '</tbody></table></div><p class="muted small">Mưa phép tính, Đấu tính nhẩm: cứ 2 phép đúng được 1 điểm. Đấu online mà không vào nhóm nhất, nhì, ba vẫn được 5 điểm tham gia. Leo núi: lên tới đỉnh. Lật thẻ: ít lượt lật. Bông hoa: đoán đủ 6 từ.</p>';
+    U.openModal({ title: tro ? 'Cách cộng điểm giải trí' : 'Cách tính điểm', wide: true, body: '<div class="stack">' + (tro ? bangTro : '<h3>Điểm học tập: làm đề, làm bài tập đúng</h3>' + b([['Mỗi câu đúng khi làm đề, làm bài tập', '2'], ['Bài đạt từ 8 điểm', '+5'], ['Bài thầy cô giao, bài trong phòng làm đề đạt từ 5 điểm', '+10'], ['Tính nhẩm, từ vựng: mỗi câu đúng (tối đa 20)', '1']]) + '<h3>Điểm giải trí: chơi trò chơi</h3>' + bangTro + '<h3>Số phấn: chuyên cần</h3>' + b([['Mỗi bài đã học', '1'], ['Mỗi lượt đã chơi', '1'], ['Mỗi lần làm đề, làm bài tập', '1'], ['Thưởng: điểm danh mỗi ngày, nhiệm vụ ngày, nhiệm vụ tuần', '1, 2, 5']]) + '<h3>Xếp hạng</h3><p>Bảng tổng hợp xếp theo điểm học tập trước; bằng nhau thì xét điểm giải trí, rồi số phấn. Mỗi mục điểm có bảng xếp hạng riêng.</p>') + '</div>', actions: [{ label: 'Đã hiểu', kind: 'primary' }] });
   }
+  App.cachTinhDiem = cachTinh;
 
   /* ---------- Ảnh thành tích để chia sẻ (vẽ trên máy, không gửi đi đâu) ---------- */
   async function anhThanhTich(x, ten) {

@@ -547,7 +547,7 @@
     });
     return doi;
   };
-  CP.leaderboard = async function (lop, truoc) { return this.goi('GET', '/v1/xep-hang?lop=' + (Number(lop) || 0) + (truoc ? '&tuan=truoc' : '')); };
+  CP.leaderboard = async function (lop, ky, xep) { return this.goi('GET', '/v1/xep-hang?lop=' + (Number(lop) || 0) + (ky ? '&tuan=' + ky : '') + (xep ? '&xep=' + xep : '')); };
   CP.doiMatKhau = async function (cu, moi) {
     var u = this.phien.user.username; ktMatKhau(moi, u);
     return this.goi('POST', '/v1/doi-mat-khau', { cu: await dinhDanh(u, cu), moi: await dinhDanh(u, moi) });

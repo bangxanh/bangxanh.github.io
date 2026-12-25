@@ -9,22 +9,29 @@
   },
   "news": [
     {
-      "id": "n-20261226e",
-      "at": "2026-12-26T09:30:00+07:00",
+      "id": "n-20261226f",
+      "at": "2026-12-26T02:30:00+07:00",
       "pinned": true,
+      "title": "Bảng xếp hạng mới: Điểm học tập, Điểm giải trí, Số phấn",
+      "body": "**Điểm học tập**: làm đề, làm bài tập đúng.\n**Điểm giải trí**: thắng trò chơi, mỗi trò một cách cộng điểm.\n**Số phấn**: số bài đã học, số lượt chơi, số lần làm đề.\nCó bảng **Tổng hợp** và bảng riêng cho từng mục, xem theo tuần hoặc cả năm học. Bạn cùng bảng thấy ba mục điểm này và số bài, số lượt của em, không thấy điểm từng bài. Điểm cũ được tính lại theo cách mới.\nThầy cô mở **Phòng làm đề**, **Phòng giải trí** ngay ở thẻ của từng lớp."
+    },
+    {
+      "id": "n-20261226e",
+      "at": "2026-12-26T02:00:00+07:00",
+      "pinned": false,
       "title": "Phòng làm đề, phòng giải trí và 10 trò chơi online mới theo môn",
       "body": "**Phòng làm đề**: thầy cô chọn bài học, số câu, thời gian rồi bấm bắt đầu. Cả lớp cùng làm, hết giờ bài tự nộp, thầy cô xem trực tiếp.\n**Phòng giải trí**: thầy cô mở trò chơi, cả lớp vào thi đấu.\n**10 trò mới**: Rung chuông vàng, Đấu tính nhẩm, Xếp chữ thành từ, Xếp câu tục ngữ, Ai viết tác phẩm này, Dòng thời gian, Tìm trên bản đồ, Bắn trúng đích, Cân bằng phương trình, Phân nhóm sinh vật. Thắng online được thêm tới 30 điểm học tập."
     },
     {
       "id": "n-20261226d",
-      "at": "2026-12-26T09:00:00+07:00",
+      "at": "2026-12-26T01:45:00+07:00",
       "pinned": false,
       "title": "Làm bài ngay trong lớp học, có chuông thông báo, điểm học tập mới",
       "body": "**Lớp học của tôi**: học sinh nhận bài, học bài, làm nhiệm vụ ngay trong lớp, không phải sang mục khác.\n**Chuông thông báo** cạnh ảnh đại diện: học sinh biết khi thầy cô giao việc, thầy cô biết khi học sinh làm xong.\n**Thành tích và xếp hạng chung một trang**: xếp hạng theo điểm học tập (học bài, làm bài, thắng trò chơi). Phấn tính chuyên cần. Điểm cũ của các em đã được tính lại theo cách mới."
     },
     {
       "id": "n-20261226c",
-      "at": "2026-12-26T07:40:00+07:00",
+      "at": "2026-12-26T01:35:00+07:00",
       "pinned": false,
       "title": "Chơi online với nhau: đua thuyền rồng, cờ ca-rô, ô ăn quan",
       "body": "**Mở phòng** rồi gửi mã 6 số cho bạn, bạn vào mục Trò chơi gõ mã là chơi được ngay, không cần tài khoản.\n**Đua thuyền rồng** cho cả lớp cùng trả lời, tối đa 45 thuyền. **Cờ ca-rô** và **Ô ăn quan** chơi với bạn, hai người một máy hoặc với máy.\nCó thêm trò **Đúng hay sai 60 giây** để ôn nhanh."

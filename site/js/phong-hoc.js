@@ -1,6 +1,6 @@
 /* Bảng Xanh – Phòng học của lớp.
    Phòng làm đề: thầy cô soạn đề từ các bài học, đặt giờ, bấm bắt đầu; cả lớp cùng làm, hết giờ tự nộp; thầy cô xem trực tiếp ai làm tới đâu.
-   Phòng giải trí: thầy cô chọn trò chơi, học sinh vào thi đấu với nhau. Điểm của cả hai tính vào điểm học tập.
+   Phòng giải trí: thầy cô chọn trò chơi, học sinh vào thi đấu với nhau. Phòng làm đề tính điểm học tập, phòng giải trí tính điểm giải trí.
    Đường dẫn: #lophoc/<lớp>/phong, /phong/moi-de, /phong/moi-choi, /phong/<mã phòng>[/quiz]. */
 (function () {
   'use strict';
@@ -22,13 +22,26 @@
     var mo = j.phong.filter(function (p) { return p.tt < 2; }), xong = j.phong.filter(function (p) { return p.tt === 2; });
     return (mo.length ? '<section class="phl-mo">' + mo.map(function (p) { return the(l, p); }).join('') + '</section>' : '') + (xong.length ? '<section class="card"><h2>Phòng đã kết thúc</h2><ul class="gb-ds">' + xong.map(function (p) { return cu(l, p, j.thay); }).join('') + '</ul></section>' : '');
   }
-  App.oPhongMo = async function (el, l) { var j = await goi('GET', '/v1/phong?lop=' + ma(l.id)), mo = j.phong.filter(function (p) { return p.tt < 2; }); if (el && el.isConnected && mo.length) el.innerHTML = '<section class="phl-mo">' + mo.map(function (p) { return the(l, p); }).join('') + '</section>'; };
+  /* Hai cửa phòng của thầy cô: có ở trang lớp và ở thẻ Phòng học */
+  App.cuaPhong = function (lop) {
+    return '<div class="phl-moi"><a href="#lophoc/' + esc(lop) + '/phong/moi-de" class="phl-nut de">' + icon('exam') + '<span><b>Mở phòng làm đề</b><small>Chọn bài học, số câu, thời gian. Cả lớp làm cùng lúc, hết giờ tự nộp, thầy cô xem trực tiếp.</small></span></a><a href="#lophoc/' + esc(lop) + '/phong/moi-choi" class="phl-nut choi">' + icon('game') + '<span><b>Mở phòng giải trí</b><small>Chọn một trò chơi theo môn. Học sinh vào thi đấu với nhau, có bảng xếp hạng.</small></span></a></div>';
+  };
+  App.phongMoGv = async function (el, l) { var j = await goi('GET', '/v1/phong?lop=' + ma(l.id)), mo = j.phong.filter(function (p) { return p.tt < 2; }); if (el && el.isConnected && mo.length) el.insertAdjacentHTML('afterbegin', '<section class="phl-mo">' + mo.map(function (p) { return the(l, p); }).join('') + '</section>'); };
+  /* Học sinh: hai cửa phòng của lớp, cửa nào đang mở thì vào được */
+  function cuaHs(l, j) {
+    function co(k) { return j.phong.some(function (p) { return p.tt < 2 && p.loai === k; }); }
+    return '<section class="phl-mo">' + (!co('de') && co('choi') ? ['choi', 'de'] : ['de', 'choi']).map(function (k) {
+      var mo = j.phong.filter(function (p) { return p.tt < 2 && p.loai === k; }); if (mo.length) return mo.map(function (p) { return the(l, p); }).join('');
+      return '<div class="phl-the dong"><span class="phl-ic ' + k + '">' + icon(k === 'de' ? 'exam' : 'game') + '</span><span class="phl-chu"><b>' + (k === 'de' ? 'Phòng làm đề' : 'Phòng giải trí') + '</b><small>' + (k === 'de' ? 'Thầy cô mở phòng thì cả lớp cùng làm đề, có tính giờ.' : 'Thầy cô mở phòng thì cả lớp thi đấu trò chơi với nhau.') + '</small></span><span class="phl-tt">Chưa mở</span></div>';
+    }).join('') + '</section>';
+  }
+  App.oPhongMo = async function (el, l) { var j = await goi('GET', '/v1/phong?lop=' + ma(l.id)); if (el && el.isConnected) el.innerHTML = cuaHs(l, j); };
 
   /* ---------- Học sinh ---------- */
   App.phongHs = async function (main, alive, l, lops, sub) {
     if (sub[0]) return motPhong(main, alive, l, sub[0], sub.slice(1), false);
     var j = await goi('GET', '/v1/phong?lop=' + ma(l.id)); if (!alive()) return;
-    main.innerHTML = '<div class="page">' + App.dauLopHs(l, lops, 'phong') + (dsPhong(l, j) || '<section class="card"><h2>Chưa có phòng nào</h2><p>Khi thầy cô mở phòng làm đề hoặc phòng giải trí, chuông ở góc trên báo em và phòng hiện ở đây.</p></section>') + '</div>';
+    main.innerHTML = '<div class="page">' + App.dauLopHs(l, lops, 'phong') + cuaHs(l, j) + dsPhong(l, { phong: j.phong.filter(function (p) { return p.tt === 2; }) }) + (j.phong.some(function (p) { return p.tt < 2; }) ? '' : '<p class="muted">Khi thầy cô mở phòng, chuông ở góc trên báo em và trang này tự hiện nút Vào phòng.</p>') + '</div>';
     hoiLai(alive, j);
   };
   /* Đang đứng ở danh sách thì tự cập nhật khi có phòng mới */
@@ -39,7 +52,7 @@
     if (sub[0] === 'moi-de') return soanDe(main, alive, lop); if (sub[0] === 'moi-choi') return chonTro(main, alive, lop); if (sub[0]) return motPhong(main, alive, { id: lop }, sub[0], sub.slice(1), true);
     var r = await Promise.all([goi('GET', '/v1/phong?lop=' + ma(lop)), goi('GET', '/v1/gv/lop')]), j = r[0], l = r[1].lop.find(function (x) { return x.id === lop; }) || { id: lop, ten: 'Lớp' }; if (!alive()) return;
     main.innerHTML = '<div class="page">' + App.dauLop(l, 'phong') + dsPhong(l, { thay: true, phong: j.phong.filter(function (p) { return p.tt < 2; }) }) +
-      '<div class="phl-moi"><a href="#lophoc/' + esc(lop) + '/phong/moi-de" class="phl-nut de">' + icon('exam') + '<span><b>Mở phòng làm đề</b><small>Chọn bài học, số câu, thời gian. Cả lớp làm cùng lúc, hết giờ tự nộp, thầy cô xem trực tiếp.</small></span></a><a href="#lophoc/' + esc(lop) + '/phong/moi-choi" class="phl-nut choi">' + icon('game') + '<span><b>Mở phòng giải trí</b><small>Chọn một trò chơi theo môn. Học sinh vào thi đấu với nhau, có bảng xếp hạng.</small></span></a></div>' +
+      App.cuaPhong(lop) +
       dsPhong(l, { thay: true, phong: j.phong.filter(function (p) { return p.tt === 2; }) }) + '</div>';
   };
   function ve(lop) { return '<a class="sl-ve toi" href="#lophoc/' + esc(lop) + '/phong">' + icon('left') + 'Phòng học</a>'; }
@@ -79,7 +92,7 @@
   async function chonTro(main, alive, lop) {
     var lops = (await goi('GET', '/v1/gv/lop')).lop, l = lops.find(function (x) { return x.id === lop; }) || {}; if (!alive()) return; var F = App.S.chonTro || (App.S.chonTro = { g: l.grade || 6, s: 'toan', id: '' }), T = App.TRAN[F.id], mons = App.DeMoi.monCua(F.g); if (mons.indexOf(F.s) < 0) F.s = mons[0]; var O = App.S.chonTroO || (App.S.chonTroO = {});
     var ds = App.TRO.filter(function (t) { return App.TRAN[t.id]; });
-    main.innerHTML = '<div class="page">' + ve(lop) + '<header class="page-head"><div><h1>Mở phòng giải trí</h1><p class="muted">Chọn trò chơi cho ' + esc(l.ten ? G.tenLop(l.ten) : 'lớp') + '. Em nào thắng được thêm tới 30 điểm học tập.</p></div></header>' + (T ? '<section class="card phl-dat" id="ct-dat"><div class="phl-tranh" style="--c:' + App.TRO.find(function (t) { return t.id === F.id; }).mau + '">' + App.tranhTro(F.id) + '</div><div class="stack"><h2>' + T.ten + '</h2><p>' + T.gioi + '.</p><div class="row2"><label class="field"><span>Lớp</span><select class="input" id="ct-g">' + App.gradeOptions(F.g) + '</select></label>' + (T.mon ? '<label class="field"><span>Môn</span><select class="input" id="ct-s">' + App.subjOptions(F.s, false, F.g) + '</select></label>' : '') + '</div>' + App.TranDau.oChon(T, O[F.id] || (O[F.id] = { n: T.n0, giay: T.g0, kieu: '' })) + '<label class="check"><input type="checkbox" id="ct-x"' + (F.cung ? ' checked' : '') + '><span>Thầy cô cùng thi đấu (bỏ trống thì chỉ chiếu màn hình)</span></label><p class="err" id="ct-e" role="alert"></p><div><button class="btn primary lg" id="ct-mo">' + icon('play') + 'Mở phòng</button></div></div></section>' : '') + '<div class="tro-luoi">' + ds.map(function (t) { return '<button class="tro" data-t="' + t.id + '" style="--c:' + t.mau + '"' + (t.id === F.id ? ' aria-pressed="true"' : '') + '>' + App.tranhTro(t.id) + '<em>' + t.nhan + '</em><span><b>' + t.ten + '</b><small>' + t.mo + '</small></span></button>'; }).join('') + '</div></div>';
+    main.innerHTML = '<div class="page">' + ve(lop) + '<header class="page-head"><div><h1>Mở phòng giải trí</h1><p class="muted">Chọn trò chơi cho ' + esc(l.ten ? G.tenLop(l.ten) : 'lớp') + '. Thi đấu được cộng điểm giải trí, em về nhất được nhiều nhất.</p></div></header>' + (T ? '<section class="card phl-dat" id="ct-dat"><div class="phl-tranh" style="--c:' + App.TRO.find(function (t) { return t.id === F.id; }).mau + '">' + App.tranhTro(F.id) + '</div><div class="stack"><h2>' + T.ten + '</h2><p>' + T.gioi + '.</p><div class="row2"><label class="field"><span>Lớp</span><select class="input" id="ct-g">' + App.gradeOptions(F.g) + '</select></label>' + (T.mon ? '<label class="field"><span>Môn</span><select class="input" id="ct-s">' + App.subjOptions(F.s, false, F.g) + '</select></label>' : '') + '</div>' + App.TranDau.oChon(T, O[F.id] || (O[F.id] = { n: T.n0, giay: T.g0, kieu: '' })) + '<label class="check"><input type="checkbox" id="ct-x"' + (F.cung ? ' checked' : '') + '><span>Thầy cô cùng thi đấu (bỏ trống thì chỉ chiếu màn hình)</span></label><p class="err" id="ct-e" role="alert"></p><div><button class="btn primary lg" id="ct-mo">' + icon('play') + 'Mở phòng</button></div></div></section>' : '') + '<div class="tro-luoi">' + ds.map(function (t) { return '<button class="tro" data-t="' + t.id + '" style="--c:' + t.mau + '"' + (t.id === F.id ? ' aria-pressed="true"' : '') + '>' + App.tranhTro(t.id) + '<em>' + t.nhan + '</em><span><b>' + t.ten + '</b><small>' + t.mo + '</small></span></button>'; }).join('') + '</div></div>';
     $$('[data-t]', main).forEach(function (b) { b.onclick = function () { F.id = b.dataset.t; App.rerender(); }; }); if (!T) return; App.TranDau.noiChon(T, O[F.id], $('#ct-dat'));
     $('#ct-g').onchange = function () { F.g = Number(this.value); App.rerender(); }; var s = $('#ct-s'); if (s) s.onchange = function () { F.s = this.value; }; $('#ct-x').onchange = function () { F.cung = this.checked; };
     $('#ct-mo').onclick = async function () { var b = this; b.disabled = true; try { var cau = await App.TranDau.layDe(T, O[F.id], { g: F.g, s: F.s }); if (!cau) { b.disabled = false; return; } var r = await goi('POST', '/v1/gv/phong', { lop: lop, loai: 'choi', tro: T.tro, ten: T.ten + (T.mon ? ' ' + App.subjShort(F.s, F.g) + ' ' + F.g : ''), mon: T.mon ? F.s : '', grade: F.g, giay: O[F.id].giay, ds: cau }); try { sessionStorage.setItem('bx_cung_' + r.id, F.cung ? '1' : ''); } catch (e) { /* bỏ qua */ } U.toast('Đã mở phòng. Học sinh nhận được thông báo.', 'ok'); App.go('lophoc/' + lop + '/phong/' + r.id); } catch (e) { b.disabled = false; $('#ct-e').textContent = e.userMessage || e.message; } };

@@ -40,7 +40,7 @@
 
   /* ---------- Giáo viên: danh sách lớp ---------- */
   function theLop(l) {
-    return '<a class="sl-the" href="#lophoc/' + esc(l.id) + '"><span class="sl-the-ten"><b>' + esc(l.ten) + '</b><small>' + (l.grade ? 'Lớp ' + l.grade : 'Nhiều khối') + (l.mo ? '' : ', đang đóng') + '</small></span><span class="sl-the-so"><b>' + l.si + '</b> học sinh</span><span class="sl-the-so"><b>' + l.hoc + '</b> học tuần này</span>' + (l.cho ? '<span class="pill amber">' + l.cho + ' chờ nhận lời</span>' : '') + '<span class="bar"><i style="width:' + (l.si ? Math.round(l.hoc / l.si * 100) : 0) + '%"></i></span></a>';
+    return '<article class="sl-o"><a class="sl-the" href="#lophoc/' + esc(l.id) + '"><span class="sl-the-ten"><b>' + esc(l.ten) + '</b><small>' + (l.grade ? 'Lớp ' + l.grade : 'Nhiều khối') + (l.mo ? '' : ', đang đóng') + '</small></span><span class="sl-the-so"><b>' + l.si + '</b> học sinh</span><span class="sl-the-so"><b>' + l.hoc + '</b> học tuần này</span>' + (l.cho ? '<span class="pill amber">' + l.cho + ' chờ nhận lời</span>' : '') + '<span class="bar"><i style="width:' + (l.si ? Math.round(l.hoc / l.si * 100) : 0) + '%"></i></span></a>' + (l.phong ? '<a class="sl-o-mo" href="#lophoc/' + esc(l.id) + '/phong"><i></i>' + l.phong + ' phòng đang mở, bấm để vào</a>' : '') + '<div class="sl-o-phong"><a class="de" href="#lophoc/' + esc(l.id) + '/phong/moi-de">' + icon('exam') + 'Mở phòng làm đề</a><a class="choi" href="#lophoc/' + esc(l.id) + '/phong/moi-choi">' + icon('game') + 'Mở phòng giải trí</a></div></article>';
   }
   App.views.lophoc = async function (main, alive) {
     if (!App.laGv()) return App.store.mode === 'cloud' || App.isGuest() && App.cloudOn() && App.routeArg ? App.lopHs(main, alive) : canGv(main);
@@ -76,7 +76,7 @@
   }
 
   /* ---------- Sổ lớp ---------- */
-  var COT = [['ten', 'Học sinh', ''], ['diem', 'Điểm TB', 'num'], ['lam', 'Bài làm', 'num p-an'], ['hoc', 'Bài học', 'num p-an'], ['diem', 'Điểm HT tuần', 'num'], ['phan', 'Phấn tuần', 'num p-an'], ['gan', 'Vào gần nhất', 'p-an']];
+  var COT = [['ten', 'Học sinh', ''], ['diem', 'Điểm TB', 'num'], ['lam', 'Bài làm', 'num p-an'], ['hoc', 'Bài học', 'num p-an'], ['ht', 'Học tập tuần', 'num'], ['gt', 'Giải trí tuần', 'num p-an'], ['phan', 'Phấn tuần', 'num p-an'], ['gan', 'Vào gần nhất', 'p-an']];
   function chuY(ds) {
     var nay = Date.now(), ra = [];
     ds.forEach(function (h) {
@@ -93,7 +93,7 @@
     l.soTao = j.hs.filter(function (h) { return h.tuTao; }).length;
     function tbLop() { var a = trong.map(function (h) { return gop(h.mon, F.mon).d; }).filter(function (d) { return d !== null; }); return a.length ? a.reduce(function (x, z) { return x + z; }, 0) / a.length : null; }
     main.innerHTML = '<div class="page"><section class="tt-dau sl-dau"><div class="sl-ten"><a class="sl-ve" href="#lophoc">' + icon('left') + 'Tất cả lớp</a><h1>' + esc(tenLop(l)) + '</h1><p class="muted">Mã vào lớp: <button class="sl-ma" id="sl-ma" title="Chép mã">' + esc(l.ma) + '</button>' + (l.mo ? '' : ' (đang đóng)') + '</p></div>' +
-      siSo([['Sĩ số', trong.length, cho ? cho + ' em chờ nhận lời' : 'học sinh'], ['Học tuần này', tuan, trong.length ? Math.round(tuan / trong.length * 100) + '% sĩ số' : ''], ['Chưa học', trong.length - tuan, 'trong tuần này'], ['Bài tuần này', vn(bai), 'tuần trước ' + vn(truoc)]]) + '</section>' + App.tabLop(l, 'so') +
+      siSo([['Sĩ số', trong.length, cho ? cho + ' em chờ nhận lời' : 'học sinh'], ['Học tuần này', tuan, trong.length ? Math.round(tuan / trong.length * 100) + '% sĩ số' : ''], ['Chưa học', trong.length - tuan, 'trong tuần này'], ['Bài tuần này', vn(bai), 'tuần trước ' + vn(truoc)]]) + '</section>' + App.tabLop(l, 'so') + '<div id="sl-phong">' + App.cuaPhong(l.id) + '</div>' +
       '<div class="toolbar"><div class="filters"><select class="input" id="sl-m" aria-label="Môn">' + App.subjOptions(F.mon, true, l.grade) + '</select>' + (j.hs.length > 12 ? '<div class="searchbox">' + icon('search') + '<input class="input" id="sl-q" placeholder="Tìm học sinh" value="' + esc(F.q) + '" aria-label="Tìm học sinh"></div>' : '') + '</div>' +
       '<div class="row-btns"><button class="btn primary" id="sl-them">' + icon('plus') + 'Thêm học sinh</button>' + (trong.length ? '<button class="btn ghost" id="sl-giao">' + icon('exam') + 'Giao bài, nhiệm vụ</button>' : '') + (trong.length ? '<button class="btn ghost" id="sl-xls">' + icon('download') + 'Xuất Excel</button>' : '') + '<button class="btn ghost" id="sl-cd">' + icon('settings') + 'Cài đặt lớp</button></div></div>' +
       '<p class="muted small" id="sl-tinh" hidden></p><div id="sl-bang"></div>' +
@@ -101,22 +101,23 @@
         '<section class="card"><h2>Số học sinh học bài mỗi tuần</h2>' + cot(j.tuan.map(function (t) { return { l: gonTuan(t[0]), v: t[1] }; }), 'Số học sinh học bài theo tuần') + '<p class="muted small">Ngày ghi dưới cột là thứ Hai đầu tuần.</p></section></div>' : '') + '</div>';
     function ve() {
       var q = U.plain(F.q), ds = j.hs.filter(function (h) { return !q || U.plain(h.ten + ' ' + h.nick + ' ' + h.username).indexOf(q) >= 0; });
-      var kh = { ten: function (h) { return tenRieng(tenHs(h)); }, diem: function (h) { var d = gop(h.mon, F.mon).d; return d === null ? -1 : d; }, lam: function (h) { return gop(h.mon, F.mon).lam; }, hoc: function (h) { return gop(h.mon, F.mon).hoc; }, phan: function (h) { return h.tuan[0]; }, diem: function (h) { return h.tuan[2]; }, gan: function (h) { return h.gan; } }[F.xep];
+      var kh = { ten: function (h) { return tenRieng(tenHs(h)); }, diem: function (h) { var d = gop(h.mon, F.mon).d; return d === null ? -1 : d; }, lam: function (h) { return gop(h.mon, F.mon).lam; }, hoc: function (h) { return gop(h.mon, F.mon).hoc; }, phan: function (h) { return h.tuan[0]; }, ht: function (h) { return h.tuan[2]; }, gt: function (h) { return h.tuan[3] || 0; }, gan: function (h) { return h.gan; } }[F.xep];
       ds.sort(function (a, b) { var x = kh(a), z = kh(b), r = typeof x === 'string' ? x.localeCompare(z, 'vi') : z - x; return (a.cho - b.cho) || (F.dao ? -r : r); });
       var tb = tbLop();
       $('#sl-bang').innerHTML = !j.hs.length ? '<div class="empty"><p>Lớp chưa có học sinh.</p><p class="muted">Đọc mã <b class="mono">' + esc(l.ma) + '</b> cho các em, hoặc bấm Thêm học sinh.</p></div>' :
         '<div class="hoc-ba sl-ba"><div class="table-wrap"><table class="table sl-tb"><thead><tr><th class="num">STT</th>' + COT.map(function (c) { return '<th class="' + c[2] + '" aria-sort="' + (F.xep === c[0] ? (F.dao ? 'descending' : 'ascending') : 'none') + '"><button data-xep="' + c[0] + '">' + c[1] + (F.xep === c[0] ? '<span aria-hidden="true">' + ((c[0] === 'ten') !== F.dao ? ' ↑' : ' ↓') + '</span>' : '') + '</button></th>'; }).join('') + '</tr></thead><tbody>' +
         (ds.length ? ds.map(function (h, i) {
           var g = gop(h.mon, F.mon), link = '#lophoc/' + esc(l.id) + '/' + esc(h.id);
-          if (h.cho) return '<tr class="sl-cho"><td class="num">' + (i + 1) + '</td><td><b>' + esc(h.ten || h.username) + '</b> <span class="pill amber">Chờ nhận lời</span></td><td colspan="4" class="muted">Em mở Bảng Xanh và bấm Nhận lời thì thầy cô mới thấy kết quả.</td><td class="p-an"><button class="linkish small danger" data-huy="' + esc(h.id) + '">Hủy lời mời</button></td></tr>';
-          return '<tr data-di="' + link + '"><td class="num">' + (i + 1) + '</td><td><a class="sl-hs" href="' + link + '"><b>' + esc(tenHs(h)) + '</b><small>' + esc(h.ten && h.nick !== h.ten && !/^Bạn số /.test(h.nick) ? h.nick + ', ' + h.username : h.username) + '</small></a>' + (h.locked ? ' <span class="pill red">Đã khóa</span>' : h.mkTam && h.tuTao && !h.gan ? ' <span class="pill gray">Chưa dùng</span>' : '') + '</td><td class="num">' + diem(g.d) + '</td><td class="num p-an">' + vn(g.lam) + '</td><td class="num p-an">' + vn(g.hoc) + '</td><td class="num"><b>' + vn(h.tuan[2]) + '</b></td><td class="num p-an">' + vn(h.tuan[0]) + '</td><td class="p-an">' + esc(gan(h.gan)) + '</td></tr>';
-        }).join('') : '<tr><td colspan="7" class="empty small">Không có học sinh nào khớp.</td></tr>') + '</tbody>' + (tb !== null && !q ? '<tfoot><tr><td></td><td>Trung bình cả lớp</td><td class="num">' + diem(tb) + '</td><td colspan="4"></td></tr></tfoot>' : '') + '</table></div></div>';
+          if (h.cho) return '<tr class="sl-cho"><td class="num">' + (i + 1) + '</td><td><b>' + esc(h.ten || h.username) + '</b> <span class="pill amber">Chờ nhận lời</span></td><td colspan="6" class="muted">Em mở Bảng Xanh và bấm Nhận lời thì thầy cô mới thấy kết quả.</td><td class="p-an"><button class="linkish small danger" data-huy="' + esc(h.id) + '">Hủy lời mời</button></td></tr>';
+          return '<tr data-di="' + link + '"><td class="num">' + (i + 1) + '</td><td><a class="sl-hs" href="' + link + '"><b>' + esc(tenHs(h)) + '</b><small>' + esc(h.ten && h.nick !== h.ten && !/^Bạn số /.test(h.nick) ? h.nick + ', ' + h.username : h.username) + '</small></a>' + (h.locked ? ' <span class="pill red">Đã khóa</span>' : h.mkTam && h.tuTao && !h.gan ? ' <span class="pill gray">Chưa dùng</span>' : '') + '</td><td class="num">' + diem(g.d) + '</td><td class="num p-an">' + vn(g.lam) + '</td><td class="num p-an">' + vn(g.hoc) + '</td><td class="num"><b>' + vn(h.tuan[2]) + '</b></td><td class="num p-an">' + vn(h.tuan[3]) + '</td><td class="num p-an">' + vn(h.tuan[0]) + '</td><td class="p-an">' + esc(gan(h.gan)) + '</td></tr>';
+        }).join('') : '<tr><td colspan="9" class="empty small">Không có học sinh nào khớp.</td></tr>') + '</tbody>' + (tb !== null && !q ? '<tfoot><tr><td></td><td>Trung bình cả lớp</td><td class="num">' + diem(tb) + '</td><td colspan="6"></td></tr></tfoot>' : '') + '</table></div></div>';
       $$('[data-xep]', main).forEach(function (b) { b.onclick = function () { var k = b.getAttribute('data-xep'); if (F.xep === k) F.dao = !F.dao; else { F.xep = k; F.dao = false; } ve(); var n = $('[data-xep="' + k + '"]', main); if (n) n.focus(); }; });
       $$('[data-di]', main).forEach(function (r) { r.onclick = function (e) { if (!e.target.closest('a,button')) location.hash = r.getAttribute('data-di').slice(1); }; });
       $$('[data-huy]', main).forEach(function (b) { b.onclick = async function () { try { await goi('POST', '/v1/gv/hoc-sinh', { viec: 'bo', lop: l.id, id: b.getAttribute('data-huy') }); U.toast('Đã hủy lời mời.', 'ok'); App.rerender(); } catch (e) { App.fail(e); } }; });
     }
     ve();
     $('#sl-ma').onclick = function () { U.copyText(l.ma); };
+    App.phongMoGv($('#sl-phong'), l).catch(function () { /* mất mạng: vẫn còn hai nút mở phòng */ });
     $('#sl-m').onchange = function () { F.mon = this.value; ve(); };
     var o = $('#sl-q'); if (o) o.oninput = function () { F.q = this.value; ve(); }; else F.q = '';
     $('#sl-them').onclick = function () { themHs(l); };
@@ -138,10 +139,10 @@
     var M = App.SUBJ_KEYS, g = l.grade;
     ds = ds.slice().sort(function (a, b) { return tenRieng(tenHs(a)).localeCompare(tenRieng(tenHs(b)), 'vi'); });
     var r1 = function (d) { return d === null ? '' : Math.round(d * 10) / 10; };
-    var hang = [['STT', 'Học sinh', 'Biệt danh', 'Tên đăng nhập', 'Điểm TB'].concat(M.map(function (s) { return 'TB ' + App.subjShort(s, g || 6); }), ['Bài đã làm', 'Bài đã học', 'Bài tuần này', 'Điểm học tập tuần này', 'Phấn tuần này', 'Vào gần nhất'])].concat(ds.map(function (h, i) {
-      var t = gop(h.mon); return [i + 1, h.ten || h.nick, h.nick, h.username, r1(t.d)].concat(M.map(function (s) { return r1(gop(h.mon, s).d); }), [t.lam, t.hoc, h.tuan[1], h.tuan[2], h.tuan[0], h.gan ? U.dt(h.gan) : 'chưa vào']);
+    var hang = [['STT', 'Học sinh', 'Biệt danh', 'Tên đăng nhập', 'Điểm TB'].concat(M.map(function (s) { return 'TB ' + App.subjShort(s, g || 6); }), ['Bài đã làm', 'Bài đã học', 'Bài tuần này', 'Điểm học tập tuần này', 'Điểm giải trí tuần này', 'Số phấn tuần này', 'Vào gần nhất'])].concat(ds.map(function (h, i) {
+      var t = gop(h.mon); return [i + 1, h.ten || h.nick, h.nick, h.username, r1(t.d)].concat(M.map(function (s) { return r1(gop(h.mon, s).d); }), [t.lam, t.hoc, h.tuan[1], h.tuan[2], h.tuan[3] || 0, h.tuan[0], h.gan ? U.dt(h.gan) : 'chưa vào']);
     }));
-    var xls = await window.VP.xlsx([{ ten: 'Kết quả', hang: hang, rong: [6, 26, 18, 18, 10].concat(M.map(function () { return 12; }), [12, 12, 13, 14, 16]) }]);
+    var xls = await window.VP.xlsx([{ ten: 'Kết quả', hang: hang, rong: [6, 26, 18, 18, 10].concat(M.map(function () { return 12; }), [12, 12, 13, 14, 14, 14, 16]) }]);
     await window.VP.luu('so-lop-' + App.De.tenTep(l.ten) + '-' + App.ngayKey(Date.now()) + '.xlsx', xls);
   }
 
@@ -205,7 +206,7 @@
     (r[2].search || []).forEach(function (b) { bai[b.id] = b; });
     var xl = function (d) { return d >= 8 ? ['Tốt', 'good'] : d >= 6.5 ? ['Khá', 'fair'] : d >= 5 ? ['Đạt', 'warn'] : ['Cần ôn thêm', 'bad']; };
     main.innerHTML = '<div class="page"><section class="tt-dau sl-dau"><div class="sl-ten"><a class="sl-ve" href="#lophoc/' + esc(l.id) + '">' + icon('left') + esc(tenLop(l)) + '</a><h1>' + esc(ten) + '</h1><p class="muted">' + esc((h.ten && h.nick !== h.ten ? h.nick + ', ' : '') + h.username) + '<br>Vào gần nhất: ' + esc(gan(h.gan)) + (h.locked ? ' <span class="pill red">Đã khóa</span>' : '') + '</p></div>' +
-      siSo([['Điểm TB', t.d === null ? '–' : so1(t.d), t.sd ? 'trên ' + vn(t.sd) + ' bài' : 'chưa làm bài'], ['Bài đã làm', vn(t.lam), 'cả trò chơi'], ['Bài đã học', vn(t.hoc), 'bài học'], ['Điểm học tập', vn(nay[1]), 'tuần này, ' + vn(nay[3]) + ' phấn']]) + '</section>' +
+      siSo([['Điểm TB', t.d === null ? '–' : so1(t.d), t.sd ? 'trên ' + vn(t.sd) + ' bài' : 'chưa làm bài'], ['Bài đã làm', vn(t.lam), 'cả trò chơi'], ['Bài đã học', vn(t.hoc), 'bài học'], ['Điểm học tập', vn(nay[1]), 'tuần này']]) + '</section>' + App.bangMuc(['tuan', 'truoc', 'nam'].map(function (k) { var o = Object.assign({}, x.diem[k]); o.ht = o.diem; return o; }), ['Tuần này', 'Tuần trước', 'Cả năm']) +
       '<div class="cols wide-left"><section class="hoc-ba"><h2>Kết quả từng môn</h2><div class="table-wrap"><table class="table"><thead><tr><th>Môn</th><th class="num">Đã học</th><th class="num">Đã làm</th><th class="num">Điểm TB</th><th>Nhận xét</th></tr></thead><tbody>' + App.SUBJ_KEYS.map(function (s) { var g = gop(x.mon, s), k = g.d === null ? null : xl(g.d); return '<tr><th scope="row"><span class="dot" style="background:' + App.SUBJ_COLOR[s] + '"></span>' + esc(App.subjShort(s, khoi || 6)) + '</th><td class="num">' + g.hoc + '</td><td class="num">' + g.lam + '</td><td class="num">' + (g.d === null ? '' : '<b>' + so1(g.d) + '</b>') + '</td><td>' + (k ? '<span class="but-do ' + k[1] + '">' + k[0] + '</span>' : '<span class="muted">Chưa làm bài</span>') + '</td></tr>'; }).join('') + '</tbody></table></div></section>' +
       '<section class="card"><h2>Bài còn yếu</h2><div id="hs-yeu"></div></section></div>' +
       '<section class="card"><h2>Điểm học tập mỗi tuần</h2>' + cot(x.tuan.map(function (w) { return { l: gonTuan(w[0]), v: w[1] }; }), 'Điểm học tập theo tuần') + '</section>' +

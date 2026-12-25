@@ -64,7 +64,9 @@
   /* them: { hang, nguoi } khi chơi online, { thang: 5 | 10 | 15 } khi thắng máy */
   async function luuKq(ten, dung, tong, t0, them) {
     if (!tong) return; var c = cauHinh();
-    try { await App.store.create('results', Object.assign({ kind: 'game', title: 'Trò chơi: ' + ten, g: c.g, s: '', score: Math.round(dung / tong * 1000) / 100, correct: dung, count: tong, duration: Math.round((Date.now() - t0) / 1000) }, them || {})); if (App.capNhatPhan) App.capNhatPhan(); } catch (e) { /* không lưu được thì vẫn chơi tiếp */ }
+    var row = Object.assign({ kind: 'game', title: 'Trò chơi: ' + ten, g: c.g, s: '', score: Math.round(dung / tong * 1000) / 100, correct: dung, count: tong, duration: Math.round((Date.now() - t0) / 1000) }, them || {}), gt = App.tinhDiem('results', row).gt;
+    if (!App.isAdmin()) setTimeout(function () { var e = $('[data-gt]'); if (e) { e.hidden = !gt; e.textContent = '+' + gt + ' điểm giải trí'; } else if (gt) U.toast('+' + gt + ' điểm giải trí', 'ok'); }, 0);
+    try { await App.store.create('results', row); if (App.capNhatPhan) App.capNhatPhan(); } catch (e) { /* không lưu được thì vẫn chơi tiếp */ }
   }
   function kyLuc(id, v, thap) { var k = 'bx_kl_' + id, c = null; try { c = localStorage.getItem(k); c = c === null ? null : Number(c); if (v !== undefined && (c === null || (thap ? v < c : v > c))) { localStorage.setItem(k, v); return { moi: c !== null, v: v }; } } catch (e) { /* bỏ qua */ } return { moi: false, v: c }; }
 
@@ -102,12 +104,13 @@
     document.title = 'Trò chơi học tập | Bảng Xanh';
     if (monCo(c.g).indexOf(c.s) < 0) c.s = 'toan';
     function the(x) { return '<a class="tro" href="#trochoi/' + x.id + '" style="--c:' + x.mau + '">' + tranh(x.id) + (x.nhan ? '<em>' + x.nhan + '</em>' : '') + '<span><b>' + x.ten + '</b><small>' + x.mo + '</small></span></a>'; }
-    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Trò chơi</h1><p class="muted">Vừa chơi vừa ôn bài của đúng lớp em. Câu đúng được điểm học tập, thắng online được thêm tới 30 điểm.</p></div></header>' +
+    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Trò chơi</h1><p class="muted">Vừa chơi vừa ôn bài của đúng lớp em. Chơi được <b>điểm giải trí</b>, mỗi trò một cách cộng điểm. <button class="linkish" id="tro-diem">Xem cách cộng điểm</button></p></div></header>' +
       '<nav class="chon-lop" aria-label="Chọn lớp">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) { return '<button class="' + (x === c.g ? 'on' : '') + '" data-g="' + x + '"><span>Lớp </span>' + x + '</button>'; }).join('') + '</nav>' +
       '<div class="chips">' + monCo(c.g).map(function (s) { return '<button class="chip ' + (s === c.s ? 'on' : '') + '" data-s="' + s + '">' + esc(App.subjShort(s, c.g)) + '</button>'; }).join('') + '</div>' +
       '<section><h2 class="muc">Thi đấu online theo môn</h2><p class="muted tro-nhac">Trò nào cũng chơi được với máy. Mở phòng thì có mã 6 số để mời bạn.</p>' + (App.coPhong && App.coPhong() ? '<form class="vao-phong" id="vp"><label for="vp-m">Bạn đã mở phòng? Gõ mã phòng</label><input class="input lg" id="vp-m" inputmode="numeric" maxlength="7" autocomplete="off" placeholder="6 chữ số"><button class="btn primary" type="submit">Vào phòng</button><p class="err" id="vp-e" role="alert"></p></form>' : '') + '<div class="tro-luoi">' + TRO.filter(function (x) { return x.on; }).map(the).join('') + '</div></section>' +
       '<section><h2 class="muc">Chơi một mình</h2><div class="tro-luoi">' + TRO.filter(function (x) { return !x.lop && !x.on; }).map(the).join('') + '</div></section>' +
       '<section><h2 class="muc">Chơi hai đội, chơi cả lớp</h2><p class="muted tro-nhac">Thầy cô chiếu lên màn hình lớn hoặc dùng bảng tương tác.</p><div class="tro-luoi">' + TRO.filter(function (x) { return x.lop; }).map(the).join('') + '</div></section></div>';
+    $('#tro-diem', main).onclick = function () { App.cachTinhDiem(true); };
     var vp = $('#vp', main); if (vp) vp.onsubmit = async function (e) { e.preventDefault(); var b = $('button', vp); b.disabled = true; $('#vp-e').textContent = ''; try { await App.vaoPhong($('#vp-m').value); } catch (er) { $('#vp-e').textContent = er.userMessage || er.message; } b.disabled = false; };
     $$('[data-g]', main).forEach(function (b) { b.onclick = function () { c.g = Number(b.dataset.g); if (monCo(c.g).indexOf(c.s) < 0) c.s = 'toan'; App.rerender(); }; });
     $$('[data-s]', main).forEach(function (b) { b.onclick = function () { c.s = b.dataset.s; $$('[data-s]', main).forEach(function (x) { x.classList.toggle('on', x === b); }); }; });
@@ -120,7 +123,7 @@
     try { await CHOI[t.id]($('#san', main), c, alive, t); } catch (e) { if (alive()) $('#san', main).innerHTML = '<div class="empty">Chưa mở được trò chơi này. Em thử lại sau nhé.</div>'; console.error(e); }
   }
   function ketThuc(san, o) {
-    san.innerHTML = '<section class="kt-tro"><p class="kt-to">' + o.tieude + '</p><p class="kt-so">' + o.so + '</p><p class="muted">' + o.loi + '</p><div class="row-gap"><button class="btn primary lg" id="kt-lai">' + icon('reset') + 'Chơi lại</button><a class="btn ghost lg" href="#trochoi">Chọn trò khác</a></div>' + (o.them || '') + '</section>';
+    san.innerHTML = '<section class="kt-tro"><p class="kt-to">' + o.tieude + '</p><p class="kt-so">' + o.so + '</p><p class="kt-diem" data-gt hidden></p><p class="muted">' + o.loi + '</p><div class="row-gap"><button class="btn primary lg" id="kt-lai">' + icon('reset') + 'Chơi lại</button><a class="btn ghost lg" href="#trochoi">Chọn trò khác</a></div>' + (o.them || '') + '</section>';
     $('#kt-lai', san).onclick = o.lai; if (o.vui) { phaoGiay(san); am('thang'); }
   }
   function thieuCau(san, n, can, loi) { if (n >= can) return false; san.innerHTML = '<div class="empty">' + loi + '<br><a class="btn primary" href="#trochoi">Chọn môn khác</a></div>'; return true; }
@@ -150,7 +153,7 @@
         if (ok) { dung++; nac++; am('dung'); veTT(); if (nac >= 12) return doiMoi(1300, xong, alive); doiMoi(1000, cauMoi, alive); }
         else { sai++; day--; am('sai'); veTT(); $('#n-giup', san).innerHTML = '<div class="explain"><b>' + (k < 0 ? 'Hết giờ.' : 'Chưa đúng.') + ' Đáp án ' + CHU[q.a] + '.</b> ' + fmt(q.e || '') + '</div><button class="btn primary" id="n-tiep">' + (day ? 'Leo tiếp' : 'Xem kết quả') + '</button>'; $('#n-tiep', san).onclick = day ? cauMoi : xong; $('#n-tiep', san).focus(); }
       }
-      function xong() { clearInterval(dong); var kl = kyLuc('nui_' + c.g + c.s, nac); luuKq('Leo đỉnh Fansipan', dung, dung + sai, t0); ketThuc(san, { tieude: nac >= 12 ? 'Em đã cắm cờ trên đỉnh Fansipan!' : 'Hết dây an toàn rồi', so: 'Nấc ' + nac + '/12', loi: 'Đúng ' + dung + ', sai ' + sai + ' câu.' + (kl.moi ? ' Kỉ lục mới của em!' : kl.v ? ' Kỉ lục của em: nấc ' + kl.v + '.' : ''), vui: nac >= 12, lai: batDau }); }
+      function xong() { clearInterval(dong); var kl = kyLuc('nui_' + c.g + c.s, nac); luuKq('Leo đỉnh Fansipan', dung, dung + sai, t0, { thang: nac >= 12 ? 15 : 0 }); ketThuc(san, { tieude: nac >= 12 ? 'Em đã cắm cờ trên đỉnh Fansipan!' : 'Hết dây an toàn rồi', so: 'Nấc ' + nac + '/12', loi: 'Đúng ' + dung + ', sai ' + sai + ' câu.' + (kl.moi ? ' Kỉ lục mới của em!' : kl.v ? ' Kỉ lục của em: nấc ' + kl.v + '.' : ''), vui: nac >= 12, lai: batDau }); }
       dong = setInterval(function () { if (!alive() || !$('#n-dh', san)) return; if (khoa) return; con -= .25; var i = $('#n-dh', san); i.style.width = Math.max(0, Math.min(100, con / 45 * 100)) + '%'; i.classList.toggle('gap', con < 10); if (con <= 0) tra(-1); }, 250);
       don = function () { clearInterval(dong); };
       veTT(); cauMoi();
@@ -216,7 +219,7 @@
           else { khoa = true; doiMoi(1100, function () { [a, d].forEach(function (z) { z.classList.remove('mo'); z.setAttribute('aria-label', 'Thẻ ' + (Number(z.dataset.i) + 1)); }); khoa = false; }, alive); }
         };
       });
-      function het() { var kl = kyLuc('the_' + n, luot, true), giay = Math.round((Date.now() - t0) / 1000); luuKq('Lật thẻ tìm cặp', n, Math.max(n, luot), t0); ketThuc(san, { tieude: luot <= n * 1.6 ? 'Trí nhớ tuyệt vời!' : 'Đã tìm đủ các cặp', so: luot + ' lượt lật', loi: 'Trong ' + U.dur(giay) + '.' + (kl.moi ? ' Kỉ lục mới của em!' : kl.v ? ' Ít lượt nhất: ' + kl.v + '.' : ''), vui: true, lai: batDau, them: '<ul class="cap-ds">' + cap.map(function (x) { return '<li><b>' + fmt(x.o) + '</b><span>' + fmt(x.r) + '</span></li>'; }).join('') + '</ul>' }); }
+      function het() { var kl = kyLuc('the_' + n, luot, true), giay = Math.round((Date.now() - t0) / 1000); luuKq('Lật thẻ tìm cặp', n, Math.max(n, luot), t0, { thang: luot <= n * 1.6 ? 5 : 0 }); ketThuc(san, { tieude: luot <= n * 1.6 ? 'Trí nhớ tuyệt vời!' : 'Đã tìm đủ các cặp', so: luot + ' lượt lật', loi: 'Trong ' + U.dur(giay) + '.' + (kl.moi ? ' Kỉ lục mới của em!' : kl.v ? ' Ít lượt nhất: ' + kl.v + '.' : ''), vui: true, lai: batDau, them: '<ul class="cap-ds">' + cap.map(function (x) { return '<li><b>' + fmt(x.o) + '</b><span>' + fmt(x.r) + '</span></li>'; }).join('') + '</ul>' }); }
     }
     batDau();
   };
@@ -242,7 +245,7 @@
       }
       function noi() { try { var u = new SpeechSynthesisUtterance(w[0]); u.lang = 'en-US'; u.rate = .85; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) { U.toast('Trình duyệt này không đọc được phát âm.', 'warn'); } }
       function doan(ch) { if (het || thu[ch] !== undefined) return; var ok = w[0].indexOf(ch) >= 0; thu[ch] = ok; if (ok) { am(du() ? 'dung' : 'lat'); if (du()) { het = true; dung++; } } else { canh--; am('sai'); if (!canh) het = true; } ve(); }
-      function tiep() { if (v < 5) { v++; moi(); return; } boPhim(); var kl = kyLuc('hoa_' + c.g, dung); luuKq('Bông hoa chữ cái', dung, 6, t0); ketThuc(san, { tieude: dung === 6 ? 'Đoán trúng cả 6 từ!' : dung >= 4 ? 'Vốn từ khá lắm' : 'Ôn thêm từ vựng nhé', so: dung + '/6 từ', loi: 'Từ vựng Tiếng Anh lớp ' + c.g + '.' + (kl.moi ? ' Kỉ lục mới của em!' : ''), vui: dung >= 4, lai: batDau, them: '<ul class="cap-ds">' + tu.map(function (x) { return '<li><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></li>'; }).join('') + '</ul>' }); }
+      function tiep() { if (v < 5) { v++; moi(); return; } boPhim(); var kl = kyLuc('hoa_' + c.g, dung); luuKq('Bông hoa chữ cái', dung, 6, t0, { thang: dung === 6 ? 6 : 0 }); ketThuc(san, { tieude: dung === 6 ? 'Đoán trúng cả 6 từ!' : dung >= 4 ? 'Vốn từ khá lắm' : 'Ôn thêm từ vựng nhé', so: dung + '/6 từ', loi: 'Từ vựng Tiếng Anh lớp ' + c.g + '.' + (kl.moi ? ' Kỉ lục mới của em!' : ''), vui: dung >= 4, lai: batDau, them: '<ul class="cap-ds">' + tu.map(function (x) { return '<li><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></li>'; }).join('') + '</ul>' }); }
       function phim(e) { if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector('.modal-back')) return; var k = e.key.toLowerCase(); if (/^[a-z]$/.test(k)) doan(k); }
       function boPhim() { document.removeEventListener('keydown', phim); }
       boPhim(); document.addEventListener('keydown', phim); don = boPhim; moi();

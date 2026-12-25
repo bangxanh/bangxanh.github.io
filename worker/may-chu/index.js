@@ -14,9 +14,10 @@
    Ghi chú, việc cần làm và sổ lỗi sai không ai ngoài học sinh đọc được. */
 
 import { PhongChoi, SO_CAU, TRO } from './phong.js';
+import { tinhDiem } from './diem.js';
 export { PhongChoi };
 
-const CHINH_SACH = '2026-12d';
+const CHINH_SACH = '2026-12e';
 const PHIEN_NGAY = 60;
 const COLS = ['results', 'progress', 'notes', 'todos', 'badges', 'mistakes'];
 const MAX_ITEMS = 6000;          // số bản ghi tối đa mỗi tài khoản
@@ -37,7 +38,7 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL)`
 ];
 /* Bản 2 của cơ sở dữ liệu: lớp học, thành viên lớp, bảng tổng hợp kết quả */
-const BAN_CSDL = '6';
+const BAN_CSDL = '7';
 const SCHEMA2 = [
   `CREATE TABLE IF NOT EXISTS classes (id TEXT PRIMARY KEY, ten TEXT NOT NULL, grade INTEGER NOT NULL DEFAULT 0, ma TEXT NOT NULL UNIQUE, goc TEXT NOT NULL UNIQUE, owner TEXT NOT NULL, mo INTEGER NOT NULL DEFAULT 1, stt INTEGER NOT NULL DEFAULT 0, created_at INTEGER NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS classes_owner ON classes(owner)`,
@@ -65,7 +66,7 @@ const SCHEMA6 = [
   `CREATE TABLE IF NOT EXISTS phong (id TEXT PRIMARY KEY, class_id TEXT NOT NULL, owner TEXT NOT NULL, loai TEXT NOT NULL, tro TEXT NOT NULL DEFAULT '', ma TEXT NOT NULL, giao TEXT NOT NULL DEFAULT '', ten TEXT NOT NULL, mon TEXT NOT NULL DEFAULT '', grade INTEGER NOT NULL DEFAULT 0, so INTEGER NOT NULL DEFAULT 0, phut INTEGER NOT NULL DEFAULT 0, tt INTEGER NOT NULL DEFAULT 0, at INTEGER NOT NULL, bat_dau INTEGER NOT NULL DEFAULT 0, ket_thuc INTEGER NOT NULL DEFAULT 0, kq TEXT NOT NULL DEFAULT '')`,
   `CREATE INDEX IF NOT EXISTS phong_lop ON phong(class_id, at)`
 ];
-const TH = 2;   // cách tính điểm hiện hành; tài khoản có th nhỏ hơn thì tính lại một lần
+const TH = 3;   // cách tính điểm hiện hành; tài khoản có th nhỏ hơn thì tính lại một lần
 const COT2 = ["boi TEXT NOT NULL DEFAULT ''", 'mk_tam INTEGER NOT NULL DEFAULT 0', 'th INTEGER NOT NULL DEFAULT 0', 'gan INTEGER NOT NULL DEFAULT 0'];
 const MAX_GIAO = 300, MAX_CAU = 100, MAX_DE = 160 * 1024;   // số bài giao mỗi lớp, số câu mỗi đề, dung lượng mỗi đề
 const MAX_LOP = 40, MAX_HS = 100;   // số lớp mỗi giáo viên, số học sinh mỗi lớp
@@ -122,6 +123,7 @@ async function nangCap(env) {
   for (const c of COT2) await cot('users', c);
   await cot('classes', 'dua INTEGER NOT NULL DEFAULT 1');
   await cot('bai_giao', "phong TEXT NOT NULL DEFAULT ''");
+  for (const c of COT_TUAN.slice(3)) await cot('weekly', c + ' INTEGER NOT NULL DEFAULT 0');
   if (await cot('weekly', 'diem INTEGER NOT NULL DEFAULT 0')) await env.DB.prepare('CREATE INDEX IF NOT EXISTS weekly_diem ON weekly(week, diem)').run();
   /* Bạn nào đã đồng ý hiện tên ở bảng xếp hạng chung thì có tên ở bảng đua của lớp; các bạn khác tự bấm tham gia */
   if (await cot('members', 'dua INTEGER NOT NULL DEFAULT 0')) await env.DB.prepare('UPDATE members SET dua = 1 WHERE user_id IN (SELECT id FROM users WHERE show_rank = 1)').run();
@@ -184,23 +186,18 @@ async function layPhien(env, req) {
   u.phien = h; return u;
 }
 
-/* ---------- Phấn (chuyên cần) và điểm học tập ---------- */
+/* ---------- Điểm học tập, điểm giải trí, số phấn: cách tính nằm ở diem.js ---------- */
 function tuan(ms) { const d = new Date(ms + 7 * 3600000), t = (d.getUTCDay() + 6) % 7; d.setUTCDate(d.getUTCDate() - t); return d.toISOString().slice(0, 10); }
-function phan(col, r) {
-  if (col === 'progress') { const k = String(r.key || ''); return k.startsWith('L:') ? 5 : k.startsWith('N:T') ? 30 : k.startsWith('N:') || k.startsWith('D:') ? 10 : 1; }
-  return col === 'results' ? 2 : 0;
-}
-/* Phải giống App.diemBai, App.diemHoc ở site/js/thanh-tich.js */
-function diemHoc(col, r) {
-  if (col === 'progress') return String(r.key || '').startsWith('L:') ? 10 : 0;
-  if (col !== 'results') return 0;
-  const dung = Math.max(0, Math.min(60, Math.floor(Number(r.correct) || 0))), diem = Number(r.score) || 0;
-  if (r.kind === 'game') { const h = Math.floor(Number(r.hang) || 0), n = Math.floor(Number(r.nguoi) || 0); return Math.min(15, dung) + (n >= 2 && h >= 1 ? (h === 1 ? 30 : h === 2 && n > 2 ? 20 : h === 3 && n > 3 ? 12 : 5) : Math.max(0, Math.min(15, Math.floor(Number(r.thang) || 0)))); }
-  return r.kind === 'drill' || r.kind === 'vocab' ? Math.min(20, dung) : Math.min(80, dung * 2 + (diem >= 8 ? 5 : 0)) + (r.giao ? 10 : 0);
-}
-/* Cộng vào bảng tuần: T = { tuần: [phấn, số lượt, điểm] } */
-function congTuan(T, col, r, at) { const p = phan(col, r); if (!p) return; const w = tuan(at), t = T[w] = T[w] || [0, 0, 0]; t[0] += p; t[1]++; t[2] += diemHoc(col, r); }
-const ghiTuan = (env, u, T) => env.DB.prepare("INSERT INTO weekly(user_id, week, grade, xp, n, diem) SELECT ?1, json_extract(value,'$[0]'), ?3, json_extract(value,'$[1]'), json_extract(value,'$[2]'), json_extract(value,'$[3]') FROM json_each(?2) WHERE true ON CONFLICT(user_id, week) DO UPDATE SET xp = MIN(5000, xp + excluded.xp), n = n + excluded.n, diem = MIN(20000, diem + excluded.diem), grade = excluded.grade").bind(u.id, JSON.stringify(Object.keys(T).map((w) => [w].concat(T[w]))), u.grade);
+/* Cột của bảng tuần: phấn, số bản ghi, điểm học tập, điểm giải trí, rồi các con số chi tiết */
+const COT_TUAN = ['xp', 'n', 'diem', 'gt', 'bai', 'choi', 'de', 'bt', 'thang', 'dung', 'lam', 'dde'], TRAN = { xp: 5000, diem: 20000, gt: 20000 };
+const CONG = COT_TUAN.map((c) => 'COALESCE(SUM(w.' + c + '), 0) AS ' + c).join(', ');
+const diemKhong = () => Object.fromEntries(COT_TUAN.map((c) => [c, 0]));
+const layDiem = (x, ca) => { const y = {}; for (const c of COT_TUAN) if (ca || (c !== 'dung' && c !== 'lam')) y[c] = (x && x[c]) || 0; return y; };   // số câu đúng, câu đã làm chỉ mình em và thầy cô thấy
+/* Bốn cách xếp hạng: tổng hợp (ưu tiên điểm học tập), điểm học tập, điểm giải trí, số phấn */
+const XEP = { tong: 'diem DESC, gt DESC, xp DESC', hoc: 'diem DESC, dung DESC', choi: 'gt DESC, thang DESC, choi DESC', phan: 'xp DESC, diem DESC' };
+const xepTheo = (url) => XEP[url.searchParams.get('xep')] || XEP.tong;
+function congTuan(T, col, r, at) { const d = tinhDiem(col, r); if (!d.xp) return; const w = tuan(at), t = T[w] = T[w] || diemKhong(); t.n++; t.diem += d.ht; for (const c of COT_TUAN) if (c !== 'n' && c !== 'diem') t[c] += d[c]; }
+const ghiTuan = (env, u, T) => env.DB.prepare('INSERT INTO weekly(user_id, week, grade, ' + COT_TUAN.join(', ') + ") SELECT ?1, json_extract(value,'$[0]'), ?3, " + COT_TUAN.map((c, i) => "json_extract(value,'$[" + (i + 1) + "]')").join(', ') + ' FROM json_each(?2) WHERE true ON CONFLICT(user_id, week) DO UPDATE SET ' + COT_TUAN.map((c) => c + ' = ' + (TRAN[c] ? 'MIN(' + TRAN[c] + ', ' + c + ' + excluded.' + c + ')' : c + ' + excluded.' + c)).join(', ') + ', grade = excluded.grade').bind(u.id, JSON.stringify(Object.keys(T).map((w) => [w].concat(COT_TUAN.map((c) => T[w][c])))), u.grade);
 /* Ngày đầu năm học (tuần có ngày 1/9) */
 function dauNam(now) { const d = new Date(now + 7 * 3600000), y = d.getUTCMonth() >= 7 ? d.getUTCFullYear() : d.getUTCFullYear() - 1; return tuan(Date.UTC(y, 8, 1)); }
 /* Tính lại điểm, phấn, bảng tổng hợp của một tài khoản cũ, mỗi lần 120 bản ghi; máy gọi lại tới khi xong */
@@ -411,13 +408,14 @@ const TT = {
     return { ok: true };
   },
 
-  /* Bảng xếp hạng: chỉ những bạn đồng ý hiện biệt danh; xếp theo điểm học tập, bằng nhau thì theo phấn */
+  /* Bảng xếp hạng: chỉ những bạn đồng ý hiện biệt danh. xep = tong | hoc | choi | phan; tuan = truoc | nam */
   'GET /v1/xep-hang': async ({ env, u, url }) => {
-    const lop = ktLop(url.searchParams.get('lop')), w = tuan(Date.now() - (url.searchParams.get('tuan') === 'truoc' ? 7 : 0) * 86400000);
-    const q = 'SELECT w.user_id AS id, u.nick, w.grade, w.xp, w.n, w.diem FROM weekly w JOIN users u ON u.id = w.user_id WHERE w.week = ?1 AND u.show_rank = 1 AND u.locked = 0 ' + (lop ? 'AND w.grade = ?2 ' : 'AND ?2 = 0 ') + 'ORDER BY w.diem DESC, w.xp DESC LIMIT 50';
-    const r = await env.DB.prepare(q).bind(w, lop).all();
-    const toi = await env.DB.prepare('SELECT xp, n, diem FROM weekly WHERE user_id = ?1 AND week = ?2').bind(u.id, w).first();
-    return { tuan: w, rows: r.results.map((x, i) => ({ hang: i + 1, nick: x.nick, grade: x.grade, xp: x.xp, n: x.n, diem: x.diem, toi: x.id === u.id })), toi: toi || { xp: 0, n: 0, diem: 0 }, showRank: !!u.show_rank };
+    const lop = ktLop(url.searchParams.get('lop')), ky = url.searchParams.get('tuan'), nam = ky === 'nam', w = nam ? dauNam(Date.now()) : tuan(Date.now() - (ky === 'truoc' ? 7 : 0) * 86400000), dk = nam ? '>=' : '=';
+    const [a, b] = await env.DB.batch([
+      env.DB.prepare('SELECT w.user_id AS id, u.nick, u.grade, ' + CONG + ' FROM weekly w JOIN users u ON u.id = w.user_id WHERE w.week ' + dk + ' ?1 AND u.show_rank = 1 AND u.locked = 0 ' + (lop ? 'AND u.grade = ?2 ' : 'AND ?2 = 0 ') + 'GROUP BY w.user_id ORDER BY ' + xepTheo(url) + ', u.nick LIMIT 50').bind(w, lop),
+      env.DB.prepare('SELECT ' + CONG + ' FROM weekly w WHERE w.user_id = ?1 AND w.week ' + dk + ' ?2').bind(u.id, w)
+    ]);
+    return { tuan: w, rows: a.results.map((x, i) => ({ hang: i + 1, nick: x.nick, grade: x.grade, ...layDiem(x, x.id === u.id), toi: x.id === u.id })), toi: layDiem(b.results[0], true), showRank: !!u.show_rank };
   },
 
   /* ---------- Học sinh và lớp của mình ---------- */
@@ -466,11 +464,11 @@ const TT = {
     if (!l || (l.toi_dua === null && l.owner !== u.id && u.role !== 'admin')) throw new Loi(404, 'Em chưa ở trong lớp này.');
     const thay = l.owner === u.id || u.role === 'admin';   // thầy cô thấy cả lớp, các bạn chỉ thấy ai đã tham gia
     const [a, b] = await env.DB.batch([
-      env.DB.prepare('SELECT m.user_id AS id, u.nick, m.dua, COALESCE(SUM(w.xp), 0) AS xp, COALESCE(SUM(w.n), 0) AS n, COALESCE(SUM(w.diem), 0) AS diem FROM members m JOIN users u ON u.id = m.user_id LEFT JOIN weekly w ON w.user_id = m.user_id AND w.week ' + (nam ? '>=' : '=') + ' ?2 WHERE m.class_id = ?1 AND m.tt = 1 AND u.locked = 0' + (thay ? '' : ' AND m.dua = 1') + ' GROUP BY m.user_id ORDER BY diem DESC, xp DESC, u.nick LIMIT 100').bind(id, w),
-      env.DB.prepare('SELECT COALESCE(SUM(xp), 0) AS xp, COALESCE(SUM(n), 0) AS n, COALESCE(SUM(diem), 0) AS diem FROM weekly WHERE user_id = ?1 AND week ' + (nam ? '>=' : '=') + ' ?2').bind(u.id, w)
-    ]);
-    if (!l.dua && !thay) return { tuan: w, ten: l.ten, tat: true, rows: [], toi: b.results[0] || { xp: 0, n: 0, diem: 0 }, thamGia: !!l.toi_dua };
-    return { tuan: w, ten: l.ten, dangTat: !l.dua || undefined, rows: a.results.map((x, i) => ({ hang: i + 1, id: thay ? x.id : undefined, an: thay && !x.dua ? 1 : undefined, nick: x.nick, xp: x.xp, n: x.n, diem: x.diem, toi: x.id === u.id })), toi: b.results[0] || { xp: 0, n: 0, diem: 0 }, thamGia: !!l.toi_dua };
+      env.DB.prepare('SELECT m.user_id AS id, u.nick, u.th, m.dua, ' + CONG + ' FROM members m JOIN users u ON u.id = m.user_id LEFT JOIN weekly w ON w.user_id = m.user_id AND w.week ' + (nam ? '>=' : '=') + ' ?2 WHERE m.class_id = ?1 AND m.tt = 1 AND u.locked = 0' + (thay ? '' : ' AND m.dua = 1') + ' GROUP BY m.user_id ORDER BY ' + xepTheo(url) + ', u.nick LIMIT 100').bind(id, w),
+      env.DB.prepare('SELECT ' + CONG + ' FROM weekly w WHERE w.user_id = ?1 AND w.week ' + (nam ? '>=' : '=') + ' ?2').bind(u.id, w)
+    ]), toi = layDiem(b.results[0], true);
+    if (!l.dua && !thay) return { tuan: w, ten: l.ten, tat: true, rows: [], toi, thamGia: !!l.toi_dua };
+    return { tuan: w, ten: l.ten, dangTat: !l.dua || undefined, rows: a.results.map((x, i) => ({ hang: i + 1, id: thay ? x.id : undefined, an: thay && !x.dua ? 1 : undefined, cu: thay && x.th < TH ? 1 : undefined, nick: x.nick, ...layDiem(x, thay || x.id === u.id), toi: x.id === u.id })), toi, thamGia: !!l.toi_dua };
   },
 
   /* ---------- Chơi online: mở phòng, hỏi phòng; vào phòng bằng WebSocket ở /v1/choi/vao ---------- */
@@ -658,8 +656,8 @@ const TT = {
   /* ---------- Giáo viên: lớp của mình (quản trị viên xem được mọi lớp) ---------- */
   'GET /v1/gv/lop': async ({ env, u, url }) => {
     const tat = u.role === 'admin' && url.searchParams.get('tat') === '1', w = tuan(Date.now());
-    const r = await env.DB.prepare('SELECT c.*, g.nick AS gv, g.username AS gvu, (SELECT COUNT(*) FROM members m WHERE m.class_id = c.id AND m.tt = 1) AS si, (SELECT COUNT(*) FROM members m WHERE m.class_id = c.id AND m.tt = 0) AS cho, (SELECT COUNT(*) FROM members m JOIN weekly w ON w.user_id = m.user_id AND w.week = ?1 WHERE m.class_id = c.id AND m.tt = 1) AS hoc FROM classes c LEFT JOIN users g ON g.id = c.owner WHERE ' + (tat ? '?2 = ?2' : 'c.owner = ?2') + ' ORDER BY c.created_at DESC LIMIT 200').bind(w, u.id).all();
-    return { lop: r.results.map((l) => ({ ...lopGon(l), si: l.si, cho: l.cho, hoc: l.hoc, gv: l.gv || '(đã xóa)', cuaToi: l.owner === u.id })) };
+    const r = await env.DB.prepare('SELECT c.*, g.nick AS gv, g.username AS gvu, (SELECT COUNT(*) FROM members m WHERE m.class_id = c.id AND m.tt = 1) AS si, (SELECT COUNT(*) FROM members m WHERE m.class_id = c.id AND m.tt = 0) AS cho, (SELECT COUNT(*) FROM members m JOIN weekly w ON w.user_id = m.user_id AND w.week = ?1 WHERE m.class_id = c.id AND m.tt = 1) AS hoc, (SELECT COUNT(*) FROM phong p WHERE p.class_id = c.id AND p.tt < 2 AND p.at > ?3) AS phong FROM classes c LEFT JOIN users g ON g.id = c.owner WHERE ' + (tat ? '?2 = ?2' : 'c.owner = ?2') + ' ORDER BY c.created_at DESC LIMIT 200').bind(w, u.id, Date.now() - 7 * 3600000).all();
+    return { lop: r.results.map((l) => ({ ...lopGon(l), si: l.si, cho: l.cho, hoc: l.hoc, phong: l.phong, gv: l.gv || '(đã xóa)', cuaToi: l.owner === u.id })) };
   },
   'POST /v1/gv/lop': async ({ env, u, b }) => {
     if (b.viec === 'tao') {
@@ -683,12 +681,12 @@ const TT = {
     const l = await lopCua(env, u, url.searchParams.get('lop')), now = Date.now(), w = tuan(now), w1 = tuan(now - 7 * 86400000);
     const [a, b, c] = await env.DB.batch([
       env.DB.prepare('SELECT u.id, u.username, u.nick, u.grade, u.locked, u.boi, u.mk_tam, u.th, u.last_login, u.gan, m.ten, m.tt, m.at FROM members m JOIN users u ON u.id = m.user_id WHERE m.class_id = ?1').bind(l.id),
-      env.DB.prepare('SELECT w.user_id AS id, w.week, w.xp, w.n, w.diem FROM members m JOIN weekly w ON w.user_id = m.user_id WHERE m.class_id = ?1 AND m.tt = 1 AND w.week >= ?2').bind(l.id, tuan(now - 49 * 86400000)),
+      env.DB.prepare('SELECT w.user_id AS id, w.week, w.xp, w.n, w.diem, w.gt FROM members m JOIN weekly w ON w.user_id = m.user_id WHERE m.class_id = ?1 AND m.tt = 1 AND w.week >= ?2').bind(l.id, tuan(now - 49 * 86400000)),
       env.DB.prepare('SELECT t.* FROM members m JOIN tong t ON t.user_id = m.user_id WHERE m.class_id = ?1 AND m.tt = 1').bind(l.id)
     ]);
     const key = await khoaDuLieu(K, 'lop:' + l.id), M = new Map(), tuanLop = {};
-    for (const x of a.results) M.set(x.id, { id: x.id, username: x.username, nick: x.nick, ten: await moTen(key, l.id, x.id, x.ten), grade: x.grade, locked: !!x.locked, cho: x.tt === 0, vao: x.at, tuTao: !!x.boi && x.boi === l.owner, mkTam: !!x.mk_tam, chuaTinh: x.tt === 1 && x.th < TH, gan: x.tt === 1 ? Math.max(x.last_login, x.gan) : 0, tuan: [0, 0, 0], truoc: [0, 0, 0], mon: {} });
-    for (const x of b.results) { const h = M.get(x.id); if (!h) continue; if (x.week === w) h.tuan = [x.xp, x.n, x.diem]; else if (x.week === w1) h.truoc = [x.xp, x.n, x.diem]; const t = tuanLop[x.week] = tuanLop[x.week] || [0, 0, 0]; t[0]++; t[1] += x.n; t[2] += x.diem; }
+    for (const x of a.results) M.set(x.id, { id: x.id, username: x.username, nick: x.nick, ten: await moTen(key, l.id, x.id, x.ten), grade: x.grade, locked: !!x.locked, cho: x.tt === 0, vao: x.at, tuTao: !!x.boi && x.boi === l.owner, mkTam: !!x.mk_tam, chuaTinh: x.tt === 1 && x.th < TH, gan: x.tt === 1 ? Math.max(x.last_login, x.gan) : 0, tuan: [0, 0, 0, 0], truoc: [0, 0, 0, 0], mon: {} });
+    for (const x of b.results) { const h = M.get(x.id); if (!h) continue; if (x.week === w) h.tuan = [x.xp, x.n, x.diem, x.gt]; else if (x.week === w1) h.truoc = [x.xp, x.n, x.diem, x.gt]; const t = tuanLop[x.week] = tuanLop[x.week] || [0, 0, 0]; t[0]++; t[1] += x.n; t[2] += x.diem; }
     for (const x of c.results) { const h = M.get(x.user_id); if (h) h.mon[x.mon || 'khac'] = [x.lam, x.sd, Math.round(x.td * 100) / 100, x.hoc]; }
     const T = []; for (let i = 7; i >= 0; i--) { const k = tuan(now - i * 7 * 86400000); T.push([k].concat(tuanLop[k] || [0, 0, 0])); }
     return { lop: { ...lopGon(l), cuaToi: l.owner === u.id }, hs: [...M.values()], tuan: T };
@@ -700,10 +698,10 @@ const TT = {
   'GET /v1/gv/mot': async ({ env, u, url, K }) => {
     const { l, x } = await hsCua(env, u, url.searchParams.get('lop'), url.searchParams.get('id'));
     if (x.tt !== 1) throw new Loi(403, 'Học sinh chưa nhận lời mời vào lớp nên thầy cô chưa xem được kết quả.');
-    const [a, b] = await env.DB.batch([env.DB.prepare('SELECT * FROM tong WHERE user_id = ?1').bind(x.id), env.DB.prepare('SELECT week, xp, n, diem FROM weekly WHERE user_id = ?1 ORDER BY week DESC LIMIT 12').bind(x.id)]);
+    const [a, b, c] = await env.DB.batch([env.DB.prepare('SELECT * FROM tong WHERE user_id = ?1').bind(x.id), env.DB.prepare('SELECT * FROM weekly WHERE user_id = ?1 ORDER BY week DESC LIMIT 12').bind(x.id), env.DB.prepare('SELECT ' + CONG + ' FROM weekly w WHERE w.user_id = ?1 AND w.week >= ?2').bind(x.id, dauNam(Date.now()))]);
     const mon = {}; for (const t of a.results) mon[t.mon || 'khac'] = [t.lam, t.sd, Math.round(t.td * 100) / 100, t.hoc];
-    const W = {}; for (const t of b.results) W[t.week] = t; const now = Date.now(), T = []; for (let i = 11; i >= 0; i--) { const k = tuan(now - i * 7 * 86400000); T.push([k, W[k] ? W[k].diem : 0, W[k] ? W[k].n : 0, W[k] ? W[k].xp : 0]); }
-    return { lop: lopGon(l), hs: { id: x.id, username: x.username, nick: x.nick, ten: await moTen(await khoaDuLieu(K, 'lop:' + l.id), l.id, x.id, x.ten_ma), grade: x.grade, locked: !!x.locked, tuTao: !!x.boi && x.boi === l.owner, mkTam: !!x.mk_tam, vao: x.vao, gan: Math.max(x.last_login, x.gan) }, mon, tuan: T };
+    const W = {}; for (const t of b.results) W[t.week] = t; const now = Date.now(), T = []; for (let i = 11; i >= 0; i--) { const k = tuan(now - i * 7 * 86400000); T.push([k, W[k] ? W[k].diem : 0, W[k] ? W[k].n : 0, W[k] ? W[k].xp : 0, W[k] ? W[k].gt : 0]); }
+    return { diem: { tuan: layDiem(W[tuan(now)], true), truoc: layDiem(W[tuan(now - 7 * 86400000)], true), nam: layDiem(c.results[0], true) }, lop: lopGon(l), hs: { id: x.id, username: x.username, nick: x.nick, ten: await moTen(await khoaDuLieu(K, 'lop:' + l.id), l.id, x.id, x.ten_ma), grade: x.grade, locked: !!x.locked, tuTao: !!x.boi && x.boi === l.owner, mkTam: !!x.mk_tam, vao: x.vao, gan: Math.max(x.last_login, x.gan) }, mon, tuan: T };
   },
   /* Bài đã làm, bài đã học của một học sinh trong lớp; không gửi ghi chú, việc cần làm, sổ lỗi sai */
   'GET /v1/gv/bai-lam': async ({ env, u, url, K }) => {
