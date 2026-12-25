@@ -21,6 +21,9 @@
 - `site/js/app.js`: khung trang, điều hướng. `trang-chu.js`: trang chủ, tìm kiếm, chia sẻ. `lessons.js`: bài học, tài liệu in, sổ lỗi sai. `quiz.js`: làm bài, chấm điểm. `thanh-tich.js`: phấn, học bạ, hoa thưởng, xếp hạng. `tai-khoan.js`: đăng nhập, hồ sơ, quản lí. `store.js`: lưu dữ liệu trên máy và đồng bộ tài khoản.
 - `site/js/tao-de.js`: màn hình tạo đề, in đề, đề đã lưu. `de-thi.js`: trộn mã, đáp án, xuất Word/Excel, đường dẫn giao bài. `tron-word.js`: trộn thẳng tệp .docx. `van-phong.js`: đọc, ghi .docx/.xlsx/.zip. `sinh-toan.js`: câu Toán 12 tự đổi số liệu (kiểm tra bằng `node scripts/thu-sinh-toan.js 600`). `tro-choi.js`: bảy trò chơi.
 - `site/js/lop-hoc.js`: lớp học và sổ lớp của giáo viên, vào lớp bằng mã, trang quản trị.
+- `site/js/giao-bai.js`: giao đề, bài học, nhiệm vụ cho lớp; bảng tiến độ; bài được giao của học sinh. `nhiem-vu.js`: nhiệm vụ hằng ngày, hằng tuần, bảng đua. `de-moi.js`: đề mới mỗi ngày.
+- `site/js/cong-thuc.js`: hiển thị và xuất Word công thức toán. `sinh-toan-2.js`: 127 mẫu Toán lớp 1–11 tự đổi số. `nam-moi.js`: giao diện năm mới (tự bật, tự tắt theo ngày).
+- `site/js/tro-choi.js`: khu trò chơi. `choi-online.js`: đua thuyền rồng, cờ ca-rô, ô ăn quan, đúng hay sai 60 giây. `luat-co.js`: luật và máy chơi của ca-rô, ô ăn quan. Phòng chơi online nằm ở `worker/may-chu/phong.js` (Durable Object, tự xóa sau 2 giờ không ai chơi).
 - `site/css/app.css`: kiểu dáng. `site/config.js`: địa chỉ các máy chủ.
 - `scripts/build-lessons.js`, `scripts/build-seo.js`, `scripts/trang-tinh.js`: dựng dữ liệu bài học, các trang cho Google, trang giới thiệu, chính sách, tờ rơi, mã QR.
 
@@ -32,4 +35,12 @@ Sửa tệp trong `site/js` hoặc `site/css` thì tăng số phiên bản `?v=`
 node scripts/build-lessons.js noi-dung/bai site
 node scripts/build-seo.js site
 cd site && python3 -m http.server 8080
+```
+
+## Kiểm tra trước khi đẩy
+
+```
+node scripts/thu-sinh-toan.js 600      # mẫu Toán 12
+node scripts/thu-sinh-toan-2.js        # mẫu Toán 1–11
+node scripts/thu-luat-co.js            # luật ca-rô, ô ăn quan
 ```
