@@ -1151,3 +1151,4 @@ body[data-trang=taode] .ai-fab,body[data-trang=trochoi] .ai-fab,body[data-trang=
 .fig img{cursor:zoom-in} .hinh-to{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;background:rgba(8,18,13,.92);cursor:zoom-out} .hinh-to img{width:min(96vw,150vh);max-height:86vh;object-fit:contain;background:#fff;border-radius:12px} .hinh-to p{margin:0;color:#f4f1e6;text-align:center;max-width:70ch}
 @media (max-width:760px) and (orientation:portrait){.hinh-to{padding:0} .hinh-to img{width:min(82vh,185vw);max-width:none;max-height:none;transform:rotate(90deg)} .hinh-to p{display:none}}
 @media print{.hinh-to{display:none}}
+@media (min-width:761px){.co-nm .bang-ngay{max-width:46%}} @media (min-width:761px) and (max-width:1180px){.co-nm .bang-ngay{font-size:1.15rem} .co-nm .bang-bai{font-size:2.3rem} .co-nm .bang-lop{gap:8px} .co-nm .bang-lop button{width:46px;height:46px;font-size:1.4rem}}
