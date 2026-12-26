@@ -107,6 +107,8 @@
     function vaiToi() { var n = V.ds.find(function (x) { return x.so === V.so; }) || {}; V.ghe = n.ghe === 0 || n.ghe === 1 ? n.ghe : -1; V.toi = V.ghe < 0 ? 0 : V.ghe === V.dau ? 1 : 2; }
   }
 
+  App.KhungCo = khungCo;
+
   /* ===== Cờ ca-rô ===== */
   var N = L.Caro.N;
   K.CHOI['ca-ro'] = function (san, c, alive) {
@@ -154,9 +156,11 @@
     });
   };
 
+  /* Thêm câu đúng sai tự sinh của các bài trong lớp */
+  function cauSinh(data) { var ra = []; if (App.Sinh) App.mauTheo(App.Lessons.flat(data).map(function (x) { return { id: x.l.id }; }), Math.random).forEach(function (m) { if (m.t !== 'tf') return; for (var i = 0; i < 3; i++) { var q = App.Sinh.dung(m.m, 1 + Math.floor(Math.random() * 99998), m.b); if (q) ra.push(q); } }); return ra; }
   /* ===== Đúng hay sai, 60 giây ===== */
   K.CHOI['dung-sai'] = async function (san, c, alive) {
-    var data = await App.Lessons.load(c.g, c.s), ds = []; App.Lessons.allQuestions(data).forEach(function (q) { if (q.t !== 'tf' || q.img || /(xét tính|đúng hay sai|đúng, sai|mệnh đề nào|phát biểu nào)/i.test(q.q) === false && q.q.length > 90) return; var chung = /^(đúng hay sai|xét tính đúng,? ?sai|các (câu|phát biểu) sau đúng hay sai)[^,]{0,25}[?:.]?$/i.test(q.q.trim()); q.o.forEach(function (o, i) { if (o.length <= 130 && typeof q.a[i] === 'boolean') ds.push({ de: chung ? '' : q.q, q: o, a: q.a[i], e: q.e }); }); });
+    var data = await App.Lessons.load(c.g, c.s), ds = []; App.Lessons.allQuestions(data).concat(cauSinh(data)).forEach(function (q) { if (q.t !== 'tf' || q.img || /(xét tính|đúng hay sai|đúng, sai|mệnh đề nào|phát biểu nào)/i.test(q.q) === false && q.q.length > 90) return; var chung = /^(đúng hay sai|xét tính đúng,? ?sai|các (câu|phát biểu) sau đúng hay sai)[^,]{0,25}[?:.]?$/i.test(q.q.trim()); q.o.forEach(function (o, i) { if (o.length <= 130 && typeof q.a[i] === 'boolean') ds.push({ de: chung ? '' : q.q, q: o, a: q.a[i], e: q.e }); }); });
     if (!alive()) return; if (K.thieuCau(san, ds.length, 20, 'Môn này chưa đủ câu đúng sai.')) return; U.mon(c.s);
     function mo() { var kl = K.kyLuc('ds_' + c.g + c.s); san.innerHTML = '<section class="kt-tro"><p class="kt-to">60 giây, bao nhiêu câu đúng?</p><p class="muted">Đọc nhanh rồi bấm Đúng hoặc Sai (phím ← và →). Đúng liền 5 câu được thêm 3 giây. Sai thì mất 3 giây.' + (kl.v ? ' Kỉ lục của em: ' + kl.v + ' câu.' : '') + '</p><button class="btn primary lg" id="ds-bd">' + icon('play') + 'Bắt đầu</button></section>'; $('#ds-bd', san).onclick = choi; }
     function choi() {
@@ -172,7 +176,7 @@
   };
 
   /* ---------- Vào phòng bằng mã: #phong/123456 ---------- */
-  function duong(tro) { return { caro: 'ca-ro', anquan: 'o-an-quan' }[tro] || (App.troCuaMa || {})[tro] || 'dua-thuyen'; }
+  function duong(tro) { return { caro: 'ca-ro', anquan: 'o-an-quan', colat: 'co-lat', bonquan: 'bon-quan', covua: 'co-vua' }[tro] || (App.troCuaMa || {})[tro] || 'dua-thuyen'; }
   App.vaoPhong = async function (ma) { ma = String(ma || '').replace(/\D/g, ''); if (ma.length !== 6) throw loiND('Mã phòng gồm 6 chữ số.'); var j = await hoi('GET', '/v1/choi/phong?ma=' + ma); App.S.vaoPhong = ma; var toi = 'trochoi/' + duong(j.tro); if (location.hash === '#' + toi) App.rerender(); else App.go(toi); };
   App.coPhong = coMang;
   App.views.phong = async function (main, alive) {

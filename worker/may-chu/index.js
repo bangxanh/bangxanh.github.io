@@ -819,16 +819,19 @@ const TT = {
 /* ---------- Phòng ---------- */
 async function moPhong(env, d) { for (let i = 0; i < 6; i++) { const ma = String(100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000)); if (await env.PHONG.get(env.PHONG.idFromName(ma)).tao({ ...d, ma })) return ma; } throw new Loi(503, 'Chưa mở được phòng. Em thử lại nhé.'); }
 const giayTro = (tro, g) => { g = Math.floor(Number(g) || 0); return TRO[tro] === 3 ? Math.max(30, Math.min(180, g || 60)) : Math.max(10, Math.min(90, g || 20)); };
+/* Dữ liệu để vẽ hình kèm câu hỏi: tên hình và vài con số, vài chữ ngắn */
+function hinhTro(x) { if (!x || typeof x !== 'object' || !/^[a-z]{2,8}$/.test(String(x.h || ''))) return undefined; const y = { h: x.h }; for (const k of ['a', 'b', 'c', 'n', 'min', 'max', 'buoc']) if (typeof x[k] === 'number' && Number.isFinite(x[k]) && Math.abs(x[k]) < 1e6) y[k] = x[k]; for (const k of ['s', 'dv']) if (typeof x[k] === 'string') y[k] = chuGon(x[k], 40); return y; }
 /* Câu hỏi của trò chơi: mỗi dạng có đáp án riêng, máy chủ giữ đáp án và chấm (xem cham.js) */
 function ktCauTro(tro, ds, mon) {
   if (TRO[tro] === 2) return []; const loi = () => { throw new Loi(400, 'Bộ câu hỏi của trò chơi chưa hợp lệ.'); }, so = (x) => typeof x === 'number' && Number.isFinite(x) && Math.abs(x) < 1e9;
   if (!Array.isArray(ds) || ds.length < 3) throw new Loi(400, 'Cần ít nhất 3 câu hỏi.'); if (JSON.stringify(ds).length > 220000) throw new Loi(413, 'Bộ câu hỏi quá dài.');
   return ds.slice(0, SO_CAU).map((q) => {
-    if (!q || typeof q !== 'object') loi(); if (!q.t || q.t === 'mc') { const y = ktCauHoi([{ ...q, t: 'mc' }])[0]; return { ...y, s: MON.includes(q.s) ? q.s : MON.includes(mon) ? mon : '' }; }
+    if (!q || typeof q !== 'object') loi(); if (!q.t || q.t === 'mc') { const y = ktCauHoi([{ ...q, t: 'mc' }])[0], x = hinhTro(q.x); return { ...y, ...(x ? { x } : {}), s: MON.includes(q.s) ? q.s : MON.includes(mon) ? mon : '' }; }
     const y = { t: q.t, q: chuGon(q.q, 600), e: chuGon(q.e, 1500) || undefined, s: MON.includes(q.s) ? q.s : '' }, ch = (a, n) => (Array.isArray(a) ? a : loi()).slice(0, n).map((x) => chuGon(x, 160)), idx = (a, n, m) => Array.isArray(a) && a.length === n && a.every((v) => Number.isInteger(v) && v >= 0 && v < m);
     if (q.t === 'xep' || q.t === 'cau') { y.o = ch(q.o, 12); if (y.o.length < 3 || !idx(q.a, y.o.length, y.o.length)) loi(); y.a = q.a; if (Array.isArray(q.nh)) y.nh = q.nh.slice(0, 6).filter((a) => idx(a, y.o.length, y.o.length)); }
     else if (q.t === 'loai') { y.o = ch(q.o, 10); y.r = ch(q.r, 6); if (y.o.length < 2 || y.r.length < 2 || !idx(q.a, y.o.length, y.r.length)) loi(); y.a = q.a; }
-    else if (q.t === 'he') { y.o = ch(q.o, 6); if (!Array.isArray(q.a) || q.a.length !== y.o.length || !q.a.every((v) => Number.isInteger(v) && v > 0 && v < 100)) loi(); y.a = q.a; y.x = { v: Math.max(1, Math.min(5, Math.floor(Number(q.x && q.x.v) || 1))) }; }
+    else if (q.t === 'he') { y.o = ch(q.o, 6); if (!Array.isArray(q.a) || q.a.length !== y.o.length || !q.a.every((v) => Number.isInteger(v) && v > 0 && v < 100)) loi(); y.a = q.a; y.x = { v: Math.max(1, Math.min(5, Math.floor(Number(q.x && q.x.v) || 1))), ct: q.x && q.x.ct ? 1 : undefined }; }
+    else if (q.t === 'gan') { y.x = hinhTro(q.x); if (!y.x || !so(q.a) || !so(q.r1) || !so(q.r2) || q.r2 <= q.r1 || !so(y.x.min) || !so(y.x.max) || y.x.max <= y.x.min) loi(); y.a = q.a; y.r1 = q.r1; y.r2 = q.r2; }
     else if (q.t === 'so') { if (!so(q.a)) loi(); y.a = q.a; if (so(q.ss)) y.ss = q.ss; }
     else if (q.t === 'chu') { y.a = [].concat(q.a).slice(0, 4).map((x) => chuGon(x, 60)).filter(Boolean); if (!y.a.length) loi(); y.o = Array.isArray(q.o) ? ch(q.o, 14) : undefined; }
     else if (q.t === 'diem') { if (!Array.isArray(q.a) || q.a.length !== 2 || !q.a.every(so) || !so(q.r1) || !so(q.r2) || q.r2 <= q.r1) loi(); y.a = q.a; y.r1 = q.r1; y.r2 = q.r2; y.x = { b: q.x && q.x.b === 'tg' ? 'tg' : 'vn' }; }

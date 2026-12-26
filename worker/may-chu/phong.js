@@ -8,7 +8,8 @@ import { DurableObject } from 'cloudflare:workers';
 import { chamCau } from './cham.js';
 
 const CHO_XOA = 2 * 3600000, XEM_KQ = 5000, MAX_NGUOI = 60, SO_CAU = 80;
-const TRO = { thuyen: 1, chuong: 1, moc: 1, bando: 1, phao: 1, canbang: 1, phanloai: 1, noi: 1, tucngu: 1, tinhnham: 3, xepchu: 3, caro: 2, anquan: 2, lamde: 4 };
+const TRO = { thuyen: 1, chuong: 1, moc: 1, bando: 1, phao: 1, canbang: 1, phanloai: 1, noi: 1, tucngu: 1, tinhnham: 3, xepchu: 3, caro: 2, anquan: 2, lamde: 4,
+  dem: 1, dongho: 1, phanso: 1, dogoc: 1, dayso: 1, nghetu: 1, noitu: 1, xepcau: 1, batloi: 1, doannam: 1, conuoc: 1, thudo: 1, chuoi: 1, congthuc: 1, nguyento: 1, donbay: 1, guong: 1, nuocrut: 3, sosanh: 3, vuatv: 3, colat: 2, bonquan: 2, covua: 2 };
 /* Tên hiện trong phòng: bỏ kí tự lạ, chặn vài từ tục hay gặp */
 const TUC = /(^|[^a-zà-ỹ])(đm|dm|đkm|vcl|vkl|vl|cc|cl|cặc|cak|lồn|lon|buồi|địt|đjt|dit|đéo|deo me|đĩ|fuck|shit|bitch|sex)(?![a-zà-ỹ])/i;
 export function tenChoi(s) { const t = String(s || '').normalize('NFC').replace(/[\u0000-\u001f\u007f<>"&\u200b-\u200f\u202a-\u202e]/g, '').replace(/\s+/g, ' ').trim().slice(0, 18); return !t || TUC.test(t) || /\d{8,}/.test(t) ? '' : t; }
@@ -104,7 +105,7 @@ export class PhongChoi extends DurableObject {
       await this.luu(); await this.hen('don', CHO_XOA); this.phat({ k: 'moi', van: P.van, dau: P.dau, luot: P.luot, tt: P.tt, ds: this.ds() }); return;
     }
     if (d.k === 'nuoc' && L === 2 && P.tt === 'choi') {
-      if (n.ghe !== P.luot || d.i !== P.nuoc.length || !Number.isInteger(d.n) || d.n < 0 || d.n > 168 || P.nuoc.length > 400) { ws.send(JSON.stringify(this.toan(a.id))); return; }
+      if (n.ghe !== P.luot || d.i !== P.nuoc.length || !Number.isInteger(d.n) || d.n < 0 || d.n > 4095 || P.nuoc.length > 400) { ws.send(JSON.stringify(this.toan(a.id))); return; }
       P.nuoc.push(d.n); P.luot = 1 - P.luot; if (d.het) { P.tt = 'het'; if (d.het === 1 || d.het === 2) P.thang[P.dau === 0 ? d.het - 1 : 2 - d.het]++; }
       await this.luu(); this.phat({ k: 'nuoc', n: d.n, i: P.nuoc.length - 1, luot: P.luot, tt: P.tt, thang: P.thang }); return;
     }
@@ -123,7 +124,7 @@ export class PhongChoi extends DurableObject {
     for (const [id, x] of Object.entries(P.nguoi)) if (x.tl && x.tl.c === P.cau) tl[id] = x.tl;
     for (const w of this.ctx.getWebSockets()) { const a = w.deserializeAttachment(); if (a && a.tl && a.tl.c === P.cau) tl[a.id] = a.tl; }
     P.them = {}; P.cuu = 0; const con = Object.entries(P.nguoi).filter(([, x]) => !x.xem && x.ra === undefined), sai = [];
-    for (const [id, x] of con) { const t = tl[id], f = t ? chamCau(q, t.a) : 0, d = Math.round(f * (100 + 100 * (t ? t.con : 0) / tong)); x.diem += d; if (f >= (q.t === 'diem' || q.t === 'ban' ? 0.5 : 1)) x.dung++; if (f < 1) sai.push(x); P.them[x.so] = [t ? t.a : null, d, f]; }
+    for (const [id, x] of con) { const t = tl[id], f = t ? chamCau(q, t.a) : 0, d = Math.round(f * (100 + 100 * (t ? t.con : 0) / tong)); x.diem += d; if (f >= (/^(diem|ban|gan)$/.test(q.t) ? 0.5 : 1)) x.dung++; if (f < 1) sai.push(x); P.them[x.so] = [t ? t.a : null, d, f]; }
     /* Đấu loại: sai thì dừng; cả phòng cùng sai thì được cứu; còn một người thì kết thúc */
     if (P.tro === 'chuong') { if (sai.length === con.length) P.cuu = 1; else for (const x of sai) x.ra = P.cau + 1; const tru = con.length - (P.cuu ? 0 : sai.length); if (tru <= 1 && Object.values(P.nguoi).filter((x) => !x.xem).length > 1) P.xong = 1; }
     P.tt = 'kq'; await this.luu(); await this.hen('kq', XEM_KQ + (q.t === 'mc' || !q.t ? 0 : 2500)); this.phat(this.kqGui());

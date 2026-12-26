@@ -29,8 +29,8 @@ const { tinhDiem: T, GAME } = require('../site/js/diem.js');
   ['progress', { key: 'L:8-toan-bai-1' }, 0, 0, 1, 'bai'], ['progress', { key: 'D:2026-12-26' }, 0, 0, 1], ['progress', { key: 'N:2026-12-26:cau' }, 0, 0, 2], ['progress', { key: 'N:T2026-12-21:cau' }, 0, 0, 5], ['notes', { x: 1 }, 0, 0, 0]
 ].forEach((v) => { const d = T(v[0], v[1]); kt(JSON.stringify(v[1]), d.ht === v[2] && d.gt === v[3] && d.xp === v[4] && (!v[5] || d[v[5]] === 1) && d.bai + d.choi + d.de + d.bt <= 1, d); });
 /* Tên trò trong bảng cộng điểm phải khớp các trò có lưu kết quả */
-const tro = fs.readFileSync(path.join(G, 'site/js/tro-choi.js'), 'utf8'), ten = [...tro.matchAll(/\{ id: '([\w-]+)', ten: '([^']+)'[^}]*\}/g)].filter((m) => !/lop: 1/.test(m[0])).map((m) => m[2]);
-kt('đủ trò chơi', ten.length >= 18 && ten.every((t) => GAME[t]) && Object.keys(GAME).every((t) => ten.includes(t)), ten.filter((t) => !GAME[t]).concat(Object.keys(GAME).filter((t) => !ten.includes(t))));
+const tro = fs.readFileSync(path.join(G, 'site/js/tro-choi.js'), 'utf8'), ten = [...tro.matchAll(/\{ id: '([\w-]+)', tu: \d+, den: \d+, m: '\w+', ten: '([^']+)'[^}]*\}/g)].filter((m) => !/lop: 1/.test(m[0])).map((m) => m[2]);
+kt('đủ trò chơi', ten.length === 43 && ten.every((t) => GAME[t]) && Object.keys(GAME).every((t) => ten.includes(t)), ten.filter((t) => !GAME[t]).concat(Object.keys(GAME).filter((t) => !ten.includes(t))));
 /* Dữ liệu xấu không làm hỏng phép cộng */
 for (const x of [{}, { correct: 'a', score: null }, { kind: 'game', hang: -3, nguoi: 1e9, correct: 1e9 }, { correct: -5, count: -1 }]) { const d = T('results', x); kt('dữ liệu xấu ' + JSON.stringify(x), Object.values(d).every((v) => Number.isInteger(v) && v >= 0 && v <= 200), d); }
 console.log('Đã kiểm ' + n + ' mục, sai ' + sai); process.exit(sai ? 1 : 0);

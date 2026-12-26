@@ -10,6 +10,7 @@ function chamCau(q, a) {
     case 'chu': return typeof a === 'string' && [].concat(q.a).some(function (x) { return chu(x) === chu(a); }) ? 1 : 0;
     case 'diem': if (!ds(a, 2)) return 0; d = Math.hypot(a[0] - q.a[0], a[1] - q.a[1]); return d <= q.r1 ? 1 : d >= q.r2 ? 0 : Math.round((1 - (d - q.r1) / (q.r2 - q.r1)) * 100) / 100;
     case 'ban': if (!Number.isFinite(a) || a < 0 || a > 90) return 0; d = Math.abs(q.x.v * q.x.v * Math.sin(2 * a * Math.PI / 180) / q.x.g - q.x.d) / q.x.d; return d <= 0.02 ? 1 : d >= 0.3 ? 0 : Math.round((1 - (d - 0.02) / 0.28) * 100) / 100;
+    case 'gan': if (!Number.isFinite(a)) return 0; d = Math.abs(a - q.a); return d <= q.r1 ? 1 : d >= q.r2 ? 0 : Math.round((1 - (d - q.r1) / (q.r2 - q.r1)) * 100) / 100;
     default: return Number.isInteger(a) && a === q.a ? 1 : 0;
   }
 }

@@ -4,27 +4,52 @@
   var App = window.App, U = window.UI, D = App.D, esc = U.esc, fmt = U.fmt, icon = U.icon, $ = U.$, $$ = U.$$;
   var CHU = ['A', 'B', 'C', 'D'];
   var TRO = [
-    { id: 'dua-thuyen', ten: 'Đua thuyền rồng', mo: 'Trả lời đúng và nhanh để thuyền lướt lên trước. Đua online tới 45 bạn, hoặc đua với máy.', mon: 1, on: 1, nhan: 'Mọi môn', mau: '#0b7f8f' },
-    { id: 'rung-chuong', ten: 'Rung chuông vàng', mo: 'Trả lời sai là dừng cuộc chơi. Ai trụ lại cuối cùng thì rung chuông vàng.', mon: 1, on: 1, nhan: 'Mọi môn', mau: '#a8761a' },
-    { id: 'dau-tinh-nham', ten: 'Đấu tính nhẩm', mo: 'Cùng một loạt phép tính, ai đúng nhiều hơn thì thắng. Mỗi lớp một độ khó.', on: 1, nhan: 'Toán', mau: '#3d63b8' },
-    { id: 'xep-chu', ten: 'Xếp chữ thành từ', mo: 'Nhìn nghĩa, xếp các chữ cái thành từ tiếng Anh đúng với bài đang học.', on: 1, nhan: 'Tiếng Anh', mau: '#a8407c' },
-    { id: 'tuc-ngu', ten: 'Xếp câu tục ngữ', mo: 'Ghép các mảnh thành câu tục ngữ, ca dao đúng.', on: 1, nhan: 'Ngữ văn', mau: '#b5522d' },
-    { id: 'ai-viet', ten: 'Ai viết tác phẩm này?', mo: 'Nối tác phẩm với tác giả, từ Dế Mèn tới Truyện Kiều.', on: 1, nhan: 'Ngữ văn', mau: '#8a3f5c' },
-    { id: 'dong-thoi-gian', ten: 'Dòng thời gian', mo: 'Xếp các sự kiện lịch sử từ sớm nhất đến muộn nhất.', on: 1, nhan: 'Lịch sử', mau: '#8a5a2b' },
-    { id: 'ban-do', ten: 'Tìm trên bản đồ', mo: 'Bấm đúng chỗ trên bản đồ Việt Nam và thế giới. Càng gần càng nhiều điểm.', on: 1, nhan: 'Địa lí', mau: '#2d7d6b' },
-    { id: 'ban-dich', ten: 'Bắn trúng đích', mo: 'Chọn góc bắn để đạn rơi đúng cờ, theo đúng chuyển động ném xiên.', on: 1, nhan: 'Vật lí', mau: '#4d5f6e' },
-    { id: 'can-bang', ten: 'Cân bằng phương trình', mo: 'Tìm hệ số đúng cho phương trình hóa học, từ lớp 8 đến lớp 12.', on: 1, nhan: 'Hóa học', mau: '#6a4fa3' },
-    { id: 'phan-nhom', ten: 'Phân nhóm sinh vật', mo: 'Xếp con vật, cây cối, bộ phận cơ thể, món ăn vào đúng nhóm.', on: 1, nhan: 'Sinh học', mau: '#3f7f34' },
-    { id: 'ca-ro', ten: 'Cờ ca-rô', mo: 'Năm quân liền một hàng là thắng. Chơi online với bạn, hai người một máy, hoặc với máy.', on: 1, co: 1, nhan: 'Tư duy', mau: '#2f6fb8' },
-    { id: 'o-an-quan', ten: 'Ô ăn quan', mo: 'Trò chơi dân gian: rải sỏi, tính trước vài bước để ăn quan. Online, hai người hoặc với máy.', on: 1, co: 1, nhan: 'Tư duy', mau: '#a8652a' },
-    { id: 'leo-nui', ten: 'Leo đỉnh Fansipan', mo: 'Trả lời đúng 12 câu để cắm cờ trên đỉnh. Có 3 dây an toàn và 3 quyền trợ giúp.', mon: 1, mau: '#2b7fb8' },
-    { id: 'dung-sai', ten: 'Đúng hay sai 60 giây', mo: 'Đọc nhanh, bấm nhanh. Đúng liền 5 câu được thêm giờ.', mon: 1, mau: '#2f8f5b' },
-    { id: 'mua-tinh', ten: 'Mưa phép tính', mo: 'Gõ kết quả trước khi giọt mưa chạm đất. Càng chơi mưa càng nhanh.', mau: '#4a5fc1' },
-    { id: 'lat-the', ten: 'Lật thẻ tìm cặp', mo: 'Nhớ vị trí và lật hai thẻ đi với nhau: từ và nghĩa, phép tính và kết quả.', mon: 1, mau: '#b8486b' },
-    { id: 'doan-tu', ten: 'Bông hoa chữ cái', mo: 'Đoán từ Tiếng Anh theo nghĩa. Đoán sai một chữ, hoa rụng một cánh.', mau: '#2f8f5b' },
-    { id: 'keo-co', ten: 'Kéo co hai đội', mo: 'Hai đội cùng trả lời trên một màn hình. Đúng thì kéo dây về phía mình.', mon: 1, lop: 1, mau: '#c4622d' },
-    { id: 'o-bi-mat', ten: 'Ô số bí mật', mo: 'Các đội lần lượt mở ô, có ô thưởng và ô mất lượt. Hợp để ôn bài cả lớp.', mon: 1, lop: 1, mau: '#7a4fb0' },
-    { id: 'vong-quay', ten: 'Vòng quay gọi tên', mo: 'Quay ngẫu nhiên một bạn lên bảng, hoặc chia nhóm trong một lần bấm.', lop: 1, mau: '#c79a1e' }
+    { id: 'dua-thuyen', tu: 1, den: 12, m: 'moi', ten: 'Đua thuyền rồng', mo: 'Trả lời đúng và nhanh để thuyền lướt lên trước. Đua online tới 45 bạn, hoặc đua với máy.', mon: 1, on: 1, nhan: 'Mọi môn', mau: '#0b7f8f' },
+    { id: 'rung-chuong', tu: 1, den: 12, m: 'moi', ten: 'Rung chuông vàng', mo: 'Trả lời sai là dừng cuộc chơi. Ai trụ lại cuối cùng thì rung chuông vàng.', mon: 1, on: 1, nhan: 'Mọi môn', mau: '#a8761a' },
+    { id: 'dau-tinh-nham', tu: 1, den: 12, m: 'toan', ten: 'Đấu tính nhẩm', mo: 'Cùng một loạt phép tính, ai đúng nhiều hơn thì thắng. Mỗi lớp một độ khó.', on: 1, nhan: 'Toán', mau: '#3d63b8' },
+    { id: 'xep-chu', tu: 2, den: 12, m: 'anh', ten: 'Xếp chữ thành từ', mo: 'Nhìn nghĩa, xếp các chữ cái thành từ tiếng Anh đúng với bài đang học.', on: 1, nhan: 'Tiếng Anh', mau: '#a8407c' },
+    { id: 'tuc-ngu', tu: 2, den: 12, m: 'van', ten: 'Xếp câu tục ngữ', mo: 'Ghép các mảnh thành câu tục ngữ, ca dao đúng.', on: 1, nhan: 'Ngữ văn', mau: '#b5522d' },
+    { id: 'ai-viet', tu: 6, den: 12, m: 'van', ten: 'Ai viết tác phẩm này?', mo: 'Nối tác phẩm với tác giả, từ Dế Mèn tới Truyện Kiều.', on: 1, nhan: 'Ngữ văn', mau: '#8a3f5c' },
+    { id: 'dong-thoi-gian', tu: 4, den: 12, m: 'sudia', ten: 'Dòng thời gian', mo: 'Xếp các sự kiện lịch sử từ sớm nhất đến muộn nhất.', on: 1, nhan: 'Lịch sử', mau: '#8a5a2b' },
+    { id: 'ban-do', tu: 4, den: 12, m: 'sudia', ten: 'Tìm trên bản đồ', mo: 'Bấm đúng chỗ trên bản đồ Việt Nam và thế giới. Càng gần càng nhiều điểm.', on: 1, nhan: 'Địa lí', mau: '#2d7d6b' },
+    { id: 'ban-dich', tu: 8, den: 12, m: 'khtn', ten: 'Bắn trúng đích', mo: 'Chọn góc bắn để đạn rơi đúng cờ, theo đúng chuyển động ném xiên.', on: 1, nhan: 'Vật lí', mau: '#4d5f6e' },
+    { id: 'can-bang', tu: 8, den: 12, m: 'khtn', ten: 'Cân bằng phương trình', mo: 'Tìm hệ số đúng cho phương trình hóa học, từ lớp 8 đến lớp 12.', on: 1, nhan: 'Hóa học', mau: '#6a4fa3' },
+    { id: 'phan-nhom', tu: 1, den: 12, m: 'khtn', ten: 'Phân nhóm sinh vật', mo: 'Xếp con vật, cây cối, bộ phận cơ thể, món ăn vào đúng nhóm.', on: 1, nhan: 'Sinh học', mau: '#3f7f34' },
+    { id: 'ca-ro', tu: 1, den: 12, m: 'co', ten: 'Cờ ca-rô', mo: 'Năm quân liền một hàng là thắng. Chơi online với bạn, hai người một máy, hoặc với máy.', on: 1, co: 1, nhan: 'Tư duy', mau: '#2f6fb8' },
+    { id: 'o-an-quan', tu: 2, den: 12, m: 'co', ten: 'Ô ăn quan', mo: 'Trò chơi dân gian: rải sỏi, tính trước vài bước để ăn quan. Online, hai người hoặc với máy.', on: 1, co: 1, nhan: 'Tư duy', mau: '#a8652a' },
+    { id: 'leo-nui', tu: 1, den: 12, m: 'mot', ten: 'Leo đỉnh Fansipan', mo: 'Trả lời đúng 12 câu để cắm cờ trên đỉnh. Có 3 dây an toàn và 3 quyền trợ giúp.', mon: 1, mau: '#2b7fb8' },
+    { id: 'dung-sai', tu: 2, den: 12, m: 'mot', ten: 'Đúng hay sai 60 giây', mo: 'Đọc nhanh, bấm nhanh. Đúng liền 5 câu được thêm giờ.', mon: 1, mau: '#2f8f5b' },
+    { id: 'mua-tinh', tu: 1, den: 9, m: 'mot', ten: 'Mưa phép tính', mo: 'Gõ kết quả trước khi giọt mưa chạm đất. Càng chơi mưa càng nhanh.', mau: '#4a5fc1' },
+    { id: 'lat-the', tu: 1, den: 12, m: 'mot', ten: 'Lật thẻ tìm cặp', mo: 'Nhớ vị trí và lật hai thẻ đi với nhau: từ và nghĩa, phép tính và kết quả.', mon: 1, mau: '#b8486b' },
+    { id: 'doan-tu', tu: 3, den: 12, m: 'mot', ten: 'Bông hoa chữ cái', mo: 'Đoán từ Tiếng Anh theo nghĩa. Đoán sai một chữ, hoa rụng một cánh.', mau: '#2f8f5b' },
+    { id: 'keo-co', tu: 1, den: 12, m: 'doi', ten: 'Kéo co hai đội', mo: 'Hai đội cùng trả lời trên một màn hình. Đúng thì kéo dây về phía mình.', mon: 1, lop: 1, mau: '#c4622d' },
+    { id: 'o-bi-mat', tu: 2, den: 12, m: 'doi', ten: 'Ô số bí mật', mo: 'Các đội lần lượt mở ô, có ô thưởng và ô mất lượt. Hợp để ôn bài cả lớp.', mon: 1, lop: 1, mau: '#7a4fb0' },
+    { id: 'vong-quay', tu: 1, den: 12, m: 'doi', ten: 'Vòng quay gọi tên', mo: 'Quay ngẫu nhiên một bạn lên bảng, hoặc chia nhóm trong một lần bấm.', lop: 1, mau: '#c79a1e' },
+    { id: 'nuoc-rut', tu: 1, den: 12, m: 'moi', ten: 'Nước rút kiến thức', mo: 'Cùng một loạt câu, ai làm đúng nhiều hơn trong 90 giây thì thắng.', mon: 1, on: 1, nhan: 'Mọi môn', mau: '#b5522d' },
+    { id: 'dem-nhanh', tu: 1, den: 2, m: 'toan', ten: 'Đếm nhanh', mo: 'Nhìn tranh, đếm thật nhanh rồi chọn số.', on: 1, nhan: 'Toán', mau: '#2f8f5b' },
+    { id: 'dong-ho', tu: 2, den: 5, m: 'toan', ten: 'Đồng hồ điểm giờ', mo: 'Nhìn kim ngắn, kim dài rồi chọn đúng giờ.', on: 1, nhan: 'Toán', mau: '#2b6f9e' },
+    { id: 'phan-so', tu: 3, den: 7, m: 'toan', ten: 'Phân số bằng hình', mo: 'Phần tô màu bằng phân số nào?', on: 1, nhan: 'Toán', mau: '#b5522d' },
+    { id: 'so-sanh', tu: 1, den: 9, m: 'toan', ten: 'So sánh nhanh', mo: 'Bấm dấu >, = hoặc < thật nhanh. Từ số tự nhiên tới căn bậc hai.', on: 1, nhan: 'Toán', mau: '#7a4fb0' },
+    { id: 'day-so', tu: 1, den: 12, m: 'toan', ten: 'Dãy số bí ẩn', mo: 'Tìm quy luật rồi chọn số tiếp theo của dãy.', on: 1, nhan: 'Toán', mau: '#33527d' },
+    { id: 'do-goc', tu: 4, den: 9, m: 'toan', ten: 'Ước lượng góc', mo: 'Nhìn góc rồi đoán số đo. Càng gần càng nhiều điểm.', on: 1, nhan: 'Toán', mau: '#3d63b8' },
+    { id: 'nghe-tu', tu: 1, den: 12, m: 'anh', ten: 'Nghe và chọn', mo: 'Nghe từ tiếng Anh rồi chọn đúng từ, đúng nghĩa.', on: 1, nhan: 'Tiếng Anh', mau: '#8a2f5a' },
+    { id: 'noi-tu', tu: 1, den: 12, m: 'anh', ten: 'Nối từ với nghĩa', mo: 'Nối bốn từ tiếng Anh của lớp em với nghĩa tiếng Việt.', on: 1, nhan: 'Tiếng Anh', mau: '#1f6b46' },
+    { id: 'xep-cau', tu: 2, den: 12, m: 'anh', ten: 'Xếp câu tiếng Anh', mo: 'Sắp các từ thành câu đúng theo ngữ pháp đang học.', on: 1, nhan: 'Tiếng Anh', mau: '#8a6410' },
+    { id: 'vua-tieng-viet', tu: 2, den: 12, m: 'van', ten: 'Vua tiếng Việt', mo: 'Đọc gợi ý, ghép các chữ cái bị xáo thành từ đúng.', on: 1, nhan: 'Tiếng Việt', mau: '#7d1f2b' },
+    { id: 'bat-loi', tu: 1, den: 9, m: 'van', ten: 'Bắt lỗi chính tả', mo: 'Chữ nào viết đúng, chữ nào viết sai? Lớp 1 thì tìm vần, tìm âm.', on: 1, nhan: 'Tiếng Việt', mau: '#2a5a7d' },
+    { id: 'doan-nam', tu: 5, den: 12, m: 'sudia', ten: 'Đoán năm lịch sử', mo: 'Kéo mốc tới đúng năm xảy ra sự kiện.', on: 1, nhan: 'Lịch sử', mau: '#8a5a2b' },
+    { id: 'co-nuoc', tu: 1, den: 12, m: 'sudia', ten: 'Nhìn cờ đoán nước', mo: '31 quốc kì, chọn đúng tên nước.', on: 1, nhan: 'Địa lí', mau: '#2b7f9e' },
+    { id: 'thu-do', tu: 5, den: 12, m: 'sudia', ten: 'Nối nước với thủ đô', mo: 'Nối bốn nước với đúng thủ đô.', on: 1, nhan: 'Địa lí', mau: '#3c5596' },
+    { id: 'chuoi-thuc-an', tu: 3, den: 12, m: 'khtn', ten: 'Chuỗi thức ăn, vòng đời', mo: 'Cỏ, châu chấu, ếch, rắn… Bấm đúng thứ tự ai ăn ai, ai lớn lên thành gì.', on: 1, nhan: 'Sinh học', mau: '#3f7f34' },
+    { id: 'don-bay', tu: 4, den: 9, m: 'khtn', ten: 'Đòn bẩy thăng bằng', mo: 'Đặt quả cân vào vạch nào để đòn bẩy nằm ngang?', on: 1, nhan: 'Vật lí', mau: '#7c5030' },
+    { id: 'guong', tu: 7, den: 12, m: 'khtn', ten: 'Tia sáng và gương', mo: 'Xoay tia phản xạ theo đúng định luật phản xạ ánh sáng.', on: 1, nhan: 'Vật lí', mau: '#22334d' },
+    { id: 'lap-cong-thuc', tu: 7, den: 12, m: 'khtn', ten: 'Lập công thức hóa học', mo: 'Biết hóa trị, chọn chỉ số để có công thức đúng.', on: 1, nhan: 'Hóa học', mau: '#6a4fa3' },
+    { id: 'nguyen-to', tu: 7, den: 12, m: 'khtn', ten: 'Nối kí hiệu nguyên tố', mo: 'H, Na, Fe là nguyên tố nào? Tên gọi theo sách mới.', on: 1, nhan: 'Hóa học', mau: '#20545c' },
+    { id: 'co-vua', tu: 3, den: 12, m: 'co', ten: 'Cờ vua', mo: 'Chơi với máy ba mức, hai bạn một máy, hoặc mở phòng online.', on: 1, co: 1, nhan: 'Tư duy', mau: '#6e4a26' },
+    { id: 'co-lat', tu: 2, den: 12, m: 'co', ten: 'Cờ lật', mo: 'Kẹp quân bạn giữa hai quân mình để lật thành màu của mình.', on: 1, co: 1, nhan: 'Tư duy', mau: '#1f6b46' },
+    { id: 'bon-quan', tu: 1, den: 12, m: 'co', ten: 'Bốn quân thẳng hàng', mo: 'Thả quân vào cột, ai có bốn quân liền nhau trước thì thắng.', on: 1, co: 1, nhan: 'Tư duy', mau: '#2a5fa8' },
+    { id: 'sudoku', tu: 1, den: 12, m: 'mot', ten: 'Sudoku', mo: 'Bàn 4 × 4, 6 × 6, 9 × 9. Mỗi lần một đề mới, chỉ có một lời giải.', nhan: 'Tư duy', mau: '#33604a' },
+    { id: 'ghep-so', tu: 2, den: 12, m: 'mot', ten: 'Ghép số 2048', mo: 'Dồn các ô, hai số giống nhau thì cộng lại. Tới được 2048 không?', nhan: 'Tư duy', mau: '#a8652a' }
   ];
   var don = null; // dọn đồng hồ của trò đang chơi khi rời trang
   window.addEventListener('hashchange', function () { if (don) { var f = don; don = null; f(); } });
@@ -94,6 +119,7 @@
     'o-bi-mat': '<rect width="320" height="180" fill="#5b3a8c"/><g fill="#8a65c4"><rect x="34" y="22" width="56" height="40" rx="8"/><rect x="100" y="22" width="56" height="40" rx="8"/><rect x="166" y="22" width="56" height="40" rx="8"/><rect x="34" y="70" width="56" height="40" rx="8"/><rect x="166" y="70" width="56" height="40" rx="8"/><rect x="232" y="70" width="56" height="40" rx="8"/><rect x="34" y="118" width="56" height="40" rx="8"/><rect x="100" y="118" width="56" height="40" rx="8"/><rect x="232" y="118" width="56" height="40" rx="8"/></g><g fill="#f2cf63"><rect x="232" y="22" width="56" height="40" rx="8"/><rect x="100" y="70" width="56" height="40" rx="8"/></g><rect x="166" y="118" width="56" height="40" rx="8" fill="#ef7d6b"/><g font-family="Patrick Hand,cursive" font-size="25" text-anchor="middle" fill="#fff"><text x="62" y="51">1</text><text x="128" y="51">2</text><text x="194" y="51">3</text><text x="62" y="99">5</text><text x="194" y="99">7</text><text x="260" y="99">8</text><text x="62" y="147">9</text><text x="128" y="147">10</text><text x="194" y="147">!</text><text x="260" y="147">12</text></g><g font-family="Patrick Hand,cursive" font-size="22" text-anchor="middle" fill="#4a3205"><text x="260" y="50">+20</text><text x="128" y="98">×2</text></g>',
     'vong-quay': '<rect width="320" height="180" fill="#fbe7a8"/><g transform="translate(160 92)"><circle r="78" fill="#7c5030"/><path d="M0 0V-72A72 72 0 0 1 62.400-36z" fill="#d4452f"/><path d="M0 0l62.400-36a72 72 0 0 1 0 72z" fill="#f2cf63"/><path d="M0 0l62.400 36A72 72 0 0 1 0 72z" fill="#2f8f5b"/><path d="M0 0v72a72 72 0 0 1-62.400-36z" fill="#2a62b5"/><path d="M0 0l-62.400 36a72 72 0 0 1 0-72z" fill="#ef9a3d"/><path d="M0 0l-62.400-36A72 72 0 0 1 0-72z" fill="#8a65c4"/><circle r="12" fill="#fff"/></g><path d="M160 26l-11-20h22z" fill="#2b2b2b"/>'
   };
+  if (window.TRANH_TRO) Object.assign(TRANH, window.TRANH_TRO);
   function tranh(id) { return '<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + TRANH[id] + '</svg>'; }
 
   /* ---------- Sảnh trò chơi ---------- */
@@ -103,13 +129,16 @@
     if (t) return moTro(main, alive, t, c);
     document.title = 'Trò chơi học tập | Bảng Xanh';
     if (monCo(c.g).indexOf(c.s) < 0) c.s = 'toan';
-    function the(x) { return '<a class="tro" href="#trochoi/' + x.id + '" style="--c:' + x.mau + '">' + tranh(x.id) + (x.nhan ? '<em>' + x.nhan + '</em>' : '') + '<span><b>' + x.ten + '</b><small>' + x.mo + '</small></span></a>'; }
-    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Trò chơi</h1><p class="muted">Vừa chơi vừa ôn bài của đúng lớp em. Chơi được <b>điểm giải trí</b>, mỗi trò một cách cộng điểm. <button class="linkish" id="tro-diem">Xem cách cộng điểm</button></p></div></header>' +
+    var hop = theoLop(c.g), khac = TRO.filter(function (x) { return hop.indexOf(x) < 0; }), khoi = c.g <= 5 ? 'Tiểu học' : c.g <= 9 ? 'THCS' : 'THPT';
+    function nhom(m, ten, phu) { var ds = hop.filter(function (x) { return x.m === m; }); return ds.length ? '<section><h2 class="muc">' + ten + '</h2>' + (phu || '') + '<div class="tro-luoi">' + ds.map(the).join('') + '</div></section>' : ''; }
+    function the(x) { return '<a class="tro" href="#trochoi/' + x.id + '" style="--c:' + x.mau + '">' + tranh(x.id) + '<em>' + (x.on ? 'Online, ' + tamLop(x).toLowerCase() : tamLop(x)) + '</em><span><b>' + x.ten + '</b><small>' + x.mo + '</small></span></a>'; }
+    main.innerHTML = '<div class="page"><header class="page-head"><div><h1>Trò chơi</h1><p class="muted">' + TRO.length + ' trò, xếp theo từng lớp. Chơi được <b>điểm giải trí</b>, mỗi trò một cách cộng điểm. <button class="linkish" id="tro-diem">Xem cách cộng điểm</button></p></div></header>' +
       '<nav class="chon-lop" aria-label="Chọn lớp">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(function (x) { return '<button class="' + (x === c.g ? 'on' : '') + '" data-g="' + x + '"><span>Lớp </span>' + x + '</button>'; }).join('') + '</nav>' +
-      '<div class="chips">' + monCo(c.g).map(function (s) { return '<button class="chip ' + (s === c.s ? 'on' : '') + '" data-s="' + s + '">' + esc(App.subjShort(s, c.g)) + '</button>'; }).join('') + '</div>' +
-      '<section><h2 class="muc">Thi đấu online theo môn</h2><p class="muted tro-nhac">Trò nào cũng chơi được với máy. Mở phòng thì có mã 6 số để mời bạn.</p>' + (App.coPhong && App.coPhong() ? '<form class="vao-phong" id="vp"><label for="vp-m">Bạn đã mở phòng? Gõ mã phòng</label><input class="input lg" id="vp-m" inputmode="numeric" maxlength="7" autocomplete="off" placeholder="6 chữ số"><button class="btn primary" type="submit">Vào phòng</button><p class="err" id="vp-e" role="alert"></p></form>' : '') + '<div class="tro-luoi">' + TRO.filter(function (x) { return x.on; }).map(the).join('') + '</div></section>' +
-      '<section><h2 class="muc">Chơi một mình</h2><div class="tro-luoi">' + TRO.filter(function (x) { return !x.lop && !x.on; }).map(the).join('') + '</div></section>' +
-      '<section><h2 class="muc">Chơi hai đội, chơi cả lớp</h2><p class="muted tro-nhac">Thầy cô chiếu lên màn hình lớn hoặc dùng bảng tương tác.</p><div class="tro-luoi">' + TRO.filter(function (x) { return x.lop; }).map(the).join('') + '</div></section></div>';
+      '<p class="tro-khoi"><b>Lớp ' + c.g + '</b> (' + khoi + ') có <b>' + hop.length + ' trò</b> hợp với em, trong đó ' + hop.filter(function (x) { return x.on; }).length + ' trò chơi online được với bạn. Trò nào cũng chơi được với máy.</p>' +
+      (App.coPhong && App.coPhong() ? '<form class="vao-phong" id="vp"><label for="vp-m">Bạn đã mở phòng? Gõ mã phòng</label><input class="input lg" id="vp-m" inputmode="numeric" maxlength="7" autocomplete="off" placeholder="6 chữ số"><button class="btn primary" type="submit">Vào phòng</button><p class="err" id="vp-e" role="alert"></p></form>' : '') +
+      nhom('moi', 'Thi đấu mọi môn', '<div class="tro-mon"><span>Câu hỏi lấy từ môn</span><div class="chips">' + monCo(c.g).map(function (s) { return '<button class="chip ' + (s === c.s ? 'on' : '') + '" data-s="' + s + '">' + esc(App.subjShort(s, c.g)) + '</button>'; }).join('') + '</div></div>') +
+      nhom('toan', 'Toán học') + nhom('anh', 'Tiếng Anh') + nhom('van', c.g <= 5 ? 'Tiếng Việt' : 'Ngữ văn, tiếng Việt') + nhom('sudia', 'Lịch sử, Địa lí') + nhom('khtn', c.g <= 5 ? 'Khoa học' : 'Vật lí, Hóa học, Sinh học') + nhom('co', 'Cờ và tư duy') + nhom('mot', 'Chơi một mình', '<p class="muted tro-nhac">Leo núi, Đúng hay sai, Lật thẻ lấy câu hỏi từ môn đã chọn ở trên.</p>') + nhom('doi', 'Hai đội, cả lớp', '<p class="muted tro-nhac">Thầy cô chiếu lên màn hình lớn hoặc dùng bảng tương tác.</p>') +
+      (khac.length ? '<details class="tro-khac"><summary>Trò của lớp khác (' + khac.length + ')</summary><div class="tro-luoi">' + khac.map(the).join('') + '</div></details>' : '') + '</div>';
     $('#tro-diem', main).onclick = function () { App.cachTinhDiem(true); };
     var vp = $('#vp', main); if (vp) vp.onsubmit = async function (e) { e.preventDefault(); var b = $('button', vp); b.disabled = true; $('#vp-e').textContent = ''; try { await App.vaoPhong($('#vp-m').value); } catch (er) { $('#vp-e').textContent = er.userMessage || er.message; } b.disabled = false; };
     $$('[data-g]', main).forEach(function (b) { b.onclick = function () { c.g = Number(b.dataset.g); if (monCo(c.g).indexOf(c.s) < 0) c.s = 'toan'; App.rerender(); }; });
@@ -350,5 +379,9 @@
     };
     don = function () { cancelAnimationFrame(raf); }; ve();
   };
-  App.TRO = TRO; App.tranhTro = tranh;
+  function theoLop(g) { return TRO.filter(function (x) { return x.tu <= g && x.den >= g; }); }
+  function tamLop(x) { return x.tu === 1 && x.den === 12 ? 'Mọi lớp' : 'Lớp ' + x.tu + '–' + x.den; }
+  /* Vài trò gợi ý cho một lớp ở trang chủ, trong lớp học: đổi theo ngày */
+  function goiY(g, n, chiOnline) { var ds = theoLop(g).filter(function (x) { return x.id !== 'vong-quay' && !x.lop && (!chiOnline || x.on); }), d = Math.floor(Date.now() / 86400000), rieng = ds.filter(function (x) { return x.den - x.tu < 9; }), chung = ds.filter(function (x) { return rieng.indexOf(x) < 0; }), ra = []; for (var i = 0; ra.length < n && i < 40; i++) { var kho = i % 2 && rieng.length ? rieng : chung, x = kho[(d + i * 5 + (i >> 1)) % kho.length]; if (ra.indexOf(x) < 0) ra.push(x); } return ra.map(function (x) { return x.id; }); }
+  App.TRO = TRO; App.tranhTro = tranh; App.troTheoLop = theoLop; App.tamLopTro = tamLop; App.goiYTro = goiY;
 })();
