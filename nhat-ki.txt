@@ -1,0 +1,11 @@
+--------- beginning of main
+12-26 03:02:52.666   931   931 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 03:03:00.674  1759  2521 W chromium: [1226/030300.674735:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-26 03:03:03.902  2828  3015 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-26 03:03:04.432  2828  2828 D Capacitor: Starting BridgeActivity
+12-26 03:03:36.752  5202  5254 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-26 03:03:36.789  5202  5254 E chromium: [ERROR:simple_backend_impl.cc(749)] Simple Cache Backend: cache directory inaccessible right after creation; path: /data/user/0/net.bangxanh.app/cache/WebView/Default/HTTP Cache/Code Cache/js
+12-26 03:03:36.790  5202  5269 E chromium: [ERROR:disk_cache.cc(205)] Unable to create cache
+12-26 03:03:36.792  5202  5252 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/net.bangxanh.app/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-26 03:03:36.792  5202  5252 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-26 03:03:37.119  5202  5202 D Capacitor: Starting BridgeActivity
