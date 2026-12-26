@@ -48,12 +48,25 @@
     function ten(x) { return N.filter(function (n) { return n[1].indexOf(x) >= 0; }).map(function (n) { return n[0]; }); }
     if (o.h) S.them(id + 'x', ds, 'mc', function (r) { var n = r.k(hoi), d = r.k(n[1]); return { q: o.h(n[0]), d: d, w: r.xao(ngoai(n)), e: o.e ? o.e(d, n[0]) : hoa(d) + ' thuộc nhóm ' + n[0] + '.' }; });
     if (o.n) S.them(id + 'n', ds, 'mc', function (r) { var n = r.k(hoi), d = r.k(n[1]); return { q: o.n(d), d: hoa(n[0]), w: r.xao((o.them || []).concat(N.map(function (m) { return m[0]; }).filter(function (t) { return ten(d).indexOf(t) < 0; }))).map(hoa), e: o.e ? o.e(d, n[0]) : hoa(d) + ' thuộc nhóm ' + n[0] + '.' }; });
-    if (o.dem) S.them(id + 's', ds, 'sa', function (r) { var n = r.k(hoi), k = r.i(1, Math.min(4, n[1].length)), a = r.xao(n[1]).slice(0, k), b = r.xao(ngoai(n)).slice(0, (o.so || 6) - k), t = r.xao(a.concat(b)); return { q: o.dem(n[0], t.join(', ')), a: a.length, e: 'Đó là: ' + t.filter(function (x) { return a.indexOf(x) >= 0; }).join(', ') + '.' }; });
+    if (o.dem) S.them(id + 's', ds, 'sa', function (r) { var n = r.k(hoi), k = r.i(1, Math.min(4, n[1].length)), a = r.xao(n[1]).slice(0, k), b = r.xao(ngoai(n)).slice(0, (o.so || 6) - k), t = r.xao(a.concat(b)), ng = t.some(function (x) { return x.indexOf(',') >= 0; }) ? '; ' : ', '; return { q: o.dem(n[0], t.join(ng)), a: a.length, e: 'Đó là: ' + t.filter(function (x) { return a.indexOf(x) >= 0; }).join(ng) + '.' }; });
     if (o.l) S.them(id + 't', ds, 'tf', function (r) { var e = [], y = [], dem = 0, dung = {}, thu = 0; while (y.length < 4 && thu++ < 60) { var n = r.k(N.filter(function (m) { return m[2] !== 0 || r.n() < .5; })), x = r.k(n[1]); if (dung[x]) continue; dung[x] = 1; var d = y.length === 3 && !dem ? true : r.n() < .5 && n[2] !== 0, sai = r.k(hoi.filter(function (m) { return m[1].indexOf(x) < 0; })); if (d && n[2] === 0) d = false; if (!d && !sai) d = true; if (d) dem++; else e.push(o.l(x, n[0]) + '.'); y.push([o.l(x, d ? n[0] : sai[0]) + '.', d]); } return { q: o.q || 'Mỗi phát biểu sau đúng hay sai?', y: y, e: e.length ? 'Sửa lại: ' + e.join(' ') : 'Cả bốn phát biểu đều đúng.' }; });
     NHOM[id] = N;
   }
   var CAP = {}, NHOM = {};
-  S.B = { tinh: tinh, boy: boy, cap: cap, nhom: nhom, ct: ct, mu: mu, tron: tron, vs: vs, bais: bais, hoa: hoa, CAP: CAP, NHOM: NHOM };
+  /* Việc nên làm và không nên làm về một chủ đề: hỏi chọn việc, đếm số việc, xét đúng sai */
+  function viec(id, ds, chu, nen, khong) {
+    chu = hoa(chu);
+    nhom(id, ds, [['nên làm', nen], ['không nên làm', khong]], {
+      h: function (n) { return chu + ', việc nào dưới đây ' + (n === 'nên làm' ? 'em nên làm?' : 'em không nên làm?'); },
+      dem: function (n, t) { return chu + ', có bao nhiêu việc ' + n + ' trong các việc sau: ' + t + '?'; }, so: 5,
+      l: function (x, n) { return hoa(x) + ' là việc ' + n; },
+      e: function (d, n) { return hoa(d) + ' là việc ' + n + '.'; },
+      q: chu + ', mỗi ý sau đúng hay sai?'
+    });
+  }
+  /* Bảng phân loại: hỏi chọn, đếm, đúng sai. hoi(nhóm), dem(nhóm, danh sách), l(mục, nhóm) */
+  function loai(id, ds, N, hoi, dem, l) { nhom(id, ds, N, { h: hoi, dem: dem, so: 5, l: l, e: function (d, n) { return l(d, n) + '.'; } }); }
+  S.B = { tinh: tinh, boy: boy, cap: cap, nhom: nhom, viec: viec, loai: loai, ct: ct, mu: mu, tron: tron, vs: vs, bais: bais, hoa: hoa, CAP: CAP, NHOM: NHOM };
   S.bangLa = function () { return { CAP: CAP, NHOM: NHOM }; };
 
   function K(lop, b) { return bais(lop, 'khtn', b); }

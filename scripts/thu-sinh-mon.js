@@ -3,7 +3,7 @@
    số oxi hóa, và soi từng bảng dữ kiện để phương án sai không bao giờ là phương án đúng. */
 'use strict';
 var fs = require('fs'), path = require('path'), S = require('../site/js/sinh-mon.js');
-['sinh-mon-2', 'sinh-bang', 'sinh-xh', 'sinh-van', 'sinh-anh'].forEach(function (f) { require('../site/js/' + f + '.js'); });
+['sinh-mon-2', 'sinh-bang', 'sinh-xh', 'sinh-xh-2', 'sinh-kh-2', 'sinh-van', 'sinh-anh'].forEach(function (f) { require('../site/js/' + f + '.js'); });
 var B = S.B, N = Number(process.argv[2]) || 60, loi = 0, dem = {}, inra = {};
 function sai(loai, id, chu) { loi++; inra[loai + id] = (inra[loai + id] || 0) + 1; if (inra[loai + id] <= 2) console.log('SAI [' + loai + '] ' + id + ': ' + chu); }
 function them(k, n) { dem[k] = (dem[k] || 0) + (n || 1); }
@@ -63,7 +63,13 @@ Object.keys(B.CAP).forEach(function (k) {
 Object.keys(B.NHOM).forEach(function (k) {
   var T = B.NHOM[k], thuoc = {}; T.forEach(function (n) { if (new Set(n[1]).size !== n[1].length) sai('nhóm: mục lặp', k, n[0]); n[1].forEach(function (x) { (thuoc[x] = thuoc[x] || []).push(n[0]); }); });
   if (S.MAU[k + 'x']) for (var h = 1; h <= N; h++) { var q = S.dung(k + 'x', h), g = thuoc[q.o[q.a]]; if (!g) { sai('nhóm: đáp án lạ', k, q.o[q.a]); continue; } them('câu nhóm đối chiếu bảng'); var ten = g.filter(function (t) { return q.o.every(function (o, j) { return j === q.a || (thuoc[o] || []).indexOf(t) < 0; }); }); if (!ten.length) sai('nhóm: hai đáp án đúng', k, q.q + ' ' + q.o.join(' ; ')); }
-  if (S.MAU[k + 's']) for (h = 1; h <= N; h++) { q = S.dung(k + 's', h); var hoi = T.map(function (n) { return n[0]; }).filter(function (t) { return q.q.replace(/^[^:]*:[^;]*;/, '').indexOf(t) >= 0 || q.q.split(';').pop().indexOf(t) >= 0; }).sort(function (a, b) { return b.length - a.length; })[0], ds = (q.q.match(/: (.*?);/) || [])[1]; if (!hoi || !ds) continue; var n = ds.split(', ').filter(function (x) { return (thuoc[x] || []).indexOf(hoi) >= 0; }).length; them('câu đếm tính lại'); if (String(n) !== q.a[0] && ds.split(', ').every(function (x) { return thuoc[x]; })) sai('nhóm: đếm sai', k, q.q + ' → ' + q.a[0] + ', đếm lại ' + n); }
+  if (S.MAU[k + 's']) for (h = 1; h <= N; h++) { /* danh sách nằm sau dấu hai chấm: đọc lần lượt từng mục có trong bảng */
+    q = S.dung(k + 's', h); var c0 = q.q.indexOf(': '), duoi = q.q.slice(c0 + 2), ds = [], tenMuc = Object.keys(thuoc).sort(function (a, b) { return b.length - a.length; });
+    for (;;) { var m = tenMuc.filter(function (x) { return duoi.indexOf(x) === 0; })[0]; if (!m) break; ds.push(m); duoi = duoi.slice(m.length).replace(/^[,;] /, ''); }
+    var ngoai = q.q.slice(0, c0) + ' ' + duoi, hoi = T.map(function (n) { return n[0]; }).filter(function (t) { return ngoai.indexOf(t) >= 0; }).sort(function (a, b) { return b.length - a.length; })[0];
+    if (!hoi || ds.length < 4) { sai('nhóm: không đọc được câu đếm', k, q.q); continue; }
+    var n = ds.filter(function (x) { return thuoc[x].indexOf(hoi) >= 0; }).length; them('câu đếm tính lại'); if (String(n) !== q.a[0]) sai('nhóm: đếm sai', k, q.q + ' → ' + q.a[0] + ', đếm lại ' + n);
+  }
 });
 
 /* ---------- 4. Câu đúng sai của bảng: tính lại từng ý ---------- */

@@ -19,7 +19,7 @@
     return { g: g, s: s, books: books.map(function (b) { return { title: b.title, note: b.note || '', units: b.chapters.map(function (c) { return { t: c.t, d: '', pts: c.items, lessons: [] }; }) }; }) };
   }
   /* Kho câu tự sinh của từng môn, chỉ tải khi mở môn đó. Toán đã tải sẵn cùng trang. */
-  var KHO_SINH = { khtn: ['sinh-mon', 'sinh-mon-2', 'sinh-bang'], khxh: ['sinh-mon', 'sinh-xh'], van: ['sinh-mon', 'sinh-van'], anh: ['sinh-mon', 'sinh-anh'] }, daNap = {}, banNap = ((document.querySelector('script[src*="sinh-toan.js"]') || {}).src || '').split('?')[1] || '';
+  var KHO_SINH = { khtn: ['sinh-mon', 'sinh-mon-2', 'sinh-bang', 'sinh-kh-2'], khxh: ['sinh-mon', 'sinh-xh', 'sinh-xh-2'], toan: ['sinh-toan-3'], van: ['sinh-mon', 'sinh-van'], anh: ['sinh-mon', 'sinh-anh'] }, daNap = {}, banNap = ((document.querySelector('script[src*="sinh-toan.js"]') || {}).src || '').split('?')[1] || '';
   function napTep(f) { return daNap[f] || (daNap[f] = new Promise(function (xong) { var e = document.createElement('script'); e.src = 'js/' + f + '.js' + (banNap ? '?' + banNap : ''); e.onload = function () { xong(true); }; e.onerror = function () { delete daNap[f]; xong(false); }; document.head.appendChild(e); })); }
   App.napSinh = async function (s) {
     if (s === 'het') { for (var k in KHO_SINH) await App.napSinh(k); return; }

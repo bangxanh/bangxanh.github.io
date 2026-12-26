@@ -9,9 +9,16 @@
   },
   "news": [
     {
+      "id": "n-20261226i",
+      "at": "2026-12-26T15:30:00+07:00",
+      "pinned": true,
+      "title": "Kho đề có thêm hơn 500 mẫu câu, đủ mọi môn từ lớp 1",
+      "body": "Trang vừa nạp thêm mẫu câu tự ra đề mới, tổng cộng nay có **1.649 mẫu**:\n**Toán lớp 1–11**: thêm 211 dạng bài, mỗi lớp từ 14 đến 23 dạng, có cả câu đúng/sai cho lớp 6–11.\n**Tự nhiên và Xã hội, Khoa học, Đạo đức, Lịch sử và Địa lí tiểu học**: thêm hơn 300 mẫu.\nMỗi mẫu ra được nhiều câu khác nhau, kèm lời giải. Đáp án được một chương trình riêng tính lại từ đề, không sai câu nào trong hơn 200.000 câu đã thử.\nCâu mới có ngay trong **Đề mới mỗi ngày**, **Tạo đề**, **Phòng làm đề**, bài giao cho lớp và các trò chơi."
+    },
+    {
       "id": "n-20261226h",
       "at": "2026-12-26T08:30:00+07:00",
-      "pinned": true,
+      "pinned": false,
       "title": "Thêm 25 trò chơi, chia theo từng lớp",
       "body": "Khu trò chơi nay có **46 trò**. Em chọn lớp thì trang xếp trò hợp với lớp đó lên trước, chia theo môn.\n**23 trò mới chơi online được với bạn**: Cờ vua, Cờ lật, Bốn quân thẳng hàng, Nước rút kiến thức, Vua tiếng Việt, Bắt lỗi chính tả, Nghe và chọn, Nối từ với nghĩa, Xếp câu tiếng Anh, Đồng hồ điểm giờ, Phân số bằng hình, Ước lượng góc, Dãy số bí ẩn, So sánh nhanh, Đếm nhanh, Đoán năm lịch sử, Nhìn cờ đoán nước, Nối nước với thủ đô, Chuỗi thức ăn, Đòn bẩy thăng bằng, Tia sáng và gương, Lập công thức hóa học, Nối kí hiệu nguyên tố.\n**2 trò chơi một mình**: Sudoku, Ghép số 2048.\nThầy cô mở **Phòng giải trí** ở thẻ của lớp để cả lớp cùng thi."
     },
