@@ -4498,6 +4498,7 @@ MT: Nắm được: cơ chế; phân biệt với liên kết giới tính.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cơ chế
 - Hợp tử nhận **tế bào chất từ trứng**
+HINH: chung/gene-ngoai-nhan.svg | Di truyền ngoài nhân: lai thuận và lai nghịch cho kết quả khác nhau, con giống mẹ
 LT: 2. Phân biệt với liên kết giới tính
 - Ngoài nhân: con **luôn giống mẹ** ở cả hai giới
 LT: 3. Ghi nhớ nhanh

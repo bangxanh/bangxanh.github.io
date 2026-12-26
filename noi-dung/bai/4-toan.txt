@@ -267,6 +267,7 @@ LT: 1. Cách giải bài toán nhiều bước
 - Bước 3: trình bày từng bước, mỗi bước có câu lời giải và phép tính.
 - Bước 4: kiểm tra lại và viết đáp số.
 HINH: 4-toan/b5-1.svg | Tóm tắt giúp nhìn rõ các bước tính.
+HINH: chung/ba-buoc-tinh.svg | Bài toán ba bước tính: tóm tắt bằng sơ đồ, tính lần lượt từng bước
 DB: Dạng 1. Bài toán về tổng khi biết phần hơn, kém
 - Tính số lượng chưa biết.
 - Cộng các số lượng lại.

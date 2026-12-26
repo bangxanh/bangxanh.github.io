@@ -65,6 +65,7 @@ m('8-van', '', '3:van-tho 6:van-kich 7:van-dan-gian 8:van-truyen 9:van-tho 11:va
 m('9-van', '', '3,4,5:van-truyen 6:van-tho-luat 7:van-tho 8:van-kich 11:van-tu 12,14:van-cau')
 m('10-van', '', '1:van-dan-gian 3:van-tho-luat 4:van-tho 5:van-nghi-luan 6,7:van-kich 10:van-truyen 11,13:van-thong-tin')
 m('11-van', '', '1:van-truyen 3,4:van-tho 5:van-kich 8:van-ki 9:van-nghi-luan 10:van-thong-tin 11:van-tu 12,13:van-cau')
+m('3-toan', '', '28:hai-buoc-tinh'); m('4-toan', '', '5:ba-buoc-tinh'); m('10-khtn', 'Sinh học', '8:te-bao-nhan-thuc'); m('12-khtn', 'Sinh học', '14:gene-ngoai-nhan')
 dung = set(); tong = 0
 for tep in sorted({k[0] for k in M}):
     P = f'{G}/noi-dung/bai/{tep}.txt'; L = open(P, encoding='utf-8').read().split('\n'); ra = []; sach = pt = ''; i = 0
