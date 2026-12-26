@@ -40,8 +40,11 @@
     var theo = {}, ra = [], co = {};
     (bo || []).forEach(function (q) { co[q.id] = 1; co[q.q] = 1; });
     U.shuffle(kho.filter(function (q) { return q.t === t && !co[q.id]; })).forEach(function (q) { var k = q.lesson || 'chung'; (theo[k] = theo[k] || []).push(q); });
-    var ks = U.shuffle(Object.keys(theo));
-    while (ra.length < n && ks.length) { ks = ks.filter(function (k) { if (ra.length >= n) return true; var q = theo[k].pop(); if (!q) return false; if (!co[q.q + '|' + (q.o || []).join('|')]) { co[q.q + '|' + (q.o || []).join('|')] = 1; ra.push(q); } return theo[k].length > 0; }); }
+    var ks = U.shuffle(Object.keys(theo)), du = [], soMau = {};
+    function nhan(q) { var c = q.q + '|' + (q.o || []).join('|'); if (!co[c]) { co[c] = 1; ra.push(q); } }
+    /* Mỗi mẫu tự sinh lấy nhiều nhất hai câu, thiếu mới lấy thêm */
+    while (ra.length < n && ks.length) { ks = ks.filter(function (k) { if (ra.length >= n) return true; var q = theo[k].pop(); if (!q) return false; var m = /^S:/.test(q.id || '') ? q.id.split(':')[1] : ''; if (m && soMau[m] >= 2) du.push(q); else { if (m) soMau[m] = (soMau[m] || 0) + 1; nhan(q); } return theo[k].length > 0; }); }
+    while (ra.length < n && du.length) nhan(du.pop());
     return ra;
   }
 
@@ -77,7 +80,7 @@
       '<section class="card td-ct"><h2>Cấu trúc đề</h2><div class="chips">' + mau.map(function (m, i) { return '<button class="chip" data-mau="' + i + '">' + m[0] + '</button>'; }).join('') + '</div>' +
       KIEU.filter(function (t) { return dem[t]; }).map(function (t) { return '<div class="td-so"><span><b>' + TEN[t] + '</b><small>có ' + dem[t] + ' câu</small></span><span class="buoc"><button data-bot="' + t + '" aria-label="Bớt câu ' + TEN[t] + '">−</button><input inputmode="numeric" data-so="' + t + '" value="' + Math.min(T.so[t] || 0, dem[t]) + '" aria-label="Số câu ' + TEN[t] + '"><button data-them="' + t + '" aria-label="Thêm câu ' + TEN[t] + '">+</button></span></div>'; }).join('') +
       '<div class="td-so"><span><b>Thời gian</b><small>phút, để 0 nếu không giới hạn</small></span><span class="buoc"><button data-tgb="-5" aria-label="Bớt 5 phút">−</button><input inputmode="numeric" id="td-tg" value="' + T.tg + '" aria-label="Thời gian làm bài"><button data-tgb="5" aria-label="Thêm 5 phút">+</button></span></div>' +
-      (App.Sinh && App.Sinh.co(T.g, T.s) ? '<p class="muted small">Kho Toán 12 có thêm các câu tự đổi số, mỗi lần tạo đề ra một bộ số khác nên không lo trùng đề.</p>' : '') +
+      (App.Sinh && App.Sinh.co(T.g, T.s) ? '<p class="muted small">Kho có thêm các câu tự sinh: mỗi lần tạo đề ra số liệu, dữ kiện khác nên không lo trùng đề.</p>' : '') +
       '<button class="btn primary lg block" id="td-tao"' + (tong ? '' : ' disabled') + '>' + icon('exam') + 'Tạo đề ' + tong + ' câu</button><button class="btn ghost block" id="td-tu">' + icon('edit') + 'Tự gõ hoặc dán đề của mình</button></section></div>';
     var lai = function () { veChon(el, T, alive); };
     function doiMau() { var m = mauDe(T.g, T.s, books[T.sach] ? books[T.sach].title : ''); T.so = Object.assign({ mc: 0, tf: 0, sa: 0, ord: 0, match: 0 }, m[Math.min(1, m.length - 1)][1]); T.tg = m[Math.min(1, m.length - 1)][2]; }

@@ -226,6 +226,7 @@
     (App.D.questions || []).forEach(function (q) { kho[q.id] = q; });
     d.q.forEach(function (q) { var m = typeof q === 'string' && q.match(/^L(\d+)-(toan|van|anh|khtn|khxh)-/); if (m) can[m[1] + '-' + m[2]] = 1; });
     var ks = Object.keys(can); for (var i = 0; i < ks.length; i++) { var p = ks[i].split('-'); App.Lessons.flat(await App.Lessons.load(Number(p[0]), p[1])).forEach(function (x) { (x.l.qs || []).forEach(function (q) { kho[q.id] = q; }); }); }
+    if (App.Sinh && d.q.some(function (q) { return typeof q === 'string' && /^S:/.test(q) && !App.Sinh.MAU[q.split(':')[1]]; })) await App.napSinh('het');
     var qs = [];
     d.q.forEach(function (q, k) {
       if (typeof q === 'string') { var c = /^S:/.test(q) ? App.Sinh && App.Sinh.tuMa(q) : kho[q]; if (c) qs.push(c); else thieu++; }

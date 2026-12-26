@@ -9,9 +9,16 @@
   },
   "news": [
     {
+      "id": "n-20261226g",
+      "at": "2026-12-26T04:30:00+07:00",
+      "pinned": true,
+      "title": "Kho đề nhiều môn: thêm 953 mẫu câu tự ra đề mới",
+      "body": "Trước đây chỉ môn Toán có câu tự đổi số. Từ hôm nay **Tiếng Việt – Ngữ văn, Tiếng Anh, Khoa học tự nhiên, Lịch sử – Địa lí, Giáo dục công dân** cũng có.\nMỗi mẫu câu ra được hàng trăm câu khác nhau, kèm lời giải. Mỗi lần làm đề, làm bài tập, chơi trò chơi là một bộ câu mới.\nĐáp án đã được chương trình kiểm tra lại trên hơn 380.000 câu: tính lại phép tính, cân bằng phương trình hóa học, đối chiếu bảng dữ kiện.\nThầy cô vào **Tạo đề**, **Phòng làm đề** hoặc **Đề mới mỗi ngày** để dùng."
+    },
+    {
       "id": "n-20261226f",
       "at": "2026-12-26T02:30:00+07:00",
-      "pinned": true,
+      "pinned": false,
       "title": "Bảng xếp hạng mới: Điểm học tập, Điểm giải trí, Số phấn",
       "body": "**Điểm học tập**: làm đề, làm bài tập đúng.\n**Điểm giải trí**: thắng trò chơi, mỗi trò một cách cộng điểm.\n**Số phấn**: số bài đã học, số lượt chơi, số lần làm đề.\nCó bảng **Tổng hợp** và bảng riêng cho từng mục, xem theo tuần hoặc cả năm học. Bạn cùng bảng thấy ba mục điểm này và số bài, số lượt của em, không thấy điểm từng bài. Điểm cũ được tính lại theo cách mới.\nThầy cô mở **Phòng làm đề**, **Phòng giải trí** ngay ở thẻ của từng lớp."
     },

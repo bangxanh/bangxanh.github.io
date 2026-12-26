@@ -46,7 +46,7 @@
   function monCo(g) { return App.SUBJ_KEYS.filter(function (s) { return ((D.curriculum[String(g)] || {})[s] || []).length; }); }
   async function layCau(g, s) {
     var data = await App.Lessons.load(g, s), co = {}, ds = App.Lessons.allQuestions(data).concat((D.questions || []).filter(function (q) { return q.g === g && q.s === s; }));
-    if (App.Sinh) App.Lessons.flat(data).forEach(function (x) { ds = ds.concat(App.Sinh.theoBai(x.l.id)); });
+    if (App.Sinh) App.mauTheo(App.Lessons.flat(data).map(function (x) { return { id: x.l.id }; }), Math.random).forEach(function (m) { if (m.t === 'mc') for (var i = 0; i < 6; i++) { var q = App.Sinh.dung(m.m, 1 + Math.floor(Math.random() * 99998), m.b); if (q) ds.push(q); } });
     ds = ds.filter(function (q) { if (q.t !== 'mc' || q.o.length < 2 || q.o.length > 4 || co[q.q + q.o.join()]) return false; co[q.q + q.o.join()] = 1; return true; });
     var gonN = ds.filter(function (q) { return q.q.length <= 130 && q.o.every(function (o) { return o.length <= 48; }); });
     ds = U.shuffle(gonN.length >= 16 ? gonN : ds);
