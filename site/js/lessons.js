@@ -240,7 +240,7 @@
   }
   App.qText = qText;
   function figs(arr) {
-    return (arr || []).map(function (f) { return '<figure class="fig"><img src="' + esc(f.f) + '" alt="' + esc(f.c || 'Hình minh họa') + '" loading="lazy">' + (f.c ? '<figcaption>' + fmt(f.c) + '</figcaption>' : '') + '</figure>'; }).join('');
+    return (arr || []).map(function (f) { return '<figure class="fig"><img src="' + esc(f.f) + '" alt="' + esc(f.c || 'Hình minh họa') + '" loading="lazy" tabindex="0" title="Bấm để phóng to">' + (f.c ? '<figcaption>' + fmt(f.c) + '</figcaption>' : '') + '</figure>'; }).join('');
   }
   App.figs = figs;
 
@@ -449,7 +449,7 @@
     if (l.notes.length) sec.push(['notes', 'Ghi nhớ']);
     if (l.qs.length) sec.push(['practice', 'Luyện tập']);
     if (l.essays.length) sec.push(['essay', 'Tự luận']);
-    var h = '<div class="page lesson-page" style="--c:' + App.SUBJ_COLOR[s] + '">' +
+    var h = '<div class="page lesson-page bai-hoc' + (s === 'toan' ? '' : ' k-chu') + '" style="--c:' + App.SUBJ_COLOR[s] + '">' +
       '<nav class="crumbs small"><a href="#learn">Học liệu</a> › Lớp ' + g + ' › ' + esc(b.title) + ' › ' + esc(u.t) + '</nav>' +
       '<header class="lesson-head"><h1>' + esc((l.n ? l.n + '. ' : '') + l.t) + '</h1>' + (l.intro ? '<p class="lead">' + fmt(l.intro) + '</p>' : '') +
       '<div class="row-gap"><button class="btn ' + (done ? 'good-btn' : 'primary') + '" id="ls-done">' + icon('check') + (done ? 'Đã học xong' : 'Đánh dấu đã học') + '</button>' + (App.laGv() ? '<button class="btn ghost" id="ls-giao">' + icon('users') + 'Giao cho lớp</button>' : '') +

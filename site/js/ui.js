@@ -160,6 +160,15 @@
   }
 
   /* ---- Thông báo nhanh ---- */
+  /* Bấm (hoặc Enter) vào hình minh họa trong bài để xem to; bấm lần nữa hoặc Esc để đóng */
+  function xemHinh(im) {
+    var o = document.createElement('div'); o.className = 'hinh-to'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', im.alt); o.tabIndex = -1;
+    var g = document.createElement('img'), p = document.createElement('p'); g.src = im.currentSrc || im.src; g.alt = im.alt; p.textContent = im.alt + ' (bấm để đóng)'; o.appendChild(g); o.appendChild(p);
+    function dong() { o.remove(); document.removeEventListener('keydown', phim); im.focus({ preventScroll: true }); } function phim(e) { if (e.key === 'Escape') dong(); }
+    o.onclick = dong; document.addEventListener('keydown', phim); document.body.appendChild(o); o.focus();
+  }
+  document.addEventListener('click', function (e) { var im = e.target.closest && e.target.closest('.fig img'); if (im) xemHinh(im); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.matches && e.target.matches('.fig img')) xemHinh(e.target); });
   function toast(msg, kind) {
     var box = $('#toasts');
     if (!box) { box = document.createElement('div'); box.id = 'toasts'; box.setAttribute('aria-live', 'polite'); document.body.appendChild(box); }

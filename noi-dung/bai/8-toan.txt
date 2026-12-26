@@ -162,7 +162,7 @@ TC: Tính đúng S = 156 m² | 1
 ### Bài 3. Phép cộng và phép trừ đa thức
 > Chu vi của một mảnh đất tam giác có độ dài các cạnh là những đa thức chính là tổng của ba đa thức – phép cộng đa thức giúp ta viết kết quả thật gọn.
 MT: Thực hiện được phép cộng hai hay nhiều đa thức.
-MT: Thực hiện được phép trừ hai đa thức, biết đổi dấu đúng khi bỏ dấu ngoặc có dấu "−" đứng trước.
+MT: Thực hiện được phép trừ hai đa thức, biết đổi dấu đúng khi bỏ dấu ngoặc có dấu “−” đứng trước.
 MT: Vận dụng phép cộng, trừ đa thức để tìm đa thức chưa biết, tính giá trị biểu thức và giải bài toán thực tế.
 LT: 1. Cộng hai đa thức
 - Muốn cộng hai đa thức A và B, ta viết A + B, **bỏ dấu ngoặc** (giữ nguyên dấu các hạng tử), nhóm các hạng tử đồng dạng rồi thu gọn.
@@ -177,8 +177,8 @@ LT: 3. Tính chất và cách tìm đa thức chưa biết
 - A − B = A + (−B), trong đó −B có được bằng cách đổi dấu mọi hạng tử của B. Ta có A − A = 0.
 - Tìm đa thức M chưa biết: nếu M + B = A thì M = A − B; nếu M − B = A thì M = A + B; nếu A − M = B thì M = A − B.
 DB: Dạng 1. Cộng, trừ các đa thức
-- Viết mỗi đa thức trong một cặp ngoặc, nối bằng dấu "+" hoặc "−".
-- Bỏ ngoặc: trước ngoặc là dấu "+" thì giữ nguyên dấu các hạng tử; trước ngoặc là dấu "−" thì đổi dấu tất cả các hạng tử trong ngoặc.
+- Viết mỗi đa thức trong một cặp ngoặc, nối bằng dấu “+” hoặc “−”.
+- Bỏ ngoặc: trước ngoặc là dấu “+” thì giữ nguyên dấu các hạng tử; trước ngoặc là dấu “−” thì đổi dấu tất cả các hạng tử trong ngoặc.
 - Nhóm các hạng tử đồng dạng rồi thu gọn.
 DB: Dạng 2. Tìm đa thức chưa biết
 - Dựa vào quan hệ giữa các thành phần của phép cộng, phép trừ để đưa về dạng M = …
@@ -196,7 +196,7 @@ B: Muốn tìm đa thức bị trừ, ta lấy hiệu cộng với đa thức tr
 B: M = (x² + 2x²) + (xy − 3xy) + (−4y² + y²) = 3x² − 2xy − 3y².
 B: Thử lại: (3x² − 2xy − 3y²) − (2x² − 3xy + y²) = x² + xy − 4y² (đúng).
 KQ: M = 3x² − 2xy − 3y².
-GN: Lỗi thường gặp nhất: bỏ ngoặc có dấu "−" đứng trước nhưng chỉ đổi dấu hạng tử đầu tiên. Phải đổi dấu TẤT CẢ các hạng tử trong ngoặc.
+GN: Lỗi thường gặp nhất: bỏ ngoặc có dấu “−” đứng trước nhưng chỉ đổi dấu hạng tử đầu tiên. Phải đổi dấu TẤT CẢ các hạng tử trong ngoặc.
 GN: Chỉ cộng, trừ các hạng tử đồng dạng với nhau; các hạng tử không đồng dạng được giữ nguyên trong kết quả.
 GN: Có thể kiểm tra nhanh kết quả bằng cách thay một giá trị cụ thể (ví dụ x = 1, y = 1) vào cả biểu thức ban đầu và kết quả.
 Q: mc | Kết quả của phép tính (x² − 2xy + 3) + (−x² + 5xy − 1) là
@@ -254,7 +254,7 @@ DB: Dạng 1. Thực hiện phép nhân
 - Nhân đơn thức với đa thức: nhân đơn thức với từng hạng tử của đa thức, chú ý quy tắc dấu.
 - Nhân đa thức với đa thức: lấy từng hạng tử của đa thức thứ nhất nhân với mọi hạng tử của đa thức thứ hai (đa thức m hạng tử nhân đa thức n hạng tử cho m · n tích), rồi thu gọn.
 DB: Dạng 2. Rút gọn biểu thức; chứng minh giá trị biểu thức không phụ thuộc vào biến
-- Thực hiện các phép nhân, bỏ ngoặc (chú ý dấu "−" trước ngoặc) rồi thu gọn.
+- Thực hiện các phép nhân, bỏ ngoặc (chú ý dấu “−” trước ngoặc) rồi thu gọn.
 - Nếu kết quả thu gọn là một hằng số (không còn biến) thì giá trị của biểu thức không phụ thuộc vào giá trị của biến.
 DB: Dạng 3. Tính giá trị biểu thức, tìm x
 - Rút gọn biểu thức trước rồi mới thay giá trị của biến.
@@ -500,7 +500,7 @@ B: Do đó P = (x − 2)³.
 B: Tại x = 102: P = (102 − 2)³ = 100³.
 KQ: P = 1 000 000.
 GN: (A + B)³ ≠ A³ + B³ và (A − B)³ ≠ A³ − B³: khai triển phải có đủ 4 hạng tử.
-GN: Trong (A − B)³ = A³ − 3A²B + 3AB² − B³, hạng tử 3AB² mang dấu "+" vì (−B)² = B².
+GN: Trong (A − B)³ = A³ − 3A²B + 3AB² − B³, hạng tử 3AB² mang dấu “+” vì (−B)² = B².
 GN: Lũy thừa cả hệ số: (2x)³ = 8x³, không phải 2x³ hay 6x³.
 Q: mc | Khai triển (x + 1)³ ta được
 A) x³ + 1
@@ -557,7 +557,7 @@ LT: 3. Bảy hằng đẳng thức đáng nhớ
 - A³ + B³ = (A + B)(A² − AB + B²); A³ − B³ = (A − B)(A² + AB + B²).
 DB: Dạng 1. Viết tổng (hiệu) hai lập phương thành tích
 - Viết mỗi hạng tử dưới dạng lập phương: 8 = 2³, 64 = 4³, 27x³ = (3x)³, 125y³ = (5y)³.
-- Áp dụng công thức: tổng thì ngoặc thứ hai có "−AB", hiệu thì ngoặc thứ hai có "+AB".
+- Áp dụng công thức: tổng thì ngoặc thứ hai có “−AB”, hiệu thì ngoặc thứ hai có “+AB”.
 DB: Dạng 2. Viết tích thành tổng (hiệu) hai lập phương, rút gọn biểu thức
 - Nhận dạng tích (A + B)(A² − AB + B²) hoặc (A − B)(A² + AB + B²): ngoặc thứ hai phải gồm đúng A², AB, B².
 - Viết gọn thành A³ + B³ hoặc A³ − B³ rồi thu gọn cả biểu thức.
@@ -765,7 +765,7 @@ TC: Suy ra B̂ = D̂ | 0,5
 TC: Tính đúng B̂ = D̂ = 100° | 1
 
 ### Bài 11. Hình thang cân
-> Mặt cắt của nhiều con đê, mái nhà hay chiếc xô nhựa có dạng hình thang cân – một hình thang "cân đối" với hai cạnh bên bằng nhau và hai đường chéo bằng nhau.
+> Mặt cắt của nhiều con đê, mái nhà hay chiếc xô nhựa có dạng hình thang cân – một hình thang “cân đối” với hai cạnh bên bằng nhau và hai đường chéo bằng nhau.
 MT: Nhận biết được hình thang, hình thang vuông, hình thang cân.
 MT: Giải thích được tính chất của hình thang cân: hai góc kề một đáy bằng nhau, hai cạnh bên bằng nhau, hai đường chéo bằng nhau.
 MT: Nhận biết được dấu hiệu để một hình thang là hình thang cân; vận dụng tính toán và chứng minh.
@@ -864,7 +864,7 @@ DB: Dạng 1. Tính độ dài, số đo góc trong hình bình hành
 - Dùng các tính chất: cạnh đối bằng nhau, góc đối bằng nhau, hai góc kề một cạnh bù nhau.
 - Giao điểm O của hai đường chéo là trung điểm của mỗi đường: OA = AC : 2, OB = BD : 2.
 DB: Dạng 2. Chứng minh tứ giác là hình bình hành
-- Đọc giả thiết để chọn dấu hiệu phù hợp: có trung điểm của hai đoạn thẳng → dùng dấu hiệu về đường chéo; có một cặp cạnh song song và bằng nhau → dùng dấu hiệu "hai cạnh đối song song và bằng nhau"; …
+- Đọc giả thiết để chọn dấu hiệu phù hợp: có trung điểm của hai đoạn thẳng → dùng dấu hiệu về đường chéo; có một cặp cạnh song song và bằng nhau → dùng dấu hiệu “hai cạnh đối song song và bằng nhau”; …
 - Trình bày: nêu đủ các yếu tố của dấu hiệu rồi kết luận.
 DB: Dạng 3. Chứng minh đoạn thẳng bằng nhau, ba điểm thẳng hàng
 - Chứng minh tứ giác là hình bình hành rồi dùng tính chất về cạnh đối, góc đối.
@@ -907,7 +907,7 @@ Q: ord | Cho hình bình hành ABCD; E là trung điểm của AB, F là trung �
 2) Do E thuộc AB, F thuộc CD nên AE ∥ CF
 3) AE = AB : 2 và CF = CD : 2 nên AE = CF
 4) Tứ giác AECF có hai cạnh đối AE và CF song song và bằng nhau nên là hình bình hành
-E: Bắt đầu từ tính chất của hình bình hành ABCD, suy ra AE ∥ CF và AE = CF, rồi áp dụng dấu hiệu "hai cạnh đối song song và bằng nhau".
+E: Bắt đầu từ tính chất của hình bình hành ABCD, suy ra AE ∥ CF và AE = CF, rồi áp dụng dấu hiệu “hai cạnh đối song song và bằng nhau”.
 TL: Cho hình bình hành ABCD, O là giao điểm của hai đường chéo. Một đường thẳng đi qua O cắt cạnh AB tại M và cắt cạnh CD tại N. Chứng minh: a) OM = ON; b) Tứ giác AMCN là hình bình hành.
 MAU: a) Vì ABCD là hình bình hành nên OA = OC và AB ∥ CD.
 MAU: Xét ΔOAM và ΔOCN có: góc OAM = góc OCN (so le trong, AB ∥ CD); OA = OC; góc AOM = góc CON (đối đỉnh). Do đó ΔOAM = ΔOCN (g.c.g), suy ra OM = ON.
@@ -1055,8 +1055,7 @@ E: BD = AC = 12 cm, OB = 6 cm.
 MT: Nắm được: định lí Thalès; định lí Thalès đảo.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định lí Thalès
-- Trong △ABC, nếu **MN 
--  BC** (M ∈ AB, N ∈ AC) thì **AM/AB = AN/AC; AM/MB = AN/NC; MB/AB = NC/AC**.
+- Trong △ABC, nếu **MN // BC** (M ∈ AB, N ∈ AC) thì **AM/AB = AN/AC; AM/MB = AN/NC; MB/AB = NC/AC**.
 HINH: 8-toan/b15-1.svg | MN // BC nên AM/MB = AN/NC.
 LT: 2. Định lí Thalès đảo
 - Nếu một đường thẳng cắt hai cạnh của tam giác và định ra trên hai cạnh đó những **đoạn thẳng tương ứng tỉ lệ** thì đường thẳng đó **song song** với cạnh còn lại.
@@ -1131,16 +1130,13 @@ LT: 3. Ghi nhớ nhanh
 HINH: 8-toan/b16-2.svg | Tóm tắt bằng hình: Đường trung bình, Tính chất, Số đường trung bình, Hệ quả.
 DB: Dạng 1. Tính độ dài, chứng minh song song
 - Tìm hai trung điểm của hai cạnh.
-- Dùng MN 
--  BC, MN = BC : 2.
+- Dùng MN // BC, MN = BC : 2.
 VD: △ABC có M, N là trung điểm của AB, AC, BC = 14 cm. Tính MN.
 B: MN là đường trung bình.
 KQ: MN = 7 cm.
 VD: Tứ giác ABCD có M, N, P, Q là trung điểm AB, BC, CD, DA. Chứng minh MNPQ là hình bình hành.
-B: MN là đường trung bình △ABC: MN 
-B:  AC, MN = ½AC.
-B: PQ là đường trung bình △ADC: PQ 
-B:  AC, PQ = ½AC.
+B: MN là đường trung bình △ABC: MN // AC, MN = ½AC.
+B: PQ là đường trung bình △ADC: PQ // AC, PQ = ½AC.
 KQ: MN // PQ và MN = PQ nên MNPQ là hình bình hành.
 GN: Đường trung bình: đoạn thẳng nối trung điểm hai cạnh của tam giác.
 GN: Tính chất: song song với cạnh thứ ba và bằng nửa cạnh ấy.
@@ -1252,6 +1248,7 @@ MT: Nắm được: thu thập dữ liệu; phân loại dữ liệu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thu thập dữ liệu
 - **Trực tiếp**: quan sát, làm thí nghiệm, phỏng vấn, phiếu hỏi. **Gián tiếp**: từ nguồn có sẵn đáng tin cậy.
+HINH: chung/du-lieu.svg | Thu thập → phân loại → lập bảng → vẽ biểu đồ → rút ra nhận xét
 LT: 2. Phân loại dữ liệu
 - Dữ liệu **định tính** và **định lượng**; số liệu gồm **rời rạc** (đếm) và **liên tục** (đo).
 LT: 3. Ghi nhớ nhanh
@@ -1434,6 +1431,7 @@ MT: Nắm được: phân thức đại số; điều kiện xác định, giá 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phân thức đại số
 - **A/B** (B ≠ đa thức 0): A là tử thức, B là mẫu thức. Mỗi đa thức cũng là phân thức với mẫu bằng 1.
+HINH: chung/phan-thuc.svg | Tính với phân thức giống như với phân số, luôn chú ý mẫu khác 0
 LT: 2. Điều kiện xác định, giá trị
 - Phân thức A/B xác định khi **B ≠ 0**. Ví dụ (x + 1)/(x − 2) xác định khi x ≠ 2.
 LT: 3. Ghi nhớ nhanh
@@ -1573,6 +1571,7 @@ MT: Nắm được: cộng, trừ cùng mẫu; cộng, trừ khác mẫu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cộng, trừ cùng mẫu
 - Cộng (trừ) các tử thức, **giữ nguyên mẫu thức**, rồi rút gọn.
+HINH: chung/phan-thuc.svg | Tính với phân thức giống như với phân số, luôn chú ý mẫu khác 0
 LT: 2. Cộng, trừ khác mẫu
 - **Quy đồng** mẫu thức rồi thực hiện như cùng mẫu. Khi trừ nhớ đặt tử trong **ngoặc** để đổi dấu đúng.
 LT: 3. Ghi nhớ nhanh
@@ -1638,6 +1637,7 @@ MT: Nắm được: phép nhân; phép chia.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phép nhân
 - Phân tích thành nhân tử, **rút gọn chéo** trước khi nhân. Có tính giao hoán, kết hợp, phân phối.
+HINH: chung/phan-thuc.svg | Tính với phân thức giống như với phân số, luôn chú ý mẫu khác 0
 LT: 2. Phép chia
 - Nhân với **phân thức nghịch đảo** của phân thức chia.
 LT: 3. Ghi nhớ nhanh
@@ -2068,6 +2068,7 @@ MT: Nắm được: kết quả có thể; kết quả thuận lợi.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Kết quả có thể
 - Các kết quả có thể của hành động hay thực nghiệm là những kết quả có thể xảy ra. Có trường hợp chúng **đồng khả năng** (gieo xúc xắc cân đối).
+HINH: chung/xac-suat.svg | Các kết quả đồng khả năng: xác suất = số kết quả thuận lợi : số kết quả có thể
 LT: 2. Kết quả thuận lợi
 - Kết quả **thuận lợi cho biến cố E** là kết quả mà khi nó xảy ra thì E xảy ra.
 LT: 3. Ghi nhớ nhanh
@@ -2196,6 +2197,7 @@ MT: Nắm được: xác suất thực nghiệm; ứng dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Xác suất thực nghiệm
 - Thực hiện n lần, biến cố E xảy ra k lần: xác suất thực nghiệm là **k/n**.
+HINH: chung/thuc-nghiem.svg | Tung càng nhiều lần, xác suất thực nghiệm càng gần xác suất 1/2
 LT: 2. Ứng dụng
 - Khi n **lớn**, dùng k/n để **ước lượng** xác suất; từ đó **dự báo** số lần xảy ra trong tương lai: k ≈ N·P.
 LT: 3. Ghi nhớ nhanh
@@ -2263,8 +2265,7 @@ LT: 1. Định nghĩa
 - Hai tam giác bằng nhau thì đồng dạng với k = 1. Tỉ số chu vi bằng k.
 HINH: 8-toan/b33-1.svg | Hai tam giác đồng dạng: cùng hình dạng, khác kích thước.
 LT: 2. Định lí
-- Nếu MN 
--  BC (M ∈ AB, N ∈ AC) thì **△AMN ∽ △ABC**.
+- Nếu MN // BC (M ∈ AB, N ∈ AC) thì **△AMN ∽ △ABC**.
 LT: 3. Ghi nhớ nhanh
 - **Hai tam giác đồng dạng**: các góc tương ứng bằng nhau và các cạnh tương ứng tỉ lệ.
 - **Tỉ số đồng dạng k**: k = A'B'/AB = B'C'/BC = C'A'/CA.

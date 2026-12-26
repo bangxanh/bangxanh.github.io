@@ -9,6 +9,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Nơi sống của thực vật
 - Thực vật sống ở **khắp nơi**: rừng, vườn, đồng ruộng, ao hồ, sa mạc.
 - Phân loại theo **môi trường sống**: thực vật sống **trên cạn** và thực vật sống **dưới nước**.
+HINH: chung/noi-song.svg | Thực vật, động vật sống ở nhiều môi trường khác nhau
 LT: 2. Ghi nhớ nhanh
 - **Sống trên cạn**: cây bàng, cây lúa nương, cây xoài.
 - **Sống dưới nước**: cây sen, bèo, rong.
@@ -65,6 +66,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Nơi sống của động vật
 - Động vật sống ở rừng, đồng cỏ, sa mạc, ao hồ, biển, trong nhà…
 - Theo **môi trường sống** có: động vật sống **trên cạn**, **dưới nước**; một số sống được **cả trên cạn và dưới nước**.
+HINH: chung/noi-song.svg | Thực vật, động vật sống ở nhiều môi trường khác nhau
 LT: 2. Ghi nhớ nhanh
 - **Động vật trên cạn**: hươu, voi, gà, mèo.
 - **Động vật dưới nước**: cá, tôm, mực.
@@ -119,6 +121,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Việc làm ảnh hưởng đến nơi sống
 - Việc **có hại**: chặt phá rừng, xả rác, xả nước thải, dùng nhiều thuốc trừ sâu.
 - Việc **có lợi**: trồng cây, dọn rác, không săn bắt thú rừng.
+HINH: chung/bao-ve-moi-truong.svg | Việc nhỏ mỗi ngày: trồng cây, tiết kiệm nước, phân loại rác
 LT: 2. Ghi nhớ nhanh
 - **Vứt rác bừa bãi**: làm ô nhiễm nơi sống của sinh vật.
 - **Chặt phá rừng**: động vật mất nơi ở.
@@ -264,6 +267,7 @@ LT: 4. Thực vật và động vật quanh em
 - **Ghi chép**: viết vào phiếu quan sát.
 - **Mang theo**: mũ, nước uống, bút, vở.
 - **Giữ an toàn**: không hái hoa, không trêu con vật.
+HINH: chung/noi-song.svg | Thực vật, động vật sống ở nhiều môi trường khác nhau
 DB: Dạng 1. Thực vật sống ở đâu?
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -353,6 +357,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Cơ quan vận động
 - **Cơ quan vận động** gồm **bộ xương** và **hệ cơ**.
 - Cơ **co và duỗi** kéo xương chuyển động ở các **khớp**: khớp khuỷu tay, khớp gối, khớp háng.
+HINH: chung/co-xuong.svg | Xương, khớp và cơ phối hợp giúp cơ thể cử động (chấm đỏ là khớp)
 LT: 2. Ghi nhớ nhanh
 - **Bộ xương**: nâng đỡ, tạo hình dáng cơ thể.
 - **Hệ cơ**: bao phủ xương, co duỗi giúp cử động.
@@ -409,6 +414,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Phòng tránh cong vẹo cột sống
 - Ngồi học **đúng tư thế**; bàn ghế phù hợp chiều cao; không mang vác nặng.
 - Đeo cặp **trên hai vai**.
+HINH: chung/ngoi-dung.svg | Ngồi học đúng tư thế để bảo vệ cơ quan vận động
 LT: 2. Phòng tránh gãy xương
 - Không trèo cây, không trượt cầu thang; đội mũ bảo hiểm khi đi xe máy, xe đạp điện.
 LT: 3. Ghi nhớ nhanh
@@ -529,6 +535,7 @@ MT: Nắm được: việc nên làm; việc không nên làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Việc nên làm
 - Thở bằng **mũi**; đeo khẩu trang nơi nhiều bụi; giữ ấm cổ, ngực khi lạnh; dọn nhà sạch sẽ; tập thể dục nơi thoáng khí.
+HINH: chung/ho-hap.svg | Đường đi của không khí: mũi → khí quản → phế quản → phổi
 LT: 2. Việc không nên làm
 - Không đến gần khói thuốc lá, khói bếp than; không nhét vật lạ vào mũi.
 LT: 3. Ghi nhớ nhanh
@@ -648,6 +655,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Chăm sóc cơ quan bài tiết nước tiểu
 - Uống đủ nước (khoảng 5 – 6 cốc mỗi ngày), **không nhịn tiểu**, không ăn quá mặn.
 - Tắm rửa thường xuyên, thay đồ lót hằng ngày.
+HINH: chung/bai-tiet.svg | Thận lọc chất thải từ máu tạo thành nước tiểu
 LT: 2. Ghi nhớ nhanh
 - **Uống đủ nước**: giúp thận hoạt động tốt.
 - **Không nhịn tiểu**: tránh bệnh sỏi thận, viêm.
@@ -887,6 +895,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Biểu hiện và thiệt hại
 - Thiên tai là hiện tượng tự nhiên **bất thường** gây hại cho người, nhà cửa, cây trồng, vật nuôi.
 - Chặt phá rừng, ô nhiễm môi trường làm thiên tai nhiều hơn.
+HINH: chung/thien-tai.svg | Thiên tai gây thiệt hại lớn: cần theo dõi dự báo và làm theo hướng dẫn
 LT: 2. Ghi nhớ nhanh
 - **Bão**: gió rất mạnh kèm mưa lớn.
 - **Lũ lụt**: nước dâng cao, ngập nhà cửa.

@@ -9,6 +9,7 @@ MT: Nắm được: họ hàng nội, ngoại; ngày kỉ niệm, sự kiện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Họ hàng nội, ngoại
 - Xưng hô đúng: em trai của bố là **chú**, em trai của mẹ là **cậu**, em gái của mẹ là **dì** (miền Nam gọi khác đôi chút).
+HINH: chung/gia-dinh.svg | Ba thế hệ cùng sống trong một gia đình
 LT: 2. Ngày kỉ niệm, sự kiện
 - Giúp mọi người **gắn bó**, chia sẻ niềm vui, tưởng nhớ người đã khuất.
 LT: 3. Ghi nhớ nhanh
@@ -121,6 +122,7 @@ MT: Nắm được: vì sao phải giữ vệ sinh xung quanh nhà?; việc làm
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải giữ vệ sinh xung quanh nhà?
 - Phòng **bệnh do ruồi, muỗi, chuột**, không khí trong lành.
+HINH: chung/don-dep.svg | Đồ dùng để đúng chỗ, nhà cửa gọn gàng, sạch sẽ
 LT: 2. Việc làm phù hợp
 - Quét sân, nhổ cỏ, **thu gom rác**, tưới cây.
 LT: 3. Ghi nhớ nhanh
@@ -267,6 +269,7 @@ MT: Nắm được: hoạt động kết nối với cộng đồng; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hoạt động kết nối với cộng đồng
 - Do nhà trường tổ chức, có sự tham gia của **học sinh, phụ huynh, địa phương**.
+HINH: chung/bao-ve-moi-truong.svg | Việc nhỏ mỗi ngày: trồng cây, tiết kiệm nước, phân loại rác
 LT: 2. Ý nghĩa
 - Rèn lòng **nhân ái**, trách nhiệm, đoàn kết.
 LT: 3. Ghi nhớ nhanh
@@ -522,6 +525,7 @@ MT: Nắm được: hoạt động sản xuất nông nghiệp; tiêu dùng ti�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hoạt động sản xuất nông nghiệp
 - Gồm **trồng trọt, chăn nuôi, thủy sản, lâm nghiệp**.
+HINH: chung/lang-que.svg | Quê em: nhà cửa, ruộng lúa, dòng sông và bà con nông dân
 LT: 2. Tiêu dùng tiết kiệm
 - Không **lãng phí** thức ăn, dùng sản phẩm địa phương để bảo vệ môi trường.
 LT: 3. Ghi nhớ nhanh
@@ -579,8 +583,10 @@ MT: Nắm được: sản xuất thủ công; sản xuất công nghiệp.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sản xuất thủ công
 - Sản phẩm **khéo léo, mang nét riêng** của địa phương.
+HINH: chung/thu-cong.svg | Bàn tay khéo léo tạo nên sản phẩm đẹp và bền
 LT: 2. Sản xuất công nghiệp
 - Sản xuất **nhanh, số lượng lớn**; cần xử lí chất thải để bảo vệ môi trường.
+HINH: chung/nong-cong-nghiep.svg | Nông nghiệp tạo ra lương thực – công nghiệp tạo ra hàng hóa
 LT: 3. Ghi nhớ nhanh
 - **Thủ công**: làm bằng tay, dụng cụ đơn giản: gốm, đan lát, dệt.
 - **Công nghiệp**: dùng máy móc: may mặc, luyện thép, ô tô.
@@ -634,6 +640,7 @@ MT: Nắm được: di tích và cảnh quan; cách ứng xử.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Di tích và cảnh quan
 - Di tích gắn với **lịch sử, văn hóa**; cảnh quan do **thiên nhiên** tạo ra.
+HINH: chung/van-mieu.svg | Văn Miếu – Quốc Tử Giám: nơi thờ Khổng Tử và dạy học, biểu tượng hiếu học
 LT: 2. Cách ứng xử
 - Tôn trọng, **không làm hư hại hiện vật**, bỏ rác đúng nơi.
 LT: 3. Ghi nhớ nhanh
@@ -706,6 +713,7 @@ LT: 3. Di tích lịch sử – văn hóa và cảnh quan thiên nhiên
 - **Khi tham quan**: giữ vệ sinh, không khắc vẽ.
 - **Trang phục**: lịch sự ở nơi tôn nghiêm.
 HINH: 3-khxh/b12-3.svg | Tóm tắt bằng hình: Di tích lịch sử – văn hóa, Cảnh quan thiên nhiên, Khi tham quan, Trang phục.
+HINH: chung/lang-que.svg | Quê em: nhà cửa, ruộng lúa, dòng sông và bà con nông dân
 DB: Dạng 1. Hoạt động sản xuất nông nghiệp
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -837,6 +845,7 @@ MT: Nắm được: vẻ đẹp Việt Nam; thể hiện niềm tự hào.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vẻ đẹp Việt Nam
 - Đẹp về **thiên nhiên, con người, lịch sử**.
+HINH: chung/vn-vi-tri.svg | Bốn điểm cực trên đất liền của Tổ quốc
 LT: 2. Thể hiện niềm tự hào
 - Học tốt, giữ gìn **bản sắc**, giới thiệu Việt Nam với bạn bè quốc tế.
 LT: 3. Ghi nhớ nhanh
@@ -895,6 +904,7 @@ MT: Nắm được: vì sao quan tâm hàng xóm?; việc em làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao quan tâm hàng xóm?
 - Hàng xóm ở gần, **giúp nhau lúc khó khăn**.
+HINH: chung/ghep-suc.svg | Bạn bè giúp nhau thì việc khó cũng thành dễ
 LT: 2. Việc em làm
 - Lời nói, việc làm **phù hợp lứa tuổi**.
 LT: 3. Ghi nhớ nhanh
@@ -951,6 +961,7 @@ MT: Nắm được: biểu hiện của ham học hỏi; lợi ích.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu hiện của ham học hỏi
 - **Chăm đọc sách, tích cực phát biểu**, tìm tòi.
+HINH: chung/hoc-bai.svg | Ngồi đúng tư thế, đủ ánh sáng, học theo thời gian biểu
 LT: 2. Lợi ích
 - Hiểu biết rộng, **học tốt**, được quý mến.
 LT: 3. Ghi nhớ nhanh
@@ -1009,6 +1020,7 @@ MT: Nắm được: biểu hiện; vì sao cần giữ lời hứa?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu hiện
 - **Đúng hẹn**, nói đi đôi với làm.
+HINH: chung/trung-thuc.svg | Dũng cảm nói thật và nhận lỗi: được mọi người tin yêu
 LT: 2. Vì sao cần giữ lời hứa?
 - Được **tin tưởng, tôn trọng**.
 LT: 3. Ghi nhớ nhanh
@@ -1120,6 +1132,7 @@ MT: Nắm được: vì sao cần biết điểm mạnh, điểm yếu?; cách k
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần biết điểm mạnh, điểm yếu?
 - Để **phát huy và tiến bộ**, ứng xử phù hợp.
+HINH: chung/tu-nhan-thuc.svg | Tự nhận thức, tự lập, thích ứng với thay đổi
 LT: 2. Cách khám phá bản thân
 - Tự đánh giá, **hỏi ý kiến người thân, bạn bè**, tham gia hoạt động.
 LT: 3. Ghi nhớ nhanh
@@ -1225,6 +1238,7 @@ MT: Nắm được: quy tắc đi bộ; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy tắc đi bộ
 - Đi đúng phần đường, **tuân thủ đèn tín hiệu**, chú ý quan sát.
+HINH: chung/giao-thong.svg | Qua đường ở vạch kẻ, khi đèn dành cho người đi bộ màu xanh, có người lớn dắt
 LT: 2. Ý nghĩa
 - Bảo vệ an toàn cho **mình và người khác**.
 LT: 3. Ghi nhớ nhanh
@@ -1276,6 +1290,7 @@ MT: Nắm được: quy tắc an toàn; nhắc nhở mọi người.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy tắc an toàn
 - Lên, xuống khi phương tiện **dừng hẳn**, không đùa nghịch.
+HINH: chung/giao-thong.svg | Qua đường ở vạch kẻ, khi đèn dành cho người đi bộ màu xanh, có người lớn dắt
 LT: 2. Nhắc nhở mọi người
 - Khuyên bạn bè, người thân **cùng thực hiện**.
 LT: 3. Ghi nhớ nhanh

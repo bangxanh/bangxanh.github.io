@@ -2,7 +2,7 @@
 # 9 | toan | Toán 9
 ## Chương I. Phương trình và hệ hai phương trình bậc nhất hai ẩn
 ### Bài 1. Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn
-> Bài toán "vừa gà vừa chó" quen thuộc thực chất là một hệ hai phương trình bậc nhất hai ẩn – công cụ giải rất nhiều bài toán thực tế.
+> Bài toán “vừa gà vừa chó” quen thuộc thực chất là một hệ hai phương trình bậc nhất hai ẩn – công cụ giải rất nhiều bài toán thực tế.
 MT: Nhận biết phương trình bậc nhất hai ẩn ax + by = c và nghiệm của nó.
 MT: Nhận biết hệ hai phương trình bậc nhất hai ẩn; kiểm tra một cặp số có là nghiệm của hệ hay không.
 MT: Biểu diễn tập nghiệm bằng đường thẳng; lập được hệ phương trình từ bài toán thực tế.
@@ -27,7 +27,7 @@ VD: Cặp số (2; 3) có phải là nghiệm của hệ { x + y = 5 ; 2x − y 
 B: Thay vào phương trình thứ nhất: 2 + 3 = 5 (đúng).
 B: Thay vào phương trình thứ hai: 2·2 − 3 = 1 (đúng).
 KQ: (2; 3) là nghiệm của hệ.
-VD: Lập hệ phương trình cho bài toán dân gian: "Vừa gà vừa chó, bó lại cho tròn, ba mươi sáu con, một trăm chân chẵn."
+VD: Lập hệ phương trình cho bài toán dân gian: “Vừa gà vừa chó, bó lại cho tròn, ba mươi sáu con, một trăm chân chẵn.”
 B: Gọi x là số gà, y là số chó (x, y nguyên dương).
 B: Tổng số con: x + y = 36; tổng số chân: 2x + 4y = 100.
 KQ: Hệ { x + y = 36 ; 2x + 4y = 100 } – có nghiệm x = 22, y = 14 (22 gà, 14 chó).
@@ -304,6 +304,7 @@ MT: Nắm được: bất đẳng thức; tính chất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Bất đẳng thức
 - a ≥ b nghĩa là a > b hoặc a = b (“a không nhỏ hơn b”).
+HINH: chung/bat-dang-thuc.svg | Tính chất của bất đẳng thức
 LT: 2. Tính chất
 - **Cộng** cùng một số: giữ chiều.
 - **Nhân** với số **dương**: giữ chiều; với số **âm**: **đổi chiều**.
@@ -436,6 +437,7 @@ MT: Nắm được: căn bậc hai; căn thức bậc hai.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Căn bậc hai
 - Số **dương** a có **hai** căn bậc hai đối nhau; số 0 có một căn bậc hai là 0; số **âm** không có căn bậc hai.
+HINH: chung/can-bac-hai.svg | Căn bậc hai số học của a là độ dài cạnh hình vuông có diện tích a
 LT: 2. Căn thức bậc hai
 - √A xác định khi **A ≥ 0**. Với mọi biểu thức A: **√(A²) = ∣A∣** (= A nếu A ≥ 0; = −A nếu A < 0).
 LT: 3. Ghi nhớ nhanh
@@ -498,6 +500,7 @@ MT: Nắm được: khai căn bậc hai và phép nhân; khai căn bậc hai và
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khai căn bậc hai và phép nhân
 - Với A, B không âm: **√A·√B = √(AB)**.
+HINH: chung/can-bac-hai.svg | Căn bậc hai số học của a là độ dài cạnh hình vuông có diện tích a
 LT: 2. Khai căn bậc hai và phép chia
 - Với A ≥ 0, B > 0: **√A/√B = √(A/B)**.
 LT: 3. Ghi nhớ nhanh
@@ -563,6 +566,7 @@ MT: Nắm được: đưa thừa số ra ngoài, vào trong dấu căn; trục c
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đưa thừa số ra ngoài, vào trong dấu căn
 - √(a²b) = a√b (a ≥ 0, b ≥ 0). Hai căn thức cùng biểu thức dưới dấu căn thì cộng trừ được: 3√2 + 5√2 = 8√2.
+HINH: chung/can-bac-hai.svg | Căn bậc hai số học của a là độ dài cạnh hình vuông có diện tích a
 LT: 2. Trục căn thức ở mẫu
 - A/√B = **A√B/B**.
 - C/(√A + √B) = **C(√A − √B)/(A − B)** (A, B ≥ 0, A ≠ B).
@@ -629,6 +633,7 @@ MT: Nắm được: căn bậc ba; căn thức bậc ba.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Căn bậc ba
 - **∛a = x** nghĩa là **x³ = a**. Mọi số thực (kể cả số âm) đều có đúng một căn bậc ba.
+HINH: chung/can-bac-ba.svg | Căn bậc ba của a là độ dài cạnh khối lập phương có thể tích a
 LT: 2. Căn thức bậc ba
 - ∛A với A là biểu thức đại số; ∛A xác định với mọi giá trị làm A xác định; **∛(A³) = A**.
 LT: 3. Ghi nhớ nhanh
@@ -963,6 +968,7 @@ MT: Nắm được: độ dài cung tròn; diện tích hình quạt tròn và h
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Độ dài cung tròn
 - Cung có số đo n° của đường tròn bán kính R: **l = (n/180)·πR**.
+HINH: chung/hinh-quat.svg | Độ dài cung tròn n° và diện tích hình quạt tròn
 LT: 2. Diện tích hình quạt tròn và hình vành khuyên
 - Hình quạt: **S = (n/360)·πR² = l·R/2**. Hình vành khuyên: **S = π(R² − r²)**.
 LT: 3. Ghi nhớ nhanh
@@ -1231,6 +1237,7 @@ MT: Nắm được: cách giải dạng đặc biệt; công thức nghiệm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cách giải dạng đặc biệt
 - ax² + bx = 0: đặt **x làm nhân tử chung**. ax² + c = 0: đưa về **x² = m**.
+HINH: chung/pt-bac-hai.svg | Số nghiệm = số giao điểm của parabol với trục hoành
 LT: 2. Công thức nghiệm
 - Tính **Δ = b² − 4ac**. Δ > 0: hai nghiệm phân biệt; Δ = 0: nghiệm kép; Δ < 0: vô nghiệm.
 - Khi b chẵn: **Δ' = b'² − ac**, x = (−b' ± √Δ')/a.
@@ -1302,6 +1309,7 @@ MT: Nắm được: định lí Viète; ứng dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định lí Viète
 - Nếu x₁, x₂ là hai nghiệm của ax² + bx + c = 0 (a ≠ 0) thì **x₁ + x₂ = −b/a, x₁x₂ = c/a**.
+HINH: chung/viete.svg | Định lí Viète: tổng và tích hai nghiệm tính theo các hệ số
 LT: 2. Ứng dụng
 - **Nhẩm nghiệm**; **tìm hai số** biết tổng và tích; tính giá trị biểu thức đối xứng: x₁² + x₂² = S² − 2P.
 LT: 3. Ghi nhớ nhanh
@@ -1693,6 +1701,7 @@ MT: Nắm được: kết quả thuận lợi; tính xác suất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Kết quả thuận lợi
 - Một kết quả là **thuận lợi** cho biến cố E nếu E xảy ra khi có kết quả đó.
+HINH: chung/co-dien.svg | Lập bảng để đếm hết các kết quả đồng khả năng
 LT: 2. Tính xác suất
 - Nếu các kết quả có thể **đồng khả năng**: **P(E) = (số kết quả thuận lợi cho E)/(tổng số kết quả có thể)**.
 LT: 3. Ghi nhớ nhanh

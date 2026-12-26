@@ -21,7 +21,7 @@ const contentSrc = fs.readFileSync(path.join(SITE, 'data', 'content.js'), 'utf8'
 const D = JSON.parse(contentSrc.slice(contentSrc.indexOf('=') + 1).trim().replace(/;\s*$/, ''));
 
 const errors = [];
-const br = (t) => String(t || '').replace(/\s+\/\/\s+/g, '\n').trim();
+const br = (t) => String(t || '').replace(/ \/\/ /g, '\u00a0//\u00a0').trim();   // // là kí hiệu song song, không cho ngắt dòng
 function slug(t) {
   return String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D')
     .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');

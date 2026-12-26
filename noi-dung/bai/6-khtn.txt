@@ -2,7 +2,7 @@
 # 6 | khtn | Khoa học tự nhiên 6
 ## Chương I. Mở đầu về Khoa học tự nhiên
 ### Bài 1. Giới thiệu về Khoa học tự nhiên
-> Vì sao trời mưa lại có cầu vồng? Vì sao cây xanh cần ánh sáng? Khoa học tự nhiên giúp em trả lời những câu hỏi "vì sao" quanh mình.
+> Vì sao trời mưa lại có cầu vồng? Vì sao cây xanh cần ánh sáng? Khoa học tự nhiên giúp em trả lời những câu hỏi “vì sao” quanh mình.
 MT: Nêu được khái niệm Khoa học tự nhiên.
 MT: Trình bày được vai trò của Khoa học tự nhiên trong cuộc sống.
 MT: Phân biệt được các lĩnh vực chính của Khoa học tự nhiên; phân biệt vật sống và vật không sống.
@@ -29,10 +29,10 @@ DB: Dạng 2. Xếp hiện tượng vào lĩnh vực
 - Liên quan chuyển động, lực, ánh sáng, điện → Vật lí; chất biến đổi → Hóa học; sinh vật → Sinh học; Trái Đất, bầu trời → KH Trái Đất, Thiên văn.
 DB: Dạng 3. Phân biệt vật sống, vật không sống
 - Kiểm tra 4 đặc điểm: trao đổi chất, lớn lên, sinh sản, cảm ứng.
-VD: Hiện tượng "cây xanh hướng về phía ánh sáng" thuộc lĩnh vực nào?
+VD: Hiện tượng “cây xanh hướng về phía ánh sáng” thuộc lĩnh vực nào?
 B: Đối tượng nghiên cứu là cây xanh – một sinh vật.
 KQ: Thuộc lĩnh vực Sinh học.
-VD: Chiếc ô tô chuyển động, "uống" xăng và thải khói. Ô tô có phải vật sống không?
+VD: Chiếc ô tô chuyển động, “uống” xăng và thải khói. Ô tô có phải vật sống không?
 B: Ô tô không tự lớn lên, không sinh sản, không cảm ứng như sinh vật.
 KQ: Ô tô là vật không sống.
 GN: KHTN nghiên cứu sự vật, hiện tượng, quy luật tự nhiên.
@@ -207,7 +207,7 @@ TC: Các bước đúng | 2
 TC: Lưu ý hợp lí | 1
 
 ### Bài 4. Sử dụng kính hiển vi quang học
-> Một giọt nước ao nhìn bằng mắt thường trong veo, nhưng dưới kính hiển vi lại là cả một "thế giới" sinh vật nhỏ bé đang bơi lội!
+> Một giọt nước ao nhìn bằng mắt thường trong veo, nhưng dưới kính hiển vi lại là cả một “thế giới” sinh vật nhỏ bé đang bơi lội!
 MT: Nêu được cấu tạo của kính hiển vi quang học và chức năng các bộ phận.
 MT: Sử dụng được kính hiển vi quang học đúng cách.
 MT: Biết cách bảo quản kính hiển vi.
@@ -359,7 +359,7 @@ LT: 2. Dụng cụ đo khối lượng
 HINH: 6-khtn/can-dong-ho.svg | Cân đồng hồ: GHĐ là số lớn nhất trên mặt đồng hồ, ĐCNN là khoảng giữa hai vạch chia liên tiếp; đọc số chỉ của kim sau khi kim đứng yên.
 LT: 3. Cách đo khối lượng
 - **Ước lượng** khối lượng vật để chọn cân phù hợp.
-- **Điều chỉnh** cân về vạch số 0 (hoặc nhấn nút "0" ở cân điện tử).
+- **Điều chỉnh** cân về vạch số 0 (hoặc nhấn nút “0” ở cân điện tử).
 - **Đặt vật** lên đĩa cân; **mắt nhìn vuông góc** với vạch chia.
 - **Đọc và ghi kết quả** theo vạch chia gần nhất (hoặc số hiện trên màn hình).
 DB: Dạng 1. Đổi đơn vị khối lượng
@@ -383,7 +383,7 @@ B) kilôgam *
 C) tấn
 D) lạng
 E: Kilôgam (kg) là đơn vị chuẩn.
-Q: mc | Trên hộp sữa ghi "Khối lượng tịnh 400 g". Con số đó cho biết
+Q: mc | Trên hộp sữa ghi “Khối lượng tịnh 400 g”. Con số đó cho biết
 A) khối lượng cả hộp sữa
 B) khối lượng sữa trong hộp *
 C) khối lượng vỏ hộp
@@ -470,7 +470,7 @@ Q: sa | Một bộ phim bắt đầu lúc 19 giờ 30 phút và kết thúc lúc
 ANS: 100
 E: 21 giờ 10 phút − 19 giờ 30 phút = 1 giờ 40 phút = 100 phút.
 TL: Hãy thiết kế cách đo thời gian một bạn đi bộ hết chiều dài sân trường (khoảng 50 m) bằng đồng hồ bấm giây, nêu cách làm để kết quả chính xác hơn.
-MAU: Một bạn đứng ở vạch xuất phát hô "bắt đầu" và đi; bạn cầm đồng hồ nhấn START cùng lúc.
+MAU: Một bạn đứng ở vạch xuất phát hô “bắt đầu” và đi; bạn cầm đồng hồ nhấn START cùng lúc.
 MAU: Khi bạn đi bộ chạm vạch đích, nhấn STOP và đọc kết quả.
 MAU: Để chính xác hơn: đo 3 lần, lấy giá trị trung bình; người bấm giờ đứng ở vạch đích, quan sát kĩ.
 TC: Cách đo đúng | 2
@@ -482,7 +482,7 @@ MT: Nêu được khái niệm nhiệt độ; đơn vị đo nhiệt độ (°C,
 MT: Nêu được cấu tạo, nguyên tắc của nhiệt kế; dùng được nhiệt kế đo nhiệt độ.
 MT: Hiểu được cảm giác nóng lạnh có thể không chính xác.
 LT: 1. Nhiệt độ và cảm giác nóng lạnh
-- **Nhiệt độ** là số đo độ "nóng", "lạnh" của vật.
+- **Nhiệt độ** là số đo độ “nóng”, “lạnh” của vật.
 - Cảm giác của tay có thể **sai**: nhúng tay vào nước ấm sau khi nhúng nước lạnh thấy nóng, sau khi nhúng nước nóng lại thấy mát.
 LT: 2. Thang nhiệt độ và đơn vị
 - **Thang Celsius (°C)**: nước đá đang tan 0 °C, nước sôi 100 °C.
@@ -564,7 +564,7 @@ DB: Dạng 2. Phân loại vật thể
 - Tự nhiên/nhân tạo; hữu sinh/vô sinh.
 DB: Dạng 3. Nhận biết tính chất vật lí – hóa học
 - Có tạo chất mới → tính chất hóa học; không → tính chất vật lí.
-VD: Trong câu "Ấm nhôm dùng để đun nước", đâu là vật thể, đâu là chất?
+VD: Trong câu “Ấm nhôm dùng để đun nước”, đâu là vật thể, đâu là chất?
 B: Vật thể: ấm (do nhôm tạo nên).
 KQ: Chất: nhôm, nước.
 VD: Đường cháy thành than khi đun quá lửa. Đây là tính chất vật lí hay hóa học?
@@ -673,7 +673,7 @@ TC: Nêu đúng ngưng tụ tạo mây | 1
 TC: Giải thích mưa, vòng tuần hoàn | 1
 
 ### Bài 11. Oxygen. Không khí
-> Chúng ta có thể nhịn ăn vài ngày nhưng không thể nhịn thở quá vài phút. Oxygen trong không khí là "sự sống" của con người và muôn loài.
+> Chúng ta có thể nhịn ăn vài ngày nhưng không thể nhịn thở quá vài phút. Oxygen trong không khí là “sự sống” của con người và muôn loài.
 MT: Nêu được tính chất vật lí và vai trò của oxygen (duy trì sự sống, sự cháy).
 MT: Nêu được thành phần của không khí; vai trò của không khí.
 MT: Trình bày được sự ô nhiễm không khí và biện pháp bảo vệ môi trường không khí.
@@ -804,7 +804,7 @@ TC: Giải thích thân nồi đúng | 1
 TC: Giải thích tay cầm đúng | 2
 
 ### Bài 13. Một số nguyên liệu
-> Gạch được làm từ đất sét, xi măng từ đá vôi, thép từ quặng sắt… Nguyên liệu là "đầu vào" của mọi quá trình sản xuất.
+> Gạch được làm từ đất sét, xi măng từ đá vôi, thép từ quặng sắt… Nguyên liệu là “đầu vào” của mọi quá trình sản xuất.
 MT: Nêu được khái niệm nguyên liệu; một số nguyên liệu thông dụng (đá vôi, quặng, cát, đất sét, dầu mỏ…).
 MT: Nêu được tính chất, ứng dụng của một số nguyên liệu.
 MT: Đề xuất được cách sử dụng nguyên liệu an toàn, hiệu quả, bền vững.
@@ -1136,7 +1136,7 @@ TC: Tách muối đúng | 1
 
 ## Chương V. Tế bào
 ### Bài 18. Tế bào – Đơn vị cơ bản của sự sống
-> Mọi cơ thể sống đều được tạo nên từ tế bào – những "viên gạch" nhỏ bé xây nên sự sống.
+> Mọi cơ thể sống đều được tạo nên từ tế bào – những “viên gạch” nhỏ bé xây nên sự sống.
 MT: Nêu được khái niệm tế bào và chức năng của tế bào.
 MT: Nêu được hình dạng, kích thước của một số loại tế bào.
 MT: Nhận biết được tế bào là đơn vị cấu trúc và đơn vị chức năng của cơ thể sống.
@@ -1214,7 +1214,7 @@ TC: Nêu được tế bào lớn lên và phân chia làm tăng số lượng t
 TC: Liên hệ với sự lớn lên và thay thế tế bào của cơ thể | 1
 
 ### Bài 19. Cấu tạo và chức năng các thành phần của tế bào
-> Tế bào giống như một "nhà máy" thu nhỏ: có vỏ bảo vệ, có xưởng sản xuất và có "phòng điều khiển" chỉ huy mọi hoạt động.
+> Tế bào giống như một “nhà máy” thu nhỏ: có vỏ bảo vệ, có xưởng sản xuất và có “phòng điều khiển” chỉ huy mọi hoạt động.
 MT: Nêu được cấu tạo và chức năng các thành phần chính của tế bào: màng tế bào, tế bào chất, nhân.
 MT: Phân biệt được tế bào nhân sơ và tế bào nhân thực; tế bào động vật và tế bào thực vật.
 MT: Nhận biết được lục lạp là bào quan thực hiện quang hợp ở tế bào thực vật.
@@ -1241,7 +1241,7 @@ KQ: Tế bào da người không có lục lạp nên không có màu xanh.
 VD: Một tế bào có thành tế bào, có vùng nhân nhưng không có màng nhân. Đó là tế bào gì?
 B: Không có màng nhân → tế bào nhân sơ.
 KQ: Đó là tế bào vi khuẩn.
-GN: Nhân là "trung tâm điều khiển" của tế bào.
+GN: Nhân là “trung tâm điều khiển” của tế bào.
 GN: Nhân sơ: chưa có màng nhân; nhân thực: có màng nhân.
 GN: Lục lạp chỉ có ở tế bào thực vật (phần xanh của cây).
 Q: mc | Thành phần nào điều khiển mọi hoạt động sống của tế bào?
@@ -1611,7 +1611,7 @@ TC: Nêu điểm khác nhau | 1
 
 ## Chương VII. Đa dạng thế giới sống
 ### Bài 25. Hệ thống phân loại sinh vật
-> Trên Trái Đất có hàng triệu loài sinh vật. Để dễ nghiên cứu, các nhà khoa học xếp chúng vào các "ngăn kéo" từ lớn đến nhỏ – đó là hệ thống phân loại.
+> Trên Trái Đất có hàng triệu loài sinh vật. Để dễ nghiên cứu, các nhà khoa học xếp chúng vào các “ngăn kéo” từ lớn đến nhỏ – đó là hệ thống phân loại.
 MT: Nêu được sự cần thiết của việc phân loại thế giới sống.
 MT: Nêu được các bậc phân loại từ nhỏ đến lớn: loài, chi, họ, bộ, lớp, ngành, giới.
 MT: Nêu được 5 giới sinh vật; cách gọi tên sinh vật (tên địa phương, tên khoa học).
@@ -1627,7 +1627,7 @@ LT: 4. Cách gọi tên sinh vật
 - **Tên địa phương** (tên thường gọi): khác nhau theo vùng (quả dứa – quả thơm – quả khóm).
 - **Tên khoa học** (thống nhất toàn thế giới): gồm **tên chi + tên loài**, viết nghiêng (người: *Homo sapiens*; mèo nhà: *Felis catus*).
 DB: Dạng 1. Sắp xếp các bậc phân loại
-- Nhớ câu: "Loài – Chi – Họ – Bộ – Lớp – Ngành – Giới" (nhỏ → lớn).
+- Nhớ câu: “Loài – Chi – Họ – Bộ – Lớp – Ngành – Giới” (nhỏ → lớn).
 DB: Dạng 2. Xếp sinh vật vào giới
 - Vi khuẩn → Khởi sinh; trùng roi, tảo → Nguyên sinh; nấm → Nấm; cây → Thực vật; con vật → Động vật.
 DB: Dạng 3. Nhận biết tên khoa học
@@ -1684,7 +1684,7 @@ TC: Chỉ ra hạn chế của tên địa phương | 1
 TC: Nêu ưu điểm của tên khoa học | 2
 
 ### Bài 26. Khóa lưỡng phân
-> Gặp một con vật lạ, làm sao biết nó thuộc nhóm nào? Khóa lưỡng phân giúp em trả lời bằng cách đi qua từng cặp câu hỏi "có – không".
+> Gặp một con vật lạ, làm sao biết nó thuộc nhóm nào? Khóa lưỡng phân giúp em trả lời bằng cách đi qua từng cặp câu hỏi “có – không”.
 MT: Nêu được khái niệm khóa lưỡng phân và nguyên tắc xây dựng.
 MT: Sử dụng được khóa lưỡng phân để phân loại một số sinh vật.
 MT: Xây dựng được khóa lưỡng phân đơn giản với một nhóm sinh vật.
@@ -1703,7 +1703,7 @@ DB: Dạng 2. Xây dựng khóa lưỡng phân
 - Chọn đặc điểm dễ quan sát, đối lập rõ ràng (có lông vũ/không; có chân/không).
 DB: Dạng 3. Đếm số bước, số nhóm
 - Với n sinh vật, khóa lưỡng phân có (n − 1) lần phân chia (điểm rẽ nhánh).
-VD: Dùng khóa: "1a. Có lông vũ → Gà; 1b. Không có lông vũ → 2. 2a. Sống dưới nước, có vây → Cá; 2b. Không có vây → 3. 3a. Có lông mao → Mèo; 3b. Da trần, ẩm → Ếch". Con vật có da trần, ẩm, không vây, không lông vũ là gì?
+VD: Dùng khóa: “1a. Có lông vũ → Gà; 1b. Không có lông vũ → 2. 2a. Sống dưới nước, có vây → Cá; 2b. Không có vây → 3. 3a. Có lông mao → Mèo; 3b. Da trần, ẩm → Ếch”. Con vật có da trần, ẩm, không vây, không lông vũ là gì?
 B: Không lông vũ → bước 2; không có vây → bước 3; da trần, ẩm → 3b.
 KQ: Đó là con ếch.
 VD: Cần bao nhiêu lần phân chia để xây dựng khóa lưỡng phân cho 6 loài?
@@ -1717,7 +1717,7 @@ A) 1
 B) 2 *
 C) 3
 D) 4
-E: "Lưỡng" nghĩa là hai.
+E: “Lưỡng” nghĩa là hai.
 Q: mc | Cặp đặc điểm nào phù hợp để phân chia trong khóa lưỡng phân?
 A) Có cánh – Không có cánh *
 B) Màu đỏ – Sống lâu
@@ -1733,7 +1733,7 @@ E: Liệt kê → chia → chia tiếp → vẽ sơ đồ.
 Q: tf | Về khóa lưỡng phân:
 a) Mỗi bước dùng một cặp đặc điểm đối lập. | Đ
 b) Kết thúc khi mỗi nhóm còn một sinh vật. | Đ
-c) Có thể dùng đặc điểm "đẹp – xấu" để phân chia. | S
+c) Có thể dùng đặc điểm “đẹp – xấu” để phân chia. | S
 d) Với 5 sinh vật cần 4 lần phân chia. | Đ
 E: Đặc điểm phải khách quan, dễ quan sát.
 Q: sa | Cần bao nhiêu lần phân chia để xây dựng khóa lưỡng phân cho 8 loài thực vật?
@@ -1813,7 +1813,7 @@ TC: 2 tác hại | 1
 TC: 3 biện pháp phòng bệnh | 1
 
 ### Bài 28. Thực hành: Làm sữa chua và quan sát vi khuẩn
-> Từ một ít sữa đặc, sữa chua cái và nước ấm, sau một đêm em đã có hũ sữa chua thơm ngon – nhờ "công nhân" vi khuẩn lactic.
+> Từ một ít sữa đặc, sữa chua cái và nước ấm, sau một đêm em đã có hũ sữa chua thơm ngon – nhờ “công nhân” vi khuẩn lactic.
 MT: Thực hiện được quy trình làm sữa chua.
 MT: Quan sát được vi khuẩn trong sữa chua (hoặc nước dưa muối) bằng kính hiển vi.
 MT: Giải thích được vai trò của vi khuẩn trong làm sữa chua.
@@ -1945,7 +1945,7 @@ TC: So sánh cách sống | 1
 TC: So sánh cách phòng, chữa | 1
 
 ### Bài 30. Nguyên sinh vật
-> Váng xanh trên mặt ao, "trùng" gây bệnh sốt rét, tảo biển làm thạch rau câu… đều là nguyên sinh vật – những sinh vật nhỏ bé nhưng vô cùng đa dạng.
+> Váng xanh trên mặt ao, “trùng” gây bệnh sốt rét, tảo biển làm thạch rau câu… đều là nguyên sinh vật – những sinh vật nhỏ bé nhưng vô cùng đa dạng.
 MT: Nêu được hình dạng, cấu tạo của một số nguyên sinh vật.
 MT: Nêu được vai trò của nguyên sinh vật trong tự nhiên và đời sống.
 MT: Nêu được một số bệnh do nguyên sinh vật (sốt rét, kiết lị) và cách phòng tránh.
@@ -2012,7 +2012,7 @@ TC: Nêu đúng đường lây | 1
 TC: Biện pháp phòng bệnh hợp lí | 1
 
 ### Bài 31. Thực hành: Quan sát nguyên sinh vật
-> Giọt nước ao tưởng như trong veo lại là "ngôi nhà" của trùng roi, trùng giày, tảo… Hãy cùng soi kính hiển vi để gặp họ!
+> Giọt nước ao tưởng như trong veo lại là “ngôi nhà” của trùng roi, trùng giày, tảo… Hãy cùng soi kính hiển vi để gặp họ!
 MT: Làm được tiêu bản giọt nước ao để quan sát nguyên sinh vật.
 MT: Quan sát, vẽ và mô tả được trùng roi, trùng giày, tảo.
 MT: Viết được báo cáo thực hành.
@@ -2213,7 +2213,7 @@ TC: Nêu đúng đặc điểm nấm mũ | 1
 TC: Nêu đúng đặc điểm nấm mốc | 1
 
 ### Bài 34. Thực vật
-> Từ đám rêu nhỏ xíu trên tường ẩm đến cây chò cao hàng chục mét trong rừng, thực vật đa dạng vô cùng và là "lá phổi xanh" của Trái Đất.
+> Từ đám rêu nhỏ xíu trên tường ẩm đến cây chò cao hàng chục mét trong rừng, thực vật đa dạng vô cùng và là “lá phổi xanh” của Trái Đất.
 MT: Phân biệt được các nhóm thực vật: Rêu, Dương xỉ, Hạt trần, Hạt kín.
 MT: Nêu được vai trò của thực vật đối với tự nhiên và con người.
 MT: Nêu được vai trò của thực vật trong chống xói mòn, điều hòa khí hậu.
@@ -2268,8 +2268,8 @@ E: Xếp nhóm theo mạch dẫn, cách sinh sản.
 Q: sa | Một cây xanh trưởng thành hấp thụ khoảng 22 kg CO₂ mỗi năm. Một khu vườn có 50 cây hấp thụ bao nhiêu kg CO₂ mỗi năm?
 ANS: 1100
 E: 22 × 50 = 1100 kg.
-TL: Vì sao nói "rừng là lá phổi xanh của Trái Đất"? Nêu 3 việc em có thể làm để bảo vệ cây xanh.
-MAU: Rừng quang hợp, hấp thụ lượng lớn CO₂ và thải ra O₂, giúp không khí trong lành, điều hòa khí hậu – như lá phổi giúp "thở".
+TL: Vì sao nói “rừng là lá phổi xanh của Trái Đất”? Nêu 3 việc em có thể làm để bảo vệ cây xanh.
+MAU: Rừng quang hợp, hấp thụ lượng lớn CO₂ và thải ra O₂, giúp không khí trong lành, điều hòa khí hậu – như lá phổi giúp “thở”.
 MAU: Việc làm: trồng và chăm sóc cây xanh; không bẻ cành, ngắt lá, khắc lên thân cây; tuyên truyền bảo vệ rừng, tiết kiệm giấy.
 TC: Giải thích đúng | 1
 TC: 3 việc làm phù hợp | 2
@@ -2406,7 +2406,7 @@ TC: 3 vai trò có lợi có ví dụ | 2
 TC: 2 tác hại có ví dụ | 1
 
 ### Bài 37. Thực hành: Quan sát và nhận biết một số nhóm động vật ngoài thiên nhiên
-> Ra vườn, ra ao, ra cánh đồng – em sẽ gặp kiến, ong, bướm, giun, ốc, ếch, chim… Mỗi con vật là một "đại diện" của một nhóm động vật.
+> Ra vườn, ra ao, ra cánh đồng – em sẽ gặp kiến, ong, bướm, giun, ốc, ếch, chim… Mỗi con vật là một “đại diện” của một nhóm động vật.
 MT: Quan sát, nhận biết được một số nhóm động vật ngoài thiên nhiên.
 MT: Chụp ảnh, ghi chép đặc điểm, xếp được động vật vào nhóm.
 MT: Có ý thức bảo vệ động vật và môi trường sống của chúng.
@@ -2535,7 +2535,7 @@ TC: 3 nguyên nhân đúng | 1
 TC: 3 việc làm phù hợp | 2
 
 ### Bài 39. Tìm hiểu sinh vật ngoài thiên nhiên
-> Một buổi dã ngoại khoa học: quan sát cây cỏ, côn trùng, chim chóc, ghi chép và tự lập "bộ sưu tập" sinh vật của riêng nhóm em.
+> Một buổi dã ngoại khoa học: quan sát cây cỏ, côn trùng, chim chóc, ghi chép và tự lập “bộ sưu tập” sinh vật của riêng nhóm em.
 MT: Thực hiện được tìm hiểu sinh vật ngoài thiên nhiên: quan sát, ghi chép, chụp ảnh, phân loại.
 MT: Sử dụng được kính lúp, khóa lưỡng phân để nhận biết sinh vật.
 MT: Làm được báo cáo (poster, bài trình chiếu) về sự đa dạng sinh vật đã quan sát.
@@ -2622,7 +2622,7 @@ DB: Dạng 1. Nhận biết lực tiếp xúc – không tiếp xúc
 DB: Dạng 2. Chỉ ra tác dụng của lực
 - Thay đổi tốc độ, thay đổi hướng, biến dạng (có thể cùng lúc nhiều tác dụng).
 DB: Dạng 3. Xác định vật tác dụng lực và vật chịu lực
-- "Vật A tác dụng lực lên vật B".
+- “Vật A tác dụng lực lên vật B”.
 VD: Thủ môn bắt được quả bóng đang bay tới. Lực của tay thủ môn có tác dụng gì?
 B: Quả bóng đang chuyển động bị dừng lại.
 KQ: Lực làm thay đổi tốc độ (làm bóng dừng lại), đồng thời có thể làm bóng hơi biến dạng.
@@ -2668,7 +2668,7 @@ TC: Nêu được thay đổi tốc độ, biến dạng | 1
 TC: Xác định đúng lực tiếp xúc | 1
 
 ### Bài 41. Biểu diễn lực
-> Lực không nhìn thấy được, nhưng ta có thể "vẽ" lực bằng một mũi tên: gốc ở đâu, hướng về đâu, dài bao nhiêu.
+> Lực không nhìn thấy được, nhưng ta có thể “vẽ” lực bằng một mũi tên: gốc ở đâu, hướng về đâu, dài bao nhiêu.
 MT: Nêu được đơn vị lực là niutơn (N); đo được lực bằng lực kế.
 MT: Biểu diễn được lực bằng mũi tên có điểm đặt, phương, chiều, độ lớn theo tỉ xích.
 MT: Đọc được lực từ hình biểu diễn.
@@ -2852,9 +2852,9 @@ Q: match | Nối khối lượng với trọng lượng tương ứng:
 3) 45 kg | 450 N
 4) 1 tấn | 10 000 N
 E: Đổi về kg rồi nhân 10.
-TL: Bạn An nói: "Lên Mặt Trăng em sẽ nhẹ hơn nên khối lượng của em giảm". Em có đồng ý không? Giải thích.
+TL: Bạn An nói: “Lên Mặt Trăng em sẽ nhẹ hơn nên khối lượng của em giảm”. Em có đồng ý không? Giải thích.
 MAU: Không đồng ý. Khối lượng là lượng chất tạo nên cơ thể, không thay đổi khi lên Mặt Trăng.
-MAU: Cái thay đổi là trọng lượng: lực hút của Mặt Trăng nhỏ hơn Trái Đất (khoảng 1/6), nên trọng lượng giảm, An cảm thấy "nhẹ" hơn.
+MAU: Cái thay đổi là trọng lượng: lực hút của Mặt Trăng nhỏ hơn Trái Đất (khoảng 1/6), nên trọng lượng giảm, An cảm thấy “nhẹ” hơn.
 TC: Khẳng định đúng khối lượng không đổi | 1
 TC: Giải thích trọng lượng giảm | 2
 
@@ -2926,7 +2926,7 @@ TC: Nêu đúng hệ quả trượt, phanh khó | 1
 TC: Kết luận biện pháp an toàn | 1
 
 ### Bài 45. Lực cản của nước
-> Đi bộ dưới nước khó hơn trên cạn rất nhiều – đó là do lực cản của nước. Cá, tàu thuyền đều có hình dạng đặc biệt để "vượt" lực cản này.
+> Đi bộ dưới nước khó hơn trên cạn rất nhiều – đó là do lực cản của nước. Cá, tàu thuyền đều có hình dạng đặc biệt để “vượt” lực cản này.
 MT: Nêu được lực cản của nước (và không khí) lên vật chuyển động trong nó.
 MT: Nêu được các yếu tố ảnh hưởng đến lực cản: diện tích mặt cản, hình dạng vật.
 MT: Giải thích được hình dạng thuôn của cá, tàu thuyền; ứng dụng.
@@ -3186,7 +3186,7 @@ TC: Sơ đồ xe máy đúng | 1
 TC: Chỉ ra phần hao phí | 1
 
 ### Bài 49. Năng lượng hao phí
-> Bóng đèn sợi đốt chỉ biến khoảng 5% điện năng thành ánh sáng, phần còn lại thành nhiệt "vô ích". Hiểu năng lượng có ích và hao phí giúp em chọn thiết bị tiết kiệm điện.
+> Bóng đèn sợi đốt chỉ biến khoảng 5% điện năng thành ánh sáng, phần còn lại thành nhiệt “vô ích”. Hiểu năng lượng có ích và hao phí giúp em chọn thiết bị tiết kiệm điện.
 MT: Nêu được năng lượng có ích và năng lượng hao phí trong quá trình chuyển hóa năng lượng.
 MT: Lấy được ví dụ về năng lượng hao phí luôn xuất hiện khi năng lượng chuyển hóa.
 MT: Nêu được biện pháp giảm hao phí, sử dụng năng lượng tiết kiệm.
@@ -3311,7 +3311,7 @@ E: Mỗi việc làm góp phần tiết kiệm năng lượng.
 Q: sa | Một quạt điện 50 W chạy 8 giờ mỗi ngày. Trong 30 ngày quạt tiêu thụ bao nhiêu kWh?
 ANS: 12
 E: 0,05 kW × 8 h × 30 = 12 kWh.
-TL: Em hãy lập kế hoạch "Gia đình tiết kiệm điện" trong một tháng gồm ít nhất 4 việc làm và cách theo dõi kết quả.
+TL: Em hãy lập kế hoạch “Gia đình tiết kiệm điện” trong một tháng gồm ít nhất 4 việc làm và cách theo dõi kết quả.
 MAU: Việc làm: thay đèn LED; tắt thiết bị khi không dùng; rút phích cắm thiết bị ở chế độ chờ; đặt điều hòa 26 – 28 °C, kết hợp quạt.
 MAU: Theo dõi: ghi chỉ số công tơ điện đầu tháng và cuối tháng, so sánh số kWh với tháng trước.
 MAU: Đánh giá: nếu số điện giảm, duy trì và chia sẻ kinh nghiệm cho hàng xóm.
@@ -3319,7 +3319,7 @@ TC: Ít nhất 4 việc làm hợp lí | 2
 TC: Có cách theo dõi, đánh giá | 1
 
 ### Bài 51. Tiết kiệm năng lượng
-> Lăn một quả bóng trên sàn rồi để nó tự dừng lại: năng lượng của quả bóng đã đi đâu? Thực hành này giúp em "nhìn thấy" sự chuyển hóa và bảo toàn năng lượng.
+> Lăn một quả bóng trên sàn rồi để nó tự dừng lại: năng lượng của quả bóng đã đi đâu? Thực hành này giúp em “nhìn thấy” sự chuyển hóa và bảo toàn năng lượng.
 MT: Thực hiện được thí nghiệm đơn giản về sự chuyển hóa năng lượng (thế năng ↔ động năng).
 MT: Chỉ ra được năng lượng hao phí trong thí nghiệm.
 MT: Đề xuất được cách giảm hao phí trong thí nghiệm, liên hệ thực tế.
@@ -3368,7 +3368,7 @@ E: Thế năng → động năng → nhiệt năng.
 Q: tf | Về bài thực hành:
 a) Thả bi ở vị trí càng cao trên máng thì bi lăn càng xa. | Đ
 b) Bóng nảy lên cao đúng bằng độ cao thả. | S
-c) Tiếng "bộp" khi bóng chạm đất là năng lượng âm. | Đ
+c) Tiếng “bộp” khi bóng chạm đất là năng lượng âm. | Đ
 d) Ma sát làm một phần động năng chuyển thành nhiệt năng. | Đ
 E: Bóng luôn nảy thấp hơn độ cao thả do có hao phí.
 Q: sa | Thả bóng từ độ cao 120 cm, lần nảy đầu cao 90 cm. Độ cao nảy bằng bao nhiêu phần trăm độ cao thả?
@@ -3385,7 +3385,7 @@ TC: Nhận xét, giải thích đúng | 1
 
 ## Chương X. Trái Đất và bầu trời
 ### Bài 52. Chuyển động nhìn thấy của Mặt Trời. Thiên thể
-> Sáng nào Mặt Trời cũng "mọc" ở phía đông, chiều "lặn" ở phía tây. Thật ra Mặt Trời không đi quanh Trái Đất – chính Trái Đất đang tự quay!
+> Sáng nào Mặt Trời cũng “mọc” ở phía đông, chiều “lặn” ở phía tây. Thật ra Mặt Trời không đi quanh Trái Đất – chính Trái Đất đang tự quay!
 MT: Giải thích được hiện tượng Mặt Trời mọc ở phía đông, lặn ở phía tây (chuyển động nhìn thấy).
 MT: Nêu được khái niệm thiên thể; phân biệt được sao, hành tinh, vệ tinh.
 MT: Vận dụng xác định phương hướng nhờ Mặt Trời.
@@ -3439,10 +3439,10 @@ E: Phân loại theo khả năng phát sáng và chuyển động quanh thiên t
 Q: sa | Trái Đất tự quay 360° trong khoảng 24 giờ. Trong 4 giờ Trái Đất quay được bao nhiêu độ?
 ANS: 60
 E: 360 : 24 × 4 = 60°.
-TL: Giải thích vì sao khi đi xe buýt nhìn ra cửa sổ ta thấy cây cối "chạy lùi", và liên hệ với hiện tượng Mặt Trời mọc ở đông, lặn ở tây.
+TL: Giải thích vì sao khi đi xe buýt nhìn ra cửa sổ ta thấy cây cối “chạy lùi”, và liên hệ với hiện tượng Mặt Trời mọc ở đông, lặn ở tây.
 MAU: Xe chuyển động về phía trước, người ngồi trên xe chuyển động cùng xe nên thấy cây cối đứng yên bên đường như chạy lùi về phía sau.
 MAU: Tương tự, người đứng trên Trái Đất quay cùng Trái Đất từ tây sang đông nên thấy Mặt Trời chuyển động ngược lại từ đông sang tây: mọc ở đông, lặn ở tây.
-TC: Giải thích hiện tượng cây "chạy lùi" | 1
+TC: Giải thích hiện tượng cây “chạy lùi” | 1
 TC: Liên hệ đúng với Trái Đất tự quay | 2
 
 ### Bài 53. Mặt Trăng
@@ -3511,7 +3511,7 @@ TC: Cách làm đúng | 1
 TC: Mô tả, giải thích kết quả | 1
 
 ### Bài 54. Hệ Mặt Trời
-> Trái Đất của chúng ta chỉ là một trong tám hành tinh quay quanh Mặt Trời. Hệ Mặt Trời là "gia đình" thiên thể gần gũi nhất với loài người.
+> Trái Đất của chúng ta chỉ là một trong tám hành tinh quay quanh Mặt Trời. Hệ Mặt Trời là “gia đình” thiên thể gần gũi nhất với loài người.
 MT: Mô tả được sơ lược cấu trúc Hệ Mặt Trời: Mặt Trời và 8 hành tinh.
 MT: Nêu được các hành tinh xếp theo thứ tự xa dần Mặt Trời; đơn vị thiên văn (AU).
 MT: Phân biệt được nhóm hành tinh đất đá và nhóm hành tinh khí khổng lồ.
@@ -3528,7 +3528,7 @@ LT: 3. Hai nhóm hành tinh
 - **Nhóm đất đá** (gần Mặt Trời): Thủy, Kim, Trái Đất, Hỏa – kích thước nhỏ, bề mặt rắn.
 - **Nhóm khí khổng lồ** (xa Mặt Trời): Mộc, Thổ, Thiên Vương, Hải Vương – kích thước lớn, chủ yếu là khí; Mộc tinh lớn nhất.
 DB: Dạng 1. Sắp xếp hành tinh
-- Nhớ câu: "Thủy – Kim – Trái Đất – Hỏa – Mộc – Thổ – Thiên Vương – Hải Vương".
+- Nhớ câu: “Thủy – Kim – Trái Đất – Hỏa – Mộc – Thổ – Thiên Vương – Hải Vương”.
 DB: Dạng 2. Đổi khoảng cách AU ↔ km
 - d (km) = d (AU) × 150 triệu km.
 DB: Dạng 3. Tính thời gian ánh sáng đi
@@ -3580,7 +3580,7 @@ TC: Nêu đúng nhóm khí khổng lồ | 1
 TC: Nêu điểm giống nhau | 1
 
 ### Bài 55. Ngân Hà
-> Vào những đêm trời quang, không trăng, ở nơi ít đèn, em có thể thấy một dải sáng mờ vắt ngang bầu trời – đó là Ngân Hà, "ngôi nhà" lớn của Hệ Mặt Trời.
+> Vào những đêm trời quang, không trăng, ở nơi ít đèn, em có thể thấy một dải sáng mờ vắt ngang bầu trời – đó là Ngân Hà, “ngôi nhà” lớn của Hệ Mặt Trời.
 MT: Nêu được Ngân Hà là một thiên hà, gồm rất nhiều ngôi sao; Hệ Mặt Trời nằm trong Ngân Hà.
 MT: Nêu được khái niệm năm ánh sáng; tính toán đơn giản với năm ánh sáng.
 MT: Nhận biết được một số chòm sao trên bầu trời đêm.
@@ -3593,14 +3593,14 @@ LT: 2. Năm ánh sáng
 - **Năm ánh sáng** là quãng đường ánh sáng đi được trong 1 năm, khoảng **9 460 tỉ km** (≈ 9,46 × 10¹² km). Đây là đơn vị đo **khoảng cách**, không phải thời gian.
 - Ngôi sao gần Hệ Mặt Trời nhất (sao Cận Tinh – Proxima Centauri) cách khoảng **4,2 năm ánh sáng**.
 LT: 3. Chòm sao
-- **Chòm sao** là nhóm sao nhìn thấy gần nhau trên bầu trời, tạo thành hình dạng quen thuộc: Đại Hùng (Gấu Lớn, có hình "cái gáo"), Tiểu Hùng (có sao Bắc Cực), Thiên Hậu (hình chữ W), Lạp Hộ (Orion).
+- **Chòm sao** là nhóm sao nhìn thấy gần nhau trên bầu trời, tạo thành hình dạng quen thuộc: Đại Hùng (Gấu Lớn, có hình “cái gáo”), Tiểu Hùng (có sao Bắc Cực), Thiên Hậu (hình chữ W), Lạp Hộ (Orion).
 - Sao Bắc Cực gần như đứng yên trên bầu trời phía bắc ⇒ dùng để **xác định hướng bắc** vào ban đêm.
 DB: Dạng 1. Nhận biết Ngân Hà, thiên hà
 - Ngân Hà là một thiên hà; Hệ Mặt Trời là một phần rất nhỏ của Ngân Hà.
 DB: Dạng 2. Tính toán với năm ánh sáng
 - Khoảng cách (km) = số năm ánh sáng × 9 460 tỉ km.
 DB: Dạng 3. Xác định phương hướng nhờ sao
-- Tìm chòm Đại Hùng, kéo dài cạnh "miệng gáo" khoảng 5 lần để gặp sao Bắc Cực ⇒ hướng bắc.
+- Tìm chòm Đại Hùng, kéo dài cạnh “miệng gáo” khoảng 5 lần để gặp sao Bắc Cực ⇒ hướng bắc.
 VD: Sao Cận Tinh cách Hệ Mặt Trời khoảng 4,2 năm ánh sáng. Ánh sáng từ ngôi sao đó đến Trái Đất mất bao lâu?
 B: Năm ánh sáng là quãng đường ánh sáng đi trong 1 năm.
 KQ: Ánh sáng mất khoảng 4,2 năm ⇒ ta nhìn thấy ngôi sao đó như cách đây 4,2 năm.
@@ -3616,7 +3616,7 @@ B) một hành tinh
 C) thiên hà chứa Hệ Mặt Trời *
 D) một chòm sao
 E: Ngân Hà là thiên hà có hàng trăm tỉ ngôi sao, trong đó có Mặt Trời.
-Q: mc | "Năm ánh sáng" là đơn vị đo
+Q: mc | “Năm ánh sáng” là đơn vị đo
 A) thời gian
 B) khoảng cách *
 C) khối lượng

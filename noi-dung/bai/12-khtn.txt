@@ -2,7 +2,7 @@
 # 12 | khtn | Vật lí 12
 ## Chương I. Vật lí nhiệt
 ### Bài 1. Cấu trúc của chất. Sự chuyển thể
-> Vì sao nước đá tan, nước sôi bay hơi, băng phiến "biến mất" dần? Mô hình động học phân tử giải thích cấu trúc của chất và mọi quá trình chuyển thể.
+> Vì sao nước đá tan, nước sôi bay hơi, băng phiến “biến mất” dần? Mô hình động học phân tử giải thích cấu trúc của chất và mọi quá trình chuyển thể.
 MT: Nêu được nội dung cơ bản của mô hình động học phân tử về cấu tạo chất.
 MT: Giải thích được đặc điểm của chất rắn, lỏng, khí dựa vào khoảng cách, lực tương tác và chuyển động của phân tử.
 MT: Gọi tên và giải thích được các quá trình chuyển thể: nóng chảy, đông đặc, hóa hơi, ngưng tụ, thăng hoa, ngưng kết.
@@ -32,7 +32,7 @@ VD: Vì sao chất khí dễ bị nén còn chất rắn, chất lỏng rất kh
 B: Ở thể khí, khoảng cách giữa các phân tử rất lớn so với kích thước phân tử, lực tương tác rất yếu.
 B: Khi nén, các phân tử khí dễ dàng lại gần nhau; ở rắn và lỏng các phân tử đã rất gần nhau, lực đẩy mạnh khi bị ép lại.
 KQ: Chất khí dễ nén vì giữa các phân tử có nhiều khoảng trống; chất rắn, lỏng gần như không nén được.
-VD: Gọi tên quá trình chuyển thể: (1) hơi nước đọng thành giọt trên nắp nồi; (2) cục nước đá khô "bốc khói" và nhỏ dần.
+VD: Gọi tên quá trình chuyển thể: (1) hơi nước đọng thành giọt trên nắp nồi; (2) cục nước đá khô “bốc khói” và nhỏ dần.
 B: (1) Hơi nước (khí) → giọt nước (lỏng): ngưng tụ.
 B: (2) CO₂ rắn → CO₂ khí, không qua thể lỏng: thăng hoa.
 KQ: (1) ngưng tụ; (2) thăng hoa.
@@ -81,6 +81,7 @@ MT: Nắm được: khái niệm nội năng; định luật I của nhiệt đ�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm nội năng
 - Nội năng của khí lí tưởng chỉ phụ thuộc **nhiệt độ**.
+HINH: chung/noi-nang.svg | Nội năng = tổng động năng và thế năng của các phân tử cấu tạo nên vật
 LT: 2. Định luật I của nhiệt động lực học
 - **ΔU = A + Q**. Hệ sinh công: A < 0; truyền nhiệt ra: Q < 0.
 LT: 3. Ghi nhớ nhanh
@@ -142,6 +143,7 @@ MT: Nắm được: khái niệm nhiệt độ; thang nhiệt độ, nhiệt k�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm nhiệt độ
 - Hai vật **cân bằng nhiệt** thì có cùng nhiệt độ.
+HINH: chung/nhiet-ke.svg | Hai mốc: nước đá đang tan và nước đang sôi (áp suất tiêu chuẩn)
 LT: 2. Thang nhiệt độ, nhiệt kế
 - Độ chênh lệch 1°C bằng độ chênh lệch **1 K**. °F = 1,8·°C + 32.
 LT: 3. Ghi nhớ nhanh
@@ -200,6 +202,7 @@ MT: Nắm được: hệ thức tính nhiệt lượng; thực hành đo nhiệt
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hệ thức tính nhiệt lượng
 - Q > 0 khi thu nhiệt. Cân bằng nhiệt: **Q_tỏa = Q_thu**.
+HINH: chung/nhiet-dung.svg | Nước có nhiệt dung riêng lớn: nóng lên chậm và nguội đi chậm
 LT: 2. Thực hành đo nhiệt dung riêng của nước
 - c = **P·Δτ/(m·Δt)** với P là công suất dây đun.
 LT: 3. Ghi nhớ nhanh
@@ -258,6 +261,7 @@ MT: Nắm được: khái niệm; thực hành đo λ của nước đá.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - Nhiệt dùng để **phá vỡ mạng tinh thể**, tăng thế năng tương tác phân tử.
+HINH: chung/nong-chay-hoa-hoi.svg | Khi nóng chảy và khi sôi, chất nhận nhiệt nhưng nhiệt độ không đổi (đồ thị của nước)
 LT: 2. Thực hành đo λ của nước đá
 - λ = P·Δτ/m với m là khối lượng đá **đã tan**.
 LT: 3. Ghi nhớ nhanh
@@ -313,6 +317,7 @@ MT: Nắm được: khái niệm; thực hành đo L của nước.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - Nhiệt dùng để **phá vỡ liên kết** giữa các phân tử chất lỏng.
+HINH: chung/nong-chay-hoa-hoi.svg | Khi nóng chảy và khi sôi, chất nhận nhiệt nhưng nhiệt độ không đổi (đồ thị của nước)
 LT: 2. Thực hành đo L của nước
 - Đo độ giảm khối lượng nước khi sôi: **L = P·Δτ/Δm**.
 LT: 3. Ghi nhớ nhanh
@@ -392,6 +397,7 @@ LT: 4. Nhiệt nóng chảy riêng
 - **Đơn vị**: J/kg.
 - **Nước đá**: λ ≈ 3,34·10⁵ J/kg.
 - **Trong khi nóng chảy**: nhiệt độ chất rắn kết tinh không đổi.
+HINH: chung/nhiet-dung.svg | Nước có nhiệt dung riêng lớn: nóng lên chậm và nguội đi chậm
 LT: 5. Nhiệt hóa hơi riêng
 - **Nhiệt hóa hơi**: Q = L·m.
 - **Nhiệt hóa hơi riêng L**: nhiệt lượng làm 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định.
@@ -478,6 +484,7 @@ MT: Nắm được: chuyển động và tương tác của các phân tử khí
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chuyển động và tương tác của các phân tử khí
 - Khoảng cách giữa các phân tử rất **lớn** so với kích thước nên khí dễ nén.
+HINH: chung/khi-li-tuong.svg | Khí lí tưởng: phân tử là chất điểm, chỉ tương tác khi va chạm
 LT: 2. Mô hình động học, khí lí tưởng
 - Khí thực ở áp suất **thấp**, nhiệt độ không quá thấp gần giống khí lí tưởng.
 LT: 3. Ghi nhớ nhanh
@@ -593,6 +600,7 @@ MT: Nắm được: định luật Charles; thí nghiệm minh họa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định luật Charles
 - p không đổi: V **tỉ lệ thuận** với nhiệt độ **tuyệt đối** T.
+HINH: chung/khi-charles.svg | Định luật Charles: áp suất không đổi thì thể tích tỉ lệ thuận với nhiệt độ tuyệt đối
 LT: 2. Thí nghiệm minh họa
 - Xi lanh có pít-tông nhẹ nhúng trong nước nóng, đọc V theo T.
 LT: 3. Ghi nhớ nhanh
@@ -647,6 +655,7 @@ MT: Nắm được: phương trình trạng thái của khí lí tưởng; vận
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phương trình trạng thái của khí lí tưởng
 - Áp dụng cho **khối lượng khí xác định**, T tính bằng **kelvin**.
+HINH: chung/khi-li-tuong.svg | Khí lí tưởng: phân tử là chất điểm, chỉ tương tác khi va chạm
 LT: 2. Vận dụng
 - Khí thực ở điều kiện thường tuân theo **gần đúng**.
 LT: 3. Ghi nhớ nhanh
@@ -701,6 +710,7 @@ MT: Nắm được: áp suất khí theo mô hình động học phân tử; qua
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Áp suất khí theo mô hình động học phân tử
 - pV = ⅓·N·m·v̄².
+HINH: chung/khi-li-tuong.svg | Khí lí tưởng: phân tử là chất điểm, chỉ tương tác khi va chạm
 LT: 2. Quan hệ động năng phân tử – nhiệt độ
 - Tốc độ căn quân phương: **√(3RT/M)**.
 LT: 3. Ghi nhớ nhanh
@@ -783,6 +793,7 @@ LT: 4. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa
 - **Hằng số Boltzmann**: k = R/N_A = 1,38·10⁻²³ J/K.
 - **Ý nghĩa**: nhiệt độ tuyệt đối tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử.
 - **Cùng nhiệt độ**: phân tử các khí khác nhau có cùng động năng trung bình.
+HINH: chung/khi-boyle.svg | Nén khí ở nhiệt độ không đổi: thể tích giảm bao nhiêu lần, áp suất tăng bấy nhiêu lần
 DB: Dạng 1. Định luật Boyle
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -863,6 +874,7 @@ MT: Nắm được: từ trường; đường sức từ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Từ trường
 - Dòng điện thẳng dài: đường sức là các **đường tròn đồng tâm**.
+HINH: chung/tu-truong.svg | Từ trường tồn tại xung quanh nam châm và xung quanh dòng điện
 LT: 2. Đường sức từ
 - Nơi đường sức **dày** thì từ trường **mạnh**. Trong lòng ống dây: từ trường **đều**.
 LT: 3. Ghi nhớ nhanh
@@ -920,8 +932,9 @@ MT: Nắm được: lực từ; cảm ứng từ, thực hành đo.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lực từ
 - Phương **vuông góc** với mặt phẳng chứa dây dẫn và cảm ứng từ.
+HINH: chung/luc-tu.svg | Dòng điện đặt trong từ trường chịu lực từ vuông góc với cả B và dây dẫn
 LT: 2. Cảm ứng từ, thực hành đo
-- **B = F/(I·L)** khi dây vuông góc với từ trường; đo bằng "cân dòng điện".
+- **B = F/(I·L)** khi dây vuông góc với từ trường; đo bằng “cân dòng điện”.
 LT: 3. Ghi nhớ nhanh
 - **Lực từ**: F = B·I·L·sin θ.
 - **Quy tắc bàn tay trái**: đường sức hướng vào lòng bàn tay, ngón giữa chỉ chiều dòng điện, ngón cái chỉ chiều lực.
@@ -974,6 +987,7 @@ MT: Nắm được: từ thông; định luật Faraday, Lenz.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Từ thông
 - Từ thông thay đổi khi **B, S hoặc α** thay đổi.
+HINH: chung/cam-ung-dien-tu.svg | Từ thông qua cuộn dây biến thiên thì trong cuộn dây xuất hiện dòng điện cảm ứng
 LT: 2. Định luật Faraday, Lenz
 - **e_c = −N·ΔΦ/Δt**.
 LT: 3. Ghi nhớ nhanh
@@ -1028,6 +1042,7 @@ MT: Nắm được: dòng điện xoay chiều; máy phát điện xoay chiều.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dòng điện xoay chiều
 - Biến thiên theo quy luật hàm **sin hoặc cos**. Mạng điện Việt Nam: **220 V – 50 Hz**.
+HINH: chung/may-phat.svg | Máy phát điện xoay chiều: khung dây quay đều sinh ra suất điện động xoay chiều
 LT: 2. Máy phát điện xoay chiều
 - Gồm **stator** và **rotor**. Dòng ba pha: ba dòng lệch pha **2π/3**.
 LT: 3. Ghi nhớ nhanh
@@ -1083,6 +1098,7 @@ MT: Nắm được: máy biến áp; các ứng dụng khác.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Máy biến áp
 - Hoạt động với dòng điện **xoay chiều**, dựa trên cảm ứng điện từ. **U₁I₁ = U₂I₂** (lí tưởng).
+HINH: chung/may-bien-ap.svg | Máy biến áp tăng, giảm điện áp xoay chiều nhờ cảm ứng điện từ
 LT: 2. Các ứng dụng khác
 - Bếp từ làm nóng **đáy nồi** bằng dòng Foucault nên chỉ dùng được nồi nhiễm từ.
 LT: 3. Ghi nhớ nhanh
@@ -1137,6 +1153,7 @@ MT: Nắm được: điện từ trường; mô hình sóng điện từ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Điện từ trường
 - Hai mặt **không tách rời** của một trường thống nhất.
+HINH: chung/song-dien-tu.svg | Sóng điện từ là sóng ngang: E và B vuông góc nhau, cùng vuông góc phương truyền
 LT: 2. Mô hình sóng điện từ
 - Là **sóng ngang**; ba vectơ E⃗, B⃗, v⃗ tạo thành **tam diện thuận**.
 LT: 3. Ghi nhớ nhanh
@@ -1219,6 +1236,7 @@ LT: 4. Máy phát điện xoay chiều
 - **Phần ứng**: các cuộn dây xuất hiện suất điện động.
 - **Suất điện động**: e = E₀·cos(ωt + φ), E₀ = N·B·S·ω.
 - **Giá trị hiệu dụng**: I = I₀/√2, U = U₀/√2.
+HINH: chung/luc-tu.svg | Dòng điện đặt trong từ trường chịu lực từ vuông góc với cả B và dây dẫn
 LT: 5. Ứng dụng hiện tượng cảm ứng điện từ
 - **Máy biến áp**: U₂/U₁ = N₂/N₁ (lí tưởng).
 - **Tăng áp, hạ áp**: N₂ > N₁ tăng áp; N₂ < N₁ hạ áp.
@@ -1305,6 +1323,7 @@ MT: Nắm được: hiện tượng tán xạ hạt α; mô hình hạt nhân.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hiện tượng tán xạ hạt α
 - Hầu hết hạt α **đi thẳng**; rất ít hạt bị lệch góc lớn ⇒ nguyên tử **rỗng**, hạt nhân nhỏ, mang điện dương.
+HINH: chung/hat-nhan.svg | Mô hình nguyên tử carbon-12 (không đúng tỉ lệ: hạt nhân thật nhỏ hơn rất nhiều)
 LT: 2. Mô hình hạt nhân
 - Điện tích hạt nhân: **+Ze**.
 LT: 3. Ghi nhớ nhanh
@@ -1360,6 +1379,7 @@ MT: Nắm được: phản ứng hạt nhân; năng lượng liên kết, phân 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phản ứng hạt nhân
 - Bảo toàn: **điện tích, số nucleon, năng lượng, động lượng**.
+HINH: chung/phan-hach.svg | Phản ứng phân hạch: hạt nhân nặng vỡ ra, tỏa năng lượng lớn
 LT: 2. Năng lượng liên kết, phân hạch và tổng hợp
 - Hạt nhân có A từ 50 đến 80 **bền nhất** (≈ 8,8 MeV/nucleon).
 LT: 3. Ghi nhớ nhanh
@@ -1460,10 +1480,10 @@ d) Độ phóng xạ: H = λ·N, đơn vị Bq. | Đ
 E: Sửa lại – Tia γ: sóng điện từ, đâm xuyên rất mạnh; Tia α: hạt nhân ⁴He, ion hóa mạnh, đâm xuyên yếu.
 Q: sa | Mẫu chất phóng xạ có khối lượng 64 g, chu kì bán rã 10 ngày. Sau 20 ngày còn lại bao nhiêu gam?
 ANS: 16
-E: 64/2 mũ 2 = 16.
+E: 64/2² = 16.
 Q: sa | Mẫu chất phóng xạ có khối lượng 64 g, chu kì bán rã 5 ngày. Sau 15 ngày còn lại bao nhiêu gam?
 ANS: 8
-E: 64/2 mũ 3 = 8.
+E: 64/2³ = 8.
 
 ### Bài 24. Công nghiệp hạt nhân
 // @soan
@@ -1555,6 +1575,7 @@ LT: 4. Công nghiệp hạt nhân
 - **Y học**: xạ trị, chẩn đoán bằng đồng vị phóng xạ (PET).
 - **Nông nghiệp**: chiếu xạ bảo quản, tạo giống đột biến.
 - **An toàn phóng xạ**: giảm thời gian, tăng khoảng cách, che chắn.
+HINH: chung/phan-hach.svg | Phản ứng phân hạch: hạt nhân nặng vỡ ra, tỏa năng lượng lớn
 DB: Dạng 1. Cấu trúc hạt nhân
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1594,7 +1615,7 @@ d) Phân hạch, nhiệt hạch: hạt nhân nặng vỡ; hai hạt nhẹ kết 
 E: Sửa lại – Năng lượng liên kết riêng: W_lk/A: càng lớn hạt nhân càng bền; Phản ứng hạt nhân: quá trình biến đổi hạt nhân, bảo toàn Z và A.
 Q: sa | Mẫu chất phóng xạ có khối lượng 64 g, chu kì bán rã 10 ngày. Sau 20 ngày còn lại bao nhiêu gam?
 ANS: 16
-E: 64/2 mũ 2 = 16.
+E: 64/2² = 16.
 Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 1) Nông nghiệp | chiếu xạ bảo quản, tạo giống đột biến
 2) Thanh điều khiển | hấp thụ neutron để điều khiển phản ứng (cadmi, bo)
@@ -1639,8 +1660,10 @@ MT: Nắm được: ester; lipid – chất béo.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ester
 - Nhiệt độ sôi **thấp hơn** acid, alcohol cùng phân tử khối vì không có liên kết hydrogen giữa các phân tử.
+HINH: chung/ester.svg | Ester thường có mùi thơm; thủy phân trong kiềm gọi là phản ứng xà phòng hóa
 LT: 2. Lipid – chất béo
 - Acid béo: palmitic C₁₅H₃₁COOH, stearic C₁₇H₃₅COOH, oleic C₁₇H₃₃COOH.
+HINH: chung/lipid.svg | Chất béo là triester của glycerol với acid béo, nhẹ hơn và không tan trong nước
 LT: 3. Ghi nhớ nhanh
 - **Ester**: thay –OH của nhóm –COOH bằng –OR': RCOOR'.
 - **Danh pháp**: tên gốc R' + tên gốc acid (đuôi ate): ethyl acetate.
@@ -1768,6 +1791,7 @@ LT: 2. Xà phòng và chất giặt rửa
 - **Nước cứng**: xà phòng mất tác dụng, chất giặt rửa tổng hợp ít bị ảnh hưởng.
 - **Chất giặt rửa tự nhiên**: bồ kết, bồ hòn.
 HINH: 12-khtn/hhb3-2.svg | Tóm tắt bằng hình: Xà phòng, Chất giặt rửa tổng hợp, Cấu tạo, Nước cứng, Chất giặt rửa tự nhiên.
+HINH: chung/ester.svg | Ester thường có mùi thơm; thủy phân trong kiềm gọi là phản ứng xà phòng hóa
 DB: Dạng 1. Ester – Lipid
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1840,6 +1864,7 @@ MT: Nắm được: khái niệm, trạng thái tự nhiên; tính chất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, trạng thái tự nhiên
 - Máu người có khoảng **0,1%** glucose.
+HINH: chung/carbohydrate.svg | G: đơn vị glucose, F: đơn vị fructose – mắt xích của các loại đường
 LT: 2. Tính chất
 - Phân biệt glucose và fructose bằng **nước bromine**.
 LT: 3. Ghi nhớ nhanh
@@ -1893,6 +1918,7 @@ MT: Nắm được: saccharose; maltose.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Saccharose
 - Hòa tan Cu(OH)₂ tạo dung dịch **xanh lam**.
+HINH: chung/carbohydrate.svg | G: đơn vị glucose, F: đơn vị fructose – mắt xích của các loại đường
 LT: 2. Maltose
 - Có trong **mạch nha**, tạo ra khi thủy phân tinh bột.
 LT: 3. Ghi nhớ nhanh
@@ -1950,6 +1976,7 @@ MT: Nắm được: tinh bột; cellulose.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tinh bột
 - Tạo thành từ **quang hợp**; trong cơ thể: tinh bột → dextrin → maltose → glucose.
+HINH: chung/tinh-bot.svg | Cùng công thức (C₆H₁₀O₅)ₙ nhưng cách liên kết khác nhau
 LT: 2. Cellulose
 - Sản xuất giấy, tơ visco, tơ acetate.
 LT: 3. Ghi nhớ nhanh
@@ -2027,6 +2054,7 @@ LT: 3. Tinh bột và cellulose
 - **Cellulose + HNO₃**: cellulose trinitrate: thuốc súng không khói.
 - **Cellulose tan trong**: nước Schweizer [Cu(NH₃)₄](OH)₂.
 HINH: 12-khtn/hhb7-3.svg | Tóm tắt bằng hình: Tinh bột, Cellulose, Tinh bột + I₂, Cellulose + HNO₃, Cellulose tan trong, Thủy phân.
+HINH: chung/carbohydrate.svg | G: đơn vị glucose, F: đơn vị fructose – mắt xích của các loại đường
 DB: Dạng 1. Giới thiệu về carbohydrate. Glucose và fructose
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2162,6 +2190,7 @@ MT: Nắm được: amino acid; peptide.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Amino acid
 - Phản ứng **trùng ngưng** ε-aminocaproic acid tạo nylon-6. Bột ngọt: monosodium glutamate.
+HINH: chung/protein.svg | Protein cấu tạo từ hàng chục đến hàng nghìn đơn vị amino acid
 LT: 2. Peptide
 - Thủy phân hoàn toàn tạo **α-amino acid**.
 LT: 3. Ghi nhớ nhanh
@@ -2224,6 +2253,7 @@ MT: Nắm được: protein; enzyme.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Protein
 - Thủy phân bởi acid, base, enzyme → peptide → α-amino acid.
+HINH: chung/enzyme.svg | Enzyme gắn đúng loại cơ chất như ổ khóa và chìa khóa, làm phản ứng nhanh hơn
 LT: 2. Enzyme
 - Tốc độ phản ứng nhanh gấp **10⁹ – 10¹¹** lần xúc tác hóa học.
 LT: 3. Ghi nhớ nhanh
@@ -2380,6 +2410,7 @@ MT: Nắm được: khái niệm, tính chất vật lí; điều chế.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, tính chất vật lí
 - **Nhiệt dẻo** (PE, PP) nóng chảy khi đun, tái chế được; **nhiệt rắn** (PPF) không nóng chảy.
+HINH: chung/polymer.svg | Polymer gồm rất nhiều mắt xích liên kết với nhau
 LT: 2. Điều chế
 - Hệ số polymer hóa n = M/M(mắt xích).
 LT: 3. Ghi nhớ nhanh
@@ -2441,6 +2472,7 @@ MT: Nắm được: chất dẻo, composite; tơ, cao su, keo dán.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chất dẻo, composite
 - PMMA: thủy tinh hữu cơ (plexiglas).
+HINH: chung/polymer.svg | Polymer gồm rất nhiều mắt xích liên kết với nhau
 LT: 2. Tơ, cao su, keo dán
 - Lưu hóa cao su bằng **sulfur** tạo cầu nối –S–S– tăng độ bền, đàn hồi.
 LT: 3. Ghi nhớ nhanh
@@ -2511,6 +2543,7 @@ LT: 2. Vật liệu polymer
 - **Composite**: vật liệu nền (polymer) và vật liệu cốt (sợi, bột).
 - **Keo dán**: kết dính hai vật liệu mà không làm biến đổi bản chất.
 HINH: 12-khtn/hhb14-2.svg | Tóm tắt bằng hình: Chất dẻo, Tơ, Cao su, Composite, Keo dán, Rác thải nhựa.
+HINH: chung/polymer.svg | Polymer gồm rất nhiều mắt xích liên kết với nhau
 DB: Dạng 1. Đại cương về polymer
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2580,6 +2613,7 @@ MT: Nắm được: thế điện cực chuẩn; nguồn điện hóa học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thế điện cực chuẩn
 - Quy ước E°(2H⁺/H₂) = **0,00 V**. E°(Zn²⁺/Zn) = −0,76 V; E°(Cu²⁺/Cu) = +0,34 V.
+HINH: chung/pin-dien-hoa.svg | Pin Galvani Zn – Cu: năng lượng hóa học chuyển thành điện năng
 LT: 2. Nguồn điện hóa học
 - Pin Zn – Cu: Zn → Zn²⁺ + 2e; Cu²⁺ + 2e → Cu.
 LT: 3. Ghi nhớ nhanh
@@ -2632,6 +2666,7 @@ MT: Nắm được: nguyên tắc; ứng dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên tắc
 - Ở cathode (dung dịch): ưu tiên khử ion có tính oxi hóa **mạnh hơn** (Ag⁺ > Cu²⁺ > H⁺ > Fe²⁺ > … > H₂O; ion K⁺, Na⁺, Mg²⁺, Al³⁺ không bị khử).
+HINH: chung/dien-phan.svg | Điện phân dung dịch CuSO₄: dòng điện gây ra phản ứng oxi hóa – khử
 LT: 2. Ứng dụng
 - Sản xuất nhôm: điện phân Al₂O₃ nóng chảy trong **cryolite**.
 LT: 3. Ghi nhớ nhanh
@@ -2696,6 +2731,7 @@ LT: 2. Điện phân
 - **Điện phân NaCl có màng ngăn**: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂.
 - **Định luật Faraday**: m = A·I·t/(n·F), F = 96 500 C/mol.
 HINH: 12-khtn/hhb17-2.svg | Tóm tắt bằng hình: Điện phân, Cathode (−), Anode (+), Điện phân NaCl có màng ngăn, Định luật Faraday, Ứng dụng.
+HINH: chung/pin-dien-hoa.svg | Pin Galvani Zn – Cu: năng lượng hóa học chuyển thành điện năng
 DB: Dạng 1. Thế điện cực và nguồn điện hóa học
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2756,6 +2792,7 @@ MT: Nắm được: đặc điểm cấu tạo nguyên tử kim loại; tinh th�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm cấu tạo nguyên tử kim loại
 - Ở cùng chu kì, kim loại có bán kính **lớn hơn**, độ âm điện **nhỏ hơn** phi kim.
+HINH: chung/tinh-the-kim-loai.svg | Liên kết kim loại: lực hút giữa ion dương và các electron tự do
 LT: 2. Tinh thể và liên kết kim loại
 - Khác liên kết cộng hóa trị (dùng chung cặp electron) và liên kết ion.
 LT: 3. Ghi nhớ nhanh
@@ -2813,6 +2850,7 @@ MT: Nắm được: tính chất vật lí; tính chất hóa học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tính chất vật lí
 - Nhiệt độ tăng, độ dẫn điện của kim loại **giảm**.
+HINH: chung/kim-loai.svg | Tính chất vật lí chung của kim loại và phản ứng với dung dịch acid
 LT: 2. Tính chất hóa học
 - E°(Mⁿ⁺/M) < 0: đẩy được H₂ khỏi acid loãng. E° < −0,414 V: có thể tác dụng với **nước** (nếu không có lớp oxide bảo vệ).
 LT: 3. Ghi nhớ nhanh
@@ -2870,6 +2908,7 @@ MT: Nắm được: trạng thái tự nhiên; phương pháp tách, tái chế.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trạng thái tự nhiên
 - Quặng: hematite Fe₂O₃, magnetite Fe₃O₄, bauxite Al₂O₃·2H₂O, pyrite FeS₂.
+HINH: chung/tach-kim-loai.svg | Chọn phương pháp tách theo độ hoạt động hóa học của kim loại
 LT: 2. Phương pháp tách, tái chế
 - Tái chế nhôm chỉ tốn khoảng **5%** năng lượng so với sản xuất từ quặng.
 LT: 3. Ghi nhớ nhanh
@@ -2928,6 +2967,7 @@ MT: Nắm được: khái niệm, tính chất; một số hợp kim quan trọn
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, tính chất
 - Tính chất **hóa học** tương tự các đơn chất thành phần.
+HINH: chung/hop-kim.svg | Hợp kim cứng hơn kim loại thành phần và có nhiều ứng dụng
 LT: 2. Một số hợp kim quan trọng
 - Hợp kim Sn – Pb dễ nóng chảy: thiếc hàn.
 LT: 3. Ghi nhớ nhanh
@@ -2986,6 +3026,7 @@ MT: Nắm được: khái niệm, các dạng ăn mòn; chống ăn mòn.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, các dạng ăn mòn
 - Trong cặp Fe – C (gang, thép) ở không khí ẩm, **Fe là anode** bị ăn mòn.
+HINH: chung/an-mon.svg | Sắt gỉ khi có đồng thời nước và oxygen; có chất điện li thì gỉ nhanh hơn
 LT: 2. Chống ăn mòn
 - Kim loại **hoạt động hơn** bị ăn mòn trước (vật hi sinh).
 LT: 3. Ghi nhớ nhanh
@@ -3062,6 +3103,7 @@ LT: 4. Hợp kim
 - **Gang**: 2 – 5% C; thép: dưới 2% C.
 - **Duralumin**: Al – Cu – Mn – Mg: nhẹ, bền.
 - **Thép không gỉ**: Fe – Cr – Ni: chống ăn mòn.
+HINH: chung/tach-kim-loai.svg | Chọn phương pháp tách theo độ hoạt động hóa học của kim loại
 LT: 5. Sự ăn mòn kim loại
 - **Ăn mòn kim loại**: sự phá hủy kim loại do tác dụng của môi trường.
 - **Ăn mòn hóa học**: kim loại nhường electron trực tiếp cho chất oxi hóa, không tạo dòng điện.
@@ -3148,6 +3190,7 @@ MT: Nắm được: đơn chất; hợp chất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đơn chất
 - Từ Li đến Cs, mức độ phản ứng với nước **tăng dần**.
+HINH: chung/nhom-ia.svg | Kim loại kiềm: mềm, nhẹ, tính khử rất mạnh; bảo quản trong dầu hỏa
 LT: 2. Hợp chất
 - Muối của kim loại kiềm hầu hết **dễ tan**. 2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O.
 LT: 3. Ghi nhớ nhanh
@@ -3207,6 +3250,7 @@ MT: Nắm được: đơn chất và hợp chất; nước cứng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đơn chất và hợp chất
 - Độ tan: hydroxide **tăng** từ Mg đến Ba; muối sulfate **giảm** từ Mg đến Ba.
+HINH: chung/nhom-iia.svg | Kim loại kiềm thổ và hợp chất: đá vôi, thạch cao, nước cứng
 LT: 2. Nước cứng
 - **Tạm thời** (HCO₃⁻), **vĩnh cửu** (Cl⁻, SO₄²⁻), **toàn phần**. Tác hại: đóng cặn nồi hơi, tốn xà phòng.
 LT: 3. Ghi nhớ nhanh
@@ -3272,6 +3316,7 @@ LT: 2. Nguyên tố nhóm IIA
 - **Muối carbonate**: kém bền nhiệt: CaCO₃ → CaO + CO₂.
 - **Nước cứng**: chứa nhiều Ca²⁺, Mg²⁺.
 HINH: 12-khtn/hhb26-2.svg | Tóm tắt bằng hình: Nhóm IIA, Với nước, Màu ngọn lửa, Muối carbonate, Nước cứng, Làm mềm nước cứng.
+HINH: chung/nhom-iia.svg | Kim loại kiềm thổ và hợp chất: đá vôi, thạch cao, nước cứng
 DB: Dạng 1. Nguyên tố nhóm IA
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3339,6 +3384,7 @@ MT: Nắm được: đơn chất; hợp chất và chuẩn độ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đơn chất
 - Cr mạ chống gỉ; Ti trong hàng không, y tế.
+HINH: chung/phuc-chat.svg | Phức chất gồm nguyên tử trung tâm và các phối tử liên kết cho – nhận
 LT: 2. Hợp chất và chuẩn độ
 - 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O.
 LT: 3. Ghi nhớ nhanh
@@ -3397,6 +3443,7 @@ MT: Nắm được: khái niệm; liên kết và cấu tạo.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - [Cu(NH₃)₄]²⁺, [Ag(NH₃)₂]⁺, [Fe(CN)₆]⁴⁻.
+HINH: chung/phuc-chat.svg | Phức chất gồm nguyên tử trung tâm và các phối tử liên kết cho – nhận
 LT: 2. Liên kết và cấu tạo
 - Phối tử cho **cặp electron** vào AO trống của nguyên tử trung tâm.
 LT: 3. Ghi nhớ nhanh
@@ -3454,6 +3501,7 @@ MT: Nắm được: tính chất; ứng dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tính chất
 - CuSO₄ khan màu **trắng**, khi hút ẩm chuyển **xanh** do tạo phức aqua.
+HINH: chung/phuc-chat-ung-dung.svg | Phức chất có vai trò quan trọng trong sự sống, y học và phân tích
 LT: 2. Ứng dụng
 - Y học, công nghiệp (xúc tác), phân tích, tách vàng.
 LT: 3. Ghi nhớ nhanh
@@ -3531,6 +3579,7 @@ LT: 3. Một số tính chất và ứng dụng của phức chất
 - **Y học**: cisplatin chữa ung thư.
 - **Sinh học**: hemoglobin chứa Fe, chlorophyll chứa Mg, vitamin B12 chứa Co.
 HINH: 12-khtn/hhb30-3.svg | Tóm tắt bằng hình: Dấu hiệu tạo phức chất, Phức aqua, Thay thế phối tử, Y học, Sinh học.
+HINH: chung/phuc-chat-ung-dung.svg | Phức chất có vai trò quan trọng trong sự sống, y học và phân tích
 DB: Dạng 1. Đại cương về kim loại chuyển tiếp dãy thứ nhất
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3818,6 +3867,7 @@ MT: Nắm được: mức độ ảnh hưởng; ví dụ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Mức độ ảnh hưởng
 - Thay thế: đồng nghĩa, sai nghĩa, vô nghĩa; thêm, mất một cặp: **dịch khung đọc**
+HINH: chung/dot-bien-gene.svg | Đột biến gene: biến đổi một hoặc một số cặp nucleotide (vẽ một mạch)
 LT: 2. Ví dụ
 - Bệnh hồng cầu hình liềm: thay thế **A–T bằng T–A**, glutamic acid → valine
 LT: 3. Ghi nhớ nhanh
@@ -4381,6 +4431,7 @@ MT: Nắm được: liên kết gene hoàn toàn; hoán vị gene.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Liên kết gene hoàn toàn
 - Hạn chế biến dị, giữ **tính trạng tốt đi cùng nhau**
+HINH: chung/lien-ket-gene.svg | Di truyền liên kết và hoán vị gene
 LT: 2. Hoán vị gene
 - Tăng **biến dị tổ hợp**; f = số giao tử hoán vị : tổng số giao tử · 100%
 LT: 3. Ghi nhớ nhanh
@@ -4499,6 +4550,7 @@ MT: Nắm được: giống – kĩ thuật – năng suất; chọn giống b�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Giống – kĩ thuật – năng suất
 - **Kiểu gene** quy định giới hạn; **môi trường, kĩ thuật** quyết định năng suất cụ thể
+HINH: chung/gene-moi-truong.svg | Kiểu hình là kết quả tương tác giữa kiểu gene và môi trường
 LT: 2. Chọn giống bằng lai hữu tính
 - Tạo **dòng thuần, ưu thế lai** (F₁ mạnh nhất, giảm dần qua các thế hệ)
 LT: 3. Ghi nhớ nhanh
@@ -4559,6 +4611,7 @@ MT: Nắm được: quần thể tự thụ phấn; định luật Hardy – Wei
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quần thể tự thụ phấn
 - Sau n thế hệ, tỉ lệ dị hợp = **h : 2ⁿ**
+HINH: chung/quan-the-dt.svg | Cân bằng Hardy – Weinberg: tần số allele và kiểu gene không đổi
 LT: 2. Định luật Hardy – Weinberg
 - Trong điều kiện nhất định, tần số allele và kiểu gene **không đổi** qua các thế hệ
 LT: 3. Ghi nhớ nhanh
@@ -4623,6 +4676,7 @@ MT: Nắm được: nhận dạng quy luật qua phả hệ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nhận dạng quy luật qua phả hệ
 - Bố mẹ bình thường sinh con bệnh → **bệnh lặn**; bệnh gặp cả nam, nữ, con gái bệnh có bố bình thường → gene **trên NST thường**
+HINH: chung/pha-he.svg | Phả hệ giúp theo dõi sự di truyền của tính trạng qua các thế hệ
 LT: 2. Ghi nhớ nhanh
 - **Nghiên cứu phả hệ**: theo dõi tính trạng qua các thế hệ.
 - **Nghiên cứu trẻ đồng sinh**: vai trò gene và môi trường.
@@ -4680,6 +4734,7 @@ MT: Nắm được: ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ý nghĩa
 - Các loài có **nguồn gốc chung**; bằng chứng phân tử cho độ chính xác cao
+HINH: chung/bang-chung-tien-hoa.svg | Cấu tạo xương chi giống nhau là bằng chứng về nguồn gốc chung
 LT: 2. Ghi nhớ nhanh
 - **Hóa thạch**: di tích sinh vật trong lớp đất đá.
 - **Cơ quan tương đồng**: cùng nguồn gốc, chức năng có thể khác: tay người – cánh dơi.
@@ -5459,6 +5514,7 @@ MT: Nắm được: vì sao phải bảo tồn đa dạng sinh học?; hoạt đ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải bảo tồn đa dạng sinh học?
 - Giá trị **kinh tế, y dược, sinh thái, văn hóa**; tốc độ tuyệt chủng tăng do con người
+HINH: chung/sinh-thai.svg | Phục hồi hệ sinh thái: bảo vệ, trồng lại, nhân nuôi loài bản địa
 LT: 2. Hoạt động của học sinh
 - Phân loại rác, trồng cây, không mua **sản phẩm từ động vật hoang dã**
 LT: 3. Ghi nhớ nhanh

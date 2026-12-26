@@ -138,6 +138,7 @@ MT: Nắm được: các loại sai số; sai số của phép đo gián tiếp.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các loại sai số
 - Giá trị trung bình **Ā = (A₁ + … + Aₙ)/n**; sai số tuyệt đối trung bình cộng thêm sai số dụng cụ: **ΔA = ΔĀ + ΔA_dc** (ΔA_dc thường bằng **nửa** độ chia nhỏ nhất).
+HINH: chung/sai-so.svg | Mỗi phép đo đều có sai số: đo nhiều lần rồi lấy giá trị trung bình
 LT: 2. Sai số của phép đo gián tiếp
 - Tổng, hiệu: cộng **sai số tuyệt đối**. Tích, thương: cộng **sai số tỉ đối**.
 LT: 3. Ghi nhớ nhanh
@@ -257,6 +258,7 @@ MT: Nắm được: tốc độ; vận tốc.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tốc độ
 - Đại lượng **vô hướng**, cho biết chuyển động nhanh hay chậm. 1 m/s = **3,6 km/h**.
+HINH: chung/van-toc.svg | Vận tốc là đại lượng vectơ: có độ lớn và có hướng
 LT: 2. Vận tốc
 - Đại lượng **vectơ**, cho biết nhanh hay chậm và **hướng**. Công thức cộng vận tốc: **v⃗₁₃ = v⃗₁₂ + v⃗₂₃**.
 LT: 3. Ghi nhớ nhanh
@@ -435,6 +437,7 @@ MT: Nắm được: gia tốc; dấu của gia tốc.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Gia tốc
 - **a = (v − v₀)/Δt**. Gia tốc là đại lượng **vectơ**.
+HINH: chung/gia-toc.svg | Chuyển động thẳng nhanh dần đều: càng về sau đi được càng xa trong mỗi giây
 LT: 2. Dấu của gia tốc
 - Chọn chiều dương là chiều chuyển động: a > 0 nhanh dần, a < 0 chậm dần.
 LT: 3. Ghi nhớ nhanh
@@ -562,6 +565,7 @@ MT: Nắm được: sự rơi trong không khí và sự rơi tự do; đặc đ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự rơi trong không khí và sự rơi tự do
 - Vật rơi nhanh chậm khác nhau do **lực cản không khí**. Khi lực cản **không đáng kể** so với trọng lượng, coi là rơi tự do.
+HINH: chung/roi-tu-do.svg | Rơi tự do: chỉ chịu tác dụng của trọng lực, g ≈ 9,8 m/s²
 LT: 2. Đặc điểm và công thức
 - Là chuyển động **thẳng nhanh dần đều** với v₀ = 0, a = g.
 LT: 3. Ghi nhớ nhanh
@@ -798,6 +802,7 @@ MT: Nắm được: lực và chuyển động; định luật 1 Newton và quá
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lực và chuyển động
 - Aristotle cho rằng cần lực để duy trì chuyển động; **Galilei** chứng tỏ điều ngược lại nhờ thí nghiệm máng nghiêng.
+HINH: chung/quan-tinh.svg | Định luật 1 Newton: không có lực (hoặc các lực cân bằng) thì vận tốc không đổi
 LT: 2. Định luật 1 Newton và quán tính
 - Định luật 1 còn gọi là **định luật quán tính**.
 LT: 3. Ghi nhớ nhanh
@@ -853,6 +858,7 @@ MT: Nắm được: định luật 2 Newton; khối lượng và quán tính.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định luật 2 Newton
 - Gia tốc **tỉ lệ thuận** với lực, **tỉ lệ nghịch** với khối lượng: **F⃗ = m·a⃗** (F⃗ là hợp lực).
+HINH: chung/newton-2.svg | Định luật 2 Newton: cùng lực F, khối lượng gấp đôi thì gia tốc giảm một nửa
 LT: 2. Khối lượng và quán tính
 - Vật có khối lượng càng **lớn** thì mức quán tính càng **lớn**.
 LT: 3. Ghi nhớ nhanh
@@ -911,6 +917,7 @@ MT: Nắm được: định luật 3 Newton; đặc điểm của lực và ph�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định luật 3 Newton
 - **F⃗_AB = −F⃗_BA**.
+HINH: chung/newton-3.svg | Định luật 3 Newton: lực và phản lực cùng giá, ngược chiều, cùng độ lớn, đặt vào hai vật
 LT: 2. Đặc điểm của lực và phản lực
 - Phân biệt với **cặp lực cân bằng**: cặp lực cân bằng cùng đặt vào **một vật**.
 LT: 3. Ghi nhớ nhanh
@@ -969,6 +976,7 @@ MT: Nắm được: trọng lực; lực căng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trọng lực
 - Phương **thẳng đứng**, chiều hướng về tâm Trái Đất. **P⃗ = m·g⃗**.
+HINH: chung/trong-luc-luc-cang.svg | Vật treo cân bằng: lực căng dây T cân bằng với trọng lực P
 LT: 2. Lực căng
 - Lực căng đặt vào vật, có phương **trùng với sợi dây**, hướng về phần giữa sợi dây. Vật treo đứng yên: **T = P**.
 LT: 3. Ghi nhớ nhanh
@@ -1026,6 +1034,7 @@ MT: Nắm được: lực ma sát nghỉ; lực ma sát trượt.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lực ma sát nghỉ
 - Luôn cân bằng với ngoại lực song song mặt tiếp xúc, có **giá trị cực đại**; vật trượt khi ngoại lực vượt giá trị đó.
+HINH: chung/ma-sat.svg | Lực ma sát trượt ngược hướng chuyển động, tỉ lệ với áp lực N
 LT: 2. Lực ma sát trượt
 - **F_mst = μN**, ngược hướng chuyển động. Có lợi: phanh xe, đi lại; có hại: mòn máy, sinh nhiệt.
 LT: 3. Ghi nhớ nhanh
@@ -1083,6 +1092,7 @@ MT: Nắm được: lực cản của chất lưu; lực nâng của chất lưu
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lực cản của chất lưu
 - Càng **nhanh**, diện tích cản càng **lớn** thì lực cản càng lớn.
+HINH: chung/luc-nang.svg | Cánh máy bay: chênh lệch áp suất trên – dưới tạo ra lực nâng
 LT: 2. Lực nâng của chất lưu
 - Cánh máy bay cong phía trên tạo **chênh lệch áp suất** nâng máy bay.
 LT: 3. Ghi nhớ nhanh
@@ -1206,6 +1216,7 @@ MT: Nắm được: moment lực, moment ngẫu lực; quy tắc moment và cân
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Moment lực, moment ngẫu lực
 - Moment đặc trưng cho **tác dụng làm quay** của lực. Vô lăng, tua-vít chịu tác dụng của **ngẫu lực**.
+HINH: chung/moment.svg | Đòn bẩy cân bằng khi tổng moment làm quay hai chiều bằng nhau
 LT: 2. Quy tắc moment và cân bằng của vật rắn
 - **F₁d₁ = F₂d₂** với vật có trục quay cố định.
 LT: 3. Ghi nhớ nhanh
@@ -1321,6 +1332,7 @@ MT: Nắm được: năng lượng; công cơ học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Năng lượng
 - Định luật **bảo toàn năng lượng**: năng lượng không tự sinh ra hoặc mất đi, chỉ chuyển hóa hoặc truyền từ vật này sang vật khác.
+HINH: chung/cong.svg | Lực làm vật dịch chuyển thì sinh công
 LT: 2. Công cơ học
 - **A = Fs·cos α** với α là góc giữa lực và hướng dịch chuyển. Công là số đo **phần năng lượng được truyền hoặc chuyển hóa**.
 LT: 3. Ghi nhớ nhanh
@@ -1385,6 +1397,7 @@ MT: Nắm được: khái niệm và công thức; liên hệ giữa công suấ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm và công thức
 - Công suất đặc trưng cho **tốc độ sinh công**.
+HINH: chung/cong-suat.svg | Làm cùng một công, ai nhanh hơn thì công suất lớn hơn
 LT: 2. Liên hệ giữa công suất với lực và tốc độ
 - **P = F·v**: cùng công suất, muốn F lớn thì v phải nhỏ.
 LT: 3. Ghi nhớ nhanh
@@ -1442,6 +1455,7 @@ MT: Nắm được: động năng; thế năng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Động năng
 - **Độ biến thiên động năng bằng công của hợp lực** tác dụng lên vật.
+HINH: chung/dong-nang-the-nang.svg | Khi xuống dốc, thế năng chuyển hóa dần thành động năng
 LT: 2. Thế năng
 - Lực thế (trọng lực): công **không phụ thuộc dạng đường đi**, chỉ phụ thuộc hiệu độ cao.
 LT: 3. Ghi nhớ nhanh
@@ -1496,6 +1510,7 @@ MT: Nắm được: sự chuyển hóa giữa động năng và thế năng; đ�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự chuyển hóa giữa động năng và thế năng
 - Vật rơi: W_t → W_đ. Vật ném lên: W_đ → W_t.
+HINH: chung/co-nang.svg | Con lắc: thế năng và động năng chuyển hóa cho nhau, cơ năng không đổi (bỏ qua lực cản)
 LT: 2. Định luật bảo toàn cơ năng
 - **½mv₁² + mgh₁ = ½mv₂² + mgh₂** (chỉ chịu tác dụng của lực thế).
 LT: 3. Ghi nhớ nhanh
@@ -1554,6 +1569,7 @@ MT: Nắm được: năng lượng có ích, năng lượng hao phí; hiệu su�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Năng lượng có ích, năng lượng hao phí
 - Trong quạt điện: cơ năng làm quay cánh là có ích, nhiệt tỏa ra là hao phí.
+HINH: chung/hieu-suat.svg | Hiệu suất luôn nhỏ hơn 100% vì luôn có hao phí
 LT: 2. Hiệu suất
 - **H = (năng lượng có ích/năng lượng toàn phần)·100%**.
 LT: 3. Ghi nhớ nhanh
@@ -1614,6 +1630,7 @@ MT: Nắm được: động lượng; xung lượng của lực.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Động lượng
 - Đặc trưng cho khả năng **truyền chuyển động** khi tương tác.
+HINH: chung/dong-luong.svg | Cùng vận tốc, vật nặng hơn có động lượng lớn hơn nên khó dừng hơn
 LT: 2. Xung lượng của lực
 - **Độ biến thiên động lượng bằng xung lượng của lực** (dạng tổng quát của định luật 2 Newton).
 LT: 3. Ghi nhớ nhanh
@@ -1672,6 +1689,7 @@ MT: Nắm được: định luật bảo toàn động lượng; va chạm mềm
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định luật bảo toàn động lượng
 - **m₁v⃗₁ + m₂v⃗₂ = m₁v⃗₁' + m₂v⃗₂'**.
+HINH: chung/bao-toan-dong-luong.svg | Hệ kín: tổng động lượng trước va chạm bằng tổng động lượng sau va chạm (va chạm mềm)
 LT: 2. Va chạm mềm và va chạm đàn hồi
 - Va chạm mềm: **v = (m₁v₁ + m₂v₂)/(m₁ + m₂)**.
 LT: 3. Ghi nhớ nhanh
@@ -1786,6 +1804,7 @@ MT: Nắm được: chuyển động tròn đều; tốc độ góc, chu kì, t�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chuyển động tròn đều
 - Quỹ đạo tròn, tốc độ **không đổi**, vận tốc **đổi hướng** liên tục.
+HINH: chung/tron-deu.svg | Chuyển động tròn đều: vận tốc đổi hướng liên tục, gia tốc luôn hướng vào tâm
 LT: 2. Tốc độ góc, chu kì, tần số
 - **ω = 2π/T = 2πf**; **v = ωr**; độ dài cung s = θ·r.
 LT: 3. Ghi nhớ nhanh
@@ -1845,6 +1864,7 @@ MT: Nắm được: gia tốc hướng tâm; lực hướng tâm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Gia tốc hướng tâm
 - Đặc trưng cho sự **thay đổi hướng** của vận tốc.
+HINH: chung/tron-deu.svg | Chuyển động tròn đều: vận tốc đổi hướng liên tục, gia tốc luôn hướng vào tâm
 LT: 2. Lực hướng tâm
 - Khi ma sát nghỉ không đủ cung cấp lực hướng tâm, xe bị **trượt (văng)** ra ngoài khúc cua.
 LT: 3. Ghi nhớ nhanh
@@ -1906,6 +1926,7 @@ MT: Nắm được: biến dạng kéo và biến dạng nén; lực đàn hồi
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biến dạng kéo và biến dạng nén
 - Hai lực cùng phương, ngược chiều tác dụng vào hai đầu vật.
+HINH: chung/hooke.svg | Định luật Hooke: trong giới hạn đàn hồi, lực đàn hồi tỉ lệ thuận với độ biến dạng
 LT: 2. Lực đàn hồi, định luật Hooke
 - Trong **giới hạn đàn hồi**, độ lớn lực đàn hồi **tỉ lệ thuận** với độ biến dạng.
 LT: 3. Ghi nhớ nhanh
@@ -1964,8 +1985,10 @@ MT: Nắm được: khối lượng riêng, áp lực và áp suất; áp suất
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khối lượng riêng, áp lực và áp suất
 - Chất lỏng tác dụng áp lực lên **đáy bình, thành bình** và mọi điểm trong nó.
+HINH: chung/khoi-luong-rieng.svg | Khối lượng riêng cho biết khối lượng của một đơn vị thể tích chất đó
 LT: 2. Áp suất của chất lỏng
 - **p = pₐ + ρgh** (pₐ là áp suất khí quyển, ≈ 1,013·10⁵ Pa).
+HINH: chung/ap-suat-long.svg | Áp suất chất lỏng tăng theo độ sâu và tác dụng theo mọi hướng
 LT: 3. Ghi nhớ nhanh
 - **Khối lượng riêng**: ρ = m/V, đơn vị kg/m³.
 - **Áp suất**: p = F/S, đơn vị Pa.
@@ -2091,6 +2114,7 @@ MT: Nắm được: nguyên tố hóa học, kí hiệu nguyên tử; đồng v�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên tố hóa học, kí hiệu nguyên tử
 - Kí hiệu nguyên tử gồm X, **A** (trên), **Z** (dưới). Ví dụ Na: Z = 11, A = 23 ⇒ 11 p, 11 e, 12 n.
+HINH: chung/nguyen-to.svg | Đồng vị: cùng số proton, khác số neutron
 LT: 2. Đồng vị, nguyên tử khối
 - Hydrogen có ba đồng vị: ¹H, ²H, ³H. Nguyên tử khối coi bằng **số khối**.
 LT: 3. Ghi nhớ nhanh
@@ -2298,6 +2322,7 @@ MT: Nắm được: cấu tạo bảng tuần hoàn; phân loại.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cấu tạo bảng tuần hoàn
 - Chu kì 1, 2, 3 là **chu kì nhỏ**; 4, 5, 6, 7 là **chu kì lớn**. Có 8 nhóm A và 8 nhóm B (18 cột).
+HINH: chung/bang-tuan-hoan.svg | Bảng tuần hoàn (năm chu kì đầu) và quy luật biến đổi
 LT: 2. Phân loại
 - Theo cấu hình: s, p, d, f. Theo tính chất: **kim loại, phi kim, khí hiếm**.
 LT: 3. Ghi nhớ nhanh
@@ -2478,6 +2503,7 @@ MT: Nắm được: định luật tuần hoàn; ý nghĩa của bảng tuần h
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định luật tuần hoàn
 - Phát biểu hiện đại dựa vào **điện tích hạt nhân**, không phải nguyên tử khối.
+HINH: chung/bang-tuan-hoan.svg | Bảng tuần hoàn (năm chu kì đầu) và quy luật biến đổi
 LT: 2. Ý nghĩa của bảng tuần hoàn
 - Mối quan hệ **vị trí ↔ cấu tạo ↔ tính chất**.
 LT: 3. Ghi nhớ nhanh
@@ -2635,6 +2661,7 @@ MT: Nắm được: khái niệm liên kết hóa học; quy tắc octet.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm liên kết hóa học
 - Khi tạo liên kết, năng lượng của hệ **giảm**.
+HINH: chung/octet.svg | Quy tắc octet: nguyên tử có xu hướng đạt 8 electron lớp ngoài cùng
 LT: 2. Quy tắc octet
 - Có **ngoại lệ**: BF₃, PCl₅, SF₆, NO…
 LT: 3. Ghi nhớ nhanh
@@ -2686,6 +2713,7 @@ MT: Nắm được: sự tạo thành ion và liên kết ion; tinh thể ion.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự tạo thành ion và liên kết ion
 - Na → Na⁺ + e; Cl + e → Cl⁻; Na⁺ + Cl⁻ → **NaCl**.
+HINH: chung/lien-ket-ion.svg | Liên kết ion: lực hút tĩnh điện giữa các ion trái dấu
 LT: 2. Tinh thể ion
 - Trong tinh thể NaCl, mỗi ion được bao quanh bởi **6 ion trái dấu**.
 LT: 3. Ghi nhớ nhanh
@@ -2743,6 +2771,7 @@ MT: Nắm được: sự hình thành liên kết cộng hóa trị; độ âm �
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự hình thành liên kết cộng hóa trị
 - H–H, Cl–Cl, O=O, **N≡N**. Công thức Lewis biểu diễn cả cặp electron chưa liên kết.
+HINH: chung/lien-ket-cht.svg | Liên kết cộng hóa trị: dùng chung một hay nhiều cặp electron
 LT: 2. Độ âm điện, năng lượng liên kết
 - Δχ ≥ 1,7 thường là liên kết ion. Năng lượng liên kết càng **lớn**, liên kết càng **bền**.
 LT: 3. Ghi nhớ nhanh
@@ -2884,6 +2913,7 @@ LT: 4. Liên kết hydrogen và tương tác van der Waals
 - **Tương tác van der Waals**: tương tác tĩnh điện lưỡng cực – lưỡng cực giữa các phân tử.
 - **Phụ thuộc**: khối lượng, kích thước phân tử tăng thì tương tác van der Waals tăng.
 - **Độ mạnh**: yếu hơn nhiều so với liên kết cộng hóa trị, ion.
+HINH: chung/lien-ket-cht.svg | Liên kết cộng hóa trị: dùng chung một hay nhiều cặp electron
 DB: Dạng 1. Quy tắc octet
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3094,6 +3124,7 @@ MT: Nắm được: phản ứng tỏa nhiệt, thu nhiệt; tính biến thiên
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phản ứng tỏa nhiệt, thu nhiệt
 - Đốt than, trung hòa: **tỏa nhiệt**. Nung đá vôi: **thu nhiệt**.
+HINH: chung/enthalpy.svg | Biến thiên enthalpy cho biết phản ứng tỏa hay thu nhiệt
 LT: 2. Tính biến thiên enthalpy
 - Dùng **nhiệt tạo thành** hoặc **năng lượng liên kết** (chất khí).
 LT: 3. Ghi nhớ nhanh
@@ -3160,6 +3191,7 @@ LT: 1. Biến thiên enthalpy trong các phản ứng hóa học
 - **Enthalpy tạo thành chuẩn**: của đơn chất bền bằng 0.
 - **Tính theo ΔfH**: ΔᵣH° = ΣΔfH°(sản phẩm) − ΣΔfH°(chất đầu).
 HINH: 10-khtn/hhb18-1.svg | Tóm tắt bằng hình: Phản ứng tỏa nhiệt, Phản ứng thu nhiệt, Điều kiện chuẩn, Enthalpy tạo thành chuẩn, Tính theo ΔfH, Tính theo năng lượng liên kết.
+HINH: chung/enthalpy.svg | Biến thiên enthalpy cho biết phản ứng tỏa hay thu nhiệt
 DB: Dạng 1. Biến thiên enthalpy trong các phản ứng hóa học
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3204,6 +3236,7 @@ MT: Nắm được: tốc độ phản ứng; các yếu tố ảnh hưởng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tốc độ phản ứng
 - Đơn vị thường dùng **mol/(L·s)**.
+HINH: chung/toc-do-phan-ung.svg | Yếu tố làm tăng tốc độ: diện tích tiếp xúc, nhiệt độ, nồng độ, chất xúc tác
 LT: 2. Các yếu tố ảnh hưởng
 - **v₂/v₁ = γ^((t₂ − t₁)/10)**. Áp suất chỉ ảnh hưởng phản ứng có **chất khí**.
 LT: 3. Ghi nhớ nhanh
@@ -3246,10 +3279,10 @@ d) Tốc độ trung bình: nhiệt độ tăng 10°C tốc độ tăng 2 – 4 
 E: Sửa lại – Các yếu tố ảnh hưởng: nồng độ, áp suất, diện tích bề mặt, nhiệt độ, chất xúc tác; Tốc độ trung bình: v = −ΔC(A)/(a·Δt) = ΔC(B)/(b·Δt).
 Q: sa | Phản ứng có hệ số nhiệt độ 3. Khi nhiệt độ tăng thêm 20°C, tốc độ phản ứng tăng bao nhiêu lần?
 ANS: 9
-E: 3 mũ 2 = 9.
+E: 3² = 9.
 Q: sa | Phản ứng có hệ số nhiệt độ 3. Khi nhiệt độ tăng thêm 40°C, tốc độ phản ứng tăng bao nhiêu lần?
 ANS: 81
-E: 3 mũ 4 = 81.
+E: 3⁴ = 81.
 Q: sa | Nồng độ chất A giảm từ 0,50 M xuống 0,30 M trong 40 s (hệ số của A là 1). Tính tốc độ trung bình (mol/(L·s)).
 ANS: 0,005
 E: 0,20/40.
@@ -3266,6 +3299,7 @@ LT: 1. Tốc độ phản ứng
 - **Các yếu tố ảnh hưởng**: nồng độ, áp suất, diện tích bề mặt, nhiệt độ, chất xúc tác.
 - **Chất xúc tác**: làm giảm năng lượng hoạt hóa.
 HINH: 10-khtn/hhb20-1.svg | Tóm tắt bằng hình: Tốc độ trung bình, Định luật tác dụng khối lượng, Hệ số nhiệt độ Van’t Hoff γ, Các yếu tố ảnh hưởng, Chất xúc tác.
+HINH: chung/toc-do-phan-ung.svg | Yếu tố làm tăng tốc độ: diện tích tiếp xúc, nhiệt độ, nồng độ, chất xúc tác
 DB: Dạng 1. Tốc độ phản ứng
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3297,10 +3331,10 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 E: Các yếu tố ảnh hưởng – nồng độ, áp suất, diện tích bề mặt, nhiệt độ, chất xúc tác; Tốc độ trung bình – v = −ΔC(A)/(a·Δt) = ΔC(B)/(b·Δt); Định luật tác dụng khối lượng – v = k·C_Aᵃ·C_Bᵇ (phản ứng đơn giản); Chất xúc tác – làm giảm năng lượng hoạt hóa; Hệ số nhiệt độ Van’t Hoff γ – nhiệt độ tăng 10°C tốc độ tăng 2 – 4 lần.
 Q: sa | Phản ứng có hệ số nhiệt độ 3. Khi nhiệt độ tăng thêm 20°C, tốc độ phản ứng tăng bao nhiêu lần?
 ANS: 9
-E: 3 mũ 2 = 9.
+E: 3² = 9.
 Q: sa | Phản ứng có hệ số nhiệt độ 3. Khi nhiệt độ tăng thêm 40°C, tốc độ phản ứng tăng bao nhiêu lần?
 ANS: 81
-E: 3 mũ 4 = 81.
+E: 3⁴ = 81.
 
 ## Chương 7. Nguyên tố nhóm halogen
 ### Bài 21. Nhóm halogen
@@ -3310,6 +3344,7 @@ MT: Nắm được: trạng thái tự nhiên, tính chất vật lí; tính ch�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trạng thái tự nhiên, tính chất vật lí
 - Từ F₂ đến I₂: màu **đậm dần**, nhiệt độ nóng chảy, sôi **tăng dần**.
+HINH: chung/halogen.svg | Nhóm halogen (VIIA): 7 electron lớp ngoài cùng, dễ nhận thêm 1 electron
 LT: 2. Tính chất hóa học
 - Với kim loại: 2Fe + 3Cl₂ → 2FeCl₃; với hydrogen: H₂ + Cl₂ → 2HCl; với nước: Cl₂ + H₂O ⇌ HCl + HClO.
 LT: 3. Ghi nhớ nhanh
@@ -3513,6 +3548,7 @@ MT: Nắm được: đối tượng, mục tiêu, lĩnh vực; sinh học với 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đối tượng, mục tiêu, lĩnh vực
 - Gồm **nghiên cứu cơ bản** và **nghiên cứu ứng dụng**.
+HINH: chung/sinh-hoc.svg | Các lĩnh vực nghiên cứu và ứng dụng của sinh học
 LT: 2. Sinh học với phát triển bền vững
 - Quan hệ với **kinh tế, xã hội, môi trường**; đạo đức sinh học trong nghiên cứu.
 LT: 3. Ghi nhớ nhanh
@@ -3698,6 +3734,7 @@ MT: Nắm được: các nguyên tố hóa học; nước.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các nguyên tố hóa học
 - **C, H, O, N** chiếm khoảng 96% khối lượng cơ thể.
+HINH: chung/nguyen-to-song.svg | C, H, O, N chiếm khoảng 96% khối lượng cơ thể sống
 LT: 2. Nước
 - Đầu O mang điện tích **âm một phần**, đầu H mang điện tích **dương một phần**.
 LT: 3. Ghi nhớ nhanh
@@ -3755,8 +3792,10 @@ MT: Nắm được: carbohydrate và lipid; protein và nucleic acid.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Carbohydrate và lipid
 - Glycogen dự trữ ở **động vật**, tinh bột ở **thực vật**, cellulose ở thành tế bào. Phospholipid cấu tạo **màng sinh chất**.
+HINH: chung/protein.svg | Protein cấu tạo từ hàng chục đến hàng nghìn đơn vị amino acid
 LT: 2. Protein và nucleic acid
 - Protein mất chức năng khi bị **biến tính** (nhiệt độ, pH). DNA **hai mạch**, RNA **một mạch**.
+HINH: chung/nucleic.svg | DNA là chuỗi xoắn kép; các base ghép cặp theo nguyên tắc bổ sung
 LT: 3. Ghi nhớ nhanh
 - **Carbohydrate**: đường đơn, đường đôi, đường đa: năng lượng, cấu trúc.
 - **Lipid**: kị nước: mỡ, dầu, phospholipid, steroid.
@@ -4062,6 +4101,7 @@ MT: Nắm được: vận chuyển thụ động; vận chuyển chủ động v
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vận chuyển thụ động
 - **Khuếch tán đơn giản** qua lớp kép phospholipid (O₂, CO₂); **khuếch tán tăng cường** qua protein.
+HINH: chung/mang-te-bao.svg | Ba cách chất đi qua màng sinh chất
 LT: 2. Vận chuyển chủ động và biến dạng màng
 - Bơm Na⁺ – K⁺. **Thực bào** (chất rắn), **ẩm bào** (chất lỏng).
 LT: 3. Ghi nhớ nhanh
@@ -4237,6 +4277,7 @@ MT: Nắm được: năng lượng và ATP; enzyme.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Năng lượng và ATP
 - ATP → ADP + Pᵢ + **năng lượng**. Dùng cho tổng hợp chất, vận chuyển, sinh công cơ học.
+HINH: chung/chuyen-hoa.svg | Năng lượng ánh sáng → hóa năng trong glucose → ATP
 LT: 2. Enzyme
 - Làm **giảm năng lượng hoạt hóa**. Ở nhiệt độ quá cao enzyme bị **biến tính**.
 LT: 3. Ghi nhớ nhanh
@@ -4481,6 +4522,7 @@ MT: Nắm được: quá trình giảm phân; phát sinh giao tử.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quá trình giảm phân
 - NST nhân đôi **một lần**, phân bào **hai lần**. Ở kì giữa I, NST kép xếp **hai hàng**.
+HINH: chung/nst.svg | Nhiễm sắc thể mang gene; mỗi loài có bộ nhiễm sắc thể đặc trưng
 LT: 2. Phát sinh giao tử
 - Ở động vật đực: 1 tế bào → **4 tinh trùng**; cái: 1 tế bào → **1 trứng** (và 3 thể cực).
 LT: 3. Ghi nhớ nhanh
@@ -4523,7 +4565,7 @@ d) Giảm phân II: cặp NST kép tương đồng tiếp hợp, trao đổi ch�
 E: Sửa lại – Biến dị tổ hợp: do trao đổi chéo và phân li độc lập của NST; Giảm phân II: giống nguyên phân: các chromatid tách nhau.
 Q: sa | Loài có 2n = 20. Không có trao đổi chéo, tối đa có bao nhiêu loại giao tử?
 ANS: 1 024
-E: 2 mũ 10 = 1 024.
+E: 2¹⁰ = 1 024.
 Q: sa | 48 tế bào sinh tinh giảm phân bình thường tạo ra bao nhiêu tinh trùng?
 ANS: 192
 E: 4 · 48 = 192.
@@ -4655,6 +4697,7 @@ MT: Nắm được: khái niệm và các nhóm; các phương pháp nghiên c�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm và các nhóm
 - Hấp thụ, chuyển hóa **nhanh**; sinh trưởng, sinh sản **nhanh**; phân bố **rộng**.
+HINH: chung/vi-sinh-vat.svg | Sự đa dạng của vi sinh vật
 LT: 2. Các phương pháp nghiên cứu
 - Quan sát, nuôi cấy (môi trường **lỏng, đặc**), phân lập, định danh.
 LT: 3. Ghi nhớ nhanh
@@ -4960,6 +5003,7 @@ MT: Nắm được: một số bệnh do virus; thành tựu ứng dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Một số bệnh do virus
 - Phương thức lây: qua **hô hấp, tiêu hóa, tiếp xúc, vật trung gian, mẹ sang con**.
+HINH: chung/virus.svg | Cấu tạo virus và các biện pháp phòng bệnh do virus
 LT: 2. Thành tựu ứng dụng
 - Dùng phage diệt vi khuẩn; vaccine vector (Ebola, COVID-19).
 LT: 3. Ghi nhớ nhanh

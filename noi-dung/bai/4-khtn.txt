@@ -9,12 +9,13 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Tính chất của nước
 - Nước là chất lỏng **trong suốt, không màu, không mùi, không vị, không có hình dạng nhất định**.
 - Nước **chảy từ cao xuống thấp**, chảy lan ra mọi phía; **thấm** qua vải, giấy; **không thấm** qua ni lông, sắt; **hòa tan** được một số chất.
+HINH: chung/nuoc-ba-the.svg | Chấm xanh mô tả các hạt: sát nhau – trượt trên nhau – chuyển động tự do
 LT: 2. Vai trò của nước
 - Nước cần cho **sự sống** của người, động vật, thực vật; dùng trong sinh hoạt, nông nghiệp, công nghiệp, giao thông, giải trí.
 LT: 3. Ghi nhớ nhanh
 - **Trong suốt, không màu**: nhìn xuyên qua được.
 - **Không có hình dạng nhất định**: có hình dạng của vật chứa.
-- **Chảy từ cao xuống thấp**: và chảy lan ra mọi phía.
+- **Chảy từ cao xuống thấp**: theo chiều dốc, rồi lan ra mọi phía.
 - **Hòa tan một số chất**: muối, đường, bột canh.
 - **Thấm qua một số vật**: vải, giấy, khăn bông.
 HINH: 4-khtn/b1-1.svg | Tóm tắt bằng hình: Trong suốt, không màu, Không có hình dạng nhất định, Chảy từ cao xuống thấp, Hòa tan một số chất, Thấm qua một số vật.
@@ -29,7 +30,7 @@ B: Nhớ lại: Trong suốt, không màu – nhìn xuyên qua được.
 KQ: Trong suốt, không màu: nhìn xuyên qua được.
 GN: Trong suốt, không màu: nhìn xuyên qua được.
 GN: Không có hình dạng nhất định: có hình dạng của vật chứa.
-GN: Chảy từ cao xuống thấp: và chảy lan ra mọi phía.
+GN: Chảy từ cao xuống thấp: theo chiều dốc, rồi lan ra mọi phía.
 Q: mc | Chất nào tan trong nước?
 A) Cát
 B) Dầu ăn
@@ -47,14 +48,14 @@ Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 2) Trong suốt, không màu | nhìn xuyên qua được
 3) Hòa tan một số chất | muối, đường, bột canh
 4) Không có hình dạng nhất định | có hình dạng của vật chứa
-5) Chảy từ cao xuống thấp | và chảy lan ra mọi phía
-E: Thấm qua một số vật – vải, giấy, khăn bông; Trong suốt, không màu – nhìn xuyên qua được; Hòa tan một số chất – muối, đường, bột canh; Không có hình dạng nhất định – có hình dạng của vật chứa; Chảy từ cao xuống thấp – và chảy lan ra mọi phía.
+5) Chảy từ cao xuống thấp | theo chiều dốc, rồi lan ra mọi phía
+E: Thấm qua một số vật – vải, giấy, khăn bông; Trong suốt, không màu – nhìn xuyên qua được; Hòa tan một số chất – muối, đường, bột canh; Không có hình dạng nhất định – có hình dạng của vật chứa; Chảy từ cao xuống thấp – theo chiều dốc, rồi lan ra mọi phía.
 Q: tf | Đúng hay sai?
 a) Thấm qua một số vật: vải, giấy, khăn bông. | Đ
 b) Chảy từ cao xuống thấp: vải, giấy, khăn bông. | S
 c) Hòa tan một số chất: có hình dạng của vật chứa. | S
 d) Trong suốt, không màu: nhìn xuyên qua được. | Đ
-E: Sửa lại – Chảy từ cao xuống thấp: và chảy lan ra mọi phía; Hòa tan một số chất: muối, đường, bột canh.
+E: Sửa lại – Chảy từ cao xuống thấp: theo chiều dốc, rồi lan ra mọi phía; Hòa tan một số chất: muối, đường, bột canh.
 Q: sa | Áo mưa thường làm bằng ni lông vì nước không … qua ni lông. Điền từ còn thiếu.
 ANS: thấm
 E: Nước không thấm qua ni lông.
@@ -257,6 +258,7 @@ MT: Nắm được: vai trò của không khí; ô nhiễm và bảo vệ bầu 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò của không khí
 - **Ô-xi** duy trì **sự sống** và **sự cháy**. Muốn dập lửa cần ngăn không khí tiếp xúc với vật cháy.
+HINH: chung/khong-khi.svg | Thành phần chính của không khí và vai trò với sự sống, sự cháy
 LT: 2. Ô nhiễm và bảo vệ bầu không khí
 - Nguyên nhân: khói xe, nhà máy, đốt rác, cháy rừng.
 - Biện pháp: trồng cây, thu gom rác, dùng phương tiện công cộng, xử lí khí thải.
@@ -316,6 +318,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Nguyên nhân gây ra gió
 - Không khí **chuyển động** từ nơi có nhiệt độ **thấp** đến nơi có nhiệt độ **cao** tạo thành gió.
 - Người ta chia sức gió thành các **cấp độ** (từ cấp 0 đến cấp 17 trong dự báo ở nước ta).
+HINH: chung/gio-bao.svg | Không khí chuyển động tạo thành gió; gió rất mạnh kèm mưa to là bão
 LT: 2. Phòng chống bão
 - Theo dõi bản tin; chằng chống nhà cửa; cắt tỉa cành cây; dự trữ nước, lương thực; tàu thuyền về nơi trú; không ra khỏi nhà khi có bão.
 LT: 3. Ghi nhớ nhanh
@@ -374,7 +377,7 @@ MT: Vận dụng tổng hợp để trả lời câu hỏi, giải bài tập.
 LT: 1. Tính chất của nước và nước với cuộc sống
 - **Trong suốt, không màu**: nhìn xuyên qua được.
 - **Không có hình dạng nhất định**: có hình dạng của vật chứa.
-- **Chảy từ cao xuống thấp**: và chảy lan ra mọi phía.
+- **Chảy từ cao xuống thấp**: theo chiều dốc, rồi lan ra mọi phía.
 - **Hòa tan một số chất**: muối, đường, bột canh.
 - **Thấm qua một số vật**: vải, giấy, khăn bông.
 HINH: 4-khtn/b7-1.svg | Tóm tắt bằng hình: Trong suốt, không màu, Không có hình dạng nhất định, Chảy từ cao xuống thấp, Hòa tan một số chất, Thấm qua một số vật.
@@ -499,6 +502,7 @@ MT: Nắm được: sự truyền ánh sáng; bóng của vật.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự truyền ánh sáng
 - Ánh sáng truyền theo **đường thẳng**; truyền qua được **kính trong, nước trong**; **không** truyền qua bìa, gỗ, tường.
+HINH: chung/bong-vat.svg | Vật càng gần nguồn sáng thì bóng càng to
 LT: 2. Bóng của vật
 - Phía sau vật cản sáng có **bóng** của vật. Bóng thay đổi khi **vị trí** của nguồn sáng hoặc vật thay đổi: vật càng gần nguồn sáng, bóng càng to.
 LT: 3. Ghi nhớ nhanh
@@ -556,6 +560,7 @@ MT: Nắm được: vai trò của ánh sáng; bảo vệ mắt.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò của ánh sáng
 - Ánh sáng giúp thực vật **quang hợp**, động vật và con người **nhìn thấy**, sưởi ấm.
+HINH: chung/cay-can-gi.svg | Cây cần đủ ánh sáng, nước, không khí, chất khoáng, nhiệt độ thích hợp
 LT: 2. Bảo vệ mắt
 - Đọc, viết nơi **đủ ánh sáng**, đèn đặt phía **tay trái** (nếu viết tay phải); không nhìn trực tiếp Mặt Trời, tia hàn; 30 – 40 phút nghỉ mắt một lần.
 LT: 3. Ghi nhớ nhanh
@@ -611,6 +616,7 @@ MT: Nắm được: nguồn âm; sự truyền âm thanh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguồn âm
 - Các vật **phát ra âm thanh đều rung động**: mặt trống, dây đàn, dây thanh trong cổ họng.
+HINH: chung/am-thanh.svg | Vật rung động phát ra âm thanh; đứng càng xa nghe càng nhỏ
 LT: 2. Sự truyền âm thanh
 - Âm thanh truyền qua **chất khí, chất lỏng, chất rắn**. Càng **xa** nguồn âm, âm thanh nghe càng **nhỏ**.
 LT: 3. Ghi nhớ nhanh
@@ -668,6 +674,7 @@ MT: Nắm được: ích lợi của âm thanh; chống ô nhiễm tiếng ồn.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ích lợi của âm thanh
 - Giúp **giao tiếp, học tập, giải trí, báo hiệu**. Nhạc cụ phát ra âm thanh nhờ rung động của dây, cột không khí, mặt trống.
+HINH: chung/am-thanh.svg | Vật rung động phát ra âm thanh; đứng càng xa nghe càng nhỏ
 LT: 2. Chống ô nhiễm tiếng ồn
 - Giảm tiếng ồn từ nguồn, dùng vật **cách âm** (tường dày, kính, xốp), trồng cây, đeo nút tai, không bật loa quá to.
 LT: 3. Ghi nhớ nhanh
@@ -725,6 +732,7 @@ MT: Nắm được: nhiệt độ; sự truyền nhiệt.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nhiệt độ
 - Đơn vị đo thường dùng là **độ C (°C)**, dụng cụ đo là **nhiệt kế**. Nước đá đang tan 0°C, nước sôi 100°C.
+HINH: chung/truyen-nhiet.svg | Nhiệt truyền từ vật nóng hơn sang vật lạnh hơn; kim loại dẫn nhiệt tốt
 LT: 2. Sự truyền nhiệt
 - Nhiệt truyền từ vật **nóng hơn** sang vật **lạnh hơn**: vật nóng nguội đi, vật lạnh ấm lên.
 LT: 3. Ghi nhớ nhanh
@@ -783,6 +791,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Vật dẫn nhiệt
 - **Kim loại** (đồng, nhôm, sắt…) dẫn nhiệt **tốt**.
 - **Gỗ, nhựa, len, bông, xốp, không khí** dẫn nhiệt **kém** (vật cách nhiệt).
+HINH: chung/truyen-nhiet.svg | Nhiệt truyền từ vật nóng hơn sang vật lạnh hơn; kim loại dẫn nhiệt tốt
 LT: 2. Ứng dụng
 - Nồi làm bằng kim loại để thức ăn nhanh chín; quai nồi, cán chảo bằng gỗ, nhựa để tránh bỏng; hộp xốp giữ đồ lạnh.
 LT: 3. Ghi nhớ nhanh
@@ -864,6 +873,7 @@ LT: 4. Âm thanh trong cuộc sống
 - **Giải trí**: âm nhạc, tiếng chim hót.
 - **Tiếng ồn**: gây mệt mỏi, giảm thính lực.
 - **Chống ồn**: trồng cây, dùng vật cách âm, giữ trật tự.
+HINH: chung/bong-vat.svg | Vật càng gần nguồn sáng thì bóng càng to
 LT: 5. Nhiệt độ và sự truyền nhiệt
 - **Nhiệt độ**: cho biết vật nóng hay lạnh.
 - **Nhiệt kế**: dụng cụ đo nhiệt độ.
@@ -956,6 +966,7 @@ MT: Nắm được: các yếu tố cần cho thực vật; quang hợp và hô 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các yếu tố cần cho thực vật
 - Thực vật cần **nước, ánh sáng, không khí, chất khoáng, nhiệt độ thích hợp**.
+HINH: chung/cay-can-gi.svg | Cây cần đủ ánh sáng, nước, không khí, chất khoáng, nhiệt độ thích hợp
 LT: 2. Quang hợp và hô hấp
 - **Quang hợp** (khi có ánh sáng): lấy khí **các-bô-níc** và nước, tạo **chất dinh dưỡng** (đường, tinh bột), thải **ô-xi**. Thực vật **tự tổng hợp** chất dinh dưỡng.
 - **Hô hấp** (cả ngày đêm): lấy ô-xi, thải các-bô-níc.
@@ -1015,6 +1026,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Các yếu tố cần cho động vật
 - Động vật cần **thức ăn, nước, không khí, ánh sáng, nhiệt độ thích hợp**.
 - Động vật **không tự tổng hợp** được chất dinh dưỡng như thực vật mà phải **ăn** thực vật, động vật khác.
+HINH: chung/nuoi-vat.svg | Vật nuôi cần thức ăn, nước, chỗ ở sạch và được phòng bệnh
 LT: 2. Trao đổi chất ở động vật
 - Lấy vào: ô-xi, thức ăn, nước. Thải ra: khí các-bô-níc, nước tiểu, phân, mồ hôi.
 LT: 3. Ghi nhớ nhanh
@@ -1072,6 +1084,7 @@ MT: Nắm được: chăm sóc cây trồng; chăm sóc vật nuôi.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chăm sóc cây trồng
 - Tưới nước, bón phân, làm cỏ, bắt sâu, che nắng, chống rét phù hợp với **từng loại cây** và **từng giai đoạn**.
+HINH: chung/nuoi-vat.svg | Vật nuôi cần thức ăn, nước, chỗ ở sạch và được phòng bệnh
 LT: 2. Chăm sóc vật nuôi
 - Cho ăn đủ chất, uống đủ nước, chuồng sạch, thoáng mùa hè, ấm mùa đông, tiêm phòng đầy đủ.
 LT: 3. Ghi nhớ nhanh
@@ -1149,6 +1162,7 @@ LT: 3. Chăm sóc cây trồng, vật nuôi
 - **Vệ sinh chuồng trại**: phòng bệnh cho vật nuôi.
 - **Tiêm phòng**: phòng dịch bệnh.
 HINH: 4-khtn/b18-3.svg | Tóm tắt bằng hình: Tưới nước, Bón phân, Cho ăn, uống đủ, Vệ sinh chuồng trại, Tiêm phòng, Giữ ấm mùa đông.
+HINH: chung/cay-can-gi.svg | Cây cần đủ ánh sáng, nước, không khí, chất khoáng, nhiệt độ thích hợp
 DB: Dạng 1. Thực vật cần gì để sống?
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1226,6 +1240,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Đặc điểm của nấm
 - Nấm có **hình dạng, kích thước, màu sắc rất đa dạng**: nấm men, nấm mốc rất nhỏ; nấm hương, nấm linh chi lớn hơn.
 - Nấm mũ thường có **mũ nấm, thân nấm, chân nấm**.
+HINH: chung/nam.svg | Cấu tạo của nấm; chỉ ăn nấm biết rõ nguồn gốc
 LT: 2. Nơi sống
 - Nấm sống ở nơi **ẩm ướt**: đất ẩm, rơm rạ mục, thân cây gỗ mục, thức ăn, hoa quả, chân tường ẩm.
 LT: 3. Ghi nhớ nhanh
@@ -1346,6 +1361,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Nấm gây hỏng thực phẩm
 - Thực phẩm bị mốc có **màu, mùi, vị lạ**, có thể chứa **độc tố**: phải **bỏ đi**, không cắt phần mốc để ăn tiếp.
 - Bảo quản: để nơi khô thoáng, sấy khô, ướp muối, để lạnh, đóng gói kín.
+HINH: chung/nam-moc.svg | Thực phẩm đã mốc phải bỏ đi, không cắt phần mốc để ăn tiếp
 LT: 2. Nấm độc
 - Nhiều nấm độc **rất giống** nấm ăn được. **Tuyệt đối không ăn nấm lạ, nấm mọc hoang**.
 - Nghi ngộ độc nấm: đưa ngay đến cơ sở y tế, gọi **115**.
@@ -1422,6 +1438,7 @@ LT: 3. Nấm gây hỏng thực phẩm và nấm độc
 - **Nấm độc**: ăn phải gây ngộ độc, tử vong.
 - **Không ăn nấm lạ**: không tự hái nấm rừng.
 HINH: 4-khtn/b22-3.svg | Tóm tắt bằng hình: Nấm mốc, Bảo quản khô, lạnh, Hút chân không, Nấm độc, Không ăn nấm lạ.
+HINH: chung/nam.svg | Cấu tạo của nấm; chỉ ăn nấm biết rõ nguồn gốc
 DB: Dạng 1. Đặc điểm chung của nấm
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1502,6 +1519,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Bốn nhóm chất dinh dưỡng
 - **Bột đường**: cung cấp năng lượng. **Đạm**: giúp cơ thể lớn lên, thay tế bào già. **Béo**: giàu năng lượng, giúp hấp thu vi-ta-min A, D, E, K. **Vi-ta-min và khoáng**: tăng sức đề kháng.
 - **Chất xơ và nước** cũng rất cần thiết.
+HINH: chung/thap-dinh-duong.svg | Tháp dinh dưỡng: càng lên đỉnh càng ăn ít
 LT: 2. Ghi nhớ nhanh
 - **Chất bột đường**: cơm, bánh mì, khoai: cho năng lượng.
 - **Chất đạm**: thịt, cá, trứng, đậu: xây dựng cơ thể.
@@ -1555,6 +1573,7 @@ MT: Nắm được: vì sao phải ăn phối hợp nhiều loại thức ăn?; 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải ăn phối hợp nhiều loại thức ăn?
 - **Không có thức ăn nào** cung cấp đủ mọi chất dinh dưỡng, nên cần ăn **phối hợp nhiều loại** và thường xuyên **đổi món**.
+HINH: chung/thap-dinh-duong.svg | Tháp dinh dưỡng: càng lên đỉnh càng ăn ít
 LT: 2. Bữa ăn cân bằng
 - Có đủ **bốn nhóm chất**, tỉ lệ hợp lí; kết hợp đạm động vật và đạm thực vật; ăn ít đường, muối.
 LT: 3. Ghi nhớ nhanh
@@ -1618,6 +1637,7 @@ MT: Nắm được: dấu hiệu và nguyên nhân; cách phòng tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dấu hiệu và nguyên nhân
 - **Béo phì**: cân nặng vượt chuẩn, mỡ nhiều ở bụng, eo. **Thấp còi**: thấp, nhẹ cân so với tuổi. **Thiếu máu**: da xanh, mệt mỏi, kém tập trung.
+HINH: chung/benh-dinh-duong.svg | Ăn uống cân bằng và vận động giúp phòng bệnh do dinh dưỡng
 LT: 2. Cách phòng tránh
 - Ăn đủ chất, cân đối; hạn chế đồ ngọt, đồ chiên rán; vận động ít nhất 60 phút mỗi ngày; đi khám sức khỏe định kì.
 LT: 3. Ghi nhớ nhanh
@@ -1825,6 +1845,7 @@ LT: 4. Thực phẩm an toàn
 - **Để riêng sống – chín**: không lẫn vi khuẩn.
 - **Ăn chín, uống sôi**: diệt vi khuẩn.
 - **Đọc nhãn mác**: xem hạn sử dụng.
+HINH: chung/thap-dinh-duong.svg | Tháp dinh dưỡng: càng lên đỉnh càng ăn ít
 LT: 5. Phòng tránh đuối nước
 - **Không chơi gần nước**: ao, hồ, sông, giếng không có rào.
 - **Bơi có người lớn**: ở nơi có cứu hộ.
@@ -1983,6 +2004,7 @@ MT: Nắm được: vai trò của thực vật; giữ cân bằng chuỗi thứ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò của thực vật
 - Thực vật **tự tổng hợp** chất dinh dưỡng nên là **nguồn thức ăn** trực tiếp hoặc gián tiếp của động vật và con người.
+HINH: chung/chuoi-thuc-an.svg | Cỏ → Châu chấu → Ếch → Rắn
 LT: 2. Giữ cân bằng chuỗi thức ăn
 - Khai thác hợp lí, trồng cây, bảo vệ rừng, không săn bắt động vật hoang dã, không lạm dụng thuốc trừ sâu.
 LT: 3. Ghi nhớ nhanh

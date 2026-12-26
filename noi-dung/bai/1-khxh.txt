@@ -9,6 +9,7 @@ MT: Nắm được: các thành viên trong gia đình; mọi người yêu thư
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các thành viên trong gia đình
 - Gia đình có thể có **ông bà, bố mẹ, anh chị em** cùng chung sống.
+HINH: chung/gia-dinh.svg | Ba thế hệ cùng sống trong một gia đình
 LT: 2. Mọi người yêu thương nhau
 - Cả nhà cùng **ăn cơm, trò chuyện, làm việc nhà**, đi chơi.
 LT: 3. Ghi nhớ nhanh
@@ -72,6 +73,7 @@ MT: Nắm được: nơi ở của em; các phòng trong nhà.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nơi ở của em
 - Có nhà **ở nông thôn, thành phố, miền núi, ven biển**; nhà một tầng, nhiều tầng, chung cư.
+HINH: chung/ngoi-nha.svg | Mỗi phòng có đồ dùng và công việc riêng
 LT: 2. Các phòng trong nhà
 - Mỗi phòng có **tác dụng** riêng. Em nhớ **địa chỉ nhà** mình.
 LT: 3. Ghi nhớ nhanh
@@ -129,6 +131,7 @@ MT: Nắm được: một số đồ dùng, thiết bị; giữ gìn đồ dùng
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Một số đồ dùng, thiết bị
 - Có đồ dùng **dùng điện** (ti vi, quạt) và **không dùng điện** (bàn, ghế, chổi).
+HINH: chung/ngoi-nha.svg | Mỗi phòng có đồ dùng và công việc riêng
 LT: 2. Giữ gìn đồ dùng
 - Lau chùi sạch, **cất gọn đúng chỗ**, dùng xong nhớ tắt điện.
 LT: 3. Ghi nhớ nhanh
@@ -186,6 +189,7 @@ MT: Nắm được: đồ dùng có thể gây nguy hiểm; cách dùng an toàn
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đồ dùng có thể gây nguy hiểm
 - Vật **sắc nhọn**, đồ **nóng**, đồ **dùng điện**.
+HINH: chung/an-toan-trong-nha.svg | Bốn thứ nguy hiểm: không tự ý chạm, hãy gọi người lớn
 LT: 2. Cách dùng an toàn
 - Cầm **cán dao**, không chơi với kéo; không chạm ổ điện; tránh xa bếp nóng.
 LT: 3. Ghi nhớ nhanh
@@ -270,6 +274,7 @@ LT: 4. An toàn khi sử dụng đồ dùng trong nhà
 - **Báo người lớn**: khi bị thương hoặc thấy nguy hiểm.
 - **Số 115**: gọi cấp cứu.
 - Từ cuối năm 2026, nước ta gộp dần các số 113, 114, 115 thành một số dùng chung là 113. Trong lúc chuyển tiếp, gọi 114 hoặc 115 vẫn được.
+HINH: chung/ngoi-nha.svg | Mỗi phòng có đồ dùng và công việc riêng
 DB: Dạng 1. Kể về gia đình
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -356,6 +361,7 @@ MT: Nắm được: lớp học của em; giữ gìn lớp học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lớp học của em
 - Lớp học có **thầy cô, các bạn** và nhiều **đồ dùng học tập**.
+HINH: chung/lop-hoc.svg | Cô giáo giảng bài, các bạn chăm chú nghe và giơ tay phát biểu
 LT: 2. Giữ gìn lớp học
 - Sắp xếp gọn gàng, **không vẽ lên bàn**, bỏ rác đúng chỗ.
 LT: 3. Ghi nhớ nhanh
@@ -413,6 +419,7 @@ MT: Nắm được: các phòng, khu vực ở trường; các thành viên tron
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các phòng, khu vực ở trường
 - Mỗi nơi có **tác dụng** riêng, cần sử dụng đúng.
+HINH: chung/san-truong.svg | Sân trường giờ ra chơi: nhảy dây, đá bóng và chào cờ mỗi sáng thứ hai
 LT: 2. Các thành viên trong nhà trường
 - **Hiệu trưởng, thầy cô giáo, nhân viên y tế, thư viện, bảo vệ, học sinh**.
 LT: 3. Ghi nhớ nhanh
@@ -470,6 +477,7 @@ MT: Nắm được: hoạt động ở trường; vui chơi an toàn.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hoạt động ở trường
 - Học tập, vui chơi, văn nghệ, thể dục thể thao giúp em **vui, khỏe**.
+HINH: chung/san-truong.svg | Sân trường giờ ra chơi: nhảy dây, đá bóng và chào cờ mỗi sáng thứ hai
 LT: 2. Vui chơi an toàn
 - Chọn trò chơi **an toàn**, không xô đẩy, trêu chọc bạn.
 LT: 3. Ghi nhớ nhanh
@@ -543,6 +551,7 @@ LT: 3. Cùng vui ở trường
 - **Hoạt động ở trường**: học tập, văn nghệ, thể thao, chào cờ.
 - **Chơi cùng nhau**: rủ bạn cùng chơi, không giành nhau.
 HINH: 1-khxh/b9-3.svg | Tóm tắt bằng hình: Trò chơi an toàn, Trò chơi nguy hiểm, Hoạt động ở trường, Chơi cùng nhau.
+HINH: chung/lop-hoc.svg | Cô giáo giảng bài, các bạn chăm chú nghe và giơ tay phát biểu
 DB: Dạng 1. Lớp học của em
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -619,8 +628,10 @@ MT: Nắm được: quang cảnh xung quanh; giữ gìn quang cảnh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quang cảnh xung quanh
 - Mỗi nơi có **cảnh vật** khác nhau, nơi nào cũng đẹp.
+HINH: chung/lang-que.svg | Quê em: nhà cửa, ruộng lúa, dòng sông và bà con nông dân
 LT: 2. Giữ gìn quang cảnh
 - Không xả rác, **trồng cây**, không phá hoa nơi công cộng.
+HINH: chung/pho-phuong.svg | Quang cảnh phố phường: nhà cao tầng, cửa hàng, xe cộ, người qua lại
 LT: 3. Ghi nhớ nhanh
 - **Đồng quê**: cánh đồng, ao cá, lũy tre.
 - **Thành phố**: nhà cao tầng, nhiều xe cộ.
@@ -676,6 +687,7 @@ MT: Nắm được: công việc của mọi người; cách ứng xử.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Công việc của mọi người
 - Mỗi công việc đều **có ích** cho mọi người.
+HINH: chung/nghe-nghiep.svg | Mỗi nghề đều mang lại lợi ích cho gia đình và xã hội
 LT: 2. Cách ứng xử
 - **Lễ phép chào hỏi**, biết ơn, giúp đỡ mọi người xung quanh.
 LT: 3. Ghi nhớ nhanh
@@ -880,6 +892,7 @@ LT: 4. An toàn trên đường
 - **Đèn vàng**: chuẩn bị dừng lại.
 - **Vạch kẻ sang đường**: nơi người đi bộ qua đường.
 - **Vỉa hè**: nơi đi bộ an toàn.
+HINH: chung/lang-que.svg | Quê em: nhà cửa, ruộng lúa, dòng sông và bà con nông dân
 DB: Dạng 1. Cùng khám phá quang cảnh xung quanh
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1142,6 +1155,7 @@ MT: Nắm được: giữ trang phục gọn gàng; lợi ích.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Giữ trang phục gọn gàng
 - Mặc quần áo **sạch, phẳng**, cài khuy đúng.
+HINH: chung/trang-phuc.svg | Soi gương trước khi đến trường: gọn gàng, sạch sẽ từ đầu đến chân
 LT: 2. Lợi ích
 - Em **tự tin**, được mọi người yêu mến.
 LT: 3. Ghi nhớ nhanh
@@ -1198,6 +1212,7 @@ MT: Nắm được: vì sao yêu thương gia đình?; em thể hiện tình yê
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao yêu thương gia đình?
 - Mọi người trong nhà luôn **chăm sóc, che chở** cho em.
+HINH: chung/gia-dinh.svg | Ba thế hệ cùng sống trong một gia đình
 LT: 2. Em thể hiện tình yêu thương
 - Hỏi thăm, giúp đỡ, vâng lời, **nói lời yêu thương**.
 LT: 3. Ghi nhớ nhanh
@@ -1254,6 +1269,7 @@ MT: Nắm được: lễ phép, vâng lời; vì sao cần lễ phép?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lễ phép, vâng lời
 - Nói năng **nhẹ nhàng**, thưa gửi, không cãi lại.
+HINH: chung/cham-soc-ong-ba.svg | Lễ phép, quan tâm, chăm sóc ông bà, cha mẹ bằng việc làm cụ thể
 LT: 2. Vì sao cần lễ phép?
 - Thể hiện sự **kính trọng**, làm mọi người vui.
 LT: 3. Ghi nhớ nhanh
@@ -1309,6 +1325,7 @@ MT: Nắm được: vì sao cần quan tâm ông bà?; việc em làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần quan tâm ông bà?
 - Ông bà đã **sinh ra, nuôi dạy** bố mẹ và yêu thương em.
+HINH: chung/cham-soc-ong-ba.svg | Lễ phép, quan tâm, chăm sóc ông bà, cha mẹ bằng việc làm cụ thể
 LT: 2. Việc em làm
 - Chăm sóc khi ông bà ốm, **trò chuyện**, chúc mừng ngày lễ.
 LT: 3. Ghi nhớ nhanh
@@ -1366,6 +1383,7 @@ MT: Nắm được: vì sao quan tâm cha mẹ?; việc em làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao quan tâm cha mẹ?
 - Cha mẹ **sinh thành, vất vả** nuôi em khôn lớn.
+HINH: chung/cham-soc-ong-ba.svg | Lễ phép, quan tâm, chăm sóc ông bà, cha mẹ bằng việc làm cụ thể
 LT: 2. Việc em làm
 - Phụ giúp, chăm sóc, **tặng quà nhỏ**, vẽ thiệp.
 LT: 3. Ghi nhớ nhanh
@@ -1421,6 +1439,7 @@ MT: Nắm được: vì sao cần chăm sóc em nhỏ?; việc em làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần chăm sóc em nhỏ?
 - Em còn **bé**, cần được yêu thương, che chở.
+HINH: chung/cham-em.svg | Anh chị yêu thương, nhường nhịn, giúp đỡ em nhỏ
 LT: 2. Việc em làm
 - Nhường em, dỗ em, **không đánh, không dọa** em.
 LT: 3. Ghi nhớ nhanh
@@ -1533,6 +1552,7 @@ MT: Nắm được: vì sao cần học bài đầy đủ?; cách làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần học bài đầy đủ?
 - Giúp em **hiểu bài, tiến bộ**, thầy cô bố mẹ vui.
+HINH: chung/hoc-bai.svg | Ngồi đúng tư thế, đủ ánh sáng, học theo thời gian biểu
 LT: 2. Cách làm
 - Làm bài **trước khi chơi**, không nhờ người khác làm hộ.
 LT: 3. Ghi nhớ nhanh
@@ -1588,6 +1608,7 @@ MT: Nắm được: vì sao giữ trật tự?; việc cần làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao giữ trật tự?
 - Để mọi người **nghe rõ**, học tốt, an toàn.
+HINH: chung/lop-hoc.svg | Cô giáo giảng bài, các bạn chăm chú nghe và giơ tay phát biểu
 LT: 2. Việc cần làm
 - Giữ trật tự trong **giờ học, giờ chào cờ, khi xếp hàng**.
 LT: 3. Ghi nhớ nhanh
@@ -1643,6 +1664,7 @@ MT: Nắm được: vì sao cần giữ gìn?; việc cần làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần giữ gìn?
 - Tài sản chung dùng cho **mọi người**, giữ tốt thì dùng được lâu.
+HINH: chung/san-truong.svg | Sân trường giờ ra chơi: nhảy dây, đá bóng và chào cờ mỗi sáng thứ hai
 LT: 2. Việc cần làm
 - Sử dụng cẩn thận, **không phá hỏng**, nhắc bạn cùng làm.
 LT: 3. Ghi nhớ nhanh
@@ -1698,6 +1720,7 @@ MT: Nắm được: vì sao cần giữ vệ sinh?; việc cần làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần giữ vệ sinh?
 - Để **khỏe mạnh**, trường lớp đẹp.
+HINH: chung/san-truong.svg | Sân trường giờ ra chơi: nhảy dây, đá bóng và chào cờ mỗi sáng thứ hai
 LT: 2. Việc cần làm
 - Bỏ rác đúng chỗ, trực nhật, **không khạc nhổ bừa bãi**.
 LT: 3. Ghi nhớ nhanh
@@ -1754,6 +1777,7 @@ MT: Nắm được: gọn gàng, ngăn nắp; lợi ích.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Gọn gàng, ngăn nắp
 - Đồ dùng để **đúng nơi quy định**, dễ tìm, dễ lấy.
+HINH: chung/don-dep.svg | Đồ dùng để đúng chỗ, nhà cửa gọn gàng, sạch sẽ
 LT: 2. Lợi ích
 - **Tiết kiệm thời gian**, phòng sạch đẹp.
 LT: 3. Ghi nhớ nhanh
@@ -1866,6 +1890,7 @@ MT: Nắm được: tự giác học tập; vì sao cần tự giác?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tự giác học tập
 - Chủ động **học bài, làm bài**, chuẩn bị đồ dùng.
+HINH: chung/hoc-bai.svg | Ngồi đúng tư thế, đủ ánh sáng, học theo thời gian biểu
 LT: 2. Vì sao cần tự giác?
 - Giúp em **tiến bộ**, được mọi người tin yêu.
 LT: 3. Ghi nhớ nhanh
@@ -1921,6 +1946,7 @@ MT: Nắm được: tự giác tham gia; lợi ích.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tự giác tham gia
 - Tham gia **vui vẻ**, có trách nhiệm.
+HINH: chung/khai-giang.svg | Tiếng trống khai trường mở đầu năm học mới
 LT: 2. Lợi ích
 - Rèn luyện sức khỏe, thêm **bạn bè**, thêm kĩ năng.
 LT: 3. Ghi nhớ nhanh
@@ -1976,6 +2002,7 @@ MT: Nắm được: tự giác làm việc nhà; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tự giác làm việc nhà
 - Chọn việc **vừa sức**, làm không cần nhắc.
+HINH: chung/don-dep.svg | Đồ dùng để đúng chỗ, nhà cửa gọn gàng, sạch sẽ
 LT: 2. Ý nghĩa
 - Bố mẹ **đỡ vất vả**, em khéo léo hơn.
 LT: 3. Ghi nhớ nhanh
@@ -2034,6 +2061,7 @@ MT: Nắm được: không nói dối; vì sao?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Không nói dối
 - Luôn nói **đúng sự thật**.
+HINH: chung/trung-thuc.svg | Dũng cảm nói thật và nhận lỗi: được mọi người tin yêu
 LT: 2. Vì sao?
 - Nói dối làm mọi người **không còn tin** em.
 LT: 3. Ghi nhớ nhanh
@@ -2143,6 +2171,7 @@ MT: Nắm được: nhặt được của rơi trả lại người mất; cách
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nhặt được của rơi trả lại người mất
 - Người mất đồ rất **lo lắng, buồn**.
+HINH: chung/tra-cua-roi.svg | Nhặt được của rơi, trả lại người đánh mất
 LT: 2. Cách làm
 - Trả tận tay hoặc đưa **thầy cô, chú công an, bác bảo vệ**.
 LT: 3. Ghi nhớ nhanh
@@ -2252,6 +2281,7 @@ MT: Nắm được: nguyên nhân tai nạn; cách phòng tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên nhân tai nạn
 - Chạy qua đường, **không quan sát**, đùa nghịch trên xe.
+HINH: chung/giao-thong.svg | Qua đường ở vạch kẻ, khi đèn dành cho người đi bộ màu xanh, có người lớn dắt
 LT: 2. Cách phòng tránh
 - Qua đường cùng người lớn, ngồi ngay ngắn, **ôm chắc người lái**.
 LT: 3. Ghi nhớ nhanh
@@ -2307,6 +2337,7 @@ MT: Nắm được: nguyên nhân đuối nước; cách phòng tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên nhân đuối nước
 - Chơi gần **ao hồ, giếng, bể nước không nắp**; tự ý đi bơi.
+HINH: chung/duoi-nuoc.svg | Chỉ xuống nước khi có người lớn; không chơi gần ao hồ, sông suối
 LT: 2. Cách phòng tránh
 - Chỉ bơi khi có **người lớn**, đậy nắp bể nước.
 LT: 3. Ghi nhớ nhanh
@@ -2416,6 +2447,7 @@ MT: Nắm được: nguyên nhân; cách phòng tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên nhân
 - Chạy nhảy, **leo trèo**, xô đẩy, sàn trơn.
+HINH: chung/nga.svg | Phòng ngã: có chấn song, bám tay vịn, lau khô sàn nhà
 LT: 2. Cách phòng tránh
 - Đi lại cẩn thận, **không trèo cao**, lau khô sàn.
 LT: 3. Ghi nhớ nhanh
@@ -2471,6 +2503,7 @@ MT: Nắm được: nguyên nhân; cách phòng tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên nhân
 - Chạm ổ điện, **dây hở**, dùng đồ điện khi tay ướt.
+HINH: chung/an-toan-trong-nha.svg | Bốn thứ nguy hiểm: không tự ý chạm, hãy gọi người lớn
 LT: 2. Cách phòng tránh
 - Nhờ người lớn cắm, rút điện; **không thả diều** gần dây điện.
 LT: 3. Ghi nhớ nhanh
@@ -2526,6 +2559,7 @@ MT: Nắm được: nguyên nhân ngộ độc; cách phòng tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên nhân ngộ độc
 - Ăn thức ăn **ôi thiu**, có thuốc sâu, uống nước lã, ăn quả lạ.
+HINH: chung/an-chin.svg | Ba việc nhỏ giúp phòng tránh ngộ độc thực phẩm
 LT: 2. Cách phòng tránh
 - **Ăn chín, uống sôi**, rửa tay, không ăn quà vặt không rõ nguồn gốc.
 LT: 3. Ghi nhớ nhanh

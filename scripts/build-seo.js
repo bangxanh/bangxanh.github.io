@@ -119,7 +119,7 @@ article{background:var(--surface);border:1px solid var(--line);border-radius:12p
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.grade{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px}.grade small{color:var(--muted)}
 .more{margin-top:28px}ul.cot{columns:2 300px;column-gap:28px}ul.cot li{break-inside:avoid}ol.lessons li{margin:4px 0}figure{margin:10px 0;text-align:center}figure img{max-width:100%;height:auto;background:#fff;border-radius:10px}figcaption{font-size:.88rem;color:var(--muted)}ol.lessons small{color:var(--muted)}details summary{cursor:pointer;color:var(--board);font-weight:600}footer{max-width:860px;margin:0 auto;padding:0 18px 40px;color:var(--muted);font-size:.85rem}
 ${CSS_CT}
-.bai article p,.bai article li,.bai section>ul li{font-family:'Times New Roman',Tinos,'Liberation Serif',Times,serif;font-size:1.12rem;line-height:1.6}h2 a{text-decoration:none}main a{text-underline-offset:3px}.top{position:sticky;top:0;z-index:5}footer a{margin-right:16px}article ol{margin:6px 0;padding-left:1.3em}main section>p{max-width:70ch}
+.bai article p,.bai article li,.bai section>ul li{font-family:Nunito,'Be Vietnam Pro',system-ui,sans-serif;font-size:1.1rem;line-height:1.75}.bai .mt{font-size:1.09em}h2 a{text-decoration:none}main a{text-underline-offset:3px}.top{position:sticky;top:0;z-index:5}footer a{margin-right:16px}article ol{margin:6px 0;padding-left:1.3em}main section>p{max-width:70ch}
 `);
 /* Trang tĩnh cho từng bài có bài giảng: hoc/bai/<mã bài>.html */
 fs.mkdirSync(path.join(out, 'bai'), { recursive: true });

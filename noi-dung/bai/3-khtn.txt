@@ -9,6 +9,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Rễ và thân cây
 - Rễ cây có hai loại chính: **rễ cọc** và **rễ chùm**.
 - Thân cây có thể **mọc đứng, leo, bò**; có thân **gỗ** (cứng) hoặc thân **thảo** (mềm).
+HINH: chung/bo-phan-cay.svg | Các bộ phận của cây và nhiệm vụ của từng bộ phận
 LT: 2. Lá, hoa và quả
 - Lá thường có **cuống lá, phiến lá, gân lá**.
 - Hoa thường có **cuống, đài, cánh, nhị, nhụy**; quả thường có **vỏ, thịt, hạt**.
@@ -132,6 +133,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Lớp che phủ và cơ quan di chuyển
 - Lớp che phủ (lông, vảy, vỏ cứng) **bảo vệ cơ thể**, giữ ấm.
 - Cơ quan di chuyển: **chân** để đi, chạy, nhảy; **cánh** để bay; **vây** để bơi.
+HINH: chung/con-vat.svg | Mỗi con vật di chuyển theo cách riêng
 LT: 2. Ghi nhớ nhanh
 - **Lông mao**: chó, mèo, thỏ, bò.
 - **Lông vũ**: gà, vịt, chim.
@@ -190,6 +192,7 @@ LT: 1. Sử dụng hợp lí
 - Dùng **đủ**, không lãng phí thức ăn, giấy, đồ gỗ.
 - Không mua bán, sử dụng sản phẩm từ **động vật hoang dã** (ngà voi, mật gấu, sừng tê giác).
 - Trồng thêm cây, chăm sóc vật nuôi.
+HINH: chung/nuoi-vat.svg | Vật nuôi cần thức ăn, nước, chỗ ở sạch và được phòng bệnh
 LT: 2. Ghi nhớ nhanh
 - **Thức ăn**: rau, quả, thịt, trứng, sữa.
 - **Đồ dùng**: bàn ghế gỗ, áo len, túi da.
@@ -270,6 +273,7 @@ LT: 4. Sử dụng hợp lí thực vật và động vật
 - **Làm thuốc**: gừng, tía tô, mật ong.
 - **Tiết kiệm giấy**: giảm số cây bị chặt.
 - **Không dùng thú rừng**: bảo vệ động vật quý hiếm.
+HINH: chung/bo-phan-cay.svg | Các bộ phận của cây và nhiệm vụ của từng bộ phận
 DB: Dạng 1. Một số bộ phận của thực vật
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -419,6 +423,7 @@ MT: Nắm được: việc cần làm; việc cần tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Việc cần làm
 - Ăn chậm, nhai kĩ; ăn đủ bữa, đúng giờ; ăn chín, uống sôi; rửa tay trước khi ăn; tẩy giun định kì theo hướng dẫn của người lớn, bác sĩ.
+HINH: chung/tieu-hoa.svg | Ăn chậm, nhai kĩ, không chạy nhảy ngay sau khi ăn
 LT: 2. Việc cần tránh
 - Ăn quá no, đồ ăn ôi thiu, quá cay, nhiều nước ngọt; vừa ăn vừa xem ti vi.
 LT: 3. Ghi nhớ nhanh
@@ -540,6 +545,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Chăm sóc cơ quan tuần hoàn
 - Vận động vừa sức, ăn uống lành mạnh, ngủ đủ, sống vui vẻ.
 - Không mặc quần áo, đi giày dép **quá chật**; tránh vận động quá sức, giận dữ, sợ hãi.
+HINH: chung/tim-mach.svg | Tim co bóp đẩy máu đi khắp cơ thể rồi trở về tim
 LT: 2. Ghi nhớ nhanh
 - **Tập thể dục vừa sức**: giúp tim khỏe.
 - **Ăn uống lành mạnh**: nhiều rau, ít mỡ, ít muối.
@@ -596,6 +602,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Cơ quan thần kinh
 - Gồm **não, tủy sống** và **các dây thần kinh**.
 - Não điều khiển suy nghĩ, ghi nhớ, cảm xúc và hoạt động của cơ thể.
+HINH: chung/than-kinh.svg | Cơ quan thần kinh gồm não, tủy sống và các dây thần kinh
 LT: 2. Ghi nhớ nhanh
 - **Não**: trung ương, điều khiển mọi hoạt động.
 - **Tủy sống**: nằm trong cột sống, dẫn truyền tín hiệu.
@@ -651,6 +658,7 @@ LT: 1. Chăm sóc cơ quan thần kinh
 - Ngủ đủ, ăn đủ chất, vận động, giữ tinh thần vui vẻ.
 - Hạn chế xem ti vi, điện thoại; không dùng đồ uống có cồn, chất kích thích.
 - Khi buồn, lo lắng, hãy **chia sẻ** với người thân.
+HINH: chung/than-kinh.svg | Cơ quan thần kinh gồm não, tủy sống và các dây thần kinh
 LT: 2. Ghi nhớ nhanh
 - **Ngủ đủ giấc**: não được nghỉ ngơi.
 - **Vui vẻ, chia sẻ**: thần kinh thoải mái.
@@ -930,6 +938,7 @@ MT: Nắm được: quả địa cầu; các đới khí hậu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quả địa cầu
 - Trên quả địa cầu có **cực Bắc, cực Nam, đường xích đạo, bán cầu Bắc, bán cầu Nam**.
+HINH: chung/doi-khi-hau.svg | Năm đới khí hậu: càng xa Xích đạo càng nhận được ít nhiệt
 LT: 2. Các đới khí hậu
 - Mỗi bán cầu có ba đới: **đới nóng, đới ôn hòa, đới lạnh** (từ xích đạo về cực).
 - **Việt Nam** nằm trong **đới nóng**.
@@ -989,6 +998,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Lục địa và đại dương
 - Bề mặt Trái Đất phần lớn là **nước** (khoảng ba phần tư).
 - Có **6 châu lục** và các **đại dương**: Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương, Bắc Băng Dương…
+HINH: chung/be-mat-trai-dat.svg | Bề mặt Trái Đất có núi, đồi, đồng bằng, sông, hồ, biển
 LT: 2. Các dạng địa hình
 - **Núi, đồi, cao nguyên, đồng bằng, sông, hồ, biển**.
 LT: 3. Ghi nhớ nhanh
@@ -1128,6 +1138,7 @@ LT: 4. Mặt Trời, Trái Đất, Mặt Trăng
 - **Mặt Trăng**: vệ tinh quay quanh Trái Đất.
 - **Ngày và đêm**: do Trái Đất tự quay quanh mình.
 - **Một năm**: một vòng Trái Đất quanh Mặt Trời.
+HINH: chung/doi-khi-hau.svg | Năm đới khí hậu: càng xa Xích đạo càng nhận được ít nhiệt
 DB: Dạng 1. Xác định các phương trong không gian
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

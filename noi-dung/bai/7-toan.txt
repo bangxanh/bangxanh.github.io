@@ -78,6 +78,7 @@ MT: Nắm được: cộng và trừ; nhân và chia.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cộng và trừ
 - Viết hai số dưới dạng phân số (hoặc số thập phân) rồi cộng, trừ. Phép cộng có tính **giao hoán, kết hợp**.
+HINH: chung/huu-ti.svg | Mọi số hữu tỉ đều viết được dưới dạng phân số a/b và biểu diễn trên trục số
 LT: 2. Nhân và chia
 - Nhân tử với tử, mẫu với mẫu; chia là nhân với **nghịch đảo**. Phép nhân có tính giao hoán, kết hợp, **phân phối**.
 LT: 3. Ghi nhớ nhanh
@@ -149,6 +150,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Định nghĩa
 - **xⁿ** là tích của n thừa số x; x¹ = x; x⁰ = 1 (x ≠ 0).
 - Số mũ **chẵn** của số âm cho kết quả dương, số mũ **lẻ** cho kết quả âm.
+HINH: chung/luy-thua.svg | Mỗi lần số mũ tăng 1, lũy thừa cơ số 2 tăng gấp đôi
 LT: 2. Các phép tính với lũy thừa
 - Nhân cùng cơ số: **cộng** số mũ. Chia cùng cơ số: **trừ** số mũ. Lũy thừa của lũy thừa: **nhân** số mũ.
 LT: 3. Ghi nhớ nhanh
@@ -198,13 +200,13 @@ b) (−2)³ = 8. | S
 c) 5⁰ = 1. | Đ
 d) 2³·3³ = 6³. | Đ
 E: (−2)³ = −8.
-Q: sa | Tính (3/2) mũ 3.
+Q: sa | Tính (3/2)³.
 ANS: 27/8 || 3,375
-E: = 3 mũ 3 chia cho 2 mũ 3 = 27/8.
-Q: sa | Tính (5/6) mũ 2.
+E: = 3³ chia cho 2³ = 27/8.
+Q: sa | Tính (5/6)².
 ANS: 25/36
-E: = 5 mũ 2 chia cho 6 mũ 2 = 25/36.
-Q: sa | Tìm số tự nhiên n, biết 2 mũ n = 256.
+E: = 5² chia cho 6² = 25/36.
+Q: sa | Tìm số tự nhiên n, biết 2ⁿ = 256.
 ANS: 8
 E: 256 là tích của 8 thừa số 2.
 Q: sa | Tính (0,125)³·8³.
@@ -218,6 +220,7 @@ MT: Nắm được: thứ tự thực hiện các phép tính; quy tắc chuyể
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thứ tự thực hiện các phép tính
 - Không ngoặc: **lũy thừa → nhân, chia → cộng, trừ**. Có ngoặc: ( ) → [ ] → { }.
+HINH: chung/can-bang-pt.svg | Quy tắc chuyển vế: chuyển số hạng sang vế kia thì đổi dấu; nhân chia trước, cộng trừ sau
 LT: 2. Quy tắc chuyển vế
 - Nếu **a + b = c** thì **a = c − b**. Khi chuyển vế phải **đổi dấu** số hạng.
 LT: 3. Ghi nhớ nhanh
@@ -288,6 +291,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Số thập phân vô hạn tuần hoàn
 - 1/3 = 0,(3); 5/11 = 0,(45); 1/6 = 0,1(6).
 - Mọi số hữu tỉ viết được dưới dạng số thập phân **hữu hạn** hoặc **vô hạn tuần hoàn**.
+HINH: chung/thap-phan-vo-han.svg | Số thập phân vô hạn tuần hoàn viết gọn bằng dấu ngoặc quanh chu kì
 LT: 2. Làm tròn với độ chính xác
 - Làm tròn với độ chính xác d là làm tròn đến hàng thích hợp: độ chính xác **0,5** → hàng đơn vị; **0,05** → hàng phần mười; **0,005** → hàng phần trăm.
 LT: 3. Ghi nhớ nhanh
@@ -554,8 +558,7 @@ LT: 1. Các góc tạo bởi một đường thẳng cắt hai đường thẳng
 - Nếu một cặp góc so le trong bằng nhau thì cặp so le trong còn lại bằng nhau và các cặp đồng vị bằng nhau.
 HINH: 7-toan/b9-1.svg | c cắt a tại A, cắt b tại B: hai góc đánh dấu là một cặp góc so le trong.
 LT: 2. Dấu hiệu nhận biết
-- Nếu c cắt a, b và có một cặp góc **so le trong** (hoặc **đồng vị**) **bằng nhau** thì **a 
--  b**.
+- Nếu c cắt a, b và có một cặp góc **so le trong** (hoặc **đồng vị**) **bằng nhau** thì **a // b**.
 - Hai đường thẳng phân biệt cùng **vuông góc** với đường thẳng thứ ba thì song song.
 LT: 3. Ghi nhớ nhanh
 - **Góc so le trong**: hai góc ở trong, hai phía của cát tuyến.
@@ -607,6 +610,7 @@ MT: Nắm được: tiên đề Euclid; tính chất của hai đường thẳng
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tiên đề Euclid
 - Qua một điểm ở **ngoài** một đường thẳng **chỉ có một** đường thẳng song song với đường thẳng đó.
+HINH: chung/song-song.svg | Nếu a // b thì: hai góc đồng vị bằng nhau, hai góc so le trong bằng nhau
 LT: 2. Tính chất của hai đường thẳng song song
 - Nếu một đường thẳng cắt **hai đường thẳng song song** thì: hai góc **so le trong bằng nhau**; hai góc **đồng vị bằng nhau**.
 LT: 3. Ghi nhớ nhanh
@@ -617,8 +621,7 @@ LT: 3. Ghi nhớ nhanh
 - **Bắc cầu**: a // c, b // c (a khác b) thì a // b.
 HINH: 7-toan/b10-1.svg | Tóm tắt bằng hình: Tiên đề Euclid, Tính chất 1, Tính chất 2, Vuông góc, Bắc cầu.
 DB: Dạng 1. Tính góc nhờ hai đường thẳng song song
-- Chỉ ra a 
--  b.
+- Chỉ ra a // b.
 - Dùng góc so le trong, đồng vị; kết hợp góc kề bù.
 VD: Cho a // b, c cắt a tại A, cắt b tại B, một góc tại A bằng 70°. Tính góc so le trong với nó và góc kề bù của góc đó tại B.
 B: So le trong: 70°.
@@ -1037,6 +1040,7 @@ MT: Nắm được: thu thập và phân loại dữ liệu; tính đại diện
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thu thập và phân loại dữ liệu
 - Dữ liệu gồm **số liệu (định lượng)** và **dữ liệu không là số (định tính)**; định tính chia thành **không sắp thứ tự được** và **sắp thứ tự được**.
+HINH: chung/du-lieu.svg | Thu thập → phân loại → lập bảng → vẽ biểu đồ → rút ra nhận xét
 LT: 2. Tính đại diện của dữ liệu
 - Để kết luận có ý nghĩa, dữ liệu phải **đại diện** cho toàn bộ đối tượng: chọn **ngẫu nhiên**, đủ nhóm.
 LT: 3. Ghi nhớ nhanh
@@ -1225,6 +1229,7 @@ MT: Nắm được: định nghĩa; tính chất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định nghĩa
 - Tỉ lệ thức là đẳng thức **a/b = c/d** (còn viết a : b = c : d).
+HINH: chung/ti-le-thuc.svg | Ảnh phóng to giữ nguyên tỉ số hai cạnh: hai tỉ số bằng nhau lập thành tỉ lệ thức
 LT: 2. Tính chất
 - Nếu a/b = c/d thì **ad = bc**.
 - Nếu ad = bc (a, b, c, d ≠ 0) thì có: a/b = c/d; a/c = b/d; d/b = c/a; d/c = b/a.
@@ -1286,6 +1291,7 @@ MT: Nắm được: tính chất của dãy hai tỉ số bằng nhau; chia theo
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tính chất của dãy hai tỉ số bằng nhau
 - Từ a/b = c/d suy ra **a/b = c/d = (a + c)/(b + d) = (a − c)/(b − d)** (các mẫu khác 0).
+HINH: chung/ti-le-thuc.svg | Ảnh phóng to giữ nguyên tỉ số hai cạnh: hai tỉ số bằng nhau lập thành tỉ lệ thức
 LT: 2. Chia theo tỉ lệ
 - Các số x, y, z tỉ lệ với a, b, c: **x/a = y/b = z/c** (viết x : y : z = a : b : c).
 LT: 3. Ghi nhớ nhanh
@@ -1403,6 +1409,7 @@ MT: Nắm được: định nghĩa; tính chất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định nghĩa
 - Nếu y liên hệ với x theo công thức **y = a/x** (a ≠ 0) thì y **tỉ lệ nghịch** với x theo hệ số tỉ lệ a.
+HINH: chung/ti-le-nghich.svg | Đại lượng này tăng bao nhiêu lần thì đại lượng kia giảm bấy nhiêu lần
 LT: 2. Tính chất
 - **x₁y₁ = x₂y₂ = … = a** và **x₁/x₂ = y₂/y₁**.
 LT: 3. Ghi nhớ nhanh
@@ -1463,6 +1470,7 @@ MT: Nắm được: biểu thức đại số; giá trị của biểu thức.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu thức đại số
 - Biểu thức chứa số hoặc chứa cả số và chữ. Chữ gọi là **biến**.
+HINH: chung/bieu-thuc.svg | Thay số vào chữ rồi tính, ta được giá trị của biểu thức đại số
 LT: 2. Giá trị của biểu thức
 - Thay **giá trị cho trước** vào biến rồi tính theo thứ tự thực hiện phép tính.
 LT: 3. Ghi nhớ nhanh
@@ -1526,6 +1534,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Đơn thức, đa thức một biến
 - Cộng (trừ) hai đơn thức cùng bậc: cộng (trừ) hệ số, giữ nguyên lũy thừa.
 - **Thu gọn** đa thức là cộng các hạng tử cùng bậc; thường **sắp xếp** theo lũy thừa giảm.
+HINH: chung/da-thuc.svg | Cộng, trừ đa thức một biến theo cột dọc
 LT: 2. Nghiệm của đa thức
 - Nếu P(a) = 0 thì **a là một nghiệm** của P(x).
 LT: 3. Ghi nhớ nhanh
@@ -1590,6 +1599,7 @@ MT: Nắm được: cộng hai đa thức; trừ hai đa thức.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cộng hai đa thức
 - Viết trong ngoặc, **bỏ ngoặc**, nhóm hạng tử cùng bậc, thu gọn; hoặc đặt tính theo cột.
+HINH: chung/da-thuc.svg | Cộng, trừ đa thức một biến theo cột dọc
 LT: 2. Trừ hai đa thức
 - P − Q: khi bỏ ngoặc của Q có dấu “−” đằng trước phải **đổi dấu** mọi hạng tử.
 LT: 3. Ghi nhớ nhanh
@@ -1656,6 +1666,7 @@ MT: Nắm được: nhân đơn thức với đa thức; nhân đa thức với 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nhân đơn thức với đa thức
 - A(B + C) = AB + AC. Ví dụ 2x(3x − 5) = 6x² − 10x.
+HINH: chung/nhan-da-thuc.svg | Nhân đa thức: diện tích hình chữ nhật lớn bằng tổng diện tích bốn hình nhỏ
 LT: 2. Nhân đa thức với đa thức
 - (A + B)(C + D) = **AC + AD + BC + BD**, sau đó thu gọn.
 LT: 3. Ghi nhớ nhanh
@@ -1786,6 +1797,7 @@ MT: Nắm được: biến cố; phân loại.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biến cố
 - Các sự kiện, hiện tượng xảy ra trong tự nhiên, cuộc sống được gọi chung là **biến cố**.
+HINH: chung/bien-co.svg | Xác suất của biến cố là số từ 0 đến 1
 LT: 2. Phân loại
 - **Chắc chắn** – biết trước luôn xảy ra; **không thể** – biết trước không bao giờ xảy ra; **ngẫu nhiên** – không biết trước.
 LT: 3. Ghi nhớ nhanh
@@ -1842,9 +1854,11 @@ MT: Nắm được: xác suất của biến cố; biến cố đồng khả nă
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Xác suất của biến cố
 - Xác suất càng **gần 1** biến cố càng dễ xảy ra; càng **gần 0** càng khó xảy ra.
+HINH: chung/bien-co.svg | Xác suất của biến cố là số từ 0 đến 1
 LT: 2. Biến cố đồng khả năng
 - Nếu k biến cố **đồng khả năng** và luôn xảy ra **một và chỉ một** trong chúng thì xác suất mỗi biến cố là **1/k**.
 - Tung đồng xu: xác suất sấp = ngửa = 1/2. Gieo xúc xắc: mỗi mặt 1/6.
+HINH: chung/xac-suat.svg | Các kết quả đồng khả năng: xác suất = số kết quả thuận lợi : số kết quả có thể
 LT: 3. Ghi nhớ nhanh
 - **Xác suất**: số từ 0 đến 1 đo khả năng xảy ra của biến cố.
 - **Biến cố chắc chắn**: có xác suất bằng 1.
@@ -2022,6 +2036,7 @@ MT: Nắm được: định lí; tính chất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định lí
 - Trong một tam giác, độ dài một cạnh **nhỏ hơn tổng** hai cạnh còn lại.
+HINH: chung/ba-canh.svg | Trong một tam giác, tổng hai cạnh bất kì lớn hơn cạnh còn lại
 LT: 2. Tính chất
 - Độ dài một cạnh **lớn hơn hiệu** và **nhỏ hơn tổng** hai cạnh kia: **∣b − c∣ < a < b + c**.
 LT: 3. Ghi nhớ nhanh

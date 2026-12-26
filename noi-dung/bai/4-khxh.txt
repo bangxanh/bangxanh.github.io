@@ -136,6 +136,7 @@ MT: Nắm được: văn hóa truyền thống; danh nhân địa phương.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Văn hóa truyền thống
 - Nhà ở, trang phục, **ẩm thực, lễ hội, nghề truyền thống**.
+HINH: chung/su-hoc.svg | Dựa vào tư liệu để biết và phục dựng lịch sử
 LT: 2. Danh nhân địa phương
 - Sưu tầm chuyện kể, **tên đường, tên trường** mang tên danh nhân.
 LT: 3. Ghi nhớ nhanh
@@ -248,6 +249,7 @@ MT: Nắm được: dân cư; hoạt động sản xuất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dân cư
 - Phân bố **không đều**.
+HINH: chung/vn-trung-du-bb.svg | Vùng Trung du và miền núi phía Bắc
 LT: 2. Hoạt động sản xuất
 - Khai thác tự nhiên hợp lí, trồng **chè, hồi, quế**.
 LT: 3. Ghi nhớ nhanh
@@ -305,6 +307,7 @@ MT: Nắm được: lễ hội, hát, múa; chợ phiên.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lễ hội, hát, múa
 - Nhiều lễ hội tổ chức vào **mùa xuân**.
+HINH: chung/vn-trung-du-bb.svg | Vùng Trung du và miền núi phía Bắc
 LT: 2. Chợ phiên
 - Họp vào **những ngày nhất định**, bán hàng thổ cẩm, nông sản.
 LT: 3. Ghi nhớ nhanh
@@ -362,6 +365,7 @@ MT: Nắm được: khu di tích Đền Hùng; lễ giỗ Tổ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khu di tích Đền Hùng
 - Gồm đền **Hạ, Trung, Thượng, Giếng**, lăng Hùng Vương.
+HINH: chung/den-hung.svg | “Dù ai đi ngược về xuôi / Nhớ ngày giỗ Tổ mùng Mười tháng Ba” (ca dao)
 LT: 2. Lễ giỗ Tổ
 - Thể hiện truyền thống **uống nước nhớ nguồn**, đoàn kết dân tộc.
 LT: 3. Ghi nhớ nhanh
@@ -528,6 +532,7 @@ MT: Nắm được: làng quê; lễ hội.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Làng quê
 - Người dân sống **quây quần**, đoàn kết. Ngày nay làng quê đổi mới nhiều.
+HINH: chung/vn-dong-bang-bb.svg | Vùng đồng bằng châu thổ sông Hồng
 LT: 2. Lễ hội
 - Thường vào **mùa xuân, mùa thu**, có phần lễ và phần hội.
 LT: 3. Ghi nhớ nhanh
@@ -585,6 +590,7 @@ MT: Nắm được: sông Hồng; văn minh sông Hồng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sông Hồng
 - Chảy qua nhiều tỉnh phía Bắc, bồi đắp phù sa cho Đồng bằng Bắc Bộ.
+HINH: chung/trong-dong.svg | Mặt trống đồng Đông Sơn: ngôi sao ở giữa, vành chim bay (hình vẽ mô phỏng)
 LT: 2. Văn minh sông Hồng
 - Ra đời cách nay khoảng **2 700 năm**; thành Cổ Loa, nỏ Liên Châu.
 LT: 3. Ghi nhớ nhanh
@@ -701,6 +707,7 @@ MT: Nắm được: kiến trúc; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Kiến trúc
 - Gồm Văn Miếu Môn, Đại Trung Môn, **Khuê Văn Các**, giếng Thiên Quang, bia tiến sĩ, khu Đại Thành.
+HINH: chung/van-mieu.svg | Văn Miếu – Quốc Tử Giám: nơi thờ Khổng Tử và dạy học, biểu tượng hiếu học
 LT: 2. Ý nghĩa
 - Thể hiện truyền thống **hiếu học**. Cần giữ gìn: không xoa đầu rùa, viết vẽ lên bia.
 LT: 3. Ghi nhớ nhanh
@@ -783,6 +790,7 @@ LT: 4. Đền Hùng và lễ giỗ Tổ Hùng Vương
 - **Phần lễ**: dâng hương, rước kiệu, tế lễ.
 - **Phần hội**: hát Xoan, đánh trống đồng, gói bánh chưng.
 - **Tín ngưỡng thờ cúng Hùng Vương**: UNESCO ghi danh năm 2012.
+HINH: chung/vn-dong-bang-bb.svg | Vùng đồng bằng châu thổ sông Hồng
 LT: 5. Thiên nhiên vùng Đồng bằng Bắc Bộ
 - **Vị trí**: phía bắc nước ta, giáp vịnh Bắc Bộ.
 - **Địa hình**: khá bằng phẳng, do phù sa sông Hồng, sông Thái Bình bồi đắp.
@@ -889,6 +897,7 @@ MT: Nắm được: thiên nhiên ven biển; thiên nhiên Tây Nguyên.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thiên nhiên ven biển
 - Biển nhiều **bãi tắm, đảo, quần đảo Hoàng Sa (thành phố Đà Nẵng), Trường Sa (tỉnh Khánh Hòa)**. Phong Nha – Kẻ Bàng là Di sản thiên nhiên thế giới.
+HINH: chung/vn-mien-trung.svg | Bắc Trung Bộ và Duyên hải Nam Trung Bộ
 LT: 2. Thiên nhiên Tây Nguyên
 - Cao nguyên Kon Tum, Pleiku, Đắk Lắk, Lâm Viên…; **rừng** nhiều gỗ quý; mùa khô thiếu nước.
 LT: 3. Ghi nhớ nhanh
@@ -947,6 +956,7 @@ MT: Nắm được: kinh tế biển; sản xuất ở Tây Nguyên.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Kinh tế biển
 - Làm muối nhiều do **nắng, ít mưa**: Sa Huỳnh, Cà Ná.
+HINH: chung/vn-mien-trung.svg | Bắc Trung Bộ và Duyên hải Nam Trung Bộ
 LT: 2. Sản xuất ở Tây Nguyên
 - Trồng **cà phê** nhiều nhất cả nước; cần bảo vệ rừng.
 LT: 3. Ghi nhớ nhanh
@@ -1005,6 +1015,7 @@ MT: Nắm được: vùng đất của các di sản; văn hóa Tây Nguyên.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vùng đất của các di sản
 - Là nơi tập trung nhiều **di sản thế giới**.
+HINH: chung/vn-mien-trung.svg | Bắc Trung Bộ và Duyên hải Nam Trung Bộ
 LT: 2. Văn hóa Tây Nguyên
 - Nhà rông là nơi **hội họp, tiếp khách, tổ chức lễ hội**.
 LT: 3. Ghi nhớ nhanh
@@ -1063,6 +1074,7 @@ MT: Nắm được: trong kháng chiến chống Pháp; trong kháng chiến ch�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trong kháng chiến chống Pháp
 - Đồng bào Tây Nguyên dùng **chông, bẫy đá** đánh giặc.
+HINH: chung/biet-on.svg | Uống nước nhớ nguồn: dâng hoa, dâng hương, giúp đỡ gia đình có công
 LT: 2. Trong kháng chiến chống Mỹ
 - Chiến thắng **Buôn Ma Thuột** (3/1975) mở đầu Tổng tiến công mùa xuân 1975.
 LT: 3. Ghi nhớ nhanh
@@ -1120,6 +1132,7 @@ MT: Nắm được: vẻ đẹp Cố đô; bảo tồn.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vẻ đẹp Cố đô
 - Sông **Hương**, núi **Ngự Bình**, chùa Thiên Mụ.
+HINH: chung/hue.svg | Cố đô Huế: Ngọ Môn, Đại Nội, lăng tẩm, ca Huế
 LT: 2. Bảo tồn
 - Trùng tu di tích, **giữ vệ sinh**, giới thiệu với du khách.
 LT: 3. Ghi nhớ nhanh
@@ -1178,6 +1191,7 @@ MT: Nắm được: kiến trúc; bảo tồn.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Kiến trúc
 - Nhà cổ thường có **nhiều gian, sân trời**, bằng gỗ.
+HINH: chung/hoi-an.svg | Phố cổ Hội An: nhà cổ, đèn lồng, thương cảng sầm uất thế kỉ XVII – XVIII
 LT: 2. Bảo tồn
 - Tu bổ, nâng cao ý thức **du khách và người dân**.
 LT: 3. Ghi nhớ nhanh
@@ -1235,6 +1249,7 @@ MT: Nắm được: vai trò của cồng chiêng; lễ hội Cồng chiêng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò của cồng chiêng
 - Là **tiếng nói tâm linh**, kết nối cộng đồng.
+HINH: chung/tay-nguyen.svg | Lễ hội Cồng chiêng Tây Nguyên
 LT: 2. Lễ hội Cồng chiêng
 - Giới thiệu, bảo tồn bản sắc văn hóa.
 LT: 3. Ghi nhớ nhanh
@@ -1351,6 +1366,7 @@ MT: Nắm được: dân cư; sản xuất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dân cư
 - Tập trung đông ở **Thành phố Hồ Chí Minh, Đồng Nai, Cần Thơ**.
+HINH: chung/vn-nam-bo.svg | Vùng Nam Bộ
 LT: 2. Sản xuất
 - Khai thác **dầu khí** ngoài khơi vùng biển Vũng Tàu (nay thuộc Thành phố Hồ Chí Minh).
 LT: 3. Ghi nhớ nhanh
@@ -1409,6 +1425,7 @@ MT: Nắm được: văn hóa sông nước; truyền thống yêu nước.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Văn hóa sông nước
 - Nhà ở, chợ, đi lại đều **thích ứng với sông nước**.
+HINH: chung/vn-nam-bo.svg | Vùng Nam Bộ
 LT: 2. Truyền thống yêu nước
 - Nguyễn Trung Trực: “Bao giờ người Tây **nhổ hết cỏ nước Nam** thì mới hết người Nam đánh Tây”.
 LT: 3. Ghi nhớ nhanh
@@ -1467,6 +1484,7 @@ MT: Nắm được: vị trí, tên gọi; trung tâm kinh tế, văn hóa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vị trí, tên gọi
 - Thuộc vùng **Đông Nam Bộ**; là thành phố **đông dân nhất** nước (khoảng 14 triệu người).
+HINH: chung/tp-hcm.svg | Thành phố Hồ Chí Minh: trung tâm kinh tế, văn hóa lớn của cả nước
 LT: 2. Trung tâm kinh tế, văn hóa
 - Cảng Cát Lái, sân bay Tân Sơn Nhất, tuyến **metro số 1**.
 LT: 3. Ghi nhớ nhanh
@@ -1524,6 +1542,7 @@ MT: Nắm được: giới thiệu; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Giới thiệu
 - Hình thành trong **kháng chiến chống Pháp**, phát triển trong kháng chiến chống Mỹ.
+HINH: chung/cu-chi.svg | Địa đạo Củ Chi: hệ thống đường hầm nhiều tầng, dài khoảng 250 km
 LT: 2. Ý nghĩa
 - Biểu tượng của lòng **yêu nước**; nay là điểm tham quan.
 LT: 3. Ghi nhớ nhanh
@@ -1604,6 +1623,7 @@ LT: 4. Cố đô Huế
 - **Lăng tẩm**: lăng Minh Mạng, Tự Đức, Khải Định.
 - **Di sản thế giới**: UNESCO ghi danh năm 1993.
 - **Nhã nhạc cung đình**: di sản phi vật thể, năm 2003.
+HINH: chung/vn-nam-bo.svg | Vùng Nam Bộ
 LT: 5. Thiên nhiên vùng Nam Bộ
 - **Vị trí**: phía nam đất nước, gồm Đông Nam Bộ và Tây Nam Bộ.
 - **Địa hình Đông Nam Bộ**: đồi thấp, đất ba dan, đất xám.
@@ -1708,6 +1728,7 @@ MT: Nắm được: vì sao phải biết ơn?; thể hiện lòng biết ơn.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải biết ơn?
 - Họ tạo ra **mọi sản phẩm vật chất và tinh thần**.
+HINH: chung/nghe-nghiep.svg | Mỗi nghề đều mang lại lợi ích cho gia đình và xã hội
 LT: 2. Thể hiện lòng biết ơn
 - Trân trọng sản phẩm, **chăm học**, lễ phép.
 LT: 3. Ghi nhớ nhanh
@@ -1758,6 +1779,7 @@ MT: Nắm được: biểu hiện; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu hiện
 - Hỏi thăm, động viên, **quyên góp**, giúp việc.
+HINH: chung/ghep-suc.svg | Bạn bè giúp nhau thì việc khó cũng thành dễ
 LT: 2. Ý nghĩa
 - Người khó khăn có thêm **niềm tin, nghị lực**.
 LT: 3. Ghi nhớ nhanh
@@ -1808,6 +1830,7 @@ MT: Nắm được: vì sao phải yêu lao động?; cách rèn luyện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải yêu lao động?
 - Lao động giúp con người **phát triển**, cuộc sống ấm no.
+HINH: chung/thu-cong.svg | Bàn tay khéo léo tạo nên sản phẩm đẹp và bền
 LT: 2. Cách rèn luyện
 - Làm việc **vừa sức**, quý trọng người yêu lao động.
 LT: 3. Ghi nhớ nhanh
@@ -1858,6 +1881,7 @@ MT: Nắm được: vì sao cần tôn trọng?; biểu hiện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần tôn trọng?
 - Mọi người có **quyền sở hữu** tài sản của mình.
+HINH: chung/tra-cua-roi.svg | Nhặt được của rơi, trả lại người đánh mất
 LT: 2. Biểu hiện
 - Không xem trộm thư, nhật kí, **không lấy cắp**.
 LT: 3. Ghi nhớ nhanh
@@ -1908,6 +1932,7 @@ MT: Nắm được: vì sao phải bảo vệ của công?; việc làm cụ th�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải bảo vệ của công?
 - Phục vụ lợi ích **mọi người**, làm ra bằng công sức, tiền của nhân dân.
+HINH: chung/noi-cong-cong.svg | Tuân thủ quy định nơi công cộng: văn minh, lịch sự
 LT: 2. Việc làm cụ thể
 - Tắt điện nước, **không khắc vẽ** lên bàn ghế, di tích.
 LT: 3. Ghi nhớ nhanh
@@ -2012,6 +2037,7 @@ MT: Nắm được: duy trì quan hệ bạn bè; điều nên tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Duy trì quan hệ bạn bè
 - **Quan tâm, chân thành**, cùng tiến bộ.
+HINH: chung/ghep-suc.svg | Bạn bè giúp nhau thì việc khó cũng thành dễ
 LT: 2. Điều nên tránh
 - Ích kỉ, đố kị, **nói xấu sau lưng**.
 LT: 3. Ghi nhớ nhanh
@@ -2070,6 +2096,7 @@ MT: Nắm được: vì sao phải quý trọng đồng tiền?; biểu hiện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải quý trọng đồng tiền?
 - Tiền có được nhờ **lao động** vất vả.
+HINH: chung/tiet-kiem.svg | Chi tiêu hợp lí, để dành cho việc cần thiết
 LT: 2. Biểu hiện
 - Chi tiêu **hợp lí**, giữ gìn đồ dùng để dùng lâu.
 LT: 3. Ghi nhớ nhanh
@@ -2120,6 +2147,7 @@ MT: Nắm được: quyền trẻ em; bổn phận.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quyền trẻ em
 - Trẻ em là người **dưới 16 tuổi** (theo Luật Trẻ em năm 2016).
+HINH: chung/quyen-tre-em.svg | Quyền đi đôi với bổn phận: chăm học, lễ phép, giúp đỡ gia đình
 LT: 2. Bổn phận
 - Với **gia đình, nhà trường, xã hội, đất nước và bản thân**.
 LT: 3. Ghi nhớ nhanh

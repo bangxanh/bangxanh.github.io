@@ -2,7 +2,7 @@
 # 6 | toan | Toán 6
 ## Chương I. Tập hợp các số tự nhiên
 ### Bài 1. Tập hợp
-> Hộp bút của em có bút chì, bút bi, thước kẻ, tẩy – đó là một "tập hợp" đồ dùng học tập. Trong Toán học, ta gom các đối tượng có chung đặc điểm thành một tập hợp để nghiên cứu cho gọn và rõ.
+> Hộp bút của em có bút chì, bút bi, thước kẻ, tẩy – đó là một “tập hợp” đồ dùng học tập. Trong Toán học, ta gom các đối tượng có chung đặc điểm thành một tập hợp để nghiên cứu cho gọn và rõ.
 MT: Nhận biết được tập hợp và phần tử của tập hợp; sử dụng đúng các kí hiệu ∈ (thuộc) và ∉ (không thuộc).
 MT: Mô tả được một tập hợp bằng hai cách: liệt kê các phần tử và chỉ ra tính chất đặc trưng cho các phần tử.
 MT: Minh họa được tập hợp bằng vòng kín (sơ đồ Ven); vận dụng để viết tập hợp, đếm số phần tử trong các bài toán đơn giản.
@@ -12,21 +12,21 @@ LT: 1. Tập hợp và phần tử của tập hợp
 - Nếu x là phần tử của tập hợp A, ta viết **x ∈ A** (đọc: x thuộc A). Nếu y không là phần tử của A, ta viết **y ∉ A** (đọc: y không thuộc A).
 - Ví dụ: gọi B là tập hợp các số tự nhiên nhỏ hơn 4 thì 0 ∈ B, 3 ∈ B nhưng 4 ∉ B.
 LT: 2. Mô tả một tập hợp
-- Cách 1 – **Liệt kê các phần tử**: viết các phần tử trong hai dấu ngoặc nhọn { }, cách nhau bởi dấu chấm phẩy ";". Ví dụ: B = {0; 1; 2; 3}.
+- Cách 1 – **Liệt kê các phần tử**: viết các phần tử trong hai dấu ngoặc nhọn { }, cách nhau bởi dấu chấm phẩy “;”. Ví dụ: B = {0; 1; 2; 3}.
 - Mỗi phần tử chỉ được liệt kê **một lần**, thứ tự liệt kê tùy ý: {0; 1; 2; 3} và {3; 1; 0; 2} là cùng một tập hợp.
 - Cách 2 – **Chỉ ra tính chất đặc trưng** cho các phần tử: B = {x | x là số tự nhiên nhỏ hơn 4}, hay gọn hơn B = {x ∈ ℕ | x < 4}, trong đó **ℕ** là tập hợp các số tự nhiên.
 - Có thể minh họa tập hợp bằng một **vòng kín** (sơ đồ Ven): mỗi phần tử là một dấu chấm nằm bên trong vòng; đối tượng không thuộc tập hợp được vẽ bên ngoài vòng.
 HINH: 6-toan/bai1-so-do-ven.svg | Sơ đồ Ven của tập hợp A các số tự nhiên lẻ nhỏ hơn 10: số 3 nằm trong vòng kín nên 3 ∈ A; số 4 và số 8 nằm ngoài nên 4 ∉ A, 8 ∉ A.
 DB: Dạng 1. Viết tập hợp bằng cách liệt kê các phần tử
-- Bước 1: Đọc kĩ điều kiện, xác định đúng các đối tượng thỏa mãn (chú ý "nhỏ hơn" (<) khác "không vượt quá" (≤); ℕ có chứa số 0).
-- Bước 2: Viết các phần tử trong dấu { }, ngăn cách bởi dấu ";", mỗi phần tử chỉ viết một lần.
+- Bước 1: Đọc kĩ điều kiện, xác định đúng các đối tượng thỏa mãn (chú ý “nhỏ hơn” (<) khác “không vượt quá” (≤); ℕ có chứa số 0).
+- Bước 2: Viết các phần tử trong dấu { }, ngăn cách bởi dấu “;”, mỗi phần tử chỉ viết một lần.
 DB: Dạng 2. Viết tập hợp bằng cách chỉ ra tính chất đặc trưng
 - Bước 1: Quan sát các phần tử đã cho, tìm đặc điểm chung (số chẵn, số lẻ, nằm giữa hai số nào…).
 - Bước 2: Viết dưới dạng {x | tính chất của x} hoặc {x ∈ ℕ | điều kiện của x}.
 DB: Dạng 3. Dùng kí hiệu ∈, ∉ và đếm số phần tử của tập hợp
 - Kiểm tra đối tượng có thỏa mãn tính chất đặc trưng hay không: thỏa mãn thì dùng ∈, không thỏa mãn thì dùng ∉.
 - Tập hợp ít phần tử: liệt kê rồi đếm. Tập hợp các số cách đều nhau: số phần tử = (số lớn nhất − số nhỏ nhất) : khoảng cách + 1.
-VD: Gọi A là tập hợp các chữ cái trong cụm từ "NHA TRANG". Viết tập hợp A bằng cách liệt kê các phần tử. A có bao nhiêu phần tử?
+VD: Gọi A là tập hợp các chữ cái trong cụm từ “NHA TRANG”. Viết tập hợp A bằng cách liệt kê các phần tử. A có bao nhiêu phần tử?
 B: Các chữ cái lần lượt xuất hiện: N, H, A, T, R, A, N, G.
 B: Chữ A và chữ N xuất hiện hai lần nhưng mỗi phần tử chỉ được viết một lần.
 KQ: A = {N; H; A; T; R; G}; tập hợp A có 6 phần tử.
@@ -36,8 +36,8 @@ B: Các số đó là 8; 9; 10; 11; 12.
 B: 7 không thỏa mãn điều kiện 7 < x; còn 12 thỏa mãn 7 < 12 ≤ 12.
 KQ: B = {8; 9; 10; 11; 12}; 7 ∉ B; 12 ∈ B.
 GN: Mỗi phần tử chỉ viết một lần; chữ cái (hoặc số) lặp lại trong đề bài cũng chỉ ghi một lần.
-GN: Phân biệt "nhỏ hơn" (<) với "không vượt quá" (≤); "lớn hơn" (>) với "không nhỏ hơn" (≥). Đừng quên số 0 là số tự nhiên.
-GN: Các phần tử là số được ngăn cách bởi dấu ";" (không dùng dấu phẩy, để khỏi nhầm với số thập phân); kí hiệu ∈, ∉ đặt giữa một phần tử và một tập hợp.
+GN: Phân biệt “nhỏ hơn” (<) với “không vượt quá” (≤); “lớn hơn” (>) với “không nhỏ hơn” (≥). Đừng quên số 0 là số tự nhiên.
+GN: Các phần tử là số được ngăn cách bởi dấu “;” (không dùng dấu phẩy, để khỏi nhầm với số thập phân); kí hiệu ∈, ∉ đặt giữa một phần tử và một tập hợp.
 Q: mc | Cho tập hợp M = {2; 4; 6; 8}. Cách viết nào sau đây đúng?
 A) 4 ∉ M
 B) 5 ∈ M
@@ -64,17 +64,17 @@ Q: match | Nối mỗi tập hợp (mô tả bằng lời) với cách viết li
 2) Các số tự nhiên khác 0 và nhỏ hơn 3 | {1; 2}
 3) Các số tự nhiên không vượt quá 3 | {0; 1; 2; 3}
 4) Các số tự nhiên lớn hơn 2 và nhỏ hơn 4 | {3}
-E: "Không vượt quá 3" nghĩa là ≤ 3 nên có cả số 3; "khác 0" thì bỏ số 0; số tự nhiên vừa lớn hơn 2 vừa nhỏ hơn 4 chỉ có số 3.
+E: “Không vượt quá 3” nghĩa là ≤ 3 nên có cả số 3; “khác 0” thì bỏ số 0; số tự nhiên vừa lớn hơn 2 vừa nhỏ hơn 4 chỉ có số 3.
 TL: Cho A là tập hợp các số tự nhiên lớn hơn 5 và không vượt quá 11. a) Viết tập hợp A bằng hai cách. b) Điền kí hiệu ∈ hoặc ∉ vào chỗ chấm: 5 … A; 11 … A; 8 … A. c) Tập hợp A có bao nhiêu phần tử?
 MAU: a) Liệt kê: A = {6; 7; 8; 9; 10; 11}. Chỉ ra tính chất đặc trưng: A = {x ∈ ℕ | 5 < x ≤ 11}.
-MAU: b) 5 ∉ A (vì 5 không lớn hơn 5); 11 ∈ A (vì "không vượt quá 11" có lấy 11); 8 ∈ A.
+MAU: b) 5 ∉ A (vì 5 không lớn hơn 5); 11 ∈ A (vì “không vượt quá 11” có lấy 11); 8 ∈ A.
 MAU: c) Tập hợp A có 6 phần tử.
 TC: Viết đúng A bằng cách liệt kê và bằng cách chỉ ra tính chất đặc trưng | 1
 TC: Điền đúng cả ba kí hiệu ∈, ∉ và có giải thích | 1
 TC: Đếm đúng số phần tử của A | 1
 
 ### Bài 2. Cách ghi số tự nhiên
-> Chỉ với mười chữ số từ 0 đến 9, ta ghi được mọi số tự nhiên – từ số học sinh trong lớp đến số dân của cả một đất nước. Bí quyết nằm ở "giá trị theo vị trí" của mỗi chữ số.
+> Chỉ với mười chữ số từ 0 đến 9, ta ghi được mọi số tự nhiên – từ số học sinh trong lớp đến số dân của cả một đất nước. Bí quyết nằm ở “giá trị theo vị trí” của mỗi chữ số.
 MT: Nhận biết được hệ thập phân: cách ghi số tự nhiên bằng mười chữ số, hàng và lớp; giá trị của mỗi chữ số phụ thuộc vào vị trí của nó.
 MT: Đọc, viết được số tự nhiên; biểu diễn được một số thành tổng giá trị các chữ số của nó.
 MT: Đọc và viết được các số La Mã không quá 30.
@@ -93,7 +93,7 @@ LT: 2. Số La Mã
 HINH: 6-toan/bai2-so-la-ma.svg | Bảng số La Mã từ 1 đến 30: thêm X hoặc XX vào bên trái các số từ I đến X ta được các số từ 11 đến 20 hoặc từ 21 đến 30.
 DB: Dạng 1. Đọc, viết số tự nhiên; xác định hàng, lớp và giá trị của một chữ số
 - Tách số thành các lớp, mỗi lớp ba chữ số tính từ phải sang trái.
-- Đọc từng lớp kèm tên lớp (triệu, nghìn); lớp có chữ số 0 ở hàng trăm đọc "không trăm", hàng chục bằng 0 đọc "linh" (hoặc "lẻ").
+- Đọc từng lớp kèm tên lớp (triệu, nghìn); lớp có chữ số 0 ở hàng trăm đọc “không trăm”, hàng chục bằng 0 đọc “linh” (hoặc “lẻ”).
 - Giá trị của chữ số = chữ số đó × giá trị của hàng (1; 10; 100; 1 000; …).
 DB: Dạng 2. Viết số thành tổng giá trị các chữ số
 - Xác định hàng của từng chữ số rồi viết tổng: chữ số · 1 000 + chữ số · 100 + chữ số · 10 + chữ số đơn vị.
@@ -111,7 +111,7 @@ B: XIV = X + IV = 10 + 4 = 14; XXIX = XX + IX = 20 + 9 = 29.
 B: 18 = 10 + 8 nên viết X và VIII: XVIII. 26 = 20 + 6 nên viết XX và VI: XXVI.
 KQ: XIV = 14; XXIX = 29; 18 = XVIII; 26 = XXVI.
 GN: Phân biệt chữ số và giá trị của chữ số: trong 3 052, chữ số 5 có giá trị 50 chứ không phải 5.
-GN: Khi đọc số, lớp nào có chữ số 0 vẫn phải đọc đúng: 15 060 208 đọc là "mười lăm triệu không trăm sáu mươi nghìn hai trăm linh tám".
+GN: Khi đọc số, lớp nào có chữ số 0 vẫn phải đọc đúng: 15 060 208 đọc là “mười lăm triệu không trăm sáu mươi nghìn hai trăm linh tám”.
 GN: Trong số La Mã, I đứng bên trái V hoặc X thì làm giảm (IV = 4, IX = 9); đứng bên phải thì làm tăng (VI = 6, XI = 11).
 Q: mc | Trong số 6 054 312, chữ số 5 có giá trị là
 A) 5
@@ -126,7 +126,7 @@ C) 11
 D) 9
 E: XIX = X + IX = 10 + 9 = 19.
 Q: tf | Xét tính đúng – sai của các khẳng định sau:
-a) Số 40 506 đọc là "bốn mươi nghìn năm trăm linh sáu". | Đ
+a) Số 40 506 đọc là “bốn mươi nghìn năm trăm linh sáu”. | Đ
 b) Trong hệ thập phân, cứ 10 đơn vị ở một hàng thì làm thành 1 đơn vị ở hàng liền sau (thấp hơn) nó. | S
 c) Số La Mã IV có giá trị là 6. | S
 d) 7 093 = 7 · 1 000 + 9 · 10 + 3. | Đ
@@ -145,12 +145,12 @@ TL: a) Đọc số 15 060 208 và cho biết số đó có mấy lớp, mỗi l�
 MAU: a) Đọc: Mười lăm triệu không trăm sáu mươi nghìn hai trăm linh tám.
 MAU: Số có 3 lớp: lớp triệu gồm 1 và 5 (15); lớp nghìn gồm 0, 6, 0 (060); lớp đơn vị gồm 2, 0, 8 (208).
 MAU: b) 27 = 20 + 7 = X + X + VII, nên 27 viết là XXVII.
-TC: Đọc đúng số 15 060 208 (có "không trăm", "linh") | 1
+TC: Đọc đúng số 15 060 208 (có “không trăm”, “linh”) | 1
 TC: Chỉ ra đúng 3 lớp và các chữ số của từng lớp | 1
 TC: Viết đúng XXVII và giải thích được | 1
 
 ### Bài 3. Thứ tự trong tập hợp các số tự nhiên
-> Xếp hàng theo chiều cao, so sánh giá hai món đồ, sắp xếp số báo danh… đều cần biết số nào lớn hơn, số nào nhỏ hơn. Tia số giúp ta "nhìn thấy" thứ tự đó.
+> Xếp hàng theo chiều cao, so sánh giá hai món đồ, sắp xếp số báo danh… đều cần biết số nào lớn hơn, số nào nhỏ hơn. Tia số giúp ta “nhìn thấy” thứ tự đó.
 MT: Nhận biết được tập hợp ℕ các số tự nhiên và tập hợp ℕ* các số tự nhiên khác 0.
 MT: So sánh được hai số tự nhiên; biểu diễn được số tự nhiên trên tia số; sử dụng đúng các kí hiệu <, >, ≤, ≥.
 MT: Nhận biết được số liền trước, số liền sau và tính chất bắc cầu của thứ tự; vận dụng để sắp xếp các số.
@@ -187,7 +187,7 @@ B: x lớn hơn 1 998 (không lấy 1 998) và không vượt quá 2 001 (có l�
 KQ: Số liền trước là 1 999, số liền sau là 2 001; C = {1 999; 2 000; 2 001}.
 GN: ℕ có số 0, ℕ* không có số 0. Số 0 không có số liền trước trong tập hợp số tự nhiên.
 GN: Không so sánh hai số chỉ bằng chữ số đầu tiên khi hai số có số chữ số khác nhau (ví dụ 9 899 < 10 089 dù 9 > 1).
-GN: "Tăng dần" là từ bé đến lớn, "giảm dần" là từ lớn đến bé – đọc kĩ đề trước khi sắp xếp.
+GN: “Tăng dần” là từ bé đến lớn, “giảm dần” là từ lớn đến bé – đọc kĩ đề trước khi sắp xếp.
 Q: mc | Số liền trước của số 10 000 là
 A) 9 000
 B) 9 999 *
@@ -325,7 +325,7 @@ DB: Dạng 2. Phép chia có dư
 - Viết a = b · q + r. Tìm số bị chia: a = b · q + r; số dư lớn nhất có thể khi chia cho b là b − 1.
 DB: Dạng 3. Bài toán thực tế (xếp xe, đóng hộp, chia đều)
 - Lập phép chia, xác định thương và số dư.
-- Biện luận theo đề: nếu còn dư mà đề hỏi "cần ít nhất bao nhiêu xe (hộp)" thì lấy thương cộng thêm 1; nếu hỏi "được nhiều nhất bao nhiêu hộp đầy" thì lấy thương.
+- Biện luận theo đề: nếu còn dư mà đề hỏi “cần ít nhất bao nhiêu xe (hộp)” thì lấy thương cộng thêm 1; nếu hỏi “được nhiều nhất bao nhiêu hộp đầy” thì lấy thương.
 VD: Tính nhanh: a) 25 · 37 · 4; b) 47 · 63 + 47 · 37.
 B: a) Giao hoán và kết hợp: 25 · 37 · 4 = (25 · 4) · 37 = 100 · 37 = 3 700.
 B: b) Hai tích có thừa số chung 47, dùng tính chất phân phối: 47 · 63 + 47 · 37 = 47 · (63 + 37) = 47 · 100 = 4 700.
@@ -336,7 +336,7 @@ B: 21 < 23 nên được 0, viết 0 vào thương; hạ 7 được 217.
 B: 217 : 23 được 9; 9 · 23 = 207; 217 − 207 = 10. Số dư 10 < 23.
 KQ: 4 817 : 23 = 209 (dư 10), tức là 4 817 = 23 · 209 + 10.
 GN: Không có phép chia cho 0. Số dư luôn nhỏ hơn số chia: chia cho 5 thì số dư chỉ có thể là 0; 1; 2; 3; 4.
-GN: Khi đặt tính, nếu số bị chia "hạ xuống" nhỏ hơn số chia thì phải viết chữ số 0 vào thương – hay quên chữ số 0 này.
+GN: Khi đặt tính, nếu số bị chia “hạ xuống” nhỏ hơn số chia thì phải viết chữ số 0 vào thương – hay quên chữ số 0 này.
 GN: Bài toán xếp chỗ còn dư thì cần thêm 1 xe (1 hộp, 1 chuyến…) cho phần dư.
 Q: mc | Trong phép chia có dư cho 7, số dư có thể là
 A) 7
@@ -380,8 +380,8 @@ MT: Thực hiện được phép nhân và phép chia hai lũy thừa cùng cơ 
 MT: Vận dụng lũy thừa để viết gọn tích, so sánh, tìm số chưa biết và viết số dưới dạng tổng các lũy thừa của 10.
 LT: 1. Lũy thừa với số mũ tự nhiên
 - **Lũy thừa bậc n của a** là tích của n thừa số bằng nhau, mỗi thừa số bằng a: **aⁿ = a · a · … · a** (n thừa số a, n ∈ ℕ*).
-- Trong aⁿ: a là **cơ số**, n là **số mũ**. aⁿ đọc là "a mũ n" hoặc "a lũy thừa n" hoặc "lũy thừa bậc n của a". Phép nhân nhiều thừa số bằng nhau gọi là **phép nâng lên lũy thừa**.
-- a² còn đọc là "a bình phương" (bình phương của a); a³ còn đọc là "a lập phương" (lập phương của a). Quy ước: **a¹ = a**.
+- Trong aⁿ: a là **cơ số**, n là **số mũ**. aⁿ đọc là “a mũ n” hoặc “a lũy thừa n” hoặc “lũy thừa bậc n của a”. Phép nhân nhiều thừa số bằng nhau gọi là **phép nâng lên lũy thừa**.
+- a² còn đọc là “a bình phương” (bình phương của a); a³ còn đọc là “a lập phương” (lập phương của a). Quy ước: **a¹ = a**.
 - Lũy thừa của 10: 10² = 100; 10³ = 1 000; 10⁶ = 1 000 000 (10ⁿ là số 1 theo sau n chữ số 0). Mọi số tự nhiên đều viết được thành tổng các lũy thừa của 10, ví dụ 4 506 = 4 · 10³ + 5 · 10² + 6.
 HINH: 6-toan/bai6-luy-thua.svg | 2⁵ có cơ số 2, số mũ 5; 3² là số ô vuông nhỏ của hình vuông cạnh 3 (3 bình phương); 3³ là số khối lập phương nhỏ của khối lập phương cạnh 3 (3 lập phương).
 LT: 2. Nhân và chia hai lũy thừa cùng cơ số
@@ -447,7 +447,7 @@ TC: Tính đúng 2³ = 8 và 2¹⁰ = 1 024 | 1
 TC: So sánh 2⁹ và 2¹⁰ với 1 000, kết luận 10 giờ | 1
 
 ### Bài 7. Thứ tự thực hiện các phép tính
-> Cùng một dãy phép tính 3 + 2 · 5² mà mỗi bạn làm theo một thứ tự thì sẽ ra những kết quả khác nhau. Vì vậy, Toán học thống nhất một "luật chơi" chung: thứ tự thực hiện các phép tính.
+> Cùng một dãy phép tính 3 + 2 · 5² mà mỗi bạn làm theo một thứ tự thì sẽ ra những kết quả khác nhau. Vì vậy, Toán học thống nhất một “luật chơi” chung: thứ tự thực hiện các phép tính.
 MT: Nhận biết được thứ tự thực hiện các phép tính trong biểu thức không có dấu ngoặc và có dấu ngoặc.
 MT: Tính đúng giá trị của biểu thức số có các phép tính cộng, trừ, nhân, chia, nâng lên lũy thừa.
 MT: Vận dụng thứ tự thực hiện phép tính để tìm số chưa biết và giải bài toán thực tế.
@@ -480,9 +480,9 @@ B: Ngoặc tròn: 17 − 5 = 12. Ta được B = 2 · {80 − [12² : 12 + 3]}.
 B: Ngoặc vuông: 12² = 144; 144 : 12 = 12; 12 + 3 = 15. Ta được B = 2 · {80 − 15}.
 B: Ngoặc nhọn: 80 − 15 = 65. Cuối cùng B = 2 · 65 = 130.
 KQ: B = 130.
-GN: Nhân, chia ngang hàng nhau (không phải "nhân trước, chia sau") – làm từ trái sang phải; cộng, trừ cũng vậy: 20 − 5 + 3 = 18, không phải 12.
+GN: Nhân, chia ngang hàng nhau (không phải “nhân trước, chia sau”) – làm từ trái sang phải; cộng, trừ cũng vậy: 20 − 5 + 3 = 18, không phải 12.
 GN: Lũy thừa tính trước phép nhân: 2 · 3² = 2 · 9 = 18, không phải 6² = 36.
-GN: Mỗi bước biến đổi phải chép lại các phần chưa tính; nên dùng dấu "=" nối các bước theo hàng dọc cho rõ ràng.
+GN: Mỗi bước biến đổi phải chép lại các phần chưa tính; nên dùng dấu “=” nối các bước theo hàng dọc cho rõ ràng.
 Q: mc | Giá trị của biểu thức 20 − 12 : 4 + 2 là
 A) 4
 B) 15
@@ -546,7 +546,7 @@ DB: Dạng 2. Xét tổng (hiệu) có chia hết cho một số hay không (kh�
 - Tất cả đều chia hết ⇒ tổng chia hết (Tính chất 1). Đúng một số hạng không chia hết ⇒ tổng không chia hết (Tính chất 2).
 - Có từ hai số hạng trở lên không chia hết thì chưa kết luận được, phải tính hoặc nhóm lại.
 DB: Dạng 3. Bài toán thực tế về chia đều
-- "Chia đều không thừa" nghĩa là số lượng chia hết cho số phần (số người, số nhóm).
+- “Chia đều không thừa” nghĩa là số lượng chia hết cho số phần (số người, số nhóm).
 - Số phần có thể chia được là các ước của số lượng; lọc theo điều kiện của đề bài.
 VD: a) Tìm tập hợp Ư(18). b) Tìm các bội của 7 nhỏ hơn 50.
 B: a) Chia 18 lần lượt cho các số từ 1 đến 18: 18 chia hết cho 1; 2; 3; 6; 9; 18 (theo cặp: 1 · 18 = 2 · 9 = 3 · 6 = 18).
@@ -556,7 +556,7 @@ VD: Không tính tổng, hãy cho biết: a) 42 + 70 + 140 có chia hết cho 7 
 B: a) 42 ⋮ 7; 70 ⋮ 7; 140 ⋮ 7 nên theo Tính chất 1, tổng 42 + 70 + 140 chia hết cho 7.
 B: b) 42 ⋮ 7; 70 ⋮ 7 nhưng 145 không chia hết cho 7 (145 = 7 · 20 + 5). Chỉ có một số hạng không chia hết nên theo Tính chất 2, tổng không chia hết cho 7.
 KQ: a) Có; b) Không.
-GN: Phân biệt "a chia hết cho b" (a ⋮ b, a là bội của b) với "a chia cho b" (có thể có dư).
+GN: Phân biệt “a chia hết cho b” (a ⋮ b, a là bội của b) với “a chia cho b” (có thể có dư).
 GN: Số 0 là bội của mọi số khác 0 nên khi liệt kê bội đừng quên số 0; số 1 và chính số a luôn là ước của a.
 GN: Tính chất 2 chỉ dùng khi có ĐÚNG MỘT số hạng không chia hết. Ví dụ 5 + 9 có hai số hạng không chia hết cho 7 nhưng tổng 14 lại chia hết cho 7.
 Q: mc | Tập hợp Ư(15) là
@@ -630,7 +630,7 @@ B: Loại □ = 8 vì khi đó tổng bằng 18 chia hết cho 9 (684 chia hết
 KQ: □ = 2 hoặc □ = 5, ta được các số 624 và 654.
 GN: Dấu hiệu chia hết cho 2, 5 xét chữ số tận cùng; dấu hiệu chia hết cho 3, 9 xét tổng các chữ số – không nhầm lẫn hai loại.
 GN: Số chia hết cho 9 thì chia hết cho 3, nhưng điều ngược lại không đúng (ví dụ 12 chia hết cho 3 nhưng không chia hết cho 9).
-GN: Không có "dấu hiệu chữ số tận cùng" cho 3 và 9: 13 tận cùng là 3 nhưng không chia hết cho 3; 19 tận cùng là 9 nhưng không chia hết cho 9.
+GN: Không có “dấu hiệu chữ số tận cùng” cho 3 và 9: 13 tận cùng là 3 nhưng không chia hết cho 3; 19 tận cùng là 9 nhưng không chia hết cho 9.
 Q: mc | Số nào sau đây chia hết cho cả 2 và 5?
 A) 125
 B) 252
@@ -667,7 +667,7 @@ TC: Dùng đúng dấu hiệu chia hết cho 2 với số 270 | 1
 TC: Kết luận đúng cam không chia đều vào 2 giỏ, có giải thích | 1
 
 ### Bài 10. Số nguyên tố
-> Có 37 viên gạch vuông, em chỉ xếp được chúng thành một hàng dài 1 × 37, không thể xếp thành hình chữ nhật nào khác. Đó là vì 37 là một số nguyên tố – "viên gạch" để xây nên mọi số tự nhiên.
+> Có 37 viên gạch vuông, em chỉ xếp được chúng thành một hàng dài 1 × 37, không thể xếp thành hình chữ nhật nào khác. Đó là vì 37 là một số nguyên tố – “viên gạch” để xây nên mọi số tự nhiên.
 MT: Nhận biết được số nguyên tố, hợp số; biết số 0 và số 1 không là số nguyên tố, cũng không là hợp số.
 MT: Phân tích được một số tự nhiên lớn hơn 1 ra thừa số nguyên tố bằng sơ đồ cây hoặc sơ đồ cột; viết gọn kết quả bằng lũy thừa.
 MT: Vận dụng sự phân tích ra thừa số nguyên tố để tìm ước, xét tính chia hết trong những trường hợp đơn giản.
@@ -680,7 +680,7 @@ LT: 1. Số nguyên tố và hợp số
 HINH: 6-toan/bai10-sang.svg | Bảng các số từ 1 đến 50, tô đỏ 15 số nguyên tố: 2; 3; 5; 7; 11; 13; 17; 19; 23; 29; 31; 37; 41; 43; 47.
 LT: 2. Phân tích một số ra thừa số nguyên tố
 - **Phân tích một số tự nhiên lớn hơn 1 ra thừa số nguyên tố** là viết số đó dưới dạng một tích các thừa số nguyên tố. Mỗi số nguyên tố là dạng phân tích của chính nó.
-- **Sơ đồ cây**: tách số đã cho thành tích hai số, tiếp tục tách các thừa số chưa nguyên tố cho đến khi mọi "nhánh" cuối đều là số nguyên tố.
+- **Sơ đồ cây**: tách số đã cho thành tích hai số, tiếp tục tách các thừa số chưa nguyên tố cho đến khi mọi “nhánh” cuối đều là số nguyên tố.
 - **Sơ đồ cột**: chia số đã cho lần lượt cho các số nguyên tố từ nhỏ đến lớn (2; 3; 5; 7; …), viết số chia ở bên phải, thương ở bên trái dòng dưới, cho đến khi được thương bằng 1.
 - Thường viết kết quả gọn bằng lũy thừa, các thừa số nguyên tố theo thứ tự tăng dần. Dù phân tích theo cách nào, ta cũng được **cùng một kết quả**.
 HINH: 6-toan/bai10-phan-tich.svg | Phân tích 180 ra thừa số nguyên tố bằng sơ đồ cây và bằng sơ đồ cột; cả hai cách đều cho 180 = 2² · 3² · 5.
@@ -769,8 +769,8 @@ DB: Dạng 2. Rút gọn phân số về phân số tối giản
 - Tìm ƯCLN của tử và mẫu, chia cả tử và mẫu cho ƯCLN đó.
 - Kiểm tra: phân số tối giản khi tử và mẫu là hai số nguyên tố cùng nhau.
 DB: Dạng 3. Bài toán thực tế dẫn đến tìm ƯCLN (ƯC)
-- Dấu hiệu: chia đều nhiều loại đồ vật thành các phần như nhau với số phần "nhiều nhất"; cắt thành các hình vuông "lớn nhất"…
-- Gọi số cần tìm là x thì x là ước chung của các số đã cho; "lớn nhất" ⇒ x = ƯCLN; có thêm điều kiện thì chọn trong tập ƯC.
+- Dấu hiệu: chia đều nhiều loại đồ vật thành các phần như nhau với số phần “nhiều nhất”; cắt thành các hình vuông “lớn nhất”…
+- Gọi số cần tìm là x thì x là ước chung của các số đã cho; “lớn nhất” ⇒ x = ƯCLN; có thêm điều kiện thì chọn trong tập ƯC.
 VD: Tìm ƯCLN(36, 84) rồi tìm ƯC(36, 84).
 B: Phân tích: 36 = 2² · 3²; 84 = 2² · 3 · 7.
 B: Thừa số nguyên tố chung là 2 và 3; số mũ nhỏ nhất của 2 là 2, của 3 là 1.
@@ -846,8 +846,8 @@ DB: Dạng 2. Quy đồng mẫu, cộng trừ phân số
 - Tìm BCNN của các mẫu làm mẫu chung; tìm thừa số phụ; nhân tử và mẫu với thừa số phụ.
 - Cộng, trừ các tử; rút gọn kết quả nếu được.
 DB: Dạng 3. Bài toán thực tế dẫn đến tìm BCNN (BC)
-- Dấu hiệu: các sự việc lặp lại theo chu kì "lại cùng xảy ra"; xếp hàng 2, hàng 3… "đều vừa đủ"; số lượng nằm trong một khoảng cho trước.
-- Gọi số cần tìm là x thì x là bội chung của các số đã cho; "ít nhất", "sớm nhất" ⇒ x = BCNN; có khoảng giới hạn thì chọn trong BC.
+- Dấu hiệu: các sự việc lặp lại theo chu kì “lại cùng xảy ra”; xếp hàng 2, hàng 3… “đều vừa đủ”; số lượng nằm trong một khoảng cho trước.
+- Gọi số cần tìm là x thì x là bội chung của các số đã cho; “ít nhất”, “sớm nhất” ⇒ x = BCNN; có khoảng giới hạn thì chọn trong BC.
 VD: Tìm BCNN(12, 18, 30).
 B: Phân tích: 12 = 2² · 3; 18 = 2 · 3²; 30 = 2 · 3 · 5.
 B: Các thừa số nguyên tố chung và riêng là 2; 3; 5 với số mũ lớn nhất lần lượt là 2; 2; 1.
@@ -1063,6 +1063,7 @@ LT: 1. Quy tắc dấu ngoặc
 - a + (b − c) = a + b − c.
 - a − (b − c) = a − b + c.
 - Khi **đưa vào** trong ngoặc có dấu “−” đằng trước cũng phải **đổi dấu** các số hạng.
+HINH: chung/dau-ngoac.svg | Quy tắc bỏ dấu ngoặc
 LT: 2. Tính hợp lí
 - Trong tổng đại số có thể **thay đổi vị trí** các số hạng kèm dấu và **nhóm** tùy ý.
 LT: 3. Ghi nhớ nhanh
@@ -1133,6 +1134,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Phép nhân hai số nguyên
 - **Khác dấu**: m · (−n) = −(m · n) với m, n nguyên dương.
 - **Cùng âm**: (−m) · (−n) = m · n.
+HINH: chung/so-nguyen-nhan.svg | Nhân hai số nguyên: nhân hai số tự nhiên rồi đặt dấu
 LT: 2. Tính chất
 - Giao hoán, kết hợp, nhân với 1, **phân phối** của phép nhân đối với phép cộng: a(b + c) = ab + ac.
 - Tích có **số chẵn** thừa số âm là số dương; **số lẻ** thừa số âm là số âm.
@@ -1211,6 +1213,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Phép chia hết
 - Với a, b nguyên, b ≠ 0, nếu có số nguyên q sao cho **a = bq** thì a chia hết cho b, viết a ⋮ b.
 - Cùng dấu → thương dương; khác dấu → thương âm.
+HINH: chung/uoc-boi.svg | a chia hết cho b thì a là bội của b, b là ước của a
 LT: 2. Ước và bội
 - Ư(6) = {−6; −3; −2; −1; 1; 2; 3; 6}.
 - B(4) = {…; −8; −4; 0; 4; 8; …}. Số 0 là bội của mọi số nguyên khác 0.
@@ -1761,6 +1764,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Quy tắc cộng, trừ
 - a/m + b/m = (a + b)/m; a/m − b/m = (a − b)/m.
 - Khác mẫu: **quy đồng** trước. Nên rút gọn kết quả về **tối giản**.
+HINH: chung/phep-cong-ps.svg | Cộng, trừ phân số: đưa về cùng mẫu rồi cộng, trừ các tử
 LT: 2. Tính chất
 - Giao hoán, kết hợp, cộng với 0. Quy tắc dấu ngoặc áp dụng như với số nguyên.
 LT: 3. Ghi nhớ nhanh
@@ -1828,6 +1832,7 @@ MT: Nắm được: phép nhân; phép chia.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phép nhân
 - Nhân tử với tử, mẫu với mẫu; nên **rút gọn trước** khi nhân. Số nguyên a viết là a/1.
+HINH: chung/phep-nhan-ps.svg | Nhân: tử nhân tử, mẫu nhân mẫu. Chia: nhân với phân số nghịch đảo
 LT: 2. Phép chia
 - Chia cho một phân số khác 0 là **nhân với nghịch đảo** của nó.
 - Nghịch đảo của −3/5 là −5/3 (**giữ nguyên dấu**).
@@ -2030,6 +2035,7 @@ MT: Nắm được: cộng, trừ; nhân, chia.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cộng, trừ
 - (−a) + (−b) = −(a + b); a + (−b) = a − b nếu a ≥ b, = −(b − a) nếu a < b; **a − b = a + (−b)**.
+HINH: chung/so-thap-phan.svg | Giá trị của mỗi chữ số phụ thuộc vào hàng của nó
 LT: 2. Nhân, chia
 - (−a)·(−b) = a·b; (−a)·b = a·(−b) = −(a·b). Phép chia tương tự.
 - Thứ tự thực hiện phép tính và tính chất như với số nguyên.
@@ -2615,6 +2621,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Dữ liệu
 - Dữ liệu có thể là **số** (chiều cao, điểm) hoặc **không phải số** (màu sắc, tên).
 - Kiểm tra tính hợp lí: định dạng đúng, giá trị trong khoảng cho phép.
+HINH: chung/du-lieu.svg | Thu thập → phân loại → lập bảng → vẽ biểu đồ → rút ra nhận xét
 LT: 2. Thu thập dữ liệu
 - **Quan sát, thí nghiệm, phiếu hỏi, phỏng vấn, tra cứu**.
 LT: 3. Ghi nhớ nhanh
@@ -2859,6 +2866,7 @@ MT: Nắm được: kết quả có thể; sự kiện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Kết quả có thể
 - Liệt kê **tất cả** kết quả có thể của trò chơi: tung đồng xu {S; N}; gieo xúc xắc {1; 2; 3; 4; 5; 6}.
+HINH: chung/xac-suat.svg | Các kết quả đồng khả năng: xác suất = số kết quả thuận lợi : số kết quả có thể
 LT: 2. Sự kiện
 - Khi thực hiện, một sự kiện **có thể xảy ra hoặc không**, tùy kết quả. Ví dụ “số chấm là số chẵn” xảy ra khi kết quả là 2, 4, 6.
 LT: 3. Ghi nhớ nhanh
@@ -2915,6 +2923,7 @@ MT: Nắm được: khả năng xảy ra của sự kiện; công thức.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khả năng xảy ra của sự kiện
 - Khả năng xảy ra được đo bằng số từ **0** (không thể) đến **1** (chắc chắn).
+HINH: chung/thuc-nghiem.svg | Tung càng nhiều lần, xác suất thực nghiệm càng gần xác suất 1/2
 LT: 2. Công thức
 - Thực hiện n lần, sự kiện A xảy ra k lần: xác suất thực nghiệm của A là **k/n**.
 LT: 3. Ghi nhớ nhanh

@@ -8,6 +8,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Lịch sử là gì?
 - **Lịch sử** là những gì đã diễn ra trong quá khứ; môn Lịch sử nghiên cứu các hoạt động của con người từ khi xuất hiện đến nay
 - Xã hội loài người luôn **thay đổi**: từ hang động đến nhà cao tầng, từ rìu đá đến máy tính
+HINH: chung/su-hoc.svg | Dựa vào tư liệu để biết và phục dựng lịch sử
 LT: 2. Vì sao phải học lịch sử?
 - Biết **cội nguồn** của tổ tiên, quê hương, đất nước
 - Hiểu công lao của người đi trước, rút ra **bài học** cho hiện tại và tương lai
@@ -71,6 +72,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Các loại tư liệu lịch sử
 - **Hiện vật** – **chữ viết** – **truyền miệng**; mỗi loại có ưu điểm và hạn chế riêng
 - Cần **kết hợp, so sánh** nhiều nguồn tư liệu để phục dựng lịch sử
+HINH: chung/su-hoc.svg | Dựa vào tư liệu để biết và phục dựng lịch sử
 LT: 2. Tư liệu gốc
 - Là tư liệu cung cấp thông tin **đầu tiên và trực tiếp** về sự kiện: ví dụ bản Tuyên ngôn Độc lập năm 1945
 LT: 3. Ghi nhớ nhanh
@@ -245,6 +247,7 @@ MT: Nắm được: các giai đoạn phát triển; đời sống vật chất 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các giai đoạn phát triển
 - **Bầy người nguyên thủy** (Người tối cổ) → **công xã thị tộc** (Người tinh khôn: thị tộc, bộ lạc)
+HINH: chung/tl-nguoi-tien-su.svg | Sự phát triển của loài người và xã hội nguyên thủy
 LT: 2. Đời sống vật chất và tinh thần
 - Từ hái lượm, săn bắt đến **trồng trọt, chăn nuôi**; biết mài đá, làm gốm; người nguyên thủy ở Việt Nam: văn hóa **Hòa Bình, Bắc Sơn, Quỳnh Văn**
 LT: 3. Ghi nhớ nhanh
@@ -362,8 +365,10 @@ MT: Nắm được: điều kiện tự nhiên; thành tựu văn hóa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Điều kiện tự nhiên
 - Phù sa màu mỡ, nước tưới dồi dào → **nông nghiệp** phát triển; phải cùng nhau làm **thủy lợi** → nhà nước ra đời sớm (khoảng 3200 năm TCN ở Ai Cập)
+HINH: chung/bd-aicap-luongha.svg | Hai nền văn minh ra đời bên những dòng sông lớn
 LT: 2. Thành tựu văn hóa
 - **Lịch, thiên văn, chữ viết, toán học, y học (ướp xác), kiến trúc**
+HINH: chung/kim-tu-thap.svg | Ai Cập cổ đại: “tặng phẩm của sông Nin”
 LT: 3. Ghi nhớ nhanh
 - **Ai Cập**: lưu vực sông Nin, đứng đầu là pha-ra-ông.
 - **Lưỡng Hà**: giữa sông Ti-grơ và Ơ-phrát, đứng đầu là en-xi.
@@ -421,6 +426,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Điều kiện và xã hội
 - Khoảng 2500 năm TCN người bản địa xây dựng thành thị ở lưu vực sông Ấn; sau đó người **A-ri-a** tràn vào, thiết lập **chế độ đẳng cấp**
 - Bốn đẳng cấp: **Bra-man (tăng lữ) – Ksa-tri-a (quý tộc, chiến binh) – Vai-si-a (bình dân) – Su-đra (người thấp kém)**
+HINH: chung/bd-an-do.svg | Ấn Độ: một trong những cái nôi văn minh phương Đông
 LT: 2. Thành tựu
 - Phật giáo, chữ Phạn, hai bộ sử thi, **các chữ số 0 – 9**, cột đá A-sô-ca, đại bảo tháp San-chi
 LT: 3. Ghi nhớ nhanh
@@ -538,9 +544,11 @@ MT: Nắm được: điều kiện tự nhiên; nhà nước; thành tựu văn 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Điều kiện tự nhiên
 - Địa hình bị chia cắt, bờ biển khúc khuỷu nhiều vịnh → thuận lợi cho **thương mại đường biển**
+HINH: chung/hy-lap.svg | Hy Lạp cổ đại: đền Pác-tê-nông ở A-ten
 LT: 2. Nhà nước
 - **A-ten**: dân chủ chủ nô – công dân nam tự do bầu cử, bỏ phiếu; phụ nữ, kiều dân, nô lệ không có quyền
 - **La Mã**: từ cộng hòa sang **đế chế**
+HINH: chung/bd-hy-la.svg | Văn minh Hy Lạp, La Mã phát triển quanh Địa Trung Hải
 LT: 3. Thành tựu văn hóa
 - Hệ chữ cái La-tinh, văn học (*I-li-át, Ô-đi-xê*), khoa học, đền **Pác-tê-nông**, đấu trường **Cô-li-dê**
 LT: 4. Ghi nhớ nhanh
@@ -599,6 +607,7 @@ MT: Nắm được: cái nôi của văn minh lúa nước; sự hình thành.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cái nôi của văn minh lúa nước
 - Gió mùa, sông lớn (Mê Công, sông Hồng, I-ra-oa-đi) → **lúa nước**, cây gia vị, hương liệu
+HINH: chung/bd-dna-co.svg | Các quốc gia cổ và phong kiến ở Đông Nam Á
 LT: 2. Sự hình thành
 - Từ thế kỉ VII TCN đến thế kỉ VII, nhiều **quốc gia sơ kì** ra đời nhờ kĩ thuật luyện kim và giao thương với Ấn Độ, Trung Quốc
 LT: 3. Ghi nhớ nhanh
@@ -650,6 +659,7 @@ MT: Nắm được: hình thành và phát triển; kinh tế.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hình thành và phát triển
 - Từ thế kỉ VII đến thế kỉ X: Chân Lạp, Đva-ra-va-ti, Sri Vi-giay-a, Ca-lin-ga, Chăm-pa…
+HINH: chung/bd-dna-co.svg | Các quốc gia cổ và phong kiến ở Đông Nam Á
 LT: 2. Kinh tế
 - Vùng lục địa: **nông nghiệp**; vùng hải đảo: **thương mại biển**, cung cấp gia vị cho thế giới
 LT: 3. Ghi nhớ nhanh
@@ -701,6 +711,7 @@ MT: Nắm được: giao lưu tôn giáo, chữ viết; kiến trúc – điêu 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Giao lưu tôn giáo, chữ viết
 - Tiếp thu có **chọn lọc, sáng tạo**, vẫn giữ bản sắc bản địa
+HINH: chung/bd-dna-co.svg | Các quốc gia cổ và phong kiến ở Đông Nam Á
 LT: 2. Kiến trúc – điêu khắc
 - Đền tháp thờ thần, Phật: **Mỹ Sơn** (Việt Nam), **Bô-rô-bu-đua** (In-đô-nê-xi-a)
 LT: 3. Ghi nhớ nhanh
@@ -812,6 +823,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Chính sách cai trị
 - **Từ 179 TCN đến 938**, qua các triều Triệu, Hán, Ngô, Lương, Tùy, Đường…
 - Mục đích: vơ vét của cải và **đồng hóa** dân tộc ta
+HINH: chung/tl-bac-thuoc.svg | Giữ tiếng nói, phong tục và đấu tranh giành độc lập
 LT: 2. Chuyển biến
 - Nông nghiệp dùng **cày sắt, sức kéo trâu bò**; có nghề mới: làm giấy, thủy tinh; mâu thuẫn dân tộc trở thành mâu thuẫn chính
 LT: 3. Ghi nhớ nhanh
@@ -921,6 +933,7 @@ MT: Nắm được: giữ gìn văn hóa dân tộc; phát triển văn hóa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Giữ gìn văn hóa dân tộc
 - Trong **lũy tre làng**, người Việt giữ tiếng nói, phong tục, tín ngưỡng
+HINH: chung/trong-dong.svg | Mặt trống đồng Đông Sơn: ngôi sao ở giữa, vành chim bay (hình vẽ mô phỏng)
 LT: 2. Phát triển văn hóa
 - Tiếp thu có **chọn lọc** văn hóa Trung Hoa, biến đổi cho phù hợp
 LT: 3. Ghi nhớ nhanh
@@ -1028,6 +1041,7 @@ MT: Nắm được: sự ra đời; kinh tế, văn hóa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự ra đời
 - Cuối thế kỉ II, nước **Lâm Ấp** ra đời ở vùng Trung Bộ, sau đổi tên là **Chăm-pa**; kinh đô: Sin-ha-pu-ra (Trà Kiệu)…
+HINH: chung/cham-pa.svg | Đền tháp Chăm-pa (thánh địa Mỹ Sơn)
 LT: 2. Kinh tế, văn hóa
 - Sáng tạo **guồng nước**; nổi tiếng về đền tháp, tượng, lễ hội, ca múa
 LT: 3. Ghi nhớ nhanh
@@ -1079,6 +1093,7 @@ MT: Nắm được: hình thành, phát triển, suy vong; kinh tế, văn hóa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hình thành, phát triển, suy vong
 - Ra đời khoảng **thế kỉ I**, cường thịnh thế kỉ III – V, đầu thế kỉ VII bị **Chân Lạp** thôn tính
+HINH: chung/bd-dna-co.svg | Các quốc gia cổ và phong kiến ở Đông Nam Á
 LT: 2. Kinh tế, văn hóa
 - Thương mại biển phát triển; có kênh đào; ở **nhà sàn**, đi lại bằng thuyền
 LT: 3. Ghi nhớ nhanh
@@ -1239,6 +1254,7 @@ MT: Nắm được: tỉ lệ bản đồ; tính khoảng cách thực tế.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tỉ lệ bản đồ
 - 1 : 100 000 nghĩa là 1 cm trên bản đồ ứng với **100 000 cm = 1 km** thực địa
+HINH: chung/ti-le-ban-do.svg | Tỉ lệ bản đồ cho biết mức độ thu nhỏ so với thực địa
 LT: 2. Tính khoảng cách thực tế
 - Khoảng cách thực tế = khoảng cách trên bản đồ × **mẫu số tỉ lệ**; đổi cm ra km: chia **100 000**
 LT: 3. Ghi nhớ nhanh
@@ -1475,6 +1491,7 @@ MT: Nắm được: chuyển động tự quay; hệ quả.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chuyển động tự quay
 - Quay quanh trục tưởng tượng từ **tây sang đông**, hết **24 giờ**
+HINH: chung/ngay-dem.svg | Trái Đất tự quay quanh trục sinh ra ngày, đêm luân phiên và giờ khác nhau
 LT: 2. Hệ quả
 - **Ngày đêm luân phiên**; **giờ khác nhau** trên Trái Đất (Việt Nam ở múi giờ 7); **vật chuyển động bị lệch hướng** (lực Cô-ri-ô-lít)
 LT: 3. Ghi nhớ nhanh
@@ -1700,6 +1717,7 @@ MT: Nắm được: hai quá trình đối nghịch; hiện tượng tạo núi.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hai quá trình đối nghịch
 - **Nội sinh** làm gồ ghề, **ngoại sinh** san bằng; diễn ra **đồng thời**
+HINH: chung/noi-ngoai-sinh.svg | Hai quá trình xảy ra đồng thời tạo nên địa hình bề mặt Trái Đất
 LT: 2. Hiện tượng tạo núi
 - Do hai mảng kiến tạo xô vào nhau (uốn nếp) hoặc tách xa; ngoại sinh tạo hình thù kì lạ cho núi
 LT: 3. Ghi nhớ nhanh
@@ -1866,6 +1884,7 @@ MT: Nắm được: đọc lược đồ địa hình tỉ lệ lớn; đọc l�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đọc lược đồ địa hình tỉ lệ lớn
 - Xác định **khoảng cao đều**, độ cao đỉnh núi, sườn dốc hay thoải
+HINH: chung/dia-hinh.svg | Đường đồng mức càng sát nhau thì địa hình càng dốc
 LT: 2. Đọc lát cắt
 - Trục đứng: **độ cao**; trục ngang: **khoảng cách**; đọc điểm đầu, điểm cuối, các dạng địa hình đi qua
 LT: 3. Ghi nhớ nhanh
@@ -1976,9 +1995,11 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Nhiệt độ
 - Mặt đất hấp thụ nhiệt Mặt Trời rồi **bức xạ** làm nóng không khí
 - Nhiệt độ trung bình ngày = tổng các lần đo : số lần đo
+HINH: chung/thoi-tiet.svg | Xem thời tiết để chọn trang phục phù hợp
 LT: 2. Mây và mưa
 - Không khí bão hòa hơi nước + gặp lạnh → **ngưng tụ** thành mây → mưa
 - Mưa phân bố **không đều**: nhiều ở xích đạo, ít ở chí tuyến và hai cực
+HINH: chung/vong-nuoc.svg | Vòng tuần hoàn của nước trong tự nhiên
 LT: 3. Ghi nhớ nhanh
 - **Nhiệt độ không khí**: độ nóng lạnh của không khí, đo bằng nhiệt kế.
 - **Theo vĩ độ**: giảm dần từ xích đạo về cực.
@@ -2194,6 +2215,7 @@ MT: Nắm được: sông, hồ; nước ngầm và băng hà.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sông, hồ
 - **Phụ lưu + chi lưu + sông chính = hệ thống sông**; sử dụng tổng hợp: thủy điện, tưới tiêu, giao thông, thủy sản, du lịch
+HINH: chung/song-ho.svg | Hệ thống sông gồm sông chính, phụ lưu, chi lưu; nước ngầm nằm dưới mặt đất
 LT: 2. Nước ngầm và băng hà
 - Phần lớn nước ngọt nằm trong **băng hà**; nước ngầm cung cấp nước sinh hoạt, cần **khai thác hợp lí**
 LT: 3. Ghi nhớ nhanh
@@ -2253,6 +2275,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Nhiệt độ, độ muối
 - Độ muối trung bình **35‰**, thay đổi theo lượng mưa, bốc hơi, nước sông
 - Biển nhiệt đới ấm và mặn hơn biển ôn đới
+HINH: chung/bien-dai-duong.svg | Nước biển có ba dạng vận động: sóng, thủy triều, dòng biển
 LT: 2. Sự vận động
 - **Sóng, thủy triều, dòng biển**; sóng thần do động đất ngầm
 LT: 3. Ghi nhớ nhanh
@@ -2359,6 +2382,7 @@ MT: Nắm được: sự đa dạng dưới đại dương; sự đa dạng trê
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự đa dạng dưới đại dương
 - Vùng biển mặt: cá, tôm, san hô; vùng trung gian: mực, bạch tuộc; vùng khơi sâu: cá cần câu…
+HINH: chung/sinh-quyen.svg | Sinh quyển: toàn bộ sinh vật và phần Trái Đất có sinh vật sinh sống
 LT: 2. Sự đa dạng trên lục địa
 - Thực vật thay đổi theo **đới khí hậu**; động vật có loài **di cư, ngủ đông**
 LT: 3. Ghi nhớ nhanh
@@ -2408,6 +2432,7 @@ MT: Nắm được: đặc điểm; bảo vệ rừng nhiệt đới.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm
 - Rừng nhiều **tầng**, dây leo, phong lan; động vật phong phú
+HINH: chung/rung-nhiet-doi.svg | Rừng nhiệt đới: nóng ẩm quanh năm, nhiều tầng, động thực vật rất phong phú
 LT: 2. Bảo vệ rừng nhiệt đới
 - Rừng **điều hòa khí hậu, chống xói mòn**, là nơi ở của hơn nửa số loài; đang bị suy giảm do chặt phá, cháy rừng
 LT: 3. Ghi nhớ nhanh
@@ -2561,6 +2586,7 @@ MT: Nắm được: thiên nhiên với con người; con người với thiên 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thiên nhiên với con người
 - Là **môi trường sống**, nguồn nguyên liệu, nhiên liệu; cũng gây **thiên tai**
+HINH: chung/tai-nguyen.svg | Con người và thiên nhiên cùng phát triển bền vững
 LT: 2. Con người với thiên nhiên
 - Dân số tăng, sản xuất phát triển → tác động càng mạnh; cần **khai thác đi đôi với phục hồi**
 LT: 3. Ghi nhớ nhanh
@@ -2610,6 +2636,7 @@ MT: Nắm được: ý nghĩa bảo vệ tự nhiên; khai thác thông minh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ý nghĩa bảo vệ tự nhiên
 - Giữ gìn **đa dạng sinh học**, ngăn ô nhiễm, bảo vệ không gian sống
+HINH: chung/tai-nguyen.svg | Con người và thiên nhiên cùng phát triển bền vững
 LT: 2. Khai thác thông minh
 - Dùng **năng lượng mặt trời, gió**; giảm rác thải, tái chế; lập khu bảo tồn, vườn quốc gia
 LT: 3. Ghi nhớ nhanh
@@ -2669,6 +2696,7 @@ MT: Nắm được: biểu hiện và ý nghĩa; cách giữ gìn, phát huy.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu hiện và ý nghĩa
 - Tự hào về truyền thống là **trân trọng, tiếp nối**; làm phong phú bản sắc dân tộc
+HINH: chung/truyen-thong.svg | Giữ gìn, phát huy truyền thống gia đình, quê hương, dân tộc
 LT: 2. Cách giữ gìn, phát huy
 - Sống trong sạch, lương thiện; **học tập, rèn luyện**; không làm tổn hại danh dự gia đình
 LT: 3. Ghi nhớ nhanh
@@ -2724,6 +2752,7 @@ MT: Nắm được: biểu hiện; giá trị.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu hiện
 - Lời nói động viên, việc làm **thiết thực**, chân thành, không vụ lợi
+HINH: chung/ghep-suc.svg | Bạn bè giúp nhau thì việc khó cũng thành dễ
 LT: 2. Giá trị
 - Là **truyền thống quý báu**: “Thương người như thể thương thân”
 LT: 3. Ghi nhớ nhanh
@@ -2773,6 +2802,7 @@ MT: Nắm được: biểu hiện; rèn luyện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu hiện
 - Học bài đều đặn, **không bỏ dở** việc khó, rèn luyện mỗi ngày
+HINH: chung/gia-tri-song.svg | Rèn luyện từ những việc nhỏ hằng ngày
 LT: 2. Rèn luyện
 - Lập kế hoạch, đặt **mục tiêu nhỏ**, tự khích lệ, vượt qua sự lười
 LT: 3. Ghi nhớ nhanh
@@ -2822,6 +2852,7 @@ MT: Nắm được: vì sao phải tôn trọng sự thật?; cách thực hiệ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải tôn trọng sự thật?
 - Giúp mọi người **tin nhau**, bảo vệ lẽ phải
+HINH: chung/trung-thuc.svg | Dũng cảm nói thật và nhận lỗi: được mọi người tin yêu
 LT: 2. Cách thực hiện
 - Nói thật với cha mẹ, thầy cô; góp ý **khéo léo**; không chia sẻ tin chưa kiểm chứng trên mạng
 LT: 3. Ghi nhớ nhanh
@@ -2871,6 +2902,7 @@ MT: Nắm được: tự lập là gì?; rèn luyện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tự lập là gì?
 - Không dựa dẫm, nhưng vẫn biết **hợp tác, nhờ giúp đỡ** khi thật cần
+HINH: chung/tu-nhan-thuc.svg | Tự nhận thức, tự lập, thích ứng với thay đổi
 LT: 2. Rèn luyện
 - Tự gấp chăn, soạn sách, nấu món đơn giản; suy nghĩ trước khi hỏi
 LT: 3. Ghi nhớ nhanh
@@ -2920,6 +2952,7 @@ MT: Nắm được: ý nghĩa; cách tự nhận thức.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ý nghĩa
 - Giúp ta **tự tin**, đặt mục tiêu phù hợp, giao tiếp tốt
+HINH: chung/tu-nhan-thuc.svg | Tự nhận thức, tự lập, thích ứng với thay đổi
 LT: 2. Cách tự nhận thức
 - Viết nhật kí, hỏi ý kiến người thân, so sánh **mình hôm nay với mình hôm qua**
 LT: 3. Ghi nhớ nhanh
@@ -3025,6 +3058,7 @@ MT: Nắm được: vì sao phải tiết kiệm?; thực hành.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải tiết kiệm?
 - Đảm bảo cuộc sống **ổn định, lâu dài**; dành phần giúp người khác
+HINH: chung/tiet-kiem.svg | Chi tiêu hợp lí, để dành cho việc cần thiết
 LT: 2. Thực hành
 - Lập kế hoạch chi tiêu, dùng lại đồ cũ, tiết kiệm **thời gian**, điện, nước
 LT: 3. Ghi nhớ nhanh
@@ -3079,6 +3113,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Căn cứ xác định công dân Việt Nam
 - Trẻ em sinh ra có **cha mẹ đều là công dân Việt Nam** thì có quốc tịch Việt Nam, dù sinh trong hay ngoài lãnh thổ
 - Trẻ bị bỏ rơi tìm thấy trên lãnh thổ Việt Nam mà không rõ cha mẹ cũng có quốc tịch Việt Nam
+HINH: chung/vn-vi-tri.svg | Bốn điểm cực trên đất liền của Tổ quốc
 LT: 2. Quan hệ nhà nước – công dân
 - Nhà nước **bảo đảm quyền**, công dân **thực hiện nghĩa vụ**
 LT: 3. Ghi nhớ nhanh
@@ -3128,6 +3163,7 @@ MT: Nắm được: quyền cơ bản; nghĩa vụ cơ bản.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quyền cơ bản
 - Là lợi ích cốt lõi mà công dân được hưởng, được **Hiến pháp** ghi nhận
+HINH: chung/phap-luat.svg | Quyền luôn đi đôi với nghĩa vụ của công dân
 LT: 2. Nghĩa vụ cơ bản
 - Là yêu cầu bắt buộc của Nhà nước; quyền **không tách rời** nghĩa vụ
 LT: 3. Ghi nhớ nhanh
@@ -3179,6 +3215,7 @@ MT: Nắm được: bốn nhóm quyền; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Bốn nhóm quyền
 - Theo **Công ước Liên hợp quốc về quyền trẻ em** (1989); Việt Nam là nước đầu tiên ở châu Á phê chuẩn (1990)
+HINH: chung/quyen-tre-em.svg | Quyền đi đôi với bổn phận: chăm học, lễ phép, giúp đỡ gia đình
 LT: 2. Ý nghĩa
 - Giúp trẻ em được sống **hạnh phúc, an toàn**, phát triển toàn diện
 LT: 3. Ghi nhớ nhanh
@@ -3234,6 +3271,7 @@ MT: Nắm được: trách nhiệm của các bên; khi quyền trẻ em bị vi
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trách nhiệm của các bên
 - **Gia đình – nhà trường – xã hội – Nhà nước** cùng thực hiện
+HINH: chung/quyen-tre-em.svg | Quyền đi đôi với bổn phận: chăm học, lễ phép, giúp đỡ gia đình
 LT: 2. Khi quyền trẻ em bị vi phạm
 - Báo cha mẹ, thầy cô, gọi **111**; không im lặng
 LT: 3. Ghi nhớ nhanh

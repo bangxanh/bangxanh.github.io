@@ -9,7 +9,7 @@ MT: Biết cách đo thời gian bằng đồng hồ hiện số và cổng quan
 LT: 1. Phương pháp tìm hiểu tự nhiên
 - Gồm 5 bước: **(1) Đề xuất vấn đề** cần tìm hiểu → **(2) Đưa ra dự đoán** khoa học → **(3) Lập kế hoạch** kiểm tra dự đoán → **(4) Thực hiện** kế hoạch (thí nghiệm, thu thập số liệu) → **(5) Viết báo cáo**, thảo luận và trình bày kết quả.
 - Nếu kết quả không khớp dự đoán thì quay lại sửa dự đoán hoặc kế hoạch – khoa học luôn được kiểm chứng.
-HINH: 7-khtn/pp-tim-hieu.svg | Năm bước của phương pháp tìm hiểu tự nhiên, áp dụng cho câu hỏi "Hạt đậu có cần nước để nảy mầm không?".
+HINH: 7-khtn/pp-tim-hieu.svg | Năm bước của phương pháp tìm hiểu tự nhiên, áp dụng cho câu hỏi “Hạt đậu có cần nước để nảy mầm không?”.
 LT: 2. Các kĩ năng học tập môn Khoa học tự nhiên
 - **Quan sát**: dùng giác quan, dụng cụ (kính lúp, kính hiển vi) để thu thông tin. **Phân loại**: xếp sự vật vào nhóm theo đặc điểm chung.
 - **Liên kết**: tìm mối quan hệ giữa các sự vật, hiện tượng. **Đo**: dùng dụng cụ và đơn vị phù hợp. **Dự báo**: nói trước điều có thể xảy ra dựa trên hiểu biết, số liệu.
@@ -60,16 +60,16 @@ b) Bấm đồng hồ bằng tay chính xác hơn dùng cổng quang điện. | 
 c) Có thể đo khoảng thời gian rất ngắn. | Đ
 d) Cổng quang điện dùng để đo chiều dài quãng đường. | S
 E: Cổng quang điện điều khiển đồng hồ bắt đầu/dừng đếm khi bị chắn tia sáng; nó giúp đo thời gian chính xác, không đo chiều dài.
-Q: sa | Trong thí nghiệm kiểm tra "hạt đậu cần nước để nảy mầm", bạn Nam chuẩn bị 2 cốc giống nhau, mỗi cốc 10 hạt. Kết quả: cốc có nước nảy mầm 9 hạt. Tỉ lệ hạt nảy mầm ở cốc có nước là bao nhiêu phần trăm?
+Q: sa | Trong thí nghiệm kiểm tra “hạt đậu cần nước để nảy mầm”, bạn Nam chuẩn bị 2 cốc giống nhau, mỗi cốc 10 hạt. Kết quả: cốc có nước nảy mầm 9 hạt. Tỉ lệ hạt nảy mầm ở cốc có nước là bao nhiêu phần trăm?
 ANS: 90
 E: 9 : 10 × 100 = 90%.
-Q: mc | Trong phương pháp tìm hiểu tự nhiên, việc "trồng hai chậu cây giống nhau, một chậu để ngoài nắng, một chậu để trong hộp kín" thuộc bước nào?
+Q: mc | Trong phương pháp tìm hiểu tự nhiên, việc “trồng hai chậu cây giống nhau, một chậu để ngoài nắng, một chậu để trong hộp kín” thuộc bước nào?
 A) Đề xuất vấn đề
 B) Đưa ra dự đoán
 C) Lập kế hoạch kiểm tra dự đoán *
 D) Viết báo cáo
 E: Đây là thiết kế thí nghiệm có đối chứng để kiểm tra dự đoán.
-TL: Em hãy đề xuất một vấn đề gần gũi (ví dụ: "Đường tan nhanh hơn trong nước nóng hay nước lạnh?") và trình bày đủ 5 bước tìm hiểu.
+TL: Em hãy đề xuất một vấn đề gần gũi (ví dụ: “Đường tan nhanh hơn trong nước nóng hay nước lạnh?”) và trình bày đủ 5 bước tìm hiểu.
 MAU: (1) Vấn đề: Đường tan nhanh hơn trong nước nóng hay nước lạnh?
 MAU: (2) Dự đoán: Đường tan nhanh hơn trong nước nóng.
 MAU: (3) Kế hoạch: 2 cốc cùng lượng nước (một nóng, một lạnh), cùng một thìa đường, khuấy như nhau, đo thời gian tan.
@@ -151,13 +151,13 @@ TC: Tính đúng khối lượng nguyên tử | 1
 TC: Sắp xếp đúng 2 – 8 – 7 | 1
 
 ### Bài 3. Nguyên tố hóa học
-> Vàng trong chiếc nhẫn, oxygen trong không khí, sắt trong đinh… mỗi chất được tạo nên từ những "loại nguyên tử" nhất định – đó là nguyên tố hóa học.
+> Vàng trong chiếc nhẫn, oxygen trong không khí, sắt trong đinh… mỗi chất được tạo nên từ những “loại nguyên tử” nhất định – đó là nguyên tố hóa học.
 MT: Phát biểu được khái niệm nguyên tố hóa học.
 MT: Viết đúng kí hiệu hóa học và đọc tên một số nguyên tố thường gặp.
 MT: Nêu được vai trò của một số nguyên tố đối với sự sống và đời sống.
 LT: 1. Nguyên tố hóa học là gì?
 - **Nguyên tố hóa học** là tập hợp những nguyên tử **cùng số proton** trong hạt nhân.
-- Số proton là "căn cước" của nguyên tố: mọi nguyên tử có 6 proton đều thuộc nguyên tố carbon, 8 proton thuộc nguyên tố oxygen.
+- Số proton là “căn cước” của nguyên tố: mọi nguyên tử có 6 proton đều thuộc nguyên tố carbon, 8 proton thuộc nguyên tố oxygen.
 - Đến nay, các nhà khoa học đã biết 118 nguyên tố hóa học (một số do con người tạo ra).
 LT: 2. Kí hiệu hóa học
 - Mỗi nguyên tố có một **kí hiệu hóa học** gồm 1 hoặc 2 chữ cái: chữ thứ nhất **viết in hoa**, chữ thứ hai (nếu có) **viết thường**.
@@ -177,7 +177,7 @@ VD: Cho các nguyên tử: X (6p, 6n), Y (8p, 8n), Z (6p, 8n), T (7p, 7n). Nhữ
 B: Nguyên tố được xác định bởi số proton.
 B: X và Z cùng có 6 proton.
 KQ: X và Z cùng thuộc nguyên tố carbon (khác nhau số neutron).
-VD: Bạn Minh viết kí hiệu: "MG, cl, Na, fE". Hãy sửa lại cho đúng.
+VD: Bạn Minh viết kí hiệu: “MG, cl, Na, fE”. Hãy sửa lại cho đúng.
 B: Chữ đầu viết hoa, chữ thứ hai viết thường.
 KQ: Mg, Cl, Na (đúng), Fe.
 GN: Cùng số proton ⇒ cùng nguyên tố; số neutron có thể khác nhau.
@@ -219,7 +219,7 @@ TC: Nêu đúng tên và kí hiệu 4 nguyên tố | 1,5
 TC: Nêu đúng vai trò mỗi nguyên tố | 1,5
 
 ### Bài 4. Sơ lược về bảng tuần hoàn các nguyên tố hóa học
-> Bảng tuần hoàn giống như "tấm bản đồ" của các nguyên tố: nhìn vị trí một ô, ta đoán được khá nhiều điều về nguyên tố đó.
+> Bảng tuần hoàn giống như “tấm bản đồ” của các nguyên tố: nhìn vị trí một ô, ta đoán được khá nhiều điều về nguyên tố đó.
 MT: Nêu được nguyên tắc xây dựng bảng tuần hoàn các nguyên tố hóa học.
 MT: Mô tả được cấu tạo bảng tuần hoàn: ô nguyên tố, chu kì, nhóm.
 MT: Nhận biết được vị trí các nhóm kim loại, phi kim, khí hiếm trong bảng tuần hoàn.
@@ -426,7 +426,7 @@ TC: Giải thích được tính chất rắn, khó nóng chảy | 1
 TC: Giải thích được dung dịch dẫn điện nhờ ion tự do | 1
 
 ### Bài 7. Hóa trị và công thức hóa học
-> Vì sao nước là H₂O mà không phải HO hay H₃O? Hóa trị cho biết mỗi nguyên tử "bắt tay" được với bao nhiêu nguyên tử khác.
+> Vì sao nước là H₂O mà không phải HO hay H₃O? Hóa trị cho biết mỗi nguyên tử “bắt tay” được với bao nhiêu nguyên tử khác.
 MT: Nêu được khái niệm hóa trị (cho chất cộng hóa trị); biết hóa trị của một số nguyên tố, nhóm nguyên tử thường gặp.
 MT: Vận dụng quy tắc hóa trị để lập công thức hóa học và tìm hóa trị.
 MT: Tính được phần trăm khối lượng của nguyên tố trong hợp chất.
@@ -456,7 +456,7 @@ B: Khối lượng phân tử H₂O = 2 + 16 = 18 amu.
 B: %O = 16 : 18 × 100% ≈ 88,9%.
 KQ: Oxygen chiếm khoảng 88,9% khối lượng nước.
 GN: Hóa trị viết bằng số La Mã (I, II, III, IV…).
-GN: Nhóm nguyên tử (SO₄, OH…) coi như một "nguyên tố"; khi có chỉ số phải đặt trong ngoặc: Ca(OH)₂, Al₂(SO₄)₃.
+GN: Nhóm nguyên tử (SO₄, OH…) coi như một “nguyên tố”; khi có chỉ số phải đặt trong ngoặc: Ca(OH)₂, Al₂(SO₄)₃.
 GN: Kiểm tra công thức bằng cách nhân chéo hóa trị với chỉ số.
 Q: mc | Trong hợp chất CH₄, carbon có hóa trị (H hóa trị I)
 A) I
@@ -560,7 +560,7 @@ TC: Đổi đúng 0,2 h = 12 phút | 1
 TC: Kết luận đúng 6 giờ 48 phút | 1
 
 ### Bài 9. Đo tốc độ
-> Trên đường cao tốc, cảnh sát giao thông biết xe chạy quá tốc độ nhờ "súng bắn tốc độ". Trong phòng thí nghiệm, ta đo tốc độ bằng thước, đồng hồ và cổng quang điện.
+> Trên đường cao tốc, cảnh sát giao thông biết xe chạy quá tốc độ nhờ “súng bắn tốc độ”. Trong phòng thí nghiệm, ta đo tốc độ bằng thước, đồng hồ và cổng quang điện.
 MT: Mô tả được cách đo tốc độ bằng đồng hồ bấm giây và bằng đồng hồ đo thời gian hiện số dùng cổng quang điện.
 MT: Nêu được nguyên tắc hoạt động của thiết bị bắn tốc độ trong kiểm tra giao thông.
 MT: Xử lí được số liệu đo để tính tốc độ.
@@ -653,7 +653,7 @@ VD: Một xe đi 60 km trong 1 giờ đầu, nghỉ 0,5 giờ, rồi đi tiếp 
 B: Tổng quãng đường: 60 + 40 = 100 km; tổng thời gian: 1 + 0,5 + 1 = 2,5 h.
 B: v = 100 : 2,5 = 40 km/h.
 KQ: Tốc độ trung bình cả chuyến là 40 km/h (tính cả thời gian nghỉ).
-GN: Đồ thị nằm ngang nghĩa là đứng yên, không phải "đi rất chậm".
+GN: Đồ thị nằm ngang nghĩa là đứng yên, không phải “đi rất chậm”.
 GN: Đọc kĩ đơn vị trên trục (phút hay giờ, m hay km).
 GN: Tốc độ trung bình cả chuyến tính bằng tổng quãng đường chia tổng thời gian (kể cả lúc nghỉ).
 Q: mc | Trên đồ thị quãng đường – thời gian, đoạn nằm ngang cho biết vật
@@ -828,7 +828,7 @@ TC: Cách làm hợp lí, an toàn | 1,5
 TC: Nêu đúng kết quả và kết luận | 1
 
 ### Bài 13. Độ to và độ cao của âm
-> Vì sao tiếng của bạn nữ thường "cao" hơn bạn nam, còn tiếng loa phát thanh thì "to"? Độ to và độ cao là hai đặc trưng khác nhau của âm.
+> Vì sao tiếng của bạn nữ thường “cao” hơn bạn nam, còn tiếng loa phát thanh thì “to”? Độ to và độ cao là hai đặc trưng khác nhau của âm.
 MT: Nêu được khái niệm tần số, đơn vị hertz (Hz); liên hệ độ cao của âm với tần số.
 MT: Liên hệ được độ to của âm với biên độ dao động; nêu đơn vị decibel (dB).
 MT: Nêu được giới hạn nghe của tai người; khái niệm hạ âm, siêu âm và ứng dụng.
@@ -852,7 +852,7 @@ DB: Dạng 3. Xác định tai người có nghe được không
 VD: Một con muỗi vỗ cánh 3000 lần trong 5 giây. Tính tần số dao động của cánh muỗi. Tai người có nghe được không?
 B: f = 3000 : 5 = 600 Hz.
 B: 600 Hz nằm trong khoảng 20 Hz – 20 000 Hz.
-KQ: Tần số 600 Hz – tai người nghe được tiếng "vo ve" của muỗi.
+KQ: Tần số 600 Hz – tai người nghe được tiếng “vo ve” của muỗi.
 VD: Khi gảy mạnh dây đàn, âm phát ra thay đổi thế nào so với gảy nhẹ? Vì sao?
 B: Gảy mạnh làm dây dao động với biên độ lớn hơn.
 KQ: Âm to hơn (độ cao không đổi nếu không đổi dây và vị trí bấm).
@@ -1028,7 +1028,7 @@ TC: Giải thích được tác dụng của nhiều nguồn sáng | 1,5
 TC: Kết luận rõ ràng | 0,5
 
 ### Bài 16. Sự phản xạ ánh sáng
-> Vì sao ta nhìn thấy mình trong gương? Bài học giải thích hiện tượng ánh sáng "bật lại" khi gặp bề mặt nhẵn bóng.
+> Vì sao ta nhìn thấy mình trong gương? Bài học giải thích hiện tượng ánh sáng “bật lại” khi gặp bề mặt nhẵn bóng.
 MT: Phát biểu được định luật phản xạ ánh sáng.
 MT: Vẽ được tia phản xạ khi biết tia tới; tính được góc tới, góc phản xạ.
 MT: Phân biệt được phản xạ gương và phản xạ khuếch tán.
@@ -1104,7 +1104,7 @@ TC: Suy ra góc tới 65° nhờ pháp tuyến là tia phân giác | 1
 TC: Kết luận gương hợp với mặt đất 65° và vẽ hình đúng | 1
 
 ### Bài 17. Ảnh của vật qua gương phẳng
-> Soi gương mỗi sáng, em thấy "một bạn" giống hệt mình đứng sau gương. Ảnh đó có tính chất gì, ở đâu? Bài học giúp em trả lời và vẽ được ảnh qua gương phẳng.
+> Soi gương mỗi sáng, em thấy “một bạn” giống hệt mình đứng sau gương. Ảnh đó có tính chất gì, ở đâu? Bài học giúp em trả lời và vẽ được ảnh qua gương phẳng.
 MT: Nêu được tính chất ảnh của một vật tạo bởi gương phẳng.
 MT: Vẽ được ảnh của một điểm, một vật đặt trước gương phẳng.
 MT: Vận dụng tính chất ảnh để giải bài toán khoảng cách.
@@ -1134,7 +1134,7 @@ B: Ảnh tạo bởi gương phẳng lớn bằng vật.
 KQ: Ảnh cao 1,5 m; là ảnh ảo nên không hứng được trên màn chắn.
 GN: Ảnh qua gương phẳng không phóng to, không thu nhỏ.
 GN: Ảnh vẽ bằng nét đứt vì là ảnh ảo.
-GN: Ảnh "ngược trái phải" so với vật (tay phải trong ảnh là tay trái).
+GN: Ảnh “ngược trái phải” so với vật (tay phải trong ảnh là tay trái).
 Q: mc | Ảnh của một vật tạo bởi gương phẳng là
 A) ảnh thật, lớn hơn vật
 B) ảnh ảo, lớn bằng vật *
@@ -1360,7 +1360,7 @@ Q: ord | Sắp xếp các bước chế tạo nam châm điện đơn giản:
 3) Nối hai đầu dây với pin qua công tắc
 4) Đóng công tắc và thử hút các kẹp giấy
 E: Quấn dây → chuẩn bị đầu nối → nối mạch → thử nghiệm.
-TL: Em hãy giải thích nguyên tắc hoạt động của chuông điện dùng nam châm điện (tiếng "reng reng" liên tục khi nhấn nút).
+TL: Em hãy giải thích nguyên tắc hoạt động của chuông điện dùng nam châm điện (tiếng “reng reng” liên tục khi nhấn nút).
 MAU: Nhấn nút, mạch kín, dòng điện chạy qua nam châm điện, nam châm hút thanh sắt gắn búa gõ vào chuông.
 MAU: Khi thanh sắt bị hút, tiếp điểm bị tách ra làm mạch hở, nam châm mất từ tính, lò xo kéo thanh sắt trở về.
 MAU: Thanh sắt về chỗ cũ lại đóng mạch, quá trình lặp lại liên tục nên búa gõ chuông liên tiếp.
@@ -1437,7 +1437,7 @@ TC: Liên hệ với chuyển hóa năng lượng, nhu cầu ăn | 1
 TC: Giải thích được tác dụng của mặc ấm | 1
 
 ### Bài 22. Quang hợp ở thực vật
-> Mỗi chiếc lá xanh là một "nhà máy" thu ánh nắng để tạo ra chất dinh dưỡng và nhả khí oxygen cho chúng ta thở.
+> Mỗi chiếc lá xanh là một “nhà máy” thu ánh nắng để tạo ra chất dinh dưỡng và nhả khí oxygen cho chúng ta thở.
 MT: Nêu được khái niệm quang hợp, nguyên liệu, sản phẩm và điều kiện của quang hợp; viết phương trình chữ.
 MT: Mô tả được lá là cơ quan quang hợp chủ yếu (lục lạp, khí khổng, gân lá).
 MT: Nêu được mối quan hệ giữa trao đổi chất và chuyển hóa năng lượng trong quang hợp.
@@ -1480,7 +1480,7 @@ A) gân lá
 B) khí khổng *
 C) cuống lá
 D) lục lạp
-E: Khí khổng là "cửa" trao đổi khí: CO₂ vào, O₂ và hơi nước ra.
+E: Khí khổng là “cửa” trao đổi khí: CO₂ vào, O₂ và hơi nước ra.
 Q: tf | Về quang hợp:
 a) Diệp lục giúp lá hấp thụ năng lượng ánh sáng. | Đ
 b) Quang hợp chuyển hóa hóa năng thành quang năng. | S
@@ -1502,9 +1502,9 @@ E: Cấu tạo của lá phù hợp với chức năng quang hợp.
 Q: sa | Khi được chiếu sáng, một cành rong đuôi chó thải ra khoảng 12 mL khí oxygen mỗi giờ. Trong 5 giờ chiếu sáng như vậy, cành rong thải ra khoảng bao nhiêu mL oxygen?
 ANS: 60
 E: 12 × 5 = 60 mL.
-TL: Vì sao nói "rừng là lá phổi xanh của Trái Đất"? Em có thể làm gì để bảo vệ "lá phổi" đó?
+TL: Vì sao nói “rừng là lá phổi xanh của Trái Đất”? Em có thể làm gì để bảo vệ “lá phổi” đó?
 MAU: Cây xanh quang hợp hấp thụ CO₂ và thải O₂, giúp không khí trong lành, cân bằng khí O₂ – CO₂.
-MAU: Rừng có diện tích lá rất lớn nên tạo nhiều O₂, giống như lá phổi giúp Trái Đất "thở".
+MAU: Rừng có diện tích lá rất lớn nên tạo nhiều O₂, giống như lá phổi giúp Trái Đất “thở”.
 MAU: Hành động: trồng và chăm sóc cây xanh, không phá rừng, tiết kiệm giấy, tuyên truyền bảo vệ rừng.
 TC: Giải thích được vai trò quang hợp với khí O₂, CO₂ | 1,5
 TC: Nêu được hành động phù hợp | 1,5
@@ -1575,7 +1575,7 @@ TC: Biện pháp về nước, mật độ | 1
 TC: Biện pháp về nhiệt độ, giải thích hợp lí | 1
 
 ### Bài 24. Thực hành: Chứng minh quang hợp ở cây xanh
-> Làm thế nào để "nhìn thấy" lá cây tạo ra tinh bột và nhả khí oxygen? Hai thí nghiệm nhỏ dưới đây sẽ giúp em tự chứng minh.
+> Làm thế nào để “nhìn thấy” lá cây tạo ra tinh bột và nhả khí oxygen? Hai thí nghiệm nhỏ dưới đây sẽ giúp em tự chứng minh.
 MT: Tiến hành được thí nghiệm chứng minh quang hợp tạo ra tinh bột.
 MT: Tiến hành được thí nghiệm chứng minh quang hợp giải phóng khí oxygen.
 MT: Viết được báo cáo thực hành: mục đích, chuẩn bị, cách tiến hành, kết quả, giải thích.
@@ -1643,14 +1643,14 @@ TC: Kết quả và cách nhận biết oxygen đúng | 1
 TC: Kết luận đúng | 0,5
 
 ### Bài 25. Hô hấp tế bào
-> Ăn cơm xong, em có năng lượng để học và chơi. Năng lượng ấy được "giải phóng" từ thức ăn ngay bên trong từng tế bào nhờ quá trình hô hấp tế bào.
+> Ăn cơm xong, em có năng lượng để học và chơi. Năng lượng ấy được “giải phóng” từ thức ăn ngay bên trong từng tế bào nhờ quá trình hô hấp tế bào.
 MT: Nêu được khái niệm hô hấp tế bào; viết được phương trình chữ của hô hấp tế bào.
 MT: Nêu được nơi diễn ra hô hấp tế bào (ti thể) và vai trò của hô hấp.
 MT: So sánh được quang hợp và hô hấp tế bào; nêu mối quan hệ giữa hai quá trình.
 LT: 1. Khái niệm hô hấp tế bào
 - **Hô hấp tế bào** là quá trình **phân giải chất hữu cơ** (chủ yếu là glucose) **với sự tham gia của oxygen**, tạo ra **năng lượng** cung cấp cho hoạt động sống, đồng thời thải ra **carbon dioxide và nước**.
 - Phương trình chữ: **Glucose + Oxygen → Carbon dioxide + Nước + Năng lượng** (ATP và nhiệt).
-- Hô hấp tế bào diễn ra chủ yếu ở **ti thể** – "nhà máy năng lượng" của tế bào; xảy ra ở **mọi tế bào sống**, cả ngày lẫn đêm.
+- Hô hấp tế bào diễn ra chủ yếu ở **ti thể** – “nhà máy năng lượng” của tế bào; xảy ra ở **mọi tế bào sống**, cả ngày lẫn đêm.
 HINH: 7-khtn/ho-hap-te-bao.svg | Quang hợp ở lục lạp và hô hấp ở ti thể là hai quá trình ngược chiều: sản phẩm của quá trình này là nguyên liệu của quá trình kia.
 LT: 2. Vai trò của hô hấp tế bào
 - Giải phóng năng lượng tích lũy trong chất hữu cơ dưới dạng dễ sử dụng (ATP) cho mọi hoạt động: co cơ, suy nghĩ, sinh trưởng, vận chuyển các chất…
@@ -1672,7 +1672,7 @@ KQ: Hô hấp tế bào tăng mạnh khi vận động nên hô hấp ngoài và
 VD: Ban đêm cây có quang hợp không? Có hô hấp không?
 B: Ban đêm không có ánh sáng nên cây không quang hợp.
 KQ: Cây vẫn hô hấp suốt ngày đêm, lấy O₂ và thải CO₂.
-GN: Hô hấp tế bào khác với "thở": thở là trao đổi khí ở phổi, hô hấp tế bào diễn ra trong tế bào.
+GN: Hô hấp tế bào khác với “thở”: thở là trao đổi khí ở phổi, hô hấp tế bào diễn ra trong tế bào.
 GN: Mọi tế bào sống đều hô hấp, kể cả tế bào thực vật.
 GN: Quang hợp tích lũy năng lượng, hô hấp giải phóng năng lượng.
 Q: mc | Hô hấp tế bào diễn ra chủ yếu ở bào quan nào?
@@ -1775,7 +1775,7 @@ TC: Đề xuất đúng cách bảo quản củ | 1
 TC: Giải thích dựa trên yếu tố ảnh hưởng hô hấp | 1
 
 ### Bài 27. Thực hành: Hô hấp ở thực vật
-> Hạt đang nảy mầm hô hấp rất mạnh. Ba thí nghiệm nhỏ giúp em "thấy" hạt thải khí CO₂, tỏa nhiệt và lấy khí O₂.
+> Hạt đang nảy mầm hô hấp rất mạnh. Ba thí nghiệm nhỏ giúp em “thấy” hạt thải khí CO₂, tỏa nhiệt và lấy khí O₂.
 MT: Tiến hành được thí nghiệm chứng minh hô hấp ở hạt nảy mầm thải khí carbon dioxide.
 MT: Tiến hành được thí nghiệm chứng minh hô hấp tỏa nhiệt và lấy khí oxygen.
 MT: Viết được báo cáo thực hành, giải thích kết quả.
@@ -1841,7 +1841,7 @@ TC: Cách tiến hành hợp lí | 1
 TC: Kết quả và giải thích đúng | 1
 
 ### Bài 28. Trao đổi khí ở sinh vật
-> Lá cây "thở" qua những lỗ nhỏ li ti, cá thở bằng mang, còn chúng ta thở bằng phổi – mỗi sinh vật có cách trao đổi khí phù hợp với môi trường sống.
+> Lá cây “thở” qua những lỗ nhỏ li ti, cá thở bằng mang, còn chúng ta thở bằng phổi – mỗi sinh vật có cách trao đổi khí phù hợp với môi trường sống.
 MT: Nêu được khái niệm trao đổi khí; mô tả được cấu tạo và chức năng của khí khổng.
 MT: Nêu được các cơ quan trao đổi khí ở động vật (bề mặt cơ thể, hệ thống ống khí, mang, phổi).
 MT: Mô tả được con đường đi của khí qua các cơ quan hô hấp ở người.
@@ -1980,7 +1980,7 @@ TC: Giải thích hợp lí | 1
 TC: Có lưu ý về nước, hạn chế đồ không tốt | 0,5
 
 ### Bài 30. Trao đổi nước và chất dinh dưỡng ở thực vật
-> Một cây cao hàng chục mét vẫn đưa được nước từ rễ lên tận ngọn lá – nhờ hệ thống "đường ống" đặc biệt và sự thoát hơi nước ở lá.
+> Một cây cao hàng chục mét vẫn đưa được nước từ rễ lên tận ngọn lá – nhờ hệ thống “đường ống” đặc biệt và sự thoát hơi nước ở lá.
 MT: Mô tả được quá trình rễ hút nước và chất khoáng (lông hút).
 MT: Nêu được vai trò của mạch gỗ (vận chuyển nước, chất khoáng) và mạch rây (vận chuyển chất hữu cơ).
 MT: Nêu được vai trò của thoát hơi nước ở lá; vận dụng giải thích biện pháp tưới tiêu, bón phân.
@@ -2010,7 +2010,7 @@ B: Ở vết cắt, mạch gỗ và mạch rây bị cắt đứt.
 KQ: Chất lỏng rỉ ra gồm nước, khoáng (từ mạch gỗ) và chất hữu cơ (từ mạch rây) đang được vận chuyển.
 GN: Mạch gỗ: nước + khoáng, đi lên; mạch rây: chất hữu cơ, đến các bộ phận.
 GN: Lông hút giúp tăng diện tích hấp thụ.
-GN: Tưới vào lúc nắng gắt dễ làm cây bị "sốc nhiệt", nên tưới sáng sớm hoặc chiều mát.
+GN: Tưới vào lúc nắng gắt dễ làm cây bị “sốc nhiệt”, nên tưới sáng sớm hoặc chiều mát.
 Q: mc | Nước và chất khoáng được vận chuyển từ rễ lên lá qua
 A) mạch rây
 B) mạch gỗ *
@@ -2076,7 +2076,7 @@ VD: Vì sao ruột non là nơi hấp thụ chất dinh dưỡng chủ yếu?
 B: Ruột non rất dài, mặt trong có nhiều nếp gấp với vô số lông ruột nhỏ.
 KQ: Diện tích hấp thụ rất lớn và có mạng mao mạch dày đặc giúp chất dinh dưỡng đi vào máu nhanh.
 GN: Hấp thụ chất dinh dưỡng chủ yếu ở ruột non.
-GN: Máu là "phương tiện" vận chuyển các chất trong cơ thể.
+GN: Máu là “phương tiện” vận chuyển các chất trong cơ thể.
 GN: Ăn chín uống sôi, rửa tay trước khi ăn để phòng bệnh đường tiêu hóa.
 Q: mc | Chất dinh dưỡng được hấp thụ chủ yếu ở
 A) dạ dày
@@ -2231,7 +2231,7 @@ E: Lá trinh nữ phản ứng với kích thích va chạm.
 Q: mc | Tập tính nào sau đây là tập tính học được?
 A) Nhện giăng tơ
 B) Chim non mới nở há miệng đòi ăn
-C) Chó cảnh ngồi xuống khi nghe lệnh "ngồi" *
+C) Chó cảnh ngồi xuống khi nghe lệnh “ngồi” *
 D) Ong xây tổ
 E: Chó phải được huấn luyện mới biết làm theo lệnh.
 Q: tf | Về cảm ứng ở sinh vật:
@@ -2321,7 +2321,7 @@ MAU: Gõ máng khi cho lợn ăn: tạo tập tính học được, lợn tụ v
 TC: Mỗi biện pháp đúng và giải thích hợp lí | 3
 
 ### Bài 35. Thực hành: Cảm ứng ở sinh vật
-> Gieo hạt đậu cạnh một chậu nước, đặt chậu cây trong hộp có một lỗ thủng… Những thí nghiệm nhỏ giúp em tận mắt thấy cây "cảm nhận" được môi trường.
+> Gieo hạt đậu cạnh một chậu nước, đặt chậu cây trong hộp có một lỗ thủng… Những thí nghiệm nhỏ giúp em tận mắt thấy cây “cảm nhận” được môi trường.
 MT: Thực hành được thí nghiệm chứng minh tính hướng sáng, hướng nước, hướng tiếp xúc ở thực vật.
 MT: Quan sát, mô tả được một số tập tính ở động vật.
 MT: Viết được báo cáo thực hành.
@@ -2519,7 +2519,7 @@ TC: Vận động hợp lí | 1
 TC: Nghỉ ngơi hợp lí | 1
 
 ### Bài 38. Thực hành: Quan sát, mô tả sự sinh trưởng và phát triển ở một số sinh vật
-> Theo dõi một hạt đậu nảy mầm hay một con tằm lớn lên mỗi ngày, em sẽ ghi được "nhật kí" sinh trưởng thú vị của sinh vật.
+> Theo dõi một hạt đậu nảy mầm hay một con tằm lớn lên mỗi ngày, em sẽ ghi được “nhật kí” sinh trưởng thú vị của sinh vật.
 MT: Quan sát, mô tả được sự sinh trưởng và phát triển của một số thực vật, động vật.
 MT: Đo đạc, ghi chép số liệu và vẽ đồ thị sinh trưởng.
 MT: Viết được báo cáo thực hành.

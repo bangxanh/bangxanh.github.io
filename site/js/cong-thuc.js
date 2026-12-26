@@ -61,7 +61,7 @@
       if (atom && (c === '^' || c === '_') && s[p + 1] === '{') { a = dongNgoac(s, p + 1); if (a < 0) break; p = a + 1; continue; }
       if (atom && c === '^' && s[p + 1] === '(') { a = dongNgoac(s, p + 1); if (a < 0) break; p = a + 1; continue; }
       if (atom && (c === '_' || c === '^') && /[\p{L}\p{N}]/u.test(s[p + 1] || '')) { p++; if (c === '^') p++; else while (/[\p{L}\p{N}]/u.test(s[p] || '')) p++; continue; }
-      if (c === '√') { p++; atom++; if (s[p] !== '(') { m = s.slice(p).match(new RegExp('^(\\d+(?:,\\d+)?|[A-Za-zα-ω][' + RMU + RCHI + ']*)')); if (m) p += m[0].length; } continue; }
+      if (c === '√') { p++; atom++; if (s[p] !== '(' && s[p] !== '[') { m = s.slice(p).match(new RegExp('^(\\d+(?:,\\d+)?|[A-Za-zα-ωΑ-Ω][' + RMU + RCHI + ']*)')); if (m) p += m[0].length; } continue; }
       if (c === '(' || c === '[') { a = dongNgoac(s, p); if (a < 0) break; p = a + 1; atom++; continue; }
       if (c === '|' || c === '∣') { a = s.indexOf(c, p + 1); if (a < 0 || a - p > 40) break; if (atom) break; p = a + 1; atom++; continue; }
       if (SO.test(c)) { m = s.slice(p).match(/^(\d{1,3}(?:[ \u00a0]\d{3})+(?!\d)(?:,\d+)?|\d+(?:,\d+|\.\d+)?)/); p += m[0].length; atom++; continue; }
@@ -115,8 +115,8 @@
         if ((c >= 'A' && c <= 'z' || c === '0') && (m = s.slice(i).match(RVT)) && !/[A-Za-zÀ-ÖØ-öø-ɏḀ-ỹ]/.test(s[i - 1] || '')) { them({ k: 'vt', c: doc(m[1], { phang: 1 }) }); i += m[0].length; continue; }
         if (c === '√' || (laMu(c) && (m = s.slice(i).match(new RegExp('^([' + RMU + ']+)√'))))) {
           var bac = null, k = i; if (c !== '√') { bac = doi(m[1], MU); k += m[1].length; } k++;
-          var trong = undefined; if (s[k] === '(') { a = dongNgoac(s, k); if (a > 0) { trong = s.slice(k + 1, a); k = a + 1; } }
-          if (trong === undefined) { m = s.slice(k).match(new RegExp('^(\\d+(?:,\\d+)?|[A-Za-zα-ω□](?:\\([^()]*\\))?[' + RMU + RCHI + "'\u0304\u0305]*)")); if (m) { trong = m[0]; k += m[0].length; } }
+          var trong = undefined; if (s[k] === '(' || s[k] === '[') { a = dongNgoac(s, k); if (a > 0) { trong = s.slice(k + 1, a); k = a + 1; } }
+          if (trong === undefined) { m = s.slice(k).match(new RegExp('^(\\d+(?:,\\d+)?|[A-Za-zα-ωΑ-Ω□](?:\\([^()]*\\))?[' + RMU + RCHI + "'\u0304\u0305]*)")); if (m) { trong = m[0]; k += m[0].length; } }
           if (trong !== undefined) { them({ k: 'can', b: bac, c: doc(trong, Object.assign({}, o, { can: 1 })) }); i = k; continue; }
         }
         if (c === '∫' || c === '∑') {
@@ -137,7 +137,7 @@
       if (c === '^' && /[{(]/.test(s[i + 1] || '')) { a = dongNgoac(s, i + 1); if (a > 0) { them({ k: 'mu', c: doc(s.slice(i + 2, a), { phang: 1 }) }); i = a + 1; continue; } }
       if (c === '^' && !o.chu && (m = s.slice(i + 1).match(/^(?:[A-Za-z]\([a-z]\)|[A-Za-z0-9α-ω])/)) && /[\p{L}\p{N})\]]/u.test(s[i - 1] || '')) { them({ k: 'mu', c: doc(m[0], { phang: 1 }) }); i += 1 + m[0].length; continue; }
       if (c === '_' && s[i + 1] === '{') { a = dongNgoac(s, i + 1); if (a > 0) { them({ k: 'chi', c: doc(s.slice(i + 2, a), { phang: 1 }) }); i = a + 1; continue; } }
-      if (c === '_' && s[i + 1] !== '_' && s[i - 1] !== '_' && (m = s.slice(i + 1).match(/^[\p{L}\p{N}]+/u)) && /[\p{L}\p{N}°]/u.test(s[i - 1] || '')) { them({ k: 'chi', c: [{ k: 't', s: m[0] }] }); i += 1 + m[0].length; continue; }
+      if (c === '_' && s[i + 1] !== '_' && s[i - 1] !== '_' && (m = s.slice(i + 1).match(/^[\p{L}\p{N}]+/u)) && /[\p{L}\p{N}°\u20d7]/u.test(s[i - 1] || '')) { them({ k: 'chi', c: [{ k: 't', s: m[0] }] }); i += 1 + m[0].length; continue; }
       dem += c; i++;
     }
     xa(); return ra;
@@ -145,7 +145,7 @@
   function doi(s, B) { return s.split('').map(function (c) { return B[c] || c; }).join(''); }
 
   /* ---- Chữ nghiêng cho biến số (chỉ môn Toán): x, y, f(x), ax² ---- */
-  var PHEP = /^[=+−·×:<>≤≥≠≈≃∈∉⇒⇔→↦±∓⊂⊃∪∩≡⊥∥∀∃∞,;.]*[=+−·×<>≤≥≠≈≃∈∉⇒⇔→↦±∓⊂∪∩≡⊥∥∀∃:][=+−·×:<>≤≥≠≈≃∈∉⇒⇔→]*$/, DON_VI = /^(m|s|g|h|l|t|km|cm|mm|dm|hm|dam|kg|mg|ml|ha|đ|độ|rad|dx)$/;
+  var PHEP = /^[=+−·×:<>≤≥≠≈≃∈∉⇒⇔→↦±∓⊂⊃∪∩≡⊥∥∀∃∞,;.]*(?:\/\/|[=+−·×<>≤≥≠≈≃∈∉⇒⇔→↦±∓⊂∪∩≡⊥∥∀∃:])[=+−·×:<>≤≥≠≈≃∈∉⇒⇔→]*$/, DON_VI = /^(m|s|g|h|l|t|km|cm|mm|dm|hm|dam|kg|mg|ml|ha|đ|độ|rad|dx)$/;
   var DV = '(?:km|cm|mm|dm|hm|dam|kg|mg|ml|mol|ha|m|s|g|h|l|N|J|W|V|A|K|Pa)[²³]?', DON_VI_NGOAC = new RegExp('^\\(' + DV + '(?:[/·]' + DV + ')*\\)$'), DON_VI_GHEP = new RegExp('^' + DV + '(?:[/·]' + DV + ')+$');
   function nghieng(s, truoc, sau) {
     var T = s.split(/(\s+)/), ra = [], dem = '';
@@ -153,14 +153,14 @@
     for (var i = 0; i < T.length; i++) {
       var w = T[i]; if (!w || /^\s+$/.test(w)) { chu(w); continue; }
       var tr = T[i - 2] || '', sa = T[i + 2] || '', dau = i === 0 && truoc, cuoi = i === T.length - 1 && sau, lo = w.replace(/[.,;:?!]+$/, '');
-      var don = /^\(?[a-z]\)?$/.test(lo), nhan = /^[a-h]\)$/.test(lo) || (/^[a-d]$/.test(lo) && /^(ý|câu|phần|mục|Ý|Câu)$/.test(tr));
+      var don = /^\(?[a-z]\)?$/.test(lo), nhan = (/^[a-h]\)$/.test(lo) && !PHEP.test(tr) && !/[([][^()\[\]]*[;,]$/.test(tr)) || (/^[a-d]$/.test(lo) && /^(ý|câu|phần|mục|Ý|Câu)$/.test(tr));
       var toan = false;
       if (/^d[xtuvy]$/.test(lo)) toan = true;
       else if (/^[a-z]{2,3}$/.test(lo) && (PHEP.test(tr) || PHEP.test(sa)) && !DON_VI.test(lo) && HAM.indexOf(lo) < 0 && !/^(ta|em|có|bao|hai|ba|sao|cho|khi|hay|tan|cot)$/.test(lo)) toan = true;
       else if (nhan || DON_VI_NGOAC.test(lo) || DON_VI_GHEP.test(lo) || VIET.test(w) || /[a-z]{4,}/.test(w)) toan = false;
       else if (don) {
         var so = /[\d°]$/.test(tr) || (i === 0 && truoc === 2), ngoac = /^\([msghlt]\)$/.test(lo);
-        toan = !(so && DON_VI.test(lo.replace(/[()]/g, ''))) && !ngoac && !(/^y$/.test(lo) && /^(tế|học|tá|hệt|như|bác|nguyên)/.test(sa)) && !(lo === 'u' && /^(khối|bướu)$/.test(tr)) && !(lo === 'a' && !(PHEP.test(tr) || PHEP.test(sa) || dau || cuoi || /[,;]$/.test(tr + ' ') || /^(số|cạnh|hệ|với|và|bằng|là)$/.test(tr) || /[,;)]$/.test(w)));
+        toan = !(so && DON_VI.test(lo.replace(/[()]/g, ''))) && !ngoac && !(/^y$/.test(lo) && /^(tế|học|tá|hệt|như|bác|nguyên)/.test(sa)) && !(lo === 'u' && /^(khối|bướu)$/.test(tr));
       } else toan = /[\d()=+−·|∣'′\[\]<>;,]/.test(w) || dau || cuoi;
       if (!toan) { chu(w); continue; }
       var re = /[A-Za-z]+/g, m, l = 0;
@@ -186,7 +186,42 @@
   /* ---- Vẽ HTML ---- */
   var ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return ESC[c]; }); }
+  /* Gom mỗi biểu thức liền mạch (x² − 3x + 2 = 0, v = s/t, H₂SO₄) vào một cụm .mt để cả cụm cùng một phông công thức */
+  var TOAN_TU = /[=+−·×÷<>≤≥≠≈≃∈∉⊂⊃⊄∪∩⇒⇔→⇌∞±√△⊥]|\/\/|^:$/, MEM = /^(?:[\d.,;:%°()\[\]{}|∣'′!…?]|[A-Za-zĀāΑ-Ωα-ωϕµℓ□∅ℝℕℤℚ])+$/, RANH = /^[\s.,;:?!)–]+$/;
+  function loaiTu(t) {
+    var c = t.replace(/^[(“"]+|[.,;:?!)”"]+$/g, ''); if (!c) return /^[:=]$/.test(t) ? 2 : 1;
+    if (VIET.test(c) || /[a-zđ]{4,}/i.test(c.replace(/sin|cos|tan|cot|log|lim/g, ''))) return 0;
+    if (TOAN_TU.test(c) || DAU.test(c)) return 2;
+    if (/^(sin|cos|tan|cot|log|ln|lim)/.test(c)) return 1;
+    if (/^[a-z]{2,}$/i.test(c) && !DV_TREN.test(c) && !/^[A-Z]{2,4}$/.test(c)) return 0;
+    return MEM.test(c) ? 1 : 0;
+  }
+  function cum(M) {
+    /* M: [html, chữ, mạnh]; gom các mảnh không có khoảng trắng ở giữa thành từ, rồi gom các từ công thức đứng liền nhau */
+    var tu = [], cu = null, i, j; M.forEach(function (m) { if (/^\s+$/.test(m[1])) { tu.push({ h: m[0], cach: 1 }); cu = null; } else { if (!cu) { cu = { h: '', t: '', m: 0 }; tu.push(cu); } cu.h += m[0]; cu.t += m[1]; if (m[2]) cu.m = 1; } });
+    var ra = '', L = tu.map(function (x) { return x.cach ? -1 : x.m ? (/[À-ỹ]{1}/.test(x.t) && VIET.test(x.t) ? 0 : 2) : loaiTu(x.t); });
+    tu.forEach(function (x, k) { if (/^tan[,.]?$/.test(x.t || '') && k > 1 && /^(hòa|không|ít|dễ|khó|độ|chất|đã|để|băng)$/i.test(tu[k - 2].t || '')) L[k] = 0; });
+    for (i = 0; i < tu.length;) {
+      if (L[i] < 1) { ra += tu[i].h; i++; continue; }
+      j = i; var het = i, manh = 0; while (j < tu.length && L[j] !== 0) { if (L[j] > 0) { het = j; if (L[j] === 2) manh = 1; if (/[.,;:?!]$/.test(tu[j].t) && L[j] === 1 && !manh) break; } j++; }
+      var s = tu.slice(i, het + 1).map(function (x) { return x.h; }).join(''), c = s.match(/([.,;:?!]*)$/)[1]; if (/&[a-z#\d]+;$/.test(s)) c = '';
+      ra += manh ? '<span class="mt">' + s.slice(0, s.length - c.length) + '</span>' + c : s; i = het + 1;
+    }
+    return ra;
+  }
   function html(ds, o) {
+    if (!o.mt) return ve(ds, o);
+    var M = [], to = Object.assign({}, o, { mt: 0 });
+    for (var i = 0; i < ds.length; i++) {
+      var n = ds[i];
+      if (n.k === 't') chuNghieng(ds, i, to).forEach(function (x) { x[0].split(/(\s+)/).forEach(function (w) { if (w) M.push([x[1] ? '<i class="bn">' + esc(w) + '</i>' : esc(w), w, x[1]]); }); });
+      else if (n.k === 'b') { M.push(['<b>' + html(n.c, o) + '</b>', 'đậm', 0]); }
+      else if (n.k === 'url') M.push([ve([n], to), 'liên', 0]);
+      else { var g = [n]; if (n.k === 'chi' && ds[i + 1] && ds[i + 1].k === 'mu') g.push(ds[++i]); M.push([ve(g, to), n.k === 'lim' ? 'x' : 'x', 1]); if (n.k === 'lim') M.push([' ', ' ', 0]); }
+    }
+    return cum(M);
+  }
+  function ve(ds, o) {
     var ra = '';
     for (var i = 0; i < ds.length; i++) {
       var n = ds[i], t = Object.assign({}, o, { trong: 1 }), sau = ds[i + 1];
@@ -244,7 +279,7 @@
   var NHO = {}, dem = 0;
   CT.html = function (s, mon) {
     mon = mon === undefined ? CT.mon : mon; s = String(s == null ? '' : s); var k = mon + '|' + s; if (NHO[k] !== undefined) return NHO[k];
-    var r = html(CT.doc(s, mon), { ng: mon === 'toan' }).replace(/\n/g, '<br>'); if (++dem > 4000) { NHO = {}; dem = 0; } return (NHO[k] = r);
+    var r = html(CT.doc(s, mon), { ng: mon === 'toan', mt: mon === 'toan' }).replace(/\n/g, '<br>'); if (++dem > 4000) { NHO = {}; dem = 0; } return (NHO[k] = r);
   };
   CT.omml = function (ds, o) { return omml(ds, o || {}); };
   CT.cay = doc; CT.chuNghieng = chuNghieng; CT.timPhanSo = timPhanSo;

@@ -17,7 +17,7 @@ LT: 2. Cực trị của hàm số
 - Nếu f'(x) đổi dấu từ dương sang âm khi x đi qua x₀ thì x₀ là điểm cực đại; đổi dấu từ âm sang dương thì x₀ là điểm cực tiểu.
 - f(x₀) gọi là giá trị cực đại (y_{CĐ}) hoặc giá trị cực tiểu (y_{CT}); điểm M(x₀; f(x₀)) là điểm cực trị của đồ thị.
 - Chú ý: f'(x₀) = 0 chưa đủ để x₀ là điểm cực trị. Ví dụ y = x³ có y'(0) = 0 nhưng y' không đổi dấu qua 0.
-HINH: 12-toan/bai1-cuc-tri.svg | Đồ thị y = x³ − 3x + 2: phần màu xanh hàm số đồng biến, phần màu đỏ nghịch biến; hai điểm cực trị là nơi đồ thị "đổi chiều".
+HINH: 12-toan/bai1-cuc-tri.svg | Đồ thị y = x³ − 3x + 2: phần màu xanh hàm số đồng biến, phần màu đỏ nghịch biến; hai điểm cực trị là nơi đồ thị “đổi chiều”.
 DB: Dạng 1. Tìm khoảng đồng biến, nghịch biến của hàm số
 - Tìm tập xác định D.
 - Tính y', giải y' = 0 và tìm các điểm y' không xác định.
@@ -36,7 +36,7 @@ B: y(−1) = −1 + 3 + 2 = 4; y(1) = 1 − 3 + 2 = 0.
 KQ: Hàm số đồng biến trên (−∞; −1) và (1; +∞), nghịch biến trên (−1; 1). Cực đại tại x = −1, y_{CĐ} = 4; cực tiểu tại x = 1, y_{CT} = 0.
 VD: Tìm các khoảng đơn điệu của hàm số y = (x − 1)/(x + 1).
 B: Tập xác định D = ℝ \ {−1}. y' = 2/(x + 1)² > 0 với mọi x ≠ −1.
-KQ: Hàm số đồng biến trên từng khoảng (−∞; −1) và (−1; +∞). Không viết "đồng biến trên ℝ \ {−1}".
+KQ: Hàm số đồng biến trên từng khoảng (−∞; −1) và (−1; +∞). Không viết “đồng biến trên ℝ \ {−1}”.
 GN: Kết luận khoảng đơn điệu phải viết thành từng khoảng riêng, không gộp bằng dấu ∪.
 GN: Hàm số y = (ax + b)/(cx + d) với ad − bc ≠ 0 luôn đơn điệu trên từng khoảng xác định nên không có cực trị.
 GN: Hàm bậc ba y = ax³ + bx² + cx + d đồng biến trên ℝ ⇔ a > 0 và Δ' của y' nhỏ hơn hoặc bằng 0.
@@ -79,6 +79,7 @@ MT: Tìm được GTLN, GTNN của hàm số trên đoạn, trên khoảng bằn
 LT: 1. Định nghĩa
 - M là GTLN của f trên D nếu f(x) ≤ M với mọi x ∈ D và có x₀ ∈ D để f(x₀) = M. Kí hiệu M = max f(x) trên D.
 - m là GTNN của f trên D nếu f(x) ≥ m với mọi x ∈ D và có x₀ ∈ D để f(x₀) = m.
+HINH: chung/gtln-gtnn.svg | Trên đoạn, GTLN và GTNN đạt tại điểm tới hạn hoặc đầu mút
 LT: 2. Cách tìm trên một đoạn [a; b] (f liên tục trên đoạn)
 - Bước 1: tìm các điểm x₁, x₂, … thuộc khoảng (a; b) mà tại đó f'(x) = 0 hoặc f'(x) không xác định.
 - Bước 2: tính f(a), f(b), f(x₁), f(x₂), …
@@ -137,7 +138,7 @@ TC: Tính đạo hàm, lập bảng biến thiên tìm được x = 10 | 1
 TC: Kết luận kích thước 10 m × 10 m và diện tích 100 m² | 1
 
 ### Bài 3. Đường tiệm cận của đồ thị hàm số
-> Đường tiệm cận cho biết đồ thị "tiến sát" đường thẳng nào khi x hoặc y ra xa vô cùng.
+> Đường tiệm cận cho biết đồ thị “tiến sát” đường thẳng nào khi x hoặc y ra xa vô cùng.
 MT: Nhận biết và tìm được tiệm cận đứng, tiệm cận ngang, tiệm cận xiên của đồ thị hàm số.
 MT: Giải thích ý nghĩa của đường tiệm cận trong một số bài toán thực tế.
 LT: 1. Các loại đường tiệm cận
@@ -166,7 +167,7 @@ VD: Tìm tiệm cận của y = (x² + x + 1)/(x − 1).
 B: Chia đa thức: y = x + 2 + 3/(x − 1).
 KQ: Tiệm cận đứng x = 1; tiệm cận xiên y = x + 2.
 GN: Đồ thị y = (x² − 3x + 2)/(x − 1) không có tiệm cận đứng x = 1 vì tử cũng bằng 0 tại x = 1 (rút gọn được y = x − 2 với x ≠ 1).
-GN: Trong thực tế, tiệm cận ngang thường mô tả "giá trị giới hạn", ví dụ chi phí trung bình khi sản xuất rất nhiều sản phẩm.
+GN: Trong thực tế, tiệm cận ngang thường mô tả “giá trị giới hạn”, ví dụ chi phí trung bình khi sản xuất rất nhiều sản phẩm.
 Q: mc | Tiệm cận ngang của đồ thị hàm số y = (3x + 1)/(x − 2) là
 A) y = 3 *
 B) y = −1/2
@@ -221,7 +222,7 @@ VD: Khảo sát và vẽ đồ thị hàm số y = x³ − 3x² + 2.
 B: D = ℝ; y' = 3x² − 6x = 0 ⇔ x = 0 hoặc x = 2.
 B: Đồng biến trên (−∞; 0) và (2; +∞), nghịch biến trên (0; 2). Cực đại (0; 2), cực tiểu (2; −2).
 B: y'' = 6x − 6 = 0 ⇔ x = 1, y(1) = 0: tâm đối xứng I(1; 0). Giao trục tung tại (0; 2).
-KQ: Đồ thị có dạng "lên – xuống – lên", đi qua (0; 2), (1; 0), (2; −2), đối xứng qua I(1; 0).
+KQ: Đồ thị có dạng “lên – xuống – lên”, đi qua (0; 2), (1; 0), (2; −2), đối xứng qua I(1; 0).
 VD: Khảo sát hàm số y = (x + 1)/(x − 1).
 B: D = ℝ \ {1}; y' = −2/(x − 1)² < 0: hàm số nghịch biến trên từng khoảng (−∞; 1) và (1; +∞).
 B: Tiệm cận đứng x = 1, tiệm cận ngang y = 1; tâm đối xứng I(1; 1).
@@ -258,13 +259,14 @@ TC: Biện luận đúng trường hợp 1 nghiệm và 2 nghiệm | 1
 TC: Biện luận đúng trường hợp 3 nghiệm | 1
 
 ### Bài 5. Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn
-> Đạo hàm là "tốc độ thay đổi": dùng để tính vận tốc, chi phí biên và tìm phương án tốt nhất.
+> Đạo hàm là “tốc độ thay đổi”: dùng để tính vận tốc, chi phí biên và tìm phương án tốt nhất.
 MT: Hiểu đạo hàm là tốc độ thay đổi của một đại lượng (vận tốc, gia tốc, chi phí biên, …).
 MT: Giải được bài toán tối ưu đơn giản trong thực tế bằng cách lập hàm số và tìm GTLN, GTNN.
 LT: 1. Đạo hàm và tốc độ thay đổi
 - f'(x₀) là tốc độ thay đổi tức thời của đại lượng y = f(x) tại x₀.
 - Trong vật lí: vận tốc v(t) = s'(t), gia tốc a(t) = v'(t).
 - Trong kinh tế: chi phí C(x), doanh thu R(x), lợi nhuận P(x) = R(x) − C(x); C'(x) là chi phí biên, xấp xỉ chi phí sản xuất thêm một đơn vị sản phẩm.
+HINH: chung/toi-uu.svg | Dùng đạo hàm tìm x để thể tích hộp lớn nhất: V′(x) = 0 tại x = 2
 LT: 2. Các bước giải bài toán tối ưu
 - Chọn ẩn x, đặt điều kiện cho x.
 - Biểu diễn đại lượng cần tìm thành hàm số f(x).
@@ -376,6 +378,7 @@ LT: 1. Tọa độ điểm và vectơ
 - Hệ Oxyz gồm ba trục Ox, Oy, Oz đôi một vuông góc với các vectơ đơn vị i⃗, j⃗, k⃗.
 - M(x; y; z) ⇔ OM⃗ = x·i⃗ + y·j⃗ + z·k⃗; a⃗ = (a₁; a₂; a₃) ⇔ a⃗ = a₁i⃗ + a₂j⃗ + a₃k⃗.
 - AB⃗ = (x_B − x_A; y_B − y_A; z_B − z_A).
+HINH: chung/oxyz.svg | Hệ trục tọa độ Oxyz: ba trục đôi một vuông góc
 LT: 2. Hình chiếu và đối xứng của M(x; y; z)
 - Hình chiếu lên (Oxy): (x; y; 0); lên (Oyz): (0; y; z); lên (Oxz): (x; 0; z).
 - Hình chiếu lên Ox: (x; 0; 0); lên Oy: (0; y; 0); lên Oz: (0; 0; z).
@@ -427,6 +430,7 @@ LT: 1. Biểu thức tọa độ (a⃗ = (a₁; a₂; a₃), b⃗ = (b₁; b₂;
 - a⃗ ± b⃗ = (a₁ ± b₁; a₂ ± b₂; a₃ ± b₃); k·a⃗ = (ka₁; ka₂; ka₃).
 - a⃗·b⃗ = a₁b₁ + a₂b₂ + a₃b₃; |a⃗| = √(a₁² + a₂² + a₃²).
 - cos(a⃗, b⃗) = a⃗·b⃗/(|a⃗|·|b⃗|); a⃗ ⊥ b⃗ ⇔ a₁b₁ + a₂b₂ + a₃b₃ = 0.
+HINH: chung/oxyz.svg | Hệ trục tọa độ Oxyz: ba trục đôi một vuông góc
 LT: 2. Ứng dụng
 - AB = √[(x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²].
 - Trung điểm I của AB: I((x_A + x_B)/2; (y_A + y_B)/2; (z_A + z_B)/2).
@@ -476,7 +480,7 @@ TC: Tính đúng tích vô hướng, kết luận công 13 J | 2
 ## Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm
 
 ### Bài 9. Khoảng biến thiên và khoảng tứ phân vị
-> Đo độ "trải rộng" của số liệu đã chia thành các nhóm.
+> Đo độ “trải rộng” của số liệu đã chia thành các nhóm.
 MT: Tính được khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu ghép nhóm.
 MT: Giải thích ý nghĩa và so sánh độ phân tán của hai mẫu số liệu.
 LT: 1. Khoảng biến thiên
@@ -486,7 +490,7 @@ LT: 2. Khoảng tứ phân vị
 - Tứ phân vị thứ nhất: Q₁ = u_m + [(n/4 − C)/n_m]·(u_{m+1} − u_m), trong đó [u_m; u_{m+1}) là nhóm chứa phần tử thứ n/4, n_m là tần số nhóm đó, C là tổng tần số các nhóm đứng trước.
 - Tứ phân vị thứ ba Q₃ tính tương tự với 3n/4 thay cho n/4.
 - Khoảng tứ phân vị ΔQ = Q₃ − Q₁ đo độ phân tán của nửa số liệu ở giữa, ít bị ảnh hưởng bởi giá trị bất thường.
-HINH: 12-toan/bai9-tu-phan-vi.svg | Biểu đồ tần số của mẫu ghép nhóm: khoảng tứ phân vị là độ rộng của "nửa giữa" số liệu.
+HINH: 12-toan/bai9-tu-phan-vi.svg | Biểu đồ tần số của mẫu ghép nhóm: khoảng tứ phân vị là độ rộng của “nửa giữa” số liệu.
 DB: Dạng 1. Tính khoảng biến thiên, tứ phân vị của mẫu số liệu ghép nhóm
 - Khoảng biến thiên R = đầu mút phải nhóm cuối − đầu mút trái nhóm đầu.
 - Tìm nhóm chứa Q₁, Q₃ (vị trí n/4, 3n/4), áp dụng công thức nội suy.
@@ -532,6 +536,7 @@ LT: 1. Công thức
 - Số trung bình: x̄ = (m₁x₁ + m₂x₂ + … + m_kx_k)/n.
 - Phương sai: s² = [m₁(x₁ − x̄)² + … + m_k(x_k − x̄)²]/n = (m₁x₁² + … + m_kx_k²)/n − x̄².
 - Độ lệch chuẩn: s = √s² (cùng đơn vị với số liệu).
+HINH: chung/phan-tan.svg | Phương sai, độ lệch chuẩn càng lớn thì số liệu càng phân tán
 LT: 2. Ý nghĩa
 - s càng lớn thì số liệu càng phân tán quanh số trung bình.
 - Trong đầu tư, độ lệch chuẩn của lợi nhuận càng lớn thì rủi ro càng cao.
@@ -576,6 +581,7 @@ MT: Tính được nguyên hàm của các hàm số sơ cấp cơ bản và v�
 LT: 1. Khái niệm
 - F(x) là một **nguyên hàm** của f(x) trên K nếu F'(x) = f(x) với mọi x ∈ K.
 - Nếu F là một nguyên hàm của f thì mọi nguyên hàm của f có dạng F(x) + C; viết ∫f(x)dx = F(x) + C.
+HINH: chung/nguyen-ham.svg | Các nguyên hàm của cùng một hàm số hơn kém nhau hằng số C
 LT: 2. Tính chất
 - ∫k·f(x)dx = k∫f(x)dx (k ≠ 0); ∫[f(x) ± g(x)]dx = ∫f(x)dx ± ∫g(x)dx.
 - ∫f'(x)dx = f(x) + C.
@@ -635,7 +641,7 @@ TC: Dùng điều kiện ban đầu tìm C = 5000 | 1
 TC: Tính đúng N(9) ≈ 7303 | 1
 
 ### Bài 12. Tích phân
-> Tích phân đo "tổng tích lũy": diện tích, quãng đường, lượng thay đổi.
+> Tích phân đo “tổng tích lũy”: diện tích, quãng đường, lượng thay đổi.
 MT: Nêu được định nghĩa, tính chất và ý nghĩa hình học của tích phân.
 MT: Tính được tích phân của các hàm số đơn giản, kể cả hàm chứa dấu giá trị tuyệt đối.
 LT: 1. Định nghĩa và ý nghĩa
@@ -816,6 +822,7 @@ LT: 1. Phương trình đường thẳng
 - u⃗ ≠ 0⃗ là vectơ chỉ phương (VTCP) của Δ nếu giá của u⃗ song song hoặc trùng với Δ.
 - Δ qua M₀(x₀; y₀; z₀), VTCP u⃗ = (a; b; c): phương trình tham số x = x₀ + at; y = y₀ + bt; z = z₀ + ct (t ∈ ℝ).
 - Nếu abc ≠ 0: phương trình chính tắc (x − x₀)/a = (y − y₀)/b = (z − z₀)/c.
+HINH: chung/duong-thang-oxyz.svg | Đường thẳng xác định bởi một điểm và một vectơ chỉ phương
 LT: 2. Vị trí tương đối
 - Hai đường thẳng: song song, trùng nhau, cắt nhau hoặc chéo nhau (xét hai VTCP có cùng phương không và hai đường có điểm chung không).
 - Δ ⊥ (P) ⇔ u⃗ cùng phương với n⃗; Δ ∥ (P) ⇔ u⃗·n⃗ = 0 và M₀ ∉ (P).
@@ -871,6 +878,7 @@ LT: 1. Các công thức (các góc đều thuộc [0°; 90°])
 - Hai đường thẳng có VTCP u₁⃗, u₂⃗: cos(Δ₁, Δ₂) = |u₁⃗·u₂⃗|/(|u₁⃗|·|u₂⃗|).
 - Đường thẳng (VTCP u⃗) và mặt phẳng (VTPT n⃗): sin(Δ, (P)) = |u⃗·n⃗|/(|u⃗|·|n⃗|).
 - Hai mặt phẳng có VTPT n₁⃗, n₂⃗: cos((P), (Q)) = |n₁⃗·n₂⃗|/(|n₁⃗|·|n₂⃗|).
+HINH: chung/goc-khong-gian.svg | Góc trong không gian tính qua vectơ chỉ phương u và vectơ pháp tuyến n
 DB: Dạng 1. Góc giữa hai đường thẳng
 - cos φ = |u₁·u₂| : (|u₁|·|u₂|).
 DB: Dạng 2. Góc giữa đường thẳng và mặt phẳng
@@ -920,6 +928,7 @@ MT: Xét vị trí tương đối giữa mặt cầu và mặt phẳng; vận d�
 LT: 1. Phương trình mặt cầu
 - Mặt cầu tâm I(a; b; c), bán kính R: (x − a)² + (y − b)² + (z − c)² = R².
 - Phương trình x² + y² + z² − 2ax − 2by − 2cz + d = 0 là phương trình mặt cầu ⇔ a² + b² + c² − d > 0; khi đó tâm I(a; b; c), R = √(a² + b² + c² − d).
+HINH: chung/mat-cau.svg | Mặt cầu: tập hợp các điểm cách tâm I một khoảng bằng R
 LT: 2. Mặt cầu và mặt phẳng (h = d(I, (P)))
 - h > R: không có điểm chung; h = R: tiếp xúc; h < R: cắt theo đường tròn bán kính r = √(R² − h²).
 DB: Dạng 1. Xác định tâm, bán kính mặt cầu
@@ -1022,14 +1031,14 @@ TC: Tính đúng P(kính | thể thao) = 0,4 | 1
 TC: Tính đúng P(thể thao | kính) ≈ 0,55 | 1
 
 ### Bài 19. Công thức xác suất toàn phần và công thức Bayes
-> Tính xác suất qua các trường hợp và "suy ngược" nguyên nhân từ kết quả.
+> Tính xác suất qua các trường hợp và “suy ngược” nguyên nhân từ kết quả.
 MT: Sử dụng được công thức xác suất toàn phần và công thức Bayes.
 MT: Vận dụng vào các bài toán thực tế: kiểm tra chất lượng, xét nghiệm, lọc thư rác.
 LT: 1. Công thức xác suất toàn phần
 - Với 0 < P(B) < 1: P(A) = P(B)·P(A|B) + P(B̄)·P(A|B̄).
 LT: 2. Công thức Bayes
 - P(B|A) = P(B)·P(A|B)/P(A) = P(B)·P(A|B)/[P(B)·P(A|B) + P(B̄)·P(A|B̄)] (P(A) > 0).
-- Ý nghĩa: cập nhật xác suất của "nguyên nhân" B khi đã quan sát được "kết quả" A.
+- Ý nghĩa: cập nhật xác suất của “nguyên nhân” B khi đã quan sát được “kết quả” A.
 DB: Dạng 1. Công thức xác suất toàn phần
 - Chia các trường hợp B, B̄ (hoặc B₁, …, Bₙ) phủ kín không gian mẫu.
 - P(A) = P(B)·P(A | B) + P(B̄)·P(A | B̄).
@@ -1063,7 +1072,7 @@ b) Xác suất một sản phẩm không đạt chuẩn là 0,13. | Đ
 c) Biết sản phẩm không đạt chuẩn, xác suất nó do dây chuyền 2 làm ra lớn hơn 0,5. | S
 d) Biết sản phẩm đạt chuẩn, xác suất nó do dây chuyền 1 làm ra là 0,7. | S
 E: P(đạt) = 0,7·0,9 + 0,3·0,8 = 0,63 + 0,24 = 0,87, nên P(không đạt) = 0,13. P(dc2 | không đạt) = 0,3·0,2/0,13 = 0,06/0,13 ≈ 0,46 < 0,5. P(dc1 | đạt) = 0,63/0,87 ≈ 0,72 ≠ 0,7.
-TL: Có 30% thư điện tử là thư rác. Từ "khuyến mãi" xuất hiện trong 60% thư rác và trong 5% thư thường. Một thư có chứa từ "khuyến mãi". Tính xác suất thư đó là thư rác (làm tròn đến hàng phần trăm).
+TL: Có 30% thư điện tử là thư rác. Từ “khuyến mãi” xuất hiện trong 60% thư rác và trong 5% thư thường. Một thư có chứa từ “khuyến mãi”. Tính xác suất thư đó là thư rác (làm tròn đến hàng phần trăm).
 MAU: P(có từ) = 0,3·0,6 + 0,7·0,05 = 0,18 + 0,035 = 0,215.
 MAU: P(rác | có từ) = 0,18/0,215 ≈ 0,84.
 TC: Áp dụng đúng công thức xác suất toàn phần, P = 0,215 | 1.5

@@ -9,6 +9,7 @@ MT: Nắm được: các thế hệ; chia sẻ, yêu thương.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các thế hệ
 - Gia đình có thể có **hai, ba, bốn thế hệ** cùng chung sống.
+HINH: chung/gia-dinh.svg | Ba thế hệ cùng sống trong một gia đình
 LT: 2. Chia sẻ, yêu thương
 - Các thế hệ cần **quan tâm, chăm sóc** lẫn nhau.
 LT: 3. Ghi nhớ nhanh
@@ -66,6 +67,7 @@ MT: Nắm được: nghề nghiệp và thu nhập; công việc tình nguyện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nghề nghiệp và thu nhập
 - Người lớn làm việc để có **thu nhập** nuôi gia đình và góp ích cho xã hội.
+HINH: chung/nghe-nghiep.svg | Mỗi nghề đều mang lại lợi ích cho gia đình và xã hội
 LT: 2. Công việc tình nguyện
 - Làm vì cộng đồng, **không nhận lương**: dạy học miễn phí, hiến máu.
 LT: 3. Ghi nhớ nhanh
@@ -179,6 +181,7 @@ MT: Nắm được: vì sao cần giữ sạch nhà ở?; việc em làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao cần giữ sạch nhà ở?
 - Phòng **bệnh tật**, nhà đẹp, tinh thần thoải mái.
+HINH: chung/don-dep.svg | Đồ dùng để đúng chỗ, nhà cửa gọn gàng, sạch sẽ
 LT: 2. Việc em làm
 - Quét nhà, **gấp chăn màn**, lau bàn, đổ rác.
 LT: 3. Ghi nhớ nhanh
@@ -345,6 +348,7 @@ MT: Nắm được: hoạt động trong ngày khai giảng; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hoạt động trong ngày khai giảng
 - Chào cờ, đọc **thư của Chủ tịch nước**, diễn văn, đánh trống khai trường.
+HINH: chung/khai-giang.svg | Tiếng trống khai trường mở đầu năm học mới
 LT: 2. Ý nghĩa
 - Mở đầu **năm học mới**, thêm yêu trường lớp.
 LT: 3. Ghi nhớ nhanh
@@ -400,6 +404,7 @@ MT: Nắm được: ngày hội đọc sách; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ngày hội đọc sách
 - Cùng **đọc, trao đổi, giới thiệu** sách hay.
+HINH: chung/hoc-bai.svg | Ngồi đúng tư thế, đủ ánh sáng, học theo thời gian biểu
 LT: 2. Ý nghĩa
 - Hình thành **thói quen đọc sách**, mở rộng hiểu biết.
 LT: 3. Ghi nhớ nhanh
@@ -455,6 +460,7 @@ MT: Nắm được: tình huống nguy hiểm; cách phòng tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tình huống nguy hiểm
 - **Leo trèo, xô đẩy**, chơi vật sắc nhọn, đuổi bắt trên cầu thang.
+HINH: chung/san-truong.svg | Sân trường giờ ra chơi: nhảy dây, đá bóng và chào cờ mỗi sáng thứ hai
 LT: 2. Cách phòng tránh
 - Chơi trò phù hợp, **tuân thủ hướng dẫn** của thầy cô.
 LT: 3. Ghi nhớ nhanh
@@ -585,6 +591,7 @@ LT: 4. Giữ vệ sinh trường học
 - **Găng tay, khẩu trang**: dùng khi dọn vệ sinh.
 - **Phân loại**: giấy, nhựa, rác hữu cơ.
 - **Tưới cây**: cho trường xanh.
+HINH: chung/lop-hoc.svg | Cô giáo giảng bài, các bạn chăm chú nghe và giơ tay phát biểu
 DB: Dạng 1. Chào đón ngày khai giảng
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -667,6 +674,7 @@ MT: Nắm được: hàng hóa cần thiết; cách mua bán.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hàng hóa cần thiết
 - Phục vụ **ăn, mặc, học tập, chữa bệnh** hằng ngày.
+HINH: chung/mua-ban.svg | Xem giá, chọn hàng rồi trả tiền
 LT: 2. Cách mua bán
 - Chợ, siêu thị, trung tâm thương mại, cửa hàng, **trực tuyến**.
 LT: 3. Ghi nhớ nhanh
@@ -778,6 +786,7 @@ MT: Nắm được: các loại đường giao thông; tiện ích và biển b�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các loại đường giao thông
 - **Đường bộ, đường sắt, đường thủy, đường hàng không**.
+HINH: chung/giao-thong.svg | Qua đường ở vạch kẻ, khi đèn dành cho người đi bộ màu xanh, có người lớn dắt
 LT: 2. Tiện ích và biển báo
 - Giúp **đi lại, vận chuyển hàng hóa**. Biển tròn viền đỏ: **cấm**; tam giác nền vàng: **nguy hiểm**; nền xanh: **chỉ dẫn, hiệu lệnh**.
 LT: 3. Ghi nhớ nhanh
@@ -835,6 +844,7 @@ MT: Nắm được: quy định khi đi các phương tiện; tuân thủ luật
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy định khi đi các phương tiện
 - Lên, xuống khi xe **dừng hẳn**, ngồi ngay ngắn.
+HINH: chung/giao-thong.svg | Qua đường ở vạch kẻ, khi đèn dành cho người đi bộ màu xanh, có người lớn dắt
 LT: 2. Tuân thủ luật giao thông
 - Nhắc nhở bạn bè, người thân **cùng thực hiện**.
 LT: 3. Ghi nhớ nhanh
@@ -997,6 +1007,7 @@ MT: Nắm được: vẻ đẹp quê hương; địa chỉ quê hương.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vẻ đẹp quê hương
 - Đẹp ở **thiên nhiên** và **con người**.
+HINH: chung/lang-que.svg | Quê em: nhà cửa, ruộng lúa, dòng sông và bà con nông dân
 LT: 2. Địa chỉ quê hương
 - Em nhớ tên **thôn (tổ dân phố), xã (phường), tỉnh (thành phố)**.
 LT: 3. Ghi nhớ nhanh
@@ -1052,6 +1063,7 @@ MT: Nắm được: thể hiện tình yêu quê hương; việc nên tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thể hiện tình yêu quê hương
 - Chăm sóc, **bảo vệ thiên nhiên**, kính trọng, biết ơn người có công.
+HINH: chung/lang-que.svg | Quê em: nhà cửa, ruộng lúa, dòng sông và bà con nông dân
 LT: 2. Việc nên tránh
 - Phá hoại **di tích**, chê bai quê hương.
 LT: 3. Ghi nhớ nhanh
@@ -1108,6 +1120,7 @@ MT: Nắm được: vì sao kính trọng thầy cô?; việc em làm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao kính trọng thầy cô?
 - Thầy cô **dạy chữ, dạy điều hay**, yêu thương học sinh.
+HINH: chung/lop-hoc.svg | Cô giáo giảng bài, các bạn chăm chú nghe và giơ tay phát biểu
 LT: 2. Việc em làm
 - Học chăm, lễ phép, **hỏi thăm** khi thầy cô ốm.
 LT: 3. Ghi nhớ nhanh
@@ -1163,6 +1176,7 @@ MT: Nắm được: yêu quý bạn bè; vì sao?.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Yêu quý bạn bè
 - **Quan tâm, giúp đỡ**, tôn trọng bạn.
+HINH: chung/ghep-suc.svg | Bạn bè giúp nhau thì việc khó cũng thành dễ
 LT: 2. Vì sao?
 - Bạn bè giúp ta **vui hơn, học tốt hơn**.
 LT: 3. Ghi nhớ nhanh
@@ -1219,6 +1233,7 @@ MT: Nắm được: vì sao quý trọng thời gian?; cách sử dụng hợp l
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao quý trọng thời gian?
 - Thời gian **đã qua không lấy lại được**.
+HINH: chung/hoc-bai.svg | Ngồi đúng tư thế, đủ ánh sáng, học theo thời gian biểu
 LT: 2. Cách sử dụng hợp lí
 - Làm việc **theo thời gian biểu**, việc hôm nay chớ để ngày mai.
 LT: 3. Ghi nhớ nhanh
@@ -1330,6 +1345,7 @@ MT: Nắm được: bảo quản đồ dùng cá nhân; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Bảo quản đồ dùng cá nhân
 - Sắp xếp **ngăn nắp**, giữ sạch, dùng cẩn thận.
+HINH: chung/don-dep.svg | Đồ dùng để đúng chỗ, nhà cửa gọn gàng, sạch sẽ
 LT: 2. Ý nghĩa
 - **Bền đẹp**, tiết kiệm tiền của bố mẹ.
 LT: 3. Ghi nhớ nhanh
@@ -1385,6 +1401,7 @@ MT: Nắm được: bảo quản đồ dùng gia đình; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Bảo quản đồ dùng gia đình
 - Dùng **đúng cách**, nhẹ nhàng.
+HINH: chung/don-dep.svg | Đồ dùng để đúng chỗ, nhà cửa gọn gàng, sạch sẽ
 LT: 2. Ý nghĩa
 - Đồ bền, **an toàn**, tiết kiệm.
 LT: 3. Ghi nhớ nhanh
@@ -1441,6 +1458,7 @@ MT: Nắm được: cảm xúc tích cực và tiêu cực; ảnh hưởng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cảm xúc tích cực và tiêu cực
 - **Tích cực**: vui, hào hứng, tự tin. **Tiêu cực**: buồn, giận, lo lắng. Ai cũng có những cảm xúc ấy, đó là điều **bình thường**.
+HINH: chung/cam-xuc.svg | Cảm xúc nào cũng bình thường, quan trọng là cách em thể hiện
 LT: 2. Ảnh hưởng
 - Cảm xúc tích cực giúp em **khỏe, học tốt**.
 LT: 3. Ghi nhớ nhanh
@@ -1555,6 +1573,7 @@ MT: Nắm được: khi nào cần hỗ trợ?; cách tìm hỗ trợ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khi nào cần hỗ trợ?
 - Khi **đau ốm, có cháy, người lạ gõ cửa**, bị thương.
+HINH: chung/goi-giup-do.svg | Gặp khó khăn, em hãy nói ngay với người lớn đáng tin cậy
 LT: 2. Cách tìm hỗ trợ
 - Gọi điện, gọi to, nói **rõ tên, địa chỉ, sự việc**.
 LT: 3. Ghi nhớ nhanh
@@ -1613,6 +1632,7 @@ MT: Nắm được: tình huống cần hỗ trợ; cách tìm hỗ trợ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tình huống cần hỗ trợ
 - Bị **bắt nạt**, bị đau, mất đồ, không hiểu bài.
+HINH: chung/goi-giup-do.svg | Gặp khó khăn, em hãy nói ngay với người lớn đáng tin cậy
 LT: 2. Cách tìm hỗ trợ
 - **Bình tĩnh**, nói rõ việc cần giúp, cảm ơn khi được giúp.
 LT: 3. Ghi nhớ nhanh
@@ -1723,6 +1743,7 @@ MT: Nắm được: quy định nơi công cộng; biển hiệu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy định nơi công cộng
 - Để mọi người **an toàn, văn minh, thoải mái**.
+HINH: chung/noi-cong-cong.svg | Tuân thủ quy định nơi công cộng: văn minh, lịch sự
 LT: 2. Biển hiệu
 - Đọc và làm theo **biển báo**: cấm hút thuốc, đi nhẹ nói khẽ, cấm hái hoa.
 LT: 3. Ghi nhớ nhanh
@@ -1780,6 +1801,7 @@ MT: Nắm được: tuân thủ quy định; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tuân thủ quy định
 - Thực hiện **tự giác**, kể cả khi không ai nhìn thấy.
+HINH: chung/noi-cong-cong.svg | Tuân thủ quy định nơi công cộng: văn minh, lịch sự
 LT: 2. Ý nghĩa
 - Môi trường **sạch đẹp**, mọi người vui vẻ.
 LT: 3. Ghi nhớ nhanh

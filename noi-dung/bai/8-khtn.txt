@@ -89,7 +89,7 @@ DB: Dạng 1. Phân biệt biến đổi vật lí – biến đổi hóa học
 - Chỉ đổi trạng thái, hình dạng, kích thước → vật lí; có chất mới → hóa học.
 DB: Dạng 2. Xác định chất phản ứng, sản phẩm và viết sơ đồ chữ
 - Chất có lúc đầu và bị mất đi là chất phản ứng; chất mới sinh ra là sản phẩm.
-- Viết: tên chất phản ứng → tên sản phẩm (nối các chất bằng dấu "+").
+- Viết: tên chất phản ứng → tên sản phẩm (nối các chất bằng dấu “+”).
 DB: Dạng 3. Nhận biết phản ứng xảy ra qua dấu hiệu
 - Quan sát màu sắc, khí thoát ra, kết tủa, nhiệt, ánh sáng.
 - Kết luận phản ứng có xảy ra và tỏa hay thu nhiệt.
@@ -147,6 +147,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Mol và khối lượng mol
 - **1 mol** chứa **6,022·10²³** hạt (số Avogadro). Khối lượng mol (g/mol) có **trị số bằng** khối lượng nguyên tử, phân tử (amu).
 - **n = m/M ; m = n·M**.
+HINH: chung/mol.svg | Một mol chất nào cũng chứa cùng số hạt nhưng khối lượng khác nhau
 LT: 2. Thể tích mol và tỉ khối của chất khí
 - Ở điều kiện chuẩn (25°C, 1 bar), 1 mol khí bất kì chiếm **24,79 lít**: **V = n·24,79**.
 - **d(A/B) = M_A/M_B**; so với không khí: **d = M_A/29**.
@@ -212,6 +213,7 @@ MT: Nắm được: dung dịch, độ tan; nồng độ dung dịch.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dung dịch, độ tan
 - **S = m(chất tan)·100/m(nước)**. Đa số chất rắn tan nhiều hơn khi nhiệt độ tăng.
+HINH: chung/dung-dich.svg | Cùng thể tích dung dịch, càng nhiều chất tan thì nồng độ càng lớn
 LT: 2. Nồng độ dung dịch
 - **C% = m(ct)/m(dd)·100%**; **C_M = n/V** (mol/L, kí hiệu M). m(dd) = m(ct) + m(dm).
 LT: 3. Ghi nhớ nhanh
@@ -411,6 +413,7 @@ MT: Nắm được: khái niệm; các yếu tố ảnh hưởng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - So sánh tốc độ qua **thời gian** phản ứng hoặc **lượng chất** phản ứng, tạo thành trong một khoảng thời gian.
+HINH: chung/toc-do-phan-ung.svg | Yếu tố làm tăng tốc độ: diện tích tiếp xúc, nhiệt độ, nồng độ, chất xúc tác
 LT: 2. Các yếu tố ảnh hưởng
 - **Nồng độ, nhiệt độ, diện tích bề mặt tiếp xúc, chất xúc tác**.
 LT: 3. Ghi nhớ nhanh
@@ -538,6 +541,7 @@ MT: Nắm được: khái niệm và tính chất; thang pH.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm và tính chất
 - Base tan (kiềm) và base không tan (Cu(OH)₂, Fe(OH)₃). Base tác dụng với acid tạo **muối và nước**: NaOH + HCl → NaCl + H₂O.
+HINH: chung/ph.svg | Thang pH cho biết độ acid, base của dung dịch
 LT: 2. Thang pH
 - Từ **0 đến 14**: pH < 7 acid; pH = 7 trung tính; pH > 7 base. pH càng nhỏ, độ acid càng mạnh.
 LT: 3. Ghi nhớ nhanh
@@ -600,6 +604,7 @@ MT: Nắm được: khái niệm, phân loại; tính chất hóa học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, phân loại
 - Oxide tạo từ **kim loại** hoặc **phi kim** với oxygen. Gọi tên: tên nguyên tố (hóa trị) + oxide: Fe₂O₃ – iron(III) oxide.
+HINH: chung/oxide.svg | Bốn loại oxide theo tính chất hóa học
 LT: 2. Tính chất hóa học
 - CO₂ + Ca(OH)₂ → **CaCO₃** + H₂O (làm đục nước vôi trong). CuO + H₂SO₄ → CuSO₄ + H₂O.
 LT: 3. Ghi nhớ nhanh
@@ -660,6 +665,7 @@ MT: Nắm được: khái niệm, tên gọi, tính tan; tính chất và điề
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, tên gọi, tính tan
 - Tên muối = tên kim loại (hóa trị) + tên gốc acid: Na₂SO₄ – sodium sulfate. Muối của Na, K, muối nitrate **đều tan**.
+HINH: chung/muoi.svg | Muối tác dụng với kim loại, với muối khác, với acid, với dung dịch base
 LT: 2. Tính chất và điều chế
 - Fe + CuSO₄ → FeSO₄ + **Cu**; BaCl₂ + Na₂SO₄ → **BaSO₄**↓ + 2NaCl; CaCO₃ + 2HCl → CaCl₂ + H₂O + **CO₂**↑.
 LT: 3. Ghi nhớ nhanh
@@ -718,6 +724,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Vai trò và các loại phân bón
 - Nguyên tố **đa lượng**: N, P, K; trung lượng: Ca, Mg, S; vi lượng: Zn, Cu, Mn, B…
 - Phân đạm: urea (NH₂)₂CO, NH₄NO₃; lân: superphosphate; kali: KCl.
+HINH: chung/phan-bon.svg | Ba nguyên tố dinh dưỡng chính của cây trồng: N, P, K
 LT: 2. Sử dụng hợp lí
 - Bón thừa gây **ô nhiễm đất, nước**, tồn dư nitrate trong nông sản. Tăng dùng phân hữu cơ, vi sinh.
 LT: 3. Ghi nhớ nhanh
@@ -776,6 +783,7 @@ MT: Nắm được: khái niệm; đơn vị.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - **D = m/V**; suy ra m = D·V, V = m/D. Trọng lượng riêng d = P/V = 10D.
+HINH: chung/khoi-luong-rieng.svg | Khối lượng riêng cho biết khối lượng của một đơn vị thể tích chất đó
 LT: 2. Đơn vị
 - 1 g/cm³ = 1 g/mL = **1 000 kg/m³**.
 LT: 3. Ghi nhớ nhanh
@@ -901,6 +909,7 @@ MT: Nắm được: áp lực và áp suất; tăng, giảm áp suất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Áp lực và áp suất
 - **p = F/S** (F: N; S: m²; p: Pa).
+HINH: chung/ap-suat.svg | Cùng áp lực, diện tích bị ép càng nhỏ thì áp suất càng lớn
 LT: 2. Tăng, giảm áp suất
 - Tăng áp suất: lưỡi dao mỏng, mũi đinh nhọn. Giảm áp suất: đường ray đặt trên tà vẹt, bánh xích.
 LT: 3. Ghi nhớ nhanh
@@ -966,6 +975,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Áp suất chất lỏng
 - Ở **cùng độ sâu**, áp suất bằng nhau; càng **sâu** áp suất càng lớn.
 - Máy thủy lực: **F₂/F₁ = S₂/S₁**.
+HINH: chung/ap-suat-long.svg | Áp suất chất lỏng tăng theo độ sâu và tác dụng theo mọi hướng
 LT: 2. Áp suất khí quyển
 - Ứng dụng: giác mút, bình xịt, tàu đệm khí. Khi lên cao nhanh bị **ù tai** do chênh lệch áp suất.
 LT: 3. Ghi nhớ nhanh
@@ -1100,6 +1110,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Lực làm quay vật
 - Lực tác dụng làm **quay** cánh cửa quanh bản lề, bánh xe quanh trục.
 - Lực có giá **đi qua trục quay** hoặc **song song** với trục thì không làm quay vật.
+HINH: chung/moment.svg | Đòn bẩy cân bằng khi tổng moment làm quay hai chiều bằng nhau
 LT: 2. Moment lực
 - Lực càng **lớn**, giá của lực càng **xa** trục quay thì tác dụng làm quay (moment lực) càng lớn.
 LT: 3. Ghi nhớ nhanh
@@ -1219,6 +1230,7 @@ MT: Nắm được: sự nhiễm điện do cọ xát; vật dẫn điện, vậ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự nhiễm điện do cọ xát
 - Vật nhận thêm electron **nhiễm điện âm**, vật mất bớt electron **nhiễm điện dương**.
+HINH: chung/nhiem-dien.svg | Vật nhiễm điện do cọ xát có thể hút các vật nhẹ
 LT: 2. Vật dẫn điện, vật cách điện và hiện tượng liên quan
 - Sét là sự **phóng điện** giữa đám mây với đám mây hoặc mặt đất. Xe chở xăng có **dây xích** kéo lê để truyền điện tích xuống đất.
 LT: 3. Ghi nhớ nhanh
@@ -1276,6 +1288,7 @@ MT: Nắm được: dòng điện, nguồn điện; vật dẫn điện và vậ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dòng điện, nguồn điện
 - Nguồn điện: pin, ắc quy, pin mặt trời, máy phát điện; có **cực dương (+)** và **cực âm (−)**.
+HINH: chung/mach-dien.svg | Mạch điện kín thì có dòng điện chạy qua, đèn sáng
 LT: 2. Vật dẫn điện và vật cách điện
 - Vật dẫn điện có **hạt mang điện tự do**; vật cách điện hầu như không có.
 LT: 3. Ghi nhớ nhanh
@@ -1393,6 +1406,7 @@ MT: Nắm được: tác dụng nhiệt và phát sáng; tác dụng hóa học 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tác dụng nhiệt và phát sáng
 - Dòng điện đi qua mọi vật dẫn thông thường đều làm vật **nóng lên**. Đèn LED phát sáng khi dòng điện đi qua theo **một chiều**.
+HINH: chung/tac-dung-dong-dien.svg | Năm tác dụng của dòng điện và ứng dụng
 LT: 2. Tác dụng hóa học và sinh lí
 - Dòng điện qua dung dịch CuSO₄ làm **đồng bám** vào cực âm. Dòng điện qua người gây **co cơ, tê liệt, tim ngừng đập** – phải cẩn thận.
 LT: 3. Ghi nhớ nhanh
@@ -1448,6 +1462,7 @@ MT: Nắm được: cường độ dòng điện; hiệu điện thế.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cường độ dòng điện
 - Kí hiệu **I**, đơn vị **A, mA**. Ampe kế mắc **nối tiếp**, cực (+) của ampe kế nối về phía cực (+) của nguồn.
+HINH: chung/do-dien.svg | Đo cường độ dòng điện bằng ampe kế, đo hiệu điện thế bằng vôn kế
 LT: 2. Hiệu điện thế
 - Kí hiệu **U**, đơn vị **V, mV, kV**. Vôn kế mắc **song song**. Số vôn ghi trên dụng cụ là hiệu điện thế **định mức**.
 LT: 3. Ghi nhớ nhanh
@@ -1570,6 +1585,7 @@ MT: Nắm được: năng lượng nhiệt; nội năng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Năng lượng nhiệt
 - Chuyển động của các phân tử gọi là **chuyển động nhiệt**. Vật nóng lên khi các phân tử chuyển động nhanh hơn.
+HINH: chung/noi-nang.svg | Nội năng = tổng động năng và thế năng của các phân tử cấu tạo nên vật
 LT: 2. Nội năng
 - Khi vật được **làm nóng**, nội năng tăng; làm lạnh, nội năng giảm.
 LT: 3. Ghi nhớ nhanh
@@ -1688,6 +1704,7 @@ MT: Nắm được: dẫn nhiệt và đối lưu; bức xạ nhiệt và hiệu
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dẫn nhiệt và đối lưu
 - Dẫn nhiệt chủ yếu ở **chất rắn**; đối lưu chủ yếu ở **chất lỏng, chất khí**.
+HINH: chung/dan-nhiet.svg | Ba cách truyền nhiệt: dẫn nhiệt, đối lưu, bức xạ nhiệt
 LT: 2. Bức xạ nhiệt và hiệu ứng nhà kính
 - Vật **sẫm màu, xù xì** hấp thụ bức xạ nhiệt tốt; vật **sáng, nhẵn** phản xạ tốt.
 LT: 3. Ghi nhớ nhanh
@@ -1746,6 +1763,7 @@ MT: Nắm được: sự nở vì nhiệt của các chất; công dụng và t�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự nở vì nhiệt của các chất
 - **Khí > lỏng > rắn**. Nước có đặc điểm riêng: từ 0°C đến 4°C nước **co lại** khi nóng lên.
+HINH: chung/no-vi-nhiet.svg | Hầu hết các chất nở ra khi nóng lên, co lại khi lạnh đi
 LT: 2. Công dụng và tác hại
 - Công dụng: nhiệt kế, băng kép, khinh khí cầu. Tác hại: đường ray cong, cốc thủy tinh dày nứt khi rót nước sôi.
 LT: 3. Ghi nhớ nhanh
@@ -1807,6 +1825,7 @@ MT: Nắm được: các phần của cơ thể; vai trò và sự phối hợp.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các phần của cơ thể
 - Cơ thể gồm **đầu, cổ, thân, chi**; các cơ quan tập hợp thành **hệ cơ quan**: vận động, tuần hoàn, hô hấp, tiêu hóa, bài tiết, thần kinh, nội tiết, sinh dục, da và giác quan.
+HINH: chung/co-the-nguoi.svg | Các hệ cơ quan phối hợp hoạt động thành một thể thống nhất
 LT: 2. Vai trò và sự phối hợp
 - Các hệ cơ quan hoạt động **thống nhất** dưới sự điều khiển của hệ **thần kinh và nội tiết**.
 LT: 3. Ghi nhớ nhanh
@@ -1932,6 +1951,7 @@ MT: Nắm được: hệ tiêu hóa ở người; dinh dưỡng và an toàn th�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hệ tiêu hóa ở người
 - Ống tiêu hóa: miệng → thực quản → dạ dày → ruột non → ruột già → hậu môn. Tuyến tiêu hóa: nước bọt, vị, gan, tụy, ruột.
+HINH: chung/tieu-hoa.svg | Ăn chậm, nhai kĩ, không chạy nhảy ngay sau khi ăn
 LT: 2. Dinh dưỡng và an toàn thực phẩm
 - Chế độ dinh dưỡng phụ thuộc **độ tuổi, giới tính, lao động, sức khỏe**. Ăn đa dạng, cân đối, ăn chín uống sôi.
 LT: 3. Ghi nhớ nhanh
@@ -2185,8 +2205,10 @@ MT: Nắm được: khái niệm môi trường trong; cân bằng môi trườn
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm môi trường trong
 - Môi trường trong thường xuyên liên hệ với môi trường ngoài qua da, hệ tiêu hóa, hô hấp, bài tiết.
+HINH: chung/noi-moi.svg | Môi trường trong được duy trì ổn định: nhiệt độ, pH, đường huyết…
 LT: 2. Cân bằng môi trường trong
 - Mất cân bằng (đường huyết, acid uric, muối…) gây **bệnh**. Đọc **kết quả xét nghiệm** và so với khoảng tham chiếu để theo dõi sức khỏe.
+HINH: chung/bai-tiet.svg | Thận lọc chất thải từ máu tạo thành nước tiểu
 LT: 3. Ghi nhớ nhanh
 - **Môi trường trong**: gồm máu, nước mô và bạch huyết.
 - **Cân bằng môi trường trong**: duy trì ổn định các điều kiện vật lí, hóa học.
@@ -2307,6 +2329,7 @@ MT: Nắm được: các tuyến nội tiết; một số bệnh và cách phòn
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các tuyến nội tiết
 - Tuyến yên, tuyến giáp, tuyến cận giáp, tuyến ức, tuyến trên thận, tuyến tụy, tuyến sinh dục (tinh hoàn, buồng trứng).
+HINH: chung/noi-tiet.svg | Tuyến nội tiết tiết hormone đi theo máu đến cơ quan đích
 LT: 2. Một số bệnh và cách phòng tránh
 - **Đái tháo đường**: hạn chế đường, vận động. **Bướu cổ**: dùng muối **iodine**. Khám sức khỏe định kì.
 LT: 3. Ghi nhớ nhanh
@@ -2431,6 +2454,7 @@ MT: Nắm được: hệ sinh dục; sinh sản và bảo vệ sức khỏe sinh
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hệ sinh dục
 - Chức năng: duy trì nòi giống. Tử cung là nơi **nuôi dưỡng** phôi thai (khoảng 9 tháng).
+HINH: chung/sinh-san-nguoi.svg | Trứng và tinh trùng kết hợp thành hợp tử, phát triển thành thai nhi
 LT: 2. Sinh sản và bảo vệ sức khỏe sinh sản
 - Bệnh lây qua đường tình dục: HIV/AIDS, giang mai, lậu, sùi mào gà. **Mang thai ở tuổi vị thành niên** gây nhiều nguy cơ cho mẹ và con.
 LT: 3. Ghi nhớ nhanh
@@ -2550,6 +2574,7 @@ MT: Nắm được: khái niệm; các đặc trưng cơ bản.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - Các cá thể có quan hệ **hỗ trợ** (chống kẻ thù, giữ ấm) và **cạnh tranh** (thức ăn, nơi ở).
+HINH: chung/quan-the.svg | Quần thể sinh vật: đàn hươu cùng sống trong một khu rừng
 LT: 2. Các đặc trưng cơ bản
 - Kích thước, **mật độ** (quan trọng), tỉ lệ giới tính, nhóm tuổi, kiểu phân bố.
 LT: 3. Ghi nhớ nhanh
@@ -2611,6 +2636,7 @@ MT: Nắm được: khái niệm; một số đặc trưng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - Các quần thể trong quần xã có quan hệ **gắn bó** với nhau (hỗ trợ, đối địch).
+HINH: chung/quan-xa.svg | Quần xã: nhiều quần thể khác loài cùng sống và tác động lẫn nhau
 LT: 2. Một số đặc trưng
 - **Thành phần loài**: độ đa dạng, loài ưu thế, loài đặc trưng. Bảo vệ đa dạng sinh học: bảo vệ rừng, cấm săn bắt, lập khu bảo tồn.
 LT: 3. Ghi nhớ nhanh
@@ -2733,6 +2759,7 @@ MT: Nắm được: sinh quyển; các khu sinh học chủ yếu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sinh quyển
 - Gồm lớp đất (địa quyển), nước (thủy quyển), không khí (khí quyển) có sinh vật.
+HINH: chung/sinh-quyen.svg | Sinh quyển: toàn bộ sinh vật và phần Trái Đất có sinh vật sinh sống
 LT: 2. Các khu sinh học chủ yếu
 - Mỗi khu có **khí hậu và sinh vật đặc trưng**. Việt Nam có **rừng mưa nhiệt đới**.
 LT: 3. Ghi nhớ nhanh
@@ -2790,6 +2817,7 @@ MT: Nắm được: khái niệm; nguyên nhân mất cân bằng và biện ph�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - Biểu hiện: cân bằng **quần thể**, **khống chế sinh học** trong quần xã, cân bằng **hệ sinh thái**.
+HINH: chung/can-bang-tu-nhien.svg | Số lượng cá thể dao động quanh mức cân bằng nhờ khống chế sinh học
 LT: 2. Nguyên nhân mất cân bằng và biện pháp
 - Nguyên nhân chủ yếu do **con người**. Biện pháp: bảo vệ đa dạng sinh học, kiểm soát loài ngoại lai xâm hại, khai thác hợp lí.
 LT: 3. Ghi nhớ nhanh
@@ -2847,6 +2875,7 @@ MT: Nắm được: tác động của con người; biện pháp bảo vệ mô
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tác động của con người
 - Từ thời nguyên thủy đến công nghiệp hóa, tác động ngày càng **mạnh**. Hậu quả: suy giảm đa dạng sinh học, ô nhiễm, thiên tai.
+HINH: chung/bao-ve-moi-truong.svg | Việc nhỏ mỗi ngày: trồng cây, tiết kiệm nước, phân loại rác
 LT: 2. Biện pháp bảo vệ môi trường
 - Xử lí chất thải, dùng **năng lượng sạch**, trồng rừng, giảm nhựa một lần, tuyên truyền. Thích ứng với biến đổi khí hậu: đê biển, giống cây chịu mặn, chịu hạn.
 LT: 3. Ghi nhớ nhanh

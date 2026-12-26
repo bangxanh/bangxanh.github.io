@@ -8,6 +8,7 @@ MT: Nắm được: thành phần của đất; vai trò với cây trồng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thành phần của đất
 - Đất gồm **chất khoáng, mùn, không khí, nước** và một số thành phần khác.
+HINH: chung/dat-xoi-mon.svg | Trồng cây, phủ xanh đồi trọc để chống xói mòn đất
 LT: 2. Vai trò với cây trồng
 - Đất **giữ cho cây đứng vững**, cung cấp **chất dinh dưỡng, nước, không khí** cho cây.
 - Đất nhiều mùn thì tơi xốp, cây tốt.
@@ -67,6 +68,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Nguyên nhân và tác hại
 - **Ô nhiễm**: chất thải, thuốc trừ sâu, phân hóa học dùng quá mức → hại cây, người.
 - **Xói mòn**: mưa lớn, gió, dốc, chặt phá rừng → đất bạc màu, sạt lở.
+HINH: chung/dat-xoi-mon.svg | Trồng cây, phủ xanh đồi trọc để chống xói mòn đất
 LT: 2. Biện pháp bảo vệ
 - Thu gom, xử lí rác; dùng phân hữu cơ; trồng rừng, làm ruộng bậc thang, trồng cây chắn gió.
 LT: 3. Ghi nhớ nhanh
@@ -188,6 +190,7 @@ MT: Nắm được: ba trạng thái của chất; sự biến đổi trạng th
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ba trạng thái của chất
 - **Rắn** (đá, sắt), **lỏng** (nước, dầu), **khí** (ô-xi, ni-tơ).
+HINH: chung/nuoc-ba-the.svg | Chấm xanh mô tả các hạt: sát nhau – trượt trên nhau – chuyển động tự do
 LT: 2. Sự biến đổi trạng thái
 - Khi **nhiệt độ thay đổi**, chất có thể chuyển từ trạng thái này sang trạng thái khác: nến, bơ nóng chảy khi đun; nước đông đặc khi làm lạnh.
 LT: 3. Ghi nhớ nhanh
@@ -245,6 +248,7 @@ MT: Nắm được: sự biến đổi hóa học; phân biệt.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự biến đổi hóa học
 - Là sự biến đổi **từ chất này thành chất khác** có tính chất khác hẳn: đốt giấy, sắt gỉ, thức ăn ôi thiu, nướng bánh.
+HINH: chung/bien-doi-chat.svg | Biến đổi hóa học: chất ban đầu biến đổi thành chất khác
 LT: 2. Phân biệt
 - Xé giấy, hòa đường, nước đá tan **không** phải biến đổi hóa học vì **chất không đổi**.
 LT: 3. Ghi nhớ nhanh
@@ -418,6 +422,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Vai trò của năng lượng
 - Mọi vật muốn **biến đổi, hoạt động** đều cần được cung cấp **năng lượng**.
 - Nguồn năng lượng: thức ăn, Mặt Trời, gió, nước chảy, chất đốt, pin, điện.
+HINH: chung/nang-luong-sach.svg | Năng lượng tái tạo: pin mặt trời, tua-bin gió, nhà máy thủy điện
 LT: 2. Ghi nhớ nhanh
 - **Năng lượng thức ăn**: giúp người, động vật hoạt động.
 - **Năng lượng điện**: thắp sáng, chạy máy.
@@ -661,6 +666,7 @@ MT: Nắm được: sử dụng trong cuộc sống; năng lượng sạch.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sử dụng trong cuộc sống
 - **Mặt trời**: phơi thóc, làm muối, pin mặt trời, bình nước nóng. **Gió**: rê thóc, diều, điện gió. **Nước chảy**: bè gỗ xuôi dòng, bánh xe nước, thủy điện.
+HINH: chung/nang-luong-sach.svg | Năng lượng tái tạo: pin mặt trời, tua-bin gió, nhà máy thủy điện
 LT: 2. Năng lượng sạch
 - Không tạo khói bụi, **tái tạo** được, nên được khuyến khích sử dụng.
 LT: 3. Ghi nhớ nhanh
@@ -961,6 +967,7 @@ MT: Nắm được: sinh sản của động vật; hai hình thức.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sinh sản của động vật
 - Đa số động vật có **con đực** và **con cái**. Tinh trùng kết hợp với trứng tạo **hợp tử** (sự thụ tinh), hợp tử phát triển thành phôi rồi thành con non.
+HINH: chung/sinh-san-dong-vat.svg | Động vật đẻ trứng hoặc đẻ con để duy trì nòi giống
 LT: 2. Hai hình thức
 - **Đẻ trứng**: phôi phát triển trong trứng. **Đẻ con**: phôi phát triển trong bụng mẹ, con non bú sữa mẹ (thú).
 LT: 3. Ghi nhớ nhanh
@@ -1315,6 +1322,7 @@ MT: Nắm được: một số bệnh do vi khuẩn; cách phòng tránh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Một số bệnh do vi khuẩn
 - **Tả, lao, sâu răng, uốn ván…** lây qua đường tiêu hóa, hô hấp hoặc vết thương.
+HINH: chung/vi-khuan.svg | Sáu việc làm giúp phòng bệnh do vi khuẩn, vi sinh vật gây ra
 LT: 2. Cách phòng tránh
 - Giữ vệ sinh cá nhân, môi trường; ăn chín uống sôi; **tiêm chủng** đầy đủ; đánh răng hai lần mỗi ngày; đi khám khi có dấu hiệu bệnh.
 LT: 3. Ghi nhớ nhanh
@@ -1601,6 +1609,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Phân biệt
 - **Đặc điểm sinh học**: nam có tinh trùng, nữ mang thai, sinh con, cho con bú.
 - **Đặc điểm xã hội**: tính cách, sở thích, nghề nghiệp, trang phục, cách làm việc nhà – cả nam và nữ đều có thể có.
+HINH: chung/nam-nu.svg | Nam và nữ khác nhau về giới tính nhưng bình đẳng với nhau
 LT: 2. Tôn trọng bạn cùng giới và khác giới
 - Không trêu chọc, không phân biệt; giúp đỡ nhau trong học tập, sinh hoạt.
 LT: 3. Ghi nhớ nhanh
@@ -1656,6 +1665,7 @@ MT: Nắm được: thay đổi ở tuổi dậy thì; chăm sóc sức khỏe.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thay đổi ở tuổi dậy thì
 - Cơ thể **cao nhanh, nặng hơn**, da tiết nhiều mồ hôi, dầu; cơ quan sinh dục phát triển; tâm lí dễ vui buồn. Đây là thay đổi **bình thường**.
+HINH: chung/day-thi.svg | Thay đổi ở tuổi dậy thì là bình thường, mỗi người một thời điểm khác nhau
 LT: 2. Chăm sóc sức khỏe
 - Giữ vệ sinh cơ thể, nhất là cơ quan sinh dục; ăn đủ chất; tập thể thao; ngủ đủ; tránh thuốc lá, rượu bia; trao đổi với bố mẹ, thầy cô.
 LT: 3. Ghi nhớ nhanh
@@ -1806,6 +1816,7 @@ LT: 4. Chăm sóc sức khỏe tuổi dậy thì
 - **Ăn uống**: đủ chất, hạn chế đồ ngọt, nước có ga.
 - **Vận động, ngủ đủ**: giúp cao lớn.
 - **Tâm lí**: chia sẻ khi lo lắng, buồn vui thất thường.
+HINH: chung/day-thi.svg | Thay đổi ở tuổi dậy thì là bình thường, mỗi người một thời điểm khác nhau
 LT: 5. Phòng tránh bị xâm hại
 - **Quyền được an toàn**: không ai được làm tổn hại cơ thể em.
 - **Nói “Không!”**: kiên quyết từ chối, hét to.
@@ -1900,6 +1911,7 @@ MT: Nắm được: chức năng của môi trường.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chức năng của môi trường
 - Cung cấp **chỗ ở, thức ăn, nước, ánh sáng, không khí, nhiệt độ** thích hợp; **chứa đựng chất thải**; **bảo vệ** sinh vật khỏi tác động từ bên ngoài.
+HINH: chung/moi-truong-song.svg | Môi trường cung cấp mọi thứ cho sự sống và chứa đựng chất thải
 LT: 2. Ghi nhớ nhanh
 - **Nơi ở**: đất, nước, rừng là nhà của sinh vật.
 - **Cung cấp**: thức ăn, nước, không khí, ánh sáng.
@@ -1955,6 +1967,7 @@ MT: Nắm được: tác động của con người; biện pháp bảo vệ mô
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tác động của con người
 - **Tiêu cực**: ô nhiễm, cạn kiệt tài nguyên, mất cân bằng tự nhiên. **Tích cực**: trồng cây, xử lí nước thải, bảo vệ động vật.
+HINH: chung/bao-ve-moi-truong.svg | Việc nhỏ mỗi ngày: trồng cây, tiết kiệm nước, phân loại rác
 LT: 2. Biện pháp bảo vệ môi trường
 - Thực hiện **3T: Tiết giảm – Tái sử dụng – Tái chế**; phân loại rác; dùng năng lượng sạch; tuyên truyền mọi người cùng làm.
 LT: 3. Ghi nhớ nhanh
@@ -2031,6 +2044,7 @@ LT: 2. Tác động của con người và một số biện pháp bảo vệ m�
 - **Tái sử dụng**: dùng lại chai lọ, túi vải.
 - **Tái chế**: biến rác thành đồ mới.
 HINH: 5-khtn/b30-2.svg | Tóm tắt bằng hình: Tác động tiêu cực, Tác động tích cực, Giảm sử dụng, Tái sử dụng, Tái chế.
+HINH: chung/moi-truong-song.svg | Môi trường cung cấp mọi thứ cho sự sống và chứa đựng chất thải
 DB: Dạng 1. Chức năng của môi trường đối với sinh vật
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

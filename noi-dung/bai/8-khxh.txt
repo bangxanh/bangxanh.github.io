@@ -184,6 +184,7 @@ MT: Nắm được: quá trình xâm nhập; tình hình Đông Nam Á.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quá trình xâm nhập
 - Từ **buôn bán, truyền giáo** đến **xâm lược** bằng quân sự; 1511 Bồ Đào Nha chiếm Ma-lắc-ca
+HINH: chung/bd-dna.svg | Đông Nam Á: “ngã tư đường” giữa châu Á và châu Đại Dương
 LT: 2. Tình hình Đông Nam Á
 - Bị **chia rẽ, vơ vét**; xã hội phân hóa; phong trào đấu tranh chống thực dân bùng nổ
 LT: 3. Ghi nhớ nhanh
@@ -341,6 +342,7 @@ MT: Nắm được: diễn biến chính; tác động.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Diễn biến chính
 - Nhiều cuộc khởi nghĩa **lớn, kéo dài** nhưng rời rạc nên thất bại
+HINH: chung/tl-nguyen.svg | Từ phong trào Tây Sơn đến triều Nguyễn
 LT: 2. Tác động
 - Buộc chúa Trịnh thực hiện **khuyến nông, giảm thuế**; chuẩn bị cho phong trào **Tây Sơn** phát triển ra Bắc
 LT: 3. Ghi nhớ nhanh
@@ -451,6 +453,7 @@ MT: Nắm được: kinh tế; văn hóa, tôn giáo.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Kinh tế
 - Thủ công nghiệp có nhiều **làng nghề** (gốm Bát Tràng, dệt La Khê); thương nghiệp mở rộng với Trung Quốc, Nhật Bản, Hà Lan, Anh
+HINH: chung/tl-nguyen.svg | Từ phong trào Tây Sơn đến triều Nguyễn
 LT: 2. Văn hóa, tôn giáo
 - Nho giáo suy, Phật giáo phục hồi; **nghệ thuật dân gian**: tượng Phật Bà nghìn mắt nghìn tay, chèo, tuồng
 LT: 3. Ghi nhớ nhanh
@@ -555,6 +558,7 @@ MT: Nắm được: phong trào công nhân; chủ nghĩa Mác ra đời.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phong trào công nhân
 - Từ **tự phát** (đập máy) đến **bãi công, khởi nghĩa**, có tổ chức công đoàn
+HINH: chung/tl-tu-san.svg | Cách mạng tư sản và phong trào công nhân
 LT: 2. Chủ nghĩa Mác ra đời
 - Là **lí luận cách mạng** của giai cấp công nhân; Quốc tế thứ nhất (1864), Quốc tế thứ hai (1889)
 LT: 3. Ghi nhớ nhanh
@@ -659,6 +663,7 @@ MT: Nắm được: khoa học, kĩ thuật; văn học, nghệ thuật.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khoa học, kĩ thuật
 - Phát minh lớn về **vật lí, hóa học, sinh học**; ứng dụng vào công nghiệp, giao thông, quân sự
+HINH: chung/tl-cong-nghiep.svg | Bốn cuộc cách mạng công nghiệp
 LT: 2. Văn học, nghệ thuật
 - Phản ánh **xã hội tư bản**, bênh vực người nghèo; kho tàng văn hóa nhân loại
 LT: 3. Ghi nhớ nhanh
@@ -711,6 +716,7 @@ MT: Nắm được: trung Quốc; nhật Bản.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trung Quốc
 - Bị các đế quốc **xâu xé**; Cách mạng Tân Hợi là cách mạng tư sản **không triệt để**
+HINH: chung/tl-dong-a.svg | Châu Á từ giữa thế kỉ XIX đến 1945
 LT: 2. Nhật Bản
 - Duy tân Minh Trị có tính chất một **cuộc cách mạng tư sản**; giáo dục là “chìa khóa”
 LT: 3. Ghi nhớ nhanh
@@ -762,6 +768,7 @@ MT: Nắm được: ấn Độ; đông Nam Á.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ấn Độ
 - Anh thi hành chính sách **chia để trị**, bóc lột nặng nề, nạn đói liên tiếp
+HINH: chung/tl-dong-a.svg | Châu Á từ giữa thế kỉ XIX đến 1945
 LT: 2. Đông Nam Á
 - Phong trào đấu tranh ở In-đô-nê-xi-a, Phi-líp-pin (cách mạng 1896), Cam-pu-chia, Lào, Việt Nam
 LT: 3. Ghi nhớ nhanh
@@ -813,8 +820,10 @@ MT: Nắm được: chính trị, kinh tế; thực thi chủ quyền biển đ�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chính trị, kinh tế
 - Củng cố **quân chủ chuyên chế**; khẩn hoang (Nguyễn Công Trứ); hạn chế ngoại thương, cấm đạo
+HINH: chung/tl-nguyen.svg | Từ phong trào Tây Sơn đến triều Nguyễn
 LT: 2. Thực thi chủ quyền biển đảo
 - Vua Gia Long, Minh Mạng tiếp tục đưa **Hoàng Sa, Trường Sa** vào quản lí; vẽ Đại Nam nhất thống toàn đồ
+HINH: chung/hue.svg | Cố đô Huế: Ngọ Môn, Đại Nội, lăng tẩm, ca Huế
 LT: 3. Ghi nhớ nhanh
 - **1802**: Nguyễn Ánh lên ngôi, hiệu Gia Long, đô Phú Xuân.
 - **Luật Gia Long (1815)**: Hoàng Việt luật lệ.
@@ -925,6 +934,7 @@ MT: Nắm được: phong trào Cần vương; khởi nghĩa Yên Thế.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phong trào Cần vương
 - **Giúp vua cứu nước**, do văn thân, sĩ phu lãnh đạo; hai giai đoạn 1885 – 1888, 1888 – 1896
+HINH: chung/vn-chong-phap.svg | Các cuộc khởi nghĩa tiêu biểu cuối thế kỉ XIX
 LT: 2. Khởi nghĩa Yên Thế
 - Kéo dài gần **30 năm**, mục tiêu bảo vệ cuộc sống, không thuộc phong trào Cần vương
 LT: 3. Ghi nhớ nhanh
@@ -976,6 +986,7 @@ MT: Nắm được: tác động của cuộc khai thác; các khuynh hướng c
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tác động của cuộc khai thác
 - Xuất hiện tầng lớp mới: **tư sản, tiểu tư sản, công nhân**
+HINH: chung/vn-chong-phap.svg | Các cuộc khởi nghĩa tiêu biểu cuối thế kỉ XIX
 LT: 2. Các khuynh hướng cứu nước
 - **Bạo động** (Phan Bội Châu) và **cải cách** (Phan Châu Trinh): đều theo hướng dân chủ tư sản
 LT: 3. Nguyễn Tất Thành
@@ -1030,6 +1041,7 @@ MT: Nắm được: vị trí, phạm vi; ảnh hưởng đến tự nhiên.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vị trí, phạm vi
 - Nằm trọn trong **vùng nội chí tuyến Bắc bán cầu**, khu vực **gió mùa**; lãnh thổ gồm vùng đất, vùng biển, vùng trời
+HINH: chung/vn-vi-tri.svg | Bốn điểm cực trên đất liền của Tổ quốc
 LT: 2. Ảnh hưởng đến tự nhiên
 - Thiên nhiên mang tính **nhiệt đới ẩm gió mùa**, sinh vật phong phú, khoáng sản đa dạng, nhiều **thiên tai**
 LT: 3. Ghi nhớ nhanh
@@ -1146,6 +1158,7 @@ MT: Nắm được: đặc điểm; sử dụng hợp lí.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm
 - Đã phát hiện khoảng **60 loại** khoáng sản với hàng nghìn mỏ, điểm quặng; hình thành trong lịch sử địa chất lâu dài
+HINH: chung/vn-khoang-san.svg | Phân bố một số khoáng sản chính (vị trí gần đúng)
 LT: 2. Sử dụng hợp lí
 - Khai thác gắn **chế biến sâu**, chống lãng phí, bảo vệ môi trường, thực hiện Luật Địa chất và khoáng sản
 LT: 3. Ghi nhớ nhanh
@@ -1199,6 +1212,7 @@ MT: Nắm được: nhiệt đới ẩm gió mùa; phân hóa đa dạng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nhiệt đới ẩm gió mùa
 - Hai mùa gió; miền Bắc có **mùa đông lạnh**, nửa sau mùa đông có **mưa phùn**; Tây Nguyên, Nam Bộ có **mùa khô** sâu sắc
+HINH: chung/vn-khi-hau.svg | Mũi tên xanh: gió mùa mùa đông; mũi tên đỏ: gió mùa mùa hạ
 LT: 2. Phân hóa đa dạng
 - Ranh giới Bắc – Nam: **dãy Bạch Mã (16°B)**; Đông – Tây: hiệu ứng phơn; độ cao: đai nhiệt đới, cận nhiệt, ôn đới gió mùa trên núi
 LT: 3. Ghi nhớ nhanh
@@ -1371,6 +1385,7 @@ MT: Nắm được: tài nguyên khí hậu; tài nguyên nước.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tài nguyên khí hậu
 - Cho phép **thâm canh, xen canh, tăng vụ**, có sản phẩm nhiệt đới, cận nhiệt, ôn đới
+HINH: chung/vn-khi-hau.svg | Mũi tên xanh: gió mùa mùa đông; mũi tên đỏ: gió mùa mùa hạ
 LT: 2. Tài nguyên nước
 - Sử dụng **tổng hợp** ở lưu vực sông Hồng: chống lũ, tưới, thủy điện, giao thông
 LT: 3. Ghi nhớ nhanh
@@ -1420,6 +1435,7 @@ MT: Nắm được: tác động; giải pháp.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tác động
 - **Khí hậu**: tăng nhiệt độ, lượng mưa biến động; **thủy văn**: dòng chảy mùa lũ tăng, mùa cạn giảm
+HINH: chung/biendoi-khi-hau.svg | Giảm phát thải, trồng rừng, dùng năng lượng sạch để ứng phó biến đổi khí hậu
 LT: 2. Giải pháp
 - Hai nhóm: **giảm nhẹ** (giảm khí nhà kính) và **thích ứng** (giảm thiệt hại)
 LT: 3. Ghi nhớ nhanh
@@ -1529,6 +1545,7 @@ MT: Nắm được: đa dạng sinh vật; bảo tồn đa dạng sinh học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đa dạng sinh vật
 - Đa dạng về **loài, nguồn gen, hệ sinh thái**
+HINH: chung/vn-sinh-vat.svg | Một số vườn quốc gia, khu bảo tồn
 LT: 2. Bảo tồn đa dạng sinh học
 - Lập **vườn quốc gia**, trồng rừng, xử lí nghiêm buôn bán động vật hoang dã
 LT: 3. Ghi nhớ nhanh
@@ -1637,6 +1654,7 @@ MT: Nắm được: môi trường biển đảo; bảo vệ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Môi trường biển đảo
 - Có tính **thống nhất**: một chỗ ô nhiễm ảnh hưởng cả vùng; đảo nhỏ rất nhạy cảm
+HINH: chung/vn-bien-dao.svg | Biển Đông có vị trí chiến lược với Việt Nam và thế giới
 LT: 2. Bảo vệ
 - Không xả rác, bảo vệ **rừng ngập mặn, san hô**, xử lí nước thải, khai thác hợp lí
 LT: 3. Ghi nhớ nhanh
@@ -1690,6 +1708,7 @@ MT: Nắm được: nội dung; giữ gìn, phát huy.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nội dung
 - Truyền thống được **kế thừa, phát triển** qua các thế hệ
+HINH: chung/truyen-thong.svg | Giữ gìn, phát huy truyền thống gia đình, quê hương, dân tộc
 LT: 2. Giữ gìn, phát huy
 - Học tập tốt, tham gia đền ơn đáp nghĩa, **phê phán** hủ tục, thái độ coi thường truyền thống
 LT: 3. Ghi nhớ nhanh
@@ -1739,6 +1758,7 @@ MT: Nắm được: biểu hiện của sự đa dạng; thái độ đúng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu hiện của sự đa dạng
 - Việt Nam có **54 dân tộc**; thế giới có hàng nghìn dân tộc với bản sắc riêng
+HINH: chung/dan-toc.svg | Đa dạng trong thống nhất
 LT: 2. Thái độ đúng
 - Tôn trọng, học hỏi **có chọn lọc**, giữ bản sắc dân tộc mình
 LT: 3. Ghi nhớ nhanh
@@ -1788,6 +1808,7 @@ MT: Nắm được: biểu hiện; rèn luyện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu hiện
 - Hoàn thành tốt công việc, tìm **cách làm mới** hiệu quả hơn
+HINH: chung/gia-tri-song.svg | Rèn luyện từ những việc nhỏ hằng ngày
 LT: 2. Rèn luyện
 - Lập kế hoạch, học hỏi, thử nghiệm, rút kinh nghiệm; tích cực làm **việc nhà, lao động tập thể**
 LT: 3. Ghi nhớ nhanh
@@ -1837,6 +1858,7 @@ MT: Nắm được: vì sao phải bảo vệ lẽ phải?; cách thực hiện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vì sao phải bảo vệ lẽ phải?
 - Đẩy lùi cái sai, cái ác; củng cố **niềm tin**
+HINH: chung/gia-tri-song.svg | Rèn luyện từ những việc nhỏ hằng ngày
 LT: 2. Cách thực hiện
 - Tìm hiểu kĩ sự việc, **khách quan**, nhờ người lớn hỗ trợ khi nguy hiểm
 LT: 3. Ghi nhớ nhanh
@@ -1886,6 +1908,7 @@ MT: Nắm được: sự cần thiết; biện pháp, trách nhiệm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự cần thiết
 - Môi trường, tài nguyên là **điều kiện sống**, phát triển kinh tế
+HINH: chung/tai-nguyen.svg | Con người và thiên nhiên cùng phát triển bền vững
 LT: 2. Biện pháp, trách nhiệm
 - Phân loại rác, tiết kiệm điện nước, trồng cây, **tố giác** hành vi vi phạm
 LT: 3. Ghi nhớ nhanh
@@ -1994,6 +2017,7 @@ MT: Nắm được: tác hại; cách phòng, chống.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tác hại
 - Tổn thương **thể chất, tinh thần**, tan vỡ gia đình, ảnh hưởng trẻ em
+HINH: chung/phong-chong.svg | Bình tĩnh, tìm sự giúp đỡ, không giải quyết bằng bạo lực
 LT: 2. Cách phòng, chống
 - Nhận biết nguy cơ, kiềm chế; khi xảy ra: **rời đi, kêu cứu, gọi 111, 113**, báo người tin cậy, giữ bằng chứng
 LT: 3. Ghi nhớ nhanh
@@ -2161,6 +2185,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Quy định pháp luật
 - Độ tuổi lao động tối thiểu là **đủ 15 tuổi** (trừ một số trường hợp luật định)
 - Cấm sử dụng người dưới 18 tuổi làm việc **nặng nhọc, độc hại, nguy hiểm**
+HINH: chung/nghe-nghiep.svg | Mỗi nghề đều mang lại lợi ích cho gia đình và xã hội
 LT: 2. Quyền, nghĩa vụ các bên
 - Người lao động: trả lương đúng, an toàn, nghỉ ngơi; người sử dụng lao động: tôn trọng hợp đồng, bảo đảm điều kiện làm việc
 LT: 3. Ghi nhớ nhanh

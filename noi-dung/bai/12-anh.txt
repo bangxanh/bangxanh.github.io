@@ -16,7 +16,7 @@ LT: 2. Past simple vs past continuous
 - **Past continuous** (S + was/were + V-ing): hành động **đang diễn ra** tại một thời điểm trong quá khứ. At 8 p.m. yesterday, I **was reading** his biography.
 - Hành động đang diễn ra (quá khứ tiếp diễn) bị hành động khác **xen vào** (quá khứ đơn): She **was writing** her memoir **when** the phone **rang**.
 - Hai hành động diễn ra song song: **While** I **was cooking**, my brother **was studying**.
-HINH: 12-anh/past-tenses.svg | Hành động kéo dài "was writing" (quá khứ tiếp diễn) bị hành động ngắn "rang" (quá khứ đơn) xen vào.
+HINH: 12-anh/past-tenses.svg | Hành động kéo dài “was writing” (quá khứ tiếp diễn) bị hành động ngắn “rang” (quá khứ đơn) xen vào.
 DB: Dạng 1. Chia quá khứ đơn – quá khứ tiếp diễn
 - Hành động dài làm nền ⇒ was/were + V-ing; hành động ngắn xen vào ⇒ V2/V-ed.
 - when + quá khứ đơn; while + quá khứ tiếp diễn.
@@ -26,8 +26,8 @@ DB: Dạng 3. Viết đoạn văn kể tiểu sử
 - Bố cục: giới thiệu – các mốc chính theo thời gian – lí do ngưỡng mộ.
 - Dùng mốc thời gian (In 1990, After that, Later) và từ vựng chủ đề.
 VD: Chia động từ: When the war (break) ___ out, he (study) ___ medicine in Paris.
-B: Việc "đang học y" là hành động kéo dài, làm nền ⇒ quá khứ tiếp diễn.
-B: "Chiến tranh nổ ra" là sự việc ngắn xen vào ⇒ quá khứ đơn (break → broke).
+B: Việc “đang học y” là hành động kéo dài, làm nền ⇒ quá khứ tiếp diễn.
+B: “Chiến tranh nổ ra” là sự việc ngắn xen vào ⇒ quá khứ đơn (break → broke).
 KQ: When the war **broke** out, he **was studying** medicine in Paris.
 VD: Nối hai câu dùng while: Mozart was travelling around Europe. He composed many pieces.
 B: Hành động kéo dài đi với while + quá khứ tiếp diễn; hành động hoàn tất dùng quá khứ đơn.
@@ -41,19 +41,19 @@ B) was writing *
 C) has written
 D) is writing
 E: Hành động đang diễn ra (was writing) bị hành động khác xen vào (met) trong quá khứ.
-Q: mc | The word "admire" is closest in meaning to ___.
+Q: mc | The word “admire” is closest in meaning to ___.
 A) look up to *
 B) look down on
 C) look after
 D) look for
 E: admire = look up to (kính trọng, ngưỡng mộ); look down on = coi thường; look after = chăm sóc; look for = tìm kiếm.
 Q: tf | Đúng hay sai?
-a) "While I was watching TV, the lights went out." là câu đúng ngữ pháp. | Đ
-b) "He was knowing the answer." là câu đúng ngữ pháp. | S
-c) "achievement" là danh từ của động từ "achieve". | Đ
-d) "pass away" nghĩa là "vượt qua". | S
-E: know là động từ chỉ trạng thái, không dùng tiếp diễn ⇒ He knew the answer. pass away = qua đời; "vượt qua" là overcome.
-Q: sa | Write the correct form of the verb: "Marie Curie ___ (win) two Nobel Prizes."
+a) “While I was watching TV, the lights went out.” là câu đúng ngữ pháp. | Đ
+b) “He was knowing the answer.” là câu đúng ngữ pháp. | S
+c) “achievement” là danh từ của động từ “achieve”. | Đ
+d) “pass away” nghĩa là “vượt qua”. | S
+E: know là động từ chỉ trạng thái, không dùng tiếp diễn ⇒ He knew the answer. pass away = qua đời; “vượt qua” là overcome.
+Q: sa | Write the correct form of the verb: “Marie Curie ___ (win) two Nobel Prizes.”
 ANS: won
 E: Sự việc đã hoàn tất trong quá khứ ⇒ quá khứ đơn; win – won – won.
 Q: mc | Choose the correct sentence.
@@ -850,7 +850,7 @@ Q: ord | Sắp xếp các từ thành câu có nghĩa “Trung tâm cứu hộ c
 E: The rescue centre takes care of injured animals.
 TL: Viết báo cáo khoảng 180 từ về một loài động vật nguy cấp.
 MAU: Report: The saola
-MAU: Introduction: The saola, also called the "Asian unicorn", is one of the rarest mammals in the world. It was discovered in 1992 in Vu Quang, Ha Tinh Province.
+MAU: Introduction: The saola, also called the “Asian unicorn”, is one of the rarest mammals in the world. It was discovered in 1992 in Vu Quang, Ha Tinh Province.
 MAU: Appearance and habitat: The saola looks like an antelope. It has two long, straight horns and white marks on its face. It lives in the wet forests of the Annamite Mountains in Viet Nam and Laos.
 MAU: Threats: The saola is critically endangered. The main threats are poaching and habitat loss. Many animals are caught in traps that are set for other species. In addition, forests are being cut down for farmland and roads.
 MAU: Conservation: Special areas have been set up to protect the saola, and forest guards have removed thousands of traps. Local people are also taught about conservation.
@@ -1053,7 +1053,7 @@ E: Sửa lại: informed = có hiểu biết, được cập nhật; brush up on
 Q: sa | Điền vào chỗ trống: The doctor warned him ______ (not stay) up late.
 ANS: not to stay
 E: warn + O + not to V.
-Q: sa | Điền vào chỗ trống: "I'll help you with your project," Nam said. → Nam ______ to help me with my project. (đề nghị giúp / hứa)
+Q: sa | Điền vào chỗ trống: “I'll help you with your project,” Nam said. → Nam ______ to help me with my project. (đề nghị giúp / hứa)
 ANS: offered || promised
 E: offer/promise + to V.
 Q: ord | Sắp xếp các từ thành câu có nghĩa “Học tập suốt đời giúp ta thích nghi với thế giới đổi thay.”:

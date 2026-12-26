@@ -62,6 +62,7 @@ Ngữ văn: sắp xếp câu thành đoạn, nối biện pháp tu từ – ví 
 ## Hình minh họa
 
 - Tệp hình đặt trong `noi-dung/hinh/<lớp>-<môn>/`, ưu tiên SVG (nhẹ, nét). Hình phải **tự vẽ** – không chép ảnh có bản quyền.
+- Cảnh minh họa dùng chung (có chuyển động nhẹ) nằm ở `noi-dung/hinh/chung/`, vẽ bằng `scripts/hinh/canh.py` và các tệp `scripts/hinh/canh_*.py`; bảng gắn hình vào bài là `scripts/hinh/gan.py`. Sửa hình: chạy lại tệp `canh_*.py` tương ứng rồi `python3 scripts/hinh/gan.py`.
 - Bộ công cụ vẽ thống nhất màu sắc, phông chữ: `scripts/hinh/bx_hinh.py` (Python + matplotlib); ví dụ cách dùng ở `scripts/hinh/toan12.py` (đồ thị, hình không gian) và `scripts/hinh/khtn_anh.py` (sơ đồ tế bào, thí nghiệm, sơ đồ tư duy từ vựng, trục thời gian ngữ pháp).
 - Mỗi bài nên có ít nhất 1 hình giúp học sinh hình dung: đồ thị, sơ đồ, hình vẽ thí nghiệm, sơ đồ tư duy từ vựng…
 - Chú thích ngắn, nói hình cho thấy điều gì.
@@ -69,7 +70,7 @@ Ngữ văn: sắp xếp câu thành đoạn, nối biện pháp tu từ – ví 
 ## Quy ước
 
 - Viết ký hiệu bằng ký tự Unicode: x², x³, √, π, ≤, ≥, ≠, ∈, ⇒, ⇔, ∫, →, α, Δ. Chỉ số trên/dưới phức tạp: `e^{2x}`, `x_{n+1}`, `∫_{0}^{1}`.
-- Muốn xuống dòng trong một ý, chèn ` // `.
+- Hai đường thẳng song song viết `a // b`. Muốn xuống dòng thì tách thành ý mới.
 - Dòng bắt đầu bằng `//` là ghi chú, không hiện trên trang.
 - Mỗi bài nên có: 2–3 mục tiêu, 2–3 mục lý thuyết, 1–2 ví dụ giải mẫu có từng bước, 2–3 ghi nhớ, 4–5 câu luyện tập (đủ 3 dạng mc, tf, sa) có lời giải, 1 bài tự luận có đáp án mẫu và tiêu chí.
 - Nội dung bám sát SGK Kết nối tri thức với cuộc sống; kiểm tra kỹ đáp án trước khi đưa lên.

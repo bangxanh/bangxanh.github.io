@@ -9,6 +9,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Các bộ phận của cây
 - Cây thường có **rễ, thân, lá**; nhiều cây còn có **hoa** và **quả**.
 - Cây có nhiều hình dạng, kích thước, màu sắc khác nhau: cây to như cây bàng, cây nhỏ như cây rau cải.
+HINH: chung/bo-phan-cay.svg | Các bộ phận của cây và nhiệm vụ của từng bộ phận
 LT: 2. Lợi ích của cây
 - Cây cho **bóng mát, hoa, rau, quả, gỗ** và làm **không khí trong lành**.
 - Có cây rau, cây ăn quả, cây hoa, cây bóng mát.
@@ -139,6 +140,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Các bộ phận bên ngoài
 - Con vật thường có ba phần: **đầu, mình** và **cơ quan di chuyển**.
 - Các con vật có hình dạng, độ lớn, màu lông khác nhau.
+HINH: chung/con-vat.svg | Mỗi con vật di chuyển theo cách riêng
 LT: 2. Lợi ích của con vật
 - Gà, vịt cho thịt và trứng; bò cho sữa; mèo bắt chuột; chó trông nhà.
 - Một số con vật gây hại: muỗi, ruồi, gián, chuột.
@@ -199,6 +201,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Chăm sóc và bảo vệ vật nuôi
 - Cho ăn uống đủ, giữ **chuồng trại sạch sẽ**, che ấm khi trời lạnh.
 - Yêu thương, không đánh đập con vật.
+HINH: chung/nuoi-vat.svg | Vật nuôi cần thức ăn, nước, chỗ ở sạch và được phòng bệnh
 LT: 2. Giữ an toàn
 - Không trêu chọc chó, mèo đang ăn, đang ngủ hoặc đang nuôi con.
 - Nếu bị chó, mèo cắn, phải **rửa vết thương bằng xà phòng** dưới vòi nước chảy, **báo ngay người lớn** để đi cơ sở y tế.
@@ -437,6 +440,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Năm giác quan
 - **Mắt** để nhìn, **tai** để nghe, **mũi** để ngửi, **lưỡi** để nếm, **da** để cảm nhận.
 - Các giác quan giúp em nhận biết mọi vật xung quanh.
+HINH: chung/giac-quan.svg | Năm giác quan giúp em nhận biết thế giới xung quanh
 LT: 2. Bảo vệ các giác quan
 - Đọc sách nơi đủ ánh sáng; không ngoáy tai bằng vật nhọn; không nghe tiếng quá to; không ăn đồ quá nóng.
 LT: 3. Ghi nhớ nhanh
@@ -496,6 +500,8 @@ LT: 1. Ăn, uống đủ và đúng cách
 - Ăn **ba bữa chính** mỗi ngày: sáng, trưa, tối; ăn **nhiều loại thức ăn**.
 - Uống nước đun sôi để nguội; rửa tay trước khi ăn.
 - Không ăn đồ ăn ôi thiu, đồ ăn rơi xuống đất.
+HINH: chung/an-chin.svg | Ba việc nhỏ giúp phòng tránh ngộ độc thực phẩm
+HINH: chung/thap-dinh-duong.svg | Tháp dinh dưỡng: càng lên đỉnh càng ăn ít
 LT: 2. Ghi nhớ nhanh
 - **Bữa sáng**: cho năng lượng học buổi sáng.
 - **Rau, quả**: giúp cơ thể khỏe, dễ tiêu hóa.
@@ -552,6 +558,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Vận động hợp lí
 - Vận động giúp cơ thể **khỏe mạnh, nhanh nhẹn**.
 - Không vận động mạnh ngay sau khi ăn no; không chơi dưới trời nắng gắt.
+HINH: chung/van-dong.svg | Vận động mỗi ngày ít nhất 60 phút và nghỉ ngơi hợp lí
 LT: 2. Nghỉ ngơi hợp lí
 - Đi ngủ **trước 9 giờ rưỡi tối**; không xem ti vi, điện thoại quá lâu.
 LT: 3. Ghi nhớ nhanh
@@ -699,6 +706,7 @@ LT: 4. Vận động và nghỉ ngơi
 - **Nghỉ ngơi**: nghe nhạc, đọc sách, trò chuyện.
 - **Ngủ đủ**: khoảng 9 đến 11 giờ mỗi ngày.
 - **Tập thể dục**: giúp cơ thể khỏe mạnh.
+HINH: chung/giac-quan.svg | Năm giác quan giúp em nhận biết thế giới xung quanh
 LT: 5. Tự bảo vệ mình
 - **Nói “Không!”**: khi có người chạm vào vùng riêng tư.
 - **Bỏ đi, chạy đi**: đến nơi có nhiều người.
@@ -791,6 +799,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Bầu trời ban ngày và ban đêm
 - Ban ngày: có **Mặt Trời**, trời sáng, có thể thấy mây.
 - Ban đêm: trời tối, có thể thấy **Mặt Trăng** và nhiều **sao**.
+HINH: chung/bau-troi.svg | Bầu trời ban ngày và ban đêm
 LT: 2. Mặt Trời với cuộc sống
 - Mặt Trời **chiếu sáng và sưởi ấm** Trái Đất, giúp cây lớn, phơi khô quần áo.
 - **Không nhìn trực tiếp** vào Mặt Trời vì hại mắt.
@@ -848,6 +857,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Các hiện tượng thời tiết
 - Thời tiết có thể **nắng, mưa, nóng, lạnh, có gió, có mây** và luôn thay đổi.
 - Xem **dự báo thời tiết** để chuẩn bị trang phục phù hợp.
+HINH: chung/thoi-tiet.svg | Xem thời tiết để chọn trang phục phù hợp
 LT: 2. Ghi nhớ nhanh
 - **Trời nắng**: đội mũ, đeo kính, uống nhiều nước.
 - **Trời mưa**: mặc áo mưa, che ô.
@@ -914,6 +924,7 @@ LT: 2. Thời tiết luôn thay đổi
 - **Trời nóng**: mặc quần áo mỏng, thoáng.
 - **Trời có gió bão**: ở trong nhà an toàn.
 HINH: 1-khtn/b28-2.svg | Tóm tắt bằng hình: Trời nắng, Trời mưa, Trời lạnh, Trời nóng, Trời có gió bão.
+HINH: chung/thoi-tiet.svg | Xem thời tiết để chọn trang phục phù hợp
 DB: Dạng 1. Cùng khám phá bầu trời
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.

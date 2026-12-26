@@ -133,6 +133,7 @@ MT: Nắm được: sử học là môn khoa học liên ngành; mối quan hệ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sử học là môn khoa học liên ngành
 - Đối tượng nghiên cứu **toàn diện** nên cần nhiều ngành
+HINH: chung/su-hoc.svg | Dựa vào tư liệu để biết và phục dựng lịch sử
 LT: 2. Mối quan hệ hai chiều
 - Các ngành khoa học **hỗ trợ** Sử học; Sử học **cung cấp tri thức** về sự hình thành các ngành
 LT: 3. Ghi nhớ nhanh
@@ -182,6 +183,7 @@ MT: Nắm được: bảo tồn và phát huy giá trị di sản; công nghiệ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Bảo tồn và phát huy giá trị di sản
 - Phải bảo đảm **tính nguyên trạng, yếu tố gốc**; gắn phát huy với bảo tồn, phát triển bền vững
+HINH: chung/su-hoc.svg | Dựa vào tư liệu để biết và phục dựng lịch sử
 LT: 2. Công nghiệp văn hóa, du lịch
 - Lịch sử là **nguồn cảm hứng, chất liệu**; ngành phát triển giúp lan tỏa tri thức sử
 LT: 3. Ghi nhớ nhanh
@@ -290,6 +292,7 @@ MT: Nắm được: văn minh Hy Lạp – La Mã; văn minh Tây Âu thời Ph�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Văn minh Hy Lạp – La Mã
 - Cơ sở: **biển**, thương nghiệp, thủ công; nền **dân chủ cổ đại**
+HINH: chung/hy-lap.svg | Hy Lạp cổ đại: đền Pác-tê-nông ở A-ten
 LT: 2. Văn minh Tây Âu thời Phục hưng
 - Cơ sở: kinh tế **tư bản** nảy sinh, tầng lớp tư sản; thành tựu: văn học (Đan-tê, Sếch-xpia), hội họa, khoa học
 LT: 3. Ghi nhớ nhanh
@@ -460,6 +463,7 @@ MT: Nắm được: cơ sở hình thành; nét chung.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cơ sở hình thành
 - **Tự nhiên – dân cư – văn hóa bản địa – giao lưu** với bên ngoài
+HINH: chung/bd-dna-co.svg | Các quốc gia cổ và phong kiến ở Đông Nam Á
 LT: 2. Nét chung
 - Tín ngưỡng thờ **tổ tiên, phồn thực, tự nhiên**; làng xã, nhà sàn, lễ hội nông nghiệp
 LT: 3. Ghi nhớ nhanh
@@ -511,6 +515,7 @@ MT: Nắm được: hành trình phát triển; thành tựu tiêu biểu.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hành trình phát triển
 - Hình thành → **rực rỡ (X – XV)** → khủng hoảng, tiếp xúc phương Tây
+HINH: chung/bd-dna-co.svg | Các quốc gia cổ và phong kiến ở Đông Nam Á
 LT: 2. Thành tựu tiêu biểu
 - Đa dạng tôn giáo, sáng tạo chữ viết riêng, văn học dân gian và viết phong phú
 LT: 3. Ghi nhớ nhanh
@@ -682,6 +687,7 @@ MT: Nắm được: thành phần dân tộc theo ngữ hệ; đời sống.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thành phần dân tộc theo ngữ hệ
 - 5 ngữ hệ, 8 nhóm ngôn ngữ; Việt – Mường thuộc ngữ hệ **Nam Á**
+HINH: chung/dan-toc.svg | Đa dạng trong thống nhất
 LT: 2. Đời sống
 - Người Kinh: lúa nước, làng nghề; các dân tộc thiểu số: ruộng bậc thang, nương rẫy, dệt thổ cẩm
 LT: 3. Ghi nhớ nhanh
@@ -731,6 +737,7 @@ MT: Nắm được: trong lịch sử; chính sách hiện nay.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trong lịch sử
 - Thời kì dựng nước, chống Bắc thuộc, chống Mông – Nguyên, kháng chiến chống Pháp, Mỹ
+HINH: chung/dan-toc.svg | Đa dạng trong thống nhất
 LT: 2. Chính sách hiện nay
 - **Kinh tế – văn hóa – quốc phòng, an ninh** ở vùng dân tộc thiểu số
 LT: 3. Ghi nhớ nhanh
@@ -789,6 +796,7 @@ MT: Nắm được: đặc điểm môn Địa lí; định hướng nghề nghi
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm môn Địa lí
 - Mang tính **tổng hợp**, liên quan cả khoa học tự nhiên và xã hội
+HINH: chung/nghe-dia-li.svg | Kiến thức địa lí có mặt trong nhiều nghề
 LT: 2. Định hướng nghề nghiệp
 - Nhóm **tự nhiên** (khí tượng, môi trường), nhóm **kinh tế – xã hội** (dân số, thương mại, du lịch), nhóm **kĩ thuật** (GIS, viễn thám)
 LT: 3. Ghi nhớ nhanh
@@ -894,6 +902,7 @@ MT: Nắm được: sử dụng bản đồ trong học tập và đời sống;
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sử dụng bản đồ trong học tập và đời sống
 - Xác định **mục đích** → chọn bản đồ → đọc các yếu tố → rút ra mối quan hệ
+HINH: chung/ti-le-ban-do.svg | Tỉ lệ bản đồ cho biết mức độ thu nhỏ so với thực địa
 LT: 2. GPS và bản đồ số
 - GPS cần ít nhất **4 vệ tinh** để xác định vị trí chính xác
 LT: 3. Ghi nhớ nhanh
@@ -943,6 +952,7 @@ MT: Nắm được: nguồn gốc Trái Đất; vỏ Trái Đất, vật liệu 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguồn gốc Trái Đất
 - Các hạt bụi **kết tụ** thành hành tinh dưới tác dụng của lực hấp dẫn
+HINH: chung/cau-tao-trai-dat.svg | Trái Đất gồm nhiều lớp: vỏ, man-ti, nhân
 LT: 2. Vỏ Trái Đất, vật liệu cấu tạo
 - **Khoáng vật và đá**; đá mác-ma, biến chất chiếm khoảng 95%, trầm tích 5% khối lượng
 LT: 3. Ghi nhớ nhanh
@@ -1056,6 +1066,7 @@ MT: Nắm được: nội dung thuyết; giải thích.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nội dung thuyết
 - Các mảng **dịch chuyển** do dòng đối lưu vật chất ở man-ti
+HINH: chung/kien-tao.svg | Hai mảng xô vào nhau tạo núi, vực biển, động đất, núi lửa
 LT: 2. Giải thích
 - Hi-ma-lay-a (Ấn Độ – Ô-xtrây-li-a xô Âu – Á), **vành đai lửa Thái Bình Dương**
 LT: 3. Ghi nhớ nhanh
@@ -1177,6 +1188,7 @@ MT: Nắm được: nhiệt độ không khí; sự phân bố.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nhiệt độ không khí
 - Không khí nóng lên chủ yếu nhờ **nhiệt từ mặt đất** (bức xạ sóng dài)
+HINH: chung/khi-quyen.svg | Các tầng khí quyển
 LT: 2. Sự phân bố
 - Theo **vĩ độ – lục địa, đại dương – địa hình** (cả hướng phơi, độ dốc)
 LT: 3. Ghi nhớ nhanh
@@ -1347,6 +1359,7 @@ MT: Nắm được: chế độ nước sông; bảo vệ nguồn nước ngọt
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chế độ nước sông
 - Sông nhiệt đới theo **mùa mưa**; sông ôn đới lạnh lũ **mùa xuân** khi băng tan
+HINH: chung/song-ho.svg | Hệ thống sông gồm sông chính, phụ lưu, chi lưu; nước ngầm nằm dưới mặt đất
 LT: 2. Bảo vệ nguồn nước ngọt
 - Tiết kiệm, chống ô nhiễm, phân bố lại, bảo vệ **rừng đầu nguồn**
 LT: 3. Ghi nhớ nhanh
@@ -1404,6 +1417,7 @@ MT: Nắm được: sóng biển, thủy triều; dòng biển, vai trò của b
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sóng biển, thủy triều
 - Sóng: dao động **theo chiều thẳng đứng**; sóng thần do động đất; thủy triều do **lực hấp dẫn**
+HINH: chung/bien-dai-duong.svg | Nước biển có ba dạng vận động: sóng, thủy triều, dòng biển
 LT: 2. Dòng biển, vai trò của biển
 - Biển cung cấp **tài nguyên**, điều hòa khí hậu, giao thông, du lịch
 LT: 3. Ghi nhớ nhanh
@@ -1465,6 +1479,7 @@ MT: Nắm được: đất và lớp vỏ phong hóa; các nhân tố hình thà
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đất và lớp vỏ phong hóa
 - Đặc trưng của đất là **độ phì**
+HINH: chung/dat.svg | Phẫu diện đất: từ mùn trên mặt đến đá mẹ
 LT: 2. Các nhân tố hình thành đất
 - Sáu nhân tố: **đá mẹ, khí hậu, sinh vật, địa hình, thời gian, con người**
 LT: 3. Ghi nhớ nhanh
@@ -1523,6 +1538,7 @@ MT: Nắm được: đặc điểm, vai trò; nhân tố ảnh hưởng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm, vai trò
 - Sinh vật tập trung nơi có **thực vật mọc**; tạo ô-xi, than, dầu, đất
+HINH: chung/sinh-quyen.svg | Sinh quyển: toàn bộ sinh vật và phần Trái Đất có sinh vật sinh sống
 LT: 2. Nhân tố ảnh hưởng
 - Khí hậu ảnh hưởng **trực tiếp**; con người có tác động ngày càng lớn
 LT: 3. Ghi nhớ nhanh
@@ -1574,6 +1590,7 @@ MT: Nắm được: vỏ địa lí; quy luật thống nhất, hoàn chỉnh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vỏ địa lí
 - Chiều dày nhỏ hơn thạch quyển; thành phần: **khí, nước, đá, đất, sinh vật**
+HINH: chung/sinh-quyen.svg | Sinh quyển: toàn bộ sinh vật và phần Trái Đất có sinh vật sinh sống
 LT: 2. Quy luật thống nhất, hoàn chỉnh
 - Ví dụ: phá rừng → **xói mòn, lũ lụt, khí hậu thay đổi**
 LT: 3. Ghi nhớ nhanh
@@ -1625,6 +1642,7 @@ MT: Nắm được: biểu hiện địa đới; biểu hiện phi địa đới
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biểu hiện địa đới
 - Vòng đai **nhiệt, khí áp, gió, khí hậu, đất, thực vật**
+HINH: chung/doi-khi-hau.svg | Năm đới khí hậu: càng xa Xích đạo càng nhận được ít nhiệt
 LT: 2. Biểu hiện phi địa đới
 - **Đai cao**: do giảm nhiệt, thay đổi ẩm, mưa; **địa ô**: do phân bố đất liền – biển, dãy núi kinh tuyến
 LT: 3. Ghi nhớ nhanh
@@ -1739,6 +1757,7 @@ MT: Nắm được: phân bố dân cư; đô thị hóa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phân bố dân cư
 - **Không đều** theo không gian, biến động theo thời gian
+HINH: chung/dan-cu-do-thi.svg | Đô thị hóa cần đi đôi với quy hoạch và tạo việc làm
 LT: 2. Đô thị hóa
 - Từ năm **2007**, dân thành thị thế giới vượt dân nông thôn
 LT: 3. Ghi nhớ nhanh
@@ -1790,6 +1809,7 @@ MT: Nắm được: vai trò; ví dụ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò
 - **Vị trí địa lí**: thuận lợi giao lưu; **tự nhiên**: cơ sở sản xuất; **kinh tế – xã hội**: quyết định
+HINH: chung/dia-li-kinh-te.svg | Nguồn lực là cơ sở để phát triển các ngành kinh tế
 LT: 2. Ví dụ
 - Nhật Bản ít tài nguyên nhưng phát triển nhờ **con người, khoa học – công nghệ**
 LT: 3. Ghi nhớ nhanh
@@ -1891,6 +1911,7 @@ MT: Nắm được: nhân tố ảnh hưởng; địa lí các ngành.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nhân tố ảnh hưởng
 - Tự nhiên là **tiền đề**; kinh tế – xã hội **quyết định** trình độ, phân bố
+HINH: chung/nong-cong-nghiep.svg | Nông nghiệp tạo ra lương thực – công nghiệp tạo ra hàng hóa
 LT: 2. Địa lí các ngành
 - Nước xuất khẩu gạo lớn: **Ấn Độ, Thái Lan, Việt Nam**
 LT: 3. Ghi nhớ nhanh
@@ -2007,12 +2028,13 @@ MT: Nắm được: vai trò, đặc điểm; địa lí một số ngành.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò, đặc điểm
 - Sản xuất gồm giai đoạn **tác động vào đối tượng lao động** và **chế biến nguyên liệu**; gắn với **tiêu thụ nhiều năng lượng, phát thải**
+HINH: chung/dia-li-kinh-te.svg | Nguồn lực là cơ sở để phát triển các ngành kinh tế
 LT: 2. Địa lí một số ngành
 - **Than**: Trung Quốc, Ấn Độ…; **dầu**: Mỹ, Ả-rập Xê-út, Nga; **điện tử**: Hoa Kỳ, Đông Á, EU
 LT: 3. Ghi nhớ nhanh
 - **Vai trò**: chủ đạo trong nền kinh tế, cung cấp tư liệu sản xuất.
 - **Đặc điểm**: hai giai đoạn, tập trung cao độ, chuyên môn hóa.
-- **Dầu khí**: "vàng đen", Trung Đông trữ lượng lớn nhất.
+- **Dầu khí**: “vàng đen”, Trung Đông trữ lượng lớn nhất.
 - **Điện**: nhiệt điện, thủy điện, hạt nhân, tái tạo.
 - **Điện tử – tin học**: thước đo trình độ phát triển.
 - **Tiêu dùng, thực phẩm**: vốn ít, quay vòng nhanh.
@@ -2028,7 +2050,7 @@ B: Nhớ lại: Vai trò – chủ đạo trong nền kinh tế, cung cấp tư 
 KQ: Vai trò: chủ đạo trong nền kinh tế, cung cấp tư liệu sản xuất.
 GN: Vai trò: chủ đạo trong nền kinh tế, cung cấp tư liệu sản xuất.
 GN: Đặc điểm: hai giai đoạn, tập trung cao độ, chuyên môn hóa.
-GN: Dầu khí: "vàng đen", Trung Đông trữ lượng lớn nhất.
+GN: Dầu khí: “vàng đen”, Trung Đông trữ lượng lớn nhất.
 Q: mc | Ngành được coi là thước đo trình độ phát triển kinh tế – kĩ thuật của mọi quốc gia là
 A) điện tử – tin học *
 B) dệt may
@@ -2042,12 +2064,12 @@ C) Đông Á
 D) Ô-xtrây-li-a
 E: Khoảng một nửa trữ lượng.
 Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
-1) Dầu khí | "vàng đen", Trung Đông trữ lượng lớn nhất
+1) Dầu khí | “vàng đen”, Trung Đông trữ lượng lớn nhất
 2) Điện | nhiệt điện, thủy điện, hạt nhân, tái tạo
 3) Tiêu dùng, thực phẩm | vốn ít, quay vòng nhanh
 4) Đặc điểm | hai giai đoạn, tập trung cao độ, chuyên môn hóa
 5) Điện tử – tin học | thước đo trình độ phát triển
-E: Dầu khí – "vàng đen", Trung Đông trữ lượng lớn nhất; Điện – nhiệt điện, thủy điện, hạt nhân, tái tạo; Tiêu dùng, thực phẩm – vốn ít, quay vòng nhanh; Đặc điểm – hai giai đoạn, tập trung cao độ, chuyên môn hóa; Điện tử – tin học – thước đo trình độ phát triển.
+E: Dầu khí – “vàng đen”, Trung Đông trữ lượng lớn nhất; Điện – nhiệt điện, thủy điện, hạt nhân, tái tạo; Tiêu dùng, thực phẩm – vốn ít, quay vòng nhanh; Đặc điểm – hai giai đoạn, tập trung cao độ, chuyên môn hóa; Điện tử – tin học – thước đo trình độ phát triển.
 Q: tf | Về ngành công nghiệp:
 a) Có tính tập trung cao độ | Đ
 b) Phụ thuộc chặt chẽ vào mùa vụ | S
@@ -2123,6 +2145,7 @@ MT: Nắm được: vai trò, đặc điểm; nhân tố ảnh hưởng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò, đặc điểm
 - Sản phẩm phần lớn **phi vật chất**; sản xuất và tiêu dùng diễn ra **đồng thời**
+HINH: chung/dia-li-kinh-te.svg | Nguồn lực là cơ sở để phát triển các ngành kinh tế
 LT: 2. Nhân tố ảnh hưởng
 - **Trình độ kinh tế, năng suất lao động** quyết định quy mô; **quy mô, cơ cấu dân số** ảnh hưởng nhịp độ
 LT: 3. Ghi nhớ nhanh
@@ -2174,6 +2197,7 @@ MT: Nắm được: giao thông vận tải; bưu chính viễn thông.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Giao thông vận tải
 - Sản phẩm là **sự chuyên chở**; tiêu chí: khối lượng vận chuyển (tấn), khối lượng luân chuyển (tấn.km), cự li trung bình
+HINH: chung/vn-giao-thong.svg | Các đầu mối giao thông lớn
 LT: 2. Bưu chính viễn thông
 - Thu hẹp **khoảng cách**, hạ tầng của xã hội số
 LT: 3. Ghi nhớ nhanh
@@ -2228,6 +2252,7 @@ MT: Nắm được: thương mại, tài chính; du lịch.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thương mại, tài chính
 - Trung tâm tài chính: **Niu Oóc, Luân Đôn, Tô-ky-ô, Xin-ga-po**
+HINH: chung/thi-truong.svg | Các chủ thể và quy luật của thị trường
 LT: 2. Du lịch
 - Phụ thuộc **tài nguyên, an ninh, hạ tầng**; hướng tới du lịch bền vững
 LT: 3. Ghi nhớ nhanh
@@ -2281,6 +2306,7 @@ MT: Nắm được: khái niệm; vai trò.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - Tài nguyên là thành phần của tự nhiên được con người **sử dụng**; mở rộng theo trình độ phát triển
+HINH: chung/tai-nguyen.svg | Con người và thiên nhiên cùng phát triển bền vững
 LT: 2. Vai trò
 - Môi trường **không quyết định** sự phát triển xã hội nhưng ảnh hưởng rất lớn
 LT: 3. Ghi nhớ nhanh
@@ -2332,6 +2358,7 @@ MT: Nắm được: sự cần thiết; việt Nam.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự cần thiết
 - Tài nguyên cạn kiệt, ô nhiễm, biến đổi khí hậu, chênh lệch giàu nghèo
+HINH: chung/tai-nguyen.svg | Con người và thiên nhiên cùng phát triển bền vững
 LT: 2. Việt Nam
 - Cam kết đạt **phát thải ròng bằng 0 vào năm 2050** (COP26)
 LT: 3. Ghi nhớ nhanh
@@ -2439,6 +2466,7 @@ MT: Nắm được: vai trò các chủ thể; trách nhiệm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò các chủ thể
 - Quan hệ **chặt chẽ**, mỗi chủ thể có quyền, trách nhiệm riêng
+HINH: chung/thi-truong.svg | Các chủ thể và quy luật của thị trường
 LT: 2. Trách nhiệm
 - Sản xuất: không làm **hàng giả, gây ô nhiễm**; tiêu dùng: lựa chọn thông minh
 LT: 3. Ghi nhớ nhanh
@@ -2488,6 +2516,7 @@ MT: Nắm được: phân loại; chức năng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phân loại
 - Theo **đối tượng** (gạo, vàng, lao động…), theo **phạm vi** (trong nước, thế giới), theo tính chất cạnh tranh
+HINH: chung/thi-truong.svg | Các chủ thể và quy luật của thị trường
 LT: 2. Chức năng
 - Ba chức năng cơ bản
 LT: 3. Ghi nhớ nhanh
@@ -2545,6 +2574,7 @@ MT: Nắm được: cơ chế thị trường; giá cả thị trường.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cơ chế thị trường
 - Chịu tác động của quy luật **giá trị, cung – cầu, cạnh tranh, lưu thông tiền tệ**
+HINH: chung/thi-truong.svg | Các chủ thể và quy luật của thị trường
 LT: 2. Giá cả thị trường
 - Tác động đến người sản xuất, tiêu dùng; Nhà nước **điều tiết** khi cần
 LT: 3. Ghi nhớ nhanh
@@ -2596,6 +2626,7 @@ MT: Nắm được: vai trò; quyền, nghĩa vụ công dân.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò
 - Duy trì bộ máy, **điều tiết** kinh tế, ổn định giá cả, giảm bất bình đẳng
+HINH: chung/ngan-sach-thue.svg | Thuế là nguồn thu chủ yếu của ngân sách nhà nước
 LT: 2. Quyền, nghĩa vụ công dân
 - Được hưởng dịch vụ công, được **giám sát**; có nghĩa vụ nộp thuế
 LT: 3. Ghi nhớ nhanh
@@ -2650,6 +2681,7 @@ MT: Nắm được: các loại thuế; quyền, nghĩa vụ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các loại thuế
 - **Trực thu** và **gián thu**
+HINH: chung/ngan-sach-thue.svg | Thuế là nguồn thu chủ yếu của ngân sách nhà nước
 LT: 2. Quyền, nghĩa vụ
 - Kê khai trung thực, nộp đúng, đủ, đúng hạn; được bảo mật, hỗ trợ
 LT: 3. Ghi nhớ nhanh
@@ -2757,6 +2789,7 @@ MT: Nắm được: chênh lệch chi phí.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chênh lệch chi phí
 - Khi mua trả góp, tổng số tiền **lớn hơn** mua trả ngay do có lãi
+HINH: chung/tin-dung.svg | Vay có trách nhiệm: đúng mục đích, trả cả gốc và lãi
 LT: 2. Ghi nhớ nhanh
 - **Tín dụng**: quan hệ vay – cho vay dựa trên lòng tin, có hoàn trả cả gốc và lãi.
 - **Đặc điểm**: có thời hạn, có hoàn trả, có rủi ro, nhường quyền sử dụng.
@@ -2808,6 +2841,7 @@ MT: Nắm được: các dịch vụ; sử dụng có trách nhiệm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các dịch vụ
 - So sánh **lãi suất, thời hạn, điều kiện** trước khi vay
+HINH: chung/tin-dung.svg | Vay có trách nhiệm: đúng mục đích, trả cả gốc và lãi
 LT: 2. Sử dụng có trách nhiệm
 - Chỉ vay khi cần, đọc kĩ hợp đồng, trả đúng hạn, tránh **tín dụng đen, ứng dụng vay nặng lãi**
 LT: 3. Ghi nhớ nhanh
@@ -2925,6 +2959,7 @@ MT: Nắm được: đặc điểm; vai trò.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm
 - Ba đặc điểm phân biệt pháp luật với **đạo đức, phong tục**
+HINH: chung/phap-luat.svg | Quyền luôn đi đôi với nghĩa vụ của công dân
 LT: 2. Vai trò
 - Phương tiện để **Nhà nước quản lí** và **công dân bảo vệ quyền** của mình
 LT: 3. Ghi nhớ nhanh
@@ -3149,6 +3184,7 @@ MT: Nắm được: nội dung cơ bản; toàn vẹn lãnh thổ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nội dung cơ bản
 - Hiến pháp quy định **chính thể, bản chất nhà nước, tổ chức chính trị**
+HINH: chung/bo-may-nha-nuoc.svg | Nhà nước pháp quyền của Nhân dân, do Nhân dân, vì Nhân dân
 LT: 2. Toàn vẹn lãnh thổ
 - Gồm **đất liền, hải đảo, vùng biển, vùng trời**, là thiêng liêng, bất khả xâm phạm
 LT: 3. Ghi nhớ nhanh
@@ -3207,6 +3243,7 @@ MT: Nắm được: nguyên tắc; mối quan hệ quyền và nghĩa vụ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguyên tắc
 - Quyền con người, quyền công dân chỉ có thể bị hạn chế theo quy định của **luật** trong trường hợp cần thiết
+HINH: chung/quyen-tu-do.svg | Thực hiện quyền của mình và tôn trọng quyền của người khác
 LT: 2. Mối quan hệ quyền và nghĩa vụ
 - **Không tách rời**; công dân bình đẳng trước pháp luật
 LT: 3. Ghi nhớ nhanh
@@ -3259,6 +3296,7 @@ MT: Nắm được: về kinh tế; về văn hóa, giáo dục, môi trường.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Về kinh tế
 - Các thành phần kinh tế **bình đẳng**, hợp tác, cạnh tranh theo pháp luật
+HINH: chung/ngan-sach-thue.svg | Thuế là nguồn thu chủ yếu của ngân sách nhà nước
 LT: 2. Về văn hóa, giáo dục, môi trường
 - Nhà nước đầu tư; tổ chức, cá nhân gây ô nhiễm phải bị **xử lí, bồi thường**
 LT: 3. Ghi nhớ nhanh
@@ -3311,6 +3349,7 @@ MT: Nắm được: đặc điểm, nguyên tắc; trách nhiệm công dân.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm, nguyên tắc
 - **Nhất nguyên chính trị**; nguyên tắc: Đảng lãnh đạo, quyền lực thuộc về Nhân dân, **tập trung dân chủ**, pháp chế
+HINH: chung/bo-may-nha-nuoc.svg | Nhà nước pháp quyền của Nhân dân, do Nhân dân, vì Nhân dân
 LT: 2. Trách nhiệm công dân
 - Tham gia xây dựng, bảo vệ, chấp hành chủ trương, pháp luật
 LT: 3. Ghi nhớ nhanh
@@ -3362,6 +3401,7 @@ MT: Nắm được: quốc hội; chủ tịch nước, Chính phủ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quốc hội
 - Do cử tri cả nước bầu; làm việc theo **hội nghị, quyết định theo đa số**
+HINH: chung/bo-may-nha-nuoc.svg | Nhà nước pháp quyền của Nhân dân, do Nhân dân, vì Nhân dân
 LT: 2. Chủ tịch nước, Chính phủ
 - Chủ tịch nước do **Quốc hội bầu** trong số đại biểu Quốc hội; Chính phủ gồm Thủ tướng, Phó Thủ tướng, Bộ trưởng, Thủ trưởng cơ quan ngang bộ
 LT: 3. Ghi nhớ nhanh
@@ -3419,6 +3459,7 @@ MT: Nắm được: tòa án; viện kiểm sát.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tòa án
 - Nhiệm vụ: bảo vệ **công lí, quyền con người, quyền công dân**
+HINH: chung/bo-may-nha-nuoc.svg | Nhà nước pháp quyền của Nhân dân, do Nhân dân, vì Nhân dân
 LT: 2. Viện kiểm sát
 - Bảo đảm pháp luật được chấp hành **nghiêm chỉnh, thống nhất**
 LT: 3. Ghi nhớ nhanh
@@ -3476,6 +3517,7 @@ MT: Nắm được: hội đồng nhân dân; ủy ban nhân dân.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hội đồng nhân dân
 - Quyết định các vấn đề của địa phương, **giám sát** việc tuân theo pháp luật
+HINH: chung/bo-may-nha-nuoc.svg | Nhà nước pháp quyền của Nhân dân, do Nhân dân, vì Nhân dân
 LT: 2. Ủy ban nhân dân
 - Tổ chức thi hành **Hiến pháp, pháp luật**, nghị quyết của HĐND
 LT: 3. Ghi nhớ nhanh

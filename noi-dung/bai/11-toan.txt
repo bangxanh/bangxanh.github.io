@@ -62,7 +62,7 @@ E: sin²α = 1 − 1/4 = 3/4; góc phần tư II nên sin α = √3/2; tan α = 
 Q: sa | Tính giá trị biểu thức A = sin²35° + sin²55°.
 ANS: 1
 E: sin 55° = cos 35° (hai góc phụ nhau) nên A = sin²35° + cos²35° = 1.
-Q: ord | Sắp xếp các bước giải bài "Cho sin α = 3/5, π/2 < α < π. Tính tan α" theo đúng thứ tự:
+Q: ord | Sắp xếp các bước giải bài “Cho sin α = 3/5, π/2 < α < π. Tính tan α” theo đúng thứ tự:
 1) Tính cos²α = 1 − sin²α = 16/25
 2) Xét góc phần tư II để chọn cos α = −4/5
 3) Tính tan α = sin α : cos α = −3/4
@@ -84,6 +84,7 @@ LT: 1. Công thức cộng, nhân đôi
 - cos(a − b) = cos a cos b + sin a sin b; sin(a + b) = sin a cos b + cos a sin b.
 - sin 2a = 2 sin a cos a; cos 2a = cos²a − sin²a; tan 2a = 2tan a/(1 − tan²a).
 - **Hạ bậc**: cos²a = (1 + cos 2a)/2; sin²a = (1 − cos 2a)/2.
+HINH: chung/luong-giac.svg | Đường tròn lượng giác và các công thức lượng giác cơ bản
 LT: 2. Công thức biến đổi
 - **Tích → tổng**: sin a cos b = ½[sin(a − b) + sin(a + b)]; sin a sin b = ½[cos(a − b) − cos(a + b)].
 - **Tổng → tích**: cos u + cos v = 2cos((u + v)/2)cos((u − v)/2); cos u − cos v = −2sin((u + v)/2)sin((u − v)/2).
@@ -361,6 +362,7 @@ MT: Nắm được: định nghĩa, số hạng tổng quát; tổng n số hạ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định nghĩa, số hạng tổng quát
 - Từ số hạng thứ hai, mỗi số hạng bằng số hạng đứng ngay trước **cộng với d không đổi**. **uₙ = u₁ + (n − 1)d**.
+HINH: chung/cap-so-cong.svg | Cấp số cộng như bậc thang: hiệu hai số hạng liền nhau không đổi
 LT: 2. Tổng n số hạng đầu
 - **Sₙ = n(u₁ + uₙ)/2 = (n/2)[2u₁ + (n − 1)d]**.
 LT: 3. Ghi nhớ nhanh
@@ -420,6 +422,7 @@ MT: Nắm được: định nghĩa, số hạng tổng quát; tổng n số hạ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Định nghĩa, số hạng tổng quát
 - Từ số hạng thứ hai, mỗi số hạng bằng số hạng đứng ngay trước **nhân với q không đổi**. **uₙ = u₁·qⁿ⁻¹**.
+HINH: chung/cap-so-nhan.svg | Cấp số nhân: tỉ số hai số hạng liền nhau không đổi
 LT: 2. Tổng n số hạng đầu
 - q ≠ 1: **Sₙ = u₁(1 − qⁿ)/(1 − q)**.
 LT: 3. Ghi nhớ nhanh
@@ -473,13 +476,13 @@ d) Số hạng tổng quát: Sₙ = n·u₁. | S
 E: Sửa lại – q = 1: Sₙ = n·u₁; Số hạng tổng quát: uₙ = u₁·qⁿ⁻¹.
 Q: sa | Cấp số nhân có u₁ = 4, q = −3. Tính số hạng thứ 5.
 ANS: 324
-E: 4 · (−3) mũ 4 = 324.
+E: 4 · (−3)⁴ = 324.
 Q: sa | Cấp số nhân có u₁ = 3, q = 2. Tính số hạng thứ 4.
 ANS: 24
-E: 3 · 2 mũ 3 = 24.
+E: 3 · 2³ = 24.
 Q: sa | Cấp số nhân có u₁ = 2, q = 3. Tính tổng 4 số hạng đầu.
 ANS: 80
-E: 2 · (3 mũ 4 − 1)/(3 − 1) = 80.
+E: 2 · (3⁴ − 1)/(3 − 1) = 80.
 Q: sa | Tìm x > 0 để 4; x; 9 theo thứ tự lập thành cấp số nhân.
 ANS: 6
 E: x² = 36.
@@ -653,7 +656,7 @@ A) 4
 B) 8
 C) 6 *
 D) 12
-E: C(4, 2) = 6.
+E: C_{4}^{2} = 6.
 Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 1) Hình chóp S.A₁A₂…Aₙ | đỉnh S, đáy là đa giác, các mặt bên là tam giác
 2) Bốn cách xác định mặt phẳng | ba điểm không thẳng hàng; một đường và một điểm ngoài nó; hai đường cắt nhau; hai đường song song
@@ -697,13 +700,11 @@ DB: Dạng 2. Tính toán theo công thức
 - Chọn công thức phù hợp, thay số và tính cẩn thận.
 - Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Hình chóp S.ABCD có đáy là hình bình hành. Tìm giao tuyến của (SAB) và (SCD).
-B: S là điểm chung; AB 
-B:  CD.
+B: S là điểm chung; AB // CD.
 B: Giao tuyến qua S và song song với AB, CD.
 KQ: Đường thẳng qua S, song song với AB.
 VD: Tứ diện ABCD, M, N là trung điểm AB, AC. Chứng minh MN song song với giao tuyến của (DMN) và (DBC).
-B: MN là đường trung bình của △ABC ⇒ MN 
-B:  BC.
+B: MN là đường trung bình của △ABC ⇒ MN // BC.
 B: (DMN) ⊃ MN, (DBC) ⊃ BC, có điểm chung D.
 KQ: Giao tuyến qua D song song với MN và BC.
 GN: Song song: đồng phẳng và không có điểm chung.
@@ -744,13 +745,10 @@ E: AB và CD, AC và BD, AD và BC.
 MT: Nắm được: điều kiện để đường thẳng song song với mặt phẳng; tính chất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Điều kiện để đường thẳng song song với mặt phẳng
-- Nếu **a không nằm trong (P)** và **a song song với một đường thẳng b nằm trong (P)** thì **a 
--  (P)**.
+- Nếu **a không nằm trong (P)** và **a song song với một đường thẳng b nằm trong (P)** thì **a // (P)**.
 HINH: 11-toan/b12-1.svg | M, N là trung điểm SA, SB: MN // AB nên MN // (ABCD).
 LT: 2. Tính chất
-- Nếu a 
--  (P) và mặt phẳng (Q) chứa a, cắt (P) theo giao tuyến b thì **a 
--  b**.
+- Nếu a // (P) và mặt phẳng (Q) chứa a, cắt (P) theo giao tuyến b thì **a // b**.
 LT: 3. Ghi nhớ nhanh
 - **Đường thẳng song song mặt phẳng**: không có điểm chung với mặt phẳng.
 - **Dấu hiệu nhận biết**: a ⊄ (P), a // b, b ⊂ (P) thì a // (P).
@@ -765,16 +763,12 @@ DB: Dạng 2. Tính toán theo công thức
 - Chọn công thức phù hợp, thay số và tính cẩn thận.
 - Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Hình chóp S.ABCD đáy là hình bình hành, M, N là trung điểm SA, SB. Chứng minh MN // (SCD).
-B: MN là đường trung bình △SAB ⇒ MN 
-B:  AB.
-B: AB 
-B:  CD ⇒ MN 
-B:  CD, CD ⊂ (SCD), MN ⊄ (SCD).
+B: MN là đường trung bình △SAB ⇒ MN // AB.
+B: AB // CD ⇒ MN // CD, CD ⊂ (SCD), MN ⊄ (SCD).
 KQ: MN // (SCD).
 VD: Tứ diện ABCD, G là trọng tâm △ABD, M trên BC với BM = 2MC. Chứng minh MG // (ACD).
 B: Gọi N là trung điểm AD: BG = ⅔BN ⇒ BG/BN = 2/3 = BM/BC.
-B: Trong △BCN: MG 
-B:  CN ⊂ (ACD).
+B: Trong △BCN: MG // CN ⊂ (ACD).
 KQ: MG // (ACD).
 GN: Đường thẳng song song mặt phẳng: không có điểm chung với mặt phẳng.
 GN: Dấu hiệu nhận biết: a ⊄ (P), a // b, b ⊂ (P) thì a // (P).
@@ -813,8 +807,7 @@ E: Đường trung bình.
 MT: Nắm được: điều kiện để hai mặt phẳng song song; định lí Thalès và hình lăng trụ.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Điều kiện để hai mặt phẳng song song
-- Nếu (P) chứa **hai đường thẳng cắt nhau** và chúng cùng **song song với (Q)** thì **(P) 
--  (Q)**.
+- Nếu (P) chứa **hai đường thẳng cắt nhau** và chúng cùng **song song với (Q)** thì **(P) // (Q)**.
 HINH: 11-toan/b13-1.svg | Hình lăng trụ tam giác ABC.DEF: (ABC) // (DEF).
 LT: 2. Định lí Thalès và hình lăng trụ
 - Hình lăng trụ: các cạnh bên **song song và bằng nhau**, các mặt bên là **hình bình hành**. Hình hộp có 6 mặt là hình bình hành, 4 đường chéo đồng quy tại trung điểm mỗi đường.
@@ -833,9 +826,7 @@ DB: Dạng 2. Tính toán theo công thức
 - Chọn công thức phù hợp, thay số và tính cẩn thận.
 - Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Hình chóp S.ABC, M, N, P là trung điểm SA, SB, SC. Chứng minh (MNP) // (ABC).
-B: MN 
-B:  AB, NP 
-B:  BC ⇒ MN, NP cùng song song với (ABC).
+B: MN // AB, NP // BC ⇒ MN, NP cùng song song với (ABC).
 B: MN và NP cắt nhau tại N.
 KQ: (MNP) // (ABC).
 GN: Hai mặt phẳng song song: không có điểm chung.
@@ -1140,11 +1131,12 @@ E: f(x₀) – giới hạn – so sánh – kết luận.
 ## Chương VI. Hàm số mũ và hàm số lôgarit
 ### Bài 18. Lũy thừa với số mũ thực
 // @soan
-> 2 mũ 3 thì dễ, còn 2 mũ √3 là gì? Mở rộng lũy thừa đến số mũ thực.
+> 2³ thì dễ, còn 2^{√3} là gì? Mở rộng lũy thừa đến số mũ thực.
 MT: Nắm được: lũy thừa với số mũ nguyên, hữu tỉ; lũy thừa với số mũ thực.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lũy thừa với số mũ nguyên, hữu tỉ
 - a⁰ = 1; a⁻ⁿ = 1/aⁿ; **a^(m/n) = ⁿ√(aᵐ)** với a > 0.
+HINH: chung/mu-logarit.svg | Đồ thị hàm số mũ và hàm số lôgarit đối xứng nhau qua đường thẳng y = x
 LT: 2. Lũy thừa với số mũ thực
 - Có đầy đủ tính chất như số mũ nguyên. Nếu **a > 1**: aᵅ > aᵝ ⇔ α > β. Nếu **0 < a < 1**: aᵅ > aᵝ ⇔ α < β.
 LT: 3. Ghi nhớ nhanh
@@ -1198,10 +1190,10 @@ d) Nhân, chia cùng cơ số: a^(m/n) = ⁿ√(aᵐ), a > 0. | S
 E: Sửa lại – Số mũ nguyên âm: a⁻ⁿ = 1/aⁿ (a ≠ 0); Nhân, chia cùng cơ số: aᵅ·aᵝ = aᵅ⁺ᵝ; aᵅ : aᵝ = aᵅ⁻ᵝ.
 Q: sa | Tính 4^(2/2).
 ANS: 4
-E: 4 = 2 mũ 2 nên kết quả 2 mũ 2 = 4.
+E: 4 = 2² nên kết quả 2² = 4.
 Q: sa | Tính 64^(2/3).
 ANS: 16
-E: 64 = 4 mũ 3 nên kết quả 4 mũ 2 = 16.
+E: 64 = 4³ nên kết quả 4² = 16.
 Q: sa | Tính (1/2)⁻³.
 ANS: 8
 E: 2³ = 8.
@@ -1216,6 +1208,7 @@ MT: Nắm được: khái niệm lôgarit; tính chất của lôgarit.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm lôgarit
 - log_a 1 = 0; log_a a = 1; **a^(log_a M) = M**; log_a aᵅ = α.
+HINH: chung/mu-logarit.svg | Đồ thị hàm số mũ và hàm số lôgarit đối xứng nhau qua đường thẳng y = x
 LT: 2. Tính chất của lôgarit
 - Tích thành **tổng**, thương thành **hiệu**, lũy thừa thành **tích**. log_a b = 1/log_b a.
 LT: 3. Ghi nhớ nhanh
@@ -1269,10 +1262,10 @@ d) Lôgarit thập phân, tự nhiên: log_a Mᵅ = α·log_a M. | S
 E: Sửa lại – Đổi cơ số: log_a M = log_b M/log_b a; Lôgarit thập phân, tự nhiên: log M (cơ số 10); ln M (cơ số e ≈ 2,718).
 Q: sa | Tính lôgarit cơ số 3 của 27.
 ANS: 3
-E: 3 mũ 3 = 27.
+E: 3³ = 27.
 Q: sa | Tính lôgarit cơ số 5 của 125.
 ANS: 3
-E: 5 mũ 3 = 125.
+E: 5³ = 125.
 Q: sa | Cho log₂ 3 = a. Biểu diễn log₂ 24 = m + a. Tìm m.
 ANS: 3
 E: log₂ (8·3) = 3 + log₂ 3.
@@ -1340,7 +1333,7 @@ d) Quan hệ: đồ thị y = aˣ và y = log_a x đối xứng qua đường th
 E: Sửa lại – y = log_a x: D = (0; +∞), tập giá trị ℝ, qua (1; 0); 0 < a < 1: cả hai hàm số nghịch biến.
 Q: sa | Cho f(x) = 5ˣ. Tính f(2).
 ANS: 25
-E: 5 mũ 2 = 25.
+E: 5² = 25.
 Q: sa | Hàm số y = log(5 − x) xác định với bao nhiêu số nguyên dương x?
 ANS: 4
 E: x < 5: x = 1; 2; 3; 4.
@@ -1352,6 +1345,7 @@ MT: Nắm được: phương trình mũ, lôgarit cơ bản; bất phương trì
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phương trình mũ, lôgarit cơ bản
 - aˣ = b ⇔ x = log_a b (b > 0). log_a x = b ⇔ x = aᵇ. **log_a f(x) = log_a g(x)** ⇔ f(x) = g(x) với f(x) > 0 (hoặc g(x) > 0).
+HINH: chung/pt-mu.svg | Nghiệm là hoành độ giao điểm của đồ thị với đường thẳng y = b
 LT: 2. Bất phương trình mũ, lôgarit cơ bản
 - a > 1: aˣ > b ⇔ x > log_a b; log_a x > b ⇔ x > aᵇ. **0 < a < 1: đổi chiều** và nhớ điều kiện x > 0 với lôgarit.
 LT: 3. Ghi nhớ nhanh
@@ -1412,7 +1406,7 @@ ANS: 6
 E: x − 3 = 3 ⇒ x = 6.
 Q: sa | Giải phương trình log cơ số 5 của (x − 2) bằng 1.
 ANS: 7
-E: x − 2 = 5 mũ 1 = 5 ⇒ x = 7.
+E: x − 2 = 5¹ = 5 ⇒ x = 7.
 Q: sa | Gửi tiền lãi kép 7%/năm. Sau ít nhất bao nhiêu năm (số nguyên) số tiền tăng hơn gấp đôi?
 ANS: 11
 E: 1,07ⁿ > 2 ⇒ n > log₁,₀₇ 2 ≈ 10,24.
@@ -1442,12 +1436,10 @@ DB: Dạng 2. Tính toán theo công thức
 - Chọn công thức phù hợp, thay số và tính cẩn thận.
 - Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Hình lập phương ABCD.A'B'C'D'. Tính góc giữa AB và B'C'.
-B: B'C' 
-B:  BC, AB ⊥ BC.
+B: B'C' // BC, AB ⊥ BC.
 KQ: 90°.
 VD: Hình lập phương ABCD.A'B'C'D'. Tính góc giữa AC và A'B.
-B: A'B 
-B:  D'C ⇒ góc cần tìm là góc ACD'.
+B: A'B // D'C ⇒ góc cần tìm là góc ACD'.
 B: △ACD' đều (ba cạnh là ba đường chéo của ba mặt).
 KQ: 60°.
 GN: Góc giữa hai đường thẳng m, n: góc giữa a, b cùng đi qua O với a // m, b // n.
@@ -1493,9 +1485,7 @@ LT: 1. Đường thẳng vuông góc với mặt phẳng
 - Nếu d vuông góc với **hai đường thẳng cắt nhau** thuộc (P) thì **d ⊥ (P)**.
 HINH: 11-toan/b23-1.svg | SA ⊥ (ABC) nên SA ⊥ AB, SA ⊥ AC, SA ⊥ BC.
 LT: 2. Liên hệ giữa song song và vuông góc
-- a ⊥ (P), (P) 
--  (Q) ⇒ a ⊥ (Q). a ⊥ (P), a ⊥ (Q), (P) ≠ (Q) ⇒ (P) 
--  (Q).
+- a ⊥ (P), (P) // (Q) ⇒ a ⊥ (Q). a ⊥ (P), a ⊥ (Q), (P) ≠ (Q) ⇒ (P) // (Q).
 LT: 3. Ghi nhớ nhanh
 - **Định nghĩa**: d ⊥ (P) khi d vuông góc với mọi đường thẳng nằm trong (P).
 - **Dấu hiệu nhận biết**: d vuông góc với hai đường thẳng cắt nhau trong (P) thì d ⊥ (P).
@@ -1704,9 +1694,7 @@ B: BC ⊥ (SAB). Kẻ AH ⊥ SB thì AH ⊥ (SBC).
 B: 1/AH² = 1/a² + 1/a² ⇒ AH = a√2/2.
 KQ: a√2/2.
 VD: Hình lập phương cạnh a. Tính khoảng cách giữa hai đường thẳng AB và C'D'.
-B: C'D' 
-B:  CD 
-B:  AB nên hai đường song song.
+B: C'D' // CD // AB nên hai đường song song.
 B: Khoảng cách là đường chéo mặt bên: a√2.
 KQ: a√2.
 GN: Từ điểm đến mặt phẳng: độ dài đoạn vuông góc kẻ từ điểm đến mặt phẳng.
@@ -1823,6 +1811,7 @@ MT: Nắm được: biến cố hợp và biến cố giao; biến cố độc l
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biến cố hợp và biến cố giao
 - A ∪ B là tập con gồm các kết quả thuộc **A hoặc B**; A ∩ B gồm các kết quả thuộc **cả A và B**.
+HINH: chung/bien-co-hop-giao.svg | Biểu đồ Venn của biến cố hợp và biến cố giao
 LT: 2. Biến cố độc lập
 - Ví dụ: gieo hai xúc xắc, “xúc xắc I ra 6 chấm” và “xúc xắc II ra 6 chấm” là hai biến cố độc lập.
 LT: 3. Ghi nhớ nhanh
@@ -1879,6 +1868,7 @@ MT: Nắm được: công thức cộng cho hai biến cố xung khắc; công t
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Công thức cộng cho hai biến cố xung khắc
 - Nếu **A ∩ B = ∅** thì **P(A ∪ B) = P(A) + P(B)**.
+HINH: chung/bien-co-hop-giao.svg | Biểu đồ Venn của biến cố hợp và biến cố giao
 LT: 2. Công thức cộng xác suất
 - Với hai biến cố bất kì: **P(A ∪ B) = P(A) + P(B) − P(AB)**.
 LT: 3. Ghi nhớ nhanh
@@ -1944,6 +1934,7 @@ MT: Nắm được: công thức nhân xác suất; vận dụng, sơ đồ hìn
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Công thức nhân xác suất
 - Nếu A và B **độc lập** thì **P(AB) = P(A)·P(B)**.
+HINH: chung/nhan-xac-suat.svg | Hai người bắn độc lập: nhân xác suất dọc theo từng nhánh của sơ đồ cây
 LT: 2. Vận dụng, sơ đồ hình cây
 - Xác suất theo mỗi nhánh bằng **tích** các xác suất trên nhánh; cộng các nhánh thuận lợi.
 LT: 3. Ghi nhớ nhanh
@@ -2076,6 +2067,7 @@ MT: Nắm được: đạo hàm của các hàm số thường gặp; các quy t
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đạo hàm của các hàm số thường gặp
 - (xⁿ)' = nxⁿ⁻¹; (sin x)' = cos x; (cos x)' = −sin x; (cot x)' = −1/sin²x; (log_a x)' = 1/(x ln a).
+HINH: chung/dao-ham.svg | Đạo hàm và các quy tắc tính đạo hàm
 LT: 2. Các quy tắc
 - (u ± v)' = u' ± v'; **(uv)' = u'v + uv'**; **(u/v)' = (u'v − uv')/v²**; (ku)' = ku'.
 - Hàm hợp: **(uⁿ)' = nuⁿ⁻¹·u'; (sin u)' = u'cos u; (eᵘ)' = u'eᵘ; (ln u)' = u'/u**.
@@ -2150,6 +2142,7 @@ MT: Nắm được: khái niệm đạo hàm cấp hai; ý nghĩa cơ học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm đạo hàm cấp hai
 - Nếu hàm số y' có đạo hàm thì đạo hàm của y' là **đạo hàm cấp hai**, kí hiệu **y''** hoặc f''(x).
+HINH: chung/dao-ham.svg | Đạo hàm và các quy tắc tính đạo hàm
 LT: 2. Ý nghĩa cơ học
 - Vật chuyển động s = s(t): vận tốc **v = s'(t)**, gia tốc **a = s''(t)**.
 LT: 3. Ghi nhớ nhanh

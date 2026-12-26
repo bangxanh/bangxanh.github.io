@@ -135,6 +135,7 @@ MT: Nắm được: vận tốc; gia tốc.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vận tốc
 - Đồ thị v – t là đường **hình sin**, cùng chu kì với li độ.
+HINH: chung/dao-dong.svg | x = A cos(ωt + φ);   v = x′;   a = v′ = – ω²x
 LT: 2. Gia tốc
 - Gia tốc luôn hướng về **vị trí cân bằng**, tỉ lệ với li độ.
 LT: 3. Ghi nhớ nhanh
@@ -251,6 +252,7 @@ MT: Nắm được: động năng, thế năng, cơ năng; con lắc lò xo và 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Động năng, thế năng, cơ năng
 - Cơ năng tỉ lệ với **bình phương biên độ**.
+HINH: chung/nang-luong-dao-dong.svg | Tại biên thế năng cực đại; tại vị trí cân bằng động năng cực đại
 LT: 2. Con lắc lò xo và con lắc đơn
 - **T = 2π√(m/k)**; **T = 2π√(l/g)** (không phụ thuộc khối lượng).
 LT: 3. Ghi nhớ nhanh
@@ -309,6 +311,7 @@ MT: Nắm được: dao động tắt dần, dao động cưỡng bức; hiện 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dao động tắt dần, dao động cưỡng bức
 - Biên độ dao động cưỡng bức phụ thuộc **biên độ ngoại lực, lực cản, độ chênh lệch f và f₀**.
+HINH: chung/cong-huong.svg | Cộng hưởng: tần số lực cưỡng bức bằng tần số riêng thì biên độ lớn nhất
 LT: 2. Hiện tượng cộng hưởng
 - Lực cản càng **nhỏ**, cộng hưởng càng **rõ nét**.
 LT: 3. Ghi nhớ nhanh
@@ -391,6 +394,7 @@ LT: 4. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộ
 - **Cộng hưởng**: biên độ cưỡng bức cực đại khi f = f₀.
 - **Ứng dụng tắt dần**: bộ giảm xóc ô tô, cửa tự khép.
 - **Lợi và hại của cộng hưởng**: hộp đàn, lò vi sóng; sập cầu, nứt nhà.
+HINH: chung/nang-luong-dao-dong.svg | Tại biên thế năng cực đại; tại vị trí cân bằng động năng cực đại
 DB: Dạng 1. Vận tốc, gia tốc trong dao động điều hòa
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -474,6 +478,7 @@ MT: Nắm được: giải thích sự tạo thành sóng; các đại lượng 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Giải thích sự tạo thành sóng
 - Các phần tử dao động **tại chỗ**, không truyền đi theo sóng.
+HINH: chung/song.svg | v = λ.f = λ/T: sóng truyền dao động và năng lượng, không truyền vật chất
 LT: 2. Các đại lượng đặc trưng
 - Khoảng cách giữa hai đỉnh sóng liên tiếp bằng **λ**.
 LT: 3. Ghi nhớ nhanh
@@ -532,6 +537,7 @@ MT: Nắm được: sóng ngang, sóng dọc; sự truyền năng lượng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sóng ngang, sóng dọc
 - Sóng cơ **không** truyền được trong chân không.
+HINH: chung/song.svg | v = λ.f = λ/T: sóng truyền dao động và năng lượng, không truyền vật chất
 LT: 2. Sự truyền năng lượng
 - Sóng thần, sóng địa chấn có năng lượng rất lớn. Âm nghe được: **16 Hz – 20 000 Hz**.
 LT: 3. Ghi nhớ nhanh
@@ -717,6 +723,7 @@ MT: Nắm được: giao thoa của hai sóng mặt nước; thí nghiệm Young
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Giao thoa của hai sóng mặt nước
 - (Hai nguồn cùng pha) Các đường cực đại, cực tiểu là những đường **hypebol**.
+HINH: chung/giao-thoa.svg | Hai nguồn kết hợp cùng pha: có chỗ tăng cường, có chỗ triệt tiêu
 LT: 2. Thí nghiệm Young về giao thoa ánh sáng
 - Vân sáng: **x_s = k·i**; vân tối: **x_t = (k + ½)·i**.
 LT: 3. Ghi nhớ nhanh
@@ -776,6 +783,7 @@ MT: Nắm được: sự tạo thành sóng dừng; điều kiện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự tạo thành sóng dừng
 - Tại đầu **cố định**, sóng phản xạ **ngược pha** với sóng tới; đầu **tự do**: cùng pha.
+HINH: chung/song-dung.svg | Sóng dừng trên dây hai đầu cố định (hình vẽ có k = 3 bó sóng)
 LT: 2. Điều kiện
 - n là số **bụng sóng** (hai đầu cố định), số nút = n + 1.
 LT: 3. Ghi nhớ nhanh
@@ -1006,6 +1014,7 @@ MT: Nắm được: lực hút và lực đẩy giữa các điện tích; đị
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Lực hút và lực đẩy giữa các điện tích
 - Nhiễm điện do **cọ xát, tiếp xúc, hưởng ứng**.
+HINH: chung/coulomb.svg | Định luật Coulomb: khoảng cách tăng gấp đôi thì lực giảm bốn lần
 LT: 2. Định luật Coulomb
 - Lực có phương nằm trên **đường nối** hai điện tích; tỉ lệ nghịch với **bình phương** khoảng cách.
 LT: 3. Ghi nhớ nhanh
@@ -1061,6 +1070,7 @@ MT: Nắm được: cường độ điện trường; điện phổ, đường s
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cường độ điện trường
 - Lực tác dụng lên điện tích q: **F⃗ = q·E⃗**; q > 0 cùng chiều, q < 0 ngược chiều.
+HINH: chung/dien-truong.svg | Đường sức điện: vẽ điện trường bằng các đường có hướng
 LT: 2. Điện phổ, đường sức điện
 - Nơi đường sức **mau** thì điện trường **mạnh**.
 LT: 3. Ghi nhớ nhanh
@@ -1119,6 +1129,7 @@ MT: Nắm được: khái niệm, công thức; tác dụng lên điện tích c
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, công thức
 - **E = U/d** (d: khoảng cách hai bản).
+HINH: chung/dien-truong.svg | Đường sức điện: vẽ điện trường bằng các đường có hướng
 LT: 2. Tác dụng lên điện tích chuyển động
 - Tương tự chuyển động **ném ngang** trong trọng trường.
 LT: 3. Ghi nhớ nhanh
@@ -1176,6 +1187,7 @@ MT: Nắm được: công của lực điện; thế năng của điện tích t
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Công của lực điện
 - d > 0 khi điểm cuối ở phía **cùng chiều** đường sức so với điểm đầu.
+HINH: chung/the-dien.svg | Công của lực điện không phụ thuộc hình dạng đường đi
 LT: 2. Thế năng của điện tích trong điện trường
 - Đặc trưng cho khả năng **sinh công** của điện trường.
 LT: 3. Ghi nhớ nhanh
@@ -1227,6 +1239,7 @@ MT: Nắm được: điện thế; hiệu điện thế.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Điện thế
 - Đại lượng **đại số**, đặc trưng cho điện trường về phương diện tạo ra thế năng.
+HINH: chung/the-dien.svg | Công của lực điện không phụ thuộc hình dạng đường đi
 LT: 2. Hiệu điện thế
 - U_MN = −U_NM. **A = q·U**.
 LT: 3. Ghi nhớ nhanh
@@ -1281,6 +1294,7 @@ MT: Nắm được: tụ điện, điện dung; ghép tụ và năng lượng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tụ điện, điện dung
 - 1 µF = 10⁻⁶ F; 1 nF = 10⁻⁹ F; 1 pF = 10⁻¹² F.
+HINH: chung/tu-dien.svg | Tụ điện tích trữ điện tích và năng lượng điện trường
 LT: 2. Ghép tụ và năng lượng
 - Trên vỏ tụ ghi **điện dung** và **hiệu điện thế giới hạn**.
 LT: 3. Ghi nhớ nhanh
@@ -1338,6 +1352,7 @@ MT: Nắm được: cường độ dòng điện; liên hệ với mật độ v
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cường độ dòng điện
 - Đặc trưng cho độ mạnh, yếu của dòng điện. 1 C = lượng điện tích qua tiết diện trong 1 s khi I = 1 A.
+HINH: chung/mach-dien.svg | Mạch điện kín thì có dòng điện chạy qua, đèn sáng
 LT: 2. Liên hệ với mật độ và tốc độ hạt mang điện
 - **I = Snve** (n: mật độ hạt, v: tốc độ trôi).
 LT: 3. Ghi nhớ nhanh
@@ -1392,6 +1407,7 @@ MT: Nắm được: điện trở, định luật Ohm; ảnh hưởng của nhi�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Điện trở, định luật Ohm
 - Nguyên nhân: electron va chạm với các **ion dương** ở nút mạng.
+HINH: chung/do-dien.svg | Đo cường độ dòng điện bằng ampe kế, đo hiệu điện thế bằng vôn kế
 LT: 2. Ảnh hưởng của nhiệt độ
 - R = R₀[1 + α(t − t₀)].
 LT: 3. Ghi nhớ nhanh
@@ -1447,6 +1463,7 @@ MT: Nắm được: nguồn điện, suất điện động; ảnh hưởng củ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Nguồn điện, suất điện động
 - **Lực lạ** bên trong nguồn duy trì hiệu điện thế.
+HINH: chung/nguon-dien.svg | Nguồn điện duy trì hiệu điện thế giữa hai cực; mạch ngoài có điện trở R
 LT: 2. Ảnh hưởng của điện trở trong
 - U = ξ khi mạch **hở** (I = 0).
 LT: 3. Ghi nhớ nhanh
@@ -1501,6 +1518,7 @@ MT: Nắm được: năng lượng điện, công suất điện; năng lượng
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Năng lượng điện, công suất điện
 - 1 kWh = **3,6·10⁶ J**.
+HINH: chung/dien-nang.svg | 1 kWh (một số điện) = 1000 W × 1 h = 3 600 000 J
 LT: 2. Năng lượng và công suất của nguồn
 - ξI = UI + rI².
 LT: 3. Ghi nhớ nhanh
@@ -1614,7 +1632,7 @@ E: Ngắt công tắc sau mỗi lần đo.
 # 11 | khtn | Hóa học 11
 ## Chương 1. Cân bằng hóa học
 ### Bài 1. Khái niệm về cân bằng hóa học
-> Nhiều phản ứng không xảy ra "đến cùng" mà tiến tới trạng thái cân bằng – hiểu cân bằng hóa học giúp điều khiển sản xuất ammonia, sulfuric acid… hiệu quả hơn.
+> Nhiều phản ứng không xảy ra “đến cùng” mà tiến tới trạng thái cân bằng – hiểu cân bằng hóa học giúp điều khiển sản xuất ammonia, sulfuric acid… hiệu quả hơn.
 MT: Phân biệt phản ứng một chiều và phản ứng thuận nghịch; nêu được trạng thái cân bằng hóa học.
 MT: Viết được biểu thức hằng số cân bằng K_C và tính K_C.
 MT: Vận dụng nguyên lí chuyển dịch cân bằng Le Chatelier khi thay đổi nồng độ, nhiệt độ, áp suất.
@@ -1692,8 +1710,10 @@ MT: Nắm được: sự điện li, thuyết acid – base; pH và chuẩn đ�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự điện li, thuyết acid – base
 - HCO₃⁻, H₂O là chất **lưỡng tính** (vừa cho vừa nhận H⁺).
+HINH: chung/ph.svg | Thang pH cho biết độ acid, base của dung dịch
 LT: 2. pH và chuẩn độ, thủy phân ion
 - Al³⁺, Fe³⁺ thủy phân tạo môi trường **acid**; CO₃²⁻ tạo môi trường **base**.
+HINH: chung/dien-li.svg | Chất điện li phân li ra ion nên dung dịch dẫn được điện
 LT: 3. Ghi nhớ nhanh
 - **Sự điện li**: quá trình phân li các chất trong nước tạo thành ion.
 - **Chất điện li mạnh**: phân li hoàn toàn: HCl, NaOH, muối tan.
@@ -1754,6 +1774,7 @@ LT: 1. Cân bằng trong dung dịch nước
 - **Thuyết Brønsted – Lowry**: acid cho H⁺, base nhận H⁺.
 - **pH**: pH = −log[H⁺], [H⁺] = 10^(−pH).
 HINH: 11-khtn/hhb3-1.svg | Tóm tắt bằng hình: Sự điện li, Chất điện li mạnh, Chất điện li yếu, Thuyết Brønsted – Lowry, pH, Tích số ion của nước.
+HINH: chung/can-bang.svg | Cân bằng hóa học là cân bằng động: hai chiều vẫn tiếp tục xảy ra
 DB: Dạng 1. Cân bằng trong dung dịch nước
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -1796,6 +1817,7 @@ MT: Nắm được: trạng thái tự nhiên, cấu tạo; tính chất hóa h�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trạng thái tự nhiên, cấu tạo
 - Ở điều kiện thường khá **trơ** về mặt hóa học.
+HINH: chung/nitrogen.svg | Nitrogen trơ ở nhiệt độ thường vì có liên kết ba N≡N
 LT: 2. Tính chất hóa học và ứng dụng
 - Khi có sấm sét: N₂ → NO → NO₂ → HNO₃ theo mưa cung cấp **đạm** cho đất.
 LT: 3. Ghi nhớ nhanh
@@ -1853,6 +1875,7 @@ MT: Nắm được: ammonia; muối ammonium.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ammonia
 - NH₃ + HCl → NH₄Cl (khói trắng). Phân tử có **liên kết hydrogen** với nước.
+HINH: chung/ammonia.svg | Phân tử NH₃ hình chóp tam giác, mùi khai, là base yếu
 LT: 2. Muối ammonium
 - Nhận biết NH₄⁺: đun với kiềm có khí **mùi khai**, làm xanh quỳ ẩm.
 LT: 3. Ghi nhớ nhanh
@@ -1911,6 +1934,7 @@ MT: Nắm được: các oxide của nitrogen, mưa acid; nitric acid và hiện
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các oxide của nitrogen, mưa acid
 - Tác hại: phá hủy công trình, chết cây, chua đất.
+HINH: chung/hop-chat-nitrogen.svg | Oxide của nitrogen, sulfur trong khí thải gây ra mưa acid
 LT: 2. Nitric acid và hiện tượng phú dưỡng
 - Cu + 4HNO₃(đặc) → Cu(NO₃)₂ + 2NO₂ + 2H₂O.
 LT: 3. Ghi nhớ nhanh
@@ -1969,6 +1993,7 @@ MT: Nắm được: sulfur; sulfur dioxide.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sulfur
 - Dùng rắc lên **thủy ngân** rơi vãi. Lưu hóa cao su, sản xuất diêm.
+HINH: chung/sulfur.svg | SO₂: khí mùi hắc, độc, là nguyên nhân chính gây mưa acid
 LT: 2. Sulfur dioxide
 - SO₂ + 2H₂S → 3S + 2H₂O (oxi hóa); 2SO₂ + O₂ ⇌ 2SO₃ (khử).
 LT: 3. Ghi nhớ nhanh
@@ -2117,6 +2142,7 @@ LT: 4. Sulfur và sulfur dioxide
 - **Tính khử**: với O₂, F₂: S + O₂ → SO₂.
 - **SO₂**: khí không màu, mùi hắc, độc; oxide acid.
 - **SO₂ vừa khử vừa oxi hóa**: tẩy trắng, sản xuất H₂SO₄.
+HINH: chung/hop-chat-nitrogen.svg | Oxide của nitrogen, sulfur trong khí thải gây ra mưa acid
 LT: 5. Sulfuric acid và muối sulfate
 - **H₂SO₄**: chất lỏng sánh như dầu, tan vô hạn trong nước, tỏa nhiều nhiệt.
 - **H₂SO₄ loãng**: tính acid mạnh.
@@ -2206,6 +2232,7 @@ MT: Nắm được: khái niệm, đặc điểm chung; phân loại, nhóm ch�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, đặc điểm chung
 - **Hóa học hữu cơ** nghiên cứu các hợp chất hữu cơ.
+HINH: chung/huu-co.svg | Hợp chất hữu cơ là hợp chất của carbon (trừ CO, CO₂, muối carbonate…)
 LT: 2. Phân loại, nhóm chức, phổ IR
 - O–H alcohol: 3 600 – 3 300 cm⁻¹; C=O: 1 780 – 1 650 cm⁻¹.
 LT: 3. Ghi nhớ nhanh
@@ -2379,6 +2406,7 @@ MT: Nắm được: thuyết cấu tạo, công thức cấu tạo; đồng phâ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thuyết cấu tạo, công thức cấu tạo
 - Carbon hóa trị **4**, tạo mạch hở, mạch vòng.
+HINH: chung/huu-co.svg | Hợp chất hữu cơ là hợp chất của carbon (trừ CO, CO₂, muối carbonate…)
 LT: 2. Đồng phân, đồng đẳng
 - CH₃CH₂OH và CH₃OCH₃ là đồng phân **loại nhóm chức**.
 LT: 3. Ghi nhớ nhanh
@@ -2546,6 +2574,7 @@ MT: Nắm được: khái niệm, danh pháp; tính chất hóa học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, danh pháp
 - Bốn chất đầu là chất **khí**: methane, ethane, propane, butane.
+HINH: chung/alkane.svg | Alkane: chỉ có liên kết đơn, phản ứng đặc trưng là phản ứng thế
 LT: 2. Tính chất hóa học
 - Ưu tiên thế H ở carbon **bậc cao hơn** (bromine chọn lọc hơn chlorine).
 LT: 3. Ghi nhớ nhanh
@@ -2600,6 +2629,7 @@ MT: Nắm được: khái niệm, đồng phân, danh pháp; tính chất hóa h
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, đồng phân, danh pháp
 - Ethene, propene, but-1-ene; ethyne (acetylene), propyne.
+HINH: chung/alkene.svg | Liên kết đôi C=C kém bền nên dễ tham gia phản ứng cộng, trùng hợp
 LT: 2. Tính chất hóa học
 - **Markovnikov**: H cộng vào C có **nhiều H hơn**, X vào C ít H hơn. Trùng hợp tạo PE, PP.
 LT: 3. Ghi nhớ nhanh
@@ -2658,6 +2688,7 @@ MT: Nắm được: khái niệm, cấu tạo, danh pháp; tính chất, ứng d
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, cấu tạo, danh pháp
 - Dễ **thế**, khó **cộng**, bền với chất oxi hóa.
+HINH: chung/arene.svg | Vòng benzene: sáu nguyên tử C tạo thành lục giác đều
 LT: 2. Tính chất, ứng dụng
 - Styrene → polystyrene. Benzene **độc**, có thể gây ung thư.
 LT: 3. Ghi nhớ nhanh
@@ -2735,6 +2766,7 @@ LT: 3. Arene (Hydrocarbon thơm)
 - **Quy tắc thế**: nhóm alkyl định hướng ortho, para.
 - **Phản ứng cộng**: với H₂ (Ni, t°), Cl₂ (ánh sáng).
 HINH: 11-khtn/hhb18-3.svg | Tóm tắt bằng hình: Benzene C₆H₆, Dãy đồng đẳng, Phản ứng thế, Quy tắc thế, Phản ứng cộng, Toluene.
+HINH: chung/alkene.svg | Liên kết đôi C=C kém bền nên dễ tham gia phản ứng cộng, trùng hợp
 DB: Dạng 1. Alkane
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -2811,6 +2843,7 @@ MT: Nắm được: khái niệm, tính chất; ứng dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, tính chất
 - Không tan trong nước, tan trong dung môi hữu cơ.
+HINH: chung/dan-xuat-halogen.svg | Thay nguyên tử H của hydrocarbon bằng nguyên tử halogen
 LT: 2. Ứng dụng
 - HFC, HFO thay thế CFC.
 LT: 3. Ghi nhớ nhanh
@@ -2869,6 +2902,7 @@ MT: Nắm được: khái niệm, danh pháp, tính chất vật lí; tính ch�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, danh pháp, tính chất vật lí
 - Methanol, ethanol, propan-1-ol, glycerol C₃H₅(OH)₃.
+HINH: chung/ethylic-alcohol.svg | Phân tử có nhóm –OH; tan vô hạn trong nước, cháy tỏa nhiều nhiệt
 LT: 2. Tính chất hóa học, điều chế
 - C₂H₅OH → C₂H₄ + H₂O (H₂SO₄ đặc, 170°C); → ether (140°C).
 LT: 3. Ghi nhớ nhanh
@@ -2922,6 +2956,7 @@ MT: Nắm được: khái niệm, tính chất vật lí; tính chất hóa họ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, tính chất vật lí
 - C₆H₅OH; đồng đẳng cresol.
+HINH: chung/phenol.svg | Phenol: nhóm –OH gắn trực tiếp vào vòng benzene
 LT: 2. Tính chất hóa học
 - C₆H₅OH + NaOH → C₆H₅ONa + H₂O; C₆H₅ONa + CO₂ + H₂O → C₆H₅OH + NaHCO₃.
 LT: 3. Ghi nhớ nhanh
@@ -2998,6 +3033,7 @@ LT: 3. Phenol
 - **Phản ứng thế ở vòng**: với nước bromine tạo kết tủa trắng.
 - **Ứng dụng**: nhựa phenol formaldehyde, thuốc, phẩm nhuộm.
 HINH: 11-khtn/hhb22-3.svg | Tóm tắt bằng hình: Phenol, Tính chất vật lí, Tính acid yếu, Phản ứng thế ở vòng, Ứng dụng.
+HINH: chung/ethylic-alcohol.svg | Phân tử có nhóm –OH; tan vô hạn trong nước, cháy tỏa nhiều nhiệt
 DB: Dạng 1. Dẫn xuất halogen
 - Đọc kĩ câu hỏi, gạch chân từ khóa.
 - Nhớ lại các ý chính trong phần “Ghi nhớ nhanh”.
@@ -3074,6 +3110,7 @@ MT: Nắm được: khái niệm, danh pháp; tính chất hóa học, ứng d�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, danh pháp
 - HCHO methanal; CH₃CHO ethanal; CH₃COCH₃ propanone.
+HINH: chung/carbonyl.svg | Nhóm carbonyl C=O có trong aldehyde và ketone
 LT: 2. Tính chất hóa học, ứng dụng
 - CH₃CHO + 2[Ag(NH₃)₂]OH → CH₃COONH₄ + 2Ag + 3NH₃ + H₂O.
 LT: 3. Ghi nhớ nhanh
@@ -3326,6 +3363,7 @@ MT: Nắm được: ba giai đoạn trao đổi nước; động lực dòng m�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ba giai đoạn trao đổi nước
 - **Hấp thụ ở rễ → vận chuyển ở thân → thoát hơi nước ở lá**; con đường gian bào và tế bào chất
+HINH: chung/nuoc-trong-cay.svg | Ba lực đưa nước lên cao: áp suất rễ, lực liên kết, lực hút do thoát hơi nước
 LT: 2. Động lực dòng mạch gỗ
 - **Lực hút** do thoát hơi nước (chủ yếu), **lực đẩy** của rễ, **lực liên kết** giữa các phân tử nước và với thành mạch
 LT: 3. Dinh dưỡng nitrogen
@@ -3764,6 +3802,7 @@ MT: Nắm được: vai trò; bốn hình thức trao đổi khí.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò
 - Lấy **O₂**, thải **CO₂**, cung cấp năng lượng cho tế bào
+HINH: chung/ho-hap-dv.svg | Bốn hình thức trao đổi khí ở động vật
 LT: 2. Bốn hình thức trao đổi khí
 - **Bề mặt cơ thể – ống khí – mang – phổi**
 LT: 3. Ghi nhớ nhanh
@@ -4119,6 +4158,7 @@ MT: Nắm được: cơ chế hướng sáng của thân; ứng dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cơ chế hướng sáng của thân
 - Auxin tập trung ở **phía tối**, tế bào phía tối dài ra → cong về phía sáng
+HINH: chung/cam-ung-cay.svg | Cảm ứng ở thực vật: phản ứng lại kích thích từ môi trường
 LT: 2. Ứng dụng
 - Trồng cây đúng khoảng cách, làm giàn, tưới rãnh giúp rễ lan
 LT: 3. Ghi nhớ nhanh
@@ -4300,6 +4340,7 @@ MT: Nắm được: cơ sở thần kinh; ứng dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cơ sở thần kinh
 - Là chuỗi **phản xạ**: bẩm sinh – không điều kiện; học được – có điều kiện
+HINH: chung/tap-tinh.svg | Tập tính bẩm sinh và tập tính học được
 LT: 2. Ứng dụng
 - Huấn luyện chó nghiệp vụ, **bẫy pheromone** diệt côn trùng, chăn nuôi
 LT: 3. Ghi nhớ nhanh
@@ -4359,6 +4400,7 @@ MT: Nắm được: mối quan hệ; ứng dụng vòng đời.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Mối quan hệ
 - Sinh trưởng là **cơ sở** của phát triển; phát triển thúc đẩy sinh trưởng
+HINH: chung/sinh-truong.svg | Sinh trưởng và phát triển gắn liền với nhau trong vòng đời
 LT: 2. Ứng dụng vòng đời
 - Diệt muỗi ở giai đoạn **bọ gậy (ấu trùng)**: đậy chum, thả cá
 LT: 3. Ghi nhớ nhanh
@@ -4822,6 +4864,7 @@ MT: Nắm được: ưu điểm thụ tinh trong, đẻ con; điều hòa sinh t
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ưu điểm thụ tinh trong, đẻ con
 - Tỉ lệ thụ tinh cao, con được **bảo vệ, nuôi dưỡng** tốt
+HINH: chung/sinh-san-dong-vat.svg | Động vật đẻ trứng hoặc đẻ con để duy trì nòi giống
 LT: 2. Điều hòa sinh trứng
 - **FSH, LH** kích thích nang trứng chín, rụng; thể vàng tiết progesterone, estrogen
 LT: 3. Sinh đẻ có kế hoạch
@@ -4933,6 +4976,7 @@ MT: Nắm được: chọn nghề.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chọn nghề
 - Dựa vào **sở thích, năng lực, nhu cầu xã hội**
+HINH: chung/nghe-sinh-hoc.svg | Tìm hiểu để chọn nghề phù hợp với sở thích và năng lực
 LT: 2. Ghi nhớ nhanh
 - **Y dược**: bác sĩ, điều dưỡng, dược sĩ.
 - **Nông nghiệp**: kĩ sư trồng trọt, chăn nuôi, thú y.

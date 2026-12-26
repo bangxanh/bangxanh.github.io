@@ -2640,7 +2640,7 @@ LT: 1. Tên gọi các thành phần
 HINH: 2-toan/b38-1.svg | Mỗi thành phần của phép tính có một tên gọi riêng.
 DB: Dạng 1. Gọi tên thành phần
 - Nhìn dấu phép tính.
-- Đọc tên từ trái sang phải: thừa số – thừa số  – tích.
+- Đọc tên từ trái sang phải: thừa số – thừa số – tích.
 DB: Dạng 2. Tính tích
 - Viết phép tính với hai số đã cho.
 - Tính kết quả.

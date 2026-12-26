@@ -73,6 +73,7 @@ MT: Nắm được: động năng; thế năng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Động năng
 - **W_đ = ½mv²** (m: kg; v: m/s). Động năng phụ thuộc **khối lượng** và **bình phương tốc độ**.
+HINH: chung/dong-nang-the-nang.svg | Khi xuống dốc, thế năng chuyển hóa dần thành động năng
 LT: 2. Thế năng
 - **W_t = P·h** = 10·m·h (P: N; h: m) với gốc thế năng ở mặt đất.
 LT: 3. Ghi nhớ nhanh
@@ -133,6 +134,7 @@ MT: Nắm được: khái niệm cơ năng; sự chuyển hóa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm cơ năng
 - **W = W_đ + W_t = ½mv² + Ph** (J).
+HINH: chung/co-nang.svg | Con lắc: thế năng và động năng chuyển hóa cho nhau, cơ năng không đổi (bỏ qua lực cản)
 LT: 2. Sự chuyển hóa
 - Nếu bỏ qua lực cản, ma sát thì **cơ năng không đổi**. Thực tế cơ năng giảm dần do chuyển thành **nhiệt năng**, năng lượng âm.
 LT: 3. Ghi nhớ nhanh
@@ -194,8 +196,10 @@ MT: Nắm được: công; công suất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Công
 - **A = F·s** (lực cùng hướng chuyển động). Nếu lực **vuông góc** với hướng chuyển động thì công bằng 0.
+HINH: chung/cong.svg | Lực làm vật dịch chuyển thì sinh công
 LT: 2. Công suất
 - **P = A/t**; 1 W = 1 J/s; 1 kW = 1 000 W; 1 HP = 746 W.
+HINH: chung/cong-suat.svg | Làm cùng một công, ai nhanh hơn thì công suất lớn hơn
 LT: 3. Ghi nhớ nhanh
 - **Công cơ học**: lực tác dụng làm vật dịch chuyển theo hướng của lực.
 - **Công thức công**: A bằng F·s.
@@ -308,6 +312,7 @@ MT: Nắm được: hiện tượng phản xạ toàn phần; điều kiện và
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hiện tượng phản xạ toàn phần
 - Khi tăng góc tới, tia khúc xạ mờ dần rồi biến mất, chỉ còn tia phản xạ.
+HINH: chung/khuc-xa-phan-xa.svg | Phản xạ toàn phần: ánh sáng từ nước ra không khí với góc tới lớn hơn góc giới hạn
 LT: 2. Điều kiện và ứng dụng
 - **n₁ > n₂** và **i ≥ i_th** với **sin i_th = n₂/n₁**. Cáp quang: lõi có chiết suất lớn hơn vỏ.
 LT: 3. Ghi nhớ nhanh
@@ -548,6 +553,7 @@ MT: Nắm được: kính lúp; bài tập thấu kính.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Kính lúp
 - Số ghi 2x, 3x, 5x… là **số bội giác**: **G = 25/f**.
+HINH: chung/kinh-lup.svg | Kính lúp là thấu kính hội tụ: đặt vật trong khoảng tiêu cự để có ảnh ảo lớn hơn vật
 LT: 2. Bài tập thấu kính
 - Vẽ ảnh bằng **hai trong ba tia đặc biệt**; dùng **tam giác đồng dạng** để tính khoảng cách và chiều cao ảnh.
 LT: 3. Ghi nhớ nhanh
@@ -670,6 +676,7 @@ MT: Nắm được: đoạn mạch nối tiếp; đoạn mạch song song.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đoạn mạch nối tiếp
 - Dòng điện có cường độ **như nhau** tại mọi điểm. **R_tđ = R₁ + R₂ + …**
+HINH: chung/noi-tiep-song-song.svg | Nối tiếp: cùng dòng điện. Song song: cùng hiệu điện thế
 LT: 2. Đoạn mạch song song
 - Các nhánh có **cùng hiệu điện thế**. **1/R_tđ = 1/R₁ + 1/R₂**; với hai điện trở: **R_tđ = R₁R₂/(R₁ + R₂)**.
 LT: 3. Ghi nhớ nhanh
@@ -729,6 +736,7 @@ MT: Nắm được: năng lượng của dòng điện; công suất điện.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Năng lượng của dòng điện
 - **W = P·t = UIt**. Tiền điện = số kWh × đơn giá.
+HINH: chung/dien-nang.svg | 1 kWh (một số điện) = 1000 W × 1 h = 3 600 000 J
 LT: 2. Công suất điện
 - Bóng đèn ghi **220 V – 40 W**: khi mắc vào 220 V thì công suất tiêu thụ là 40 W, I = 40/220 A.
 LT: 3. Ghi nhớ nhanh
@@ -788,8 +796,10 @@ MT: Nắm được: hiện tượng cảm ứng điện từ; nguyên tắc tạ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hiện tượng cảm ứng điện từ
 - Điều kiện: **số đường sức từ xuyên qua tiết diện S của cuộn dây dẫn kín biến thiên**.
+HINH: chung/cam-ung-dien-tu.svg | Từ thông qua cuộn dây biến thiên thì trong cuộn dây xuất hiện dòng điện cảm ứng
 LT: 2. Nguyên tắc tạo ra dòng điện xoay chiều
 - Cho **nam châm quay** trước cuộn dây kín hoặc cho **cuộn dây quay** trong từ trường.
+HINH: chung/may-phat.svg | Máy phát điện xoay chiều: khung dây quay đều sinh ra suất điện động xoay chiều
 LT: 3. Ghi nhớ nhanh
 - **Hiện tượng cảm ứng điện từ**: xuất hiện dòng điện trong cuộn dây kín khi số đường sức từ xuyên qua biến thiên.
 - **Dòng điện cảm ứng**: dòng điện sinh ra nhờ cảm ứng điện từ.
@@ -845,6 +855,7 @@ MT: Nắm được: các tác dụng; an toàn khi sử dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các tác dụng
 - Dòng điện xoay chiều có tác dụng **nhiệt, phát sáng, từ, sinh lí**. Lực từ tác dụng lên nam châm **đổi chiều** khi dòng điện đổi chiều.
+HINH: chung/tac-dung-dong-dien.svg | Năm tác dụng của dòng điện và ứng dụng
 LT: 2. An toàn khi sử dụng
 - Dòng điện xoay chiều tần số 50 Hz rất **nguy hiểm** với cơ thể người.
 LT: 3. Ghi nhớ nhanh
@@ -903,8 +914,10 @@ MT: Nắm được: vòng năng lượng trên Trái Đất; năng lượng hóa
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vòng năng lượng trên Trái Đất
 - Mặt Trời → **quang hợp** → sinh vật → nhiên liệu hóa thạch; Mặt Trời → gió, **vòng tuần hoàn nước** → thủy điện.
+HINH: chung/trai-dat-mat-troi.svg | Vòng năng lượng trên Trái Đất bắt đầu từ Mặt Trời
 LT: 2. Năng lượng hóa thạch
 - Hình thành qua **hàng trăm triệu năm**, sẽ cạn kiệt nếu khai thác quá mức.
+HINH: chung/nhien-lieu-hoa-thach.svg | Nhiên liệu hóa thạch: than, dầu mỏ, khí thiên nhiên – có hạn và phát thải CO₂
 LT: 3. Ghi nhớ nhanh
 - **Vòng năng lượng**: năng lượng Mặt Trời được chuyển hóa qua quang hợp, vòng tuần hoàn nước, gió, nhiên liệu.
 - **Năng lượng hóa thạch**: than mỏ, dầu mỏ, khí tự nhiên.
@@ -960,6 +973,7 @@ MT: Nắm được: một số dạng năng lượng tái tạo; sử dụng hi�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Một số dạng năng lượng tái tạo
 - Ít phát thải khí nhà kính, không cạn kiệt. Thủy điện lớn có thể ảnh hưởng **hệ sinh thái**.
+HINH: chung/nang-luong-sach.svg | Năng lượng tái tạo: pin mặt trời, tua-bin gió, nhà máy thủy điện
 LT: 2. Sử dụng hiệu quả, bảo vệ môi trường
 - Kết hợp nhiều nguồn, lưu trữ điện, dùng thiết bị tiết kiệm năng lượng.
 LT: 3. Ghi nhớ nhanh
@@ -1022,6 +1036,7 @@ MT: Nắm được: tính chất vật lí; tính chất hóa học.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tính chất vật lí
 - **Dẻo, dẫn điện, dẫn nhiệt, ánh kim**. Hg là kim loại **lỏng** ở điều kiện thường; W có nhiệt độ nóng chảy cao nhất.
+HINH: chung/kim-loai.svg | Tính chất vật lí chung của kim loại và phản ứng với dung dịch acid
 LT: 2. Tính chất hóa học
 - Với **oxygen**: 2Mg + O₂ → 2MgO; với **phi kim khác**: 2Fe + 3Cl₂ → 2FeCl₃; Fe + S → FeS.
 - Với **acid**: Zn + 2HCl → ZnCl₂ + H₂; với **nước**: 2Na + 2H₂O → 2NaOH + H₂; với **muối**: Fe + CuSO₄ → FeSO₄ + Cu.
@@ -1213,6 +1228,7 @@ MT: Nắm được: ứng dụng của một số phi kim; khác nhau giữa phi
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Ứng dụng của một số phi kim
 - Carbon, lưu huỳnh, chlorine có vai trò quan trọng trong đời sống và công nghiệp.
+HINH: chung/phi-kim.svg | So sánh kim loại và phi kim
 LT: 2. Khác nhau giữa phi kim và kim loại
 - Phi kim tồn tại ở **cả ba thể**; kim loại chủ yếu ở thể rắn. Kim loại tạo ion **dương**, phi kim tạo ion **âm**.
 LT: 3. Ghi nhớ nhanh
@@ -1272,6 +1288,7 @@ MT: Nắm được: khái niệm, phân loại; đặc điểm cấu tạo phân
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, phân loại
 - **Hydrocarbon** (CH₄, C₂H₄, C₆H₆) và **dẫn xuất** (C₂H₅OH, CH₃COOH, CH₃Cl).
+HINH: chung/huu-co.svg | Hợp chất hữu cơ là hợp chất của carbon (trừ CO, CO₂, muối carbonate…)
 LT: 2. Đặc điểm cấu tạo phân tử
 - Các nguyên tử C liên kết với nhau tạo **mạch hở không nhánh, có nhánh, mạch vòng**.
 LT: 3. Ghi nhớ nhanh
@@ -1333,6 +1350,7 @@ MT: Nắm được: khái niệm; phản ứng cháy và ứng dụng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm
 - CH₄, C₂H₆, C₃H₈, C₄H₁₀… Methane là chất khí không màu, không mùi, nhẹ hơn không khí, ít tan trong nước.
+HINH: chung/alkane.svg | Alkane: chỉ có liên kết đơn, phản ứng đặc trưng là phản ứng thế
 LT: 2. Phản ứng cháy và ứng dụng
 - **CH₄ + 2O₂ → CO₂ + 2H₂O** (tỏa nhiệt). Hỗn hợp methane và oxygen có thể **nổ** khi gặp lửa.
 LT: 3. Ghi nhớ nhanh
@@ -1393,6 +1411,7 @@ MT: Nắm được: khái niệm, tính chất vật lí; tính chất hóa họ
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, tính chất vật lí
 - Trong liên kết đôi có một liên kết **kém bền** dễ bị đứt khi phản ứng.
+HINH: chung/alkene.svg | Liên kết đôi C=C kém bền nên dễ tham gia phản ứng cộng, trùng hợp
 LT: 2. Tính chất hóa học
 - **Cháy**: C₂H₄ + 3O₂ → 2CO₂ + 2H₂O. **Cộng bromine** làm mất màu nước bromine – dùng để nhận biết. **Trùng hợp** tạo PE.
 LT: 3. Ghi nhớ nhanh
@@ -1450,6 +1469,7 @@ MT: Nắm được: dầu mỏ, khí thiên nhiên; nhiên liệu và cách sử
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Dầu mỏ, khí thiên nhiên
 - Mỏ dầu thường có 3 lớp: **khí** (trên), **dầu lỏng** (giữa), **nước mặn** (đáy).
+HINH: chung/nhien-lieu-hoa-thach.svg | Nhiên liệu hóa thạch: than, dầu mỏ, khí thiên nhiên – có hạn và phát thải CO₂
 LT: 2. Nhiên liệu và cách sử dụng
 - Nhiên liệu **rắn** (than, gỗ), **lỏng** (xăng, dầu, cồn), **khí** (gas, biogas). Chẻ nhỏ củi, tạo lỗ viên than để tăng tiếp xúc với oxygen.
 LT: 3. Ghi nhớ nhanh
@@ -1508,6 +1528,7 @@ MT: Nắm được: cấu tạo, tính chất vật lí, độ cồn; tính ch�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cấu tạo, tính chất vật lí, độ cồn
 - **CH₃–CH₂–OH**. Độ cồn = **V(C₂H₅OH)/V(dd)·100**.
+HINH: chung/ethylic-alcohol.svg | Phân tử có nhóm –OH; tan vô hạn trong nước, cháy tỏa nhiều nhiệt
 LT: 2. Tính chất hóa học, điều chế
 - Cháy: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Với Na: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂. Lên men: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.
 LT: 3. Ghi nhớ nhanh
@@ -1570,6 +1591,7 @@ MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải b
 LT: 1. Tính chất hóa học
 - Là **acid yếu**: 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂; CH₃COOH + NaOH → CH₃COONa + H₂O.
 - **Ester hóa**: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (H₂SO₄ đặc, đun nóng).
+HINH: chung/acetic-acid.svg | Phân tử có nhóm –COOH nên có tính acid, làm quỳ tím hóa đỏ
 LT: 2. Điều chế, ứng dụng
 - C₂H₅OH + O₂ → CH₃COOH + H₂O (men giấm). Ứng dụng: giấm, tơ, phẩm nhuộm, dược phẩm.
 LT: 3. Ghi nhớ nhanh
@@ -1629,6 +1651,7 @@ MT: Nắm được: khái niệm, tính chất; xà phòng hóa và ứng dụng
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, tính chất
 - Dầu (lỏng) thường từ **thực vật**; mỡ (rắn) thường từ **động vật**. Chất béo **nhẹ hơn nước**.
+HINH: chung/lipid.svg | Chất béo là triester của glycerol với acid béo, nhẹ hơn và không tan trong nước
 LT: 2. Xà phòng hóa và ứng dụng
 - (RCOO)₃C₃H₅ + 3NaOH → C₃H₅(OH)₃ + 3RCOONa.
 LT: 3. Ghi nhớ nhanh
@@ -1686,6 +1709,7 @@ MT: Nắm được: glucose; saccharose.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Glucose
 - C₆H₁₂O₆ + Ag₂O → C₆H₁₂O₇ + **2Ag** (trong NH₃). Dùng truyền dịch, tráng gương, ruột phích.
+HINH: chung/carbohydrate.svg | G: đơn vị glucose, F: đơn vị fructose – mắt xích của các loại đường
 LT: 2. Saccharose
 - C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ (glucose) + C₆H₁₂O₆ (fructose). Ăn nhiều đường dễ **béo phì, sâu răng, đái tháo đường**.
 LT: 3. Ghi nhớ nhanh
@@ -1747,6 +1771,7 @@ MT: Nắm được: tính chất; ứng dụng, vai trò.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tính chất
 - Tinh bột tan một phần trong **nước nóng** tạo hồ; cellulose **không tan** trong nước.
+HINH: chung/tinh-bot.svg | Cùng công thức (C₆H₁₀O₅)ₙ nhưng cách liên kết khác nhau
 LT: 2. Ứng dụng, vai trò
 - Người tiêu hóa được tinh bột nhưng **không tiêu hóa được cellulose** (chất xơ giúp nhu động ruột).
 LT: 3. Ghi nhớ nhanh
@@ -1805,6 +1830,7 @@ MT: Nắm được: cấu tạo; tính chất.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cấu tạo
 - Các amino acid liên kết với nhau bằng **liên kết peptide**: H₂N–CH₂–COOH là glycine.
+HINH: chung/protein.svg | Protein cấu tạo từ hàng chục đến hàng nghìn đơn vị amino acid
 LT: 2. Tính chất
 - **Phản ứng thủy phân, đông tụ, phân hủy bởi nhiệt**.
 LT: 3. Ghi nhớ nhanh
@@ -1863,6 +1889,7 @@ MT: Nắm được: khái niệm, phân loại, tính chất; vật liệu và m
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm, phân loại, tính chất
 - PE: (–CH₂–CH₂–)ₙ điều chế từ ethylene; PP từ propylene. Polymer thường là chất **rắn, không bay hơi, không tan trong nước**.
+HINH: chung/polymer.svg | Polymer gồm rất nhiều mắt xích liên kết với nhau
 LT: 2. Vật liệu và môi trường
 - Rác thải nhựa **khó phân hủy**: hạn chế dùng một lần, tái sử dụng, tái chế.
 LT: 3. Ghi nhớ nhanh
@@ -1926,6 +1953,7 @@ MT: Nắm được: hóa học vỏ Trái Đất; khai thác tài nguyên.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hóa học vỏ Trái Đất
 - Các nguyên tố chính: O, Si, Al, Fe, Ca, Na, K, Mg. Khoáng vật: thạch anh SiO₂, đá vôi CaCO₃, hematite Fe₂O₃, bauxite.
+HINH: chung/vo-trai-dat.svg | Oxygen và silicon là hai nguyên tố nhiều nhất trong vỏ Trái Đất
 LT: 2. Khai thác tài nguyên
 - Lợi ích: nguyên liệu, nhiên liệu, việc làm. Cần **tiết kiệm, tái chế**, phục hồi môi trường.
 LT: 3. Ghi nhớ nhanh
@@ -2050,6 +2078,7 @@ MT: Nắm được: khai thác nhiên liệu hóa thạch; chu trình carbon, s�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khai thác nhiên liệu hóa thạch
 - Lợi ích: năng lượng, nguyên liệu hóa chất. Tác hại: cạn kiệt, tràn dầu, phát thải.
+HINH: chung/chu-trinh-carbon.svg | Chu trình carbon; đốt nhiều nhiên liệu làm CO₂ tăng, Trái Đất nóng lên
 LT: 2. Chu trình carbon, sự ấm lên toàn cầu
 - Hoạt động của con người làm nồng độ CO₂ **tăng**, gây băng tan, nước biển dâng, thời tiết cực đoan.
 LT: 3. Ghi nhớ nhanh
@@ -2109,6 +2138,7 @@ MT: Nắm được: di truyền, biến dị; gene là trung tâm của di truy�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Di truyền, biến dị
 - Hai hiện tượng **song song**, gắn liền với quá trình sinh sản.
+HINH: chung/di-truyen.svg | Di truyền và biến dị là hai hiện tượng song song trong sinh sản
 LT: 2. Gene là trung tâm của di truyền học
 - Gene quy định **tính trạng**; di truyền học nghiên cứu cơ sở vật chất, cơ chế, quy luật của di truyền và biến dị.
 LT: 3. Ghi nhớ nhanh
@@ -2225,6 +2255,7 @@ MT: Nắm được: cấu trúc và chức năng của DNA; rNA và gene.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Cấu trúc và chức năng của DNA
 - **A = T, G = C** ⇒ A + G = 50% tổng số nucleotide. Chức năng: **lưu giữ, bảo quản, truyền đạt** thông tin di truyền.
+HINH: chung/nucleic.svg | DNA là chuỗi xoắn kép; các base ghép cặp theo nguyên tắc bổ sung
 LT: 2. RNA và gene
 - Tính đa dạng, đặc trưng của DNA do **số lượng, thành phần, trình tự** nucleotide quy định; ứng dụng phân tích DNA trong **nhận dạng, truy tìm huyết thống**.
 LT: 3. Ghi nhớ nhanh
@@ -2326,7 +2357,7 @@ d) Bổ sung trong phiên mã: tổng hợp RNA dựa trên mạch khuôn của 
 E: Sửa lại – Nguyên tắc tái bản: bổ sung và bán bảo toàn; Bổ sung trong phiên mã: A–U, T–A, G–C, C–G.
 Q: sa | Một phân tử DNA tái bản 4 lần liên tiếp tạo ra bao nhiêu phân tử DNA?
 ANS: 16
-E: 2 mũ 4 = 16.
+E: 2⁴ = 16.
 Q: ord | Sắp xếp theo đúng thứ tự – Quá trình tái bản DNA:
 1) Phân tử DNA tháo xoắn, hai mạch tách nhau
 2) Các nucleotide tự do liên kết với hai mạch khuôn theo nguyên tắc bổ sung
@@ -2401,6 +2432,7 @@ MT: Nắm được: khái niệm và các dạng; ý nghĩa và tác hại.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm và các dạng
 - Đột biến thay thế một cặp thường **ít ảnh hưởng** hơn mất hoặc thêm một cặp (làm dịch khung đọc mã).
+HINH: chung/dot-bien-gene.svg | Đột biến gene: biến đổi một hoặc một số cặp nucleotide (vẽ một mạch)
 LT: 2. Ý nghĩa và tác hại
 - Có hại: hồng cầu hình liềm, bạch tạng. Có lợi: giống lúa thơm, chín sớm.
 LT: 3. Ghi nhớ nhanh
@@ -2459,6 +2491,7 @@ MT: Nắm được: khái niệm và cấu trúc; bộ nhiễm sắc thể.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khái niệm và cấu trúc
 - Gene nằm trên NST tại vị trí xác định gọi là **locus**.
+HINH: chung/nst.svg | Nhiễm sắc thể mang gene; mỗi loài có bộ nhiễm sắc thể đặc trưng
 LT: 2. Bộ nhiễm sắc thể
 - Mỗi loài có bộ NST **đặc trưng** về số lượng, hình dạng, cấu trúc. Số lượng NST **không** phản ánh mức tiến hóa.
 LT: 3. Ghi nhớ nhanh
@@ -2570,10 +2603,10 @@ d) Trao đổi chéo: một tế bào sinh dục chín (2n) tạo 4 tế bào co
 E: Sửa lại – Ý nghĩa: nguyên phân giúp lớn lên, tái tạo; giảm phân và thụ tinh duy trì bộ NST của loài; Trao đổi chéo: xảy ra ở kì đầu giảm phân I, tạo biến dị tổ hợp.
 Q: sa | Một tế bào nguyên phân liên tiếp 4 lần tạo ra bao nhiêu tế bào con?
 ANS: 16
-E: 2 mũ 4 = 16.
+E: 2⁴ = 16.
 Q: sa | Một tế bào nguyên phân liên tiếp 6 lần tạo ra bao nhiêu tế bào con?
 ANS: 64
-E: 2 mũ 6 = 64.
+E: 2⁶ = 64.
 Q: ord | Sắp xếp theo đúng thứ tự – Các kì của nguyên phân:
 1) Kì đầu: NST co xoắn, thoi phân bào hình thành
 2) Kì giữa: NST xếp thành một hàng ở mặt phẳng xích đạo
@@ -2643,6 +2676,7 @@ MT: Nắm được: thí nghiệm của Morgan; so sánh với phân li độc l
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thí nghiệm của Morgan
 - Lai ruồi đực F₁ thân xám, cánh dài (BV/bv) với ruồi cái thân đen, cánh cụt (bv/bv) thu được **1 xám, dài : 1 đen, cụt**.
+HINH: chung/lien-ket-gene.svg | Di truyền liên kết và hoán vị gene
 LT: 2. So sánh với phân li độc lập
 - Phân li độc lập: tỉ lệ lai phân tích **1 : 1 : 1 : 1**, nhiều biến dị tổ hợp. Liên kết hoàn toàn: **1 : 1**, hạn chế biến dị tổ hợp.
 LT: 3. Ghi nhớ nhanh
@@ -2698,6 +2732,7 @@ MT: Nắm được: đột biến cấu trúc; đột biến số lượng.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đột biến cấu trúc
 - Mất đoạn NST số 5 gây hội chứng **tiếng mèo kêu**. Lặp đoạn ở lúa mạch làm tăng hoạt tính enzyme amylase.
+HINH: chung/dot-bien-nst.svg | Đột biến cấu trúc và số lượng nhiễm sắc thể
 LT: 2. Đột biến số lượng
 - Lệch bội: Down (47, +21), Turner (45, XO). Đa bội ở thực vật: cơ quan **to, sinh trưởng mạnh, chống chịu tốt**.
 LT: 3. Ghi nhớ nhanh
@@ -2760,6 +2795,7 @@ MT: Nắm được: tính trạng, bệnh, tật di truyền ở người; di tr
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tính trạng, bệnh, tật di truyền ở người
 - Tác nhân: **đột biến gene, đột biến NST**, ô nhiễm môi trường, chất độc hóa học (dioxin).
+HINH: chung/pha-he.svg | Phả hệ giúp theo dõi sự di truyền của tính trạng qua các thế hệ
 LT: 2. Di truyền học với hôn nhân
 - Luật Hôn nhân và gia đình cấm kết hôn giữa những người có họ trong phạm vi **ba đời**. Cấm **lựa chọn giới tính thai nhi**.
 LT: 3. Ghi nhớ nhanh
@@ -2883,6 +2919,7 @@ MT: Nắm được: chọn lọc nhân tạo; chọn lọc tự nhiên.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chọn lọc nhân tạo
 - Từ cây cải dại, con người tạo ra **súp lơ, bắp cải, su hào**…
+HINH: chung/tien-hoa.svg | Trên nền đất nâu, bọ màu nâu ít bị phát hiện nên sống sót, sinh sản nhiều hơn
 LT: 2. Chọn lọc tự nhiên
 - **Đào thải** cá thể kém thích nghi, **tích lũy** biến dị có lợi. Ví dụ bướm bạch dương, vi khuẩn kháng kháng sinh.
 LT: 3. Ghi nhớ nhanh
@@ -2941,6 +2978,7 @@ MT: Nắm được: quan điểm của Lamarck và Darwin; thuyết tiến hóa 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quan điểm của Lamarck và Darwin
 - Darwin giải thích được **sự thích nghi và đa dạng** nhưng chưa hiểu nguyên nhân phát sinh và cơ chế di truyền biến dị.
+HINH: chung/bang-chung-tien-hoa.svg | Cấu tạo xương chi giống nhau là bằng chứng về nguồn gốc chung
 LT: 2. Thuyết tiến hóa tổng hợp hiện đại
 - Đơn vị tiến hóa cơ sở là **quần thể**. **Chọn lọc tự nhiên** là nhân tố định hướng quá trình tiến hóa.
 LT: 3. Ghi nhớ nhanh

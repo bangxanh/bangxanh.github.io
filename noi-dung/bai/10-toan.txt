@@ -8,65 +8,65 @@ MT: Lập mệnh đề phủ định, mệnh đề kéo theo, mệnh đề đả
 MT: Sử dụng kí hiệu ∀, ∃ và phủ định mệnh đề chứa các kí hiệu này.
 LT: 1. Mệnh đề và mệnh đề chứa biến
 - **Mệnh đề** là câu khẳng định có tính đúng hoặc sai (không thể vừa đúng vừa sai). Câu hỏi, câu cảm thán không phải là mệnh đề.
-- **Mệnh đề chứa biến** (ví dụ "x > 3") chưa xác định đúng sai; thay biến bằng giá trị cụ thể thì được một mệnh đề.
+- **Mệnh đề chứa biến** (ví dụ “x > 3”) chưa xác định đúng sai; thay biến bằng giá trị cụ thể thì được một mệnh đề.
 - **Mệnh đề phủ định** của P, kí hiệu P̄: P đúng thì P̄ sai và ngược lại.
 LT: 2. Mệnh đề kéo theo, đảo, tương đương
-- **P ⇒ Q** ("Nếu P thì Q") chỉ **sai** khi P đúng và Q sai.
+- **P ⇒ Q** (“Nếu P thì Q”) chỉ **sai** khi P đúng và Q sai.
 - Mệnh đề đảo của P ⇒ Q là Q ⇒ P. Nếu cả hai cùng đúng ta có P ⇔ Q (P khi và chỉ khi Q).
 - Khi P ⇒ Q đúng: P là **điều kiện đủ** để có Q; Q là **điều kiện cần** để có P.
 HINH: 10-toan/menh-de.svg | Bảng chân trị của mệnh đề kéo theo P ⇒ Q: chỉ sai duy nhất khi P đúng mà Q sai.
 LT: 3. Kí hiệu ∀ và ∃
-- "∀x ∈ X, P(x)": mọi x thuộc X đều thỏa mãn P(x). Phủ định: "∃x ∈ X, P̄(x)".
-- "∃x ∈ X, P(x)": có ít nhất một x thuộc X thỏa mãn P(x). Phủ định: "∀x ∈ X, P̄(x)".
+- “∀x ∈ X, P(x)”: mọi x thuộc X đều thỏa mãn P(x). Phủ định: “∃x ∈ X, P̄(x)”.
+- “∃x ∈ X, P(x)”: có ít nhất một x thuộc X thỏa mãn P(x). Phủ định: “∀x ∈ X, P̄(x)”.
 DB: Dạng 1. Nhận biết mệnh đề, xét tính đúng sai
 - Kiểm tra câu có phải câu khẳng định có tính đúng sai hay không.
-- Xét đúng sai bằng kiến thức đã học; muốn chứng tỏ một mệnh đề "với mọi" là sai chỉ cần một phản ví dụ.
+- Xét đúng sai bằng kiến thức đã học; muốn chứng tỏ một mệnh đề “với mọi” là sai chỉ cần một phản ví dụ.
 DB: Dạng 2. Lập mệnh đề phủ định
-- Thêm hoặc bỏ "không"; đổi "=" thành "≠", ">" thành "≤", "<" thành "≥".
+- Thêm hoặc bỏ “không”; đổi “=” thành “≠”, “>” thành “≤”, “<” thành “≥”.
 - Với mệnh đề chứa kí hiệu: đổi ∀ thành ∃, ∃ thành ∀ rồi phủ định tính chất phía sau.
 DB: Dạng 3. Phát biểu bằng điều kiện cần, điều kiện đủ
 - Viết mệnh đề về dạng P ⇒ Q và kiểm tra nó đúng.
 - P là điều kiện đủ để có Q; Q là điều kiện cần để có P; nếu thêm Q ⇒ P đúng thì là điều kiện cần và đủ.
-VD: Phủ định mệnh đề "∀x ∈ ℝ, x² + 1 > 0" và xét tính đúng sai của mệnh đề phủ định.
-B: Phủ định: "∃x ∈ ℝ, x² + 1 ≤ 0".
+VD: Phủ định mệnh đề “∀x ∈ ℝ, x² + 1 > 0” và xét tính đúng sai của mệnh đề phủ định.
+B: Phủ định: “∃x ∈ ℝ, x² + 1 ≤ 0”.
 B: Vì x² ≥ 0 nên x² + 1 ≥ 1 > 0 với mọi x: mệnh đề ban đầu đúng.
-KQ: Mệnh đề phủ định "∃x ∈ ℝ, x² + 1 ≤ 0" là mệnh đề sai.
-VD: Cho P: "Tứ giác ABCD là hình vuông", Q: "Tứ giác ABCD là hình chữ nhật". Phát biểu P ⇒ Q, mệnh đề đảo và xét tính đúng sai.
-B: P ⇒ Q: "Nếu ABCD là hình vuông thì ABCD là hình chữ nhật" – đúng.
-B: Mệnh đề đảo Q ⇒ P: "Nếu ABCD là hình chữ nhật thì ABCD là hình vuông" – sai (hình chữ nhật có hai cạnh kề không bằng nhau).
-KQ: P ⇒ Q đúng, mệnh đề đảo sai; "là hình vuông" là điều kiện đủ (nhưng không cần) để "là hình chữ nhật".
-GN: Phủ định của ">" là "≤", không phải "<".
+KQ: Mệnh đề phủ định “∃x ∈ ℝ, x² + 1 ≤ 0” là mệnh đề sai.
+VD: Cho P: “Tứ giác ABCD là hình vuông”, Q: “Tứ giác ABCD là hình chữ nhật”. Phát biểu P ⇒ Q, mệnh đề đảo và xét tính đúng sai.
+B: P ⇒ Q: “Nếu ABCD là hình vuông thì ABCD là hình chữ nhật” – đúng.
+B: Mệnh đề đảo Q ⇒ P: “Nếu ABCD là hình chữ nhật thì ABCD là hình vuông” – sai (hình chữ nhật có hai cạnh kề không bằng nhau).
+KQ: P ⇒ Q đúng, mệnh đề đảo sai; “là hình vuông” là điều kiện đủ (nhưng không cần) để “là hình chữ nhật”.
+GN: Phủ định của “>” là “≤”, không phải “<”.
 GN: P ⇒ Q đúng không có nghĩa mệnh đề đảo Q ⇒ P đúng.
-GN: Một phản ví dụ đủ để bác bỏ mệnh đề "với mọi".
+GN: Một phản ví dụ đủ để bác bỏ mệnh đề “với mọi”.
 Q: mc | Câu nào sau đây là mệnh đề?
 A) Hôm nay trời đẹp quá!
 B) Bạn có đi học không?
 C) 7 là số nguyên tố. *
 D) x + 2 = 5.
-E: "7 là số nguyên tố" là câu khẳng định (đúng). A là câu cảm thán, B là câu hỏi, D là mệnh đề chứa biến.
-Q: mc | Phủ định của mệnh đề "∃x ∈ ℕ, x² = 2" là
+E: “7 là số nguyên tố” là câu khẳng định (đúng). A là câu cảm thán, B là câu hỏi, D là mệnh đề chứa biến.
+Q: mc | Phủ định của mệnh đề “∃x ∈ ℕ, x² = 2” là
 A) ∀x ∈ ℕ, x² ≠ 2 *
 B) ∃x ∈ ℕ, x² ≠ 2
 C) ∀x ∈ ℕ, x² = 2
 D) ∃x ∈ ℕ, x² > 2
-E: Đổi ∃ thành ∀ và phủ định "x² = 2" thành "x² ≠ 2".
-Q: tf | Xét mệnh đề P ⇒ Q: "Nếu một số tự nhiên chia hết cho 6 thì số đó chia hết cho 3".
+E: Đổi ∃ thành ∀ và phủ định “x² = 2” thành “x² ≠ 2”.
+Q: tf | Xét mệnh đề P ⇒ Q: “Nếu một số tự nhiên chia hết cho 6 thì số đó chia hết cho 3”.
 a) Mệnh đề P ⇒ Q đúng. | Đ
-b) Mệnh đề đảo "Nếu một số tự nhiên chia hết cho 3 thì số đó chia hết cho 6" đúng. | S
-c) "Chia hết cho 3" là điều kiện cần để một số tự nhiên chia hết cho 6. | Đ
-d) "Chia hết cho 6" là điều kiện cần và đủ để một số tự nhiên chia hết cho 3. | S
+b) Mệnh đề đảo “Nếu một số tự nhiên chia hết cho 3 thì số đó chia hết cho 6” đúng. | S
+c) “Chia hết cho 3” là điều kiện cần để một số tự nhiên chia hết cho 6. | Đ
+d) “Chia hết cho 6” là điều kiện cần và đủ để một số tự nhiên chia hết cho 3. | S
 E: 6 = 2·3 nên chia hết cho 6 thì chia hết cho 3; mệnh đề đảo sai (phản ví dụ: 9). Q là điều kiện cần của P; vì mệnh đề đảo sai nên không phải điều kiện cần và đủ.
-Q: sa | Cho mệnh đề chứa biến P(n): "n² + n chia hết cho 3". Có bao nhiêu số tự nhiên n với 1 ≤ n ≤ 6 làm cho P(n) đúng?
+Q: sa | Cho mệnh đề chứa biến P(n): “n² + n chia hết cho 3”. Có bao nhiêu số tự nhiên n với 1 ≤ n ≤ 6 làm cho P(n) đúng?
 ANS: 4
 E: n² + n = n(n + 1) chia hết cho 3 khi n hoặc n + 1 chia hết cho 3, tức n ∈ {2; 3; 5; 6} – có 4 số.
 Q: match | Nối mỗi mệnh đề chứa biến với mệnh đề phủ định của nó:
 1) x > 2 | x ≤ 2
 2) x = 2 | x ≠ 2
 3) x ≥ 2 | x < 2
-E: Phủ định của ">" là "≤"; của "=" là "≠"; của "≥" là "<".
-TL: Cho mệnh đề "Với mọi số thực x, nếu x > 1 thì x² > 1". a) Mệnh đề này đúng hay sai? Giải thích. b) Phát biểu mệnh đề đảo và xét tính đúng sai.
+E: Phủ định của “>” là “≤”; của “=” là “≠”; của “≥” là “<”.
+TL: Cho mệnh đề “Với mọi số thực x, nếu x > 1 thì x² > 1”. a) Mệnh đề này đúng hay sai? Giải thích. b) Phát biểu mệnh đề đảo và xét tính đúng sai.
 MAU: a) Đúng: với x > 1 thì x > 0, nhân hai vế của x > 1 với x > 0 được x² > x > 1.
-MAU: b) Mệnh đề đảo: "Với mọi số thực x, nếu x² > 1 thì x > 1" – sai. Phản ví dụ: x = −2 có x² = 4 > 1 nhưng −2 < 1.
+MAU: b) Mệnh đề đảo: “Với mọi số thực x, nếu x² > 1 thì x > 1” – sai. Phản ví dụ: x = −2 có x² = 4 > 1 nhưng −2 < 1.
 TC: Kết luận đúng và giải thích được câu a | 1,5
 TC: Phát biểu đúng mệnh đề đảo | 0,5
 TC: Chỉ ra phản ví dụ và kết luận đúng | 1
@@ -130,7 +130,7 @@ d) B \ A = (3; 6). | Đ
 E: A \ B = (−2; 1) vì 1 ∈ B.
 Q: sa | Tập hợp có 3 phần tử có bao nhiêu tập con?
 ANS: 8
-E: 2 mũ 3 = 8.
+E: 2³ = 8.
 Q: sa | n(A) = 25, n(B) = 13, n(A ∩ B) = 8. Tính n(A ∪ B).
 ANS: 30
 E: 25 + 13 − 8 = 30.
@@ -440,8 +440,7 @@ DB: Dạng 2. Tính toán theo công thức
 - Chọn công thức phù hợp, thay số và tính cẩn thận.
 - Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Cho hình bình hành ABCD. Chỉ ra vectơ bằng AB⃗ và vectơ bằng AD⃗.
-B: AB 
-B:  CD và AB = CD, cùng hướng với DC⃗.
+B: AB // CD và AB = CD, cùng hướng với DC⃗.
 KQ: AB⃗ = DC⃗; AD⃗ = BC⃗.
 GN: Vectơ AB: đoạn thẳng có hướng, điểm đầu A, điểm cuối B.
 GN: Độ dài vectơ: khoảng cách giữa điểm đầu và điểm cuối.
@@ -686,6 +685,7 @@ MT: Nắm được: tích vô hướng; biểu thức tọa độ và tính ch�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Tích vô hướng
 - **u⃗·v⃗ = ∣u⃗∣∣v⃗∣cos(u⃗, v⃗)** là một **số**. Công của lực: A = F⃗·s⃗.
+HINH: chung/tich-vo-huong.svg | Tích vô hướng của hai vectơ là một số
 LT: 2. Biểu thức tọa độ và tính chất
 - u⃗·v⃗ = **xx' + yy'**. Có tính giao hoán, phân phối: (a⃗ + b⃗)² = a⃗² + 2a⃗·b⃗ + b⃗².
 LT: 3. Ghi nhớ nhanh
@@ -755,6 +755,7 @@ MT: Nắm được: số gần đúng, sai số tuyệt đối; sai số tương
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Số gần đúng, sai số tuyệt đối
 - Nếu a gần đúng với ā thì **Δₐ = ∣a − ā∣** là sai số tuyệt đối. Thường chỉ biết **độ chính xác d**.
+HINH: chung/gan-dung.svg | Số gần đúng, sai số tuyệt đối và sai số tương đối
 LT: 2. Sai số tương đối, quy tròn
 - δₐ ≤ d/∣a∣. Cho ā = a ± d: quy tròn a đến **hàng cao hơn liền kề** hàng của d.
 - Sai số tuyệt đối của số quy tròn không vượt quá **nửa đơn vị** của hàng quy tròn.
@@ -896,6 +897,7 @@ MT: Nắm được: khoảng biến thiên và khoảng tứ phân vị; phươn
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Khoảng biến thiên và khoảng tứ phân vị
 - R phụ thuộc giá trị lớn nhất, nhỏ nhất; Δ_Q đo độ phân tán của **50% số liệu ở giữa**.
+HINH: chung/phan-tan.svg | Phương sai, độ lệch chuẩn càng lớn thì số liệu càng phân tán
 LT: 2. Phương sai và độ lệch chuẩn
 - **s² = [(x₁ − x̄)² + … + (xₙ − x̄)²]/n**; **s = √s²**. Càng lớn thì số liệu càng phân tán.
 LT: 3. Ghi nhớ nhanh
@@ -1325,6 +1327,7 @@ MT: Nắm được: vị trí tương đối; góc và khoảng cách.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vị trí tương đối
 - Xét hệ phương trình hoặc so sánh các vectơ pháp tuyến: **cắt nhau** (một nghiệm), **song song** (vô nghiệm), **trùng nhau** (vô số nghiệm).
+HINH: chung/hai-duong-thang.svg | Vị trí tương đối, góc và khoảng cách trong mặt phẳng tọa độ
 LT: 2. Góc và khoảng cách
 - Góc giữa hai đường thẳng từ **0° đến 90°**.
 - **d(M, Δ) = ∣ax₀ + by₀ + c∣/√(a² + b²)**.
@@ -1530,6 +1533,7 @@ MT: Nắm được: quy tắc cộng; quy tắc nhân.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy tắc cộng
 - Công việc thực hiện theo **một trong hai phương án** (không trùng nhau): m + n cách.
+HINH: chung/quy-tac-dem.svg | Sơ đồ cây giúp đếm đủ, không lặp
 LT: 2. Quy tắc nhân
 - Công việc phải hoàn thành qua **hai công đoạn liên tiếp**: m·n cách.
 LT: 3. Ghi nhớ nhanh
@@ -1594,15 +1598,15 @@ E: 26·10·10 = 2 600.
 MT: Nắm được: hoán vị và chỉnh hợp; tổ hợp.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hoán vị và chỉnh hợp
-- **Pₙ = n!**; **A(n, k) = n(n − 1)…(n − k + 1) = n!/(n − k)!**.
+- **Pₙ = n!**; **A_{n}^{k} = n(n − 1)…(n − k + 1) = n!/(n − k)!**.
 LT: 2. Tổ hợp
-- **C(n, k) = n!/[k!(n − k)!] = A(n, k)/k!**.
+- **C_{n}^{k} = n!/[k!(n − k)!] = A_{n}^{k}/k!**.
 HINH: 10-toan/b24-1.svg | Phân biệt hoán vị, chỉnh hợp, tổ hợp.
 LT: 3. Ghi nhớ nhanh
 - **Hoán vị**: sắp xếp thứ tự n phần tử: Pₙ = n!.
 - **Chỉnh hợp chập k của n**: chọn k phần tử và sắp thứ tự: A = n!/(n − k)!.
 - **Tổ hợp chập k của n**: chọn k phần tử không kể thứ tự: C = n!/[k!(n − k)!].
-- **Tính chất**: C(n, k) = C(n, n − k).
+- **Tính chất**: C_{n}^{k} = C_{n}^{n − k}.
 - **Phân biệt**: có thứ tự dùng chỉnh hợp, không thứ tự dùng tổ hợp.
 HINH: 10-toan/b24-2.svg | Tóm tắt bằng hình: Hoán vị, Chỉnh hợp chập k của n, Tổ hợp chập k của n, Tính chất, Phân biệt.
 DB: Dạng 1. Nhận biết khái niệm, công thức
@@ -1613,10 +1617,10 @@ DB: Dạng 2. Tính toán theo công thức
 - Chọn công thức phù hợp, thay số và tính cẩn thận.
 - Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Một tổ 10 bạn, chọn 3 bạn đi trực nhật. Có bao nhiêu cách?
-B: Không kể thứ tự: C(10, 3) = 10·9·8/6.
+B: Không kể thứ tự: C_{10}^{3} = 10·9·8/6.
 KQ: 120 cách.
 VD: Chọn 1 tổ trưởng, 1 tổ phó từ 10 bạn. Có bao nhiêu cách?
-B: Có thứ tự: A(10, 2) = 10·9.
+B: Có thứ tự: A_{10}^{2} = 10·9.
 KQ: 90 cách.
 GN: Hoán vị: sắp xếp thứ tự n phần tử: Pₙ = n!.
 GN: Chỉnh hợp chập k của n: chọn k phần tử và sắp thứ tự: A = n!/(n − k)!.
@@ -1632,29 +1636,29 @@ A) 56
 B) 28 *
 C) 16
 D) 64
-E: C(8, 2) = 28.
+E: C_{8}^{2} = 28.
 Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
-1) Tính chất | C(n, k) = C(n, n − k)
+1) Tính chất | C_{n}^{k} = C_{n}^{n − k}
 2) Hoán vị | sắp xếp thứ tự n phần tử: Pₙ = n!
 3) Chỉnh hợp chập k của n | chọn k phần tử và sắp thứ tự: A = n!/(n − k)!
 4) Phân biệt | có thứ tự dùng chỉnh hợp, không thứ tự dùng tổ hợp
 5) Tổ hợp chập k của n | chọn k phần tử không kể thứ tự: C = n!/[k!(n − k)!]
-E: Tính chất – C(n, k) = C(n, n − k); Hoán vị – sắp xếp thứ tự n phần tử: Pₙ = n!; Chỉnh hợp chập k của n – chọn k phần tử và sắp thứ tự: A = n!/(n − k)!; Phân biệt – có thứ tự dùng chỉnh hợp, không thứ tự dùng tổ hợp; Tổ hợp chập k của n – chọn k phần tử không kể thứ tự: C = n!/[k!(n − k)!].
+E: Tính chất – C_{n}^{k} = C_{n}^{n − k}; Hoán vị – sắp xếp thứ tự n phần tử: Pₙ = n!; Chỉnh hợp chập k của n – chọn k phần tử và sắp thứ tự: A = n!/(n − k)!; Phân biệt – có thứ tự dùng chỉnh hợp, không thứ tự dùng tổ hợp; Tổ hợp chập k của n – chọn k phần tử không kể thứ tự: C = n!/[k!(n − k)!].
 Q: tf | Đúng hay sai?
-a) Phân biệt: C(n, k) = C(n, n − k). | S
+a) Phân biệt: C_{n}^{k} = C_{n}^{n − k}. | S
 b) Hoán vị: sắp xếp thứ tự n phần tử: Pₙ = n!. | Đ
 c) Chỉnh hợp chập k của n: có thứ tự dùng chỉnh hợp, không thứ tự dùng tổ hợp. | S
-d) Tính chất: C(n, k) = C(n, n − k). | Đ
+d) Tính chất: C_{n}^{k} = C_{n}^{n − k}. | Đ
 E: Sửa lại – Phân biệt: có thứ tự dùng chỉnh hợp, không thứ tự dùng tổ hợp; Chỉnh hợp chập k của n: chọn k phần tử và sắp thứ tự: A = n!/(n − k)!.
 Q: sa | Tính số tổ hợp chập 2 của 8 phần tử.
 ANS: 28
-E: C(8, 2) = 28.
+E: C_{8}^{2} = 28.
 Q: sa | Tính số chỉnh hợp chập 2 của 7 phần tử.
 ANS: 42
-E: A(7, 2) = 42.
+E: A_{7}^{2} = 42.
 Q: sa | Một lớp có 6 nam, 5 nữ. Chọn 2 nam và 1 nữ, có bao nhiêu cách?
 ANS: 75
-E: C(6, 2)·5 = 15·5 = 75.
+E: C_{6}^{2}·5 = 15·5 = 75.
 
 ### Bài 25. Nhị thức Newton
 // @soan
@@ -1669,9 +1673,9 @@ LT: 2. Áp dụng
 LT: 3. Ghi nhớ nhanh
 - **Công thức bậc 4**: (a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴.
 - **Công thức bậc 5**: (a + b)⁵ = a⁵ + 5a⁴b + 10a³b² + 10a²b³ + 5ab⁴ + b⁵.
-- **Hệ số**: là các tổ hợp C(n, k).
+- **Hệ số**: là các tổ hợp C_{n}^{k}.
 - **Tam giác Pascal**: mỗi số bằng tổng hai số ngay phía trên.
-- **Số hạng tổng quát**: C(n, k)·aⁿ⁻ᵏ·bᵏ.
+- **Số hạng tổng quát**: C_{n}^{k}·aⁿ⁻ᵏ·bᵏ.
 HINH: 10-toan/b25-2.svg | Tóm tắt bằng hình: Công thức bậc 4, Công thức bậc 5, Hệ số, Tam giác Pascal, Số hạng tổng quát.
 DB: Dạng 1. Nhận biết khái niệm, công thức
 - Đối chiếu đề bài với định nghĩa, tính chất ở phần “Kiến thức trọng tâm”.
@@ -1684,11 +1688,11 @@ VD: Khai triển (x + 2)⁴.
 B: = x⁴ + 4x³·2 + 6x²·4 + 4x·8 + 16.
 KQ: x⁴ + 8x³ + 24x² + 32x + 16.
 VD: Tìm hệ số của x³ trong khai triển (2x − 1)⁵.
-B: C(5, 2)·(2x)³·(−1)² = 10·8x³.
+B: C_{5}^{2}·(2x)³·(−1)² = 10·8x³.
 KQ: 80.
 GN: Công thức bậc 4: (a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴.
 GN: Công thức bậc 5: (a + b)⁵ = a⁵ + 5a⁴b + 10a³b² + 10a²b³ + 5ab⁴ + b⁵.
-GN: Hệ số: là các tổ hợp C(n, k).
+GN: Hệ số: là các tổ hợp C_{n}^{k}.
 Q: mc | Khai triển (a + b)⁵ có bao nhiêu số hạng?
 A) 5
 B) 4
@@ -1700,26 +1704,26 @@ A) 4
 B) 10
 C) 6 *
 D) 1
-E: C(4, 2) = 6.
+E: C_{4}^{2} = 6.
 Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
-1) Số hạng tổng quát | C(n, k)·aⁿ⁻ᵏ·bᵏ
+1) Số hạng tổng quát | C_{n}^{k}·aⁿ⁻ᵏ·bᵏ
 2) Công thức bậc 5 | (a + b)⁵ = a⁵ + 5a⁴b + 10a³b² + 10a²b³ + 5ab⁴ + b⁵
-3) Hệ số | là các tổ hợp C(n, k)
+3) Hệ số | là các tổ hợp C_{n}^{k}
 4) Công thức bậc 4 | (a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴
 5) Tam giác Pascal | mỗi số bằng tổng hai số ngay phía trên
-E: Số hạng tổng quát – C(n, k)·aⁿ⁻ᵏ·bᵏ; Công thức bậc 5 – (a + b)⁵ = a⁵ + 5a⁴b + 10a³b² + 10a²b³ + 5ab⁴ + b⁵; Hệ số – là các tổ hợp C(n, k); Công thức bậc 4 – (a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴; Tam giác Pascal – mỗi số bằng tổng hai số ngay phía trên.
+E: Số hạng tổng quát – C_{n}^{k}·aⁿ⁻ᵏ·bᵏ; Công thức bậc 5 – (a + b)⁵ = a⁵ + 5a⁴b + 10a³b² + 10a²b³ + 5ab⁴ + b⁵; Hệ số – là các tổ hợp C_{n}^{k}; Công thức bậc 4 – (a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴; Tam giác Pascal – mỗi số bằng tổng hai số ngay phía trên.
 Q: tf | Đúng hay sai?
 a) Số hạng tổng quát: (a + b)⁵ = a⁵ + 5a⁴b + 10a³b² + 10a²b³ + 5ab⁴ + b⁵. | S
 b) Công thức bậc 4: mỗi số bằng tổng hai số ngay phía trên. | S
 c) Tam giác Pascal: mỗi số bằng tổng hai số ngay phía trên. | Đ
-d) Hệ số: là các tổ hợp C(n, k). | Đ
-E: Sửa lại – Số hạng tổng quát: C(n, k)·aⁿ⁻ᵏ·bᵏ; Công thức bậc 4: (a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴.
-Q: sa | Tìm hệ số của x mũ 1 trong khai triển (x + 3) mũ 4.
+d) Hệ số: là các tổ hợp C_{n}^{k}. | Đ
+E: Sửa lại – Số hạng tổng quát: C_{n}^{k}·aⁿ⁻ᵏ·bᵏ; Công thức bậc 4: (a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴.
+Q: sa | Tìm hệ số của x¹ trong khai triển (x + 3)⁴.
 ANS: 108
-E: C(4, 3) · 3 mũ 3 = 4 · 27 = 108.
-Q: sa | Tìm hệ số của x mũ 3 trong khai triển (x + 4) mũ 5.
+E: C_{4}^{3} · 3³ = 4 · 27 = 108.
+Q: sa | Tìm hệ số của x³ trong khai triển (x + 4)⁵.
 ANS: 160
-E: C(5, 2) · 4 mũ 2 = 10 · 16 = 160.
+E: C_{5}^{2} · 4² = 10 · 16 = 160.
 Q: sa | Tính tổng các hệ số trong khai triển (2x + 1)⁴.
 ANS: 81
 E: Thay x = 1: 3⁴ = 81.
@@ -1732,6 +1736,7 @@ MT: Nắm được: biến cố; định nghĩa cổ điển.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Biến cố
 - Biến cố E là tập con của Ω; **biến cố chắc chắn** là Ω, **biến cố không thể** là ∅. Biến cố đối Ē xảy ra khi E không xảy ra.
+HINH: chung/co-dien.svg | Lập bảng để đếm hết các kết quả đồng khả năng
 LT: 2. Định nghĩa cổ điển
 - **P(E) = n(E)/n(Ω)**, 0 ≤ P(E) ≤ 1.
 LT: 3. Ghi nhớ nhanh
@@ -1799,10 +1804,11 @@ MT: Nắm được: sử dụng phương pháp tổ hợp; biến cố đối, s
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sử dụng phương pháp tổ hợp
 - Tính **n(Ω)** và **n(E)** bằng hoán vị, chỉnh hợp, tổ hợp.
+HINH: chung/co-dien.svg | Lập bảng để đếm hết các kết quả đồng khả năng
 LT: 2. Biến cố đối, sơ đồ cây
 - “Có ít nhất một…” ↔ đối là “không có…”: **P(E) = 1 − P(Ē)**.
 LT: 3. Ghi nhớ nhanh
-- **Dùng tổ hợp**: chọn k vật từ n vật: n(Ω) = C(n, k).
+- **Dùng tổ hợp**: chọn k vật từ n vật: n(Ω) = C_{n}^{k}.
 - **Dùng sơ đồ hình cây**: khi phép thử gồm nhiều bước.
 - **Dùng biến cố đối**: khi đếm trực tiếp phức tạp: “ít nhất một”.
 - **Các bước**: tính n(Ω) → tính n(E) → lập tỉ số.
@@ -1815,14 +1821,14 @@ DB: Dạng 2. Tính toán theo công thức
 - Chọn công thức phù hợp, thay số và tính cẩn thận.
 - Kiểm tra điều kiện, đơn vị rồi kết luận.
 VD: Hộp có 5 bi xanh, 4 bi đỏ. Lấy ngẫu nhiên 3 viên. Tính xác suất có đúng 2 bi xanh.
-B: n(Ω) = C(9, 3) = 84.
-B: n(E) = C(5, 2)·4 = 40.
+B: n(Ω) = C_{9}^{3} = 84.
+B: n(E) = C_{5}^{2}·4 = 40.
 KQ: 40/84 = 10/21.
 VD: Với hộp trên, tính xác suất có ít nhất một bi đỏ.
-B: Biến cố đối: cả 3 bi xanh, C(5, 3) = 10.
+B: Biến cố đối: cả 3 bi xanh, C_{5}^{3} = 10.
 B: 1 − 10/84.
 KQ: 37/42.
-GN: Dùng tổ hợp: chọn k vật từ n vật: n(Ω) = C(n, k).
+GN: Dùng tổ hợp: chọn k vật từ n vật: n(Ω) = C_{n}^{k}.
 GN: Dùng sơ đồ hình cây: khi phép thử gồm nhiều bước.
 GN: Dùng biến cố đối: khi đếm trực tiếp phức tạp: “ít nhất một”.
 Q: mc | Chọn ngẫu nhiên 2 học sinh từ 3 nam và 2 nữ. Xác suất chọn được 2 nữ là
@@ -1830,25 +1836,25 @@ A) 1/5
 B) 2/5
 C) 3/10
 D) 1/10 *
-E: C(2, 2)/C(5, 2) = 1/10.
+E: C_{2}^{2}/C_{5}^{2} = 1/10.
 Q: match | Nối mỗi ý ở cột A với một ý ở cột B:
 1) Các bước | tính n(Ω) → tính n(E) → lập tỉ số
 2) Dùng biến cố đối | khi đếm trực tiếp phức tạp: “ít nhất một”
-3) Dùng tổ hợp | chọn k vật từ n vật: n(Ω) = C(n, k)
+3) Dùng tổ hợp | chọn k vật từ n vật: n(Ω) = C_{n}^{k}
 4) Dùng sơ đồ hình cây | khi phép thử gồm nhiều bước
-E: Các bước – tính n(Ω) → tính n(E) → lập tỉ số; Dùng biến cố đối – khi đếm trực tiếp phức tạp: “ít nhất một”; Dùng tổ hợp – chọn k vật từ n vật: n(Ω) = C(n, k); Dùng sơ đồ hình cây – khi phép thử gồm nhiều bước.
+E: Các bước – tính n(Ω) → tính n(E) → lập tỉ số; Dùng biến cố đối – khi đếm trực tiếp phức tạp: “ít nhất một”; Dùng tổ hợp – chọn k vật từ n vật: n(Ω) = C_{n}^{k}; Dùng sơ đồ hình cây – khi phép thử gồm nhiều bước.
 Q: tf | Đúng hay sai?
 a) Dùng sơ đồ hình cây: khi phép thử gồm nhiều bước. | Đ
-b) Dùng tổ hợp: chọn k vật từ n vật: n(Ω) = C(n, k). | Đ
+b) Dùng tổ hợp: chọn k vật từ n vật: n(Ω) = C_{n}^{k}. | Đ
 c) Các bước: khi phép thử gồm nhiều bước. | S
-d) Dùng biến cố đối: chọn k vật từ n vật: n(Ω) = C(n, k). | S
+d) Dùng biến cố đối: chọn k vật từ n vật: n(Ω) = C_{n}^{k}. | S
 E: Sửa lại – Các bước: tính n(Ω) → tính n(E) → lập tỉ số; Dùng biến cố đối: khi đếm trực tiếp phức tạp: “ít nhất một”.
 Q: sa | Hộp có 3 bi xanh và 2 bi đỏ. Lấy ngẫu nhiên 2 viên. Tính xác suất lấy được 2 viên khác màu.
 ANS: 3/5 || 0,6
-E: 3 · 2/C(5, 2) = 6/10 = 3/5.
+E: 3 · 2/C_{5}^{2} = 6/10 = 3/5.
 Q: sa | Hộp có 4 bi xanh và 4 bi đỏ. Lấy ngẫu nhiên 2 viên. Tính xác suất lấy được 2 viên khác màu.
 ANS: 4/7
-E: 4 · 4/C(8, 2) = 16/28 = 4/7.
+E: 4 · 4/C_{8}^{2} = 16/28 = 4/7.
 Q: sa | Xếp ngẫu nhiên 4 bạn A, B, C, D thành hàng ngang. Tính xác suất A đứng đầu hàng.
 ANS: 1/4 || 0,25
 E: 3!/4! = 1/4.

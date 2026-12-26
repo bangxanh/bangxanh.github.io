@@ -680,7 +680,7 @@ LT: 2. Công thức xử lí số liệu
 - **Tốc độ tăng trưởng (%)** = giá trị năm sau : giá trị năm gốc × 100 (năm gốc = 100%).
 - **Bình quân đầu người** = tổng giá trị : số dân; **mật độ dân số** = số dân : diện tích (người/km²).
 DB: Dạng 1. Chọn loại biểu đồ thích hợp
-- Gạch chân từ khóa trong đề: "cơ cấu", "chuyển dịch", "tốc độ tăng trưởng", "so sánh"…
+- Gạch chân từ khóa trong đề: “cơ cấu”, “chuyển dịch”, “tốc độ tăng trưởng”, “so sánh”…
 - Đếm số năm và số đối tượng trong bảng số liệu.
 - Đối chiếu: cơ cấu ít năm → tròn; chuyển dịch nhiều năm → miền; tăng trưởng → đường; so sánh quy mô → cột.
 DB: Dạng 2. Xử lí số liệu trước khi vẽ
@@ -702,13 +702,13 @@ B: Tốc độ tăng trưởng = 2,6 : 2,0 × 100 = 130%.
 KQ: Năm 2025 sản lượng lúa bằng 130% năm 2015, tức tăng thêm 30%.
 GN: Biểu đồ phải có tên, chú giải, đơn vị, số liệu; khoảng cách năm trên trục hoành đúng tỉ lệ (biểu đồ đường, miền).
 GN: 1% tương ứng 3,6° trên biểu đồ tròn.
-GN: Nhận xét luôn kèm số liệu; tránh viết chung chung "tăng nhanh".
+GN: Nhận xét luôn kèm số liệu; tránh viết chung chung “tăng nhanh”.
 Q: mc | Để thể hiện sự chuyển dịch cơ cấu GDP của nước ta qua 5 năm (2000, 2005, 2010, 2015, 2020), biểu đồ thích hợp nhất là
 A) biểu đồ cột
 B) biểu đồ đường
 C) biểu đồ tròn
 D) biểu đồ miền *
-E: "Chuyển dịch cơ cấu" qua nhiều năm (từ 4 năm trở lên) → biểu đồ miền.
+E: “Chuyển dịch cơ cấu” qua nhiều năm (từ 4 năm trở lên) → biểu đồ miền.
 Q: match | Nối từ khóa trong đề với loại biểu đồ thích hợp:
 1) Tốc độ tăng trưởng qua các năm | Biểu đồ đường
 2) Cơ cấu dân số theo nhóm tuổi năm 2024 | Biểu đồ tròn
@@ -1019,6 +1019,7 @@ MT: Nắm được: xu thế phát triển; xu thế đa cực.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Xu thế phát triển
 - Các nước điều chỉnh quan hệ theo hướng **đối thoại, thỏa hiệp, tránh xung đột trực tiếp**
+HINH: chung/tl-the-gioi-nay.svg | Thế giới từ năm 1945 đến nay
 LT: 2. Xu thế đa cực
 - Các trung tâm vươn lên; vai trò của **tổ chức quốc tế, công ty xuyên quốc gia**
 LT: 3. Ghi nhớ nhanh
@@ -1355,6 +1356,7 @@ MT: Nắm được: hoàn cảnh; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hoàn cảnh
 - Khó khăn sau chiến tranh, bị **bao vây, cấm vận**
+HINH: chung/tl-doi-moi.svg | Việt Nam từ sau năm 1975 đến nay
 LT: 2. Ý nghĩa
 - Bảo vệ Tổ quốc, làm nghĩa vụ quốc tế giúp **Cam-pu-chia** thoát họa diệt chủng
 LT: 3. Ghi nhớ nhanh
@@ -1459,6 +1461,7 @@ MT: Nắm được: thành tựu; bài học kinh nghiệm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Thành tựu
 - Chính trị ổn định, **kinh tế** phát triển, văn hóa – xã hội tiến bộ, hội nhập sâu rộng
+HINH: chung/tl-doi-moi.svg | Việt Nam từ sau năm 1975 đến nay
 LT: 2. Bài học kinh nghiệm
 - Đổi mới **toàn diện, có bước đi phù hợp**; dựa vào nhân dân; Đảng lãnh đạo
 LT: 3. Ghi nhớ nhanh
@@ -1514,6 +1517,7 @@ MT: Nắm được: hoạt động đối ngoại chủ yếu; ý nghĩa.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Hoạt động đối ngoại chủ yếu
 - **1911 – 1930**: Nguyễn Ái Quốc hoạt động trong Đảng Cộng sản Pháp, Quốc tế Cộng sản; **1930 – 1945**: Đảng và Mặt trận Việt Minh
+HINH: chung/tl-ngoai-giao.svg | Các mốc lớn của ngoại giao Việt Nam
 LT: 2. Ý nghĩa
 - Đặt nền móng cho **ngoại giao cách mạng** Việt Nam
 LT: 3. Ghi nhớ nhanh
@@ -1623,6 +1627,7 @@ MT: Nắm được: đường lối đối ngoại; kết quả.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đường lối đối ngoại
 - Độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; ngoại giao **“cây tre Việt Nam”**
+HINH: chung/tl-ngoai-giao.svg | Các mốc lớn của ngoại giao Việt Nam
 LT: 2. Kết quả
 - Nâng cao **vị thế, uy tín** quốc tế; giữ môi trường hòa bình
 LT: 3. Ghi nhớ nhanh
@@ -1785,6 +1790,7 @@ MT: Nắm được: trong lòng nhân dân thế giới; trong lòng nhân dân 
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Trong lòng nhân dân thế giới
 - Biểu tượng của **đấu tranh giải phóng dân tộc**, hòa bình
+HINH: chung/tl-ngoai-giao.svg | Các mốc lớn của ngoại giao Việt Nam
 LT: 2. Trong lòng nhân dân Việt Nam
 - **Vị cha già kính yêu**; lễ hội Làng Sen, ngày sinh 19/5
 LT: 3. Ghi nhớ nhanh
@@ -1836,6 +1842,7 @@ MT: Nắm được: phân biệt; vai trò.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Phân biệt
 - Tăng trưởng là **điều kiện cần**, phát triển bao hàm rộng hơn
+HINH: chung/kinh-te-vi-mo.svg | Hiểu các chỉ số kinh tế để ra quyết định đúng
 LT: 2. Vai trò
 - Nâng cao mức sống, tạo việc làm, củng cố quốc phòng; tránh **tụt hậu**
 LT: 3. Ghi nhớ nhanh
@@ -1883,6 +1890,7 @@ MT: Nắm được: sự cần thiết; chính sách của Việt Nam.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Sự cần thiết
 - Tiếp cận **vốn, công nghệ, thị trường**; tạo việc làm
+HINH: chung/kinh-te-vi-mo.svg | Hiểu các chỉ số kinh tế để ra quyết định đúng
 LT: 2. Chính sách của Việt Nam
 - Hội nhập **chủ động, tích cực**, độc lập tự chủ, nâng sức cạnh tranh
 LT: 3. Ghi nhớ nhanh
@@ -1934,6 +1942,7 @@ MT: Nắm được: đặc điểm các loại; quy định mới.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Đặc điểm các loại
 - Bảo hiểm xã hội **bắt buộc** và **tự nguyện**; bảo hiểm thương mại vì **lợi nhuận**, tự nguyện (trừ một số loại bắt buộc)
+HINH: chung/bao-hiem.svg | Bảo hiểm chia sẻ rủi ro: đóng góp khi bình thường, hỗ trợ khi khó khăn
 LT: 2. Quy định mới
 - Từ 1/7/2025 người lao động đóng bảo hiểm xã hội đủ **15 năm** và đủ tuổi nghỉ hưu được hưởng lương hưu
 LT: 3. Ghi nhớ nhanh
@@ -2101,6 +2110,7 @@ MT: Nắm được: các hình thức thực hiện; trách nhiệm công dân.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các hình thức thực hiện
 - Bốn tầng: **kinh tế → pháp lí → đạo đức → nhân văn**
+HINH: chung/kinh-doanh.svg | Đạo đức kinh doanh và văn hóa tiêu dùng
 LT: 2. Trách nhiệm công dân
 - Ủng hộ doanh nghiệp có trách nhiệm, **phê phán** doanh nghiệp vi phạm
 LT: 3. Ghi nhớ nhanh
@@ -2219,6 +2229,7 @@ MT: Nắm được: quy định; hậu quả vi phạm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy định
 - Công dân đủ 18 tuổi, đủ điều kiện có quyền **thành lập doanh nghiệp** (trừ đối tượng luật cấm)
+HINH: chung/kinh-doanh.svg | Đạo đức kinh doanh và văn hóa tiêu dùng
 LT: 2. Hậu quả vi phạm
 - Phạt tiền, tước giấy phép, **truy cứu trách nhiệm hình sự**
 LT: 3. Ghi nhớ nhanh
@@ -2270,6 +2281,7 @@ MT: Nắm được: chủ sở hữu và người khác; nghĩa vụ tôn trọn
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Chủ sở hữu và người khác
 - Chủ sở hữu có **cả ba quyền**; người thuê, mượn chỉ có chiếm hữu, sử dụng
+HINH: chung/gia-dinh-phap-luat.svg | Công dân thực hiện pháp luật trong những việc hằng ngày
 LT: 2. Nghĩa vụ tôn trọng tài sản
 - Hư hỏng phải **bồi thường**; trộm cắp, lừa đảo bị xử lí hình sự
 LT: 3. Ghi nhớ nhanh
@@ -2327,6 +2339,7 @@ MT: Nắm được: quyền, nghĩa vụ vợ chồng; quan hệ khác.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quyền, nghĩa vụ vợ chồng
 - Bình đẳng về **nhân thân** và **tài sản**; tài sản chung, riêng
+HINH: chung/gia-dinh-phap-luat.svg | Công dân thực hiện pháp luật trong những việc hằng ngày
 LT: 2. Quan hệ khác
 - Ông bà – cháu, anh chị em có nghĩa vụ **đùm bọc**, chăm sóc nhau
 LT: 3. Ghi nhớ nhanh
@@ -2384,6 +2397,7 @@ MT: Nắm được: quy định; hậu quả vi phạm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy định
 - **Điều 39 Hiến pháp 2013**; Luật Giáo dục (sửa đổi 2025)
+HINH: chung/gia-dinh-phap-luat.svg | Công dân thực hiện pháp luật trong những việc hằng ngày
 LT: 2. Hậu quả vi phạm
 - Ảnh hưởng tương lai, bị **kỉ luật, xử phạt**
 LT: 3. Ghi nhớ nhanh
@@ -2435,6 +2449,7 @@ MT: Nắm được: quy định; trách nhiệm học sinh.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy định
 - **Điều 34, 38 Hiến pháp 2013**
+HINH: chung/gia-dinh-phap-luat.svg | Công dân thực hiện pháp luật trong những việc hằng ngày
 LT: 2. Trách nhiệm học sinh
 - Rèn luyện thể chất, tham gia **bảo hiểm y tế**, sống lành mạnh
 LT: 3. Ghi nhớ nhanh
@@ -2486,6 +2501,7 @@ MT: Nắm được: quy định; hậu quả vi phạm.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Quy định
 - Hiến pháp **Điều 41, 43**; Luật Di sản văn hóa 2024, Luật Bảo vệ môi trường 2020
+HINH: chung/gia-dinh-phap-luat.svg | Công dân thực hiện pháp luật trong những việc hằng ngày
 LT: 2. Hậu quả vi phạm
 - Mất mát không thể phục hồi; bị phạt tiền, **xử lí hình sự**
 LT: 3. Ghi nhớ nhanh
@@ -2537,8 +2553,10 @@ MT: Nắm được: vai trò; các nguyên tắc.
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Vai trò
 - Duy trì **hòa bình, an ninh**, hợp tác, bảo vệ quyền con người
+HINH: chung/quoc-te.svg | Các nước hợp tác trên cơ sở luật pháp quốc tế
 LT: 2. Các nguyên tắc
 - Không can thiệp nội bộ; hợp tác; quyền **dân tộc tự quyết**; tận tâm thực hiện cam kết (Pacta sunt servanda)
+HINH: chung/pham-vi-bien.svg | Các vùng biển theo Công ước Liên hợp quốc về Luật Biển năm 1982
 LT: 3. Ghi nhớ nhanh
 - **Pháp luật quốc tế**: hệ thống nguyên tắc, quy phạm do các quốc gia thỏa thuận xây dựng.
 - **Chủ thể**: quốc gia, tổ chức quốc tế liên chính phủ, dân tộc đang đấu tranh giành quyền tự quyết.
@@ -2649,6 +2667,7 @@ MT: Nắm được: các nguyên tắc của WTO; nguyên tắc của hợp đ�
 MT: Vận dụng kiến thức của bài để trả lời câu hỏi, giải bài tập và giải thích tình huống thực tế.
 LT: 1. Các nguyên tắc của WTO
 - **MFN**: ưu đãi cho một nước thì phải dành cho mọi nước thành viên; **NT**: hàng nhập khẩu được đối xử như hàng trong nước
+HINH: chung/quoc-te.svg | Các nước hợp tác trên cơ sở luật pháp quốc tế
 LT: 2. Nguyên tắc của hợp đồng thương mại quốc tế
 - **Tự do hợp đồng, thiện chí và trung thực, tuân thủ hợp đồng**
 LT: 3. Ghi nhớ nhanh
